@@ -1,0 +1,15 @@
+{
+  "slug": "west-palm-beach",
+  "lat": 26.71,
+  "lng": -80.05,
+  "localContext": "West Palm Beach sits at the center of a Palm Beach County inspection market built on jet engines and power generation. Pratt & Whitney runs its West Palm Beach Engine Center, an MRO shop for geared turbofan engines, and a product delivery center in nearby Jupiter where engines are assembled and tested. Florida Power & Light operates gas-fired plants in the county, and its two-unit St. Lucie nuclear plant lies to the north on Hutchinson Island. The Port of Palm Beach, marine repair yards, fabricators and machine shops round it out, working to customer engine specifications, ASME and AWS codes.",
+  "certPathwayNote": "Palm Beach County employers certify technicians under a written practice built on ASNT SNT-TC-1A: the employer sets the hours, gives the examinations and signs the certification. Engine work adds the requirements that the engine maker or airline customer flows down, and nuclear plant work adds the licensee's quality program. ASNT central certification gives a technician a credential that is not tied to one employer.",
+  "salaryFrom": "miami",
+  "siblings": [
+    "miami",
+    "melbourne-florida",
+    "orlando",
+    "tampa",
+    "jacksonville"
+  ]
+}

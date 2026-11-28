@@ -7326,6 +7326,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "houston", label: "Houston" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "west-palm-beach",
+    city: "West Palm Beach",
+    country: "USA",
+    lat: 26.71, lng: -80.05,
+    localContext:
+      "West Palm Beach sits at the center of a Palm Beach County inspection market built on jet engines and power generation. Pratt & Whitney runs its West Palm Beach Engine Center, an MRO shop for geared turbofan engines, and a product delivery center in nearby Jupiter where engines are assembled and tested. Florida Power & Light operates gas-fired plants in the county, and its two-unit St. Lucie nuclear plant lies to the north on Hutchinson Island. The Port of Palm Beach, marine repair yards, fabricators and machine shops round it out, working to customer engine specifications, ASME and AWS codes.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Palm Beach County employers certify technicians under a written practice built on ASNT SNT-TC-1A: the employer sets the hours, gives the examinations and signs the certification. Engine work adds the requirements that the engine maker or airline customer flows down, and nuclear plant work adds the licensee's quality program. ASNT central certification gives a technician a credential that is not tied to one employer.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–82,000/year",
+      levelIII: "USD 98,000–140,000/year",
+      usdReference: "USD 60,000–82,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "miami", label: "Miami" },
+      { slug: "melbourne-florida", label: "Melbourne" },
+      { slug: "orlando", label: "Orlando" },
+      { slug: "tampa", label: "Tampa" },
+      { slug: "jacksonville", label: "Jacksonville" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────

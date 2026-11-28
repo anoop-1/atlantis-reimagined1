@@ -189,6 +189,7 @@
     "warner-robins": ["Warner Robins","GA","USA","city"],
     "akron": ["Akron","OH","USA","city"],
     "charleston-west-virginia": ["Charleston","WV","USA","city"],
-    "longview-texas": ["Longview","TX","USA","city"]
+    "longview-texas": ["Longview","TX","USA","city"],
+    "west-palm-beach": ["West Palm Beach","FL","USA","city"]
   }
 }

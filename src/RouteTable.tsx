@@ -3218,6 +3218,7 @@ const NDTTrainingGroton = lazy(() => import("./pages/ndt-training-groton"));
 const NDTTrainingBathMaine = lazy(() => import("./pages/ndt-training-bath-maine"));
 // === Training city expansion 2026-08-12 — 8 missing high-value US markets ===
 const NDTTrainingNewportNews = lazy(() => import("./pages/ndt-training-newport-news"));
+const NDTTrainingWestPalmBeach = lazy(() => import("./pages/ndt-training-west-palm-beach")); // NA training 2026-11-11
 const NDTTrainingLongviewTexas = lazy(() => import("./pages/ndt-training-longview-texas")); // NA training 2026-11-11
 const NDTTrainingCharlestonWestVirginia = lazy(() => import("./pages/ndt-training-charleston-west-virginia")); // NA training 2026-11-11
 const NDTTrainingAkron = lazy(() => import("./pages/ndt-training-akron")); // NA training 2026-11-11
@@ -7000,6 +7001,7 @@ export default function RouteTable() { return (
                   <Route path="/ndt-training-savannah" element={<LazyRoute Component={NDTTrainingSavannah} />} />
                   <Route path="/ndt-training-aiken" element={<LazyRoute Component={NDTTrainingAiken} />} />
                   <Route path="/ndt-training-newport-news" element={<LazyRoute Component={NDTTrainingNewportNews} />} />
+                  <Route path="/ndt-training-west-palm-beach" element={<LazyRoute Component={NDTTrainingWestPalmBeach} />} />
                   <Route path="/ndt-training-longview-texas" element={<LazyRoute Component={NDTTrainingLongviewTexas} />} />
                   <Route path="/ndt-training-charleston-west-virginia" element={<LazyRoute Component={NDTTrainingCharlestonWestVirginia} />} />
                   <Route path="/ndt-training-akron" element={<LazyRoute Component={NDTTrainingAkron} />} />
