@@ -1,0 +1,213 @@
+{
+  "title": "NDT Report Validation in Nashville, TN | Steel & Power Review",
+  "description": "Independent, remote review of NDT reports from Nashville structural steel, bridge fabrication and Middle Tennessee power plant work, including digital data.",
+  "h1": "Independent NDT report review for Nashville steel, bridges and Middle Tennessee power",
+  "eyebrow": "Report validation · Nashville and Middle Tennessee",
+  "intro": "Nashville's inspection records come from building, not refining. Tower cranes downtown, an enclosed stadium rising on the East Bank, bridge girders for TDOT contracts and the TVA plants up and down the Cumberland River all produce weld examination reports, ultrasonic data and visual records that somebody has to accept. Atlantis reviews those records independently against the welding code, the project specification and the procedure they cite, reading the digital inspection data and the digital reporting trail as well as the signed PDF. Everything is handled remotely, working from the files you share with us.",
+  "highlights": [
+    {
+      "h": "Structural and bridge welds",
+      "p": "Ultrasonic, magnetic particle and visual reports on building frames and bridge members are checked against AWS D1.1 or AASHTO/AWS D1.5 and the contract's own testing frequencies."
+    },
+    {
+      "h": "Fabricator quality records",
+      "p": "Shop QC packages are read the way an owner's engineer or a department reviewer will read them: who examined each joint, with which equipment and against which acceptance table."
+    },
+    {
+      "h": "Cumberland River power plants",
+      "p": "Outage records from coal, combustion turbine and new combined cycle units are reviewed for coverage, technique and the traceability an engineer needs to compare one outage with the next."
+    }
+  ],
+  "sections": [
+    {
+      "h": "A construction economy that runs on weld records",
+      "p": [
+        "For more than a decade, Middle Tennessee has added offices, hospitals, distribution centres and residential towers at a pace few American metros match. Each steel-framed project leaves behind a stack of quality documents: fabricator QC reports, erection inspection logs, special inspection records for the building official, and the ultrasonic and magnetic particle examinations that complete joint penetration welds require. On a busy job those documents are produced by several firms at once, and the owner rarely has time to read them closely until something goes wrong or a lender, insurer or buyer asks questions.",
+        "An independent review gives the owner, the engineer of record or the general contractor an outside reading of those records before they become a problem. It tells them whether the examinations were done to the code and frequency the contract required, whether the people who signed were qualified on the day, and whether the conclusions are supported by the data. It is not a replacement for the project's special inspection or quality control; it is a check on whether their paperwork will hold."
+      ]
+    },
+    {
+      "h": "The new stadium on the East Bank",
+      "p": [
+        "The most visible steel project in the city is the new enclosed Nissan Stadium beside the Cumberland River. It is being built by the Tennessee Builders Alliance joint venture of Turner Construction, AECOM Hunt, I.C.F. Builders and Polk & Associates, with MANICA as lead design architect and TVS as architect of record, and the project has been reported on track for completion in February 2027, ahead of the 2027 football season.",
+        "Atlantis does not claim any role on that project, and this page does not suggest that anyone on it uses our reviews. It is mentioned because large long-span roofs and bowl structures show what kind of records a Nashville steel job generates: heavy groove welds at connections and splices, ultrasonic examination of complete joint penetration welds in thick sections, magnetic particle checks on fillet and partial penetration welds, and visual reports covering thousands of joints. On projects of that size, the common review findings are an ultrasonic report that omits the scanning levels or reference standard, a joint marked accepted without a matching examination entry, or a repair that was welded and accepted with no record of re-examination."
+      ]
+    },
+    {
+      "h": "TDOT bridge work and the Section 602 requirements",
+      "p": [
+        "Bridge steel for Tennessee Department of Transportation contracts is fabricated and examined under the department's standard specifications, which call up the AASHTO/AWS D1.5 Bridge Welding Code and add their own rules. TDOT's Section 602 revisions require steel bridge fabricators to hold AISC bridge quality management certification, at least in the Intermediate Bridge category, and the Advanced category for advanced bridge types. Only individuals certified at NDT Level II may perform the nondestructive testing, and each ultrasonic unit has to be certified for general operational performance at least every twelve months.",
+        "The specification also sets how much testing is done. Complete joint penetration groove welds in main members identified in the contract are examined at frequencies set out in the department's table, with tension and reversal butt joints examined in full and compression or shear joints at a lower percentage, while longitudinal butt joints in girder webs are tested in full. After fabrication, each accepted piece carries the fabricator's mark and the CWI number of the QC inspector who accepted it, and the fabricator must give the Materials and Tests Division several weeks' written notice before shop work starts so the department can arrange its own quality assurance inspection.",
+        "Those rules make bridge records unusually reviewable. A reviewer can check each main-member joint against the required frequency, confirm the ultrasonic instrument's certification date covered the examination date, confirm the technician held Level II in the method, and trace the CWI number on the piece to the acceptance record. Atlantis does not perform radiography in Tennessee or anywhere in the United States, so where a bridge specification calls for radiographs, we review the film or digital images from the fabricator's licensed contractor."
+      ]
+    },
+    {
+      "h": "Fabrication shops serving Middle Tennessee",
+      "p": [
+        "Structural fabricators, miscellaneous metals shops, tank builders and equipment manufacturers are spread across Davidson, Rutherford, Williamson, Sumner and Wilson counties. Their customers are general contractors, utilities, industrial plants and other fabricators, and each customer has a different idea of what an acceptable quality record looks like.",
+        "We see shop records reviewed for three reasons. A shop wants to know, before a customer audit or a certification audit, whether its NDT reports and procedures would stand up. A buyer of fabricated steel wants a second reader on a vendor's records before accepting delivery. Or a dispute has started over rejected welds, and both sides want an opinion from someone who examined nothing on the job.",
+        "In each case the review checks the written procedure against the code edition the contract named, the examiner's certification and the employer's written practice, the calibration and reference block records, the acceptance criteria actually applied and whether the reported indications match the data. The shop or the buyer then knows exactly which findings are paperwork and which go to whether a weld is acceptable."
+      ]
+    },
+    {
+      "h": "Gallatin, Cumberland and power plant records along the river",
+      "p": [
+        "TVA's Gallatin Fossil Plant sits on the north bank of the Cumberland River in Sumner County, northeast of Nashville. TVA lists four coal-fired units that entered service between 1956 and 1959, with a combined summer net capacity of 976 megawatts, scrubbers added in 2017 and selective catalytic reduction in 2018. Next door, the Gallatin Combustion Turbine Plant has eight combustion turbine units, the newest four in service since 2000.",
+        "Downriver in Stewart County, TVA has been adding a combined cycle plant of about 1,450 megawatts on the Cumberland reservation, beside the two-unit Cumberland Fossil Plant. Both of its combustion turbines were fired and synchronised to the grid during commissioning in 2026, with commercial operation expected around the end of the year. The coal units were once scheduled to retire in 2026 and 2028, but in February 2026 the TVA board voted to keep the Cumberland coal plant running past those dates.",
+        "That mix produces three kinds of power records. Older coal units yield boiler tube thickness surveys, header and high-energy piping examinations and magnetic particle checks on rotating equipment. Combustion turbines yield inspection reports tied to the original equipment manufacturer's recommendations. A new combined cycle plant yields construction and commissioning records, including weld examinations on high-energy piping and heat recovery steam generator connections, that become the baseline for every future outage. Reviewing that baseline early is worth more than reviewing it later, because missing coverage cannot be recovered once insulation is on."
+      ]
+    },
+    {
+      "h": "Records that reach us from the Nashville area",
+      "p": [
+        "The seven review checks never change, but each record type tends to fail in its own place. This table shows where a reviewer starts."
+      ],
+      "table": {
+        "head": [
+          "Record",
+          "Typical source",
+          "Starting point for the review"
+        ],
+        "rows": [
+          [
+            "UT of CJP groove welds in building steel",
+            "Structural fabricators and erectors",
+            "Procedure against the AWS D1.1 ultrasonic requirements, scanning pattern, reference level and indication rating"
+          ],
+          [
+            "Bridge girder QC package",
+            "AISC-certified bridge fabricators on TDOT contracts",
+            "Examination frequency per joint category, Level II certification and UT unit certification dates"
+          ],
+          [
+            "MT on fillet and PJP welds",
+            "Shop and field QC",
+            "Yoke checks, technique, surface condition and indications recorded against the acceptance criteria"
+          ],
+          [
+            "Visual weld inspection logs",
+            "Fabricators and special inspectors",
+            "Joint identification, acceptance criteria used and the inspector's qualification"
+          ],
+          [
+            "Boiler tube and header surveys",
+            "Coal unit outages",
+            "Fixed locations, gauge verification and comparison with previous readings"
+          ],
+          [
+            "Commissioning weld records for a new combined cycle unit",
+            "Construction contractors",
+            "Coverage of high-energy piping welds and completeness of the baseline record"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tennessee programmes that sit behind the paperwork",
+      "p": [
+        "Building steel in Nashville is permitted and inspected through the local building department, and the special inspections the building code requires are carried out by agencies the owner engages. Our review does not replace those inspections or the building official's acceptance; it tells the owner whether the records they produced are complete and consistent.",
+        "Pressure equipment at plants and commercial buildings falls under the Boiler Unit of the Tennessee Department of Labor and Workforce Development. For a boiler or vessel repair package, the review confirms that the examinations required were done and recorded before return to service, while acceptance remains with the inspector the state recognises.",
+        "Radioactive sources for industrial radiography are licensed by Tennessee's Division of Radiological Health, since the state is an NRC Agreement State. Radiographs on Nashville projects therefore come from contractors holding Tennessee licences, and those images are what we review."
+      ]
+    },
+    {
+      "h": "Digital inspection data, digital reporting and the audit trail",
+      "p": [
+        "Structural and bridge quality records in Middle Tennessee are moving from paper weld maps to tablets and cloud platforms. Inspectors log each joint against a digital drawing, ultrasonic readings are stored in the flaw detector's memory and exported, phased array is sometimes used in place of conventional ultrasonic examination where the code permits it, and the whole package is issued from a digital reporting system with electronic signatures.",
+        "That makes a review faster when the data is available and harder when it is not. We ask for exports with the underlying readings, the instrument setup files and the system's audit log. We then trace a sample of joints from the drawing to the field record to the issued report, confirm that the setup saved on the instrument matches the procedure, and check that each electronic signature belongs to an examiner who held the right certification on the date. A digital report that cannot show who entered a reading, or that allows an accepted status to be changed without a record, is weaker than a paper one, however tidy it looks."
+      ]
+    },
+    {
+      "h": "How we work with Nashville clients from outside Tennessee",
+      "p": [
+        "Atlantis has no Nashville office and no staff in Tennessee. Reviews are carried out remotely from Houston and Hyderabad on the procedures, certifications, reports and raw data you send through a secure transfer. Nothing in a document review requires a visit; if the record cannot carry the decision in front of you, the opinion says which field examination would close the gap and who should perform it.",
+        "Tell us what the records cover, the code and specification they were written to and what decision the review supports. We reply within one business day with the scope we propose and a quote. Records in UT, RT, MT, PT and VT are reviewed under the lead of an ASNT NDT Level III holding certification in those five methods, and members of the wider review team come from nuclear, maritime, oil and gas and petrochemical work.",
+        "The opinion closes with one of three verdicts: the record is sound; it is deficient in documentation only; or it is deficient in disposition, meaning an accept or reject decision is not supported by the evidence. Every finding names the clause, procedure step or specification requirement and the document that shows it."
+      ]
+    },
+    {
+      "h": "Boundaries of the opinion",
+      "list": [
+        "Structural adequacy, connection design and repair design stay with the engineer of record",
+        "Special inspection and building official acceptance stay with the agencies and the building department that hold those roles",
+        "Fitness-for-service and remaining-life decisions on plant equipment stay with the owner's engineer",
+        "We do not act as inspector of record, authorised inspector or the department's quality assurance inspector",
+        "We do not certify welders, inspectors or NDT personnel, and we never review a project on which Atlantis did the examination"
+      ],
+      "p": [
+        "Clear limits make the opinion easier to use inside contracts that already assign each of these roles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you review ultrasonic reports on structural welds from a Nashville building project?",
+      "a": "Yes. We check the procedure against AWS D1.1 and the project specification, the scanning and reference levels used, indication ratings and the examiner's qualification, and we compare the joint list with the drawings so that missing examinations show up."
+    },
+    {
+      "q": "Do you review bridge fabrication records for TDOT projects?",
+      "a": "Yes. We check each main-member joint against the testing frequency the specification sets, confirm Level II certification and ultrasonic unit certification dates, and trace accepted pieces to their QC records. The department's own quality assurance and acceptance stay with TDOT."
+    },
+    {
+      "q": "Our shop has a customer audit coming. Can you look at our NDT records first?",
+      "a": "Yes. A pre-audit review of procedures, written practice, certifications, calibration records and a sample of reports tells you which findings an auditor is likely to raise, so you can fix documentation gaps before the visit."
+    },
+    {
+      "q": "Can you review records from TVA plants near Nashville?",
+      "a": "We can review records from any power plant outage or construction package that an owner, contractor or vendor sends us. We claim no work at any TVA plant, and continued-service decisions remain with the owner's engineer."
+    },
+    {
+      "q": "Do you review radiographs from Tennessee projects?",
+      "a": "Yes. Radiography in Tennessee is done by contractors licensed by the state's Division of Radiological Health. Atlantis does not perform radiography in the United States, but reviewing film, CR or DR images for quality, identification, coverage and interpretation is document review and we offer it."
+    },
+    {
+      "q": "We use a digital weld-tracking platform. Can you review records in it?",
+      "a": "Yes. An export with the underlying readings, setup files and the audit log is enough. We trace joints from drawing to report and check that the electronic signatures belong to examiners certified on the day."
+    },
+    {
+      "q": "Do you have an office or inspectors in Nashville?",
+      "a": "No. Atlantis works from Houston and Hyderabad, and Nashville reviews are done remotely on the records you send."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Use the form on this page or email info@atlantisndt.com with the type of records, the method, the governing code or specification and the decision that depends on the review. You will hear from us within one business day, with a proposed scope and a quote attached."
+    }
+  ],
+  "related": [
+    [
+      "/report-validation/structural-steel-ndt-report-review",
+      "Structural steel and bridge NDT report review"
+    ],
+    [
+      "/report-validation/fabrication-ndt-report-review",
+      "Fabrication NDT report review"
+    ],
+    [
+      "/report-validation/power-plant-ndt-report-review",
+      "Power plant NDT report review"
+    ],
+    [
+      "/report-validation/memphis-tn",
+      "Report validation in Memphis, TN"
+    ]
+  ],
+  "sources": [
+    "https://www.enr.com/articles/60823-nfls-tennessee-titans-changing-the-game-with-22b-nissan-stadium",
+    "https://www.wsmv.com/2026/08/12/its-starting-feel-like-stadium-titans-share-construction-progress-new-nissan-stadium/",
+    "https://www.tn.gov/content/dam/tn/tdot/construction/2021-standard-specifications/Const_2021_600SS.pdf",
+    "https://tva.com/energy/our-power-system/coal/gallatin-fossil-plant",
+    "https://www.tva.com/energy/our-power-system/natural-gas/gallatin-combustion-turbine-plant",
+    "https://clarksvillenow.com/?p=570653",
+    "https://www.tva.com/environment/environmental-stewardship/environmental-reviews/nepa-detail/cumberland-fossil-plant-retirement",
+    "https://lwdsupport.tn.gov/hc/en-us/articles/360000149768-What-type-of-pressure-vessels-and-boilers-fall-under-the-Boiler-Unit-s-jurisdiction",
+    "https://www.tn.gov/environment/program-areas/radiological-health.html",
+    "https://www.nrc.gov/agreement-states/tennessee",
+    "https://www.turnerconstruction.com/insights/tennessee-builders-alliance-and-tennessee-titans-celebrate-topping-out-of-new-nissan-stadium",
+    "https://www.thestadiumbusiness.com/2024/01/24/titans-set-out-delivery-team-for-new-nissan-stadium",
+    "https://www.nfl.com/news/titans-new-enclosed-stadium-on-track-february-2027-completion",
+    "https://www.publicpower.org/periodical/article/tva-details-recent-milestones-cumberland-combined-cycle-project",
+    "https://clarksvillenow.com/local/inside-tvas-cumberland-natural-gas-plant-as-construction-nears-completion-video/",
+    "https://www.utilitydive.com/news/tva-board-remade-by-trump-votes-to-keep-coal-plants-open/812073/",
+    "https://www.tva.com/energy/our-power-system/coal/cumberland-fossil-plant"
+  ]
+}

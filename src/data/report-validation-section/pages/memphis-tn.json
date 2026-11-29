@@ -1,0 +1,211 @@
+{
+  "title": "NDT Report Validation in Memphis, TN | Independent Review",
+  "description": "Independent, remote review of NDT reports and digital inspection data from Memphis refinery, power, pipeline and river terminal work in Shelby County.",
+  "h1": "Independent review of NDT reports from Memphis refining, power and pipeline work",
+  "eyebrow": "Report validation · Memphis and the Mid-South",
+  "intro": "Memphis sits where a crude pipeline from Oklahoma meets the Mississippi River, and the inspection records produced around it reflect that mix: refinery turnaround packages, combined cycle outage reports, pipeline integrity digs and tank surveys from river terminals. When one of those reports has to be accepted, challenged or defended, Atlantis gives it an independent technical review against the procedure, the code and the acceptance table it claims to follow. We read the digital inspection data behind the report as well as the PDF, and we do all of it remotely from the files you send.",
+  "highlights": [
+    {
+      "h": "Refinery and terminal records read together",
+      "p": "Turnaround NDT, tank floor and shell surveys, and piping thickness data are checked against the inspection plan they were meant to satisfy, so gaps between contractors show up before close-out."
+    },
+    {
+      "h": "Power plant outage packages",
+      "p": "Heat recovery steam generator, steam turbine and balance-of-plant reports are reviewed for technique choice, coverage and traceability, the points an engineer leans on when deciding what runs next season."
+    },
+    {
+      "h": "Pipeline dig and repair evidence",
+      "p": "Field NDT from integrity digs and tie-ins is matched against the operator's procedures and the federal pipeline rules, with every finding tied to the clause and the evidence."
+    }
+  ],
+  "sections": [
+    {
+      "h": "The Memphis industrial base that produces inspection records",
+      "p": [
+        "Most of the heavy industry inside Memphis clusters on President's Island and along the riverfront south of downtown. The island was turned into an industrial park after 1946, when city and county officials picked it for industry and, working with the Army Corps of Engineers, placed enough fill to make about a thousand acres flood-free and create an eight-mile still-water harbour alongside. According to the port, it now hosts nearly all of the industry within its jurisdiction, which stretches across fifteen river miles on both the Tennessee and Arkansas banks and includes dozens of waterfront terminals handling petroleum, steel, cement, fertilisers and grain.",
+        "That geography matters for inspection. A single stretch of riverbank can hold a refinery, petroleum storage, a steel mill and barge loading docks, each with its own contractors and its own idea of what a finished report looks like. When an owner, an insurer or a buyer later needs to rely on those records, they often discover that three contractors used three report formats, two acceptance standards and no common reference for the locations they measured.",
+        "Independent report validation addresses exactly that. It is a document and data review: we check what was examined, how, by whom, with what equipment, and whether the conclusion on the report is supported by the evidence underneath it."
+      ]
+    },
+    {
+      "h": "Valero's Memphis refinery and its turnaround paperwork",
+      "p": [
+        "The largest single source of refinery inspection records in the city is Valero's Memphis refinery on Riverport Road. Valero describes it as a plant of about 195,000 barrels per day that runs mainly light sweet crude and turns almost all of it into light products such as gasoline, diesel and jet fuel. Crude reaches it chiefly through the Diamond pipeline from Cushing, Oklahoma, roughly 440 miles away, and also by barge; finished products leave by truck rack and by river.",
+        "A refinery of that size generates turnaround packages that run to thousands of pages: ultrasonic thickness readings on circuits and condition monitoring locations, shear wave and phased array examinations on new and repaired welds, magnetic particle and penetrant checks on repair cavities, visual reports on internals, and radiographs from the owner's licensed contractor. Atlantis does not claim any work at this refinery, and nothing here suggests the owner uses our reviews. What we describe is how a package of that kind is reviewed when any owner, contractor or third party asks for an independent reading.",
+        "The common failure points in refinery packages are predictable. Thickness readings are reported without the location identifiers that let the next survey trend them. Repair welds are accepted against the construction code when the inspection plan called for a stricter owner specification. A phased array report shows a clean summary, yet the encoded file shows the scan stopped short of the full weld length. A review catches those before the unit restarts, when correcting them is simple, rather than at the next audit."
+      ]
+    },
+    {
+      "h": "Allen Combined Cycle and power plant outage records",
+      "p": [
+        "TVA's Allen Combined Cycle Plant stands about five miles southwest of downtown. It entered commercial operation on 30 April 2018, replacing the coal-fired Allen Fossil Plant, and pairs two combustion turbines of roughly 360 megawatts each with two heat recovery steam generators and a steam turbine rated at about 470 megawatts. TVA also lists an auxiliary boiler on the site.",
+        "Combined cycle plants have a distinct inspection profile. Heat recovery steam generators cycle hard, so outage reports concentrate on tube-to-header welds, attemperator and drain areas, high-energy piping supports and the thick sections that see the steepest thermal gradients. Typical deliverables include ultrasonic thickness on tubes and headers, phased array or time-of-flight diffraction on girth welds, magnetic particle on accessible weld toes and nozzle areas, and borescope or visual records of tube rows.",
+        "Our review of a power plant package asks whether the examination plan reached the locations the owner's engineer actually worries about, whether flaw sizing used a technique suited to the crack orientation expected in that component, and whether the report gives the engineer enough to compare against the last outage. The engineer still decides what runs and what gets repaired; we tell them how far the record can be trusted."
+      ]
+    },
+    {
+      "h": "Pipelines into and through Shelby County",
+      "p": [
+        "Memphis is a pipeline city in a quiet way. Crude arrives from Cushing on the Diamond line, products and natural gas move on transmission systems that cross the Mississippi and the surrounding counties, and a large municipal gas distribution system serves the city itself. Integrity work on those lines produces dig reports, coating and wall-loss assessments, girth weld examinations on replacements and tie-ins, and hydrostatic test records.",
+        "Federal rules shape those records. Hazardous liquid lines answer to 49 CFR Part 195 and gas transmission and distribution to 49 CFR Part 192, both administered by PHMSA. Inside Tennessee, the Gas Pipeline Safety Division of the Tennessee Public Utility Commission inspects intrastate natural gas distribution and transmission facilities. A review notes which regime applies to the segment in question so that a dig report is judged against the procedure and rule that actually governed the work.",
+        "When we look at a dig package, we check that the field measurements are tied to the in-line inspection feature they were meant to verify, that the wall-thickness grid and the pit depth readings were taken with verified equipment, and that girth weld examinations met the acceptance standard the operator's procedure called for. Remaining strength and fitness-for-service assessments stay with the operator's engineer; our part is to confirm that the measurements those calculations depend on are sound."
+      ]
+    },
+    {
+      "h": "River terminals, storage tanks and the steel on the island",
+      "p": [
+        "Petroleum terminals along the port operate aboveground storage tanks that are inspected to API 653, alongside loading piping and dock structures. Tank packages from terminals usually include shell thickness surveys, floor scanning results with ultrasonic follow-up of indications, settlement surveys, weld examinations on repairs and the authorised inspector's findings. The way they fail on paper is consistent: floor scans with no record of the threshold settings, follow-up readings that do not match the scan map, or repair welds with no record of the examination required after the repair.",
+        "Nucor operates a special bar quality steel mill in Memphis, and fabrication shops around the port supply process equipment, structural steel and piping. Their records arrive as weld examination reports, material test certificates and ultrasonic examinations of bar and plate. A buyer or an owner's engineer who must accept that material sometimes wants a second reader before it goes into service."
+      ]
+    },
+    {
+      "h": "Which Memphis records we see and what we check first",
+      "p": [
+        "Every review runs the same seven checks, but the starting point depends on the record. The table lists the report types that most often come from the Memphis area and where the reviewer opens each one."
+      ],
+      "table": {
+        "head": [
+          "Report type",
+          "Usual origin",
+          "First thing the reviewer checks"
+        ],
+        "rows": [
+          [
+            "Circuit and CML thickness survey",
+            "Refinery and terminal piping",
+            "Location identifiers, gauge verification records and readings flagged against the retirement thickness"
+          ],
+          [
+            "PAUT or TOFD weld examination",
+            "Refinery repairs, HRSG girth welds",
+            "Scan plan against the qualified setup, encoded coverage of the full weld and heat-affected zone"
+          ],
+          [
+            "Radiographs, CR or DR images",
+            "Owner's licensed radiography contractor",
+            "Image quality indicator, identification, coverage and the interpretation recorded for each weld"
+          ],
+          [
+            "Tank floor and shell survey",
+            "River petroleum terminals",
+            "Scan threshold settings, follow-up of indications and the inspector's sign-off scope"
+          ],
+          [
+            "Pipeline dig report",
+            "Crude and gas transmission operators",
+            "Tie-in to the ILI feature, grid spacing, equipment verification and the governing acceptance standard"
+          ],
+          [
+            "MT and PT on repairs and nozzles",
+            "Refinery turnarounds, power outages",
+            "Surface preparation, technique parameters and indications recorded against the acceptance criteria"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tennessee licensing and inspection rules that affect the paperwork",
+      "p": [
+        "Two state programmes sit behind many Memphis records. Boilers and unfired pressure vessels in commercial use come under the Boiler Unit of the Tennessee Department of Labor and Workforce Development, and repairs to them are made by companies the state licenses for that work. When we read a repair package, we confirm the required examinations were performed and recorded before the vessel went back into service. The repair is still accepted by the inspector the state recognises, not by us.",
+        "Industrial radiography sources in Tennessee are licensed by the Division of Radiological Health in the Department of Environment and Conservation, because Tennessee is an NRC Agreement State. Atlantis does not carry out industrial radiography in Memphis or anywhere in the United States. We review the film and digital images your licensed contractor produces, which is document review.",
+        "Process safety management at the refinery and at larger chemical and storage sites is enforced in Tennessee through TOSHA, the state-run occupational safety plan. Its mechanical integrity element asks that inspection and testing follow recognised and generally accepted good engineering practice and that each inspection be documented, which is why owners want the records to survive an outside reader."
+      ]
+    },
+    {
+      "h": "Digital inspection data and digital reporting from the Mid-South",
+      "p": [
+        "Less and less of what arrives from Memphis contractors is a scanned paper report. Phased array and TOFD files come in the acquisition software's native format, radiography increasingly comes as CR plates or DR images, thickness surveys are uploaded straight into a digital reporting platform, and tank floor scans arrive as colour maps with the underlying data behind them.",
+        "We ask for the native files whenever they exist. With a PAUT file we confirm the probe, wedge, focal laws and gain match the qualified scan plan, and that the indications in the report were measured from the data rather than estimated from a screenshot. With digital radiographs we check the stored image against the weld identification and note any processing the procedure does not allow. With a digital reporting system, we trace a reading from the field device through to the issued report and confirm that each electronic signature belongs to someone certified in the method on the date they signed.",
+        "Data lineage is the part most often missing. A corrosion map that cannot show which instrument took the readings, who took them and under which procedure revision may look authoritative and still fail an audit."
+      ]
+    },
+    {
+      "h": "How a remote review works for a Memphis client",
+      "p": [
+        "Atlantis has no Memphis office and keeps no staff in Tennessee. The company works from Houston and Hyderabad, and every Memphis review is carried out remotely on the reports, procedures, certifications and raw data you share through a secure transfer. A site visit is not part of a document review; where the record cannot carry the decision, the opinion says what field examination would close the gap and who should do it.",
+        "Send us a short note on what the report covers, the code or owner specification it was written to and the decision that depends on it. We reply within one business day with the review scope we propose and a quote. Reviews of UT, RT, MT, PT and VT records are led by an ASNT NDT Level III certified in those five methods, and the wider review team comes from nuclear, maritime, oil and gas and petrochemical work.",
+        "The written opinion runs through procedure compliance, personnel qualification on the date of work, equipment and calibration, technique adequacy, the acceptance criteria applied, interpretation and sizing, and completeness and traceability. It ends with one of three verdicts: the record is sound, it is deficient in documentation only, or it is deficient in disposition because an accept or reject decision is not supported."
+      ]
+    },
+    {
+      "h": "Where the review stops",
+      "p": [
+        "Being precise about scope keeps the opinion useful to the people who must act on it."
+      ],
+      "list": [
+        "Fitness-for-service, remaining life and remaining strength calculations stay with the owner's or operator's engineer",
+        "Atlantis is not the inspector of record, authorised inspector or API inspector on any asset; acceptance stays with them",
+        "The review does not certify or recertify personnel; it reports whether the certificates on file covered the work on the day",
+        "We do not perform industrial radiography in the United States; we review radiographs and digital images produced by licensed contractors",
+        "We never review a report for work Atlantis examined itself, so the opinion has no stake in the verdict"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you review a refinery turnaround package from Memphis before the unit restarts?",
+      "a": "Yes. Send the inspection plan, the contractor reports and any native data files. We check that each planned location was examined with the technique the plan required and that every disposition is supported, so open items can be closed before start-up rather than found at the next audit."
+    },
+    {
+      "q": "Do you review heat recovery steam generator outage reports?",
+      "a": "Yes. We review thickness surveys, phased array and TOFD weld data, magnetic particle records and visual reports from combined cycle outages, focusing on coverage of the locations your engineer cares about and on whether sizing used a suitable technique. Run and repair decisions stay with the owner's engineer."
+    },
+    {
+      "q": "Our pipeline dig reports need a second reader. What do you check?",
+      "a": "We check that each dig is tied to the in-line inspection feature it verifies, that the measurement grid and equipment checks are documented, and that girth weld examinations met the operator's acceptance standard. Remaining strength calculations stay with your engineer."
+    },
+    {
+      "q": "Can you look at radiographs when Atlantis does not do radiography in Tennessee?",
+      "a": "Yes. Radiography in Tennessee is done by contractors licensed through the state's Division of Radiological Health. Reviewing their film, CR plates or DR images for image quality, identification, coverage and interpretation is a document review, and we offer it."
+    },
+    {
+      "q": "Do you have an office or inspectors in Memphis?",
+      "a": "No. Atlantis works from Houston and Hyderabad, and Memphis reviews are done remotely from the records you send. If the documents cannot support your decision, the opinion explains what field examination would be needed."
+    },
+    {
+      "q": "Will you review tank inspection reports from a river terminal?",
+      "a": "Yes. We review shell and floor surveys, follow-up readings, settlement data and repair weld records against API 653 and your procedures. The authorised inspector's acceptance and any fitness-for-service work remain with them and your engineer."
+    },
+    {
+      "q": "Can you review records held in a digital reporting platform?",
+      "a": "Yes. Give us read access or an export with the underlying data. We follow readings from acquisition to the issued report, check the audit trail and confirm the electronic signatures match certified personnel on the date of signing."
+    },
+    {
+      "q": "How do we request a review from Memphis?",
+      "a": "Use the form on this page or email info@atlantisndt.com with the report type, the method, the governing code or specification and the decision the review supports. We reply within one business day with a scope and a quote."
+    }
+  ],
+  "related": [
+    [
+      "/report-validation/chattanooga-tn",
+      "Report validation in Chattanooga, TN"
+    ],
+    [
+      "/report-validation/refinery-inspection-report-review",
+      "Refinery inspection report review"
+    ],
+    [
+      "/report-validation/pipeline-integrity-report-review",
+      "Pipeline integrity report review"
+    ],
+    [
+      "/report-validation/power-plant-ndt-report-review",
+      "Power plant NDT report review"
+    ]
+  ],
+  "sources": [
+    "https://valero.com/node/154",
+    "https://tva.com/energy/our-power-system/natural-gas/allen-combined-cycle-plant",
+    "https://www.power-eng.com/2018/05/01/tva-closes-allen-fossil-plant-opens-gas-replacement/",
+    "https://bicmagazine.com/plains-valero-diamond-pipeline-cushing-to-memphis",
+    "https://portofmemphis.com/about/",
+    "https://www.tn.gov/news/2012/2/17/nucor-to-expand-in-memphis.html",
+    "https://www.tn.gov/tpuc/divisions/gas-pipeline-safety-division.html",
+    "https://www.tn.gov/environment/program-areas/radiological-health.html",
+    "https://www.nrc.gov/agreement-states/tennessee",
+    "https://lwdsupport.tn.gov/hc/en-us/articles/360000149768-What-type-of-pressure-vessels-and-boilers-fall-under-the-Boiler-Unit-s-jurisdiction",
+    "https://www.osha.gov/stateplans/tn",
+    "https://portofmemphis.com/history/",
+    "https://www.valero.com/node/154"
+  ]
+}

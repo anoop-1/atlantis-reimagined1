@@ -1000,6 +1000,75 @@
     "oil-gas",
     "refinery"
    ]
+  },
+  {
+   "slug": "louisville-ky",
+   "kind": "city",
+   "navLabel": "Report validation in Louisville, KY",
+   "place": "Louisville",
+   "region": "Kentucky",
+   "country": "United States",
+   "label": "KY",
+   "industries": [
+    "petrochem",
+    "power",
+    "fabrication"
+   ]
+  },
+  {
+   "slug": "paducah-ky",
+   "kind": "city",
+   "navLabel": "Report validation in Paducah, KY",
+   "place": "Paducah",
+   "region": "Kentucky",
+   "country": "United States",
+   "label": "KY",
+   "industries": [
+    "nuclear",
+    "power"
+   ]
+  },
+  {
+   "slug": "memphis-tn",
+   "kind": "city",
+   "navLabel": "Report validation in Memphis, TN",
+   "place": "Memphis",
+   "region": "Tennessee",
+   "country": "United States",
+   "label": "TN",
+   "industries": [
+    "refinery",
+    "power",
+    "pipeline"
+   ]
+  },
+  {
+   "slug": "nashville-tn",
+   "kind": "city",
+   "navLabel": "Report validation in Nashville, TN",
+   "place": "Nashville",
+   "region": "Tennessee",
+   "country": "United States",
+   "label": "TN",
+   "industries": [
+    "power",
+    "structural",
+    "fabrication"
+   ]
+  },
+  {
+   "slug": "huntsville-al",
+   "kind": "city",
+   "navLabel": "Report validation in Huntsville, AL",
+   "place": "Huntsville",
+   "region": "Alabama",
+   "country": "United States",
+   "label": "AL",
+   "industries": [
+    "nuclear",
+    "fabrication",
+    "structural"
+   ]
   }
  ]
 }

@@ -1,0 +1,209 @@
+{
+  "title": "NDT Report Review in Paducah, KY | Nuclear and Power Records",
+  "description": "Independent remote review of NDT reports and digital inspection data from the Paducah DOE site, TVA Shawnee and the Calvert City chemical plants.",
+  "h1": "Paducah, Kentucky: independent review of inspection records from a cleanup site, a coal fleet and a chemical complex",
+  "eyebrow": "Report validation: Paducah and the Purchase region",
+  "intro": "Few small cities sit beside such different kinds of industrial record. West of Paducah, the Department of Energy is deactivating a former uranium enrichment plant on a programme measured in decades, and a private company has applied to the NRC to build a laser enrichment facility nearby. Downriver, TVA's Shawnee Fossil Plant is fitting new emissions controls. Across the Tennessee River, Calvert City's chemical plants handle chlorine, acids and fluoropolymers. Each produces NDT reports that carry real weight. We review those reports and their digital inspection data independently and remotely, against the procedure and the code, and say plainly what the evidence supports.",
+  "highlights": [
+    {
+      "h": "Quality programs set the frame",
+      "p": "At a DOE site, and at any future NRC-licensed plant, an NDT record is judged against an approved quality program as well as a code. Our opinion is written to sit alongside that program, not to replace it."
+    },
+    {
+      "h": "Construction on an operating coal plant",
+      "p": "New emissions control systems at Shawnee bring structural and pressure welds into a station whose boiler records stretch back decades."
+    },
+    {
+      "h": "Corrosive chemistry in Calvert City",
+      "p": "Chlor-alkali, vinyls and fluorochemical service punish the wrong inspection technique. The review asks whether the method suited the damage."
+    }
+  ],
+  "sections": [
+    {
+      "h": "The Paducah area's main producers of NDT records",
+      "p": [
+        "Three groups of facilities account for most of the inspection paperwork written in and around Paducah. The federal Paducah Site, home of the former Paducah Gaseous Diffusion Plant, lies in western McCracken County. TVA's Shawnee Fossil Plant stands on the Ohio River about ten miles north-west of the city. Calvert City, a short drive east in Marshall County, holds a cluster of chemical plants on the Tennessee River.",
+        "Their records do not look alike and are not read by the same people. A deactivation project measures its records against a DOE contractor's quality program; a utility measures them against its own boiler and construction standards; a chemical plant measures them against its mechanical integrity program and Kentucky law. An independent report review starts by establishing which frame applies before it opens the first data file.",
+        "We describe these facilities to explain the kinds of records the region produces. That is not a claim that Atlantis has worked at any of them, reviewed their reports or been approved as one of their suppliers."
+      ]
+    },
+    {
+      "h": "The Paducah Site: decades of deactivation work",
+      "p": [
+        "The Department of Energy's Portsmouth/Paducah Project Office says enrichment at Paducah stopped after USEC, which had leased the plant, decided in May 2013 to cease operations, and the facilities were returned to DOE by October 2014. Deactivation of the C-333 process building began in 2019; downsizing of close to five hundred large process gas converters there finished in early 2026, and crews have moved on to the C-337 building. DOE expects cleanup to run until about 2065.",
+        "Several contractors share the work. DOE awarded the deactivation and remediation contract to Four Rivers Nuclear Partnership in May 2017. Mid-America Conversion Services ran the depleted uranium hexafluoride conversion plants and cylinder yards at Paducah and Portsmouth under a contract awarded in 2016. In November 2024 DOE's Office of Environmental Management awarded the follow-on operations and site mission support contract for both sites to Mission Conversion Services Alliance, led by AtkinsRéalis with Westinghouse and Jacobs; it took over the conversion plants and much of the site landlord work during 2025. In 2026 DOE gave notice that it intends to extend Four Rivers Nuclear Partnership's contract to September 2030.",
+        "Deactivation and long-term storage create NDT work that looks different from a refinery's. Structural examinations support demolition planning and the safety of temporary works; thickness surveys and visual examinations support continued use of tanks, piping and support systems that must keep operating for years; cylinder and container condition records support storage and handling decisions. The records may be produced by several subcontractors over a long period, which makes consistency between them a natural target for review."
+      ]
+    },
+    {
+      "h": "DOE rules that shape a Paducah inspection record",
+      "p": [
+        "Two parts of DOE's regulations matter most for an NDT record from a DOE site. Nuclear safety quality requirements in 10 CFR 830 require contractors whose work affects nuclear safety to operate under a DOE-approved quality assurance program that covers their suppliers. The worker safety rule in 10 CFR 851 has a pressure safety appendix requiring pressure vessels, boilers, air receivers and their piping to conform to the applicable ASME Boiler and Pressure Vessel Code sections, the applicable ASME B31 piping code and the strictest applicable state and local codes.",
+        "The same appendix covers systems outside the scope of the national codes, such as unusual pressures, geometries or materials. There the contractor must put in place measures giving equivalent protection, including review and approval of the design by a qualified independent design professional, qualified people for examinations, inspections and tests, and traceable documentation for each vessel or system. Examination records are therefore part of the safety case, and gaps in them are not cosmetic.",
+        "Atlantis does not hold a place in any DOE contractor's quality program or approved supplier list. What we provide is an independent technical opinion on the examination records, which the contractor's quality organisation may choose to use as a second reading, as input to a disposition or as evidence in a disagreement with a subcontractor. Release of records from the site is the owner's decision, and the review works only on what has been released."
+      ]
+    },
+    {
+      "h": "A proposed laser enrichment plant and its future vendor records",
+      "p": [
+        "Global Laser Enrichment has applied to the NRC for a licence to build and operate the Paducah Laser Enrichment Facility in McCracken County, which would enrich natural uranium and re-enrich depleted uranium. The NRC accepted the application for review in August 2025, announced an opportunity to request a hearing in March 2026 and released its final environmental impact statement in October 2026. The safety evaluation was still in progress at that point, and the NRC has said that acceptance of an application does not indicate whether a licence will be granted.",
+        "If the project proceeds, construction would generate the vendor weld, material and examination records any licensed fuel cycle facility needs, prepared under the licensee's quality assurance program. We are not on any licensee's 10 CFR 50 Appendix B or NQA-1 approved supplier list, and our opinion is not a substitute for the licensee's supplier oversight. Independent review can still help on scope the licensee classifies as not safety-related, on owner's second opinions during vendor surveillance, and on technical disputes about what an examination showed. The licensee's QA organisation decides how such an opinion is used."
+      ]
+    },
+    {
+      "h": "TVA Shawnee: emissions controls on a long-running station",
+      "p": [
+        "TVA describes Shawnee as a station with nine active units and a summer net capability of 1,206 megawatts; Unit 10 was idled in 2010 and retired in 2014. Selective catalytic reduction systems are under construction for Units 2, 3, 7 and 8, and TVA is also developing Project Phoenix, a pilot solar project on a closed coal ash site next door.",
+        "Retrofit construction at an operating coal plant produces two streams of NDT records at once. The new systems bring structural steel, ductwork and support welds, typically examined visually and by magnetic particle or penetrant methods to a structural welding code, and any associated pressure piping welds under ASME B31.1. Meanwhile the existing units continue to generate boiler tube thickness surveys, header and attachment weld examinations and outage inspection reports.",
+        "The questions differ between the two streams. For new construction, the review asks whether each weld that needed examination was examined, by a qualified person, with a technique and acceptance standard the specification called for. For operating equipment, it asks whether readings can be compared with the history: same locations, comparable instruments, documented calibration. Records written in a hurry around an outage window often fail on traceability rather than on the examination itself."
+      ]
+    },
+    {
+      "h": "Calvert City: chlorine, vinyls and fluorochemicals",
+      "p": [
+        "Westlake's Calvert City site produces chlorine, caustic soda, ethylene, EDC, VCM and PVC. Arkema's Calvert City plant makes Kynar PVDF and copolymers, Forane refrigerants, Foranext specialty gases and hydrochloric acid. Both sit in a riverside industrial district where corrosive service is the norm rather than the exception.",
+        "That chemistry tests an inspection programme. Wet chlorine, hydrochloric acid and caustic each attack metals differently, and much of the equipment uses alloys, linings or non-metallic materials chosen to resist them. A thickness survey with a conventional gauge may say little about localized attack, lining failure or stress corrosion cracking. A reviewer checks that the technique recorded on each report matches the damage mechanisms the plant's assessment identified for that equipment, and flags where coverage, gridding or method choice could not have found what the plant is worried about.",
+        "Materials verification also carries more weight here. A carbon steel fitting installed where an alloy was specified will not last long in this service, so positive material identification records, where the plant's programme calls for them, deserve as much scrutiny as the thickness data. Remaining-life work stays with the owner's engineer; our job is to say whether the data is fit to base it on."
+      ]
+    },
+    {
+      "h": "Matching the review to the oversight regime",
+      "p": [
+        "Because the region's records answer to different authorities, the scope of a review changes with the site type. The table summarises the main differences."
+      ],
+      "table": {
+        "head": [
+          "Site type",
+          "Main oversight",
+          "How the review is framed"
+        ],
+        "rows": [
+          [
+            "DOE cleanup and storage",
+            "Contractor quality program under 10 CFR 830; pressure safety under 10 CFR 851",
+            "Second opinion the contractor's QA organisation may use; works only on released records"
+          ],
+          [
+            "Proposed NRC-licensed enrichment plant",
+            "NRC licensing and the licensee's quality assurance program",
+            "Not-safety-related scope, owner's surveillance or dispute support, at the licensee's discretion"
+          ],
+          [
+            "TVA generating station",
+            "TVA's own engineering and construction standards; ASME and structural codes",
+            "Checks coverage, technique and acceptance against the specification and history"
+          ],
+          [
+            "Calvert City chemical plants",
+            "Kentucky boiler program; OSHA process safety management; plant mechanical integrity program",
+            "Checks technique suits the damage mechanism and the record is ready for the commissioned inspector"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kentucky licensing and the commissioned inspector",
+      "p": [
+        "Outside federal facilities, Kentucky's boiler and pressure vessel regulations under 815 KAR 15 apply, administered by the Boiler Inspection Section of the Department of Housing, Buildings and Construction. The regulations recognise National Board Authorized Inspectors and owner-user inspectors commissioned by the department, and a Calvert City repair or alteration record will usually be judged by one of them. We do not act as either; our opinion prepares the record for the person who does.",
+        "Industrial radiography in Kentucky is licensed by the Radiation Health Branch of the Cabinet for Health and Family Services, since Kentucky is an NRC Agreement State. Atlantis performs no industrial radiography anywhere in the US. Films, CR plates and DR images from your licensed contractor can be sent for review: image quality indicators, density or signal-to-noise, unsharpness, location markers and whether the interpretation agrees with the image."
+      ]
+    },
+    {
+      "h": "Digital inspection data across long programmes",
+      "p": [
+        "Long programmes and changing contractors put pressure on digital records. A deactivation effort lasting decades, a fleet of units with forty-year histories or a chemical plant that has switched inspection software twice will each hold digital inspection data in several systems and formats. Digital reporting platforms make it simple to produce consistent-looking reports, but consistency of appearance is not consistency of evidence.",
+        "When we review digital NDT reports from Paducah-area sites, we ask whether native files exist behind ultrasonic and radiographic results and whether the report's findings can be reproduced from them. We check that data migrated between systems kept its dates, locations and instrument identifiers; that electronic signatures and approvals are traceable to people qualified on the date of the work; and that changes made after acquisition are logged. Where only exports survive, the opinion says how far they can be relied on."
+      ]
+    },
+    {
+      "h": "Starting a review from western Kentucky",
+      "p": [
+        "Paducah has no Atlantis office; we work from Houston and Hyderabad, and the review is carried out remotely on the records you choose to release. A complete package includes the report, the procedure or technique sheet, personnel certifications, equipment and calibration records, raw files or images, and the code, specification or quality program requirement the work was performed to.",
+        "Tell us what decision the records must support, whether that is acceptance of a subcontractor's work, preparation for an inspector or auditor, a dispute or a transaction. We agree the scope, list what is missing and send a quote. The review applies the seven standard checks: procedure compliance, personnel qualification on the date of work, equipment and calibration, technique adequacy, acceptance criteria, interpretation and sizing, and completeness and traceability. Findings are graded sound, deficient in documentation only, or deficient in disposition, each tied to the clause or step and the evidence.",
+        "Reviewers come from nuclear, maritime, oil and gas and petrochemical backgrounds. An ASNT NDT Level III certified in UT, RT, MT, PT and VT leads reviews in those methods; for other methods the proposal names a reviewer holding the certification your contract requires. Fitness-for-service work stays with the owner's engineer, personnel certification stays with the employer, and we never review examinations Atlantis itself performed."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you review NDT records produced at the Paducah DOE site?",
+      "a": "We can review records the responsible contractor releases to us, as an independent technical opinion. We are not part of any DOE contractor's quality program, so the contractor's QA organisation decides how the opinion is used."
+    },
+    {
+      "q": "Are you an approved nuclear supplier under Appendix B or NQA-1?",
+      "a": "No. We are not on any licensee's approved supplier list. Our reviews suit not-safety-related scope, owner's second opinions and technical disputes, at the licensee's discretion."
+    },
+    {
+      "q": "Do you send technicians to Paducah or Calvert City?",
+      "a": "No. The review is remote. Atlantis has offices only in Houston and Hyderabad and works from the records and files transferred to us."
+    },
+    {
+      "q": "We are accepting construction records for emissions control work at a power plant. What do you check?",
+      "a": "That every weld needing examination was examined, by a qualified person, with the technique and acceptance standard the specification named, and that images and data support each acceptance."
+    },
+    {
+      "q": "Our chlorine and acid service thickness data looks fine. Why have it reviewed?",
+      "a": "Because a good-looking survey can still miss localized attack, lining failure or cracking if the technique or grid was wrong for the damage. The review checks method against mechanism."
+    },
+    {
+      "q": "Can you review radiographs from a Kentucky contractor?",
+      "a": "Yes. We review films, CR and DR images and the interpretation reports. Atlantis does not perform industrial radiography in the US."
+    },
+    {
+      "q": "Do you look at raw digital inspection data?",
+      "a": "Yes, and we ask for it. Native UT and radiographic files and database exports show problems that a finished digital report can hide."
+    },
+    {
+      "q": "Will your opinion replace the commissioned inspector's decision?",
+      "a": "No. The Authorized Inspector or commissioned owner-user inspector decides. Our review tells you whether the NDE in the package is complete and defensible first."
+    },
+    {
+      "q": "How do we begin?",
+      "a": "Describe the records and the decision they support, or send them. We reply within one business day with the scope, any further records needed and a quote."
+    }
+  ],
+  "related": [
+    [
+      "/report-validation/ashland-ky",
+      "Report validation in Ashland, KY"
+    ],
+    [
+      "/report-validation/nuclear-ndt-report-review",
+      "Nuclear NDT report review"
+    ],
+    [
+      "/report-validation/power-plant-ndt-report-review",
+      "Power plant NDT report review"
+    ],
+    [
+      "/ndt-training-kentucky",
+      "NDT training in Kentucky"
+    ],
+    [
+      "/consulting/ndt-consulting-level-iii",
+      "ASNT Level III consulting"
+    ],
+    [
+      "/ultrasonic-testing",
+      "Ultrasonic testing"
+    ]
+  ],
+  "sources": [
+    "https://www.energy.gov/pppo/paducah-demolition-and-remediation",
+    "https://www.energy.gov/pppo/articles/paducah-gaseous-diffusion-plant-deactivation-and-remediation",
+    "https://www.energy.gov/management/articles/doe-awards-contract-operation-depleted-uranium-hexafluoride-duf6-conversion",
+    "https://www.ans.org/news/article-6558/doeem-awards-23b-portsmouthpaducah-contract",
+    "https://www.law.cornell.edu/cfr/text/10/appendix-A_to_part_851",
+    "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-030.pdf",
+    "https://tva.com/energy/our-power-system/coal/shawnee-fossil-plant",
+    "https://www.westlake.com/westlake-calvert-city",
+    "https://www.arkema.com/usa/en/united-states/production-centers/calvert-city-ky",
+    "https://apps.legislature.ky.gov/law/kar/titles/815/015/010/REG/",
+    "https://www.nrc.gov/agreement-states/kentucky",
+    "https://www.energy.gov/node/4846658",
+    "https://www.energy.gov/sites/default/files/2025-07/Paducah%20Site%20Contract%20Transition%20-%2006262025%20CAB%20Meeting%20rev6.1.pdf",
+    "https://www.exchangemonitor.com/four-rivers-nuclear-to-receive-extension-into-2030/",
+    "https://www.exchangemonitor.com/atkins-led-team-gets-notice-to-proceed-on-duf6-contracts/",
+    "https://ans.org/news/2026-10-27/article-8521/gle-and-silex-announce-final-eis-for-paducah-enrichment-facility"
+  ]
+}

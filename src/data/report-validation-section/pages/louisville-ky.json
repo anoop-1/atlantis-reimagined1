@@ -1,0 +1,235 @@
+{
+  "title": "NDT Report Validation in Louisville, KY | Independent Review",
+  "description": "Remote, independent review of NDT reports and digital inspection data from Rubbertown chemical plants, Louisville power stations and metro fabricators.",
+  "h1": "Louisville, Kentucky: an outside reading of the inspection records behind chemical, power and manufacturing work",
+  "eyebrow": "Report validation: Louisville and Jefferson County",
+  "intro": "Louisville's inspection paperwork comes from three very different worlds packed along one stretch of the Ohio. In Rubbertown, chemical plants that began as wartime synthetic rubber works now make acrylics, resins and specialty materials. On the riverbanks, LG&E runs coal and gas generating stations while a new combined cycle unit rises at Mill Creek. Inland, appliance and vehicle plants are retooling with heavy investment. Each produces NDT reports that someone must trust. We review those reports and the digital inspection data behind them, independently and remotely, and state in writing whether the evidence supports the conclusions.",
+  "highlights": [
+    {
+      "h": "Process plants with long histories",
+      "p": "Equipment in Rubbertown may have served several owners and several products. A report review asks whether today's records still describe today's service."
+    },
+    {
+      "h": "A generating fleet in transition",
+      "p": "Coal units retiring, a gas unit under construction and an established combined cycle plant all produce different kinds of NDE records, often in the same year."
+    },
+    {
+      "h": "Factories spending on new lines",
+      "p": "Retooling brings fabricated structures, lifting gear and pressure equipment into service quickly, with vendor reports that deserve a second look."
+    }
+  ],
+  "sections": [
+    {
+      "h": "Three sources of NDT records in one metro",
+      "p": [
+        "Most cities have one dominant industry that sets the tone of their inspection records. Louisville has at least three, and a single contractor may write reports for all of them in the same month. Chemical manufacturing clusters in Rubbertown in the west of Jefferson County. Electricity comes from LG&E and KU stations on the Ohio. Heavy manufacturing centres on Appliance Park in southern Jefferson County and on two Ford assembly plants.",
+        "That mix matters to a reviewer because the codes, the readers and the consequences differ. A thickness survey on an acid line, a header weld on a heat recovery steam generator and a penetrant report on a welded press frame are judged against different documents, by people who expect different things. An NDT report validation that treats them alike will miss what each reader actually needs.",
+        "We name operators in this page to describe where records come from. Naming them does not mean Atlantis has worked for any of them, reviewed their reports or been accepted as their supplier."
+      ]
+    },
+    {
+      "h": "Rubbertown: monomers, emulsions and older equipment",
+      "p": [
+        "Rubbertown took its name from the synthetic rubber plants built there during the Second World War. Dow's Louisville plant, formerly Rohm and Haas, traces back to that period; Dow describes it as part of its Monomers and Coatings business, making acrylic coatings, emulsion products and plastic additives, receiving bulk raw materials by rail or barge from its Deer Park site and acting as a hub that supplies monomers to other Dow locations. Neighbouring plants make synthetic rubber, resins and calcium carbide.",
+        "Plants of that age raise a recurring question for an independent review: does the inspection history still match the equipment? Vessels and piping that once handled one chemistry may now handle another, and a damage mechanism review written decades ago may not have been redone. When we read a thickness survey or a weld report from such a unit, we check it against the current service description and the current damage mechanism assessment, not only against the original design data.",
+        "Monomer storage, reactor jackets, condensers and transfer lines each bring their own concerns. Polymer fouling can hide the surface a technician needs to gauge; inhibitor systems and temperature control matter for tank and piping records; jacketed vessels may need techniques that reach a wall the technician cannot see from either side. The review asks whether the technique chosen could have found the damage the plant is worried about."
+      ]
+    },
+    {
+      "h": "LG&E stations: retirement, construction and combined cycle",
+      "p": [
+        "Mill Creek Generating Station sits on the Ohio in southwestern Jefferson County. PPL's annual report for 2025 records that Mill Creek Unit 1 retired on 31 December 2024, that the state commission approved retiring Unit 2 in 2027 subject to conditions, and that LG&E has since asked to keep Unit 2 running past 2027. The same filing gives mid-2027 as the expected start of commercial operation for Mill Creek Unit 5, a natural gas combined cycle unit LG&E and KU broke ground on in November 2024.",
+        "Upriver, Cane Run Unit 7 has run as a 691 megawatt combined cycle unit since June 2015, after the station's coal units closed. So the area holds, at the same moment, a combined cycle plant with a decade of operating records, a coal station being wound down unit by unit and a new combined cycle unit going through construction.",
+        "Each stage produces its own NDT paperwork. Operating combined cycle plants generate HRSG tube and header examinations, attemperator and drain line surveys, and turbine-related records. Units approaching retirement still need inspection records good enough to justify running them safely to the end, and those records matter more, not less, if a retirement date moves. New construction generates shop and field weld examination records under ASME Section I and ASME B31.1, delivered in vendor packages that the owner has to accept."
+      ]
+    },
+    {
+      "h": "Construction packages: reading what arrives with the equipment",
+      "p": [
+        "A combined cycle unit arrives as modules, pressure parts and piping spools from shops across several countries, and each comes with a data book. Accepting those books is where a third-party report review earns its keep, because the owner's team is under schedule pressure and the books are long. A sample review focuses on the records that release welds and materials rather than on every page.",
+        "Typical items in a construction sample include:"
+      ],
+      "list": [
+        "Radiographs, or CR and DR images, of pressure part welds, checked for image quality and for agreement between image and report.",
+        "Encoded phased array and TOFD files where ultrasonic examination replaced radiography, opened in native format rather than judged from screenshots.",
+        "Magnetic particle and penetrant reports on attachment welds and nozzles, checked against the technique and the acceptance standard named in the code.",
+        "Personnel certifications for every technician named, valid on the date the examination was performed.",
+        "Calibration certificates and reference block records tied to the instruments listed on the reports.",
+        "Material test reports and positive material identification records for alloy components in high-temperature service."
+      ]
+    },
+    {
+      "h": "Appliance Park, Ford and the fabrication supply chain",
+      "p": [
+        "GE Appliances, a Haier company, has its global headquarters and its main manufacturing complex at Appliance Park. In September 2026 it and the IUE-CWA union announced a one billion dollar programme there, including converting Building 5 for dryer production moved from Mexico and continuing an earlier investment that starts front-load washer production in Building 2 in 2027. Ford announced in August 2025 that it would invest close to two billion dollars in its Louisville Assembly Plant to build electric vehicles.",
+        "Factory retooling of this scale is not usually where people expect NDT, but it generates plenty: weld examinations on press frames, conveyors, structural platforms and racks, magnetic particle examination of hooks and lifting attachments, ultrasonic thickness checks on compressed air receivers, and visual weld inspection on fabricated steel. Much of it is written by small fabricators and contractors whose reporting practices vary widely.",
+        "For these records, the review is usually about adequacy rather than code arcana. Was the method able to detect the flaws that matter for a fatigue-loaded frame? Does the report say which welds were examined, not just that 'welds were examined'? Was the acceptance standard the one the purchase order named, such as AWS D1.1 for structural steel, or one the contractor preferred?"
+      ]
+    },
+    {
+      "h": "Who reads a Louisville record, and what they look for",
+      "p": [
+        "The value of an independent review depends on knowing who will read the report next. The table maps common Louisville record types to the reader and the questions our review asks on their behalf."
+      ],
+      "table": {
+        "head": [
+          "Record type",
+          "Typical next reader",
+          "What the review confirms"
+        ],
+        "rows": [
+          [
+            "Pressure vessel repair or alteration NDE",
+            "Kentucky commissioned or owner-user inspector",
+            "Code basis, repair procedure, examinations and personnel are stated clearly enough for that inspector to act"
+          ],
+          [
+            "Process piping thickness surveys",
+            "Plant inspection engineer under API 570",
+            "Readings tie to condition monitoring locations, instruments and calibrations, so the trend can be relied on"
+          ],
+          [
+            "HRSG and boiler tube examinations",
+            "Utility reliability and boiler engineers",
+            "Coverage matches the inspection plan and sizing is consistent with the technique used"
+          ],
+          [
+            "Construction weld radiographs, CR or DR",
+            "Owner's acceptance team and the Authorized Inspector",
+            "Image quality is met and each interpretation agrees with the image"
+          ],
+          [
+            "Lifting gear and structural MT, PT and VT",
+            "Plant engineering and safety staff",
+            "Method, extent and acceptance standard match the specification on the order"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kentucky rules behind the paperwork",
+      "p": [
+        "Boilers, pressure vessels and pressure piping in Kentucky fall under KRS Chapter 236 and the 815 KAR 15 regulations, administered by the Boiler Inspection Section, part of the Division of Plumbing in the Department of Housing, Buildings and Construction within the Public Protection Cabinet. The definitions regulation recognises inspectors holding a National Board commission as well as owner-user inspectors commissioned by the department. A Louisville repair record will normally be read by one of them.",
+        "Kentucky is an NRC Agreement State, and the Radiation Health Branch of the Department for Public Health, within the Cabinet for Health and Family Services, licenses industrial radiography in the Commonwealth. No Atlantis crew exposes radiographs anywhere in the United States. Reviewing films, CR plates and DR images produced by the owner's licensed contractor is a document review, and that review is part of the service.",
+        "Two further layers shape Rubbertown records. Highly hazardous chemical processes fall under OSHA's process safety management standard, so mechanical integrity inspection records are part of each plant's PSM documentation. And Louisville Metro's Air Pollution Control District runs its own air toxics rules, the Strategic Toxic Air Reduction program adopted in June 2005, which keeps containment of air toxics under local scrutiny. Neither changes the NDT code, but both raise the cost of a record that cannot be defended."
+      ]
+    },
+    {
+      "h": "Digital inspection data from Louisville sites",
+      "p": [
+        "Louisville's records are increasingly born digital. Chemical plants keep thickness data in inspection data management systems; utilities store encoded ultrasonic files and DR images on servers; fabricators send PDF reports generated from tablet apps. Digital reporting has made reports faster to produce and easier to sign, and it has also made it easy to produce a tidy report whose link to the underlying reading has quietly broken.",
+        "A digital inspection data review checks that link. We ask for the native files behind PAUT, TOFD and DR results and confirm that the report's conclusions can be reproduced from them. We look for changes to gain, gates or image processing after acquisition and whether the software logged them. We check that thickness values carry instrument identifiers and calibration references, that electronic signatures belong to people certified on the date of the work, and that records migrated between systems kept their history.",
+        "Where only exported images or summary tables survive, the opinion says what can and cannot be concluded from them. A missing raw file is not always a defect in the examination, but it limits what anyone can later prove about it."
+      ]
+    },
+    {
+      "h": "Situations that bring Louisville records to us",
+      "p": [
+        "Requests tend to arrive at decision points, when someone is about to rely on a report and wants an outside view first. Common ones in this metro:"
+      ],
+      "list": [
+        "Accepting vendor data books for new generating plant or process equipment before final payment or turnover.",
+        "Checking turnaround or outage reports before inspection intervals are reset from them.",
+        "Answering a dispute between an owner and a contractor about whether an indication was rejectable.",
+        "Preparing for a commissioned inspector's review of a repair or alteration package.",
+        "Assessing the inspection history of a plant or line during a sale, a lease or an insurance renewal.",
+        "Auditing a contractor's report quality before renewing a service agreement."
+      ]
+    },
+    {
+      "h": "How a remote review runs from Louisville",
+      "p": [
+        "Louisville has no Atlantis office; ours are in Houston and Hyderabad, and every review is carried out remotely from the records you transfer through a secure channel. Nothing needs to leave your control that you have not chosen to send.",
+        "You send the report, the procedure or technique sheet, the certifications of the people named, the instrument and calibration records, the raw data or images, and the code or specification the work was done to. Tell us what the report needs to support and who will read it. We confirm the scope, list anything missing and send a quote.",
+        "The reviewers then apply seven checks: procedure compliance, qualification of personnel on the date of examination, equipment and calibration, adequacy of the technique, the acceptance criteria applied, interpretation and sizing, and completeness and traceability. Every report reviewed ends with one of three verdicts: sound, deficient in documentation only, or deficient in disposition. Every finding cites the clause or procedure step and the evidence, and questions for the original contractor are routed through you."
+      ]
+    },
+    {
+      "h": "Who reviews, and where our role stops",
+      "p": [
+        "Reviewers on our team come from nuclear, maritime, oil and gas and petrochemical work, which suits the spread of chemical, utility and fabrication records Louisville produces. Ultrasonic, radiographic, magnetic particle, penetrant and visual reviews are led by an ASNT NDT Level III holding certification in those five methods. For eddy current, acoustic emission or other methods, the proposal names a reviewer with the certification the contract specifies.",
+        "Our opinion does not replace the engineering or the authority of others. Fitness-for-service and remaining-life assessments stay with the owner's engineer. Release of equipment to service stays with the owner and, where the law requires, the commissioned inspector. We do not certify personnel, and we do not review reports for any job on which Atlantis performed the examination."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you review NDT reports from a Rubbertown chemical plant?",
+      "a": "Yes. We review thickness surveys, weld examination reports, tank and vessel inspection records and the digital data behind them, against the plant's procedures and the governing code. The review is remote and covers only what you choose to send."
+    },
+    {
+      "q": "Is there an Atlantis office or technician in Louisville?",
+      "a": "No. Atlantis keeps offices in Houston and Hyderabad only. Report validation for Louisville sites is done remotely from the records transferred to us."
+    },
+    {
+      "q": "We are accepting data books for new combined cycle equipment. What should be reviewed?",
+      "a": "Usually a targeted sample: pressure part weld images or encoded UT files, MT and PT on nozzles and attachments, personnel certifications, calibrations and material records for alloy parts. We agree the sample with you by consequence."
+    },
+    {
+      "q": "Can your review stand in for the Kentucky boiler inspector?",
+      "a": "No. The Authorized Inspector or commissioned owner-user inspector makes the decision. Our report tells you whether the NDE in the package is complete and defensible before it reaches them."
+    },
+    {
+      "q": "Do you take radiographs at Louisville sites?",
+      "a": "No. Atlantis does not perform industrial radiography in the US. We review films, CR and DR images produced by your licensed radiography contractor."
+    },
+    {
+      "q": "Our fabricator's reports are app-generated PDFs. Is that enough?",
+      "a": "Often the PDF is not enough on its own. We ask for the underlying digital records where they exist, check signatures and certifications against dates, and state what the PDF alone can support."
+    },
+    {
+      "q": "Will you calculate remaining life from the thickness data we send?",
+      "a": "No. We review whether the data is reliable enough to base such a calculation on. The calculation and any fitness-for-service judgement stay with your engineer."
+    },
+    {
+      "q": "Can you review a report from a job Atlantis performed?",
+      "a": "No. We only review examinations carried out by others, so the opinion stays independent."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Send the reports, or describe them and what decision they support. We reply within one business day with the scope, a list of any further records needed and a quote."
+    }
+  ],
+  "related": [
+    [
+      "/ndt-training-louisville",
+      "NDT training in Louisville"
+    ],
+    [
+      "/ultrasonic-testing-louisville",
+      "Ultrasonic testing in Louisville"
+    ],
+    [
+      "/magnetic-particle-testing-louisville",
+      "Magnetic particle testing in Louisville"
+    ],
+    [
+      "/penetrant-testing-louisville",
+      "Penetrant testing in Louisville"
+    ],
+    [
+      "/training/cwi-training-louisville",
+      "AWS CWI exam prep in Louisville"
+    ],
+    [
+      "/consulting/ndt-consulting-level-iii",
+      "ASNT Level III consulting"
+    ]
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rubbertown,_Louisville",
+    "https://corporate.dow.com/en-us/locations/louisville",
+    "https://www.sec.gov/Archives/edgar/data/922224/000092222426000008/ppl-20251231.htm",
+    "https://lge-ku.com/newsroom/press-releases/2024/11/13/lge-and-ku-officially-break-ground-mill-creek-5",
+    "https://lge-ku.com/cane-run/history",
+    "https://geappliancesco.com/blog/ge-appliances-and-iuecwa-announce-1-billion-investment-in-louisville-plant-creating-the-largest-home-appliance-manufacturing-site-in-the-us-/",
+    "https://www.michiganpublic.org/economy/2025-08-11/ford-to-invest-nearly-2-billion-in-kentucky-assembly-plant-to-produce-electric-vehicles",
+    "https://apps.legislature.ky.gov/law/kar/titles/815/015/010/REG/",
+    "https://www.nrc.gov/agreement-states/kentucky",
+    "https://www.pcimag.com/articles/83517-louisville-adopts-strictest-air-toxics-regulations-in-the-nation?v=preview",
+    "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20260902_GE_IUECWA",
+    "https://www.law.cornell.edu/regulations/kentucky/815-KAR-15-010_v2",
+    "https://chfs.ky.gov:443/agencies/dph/dphps/rhb/Documents/KYIndustrialRadiographyLicenseGuide.pdf",
+    "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20250811_FordEV"
+  ]
+}

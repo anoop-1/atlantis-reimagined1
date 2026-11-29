@@ -1,0 +1,239 @@
+{
+  "title": "NDT Report Validation in Huntsville, AL | Independent Review",
+  "description": "Independent, remote review of NDT reports and digital inspection data from Huntsville-area aerospace shops, nuclear plant suppliers and steel fabricators.",
+  "h1": "Independent review of NDT records from the Tennessee Valley's rocket, reactor and steel work",
+  "eyebrow": "Report validation: Huntsville, Alabama",
+  "intro": "Huntsville writes a great many inspection records for hardware that must not fail in service. Launch vehicle structures are welded and machined north and west of the city, defence and space programmes are run from Redstone Arsenal, three boiling water reactors operate on the Tennessee River near Athens, and steel fabricators across the valley supply plants, bridges and industrial buildings. We read the NDT reports and digital inspection data those programmes produce and give an independent opinion on whether each one holds up. Huntsville has no Atlantis office, staff or premises. The review is done remotely, from the records you send.",
+  "highlights": [
+    {
+      "h": "Hardware built to a customer specification",
+      "p": "Space and defence parts are examined to whatever specification the prime contract invokes. The review starts by identifying that document and its revision, then tests every report line against it rather than against a generic code."
+    },
+    {
+      "h": "A reactor fleet with decades of licence ahead",
+      "p": "Browns Ferry's subsequent licence renewal means records written now will be reread for years. An outside opinion on non-safety-related scope or a disputed vendor report helps the licensee's QA organisation decide what to accept."
+    },
+    {
+      "h": "Steel that has to match its drawings",
+      "p": "Valley fabricators ship girders, frames and plant steel with weld maps and NDT reports attached. We check the two line up, joint by joint, before the steel is erected or the invoice is disputed."
+    }
+  ],
+  "sections": [
+    {
+      "h": "Why Huntsville produces so many inspection records",
+      "p": [
+        "Most cities produce NDT records as a by-product of maintenance. Around Huntsville they are often the product itself. A rocket stage, a missile airframe or a pressure vessel for a test stand is accepted largely on paper: the drawing, the specification, the weld and NDT records, and the signatures of the people who did the work. When that paper has gaps, the hardware waits, however good the metal is.",
+        "The area has three large groups of record writers. The first is the aerospace and defence cluster around Redstone Arsenal and NASA's Marshall Space Flight Center, together with the contractors and machine shops that serve them. The second is nuclear: TVA's Browns Ferry Nuclear Plant in Limestone County and the supply chain that services it during outages. The third is ordinary heavy industry, from structural and plate fabricators to the large automotive plant in Limestone County, whose buildings, tooling and utilities still need welding and inspection records.",
+        "Each group reads a report differently. A space programme asks whether the specification was met exactly. A nuclear licensee asks whether the record fits its quality assurance program. A fabricator's customer asks whether the steel can be erected and paid for. An independent review has to answer the question the reader is actually asking, which is why we start every Huntsville job by asking who will use the opinion."
+      ]
+    },
+    {
+      "h": "Space and defence hardware: reading against the invoked specification",
+      "p": [
+        "Marshall Space Flight Center sits on Redstone Arsenal, the Army installation that also hosts major Army and missile defence commands. United Launch Alliance builds its Vulcan rocket at its factory in Decatur, west of the city, and completed an expansion of more than three hundred million dollars there in 2024. Around those anchors are machine shops, welding shops and specialist suppliers making flight and ground hardware.",
+        "On this work the governing requirement is rarely a public industrial code. It is the specification the contract or drawing invokes, which may be a NASA standard, a military specification, an industry material specification or the prime's own document. For NASA programmes, NASA-STD-5009, currently at Revision C (August 2023), sets nondestructive evaluation requirements for fracture-critical metallic parts, and many projects invoke it with tailoring. We do not assume which document applies; the review records the specification and revision you identify and flags any report that cites a different one.",
+        "Within that frame the checks are familiar but strict. The examination must cover the area the drawing or fracture control plan required. The technique must be able to find the flaw size the analysis assumed. Penetrant sensitivity level, developer form and dwell must match the procedure. Ultrasonic reference standards must be traceable and appropriate to the material and thickness. Personnel must hold the qualification the specification and the employer's written practice demand on the date of the examination. Where an examination falls outside the five methods our reviewers hold Level III certification in, the proposal names a reviewer with the qualification the contract calls for."
+      ],
+      "list": [
+        "Penetrant reports giving the method type but no sensitivity level, where the specification sets one",
+        "Ultrasonic records with a reference block that does not represent the part's alloy or heat treatment",
+        "Examination coverage stated as 100 percent with no scan plan to show how it was achieved",
+        "Records citing a superseded revision of the invoked specification",
+        "Signatures from a technician whose certification lapsed between the examination date and the report date"
+      ]
+    },
+    {
+      "h": "Browns Ferry and nuclear supply-chain records",
+      "p": [
+        "Browns Ferry Nuclear Plant, on Wheeler Reservoir near Athens, runs three boiling water reactors for the Tennessee Valley Authority. On 12 December 2025 the NRC issued subsequent renewed operating licences for all three units, running to December 2053, June 2054 and July 2056. Long-term operation means aging-management inspections, outage examinations and replacement-part records will keep flowing, much of it produced by vendors from across the region and beyond.",
+        "Safety-related examination at the plant sits inside TVA's quality assurance program under 10 CFR 50 Appendix B. Atlantis is not on any licensee's Appendix B or NQA-1 approved supplier list, so an opinion from us is never offered as a safety-related deliverable, and we have not worked at the plant. The useful role is narrower and still real: a second opinion for a vendor or owner on non-safety-related scope, a disinterested reading when a supplier and buyer disagree about a report, help overseeing a subcontractor's paperwork, or the technical basis of a commercial dispute. The licensee's QA organisation decides whether and how to use anything we write.",
+        "Nuclear-adjacent fabricators in the valley also send us records for components that are not yet nuclear at all: commercial-grade items, test fixtures and shop-fabricated vessels whose buyers want an independent read before dedication or acceptance. For those the review follows the purchase order and the code it names, and says plainly where a dedication decision belongs to the buyer, not to us."
+      ]
+    },
+    {
+      "h": "Fabrication and structural steel across the valley",
+      "p": [
+        "Fabricators between Decatur, Huntsville and Scottsboro supply structural steel for industrial buildings, plant platforms, pipe racks and highway work. Their records are reviewed most often when something stops: a general contractor rejects a batch of reports, an owner's engineer questions an ultrasonic indication on a moment connection, or an erector finds the weld map and the NDT log do not agree.",
+        "Buildings and industrial structures normally follow AWS D1.1, while steel highway bridges for the Alabama Department of Transportation follow the AASHTO/AWS D1.5 bridge welding code together with ALDOT's own specifications and approved welding procedures. We read the contract to confirm which code governs before testing a single acceptance decision, because ultrasonic acceptance tables and examination extents differ between the two, and fracture-critical bridge members carry extra requirements.",
+        "ALDOT also runs a statewide bridge inspection programme for structures in service. Where an owner or consultant sends us in-service NDT records from a steel bridge, the review is limited to the NDT content: method, coverage, sizing and whether the report supports what it claims. Load rating, condition coding and repair decisions remain with the bridge owner's engineer."
+      ]
+    },
+    {
+      "h": "What arrives from Huntsville, and what we check in each",
+      "p": [
+        "The table lists the record types most often sent from the area and the checks that usually decide the verdict. It is a guide to where a review spends its time, not a fixed checklist; every engagement is scoped to the records and the governing document."
+      ],
+      "table": {
+        "head": [
+          "Record type",
+          "Typical source",
+          "Checks that usually decide the verdict"
+        ],
+        "rows": [
+          [
+            "Penetrant and magnetic particle reports on machined or welded parts",
+            "Aerospace and defence shops",
+            "Specification revision, sensitivity or field strength, lighting, dwell, coverage of the drawing zone"
+          ],
+          [
+            "Ultrasonic and phased array weld data",
+            "Plate fabricators, test-stand builders",
+            "Scan plan coverage, reference level, encoded file matching the report, sizing method"
+          ],
+          [
+            "Radiographs and digital radiography images",
+            "Licensed radiography contractors",
+            "Image quality indicators, density or signal-to-noise, geometric unsharpness, interpretation against the acceptance table"
+          ],
+          [
+            "Outage vendor examination packages",
+            "Nuclear supply chain",
+            "Procedure revision, examiner qualification on the date, calibration records, scope against the work order"
+          ],
+          [
+            "Structural weld inspection reports",
+            "Building and bridge fabricators",
+            "Governing code (D1.1 or D1.5), weld map match, acceptance table for the member, technician certification"
+          ],
+          [
+            "Ultrasonic thickness surveys",
+            "Plant utilities, tanks, piping",
+            "Location identification, calibration, readings against minimum thickness supplied by the owner"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Alabama regulators and the rules a record answers to",
+      "p": [
+        "Covered boilers and pressure vessels in Alabama are inspected under the state's boiler and pressure vessel safety law, run by the Inspections division of the Alabama Department of Workforce; regulated equipment must carry a current operating certificate. Private-sector plants answer to federal OSHA, since Alabama operates no state plan, including the process safety management standard where covered chemicals are present.",
+        "Alabama is an NRC Agreement State, so radioactive materials licences for industrial radiography in Huntsville come from the Office of Radiation Control within the Alabama Department of Public Health, while the NRC oversees the reactors at Browns Ferry from its Region II office. Atlantis does not perform industrial radiography in Alabama or anywhere in the United States. What we do is review film radiographs and digital radiography or computed radiography images produced by your licensed contractor, treating them as documents to be assessed.",
+        "Federal installations and NASA programmes add their own quality requirements on top of state law. Those belong to the contracting office and the programme's quality organisation; the review tells you whether the NDT record satisfies the document you name, and it leaves acceptance of the hardware to the people with that authority."
+      ]
+    },
+    {
+      "h": "The digital side of an aerospace and nuclear record",
+      "p": [
+        "Much of what arrives from Huntsville is digital inspection data rather than a printed sheet. Encoded phased array files, digital radiography images, eddy current data and scanned penetrant photographs are now routine, and many shops issue digital reporting from a database rather than a word processor. That shift changes what an independent review has to look at.",
+        "A digital report is only as good as its lineage. We check that the raw file names, dates and instrument serial numbers in the report match the data actually supplied, that analysis settings such as gates, filters or image processing were within the procedure, and that any re-analysis is recorded rather than silently replacing the original. Electronic signatures are tested against the signer's qualification on that date and against the approval workflow the quality program describes.",
+        "Where data are controlled under export regulations, defence contract terms or vendor proprietary agreements, tell us before anything is transferred. Restricted material stays out of the transfer until you confirm it may be shared, and some reviews can be run on a redacted package or a sample with the controlled content withheld."
+      ]
+    },
+    {
+      "h": "Situations that bring Huntsville records to an outside reviewer",
+      "p": [
+        "The trigger is usually a decision someone does not want to make alone. Typical cases from this kind of industrial base include the following."
+      ],
+      "list": [
+        "A prime contractor's source inspector rejects a supplier's NDT package and the supplier wants an independent view before rework",
+        "A test-stand or ground-support vessel is being accepted and the owner wants its fabrication records read before it is pressurised",
+        "An outage vendor's examination records are questioned by the buyer and both sides need a neutral technical reading",
+        "A structural steel package arrives with a weld map that has been revised since the ultrasonic examination was reported",
+        "A company acquiring a valley machine shop wants to know whether its inspection records would survive a customer audit",
+        "A digital reporting platform has been introduced and the quality manager wants the first issued reports checked against the procedure"
+      ]
+    },
+    {
+      "h": "How a review runs from Huntsville",
+      "p": [
+        "You send the reports, the procedure and written practice they claim to follow, the governing specification or code, and the digital inspection data behind them, through a secure transfer we set up for the job. We confirm the scope, the reader and the question in writing before work starts. The reviewer then runs seven checks on every record: procedure compliance, personnel qualification on the date of work, equipment and calibration, technique adequacy, the acceptance criteria applied, interpretation and sizing, and completeness and traceability.",
+        "The opinion classifies each report as sound, deficient in documentation only, or deficient in disposition, and ties every finding to the clause or procedure step and the evidence that supports it. Reviews in UT, RT, MT, PT and VT are led by a reviewer who holds ASNT NDT Level III certification in those five methods, and team members bring backgrounds in nuclear, maritime, oil and gas and petrochemical work. Atlantis does not review reports for any project where it carried out the examination, so the opinion has no stake in the outcome.",
+        "Some decisions stay with others and the opinion says so: remaining-life and fitness-for-service assessments stay with the owner's engineer, hardware acceptance stays with the programme or contracting authority, and certification of personnel stays with their employer. Huntsville has no Atlantis office; the work is done remotely from Houston and Hyderabad, and we reply within one business day when you send a request."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Atlantis have staff or premises in Huntsville?",
+      "a": "No. Huntsville has no Atlantis office; our offices are in Houston and Hyderabad. A Huntsville review is carried out remotely on the reports and digital inspection data you send through a secure transfer."
+    },
+    {
+      "q": "Can you review NDT records for NASA or defence hardware?",
+      "a": "Yes, as an independent technical reading against the specification the contract invokes, such as NASA-STD-5009 where a programme calls for it. You identify the governing document and revision; acceptance of the hardware stays with the programme or contracting authority."
+    },
+    {
+      "q": "Can you give an opinion on records from Browns Ferry or its vendors?",
+      "a": "We can review non-safety-related scope, vendor records in dispute or a supplier's documentation as an independent opinion. Atlantis is not on any Appendix B or NQA-1 approved supplier list, so the licensee's QA organisation decides how the opinion is used."
+    },
+    {
+      "q": "Do you take radiographs in Alabama?",
+      "a": "No. We do not shoot industrial radiography in Alabama or elsewhere in the country. We review film radiographs and digital or computed radiography images produced by your licensed contractor."
+    },
+    {
+      "q": "Which code do you use for structural steel reports?",
+      "a": "The one the contract names. Buildings usually follow AWS D1.1 and ALDOT steel bridges follow AASHTO/AWS D1.5 with ALDOT's specifications. The review confirms the governing code before it tests any acceptance decision."
+    },
+    {
+      "q": "Can you review export-controlled inspection data?",
+      "a": "Only if you confirm the data may be shared with us. Tell us about any export, defence contract or proprietary restriction before transfer; controlled material can be withheld and the review run on a redacted package."
+    },
+    {
+      "q": "What do we receive at the end of a review?",
+      "a": "A written opinion that classifies each report as sound, deficient in documentation only, or deficient in disposition, with each finding linked to the clause or procedure step and the evidence."
+    },
+    {
+      "q": "Do you check digital reporting software output?",
+      "a": "Yes. We compare issued digital reports with the raw files behind them, check analysis settings and re-analysis records, and test electronic signatures against qualification on the date and the approval workflow."
+    },
+    {
+      "q": "How do we request a review and a quote?",
+      "a": "Send a short description of the records, the governing specification and who will read the opinion through the form on this page or to info@atlantisndt.com. A reply comes within one business day, setting out the proposed scope and a quote for the Huntsville records."
+    }
+  ],
+  "related": [
+    [
+      "/report-validation/birmingham-al",
+      "Report validation in Birmingham, AL"
+    ],
+    [
+      "/report-validation/nuclear-ndt-report-review",
+      "Nuclear NDT report review"
+    ],
+    [
+      "/report-validation/fabrication-ndt-report-review",
+      "Fabrication NDT report review"
+    ],
+    [
+      "/consulting/aerospace-ndt-consulting",
+      "Aerospace NDT consulting"
+    ],
+    [
+      "/consulting/ndt-consulting-level-iii",
+      "ASNT NDT Level III consulting"
+    ],
+    [
+      "/inspection-services-huntsville",
+      "Inspection services in Huntsville"
+    ],
+    [
+      "/inspection-services-alabama",
+      "Inspection services in Alabama"
+    ],
+    [
+      "/ndt-training-huntsville",
+      "NDT training in Huntsville"
+    ],
+    [
+      "/standards/aws-d1-5",
+      "AWS D1.5 bridge welding code"
+    ]
+  ],
+  "sources": [
+    "https://www.nrc.gov/about-nrc/news-releases/2025/nrc-renews-browns-ferry-operating-license",
+    "https://world-nuclear-news.org/articles/browns-ferry-licensed-for-operation-to-mid-2050s",
+    "https://www.nrc.gov/reactors/operating/licensing/renewal/applications/browns-ferry-subsequent",
+    "https://www.madeinalabama.com/2024/07/ula-eyes-more-vulcan-launches-after-expansion-of-alabama-rocket-factory/",
+    "https://yellowhammernews.com/ula-expands-in-decatur-with-300m-investment-we-are-in-alabama-to-stay",
+    "https://encyclopediaofalabama.org/article/redstone-arsenal/",
+    "https://installations.militaryonesource.mil/in-depth-overview/redstone-arsenal",
+    "https://standards.nasa.gov/standard/nasa/nasa-std-5009",
+    "https://pressroom.toyota.com/10-things-to-know-about-mazda-toyota-manufacturing/",
+    "https://www.aldot.gov/programs/BIP.html",
+    "https://www.aldot.gov/publications/Bridge/pdf/wps.pdf",
+    "https://workforce.alabama.gov/inspections/boilers-pressure-vessels/",
+    "https://www.osha.gov/stateplans",
+    "https://www.nrc.gov/agreement-states/alabama.html",
+    "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2025/25-065.pdf",
+    "https://www.alabamapublichealth.gov/radiation/radioactive-material.html"
+  ]
+}
