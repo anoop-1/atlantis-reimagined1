@@ -63,7 +63,7 @@ const CITY_OVERRIDE = {
   // California
   'san-jose': 'san-francisco', martinez: 'san-francisco', sacramento: 'san-francisco', 'el-segundo': 'los-angeles', 'long-beach': 'los-angeles', bakersfield: 'los-angeles',
   // Florida
-  orlando: 'tampa', 'west-palm-beach': 'miami',
+  orlando: 'tampa', 'west-palm-beach': 'miami', 'daytona-beach': 'jacksonville',
   // Louisiana and Mississippi
   lafayette: 'lake-charles', houma: 'new-orleans', shreveport: 'baton-rouge', pascagoula: 'mobile', jackson: 'new-orleans',
   // Alabama

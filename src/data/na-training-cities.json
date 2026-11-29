@@ -190,6 +190,7 @@
     "akron": ["Akron","OH","USA","city"],
     "charleston-west-virginia": ["Charleston","WV","USA","city"],
     "longview-texas": ["Longview","TX","USA","city"],
-    "west-palm-beach": ["West Palm Beach","FL","USA","city"]
+    "west-palm-beach": ["West Palm Beach","FL","USA","city"],
+    "daytona-beach": ["Daytona Beach","FL","USA","city"]
   }
 }

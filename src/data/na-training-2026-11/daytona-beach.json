@@ -1,0 +1,15 @@
+{
+  "slug": "daytona-beach",
+  "lat": 29.21,
+  "lng": -81.02,
+  "localContext": "Daytona Beach is an aviation town before it is an industrial one. Embry-Riddle Aeronautical University trains aircraft maintenance technicians on its Daytona Beach campus and keeps its own training fleet flying, Daytona Beach International Airport hosts general aviation maintenance and avionics shops, and Daytona State College teaches welding and aviation maintenance. Around them sit machine shops, fabricators and repair vendors, with the Space Coast to the south and Jacksonville's naval aviation work to the north. Aircraft work follows FAA maintenance rules and the manufacturer's manuals; welded steel follows AWS and ASME codes.",
+  "certPathwayNote": "Volusia County employers certify NDT technicians under a written practice based on ASNT SNT-TC-1A: the employer sets the hours, runs the examinations and signs the certification. Aircraft repair stations add the inspection methods and procedures the aircraft or engine manufacturer and their customers require, and suppliers to aerospace primes inherit the prime's specifications. ASNT central certification gives a technician a credential that is not tied to one employer.",
+  "salaryFrom": "orlando",
+  "siblings": [
+    "orlando",
+    "jacksonville",
+    "melbourne-florida",
+    "tampa",
+    "west-palm-beach"
+  ]
+}

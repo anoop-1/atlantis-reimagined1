@@ -7357,6 +7357,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "jacksonville", label: "Jacksonville" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "daytona-beach",
+    city: "Daytona Beach",
+    country: "USA",
+    lat: 29.21, lng: -81.02,
+    localContext:
+      "Daytona Beach is an aviation town before it is an industrial one. Embry-Riddle Aeronautical University trains aircraft maintenance technicians on its Daytona Beach campus and keeps its own training fleet flying, Daytona Beach International Airport hosts general aviation maintenance and avionics shops, and Daytona State College teaches welding and aviation maintenance. Around them sit machine shops, fabricators and repair vendors, with the Space Coast to the south and Jacksonville's naval aviation work to the north. Aircraft work follows FAA maintenance rules and the manufacturer's manuals; welded steel follows AWS and ASME codes.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Volusia County employers certify NDT technicians under a written practice based on ASNT SNT-TC-1A: the employer sets the hours, runs the examinations and signs the certification. Aircraft repair stations add the inspection methods and procedures the aircraft or engine manufacturer and their customers require, and suppliers to aerospace primes inherit the prime's specifications. ASNT central certification gives a technician a credential that is not tied to one employer.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 46,000–60,000/year",
+      levelII: "USD 62,000–88,000/year",
+      levelIII: "USD 108,000–155,000/year",
+      usdReference: "USD 62,000–88,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "orlando", label: "Orlando" },
+      { slug: "jacksonville", label: "Jacksonville" },
+      { slug: "melbourne-florida", label: "Melbourne" },
+      { slug: "tampa", label: "Tampa" },
+      { slug: "west-palm-beach", label: "West Palm Beach" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
