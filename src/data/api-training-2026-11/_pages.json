@@ -1013,6 +1013,50 @@
    "st": "TX",
    "citySlug": "pasadena-texas",
    "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "510",
+   "kind": "city",
+   "path": "/training/api-510-training-texas-city",
+   "slug": "api-510-training-texas-city",
+   "city": "Texas City",
+   "st": "TX",
+   "citySlug": "texas-city",
+   "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "570",
+   "kind": "city",
+   "path": "/training/api-570-training-texas-city",
+   "slug": "api-570-training-texas-city",
+   "city": "Texas City",
+   "st": "TX",
+   "citySlug": "texas-city",
+   "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "580",
+   "kind": "city",
+   "path": "/training/api-580-training-texas-city",
+   "slug": "api-580-training-texas-city",
+   "city": "Texas City",
+   "st": "TX",
+   "citySlug": "texas-city",
+   "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "653",
+   "kind": "city",
+   "path": "/training/api-653-training-texas-city",
+   "slug": "api-653-training-texas-city",
+   "city": "Texas City",
+   "st": "TX",
+   "citySlug": "texas-city",
+   "region": "Gulf Coast"
   }
  ]
 }

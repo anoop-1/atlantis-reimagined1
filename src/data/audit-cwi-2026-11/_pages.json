@@ -1202,6 +1202,17 @@
    "st": "VA",
    "citySlug": "newport-news",
    "region": "Mid-Atlantic"
+  },
+  {
+   "family": "cwi",
+   "kind": "city",
+   "mode": "new",
+   "path": "/training/cwi-training-huntsville",
+   "slug": "cwi-training-huntsville",
+   "city": "Huntsville",
+   "st": "AL",
+   "citySlug": "huntsville",
+   "region": "Southeast"
   }
  ]
 }
