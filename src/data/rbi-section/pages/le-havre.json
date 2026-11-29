@@ -1,0 +1,238 @@
+{
+  "title": "RBI in Le Havre and the Seine Estuary: Refining and Storage",
+  "description": "Risk-based inspection for Le Havre, Port-Jérôme and Rouen refineries, crude and product terminals: damage mechanisms, French rules and a remote study.",
+  "h1": "Risk-based inspection for the Le Havre, Port-Jérôme and Rouen industrial estuary",
+  "eyebrow": "Risk-based inspection in France",
+  "intro": "The lower Seine, from the Antifer crude terminal north of Le Havre to the depots south of Rouen, holds two refineries, a large integrated petrochemical platform, crude and product tank farms with more than a hundred tanks, gas storage, chemical plants and the start of the pipeline network that supplies the Paris region. This page is written for the inspection, integrity and maintenance engineers on those sites. It covers what sits in the estuary, which damage mechanisms the Channel climate and the process mix push to the top of a register, how French pressure equipment and ageing rules frame an RBI plan, and how Atlantis organises the study without anyone travelling to Normandy.",
+  "highlights": [
+    {
+      "h": "Three ports, one chain of custody",
+      "p": "Crude often lands at Antifer, passes through the Le Havre oil terminal, is refined at Gonfreville-l'Orcher or Port-Jérôme and leaves by pipeline or barge. The study follows that chain so the consequence of a leak at each stage is judged with the right inventory and the right neighbours."
+    },
+    {
+      "h": "Built to sit beside the inspection plan",
+      "p": "Most estuary pressure equipment already runs on an approved inspection plan with fixed maximum intervals. The risk ranking is written to inform that plan and the ageing programme for tanks, not to compete with them, and every regulatory date stays where the rules put it."
+    },
+    {
+      "h": "Paris hours, no site visit",
+      "p": "Workshops run by video in the French morning, documents arrive through a shared data room, and anything that must be seen or measured on site goes onto a written field check list carried out by the owner's own inspectors or inspection contractor."
+    }
+  ],
+  "sections": [
+    {
+      "id": "seine-estuary-sites",
+      "h": "From Antifer to Rouen: the facilities on the lower Seine",
+      "p": [
+        "The estuary is organised around HAROPA PORT, which groups Le Havre, Rouen and Paris under one port authority. At its seaward end, the Antifer terminal at Saint-Jouin-Bruneval receives very large crude carriers at two berths and stores crude in six tanks with about 613,000 cubic metres of capacity. A private pipeline of the Noven group carries that crude to the Le Havre oil terminal in the outer harbour, where CIM-CCMP, part of the Noven group, operates 104 tanks holding around 1.95 million cubic metres of crude and 1.8 million cubic metres of refined products, with six berths and connections to the TRAPIL pipeline to Paris, the NATO CEPS network and a private refinery line.",
+        "Inland, TotalEnergies runs its Normandie refining and petrochemical platform at Gonfreville-l'Orcher, which processes about twelve million tonnes of crude a year, makes around two hundred products from fuels and lubricant bases to plastic pellets, and is fully owned by TotalEnergies. Further upstream at Port-Jérôme-sur-Seine, the refinery historically known as Gravenchon belongs to Esso SAF, in which Canada's North Atlantic acquired a controlling interest from ExxonMobil in November 2025, together with ExxonMobil Chemical France; Esso SAF is being renamed North Atlantic Energies. ExxonMobil closed the chemical operations at the site, including the steam cracker, in 2024, while the refinery continues to run.",
+        "Around these anchors sit specialised storage and chemical sites. In Gonfreville-l'Orcher, Chane operates a commercial terminal of 208 tanks for mineral and vegetable oils, lubricants, chemicals, ethanol, methanol and petroleum products, Norgal stores butane and propane in refrigerated tanks and a semi-refrigerated sphere, and Yara holds ammonia and urea solution. SHMPP in the port area stores diesel, biofuels, heavy fuel oils and liquid sulphur and is linked by two pipelines to the TotalEnergies platform. Up the river, the Port-Jérôme platform hosts further industrial operators including Arlanxeo and Air Liquide, while near Rouen Bolloré Energy runs a 25-tank fuel and biofuel depot at Petit-Couronne and SEA-Tank and Saipol handle vegetable oils, biodiesel, fertiliser solutions and chemicals at Grand-Couronne."
+      ],
+      "table": {
+        "head": ["Site group", "Estuary examples", "What usually leads the risk ranking"],
+        "rows": [
+          ["Crude reception and storage", "Antifer crude tanks, Le Havre oil terminal crude farm", "Floor product-side pitting under sludge and water bottoms, soil-side floor corrosion, shell corrosion at the settled-water zone, floating roof and seal condition"],
+          ["Refinery process units", "Gonfreville-l'Orcher and Port-Jérôme distillation, hydroprocessing, conversion and sulphur recovery", "High-temperature sulphidation, ammonium salt corrosion in effluent trains, wet H2S damage in sour systems, amine service, fired heater tube damage"],
+          ["Petrochemical and polymer units", "Normandie platform petrochemical plant producing plastic pellets", "Furnace tube carburisation and creep, cold-section embrittlement screening, caustic cracking in spent caustic systems, erosion at letdown points"],
+          ["Product and chemical terminals", "Le Havre product tanks, Chane, SHMPP, Petit-Couronne and Grand-Couronne depots", "Change of service between fuels, biofuels and chemicals, heated tank shell and roof corrosion, coating breakdown, microbiological corrosion with water bottoms"],
+          ["Liquefied gas and ammonia storage", "Norgal butane and propane, Yara ammonia", "Cold insulation and vapour barrier condition, stress corrosion cracking screening in ammonia service, foundation heating and settlement records"],
+          ["Pipelines and transfer lines", "Antifer to Le Havre crude line, refinery pipelines, departures into the LHP network", "External corrosion at road, rail and dock crossings, corrosion under insulation on heated lines, dead legs after unit closures"]
+        ]
+      }
+    },
+    {
+      "id": "channel-climate",
+      "h": "What the Channel weather does to estuary equipment",
+      "p": [
+        "Le Havre and the lower Seine have a mild, wet maritime climate. Westerly winds bring salt spray onto the coastal tank farms at Antifer and the outer harbour, fog and drizzle are frequent through autumn and winter, and cool, damp weather means insulation rarely dries out completely. The coastal sites carry more airborne chloride than the inland ones near Rouen, so the study does not apply one atmospheric corrosion rate to the whole estuary: the coastal farms are assessed with their own exposure, and the river sites with theirs.",
+        "Those conditions put corrosion under insulation near the top of most registers. Carbon steel lines and vessels operating between ambient and about 175 °C, heat-traced fuel oil and bitumen-type service, and equipment that cycles through that band at start-up, shutdown or campaign change are screened first, using API RP 583 as the reference. Insulated austenitic stainless steel gets its own population, because chloride-bearing water under damaged cladding can crack it at moderate temperature, and the inspection technique for cracking is not the one used to look for wall loss on carbon steel.",
+        "Ground conditions matter as much as the air. Much of the port industrial zone sits on reclaimed land close to the river and estuary water, where the water table is high and the groundwater can be brackish. Tank floors on such ground are assumed vulnerable on the soil side until cathodic protection records, recent floor scans and settlement surveys prove otherwise."
+      ],
+      "list": [
+        "Salt spray on coastal tank farms, roofs and wind girders at Antifer and the outer harbour",
+        "Wet insulation on long, lightly heated transfer lines between terminals and refineries",
+        "Chloride cracking under damaged cladding on stainless steel chemical and utility lines",
+        "Soil-side floor corrosion on reclaimed, wet ground with a high water table",
+        "Freeze-thaw damage to vapour barriers on refrigerated LPG and ammonia storage"
+      ]
+    },
+    {
+      "id": "estuary-process-damage",
+      "h": "Process damage mechanisms in the estuary's refineries and plants",
+      "p": [
+        "For the two refineries, the damage mechanism review starts from API RP 571 and the corrosion loops each site already uses. Hot crude, vacuum and conversion sections are screened for sulphidation with the actual sulphur content and metal temperatures rather than design values. Hydroprocessing effluent trains are checked for ammonium bisulphide and ammonium chloride corrosion against water wash rates and salt deposition points. Sour water, amine and sulphur recovery systems are screened for wet H2S cracking and amine stress corrosion cracking, with the post-weld heat treatment status of each item confirmed from records rather than assumed.",
+        "Hydrogen service needs screening for high temperature hydrogen attack against the current curves in API RP 941, using the real hydrogen partial pressure and operating metal temperature of each item. Fired heaters and furnace tubes in both refining and petrochemical service are assessed for creep, carburisation and oxidation, which depend heavily on tube metal temperature data from thermocouples or infrared surveys; when that data is thin, the study says so and asks for it rather than filling the gap with a generic figure.",
+        "Terminals and chemical sites bring a different list. Biofuels and blends with water bottoms raise the likelihood of microbiologically influenced corrosion on floors and lower shell courses. Alcohols and specialty chemicals can attack linings or particular weld areas. Liquid sulphur storage needs its own treatment, because condensation and sulphur deposits in the vapour space and on the roof create corrosion that a fuel tank template would miss."
+      ]
+    },
+    {
+      "id": "closures-and-new-owners",
+      "h": "Unit closures, a change of owner and what they mean for the register",
+      "p": [
+        "The estuary is changing. At Port-Jérôme the chemical units have stopped while the refinery runs under new ownership, and the wider platform is being repositioned. Each change affects an RBI programme in a specific way, and the study treats them as separate cases rather than one general update.",
+        "Equipment permanently isolated after a closure leaves the register, but its tie-ins, shared flare and relief headers, and the lines that still connect to running plant stay in, often with a higher likelihood than before because they have become dead legs or stagnant sections. Equipment kept for possible reuse needs a preservation assessment: what damage can progress while it sits under nitrogen or dry air, and what must be inspected before it returns to any service.",
+        "A change of owner raises a documentation question. Inspection histories, thickness databases, previous RBI reports and the inspection plans approved under the French rules need to be transferred completely and in a usable form. The study begins with a records check so that the new organisation knows which data it really holds before any item is re-ranked, and it flags every item whose history could not be traced."
+      ],
+      "list": [
+        "Isolated units: tie-ins, shared relief systems and new dead legs kept in the register",
+        "Preserved units: preservation records and the inspection needed before restart",
+        "Refinery under new ownership: completeness of transferred inspection and RBI records",
+        "Conversion projects: corrosion loops and damage mechanisms reviewed for the new feed"
+      ]
+    },
+    {
+      "id": "french-framework",
+      "h": "The French rules an estuary study has to respect",
+      "p": [
+        "The national framework is covered on the France page; for a site on the lower Seine two instruments do most of the work. Pressure equipment in service follows the arrêté of 20 November 2017. Where the operator runs equipment under an inspection plan, the plan sets the minimum surveillance between requalifications, is drawn up following an approved professional guide, and is approved by an organisme habilité, which the order allows to be the operator's own recognised inspection service, recognised by the administration instead of accredited. With a plan, periodic inspections may be up to six years apart and requalifications up to twelve, with longer limits for units containing catalyst, and once approved the plan has regulatory force. A service inspection reconnu is an in-house inspection service recognised by the préfet after audit, independent of operation and maintenance, that can draw up and validate these plans.",
+        "Storage tanks, other vessels and piping, civil works and safety instrumentation at classified installations also come under the ageing section of the arrêté of 4 October 2010. It requires an initial state for each covered item, an inspection or surveillance programme, and a dossier available to the inspectorate. For the vertical above-ground tanks it covers, the default without a guide-based plan is a routine visit every year, a detailed external inspection at least every five years and, for tanks above one hundred cubic metres, a detailed out-of-service inspection every ten years; recognised professional guides set the alternatives. DREAL Normandie, based in Rouen, supervises both regimes in the region.",
+        "What this means in practice is simple. The French rules, the approved guides and the operator's inspection service decide the regulatory intervals. An RBI study sharpens which damage each inspection should look for, where, and with what technique and coverage, and it shows where the evidence supports or questions the interval the plan already allows. It never moves a regulatory date on its own authority."
+      ],
+      "links": [
+        ["/inspection/risk-based-inspection/france", "RBI in France"],
+        ["/inspection/risk-based-inspection/rbi-revalidation-audit", "RBI revalidation and audit"]
+      ]
+    },
+    {
+      "id": "estuary-tank-farms",
+      "h": "Tank farms: crude, products, chemicals and liquefied gases",
+      "p": [
+        "Tanks dominate the estuary by number. Crude tanks at Antifer and the Le Havre terminal are large, heavily used and often equipped with floating roofs; their floors, the lower shell, the roof pontoons and the seal systems carry most of the risk. Product and commercial terminals hold a wider range of fluids and change service more often, so the assessment for each tank keeps a dated service history and re-runs the affected parts whenever the product changes.",
+        "Inspection effectiveness is judged on what was actually done, not on whether a tank was opened. A floor scan with a stated coverage and detection threshold, followed by follow-up ultrasonic sizing of indications, is credited as strong evidence; a visual internal inspection without scanning is credited much less for soil-side damage. Where the owner applies API 653, the current edition lets an RBI assessment set the internal inspection interval provided it is validated and reviewed at least every ten years; where the site works to EEMUA 159 or to a French professional guide recognised for the ageing programme, the study follows that document and maps its intervals onto the risk ranking.",
+        "Refrigerated and pressurised gas storage, such as the LPG tanks and sphere and the ammonia tanks in Gonfreville-l'Orcher, is ranked as a separate population with its own design codes, mechanisms and statutory status, so that it is never planned with an atmospheric tank template."
+      ],
+      "links": [
+        ["/inspection/risk-based-inspection/storage-tank-rbi", "Storage tank RBI"],
+        ["/consulting/api-653-tank-inspector-services", "API 653 tank inspection support"],
+        ["/corrosion-mapping", "Corrosion mapping"]
+      ]
+    },
+    {
+      "id": "remote-study-normandy",
+      "h": "How the study is organised for a Normandy site",
+      "p": [
+        "A scoping call settles the units, the method and the format of the result. Many estuary operators belong to groups with their own RBI or inspection standard, and some keep their register in commercial RBI software; in those cases the study follows the group standard and works from exports, so the updated register loads back without being rebuilt. Where no standard exists, the choice between qualitative, semi-quantitative and quantitative work to API RP 581 is made unit by unit, based on the data available and the decisions the owner wants the study to support.",
+        "Documents then go into a shared data room: P&IDs and PFDs, heat and material balances, equipment files and manufacturer's records, approved inspection plans, thickness and inspection history, the ageing dossier for tanks and piping, process chemistry and integrity operating windows. French drawings, procedures and inspection reports are fine to send; the working registers are prepared in English unless the owner asks otherwise, with the site's own French terms kept where people use them.",
+        "Workshops are held by video with operations, process, corrosion and inspection staff, usually one corrosion loop or one tank farm per session. Hyderabad runs three and a half hours ahead of Paris in summer and four and a half in winter, so French mornings suit both teams. The study needs no travel. Anything that has to be checked on the ground, such as a suspect insulated run, a tank with no recent floor data or a heater with doubtful tube temperature records, goes onto a field check list stating what to measure, where, and what result would change the ranking; the owner's inspectors or inspection contractor carry out those checks and their results return to the register before the plan is issued."
+      ],
+      "links": [
+        ["/inspection/risk-based-inspection/remote-rbi", "How remote RBI works"],
+        ["/inspection/risk-based-inspection/quantitative-rbi-api-581", "Quantitative RBI to API RP 581"]
+      ]
+    },
+    {
+      "id": "estuary-shutdowns",
+      "h": "Using the risk plan in turnaround and requalification planning",
+      "p": [
+        "On the lower Seine, refinery turnarounds, requalification campaigns under the pressure equipment rules and out-of-service tank inspections all compete for the same access, scaffolding and inspection resources. The plan helps by separating tasks that need the equipment open from those that can be done on stream with external methods, and by showing which tasks can wait for the next window with an acceptable risk and which cannot.",
+        "That sorting is most useful well before a shutdown, while the scope can still be shaped. It gives the turnaround team a recorded reason for each opening on the list, and it lets the inspection service align requalification dates and ageing inspections with the risk-based tasks so one access serves several purposes."
+      ],
+      "links": [
+        ["/inspection/turnarounds-shutdowns", "Turnarounds and shutdowns"],
+        ["/inspection/risk-based-inspection/rbi-implementation", "RBI programme implementation"]
+      ]
+    },
+    {
+      "id": "decisions-and-limits",
+      "h": "Who decides, and where the study stops",
+      "p": [
+        "Atlantis prepares the analysis, the register and the recommended inspection plan. The operator's recognised inspection service or the authorised body, and the operator's inspector of record, keep every decision the rules give them, including approval of intervals and of any change to an inspection plan. Atlantis is not a service inspection reconnu, an authorised body or a notified body in France, and the study does not replace any inspection or requalification the rules require.",
+        "When an inspection finds damage beyond what the governing code or guide accepts, the decision on continued service belongs to the owner's engineer or a fitness-for-service specialist the owner appoints; Atlantis does not perform API 579 assessments. The register records the finding, raises the likelihood of failure until the damage is assessed and repaired, and the plan is reset once the outcome is known."
+      ]
+    }
+  ],
+  "codes": [
+    "API RP 580 (risk-based inspection)",
+    "API RP 581 (RBI methodology)",
+    "ASME PCC-3 (inspection planning using risk-based methods)",
+    "API RP 571 (damage mechanisms)",
+    "API RP 583 (corrosion under insulation and fireproofing)",
+    "API RP 584 (integrity operating windows)",
+    "API RP 941 (high temperature hydrogen attack)",
+    "API 510, API 570 and API 653",
+    "EEMUA 159 (above ground flat-bottomed storage tanks)",
+    "Arrêté of 20 November 2017 on in-service monitoring of pressure equipment",
+    "Arrêté of 4 October 2010, section on ageing of classified installations",
+    "Seveso III Directive as implemented in France"
+  ],
+  "deliverables": [
+    "Chain-of-custody map from crude reception through refining to pipeline and barge dispatch",
+    "Corrosion loop drawings and damage mechanism assignment per loop",
+    "RBI register with likelihood, consequence and risk per item, tagged with its inspection plan and ageing programme status",
+    "Recommended inspection plan per item: technique, coverage, effectiveness and due date",
+    "Tank service history and change-of-service reassessment record",
+    "Records completeness check for units that changed owner or stopped",
+    "Field check list for the owner's inspectors, with the result that would change each ranking",
+    "Data-gap log, reassessment triggers and final RBI report"
+  ],
+  "industries": [
+    "Crude oil reception and storage",
+    "Refining",
+    "Petrochemicals and polymers",
+    "Commercial product and chemical terminals",
+    "Liquefied gas and ammonia storage",
+    "Biofuels and vegetable oils"
+  ],
+  "faqs": [
+    {
+      "q": "Can an RBI study lengthen the intervals in our approved inspection plan?",
+      "a": "Not by itself. The intervals come from the arrêté of 20 November 2017, the approved professional guide your plan follows and the decision of your recognised inspection service or the authorised body. What the study provides is evidence: which damage mechanisms are active, how fast, and how effective past inspections were. Your inspection service can use that evidence when it reviews the plan, and the register shows clearly where the risk supports the current interval and where it argues for a shorter one."
+    },
+    {
+      "q": "How does the study treat tanks covered by the ageing programme?",
+      "a": "Each tank in scope of the arrêté of 4 October 2010 is tagged with its initial state date, the guide or default regime that applies and its last routine, external and out-of-service inspections. Those dates are never moved. The risk assessment then decides what each inspection should concentrate on, for example soil-side floor corrosion or the settled-water zone, and where the evidence suggests an earlier internal inspection than the programme minimum."
+    },
+    {
+      "q": "Our refinery changed owner. What should we do before re-ranking?",
+      "a": "Check the records first. A transfer of ownership can leave thickness databases, previous RBI reports, approved inspection plans and repair files scattered between systems. The study starts with a completeness check that lists, item by item, what history exists and in which format. Items with missing history are flagged and given a conservative likelihood until the gap is closed, so the new organisation is not relying on assumptions it inherited without seeing."
+    },
+    {
+      "q": "Do crude tanks at Antifer and the Le Havre terminal need a different approach from product tanks?",
+      "a": "Partly. Crude tanks tend to be large, floating-roof and continuously used, so sludge, water bottoms, product-side floor pitting, roof pontoons and seals dominate. Product and commercial tanks change service more often, so each product change triggers a partial reassessment of the damage picture. Both share the soil-side floor question on reclaimed ground, and both are credited for inspection according to the technique and coverage actually used."
+    },
+    {
+      "q": "Which damage mechanism usually comes first in a Seine estuary register?",
+      "a": "On refinery racks and transfer lines it is usually corrosion under insulation, because the climate keeps cladding wet and much of the pipe runs warm. In hot refinery sections, sulphidation and ammonium salt corrosion are common leaders. On terminals, soil-side floor corrosion stays the main uncertainty until a recent floor scan exists. On the coast, atmospheric corrosion of roofs and structures ranks higher than at the inland Rouen depots."
+    },
+    {
+      "q": "Can you work from French documents and our existing RBI software?",
+      "a": "Yes. Drawings, inspection reports, approved plans and ageing dossiers can be sent in French, and the study keeps the site's French terminology where it is the working language. Where the register already lives in commercial RBI software, the study works from exports and returns the updated data in the same structure so it loads back without rework. Atlantis does not supply or run the RBI software for you."
+    },
+    {
+      "q": "Does anyone need to come to our site in Normandy?",
+      "a": "No. The study runs through the data room and video workshops. Anything that needs a look or a measurement on site is written onto a field check list with the location, the method and the threshold that matters, and your own inspectors or inspection contractor carry it out. Their results are entered into the register before the plan is issued."
+    },
+    {
+      "q": "Who approves the plan, and what happens if serious damage is found?",
+      "a": "Your recognised inspection service or the authorised body, and your inspector of record, approve the intervals and any change to an inspection plan; Atlantis is not an inspection body in France. If an inspection finds damage beyond what the code or guide accepts, the decision on continued service stays with your engineer or a fitness-for-service specialist you appoint, and the register is updated once that assessment and any repair are complete."
+    }
+  ],
+  "related": [
+    ["/inspection/risk-based-inspection", "Risk-based inspection services"],
+    ["/inspection/risk-based-inspection/france", "RBI in France"],
+    ["/inspection/risk-based-inspection/storage-tank-rbi", "Storage tank RBI"],
+    ["/inspection/risk-based-inspection/piping-rbi", "Piping RBI"],
+    ["/inspection/risk-based-inspection/pressure-vessel-rbi", "Pressure vessel RBI"],
+    ["/inspection/risk-based-inspection/damage-mechanism-review", "Damage mechanism review"],
+    ["/inspection/risk-based-inspection/rotterdam", "RBI in Rotterdam"],
+    ["/inspection/risk-based-inspection/antwerp", "RBI in Antwerp"],
+    ["/standards/api-571", "API 571 damage mechanisms"],
+    ["/standards/api-584", "API 584 and integrity operating windows"],
+    ["/inspection/asset-integrity-services", "Asset integrity services"],
+    ["/contact", "Contact Atlantis"]
+  ],
+  "sources": [
+    {"fact": "ExxonMobil completed sale of 82.89% of Esso SAF (Gravenchon refinery, 240,000 b/d) and 100% of ExxonMobil Chemical France to North Atlantic, 28 Nov 2025; Esso SAF to become North Atlantic Energies; chemical operations incl. steam cracker closed at Gravenchon in 2024", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/112825-exxonmobil-completes-sale-of-french-refinery-chemicals-business-to-north-atlantic"},
+    {"fact": "TotalEnergies Normandie platform at Gonfreville-l'Orcher, 100% TotalEnergies, about 12 Mt/y crude, about 200 products incl. plastic pellets", "url": "https://totalenergies.com/fr/compagnie/projets/petrole/normandie-plateforme-raffinage-pétrochimie-france"},
+    {"fact": "Antifer: CIM-CCMP (Noven group), 6 tanks, 613,000 m3 crude, 2 berths, private Noven pipeline to Le Havre; Le Havre oil terminal 104 tanks, 1.95 Mm3 crude and 1.8 Mm3 products, 6 berths, LHP TRAPIL, CEPS (NATO) and refinery pipelines; SHMPP diesel, biofuels, heavy fuel oils, liquid sulphur, 20 tanks, two pipelines to TotalEnergies Normandie", "url": "https://www.haropaport.com/en/antiferle-havre"},
+    {"fact": "Gonfreville-l'Orcher liquid bulk: Yara ammonia and urea solution; Norgal butane and propane in 2 refrigerated tanks and a semi-refrigerated sphere; Chane 208 tanks (490,000 m3) for mineral and vegetable oils, lubricants, chemicals, ethanol, methanol, petroleum products", "url": "https://www.haropaport.com/en/gonfreville-lorcher"},
+    {"fact": "HAROPA liquid bulk sites incl. Lillebonne/Port-Jérôme, Grand-Couronne, Petit-Couronne, Grand-Quevilly and the Le Havre/Paris pipeline", "url": "https://www.haropaport.com/en/liquid-bulk-terminals"},
+    {"fact": "TRAPIL operates the Le Havre/Paris network serving the port, Gonfreville and Port-Jérôme refineries and depots towards Paris", "url": "https://www.haropaport.com/en/le-havreparis"},
+    {"fact": "Petit-Couronne: Bolloré Energy DRPC depot, biofuels, fuels, fuel oils, 25 tanks", "url": "https://www.haropaport.com/en/petit-couronne"},
+    {"fact": "Grand-Couronne: SEA-Tank (vegetable oils, biofuels, liquid fertilisers, chemicals) and Saipol (edible oils, biodiesel)", "url": "https://www.haropaport.com/en/grand-couronne"},
+    {"fact": "Port-Jérôme platform members include Esso Raffinage, ExxonMobil Chemical France, Arlanxeo, Air Liquide Hydrogène; refinery continues while chemical units stop", "url": "https://www.normandie.developpement-durable.gouv.fr/IMG/pdf/cr_20251006_port-jerome.pdf"},
+    {"fact": "Arrêté 20 Nov 2017: inspection plan per approved guide, approval by authorised body, max 6 years between inspections and 12 between requalifications (7/14 for catalyst units), plan has regulatory force", "url": "https://aida.ineris.fr/reglementation/arrete-201117-relatif-suivi-service-equipements-sous-pression-recipients-a-pression"},
+    {"fact": "Service inspection reconnu: in-house inspection service recognised by the préfet after audit, independent of operation/maintenance, draws up and validates inspection plans", "url": "https://aida.ineris.fr/reglementation/decision-bsei-ndeg-13-125-311213-relative-services-inspection-reconnus"},
+    {"fact": "Arrêté 4 Oct 2010 section I ageing (arts 3-8): initial state, programmes for tanks, capacities and piping, civil works, safety instrumentation; default for vertical tanks annual visit, external detailed at least every 5 years, out-of-service every 10 years above 100 m3; recognised guides; dossier for the inspectorate", "url": "https://aida.ineris.fr/reglementation/arrete-041010-relatif-a-prevention-risques-accidentels-sein-installations-classees"},
+    {"fact": "DREAL Normandie (Rouen) supervises pressure equipment in the region", "url": "https://www.normandie.developpement-durable.gouv.fr/IMG/pdf/2020_plaquetteesp_normandiev1.pdf"}
+  ]
+}

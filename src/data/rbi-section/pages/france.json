@@ -1,0 +1,241 @@
+{
+ "title": "Risk-Based Inspection in France: ESP, SIR and ICPE Tanks",
+ "description": "How an RBI study fits French pressure equipment monitoring, recognised inspection services, approved guides and ICPE tank rules, delivered remotely by Atlantis.",
+ "h1": "Risk-based inspection for French refineries, chemical plants and storage depots",
+ "eyebrow": "Risk-based inspection in France",
+ "intro": "French plants run two inspection regimes side by side: the in-service monitoring rules for pressure equipment and the classified-installation rules that govern tanks, civil works and safety instrumentation. This page is written for inspection managers, SIR heads and integrity engineers at French refineries, chemical sites and depots. It explains where a risk-based inspection study sits inside the plan d'inspection and the ageing programme, which professional guides frame it, what the DREAL tends to read, and how Atlantis carries out the study remotely, with the site's own inspectors doing every field check.",
+ "highlights": [
+  {
+   "h": "Regulatory ceilings come first",
+   "p": "An approved plan d'inspection can stretch periodic inspection and requalification well beyond the default periods, but French rules still set outer limits. The study works inside those limits: risk decides what to look for, with which technique and where, and the regulation decides the latest date."
+  },
+  {
+   "h": "The SIR keeps its role",
+   "p": "A plan d'inspection must be approved by an organisme habilité. At most refineries that body is the site's own recognised inspection service, which the order treats as an organisme habilité recognised by the administration instead of accredited. Atlantis prepares the risk analysis and a draft plan for the SIR to adopt; it is not a SIR, an organisme habilité or a notified body."
+  },
+  {
+   "h": "French records, English or French reports",
+   "p": "Dossiers d'exploitation, rapports d'inspection, fiches de suivi and thickness tables usually arrive in French. The team reads them as they are, keeps the French terms in the register, and issues the report in English, French or both, as the site prefers."
+  }
+ ],
+ "sections": [
+  {
+   "id": "two-regimes",
+   "h": "Two regimes in one plant",
+   "p": [
+    "Pressure equipment in service is governed by the ministerial order of 20 November 2017 on the in-service monitoring of pressure equipment and simple pressure vessels, made under the environment code and administered by the ministry responsible for industrial safety. It covers periodic inspection (inspection périodique), periodic requalification (requalification périodique), the inspection plan option, and the bodies that may approve plans and carry out requalification.",
+    "Storage tanks, retention bunds, foundations, inter-unit racks and instrumented safety measures fall mainly under the classified installations (ICPE) regime. For those, the order of 4 October 2010 on the prevention of accidental risks sets ageing duties: an initial condition record and a multi-year inspection or monitoring programme that refers to recognised guides.",
+    "Both regimes are enforced by the inspection of classified installations, which works under the authority of the prefect and sits mostly within the regional DREAL, with the DRIEAT playing that role in Île-de-France and the DEAL overseas. A refinery inspector therefore deals with one inspectorate but must evidence two different sets of rules, and an RBI register that does not show which regime applies to each item leaves that inspectorate guessing."
+   ]
+  },
+  {
+   "id": "inspection-plans",
+   "h": "Plans d'inspection, recognised inspection services and approved guides",
+   "p": [
+    "Article 13 of the 2017 order lets an operator replace the default periodic schedule with an inspection plan. The plan is written under the operator's responsibility by a competent person the operator designates, must rest on a professional guide or technical specification listed in Annex 2 of the order or approved by ministerial decision, and is approved by an organisme habilité under Article 34, which at most refineries means the site's own recognised inspection service. Once approved it becomes the regulatory reference for the equipment it covers.",
+    "Annex 2 lists the guides that refiners and chemical producers most often work from, among them the UFIP and UIC guides DT 32 and DT 84 for establishing inspection plans, and DT 82, which addresses how a recognised inspection service handles requalification and post-intervention checks of piping. The INERIS benchmark of refinery storage practice describes the DT 84 approach as following risk-based inspection principles: criticality, degradation modes and planning that follows from both.",
+    "Article 34 allows the accreditation normally required of a body carrying out these checks to be replaced by recognition from the administrative authority, against a reference framework set by ministerial decision. That is the legal basis of the service d'inspection reconnu (SIR) that French refineries and large chemical sites run in house. An outside RBI study does not change who holds that recognition; it feeds the analysis the SIR uses to write and justify its plan."
+   ],
+   "links": [
+    ["/inspection/risk-based-inspection/pressure-vessel-rbi", "RBI for pressure vessels"],
+    ["/inspection/risk-based-inspection/piping-rbi", "RBI for piping"],
+    ["/standards/api-580", "API 580 explained"]
+   ]
+  },
+  {
+   "id": "what-sets-the-date",
+   "h": "What sets the latest date for each equipment family",
+   "p": [
+    "The table below summarises the outer limits as the 2017 order and the 2010 ageing order describe them. It is a planning aid, not a substitute for the texts, the approved guide or the site's own plan, which may set tighter dates."
+   ],
+   "table": {
+    "head": ["Equipment family", "Rule that fixes the outer limit", "Where the RBI study contributes"],
+    "rows": [
+     ["Pressure equipment without an inspection plan", "2017 order, Articles 15 and 18: periodic inspection at most every four years for most equipment (two years for steam generators), requalification at most every ten years, shorter for toxic, corrosive or impurity-bearing fluids", "Ranks items for the content of each inspection and justifies moving them into a plan"],
+     ["Pressure equipment under an approved plan", "Article 13: inspection intervals up to six years and requalification up to twelve, extended to seven and fourteen for units containing catalyst-bearing equipment", "Supplies the degradation modes, criticality and technique choices the plan rests on"],
+     ["Process piping", "Inspection interval set by the operator; requalification interval defined in an approved guide", "Circuit definition, corrosion loops and CML placement for the guide-based programme"],
+     ["Vertical cylindrical above-ground tanks", "4 October 2010 order: by default a yearly routine visit, a detailed external inspection at least every five years and, above 100 m³, an out-of-service inspection every ten years (Article 4-3), unless the programme follows a recognised guide such as DT 94", "Floor, shell and roof risk ranking feeding the DT 94-based programme"],
+     ["Bunds, foundations, racks and trenches", "Ageing programme under the same order, with the DT 92 civil works guide", "Usually outside an RBI study; consequences of their failure inform tank risk"],
+     ["Instrumented safety measures (MMRI)", "Ageing programme with the DT 93 methodology guide", "Outside the RBI scope; listed so the register stays complete"]
+    ]
+   }
+  },
+  {
+   "id": "ageing-programme",
+   "h": "The ageing programme that came out of the modernisation plan",
+   "p": [
+    "The industrial modernisation plan presented by the environment ministry in January 2010, after two years of work by six working groups, grouped thirty-eight measures across six themes: management systems, civil works, storage tanks, transport pipelines, pressure equipment and piping, and safety instrumentation. Its method was to let industry write technical guides, have the administration recognise them, and make recognised guides the reference that site programmes must follow.",
+    "For tanks and the other ICPE families, that led to the order of 4 October 2010. A site must hold an initial condition record for each item in scope, covering construction characteristics and the history of interventions where those exist, and a multi-year programme that states the dates and the kind of each inspection or monitoring task. The programme may follow a professional guide recognised by the minister, or else the default regime the order sets; either way, the inspection strategy for each item must be justified against its credible degradation modes and kept on file for the inspectorate.",
+    "That duty to justify is where a risk-based study is most useful outside the pressure regime. A tank farm holding products the guide does not anticipate, or a cryogenic tank, needs an argued basis for its inspection content and dates. The study documents damage mechanisms, the likelihood and consequence of each credible failure and the inspection that would detect it, which is the reasoning an inspector will ask the operator to show."
+   ],
+   "links": [
+    ["/inspection/risk-based-inspection/storage-tank-rbi", "RBI for storage tanks"],
+    ["/standards/api-653", "API 653 explained"]
+   ]
+  },
+  {
+   "id": "seveso",
+   "h": "Seveso III sites and the hazard study",
+   "p": [
+    "France transposed the Seveso III directive (2012/18/EU) through two decrees of 3 March 2014, one amending the classified-installations part of the environment code and one amending the ICPE nomenclature. Government figures for 2025 count 1,299 Seveso establishments, 702 of them upper tier and 597 lower tier.",
+    "At those sites the étude de dangers is the central prevention document. It identifies accident scenarios and the measures that prevent or limit them, and for upper-tier sites it underpins the land-use risk plans (PPRT) around the fence line. Loss of containment from vessels, piping and tanks is among the scenarios it describes.",
+    "A French RBI study should therefore draw its consequence inputs from the same scenario set the hazard study uses, or explain any difference. If the étude de dangers treats a release from a given line as a major scenario and the RBI register rates the same line low consequence, the inspectorate will notice the gap before anyone discusses inspection intervals."
+   ]
+  },
+  {
+   "id": "capacity",
+   "h": "Where French refining, storage and gas capacity sits",
+   "p": [
+    "Six crude refineries operate in metropolitan France. TotalEnergies runs Gonfreville-l'Orcher in Seine-Maritime, Donges in Loire-Atlantique and Feyzin south of Lyon. North Atlantic now owns Port-Jérôme-Gravenchon, acquired with Esso S.A.F. from ExxonMobil in November 2025. Petroineos, a joint venture of INEOS and PetroChina, operates Lavéra at Martigues, and Rhône Energies has owned the former Esso refinery at Fos-sur-Mer since November 2024. TotalEnergies has also converted La Mède into a biorefinery and is converting Grandpuits.",
+    "Storage follows the import routes. The International Energy Agency's France oil security profile puts about 30% of crude imports through Le Havre, which also feeds the pipeline towards the Paris region. The Marseille-Fos area supplies the Mediterranean-Rhône pipeline and connects by pipeline to the salt caverns near Manosque, which held 41.6% of SAGESS's emergency stock volumes in June 2021, according to the same profile. Emergency stocks are managed largely by SAGESS on behalf of the national stockholding body.",
+    "LNG arrives at Montoir-de-Bretagne near Saint-Nazaire, at the Fos Tonkin and Fos Cavaou terminals, and at Dunkirk. Chemical production clusters around the Seine estuary, the Étang de Berre and the Rhône valley south of Lyon. Facility pages for individual French hubs are listed in this section as they are published."
+   ]
+  },
+  {
+   "id": "damage-mechanisms",
+   "h": "Damage mechanisms French registers tend to understate",
+   "p": [
+    "Climate across the French asset base is not uniform, and a register built from one site's assumptions rarely transfers to another. The points below are the ones a damage mechanism review to API 571 most often reopens at French refineries and depots."
+   ],
+   "list": [
+    "Corrosion under insulation on Channel and Atlantic coast units, where salt-laden air, rain and frequent temperature cycling keep insulation wet longer than the original design assumed.",
+    "Chloride stress corrosion cracking of austenitic stainless steel under insulation and at deluge or fire water test points, made worse near the sea.",
+    "Tank floor corrosion from the soil side on older tanks without cathodic protection or with poor pad drainage, alongside product-side pitting where water settles.",
+    "Wet sulfide cracking, ammonium bisulfide and chloride attack in hydroprocessing effluent systems, where feed slates have changed since the loops were last reviewed.",
+    "Changed corrosion behaviour in units converted to renewable feeds, where chlorides, organic acids and other contaminants differ from the crude service the materials were chosen for.",
+    "Low-temperature embrittlement and thermal cycling concerns in cryogenic and refrigerated storage, which sit outside most crude-oriented RBI templates.",
+    "Mothballed or idle equipment, where internal condition depends on how it was preserved and the register still shows the last operating service."
+   ],
+   "links": [
+    ["/inspection/risk-based-inspection/damage-mechanism-review", "Damage mechanism review"],
+    ["/standards/api-571", "API 571 damage mechanisms"]
+   ]
+  },
+  {
+   "id": "typical-requests",
+   "h": "What French operators usually want from an outside team",
+   "p": [
+    "Most requests come from a SIR or an integrity department that already has a plan d'inspection and needs more analytical capacity, a fresh look before a turnaround, or a clean register after an ownership change. The recurring ones are listed here."
+   ],
+   "list": [
+    "Rebuild corrosion loops and degradation modes for units whose feed, catalyst or operating window has changed since the plan was approved.",
+    "Prepare the criticality analysis behind a DT 84-based plan for a unit being brought under an inspection plan for the first time.",
+    "Turn a tank farm's ageing programme into a ranked, item-by-item inspection schedule with the reasoning the 2010 order asks operators to show.",
+    "Optimise thickness measurement locations on piping circuits, removing points that add no information and adding them where loops lack coverage.",
+    "Review an existing RBI register before the organisme habilité's approval visit, flagging missing evidence and assumptions that no longer hold.",
+    "Reconcile records inherited from a previous owner, where tag numbering, inspection histories and software exports do not line up."
+   ],
+   "links": [
+    ["/inspection/risk-based-inspection/rbi-revalidation-audit", "RBI revalidation and audit readiness"],
+    ["/inspection/turnarounds-shutdowns", "Turnaround and shutdown inspection"]
+   ]
+  },
+  {
+   "id": "remote-delivery",
+   "h": "How the study runs between France, Hyderabad and Houston",
+   "p": [
+    "Nothing in the study requires a visit to France. The site loads P&IDs, process flow diagrams, heat and material balances, equipment datasheets and construction dossiers, inspection reports and thickness history, process chemistry and integrity operating windows into a shared data room, either as source files or as exports from whatever register or RBI software it already runs.",
+    "Workshops with operations, process, corrosion and inspection staff are held by video. France sits three and a half to four and a half hours behind Hyderabad, depending on the season, so a French morning overlaps the Indian afternoon comfortably; the Houston team joins for sessions held in the French afternoon. Short, focused workshops per unit or per loop work better than long plenary sessions.",
+    "Where the data review finds gaps, such as missing thickness readings on a circuit, an unknown insulation condition or a tank floor never scanned, the study lists them with the check that would close each one. The site's own inspectors or its usual contractors carry out those checks, and their results return to the data room so ratings can be updated before the plan is finalised."
+   ],
+   "links": [
+    ["/inspection/risk-based-inspection/remote-rbi", "Remote RBI studies"]
+   ]
+  },
+  {
+   "id": "what-the-sir-receives",
+   "h": "What the SIR and the approving body receive",
+   "p": [
+    "The deliverable is organised so a recognised inspection service can carry it into its plan d'inspection under the guide it already works to. Each item carries its regime, its governing guide, its corrosion loop and degradation modes, the basis of its probability and consequence ratings, its risk ranking, and the proposed technique, coverage and due date, with the regulatory latest date shown beside the risk-based one.",
+    "The SIR, the operator's designated competent person and, where the order requires it, the organisme habilité keep every decision on intervals and approval. Atlantis does not sign the plan or the requalification. When an inspection finds damage that needs a fitness-for-service assessment, that work stays with the owner's engineer; Atlantis does not offer it."
+   ]
+  }
+ ],
+ "codes": [
+  "Order of 20 November 2017 on the in-service monitoring of pressure equipment and simple pressure vessels",
+  "Order of 4 October 2010 on the prevention of accidental risks in classified installations (ageing provisions)",
+  "Seveso III Directive 2012/18/EU, transposed by decrees 2014-284 and 2014-285",
+  "Pressure Equipment Directive 2014/68/EU",
+  "UFIP/UIC guides DT 32 and DT 84 (inspection plans), DT 82 (piping), DT 92, DT 93 and DT 94 (ageing)",
+  "API RP 580 and API RP 581 (risk-based inspection)",
+  "API RP 571 (damage mechanisms)",
+  "API 510, API 570 and API 653",
+  "ASME PCC-3 (inspection planning using risk-based methods)",
+  "EEMUA 159 (above-ground flat-bottomed storage tanks)"
+ ],
+ "deliverables": [
+  "Equipment, piping and tank register tagged with its regime (pressure equipment or ICPE) and governing guide",
+  "Corrosion loops and degradation modes assigned to API RP 571",
+  "Probability and consequence ratings with their basis, cross-checked against the hazard study scenarios",
+  "Risk ranking and proposed inspection plan per item: technique, coverage, effectiveness and due date",
+  "Regulatory latest date shown beside each risk-based date",
+  "CML and TML optimisation for piping circuits",
+  "Data-gap log with the field checks for the site's inspectors",
+  "Reassessment triggers and a study report in English, French or both"
+ ],
+ "industries": [
+  "Refineries",
+  "Biorefineries",
+  "Petrochemical and chemical plants",
+  "Oil product and chemical storage depots",
+  "LNG and gas storage"
+ ],
+ "faqs": [
+  {
+   "q": "Is risk-based inspection recognised under French pressure equipment rules?",
+   "a": "Not by name as a standalone route, but the inspection plan option in Article 13 of the 2017 order rests on approved professional guides, and the refining and chemical guides used for plans, such as DT 84, follow risk-based principles of criticality and degradation modes. An RBI study supplies that analysis. The plan still needs approval by an organisme habilité, and the outer limits of the order still apply."
+  },
+  {
+   "q": "Can an RBI study push inspection beyond six years or requalification beyond twelve?",
+   "a": "No. Under an approved plan, Article 13 of the 2017 order caps inspection intervals at six years and requalification at twelve, or seven and fourteen in units with catalyst-bearing equipment. A risk-based result shorter than those limits sets the date; a longer one is capped. The study shows both dates so the SIR can see where risk, not the regulation, drives the schedule."
+  },
+  {
+   "q": "Does Atlantis act as our SIR or as an organisme habilité?",
+   "a": "No. A recognised inspection service is the operator's own service, recognised by the administrative authority, and approval of plans and requalification belongs to bodies the order designates. Atlantis carries out the risk analysis and drafts plan content for your SIR or competent person to adopt, defend and sign. It holds no French recognition and is not a notified body under the Pressure Equipment Directive."
+  },
+  {
+   "q": "Our storage tanks follow DT 94. What does an RBI study add?",
+   "a": "DT 94 is the guide recognised by ministerial decision in February 2016 for vertical cylindrical above-ground tanks under the 2010 ageing order, and a programme built on it keeps referring to it. The study ranks each tank by floor, shell and roof risk, identifies the mechanisms that drive each ranking, and proposes inspection content and timing within the guide's framework. It also gives you the written justification the order asks for where a tank falls outside what the guide anticipates."
+  },
+  {
+   "q": "Our dossiers and inspection reports are in French. Is that a problem?",
+   "a": "No. The team works from French construction dossiers, inspection reports, fiches de suivi and thickness tables as they are, and keeps the original French terms in the register next to the English code terms so nothing is lost in translation. Workshops can be held in English, and the final report is issued in English, French or both, depending on who will use it."
+  },
+  {
+   "q": "Does anyone need to come to France for the study?",
+   "a": "No. The data arrives through a shared data room, workshops run by video, and drafts are reviewed online. Any field verification the study calls for, from thickness readings to insulation removal or a tank floor scan, is carried out by your site inspectors or your usual inspection contractors, and their results are fed back into the register before the plan is finalised."
+  },
+  {
+   "q": "How should the study relate to our étude de dangers?",
+   "a": "Consequence of failure in the RBI study should start from the same release scenarios, inventories and receptors the hazard study uses, so that a line treated as a major scenario there is not rated low consequence in the register. Where the RBI analysis needs a finer breakdown, such as hole sizes per item, the study records how it maps back to the hazard study scenarios."
+  },
+  {
+   "q": "We have just changed owner and the records do not match. Can you start anyway?",
+   "a": "Yes. A study after a change of ownership usually begins with reconciling tag lists, inspection histories and register exports from the previous owner's systems. Items with incomplete histories are rated conservatively and listed in the data-gap log, with the inspections that would let the rating come down, so the plan stays defensible while the record is rebuilt."
+  }
+ ],
+ "related": [
+  ["/inspection/risk-based-inspection", "Risk-based inspection services"],
+  ["/inspection/risk-based-inspection/remote-rbi", "Remote RBI studies"],
+  ["/inspection/risk-based-inspection/pressure-vessel-rbi", "RBI for pressure vessels"],
+  ["/inspection/risk-based-inspection/piping-rbi", "RBI for piping"],
+  ["/inspection/risk-based-inspection/storage-tank-rbi", "RBI for storage tanks"],
+  ["/inspection/risk-based-inspection/damage-mechanism-review", "Damage mechanism review"],
+  ["/inspection/risk-based-inspection/quantitative-rbi-api-581", "Quantitative RBI to API 581"],
+  ["/inspection/risk-based-inspection/belgium", "RBI in Belgium"],
+  ["/standards/api-581", "API 581 explained"],
+  ["/contact", "Contact Atlantis"]
+ ],
+ "sources": [
+  {"fact": "Order of 20 November 2017: Article 13 inspection plan (written under operator responsibility by designated competent person, based on Annex 2 guides or ministerial decision, approved by organisme habilité under Art. 34 I, becomes regulatory); Art. 13 V caps 6/12 years, 7/14 for catalyst units; piping inspection interval set by operator, requalification in approved guide; Art. 15 default inspection 4 years (2 for steam generators); Art. 18 requalification 10 years default, 3/6 years for corrosive impurities/toxic/corrosive fluids; Art. 34 I organismes habilités accredited, accreditation may be replaced by recognition of the administrative authority (service inspection reconnu) per ministerial reference framework; Annex 2 lists UFIP/UIC DT32, DT84, DT82 (SIR piping requalification and post-intervention checks)", "url": "https://aida.ineris.fr/reglementation/arrete-201117-relatif-suivi-service-equipements-sous-pression-recipients-a-pression"},
+  {"fact": "Order of 4 October 2010 ageing provisions: scope (above-ground tanks, piping and vessels, bunds, foundations, racks, trenches, MMRI on Seveso sites), état initial, multi-year programme referencing guides in force, Art. 8 guides recognised by the minister and strategy justified against degradation modes; Art. 4-3 default regime for vertical tanks (annual routine visit, external at least every 5 years, out-of-service every 10 years above 100 m3); guides DT92 civil works, DT93 MMRI, DT94 vertical cylindrical above-ground tanks", "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/3-2012_DREAL_PDL_flyer_vieil_120402_cle0b41d2-1-1.pdf"},
+  {"fact": "DT 94 guide for inspection and maintenance of vertical cylindrical above-ground tanks recognised under the order of 4 October 2010 (decision of 18 February 2016, request from UIC, updates from UIC and UFIP)", "url": "https://aida.ineris.fr/reglementation/decision-180216-relative-a-reconnaissance-dun-guide-professionnel-guide-dt-94"},
+  {"fact": "INERIS benchmark: DT 84 approach follows RBI principles (criticality, degradation modes, planning); French refineries run a SIR that drafts inspection plans on DT 32 or DT 84", "url": "https://www.ineris.fr/sites/default/files/contribution/Documents/benchmark-viellissement-stockage-raffinerie-web.pdf"},
+  {"fact": "Modernisation plan presented 13 January 2010 after two years of work by six working groups, 38 measures", "url": "https://www.banquedesterritoires.fr/un-plan-anti-vieillissement-pour-les-installations-industrielles"},
+  {"fact": "Modernisation plan: 38 measures in six themes (SGS, civil works, tanks, pipelines, pressure equipment and piping, safety instrumentation); guides written by industry and recognised by the administration", "url": "https://www.nouvelle-aquitaine.developpement-durable.gouv.fr/IMG/pdf/PlanModernisation_cle098951.pdf"},
+  {"fact": "Seveso III transposed by decrees 2014-284 and 2014-285 of 3 March 2014; inspection of classified installations under prefects, mainly in DREAL (DRIEE on the ministry page, now DRIEAT since 2021, in Île-de-France; DEAL overseas); 1,299 Seveso sites in 2025 (702 upper tier, 597 lower tier); étude de dangers central; PPRT for upper tier", "url": "https://www.ecologie.gouv.fr/risques-technologiques-directive-seveso-et-loi-risques"},
+  {"fact": "Six metropolitan refineries and operators: Gonfreville-l'Orcher, Donges, Feyzin (TotalEnergies); Port-Jérôme-Gravenchon (North Atlantic, Esso S.A.F. sold by ExxonMobil November 2025); Lavéra (Petroineos, INEOS/PetroChina JV); Fos-sur-Mer (Rhône Energies since November 2024); La Mède biorefinery, Grandpuits conversion (page updated 29 October 2026)", "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/petrole-combien-y-t-il-de-raffineries-en-france-et-ou-sont-elles-situees"},
+  {"fact": "Le Havre receives a large share of crude imports (Antifer-Le Havre pipeline, CIM depot, Le Havre-Paris pipeline); Fos supplies PMR pipeline and links to Manosque salt caverns (PSM, GSM); Le Havre about 30% of crude imports; Manosque caverns held 41.6% of SAGESS stock volumes (June 2021); SAGESS manages stocks with CPSSP delegating 85% of obligations", "url": "https://iea.org/articles/france-oil-security-policy"},
+  {"fact": "LNG terminals: Montoir-de-Bretagne, Fos Tonkin, Fos Cavaou, Dunkirk", "url": "https://cre.fr/en/natural-gas/natural-gas-networks/natural-gas-networks.html"}
+ ]
+}

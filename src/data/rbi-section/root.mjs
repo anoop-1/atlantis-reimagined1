@@ -37,6 +37,8 @@ export const RBI_LIVE = {
     [P('netherlands'), 'RBI in the Netherlands'],
     [P('belgium'), 'RBI in Belgium'],
     [P('united-kingdom'), 'RBI in the United Kingdom'],
+    [P('germany'), 'RBI in Germany'],
+    [P('france'), 'RBI in France'],
   ],
 };
 

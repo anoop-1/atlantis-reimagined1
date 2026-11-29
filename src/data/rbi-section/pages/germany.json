@@ -1,0 +1,371 @@
+{
+  "title": "Risk-Based Inspection in Germany: BetrSichV and ZÜS",
+  "description": "How RBI fits BetrSichV inspection periods, ZÜS-confirmed Prüfkonzepte, AwSV tank checks and the Störfall-Verordnung, and how Atlantis runs remote RBI studies.",
+  "h1": "Risk-based inspection for German refineries, chemical parks and tank storage",
+  "eyebrow": "Risk-based inspection in Germany",
+  "intro": "German pressure equipment law sets hard upper limits on inspection periods, and no risk study lifts them. What a risk-based approach can do is decide where inside those limits each item belongs, which damage mechanisms each inspection must look for, and whether a ZÜS will confirm an inspection concept that replaces a shutdown examination with other methods. This page is for integrity engineers, inspection coordinators and plant managers at German refineries, chemical parks and tank farms. It covers the Betriebssicherheitsverordnung, TRBS 1201 Part 2, DIN EN 16991, the AwSV checks on water-hazard storage and the Störfall-Verordnung, and it explains how Atlantis delivers an RBI study from Houston and Hyderabad.",
+  "highlights": [
+    {
+      "h": "Maximum periods stay fixed",
+      "p": "The BetrSichV tables give the longest period allowed between external, internal and strength inspections of each class of pressure equipment. A German RBI study works below those ceilings: it justifies the period the employer sets in its risk assessment and tells the inspector what to examine, not whether to skip an examination."
+    },
+    {
+      "h": "The ZÜS confirms, the operator decides",
+      "p": "The employer sets the inspection period, and a zugelassene Überwachungsstelle carries out the recurring inspections of the equipment assigned to it. Atlantis prepares the analysis and the supporting file. It is not a ZÜS, not a qualified person under the ordinance and never the party that signs an inspection result."
+    },
+    {
+      "h": "Remote, on German working hours",
+      "p": "Germany runs three and a half to four and a half hours behind India, depending on the season, so workshops can sit in the German morning. Nobody needs to travel: the questions the study cannot answer from documents become a written check list for your own inspection staff or your ZÜS."
+    }
+  ],
+  "sections": [
+    {
+      "id": "de-legal-frame",
+      "h": "Four rulebooks that reach the same equipment",
+      "p": [
+        "A German refinery or chemical site answers to several sets of rules at once, each with its own purpose and its own inspector. The Betriebssicherheitsverordnung, the federal ordinance on industrial safety and health, governs the safe use of work equipment and of installations requiring monitoring, among them pressure installations. Its Annex 2 sets out who inspects, what is inspected and the longest permitted period between inspections. The Technical Rules for Operational Safety, the TRBS, explain how to meet the ordinance, and TRBS 1201 Part 2 deals with inspections and checks where the hazard comes from steam and pressure.",
+        "Storage of liquids that endanger water is a separate matter under the Federal Water Act and its ordinance on installations handling water-hazardous substances, the AwSV. Major-accident hazards are covered by the Störfall-Verordnung, the twelfth ordinance under the Federal Immission Control Act, which implements the European Seveso directive. Design and placing on the market of new pressure equipment sits under the European Pressure Equipment Directive. An RBI study has to know which of these frames each register entry belongs to before it rates a single item."
+      ],
+      "table": {
+        "head": [
+          "Instrument",
+          "What it covers",
+          "Who inspects or enforces",
+          "Where an RBI study fits"
+        ],
+        "rows": [
+          [
+            "Betriebssicherheitsverordnung (BetrSichV), Annex 2 Section 4",
+            "Pressure installations in use: vessels, steam boilers, piping requiring monitoring",
+            "Zugelassene Überwachungsstellen (ZÜS) or a person qualified to inspect, depending on fluid, pressure and volume; the state occupational safety authorities enforce",
+            "Supports the inspection period set in the employer's risk assessment and the scope of each inspection; underpins an inspection concept under point 5.7"
+          ],
+          [
+            "TRBS 1201 Part 2",
+            "How inspections and checks for steam and pressure hazards are planned and carried out",
+            "Applied by employers, ZÜS and qualified persons",
+            "Describes the inspection concept and alternative measures, with risk-based methods such as DIN EN 16991 named as a basis"
+          ],
+          [
+            "AwSV under the Wasserhaushaltsgesetz",
+            "Installations storing, filling and handling water-hazardous substances, including above-ground tanks",
+            "Experts of a recognised expert organisation, plus the operator's own monitoring",
+            "Gives tank and bund integrity evidence; does not change the AwSV inspection dates"
+          ],
+          [
+            "Störfall-Verordnung (12. BImSchV)",
+            "Establishments holding dangerous substances above the Seveso thresholds",
+            "The state immission control authorities",
+            "Integrity and inspection planning feed the safety management system and, for upper-tier sites, the safety report"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-periods",
+      "h": "Inspection periods under the BetrSichV and what RBI can change",
+      "p": [
+        "For equipment inspected by a ZÜS, Table 1 of Annex 2 Section 4 sets maximum periods by equipment type. A pressure vessel under the Pressure Equipment Directive has a maximum of five years between internal inspections and ten years between strength tests; the two-yearly external inspection can be dropped unless the vessel is fired, flue-gas heated or electrically heated. Steam boilers run on one, three and nine years. Piping requiring monitoring is inspected externally and tested for strength every five years, and internal inspection of such piping can be dropped. Equipment that falls to a qualified person rather than a ZÜS carries ten-year maximums, and the strength test period there can be extended to fifteen years where the external or internal inspection shows safe operation and the proof is documented in the risk assessment.",
+        "Inside those ceilings the employer fixes the actual period in its risk assessment, and the ordinance requires that to happen no later than six months after the installation is commissioned. TRBS 1201 Part 2 tells the employer to base the period on the equipment's manufacture, its mode of operation, the damage mechanisms that can occur and the results of earlier inspections, taking account of the safety measures in the risk assessment, the operating parameters, the ambient conditions and the results of the inspection before first commissioning. Those are exactly the inputs an RBI study organises. The result is a period per item that the employer can defend, often shorter than the table maximum for items exposed to active damage and at the maximum for items where the evidence supports it.",
+        "What a German RBI study cannot do is propose a period longer than the table allows. Only the competent authority may lengthen or shorten the maximum periods in an individual case. A study that quotes an interval beyond the BetrSichV ceiling, as some imported RBI outputs do, will be set aside by the ZÜS and should never reach the plan."
+      ]
+    },
+    {
+      "id": "de-pruefkonzept",
+      "h": "The Prüfkonzept: where risk-based thinking has its clearest role",
+      "p": [
+        "Point 5.7 of Annex 2 Section 4 lets the employer replace parts of the recurring inspections when it presents an inspection concept confirmed by a ZÜS. Visual internal examination can give way to other methods, and the static pressure test within a strength test can be replaced by non-destructive testing. On the basis of such a concept, measures can also be set that allow an inspection result to be reached without opening or shutting down the equipment. A result may never be carried over from one pressure installation to another. For items that a qualified person may inspect, that person can confirm the concept instead of a ZÜS.",
+        "TRBS 1201 Part 2 fills in what the concept must contain. Every relevant damage mechanism has to be identified and assessed with the plant's own features in mind. An interdisciplinary team of inspection, maintenance, materials and process people prepares it, the ZÜS or qualified person is involved in preparing and applying it, and the rule says its basis should be the method of a recognised rule or standard, naming the risk-based framework DIN EN 16991 as an example. The written concept fixes the operating window, the data used to assess damage, the monitoring that stays in place, how changes are handled, how any software used is validated, and which partial inspections the ZÜS performs and which checks the employer runs. Uncertainty is treated conservatively, and at each recurring inspection the ZÜS checks that the concept is still being followed.",
+        "This is the part of German practice an outside RBI team can support most directly. The damage mechanism review, the corrosion loop logic, the inspection effectiveness reasoning and the monitoring plan are the technical core of such a concept. Atlantis writes them so that your team and your ZÜS can examine each step; the confirmation itself is always the act of the ZÜS or qualified person."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/damage-mechanism-review",
+          "Damage mechanism review"
+        ],
+        [
+          "/standards/api-571",
+          "API 571 damage mechanisms"
+        ]
+      ]
+    },
+    {
+      "id": "de-en16991",
+      "h": "DIN EN 16991 and the API documents side by side",
+      "p": [
+        "DIN EN 16991, the German version of the European risk-based inspection framework published in 2018, sets out what a risk-based inspection and maintenance process should contain without prescribing one calculation method. German operators often work from it, from the API documents, or from a group standard that draws on both. API RP 580 sets the elements of an RBI programme, API RP 581 gives a quantitative method, API RP 571 catalogues damage mechanisms, and ASME PCC-3 offers another route to inspection planning based on risk.",
+        "The study follows whichever framework your procedure names. Where a parent company outside Germany has supplied an API-based method, the work includes a mapping step: which outputs of that method translate into a German inspection period or a Prüfkonzept, and which, such as calculated intervals with no fixed ceiling, have no standing under the BetrSichV."
+      ],
+      "links": [
+        [
+          "/standards/api-580",
+          "API 580 explained"
+        ],
+        [
+          "/standards/api-581",
+          "API 581 explained"
+        ],
+        [
+          "/inspection/risk-based-inspection/quantitative-rbi-api-581",
+          "Quantitative RBI to API 581"
+        ]
+      ]
+    },
+    {
+      "id": "de-capacity",
+      "h": "Where Germany's refining, chemical and storage capacity sits",
+      "p": [
+        "The Federal Ministry for Economic Affairs and Energy counts twelve refineries in Germany in 2025, with a combined capacity of just under 89 million tonnes a year, and puts the country's tank storage capacity at roughly 62 million cubic metres (a 2021 figure). Crude arrives through the ports of Wilhelmshaven, Brunsbüttel, Hamburg and Rostock and through cross-border pipelines.",
+        "In the Rhine-Ruhr region, BP completed the sale of the Gelsenkirchen refinery to the Klesch Group in 2026, while BP keeps its refinery at Lingen in Lower Saxony. Shell's Energy and Chemicals Park Rheinland near Cologne combines Godorf, which continues to process crude, with Wesseling, where crude processing stopped in 2025 and the hydrocracker is being converted to Group III base oil production, which Shell expects to start in 2028. In the south, refineries operate at Karlsruhe on the Upper Rhine, at Vohburg and Neustadt an der Donau in Bavaria, at Ingolstadt under Gunvor and at Burghausen under OMV. TotalEnergies runs the refinery at Leuna in Saxony-Anhalt, the Klesch Group the Heide refinery at Hemmingstedt on the North Sea coast, and the Holborn refinery works in Hamburg.",
+        "Chemical capacity is spread across large integrated parks, BASF's Ludwigshafen site on the Rhine among them, and the port of Hamburg together with the Rhine waterway carries a substantial share of the country's product tank storage. Each of these site types loads an RBI register differently, which the next section takes up."
+      ]
+    },
+    {
+      "id": "de-mechanisms",
+      "h": "What German plants push up the register",
+      "p": [
+        "German sites are inland or on a temperate North Sea coast, so the dramatic coastal corrosion of the Gulf is not the theme. What drives risk ranking here is age, insulation and the variety of service. Many units were built decades ago and have been revamped more than once, so the register often holds items whose original design data sits in old manufacturer's dossiers in German, and the study has to trace present service back to that paperwork."
+      ],
+      "list": [
+        "Corrosion under insulation on carbon steel lines and vessels that cycle through condensation temperatures in a damp, cool climate, especially where insulation was patched rather than renewed.",
+        "High-temperature sulfidation and naphthenic acid attack in crude and vacuum units, sensitive to changes of crude slate as supply sources shift.",
+        "Wet hydrogen sulfide damage and ammonium bisulfide or chloride corrosion in hydrotreater and hydrocracker effluent systems.",
+        "Chloride stress corrosion cracking of austenitic stainless steel under insulation and in cooling water service.",
+        "Underside and product-side corrosion of storage tank floors, and deterioration of the bund surfaces and pipe penetrations that the AwSV inspections examine.",
+        "Creep and thermal fatigue in fired heaters and high-temperature piping on long-running units.",
+        "Damage and material questions raised where units are converted to new feeds, base oils or hydrogen service."
+      ]
+    },
+    {
+      "id": "de-tanks",
+      "h": "Tank farms: AwSV dates, tank codes and risk ranking",
+      "p": [
+        "Atmospheric storage tanks for fuels and chemicals are generally not pressure installations under the BetrSichV, so their integrity regime comes mainly from water protection law, explosion protection and the operator's own standards. Under the AwSV the operator checks tightness and the function of safety devices as part of its own monitoring, and experts of a recognised expert organisation inspect installations by hazard level. Above-ground installations in level B are inspected before commissioning and after a substantial change; those in levels C and D also at decommissioning and every five years, with stricter rules inside water protection and flood areas. The authority can order extra inspections at any time.",
+        "Those dates are fixed by law and an RBI study does not move them. What it adds is the inspection inside the tank: which floors to open first, which shells need thickness mapping, what floor scanning coverage is worth having, and how settlement, roof and nozzle findings change the ranking. German owners often apply EEMUA 159 or API 653 for that technical content, and where API 653 is used, its route for RBI-based internal intervals applies only inside the frame the owner's procedure and the German authorities accept."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/storage-tank-rbi",
+          "RBI for storage tanks"
+        ],
+        [
+          "/standards/api-653",
+          "API 653 explained"
+        ]
+      ]
+    },
+    {
+      "id": "de-needs",
+      "h": "What German owners typically ask an outside RBI team for",
+      "p": [
+        "Requests from German sites tend to be specific rather than general. The most common is the technical basis for a Prüfkonzept on a unit the operator does not want to open on the next ZÜS date. Next comes a defensible basis for the inspection periods already set in the employer's risk assessment, often after a ZÜS has asked how a period was derived. Groups with sites in several countries ask for a German annex to a group RBI standard. Sites changing crude supply or converting units ask for a damage mechanism review of the changed service before the revamp is commissioned.",
+        "Other requests are the review of an existing study ahead of revalidation, CML and TML optimisation for piping circuits where thickness data has piled up without analysis, and a data-gap log written in a form the site's own inspection department can work through. When an inspection finds damage that needs a fitness-for-service assessment, that assessment stays with the owner's engineers and the ZÜS; Atlantis does not provide it."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/rbi-revalidation-audit",
+          "RBI revalidation and audit readiness"
+        ],
+        [
+          "/inspection/risk-based-inspection/piping-rbi",
+          "RBI for piping"
+        ]
+      ]
+    },
+    {
+      "id": "de-remote",
+      "h": "Running the study between Germany, Hyderabad and Houston",
+      "p": [
+        "The work begins in a shared data room. German sites typically supply equipment lists, P&IDs, heat and material balances, manufacturer's dossiers and data reports, the inspection records the ZÜS and the site have produced, thickness histories and the operating windows the process engineers watch. Documents in German are fine; the analysis records the source document for every value it uses, so the ZÜS can follow any entry back to the original.",
+        "Workshops run by video in the German morning, with operations, process, materials and inspection staff in short sessions loop by loop rather than in long marathons. Houston joins for the late German afternoon when the owner's group engineering sits in the Americas. Between workshops the analysis continues in Hyderabad, and the open questions go back to the site as a list of field checks for its own inspectors or contractors. The deliverable arrives in the structure the site uses: an equipment register with damage mechanisms, probability and consequence ratings with their basis, a proposed period and scope per item expressed against the BetrSichV maximums, a draft technical basis for any Prüfkonzept, the gap log and reassessment triggers."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/remote-rbi",
+          "How remote RBI studies work"
+        ]
+      ]
+    },
+    {
+      "id": "de-seveso",
+      "h": "Störfall-Verordnung sites: integrity evidence for the authority",
+      "p": [
+        "Most German refineries, large chemical parks and big tank farms are establishments under the Störfall-Verordnung, and the upper-tier ones prepare a safety report. Inspectors from the state immission control authorities look at whether the safety management system controls the integrity of plant that holds dangerous substances. An RBI study gives that system a traceable account of why each item is inspected as it is, which mechanisms were considered and what would trigger a reassessment. It does not replace the safety report or the operator's hazard assessment, and the operator decides how the study is cited in them."
+      ]
+    }
+  ],
+  "codes": [
+    "Betriebssicherheitsverordnung (BetrSichV), Annex 2 Section 4 (pressure installations)",
+    "TRBS 1201 Part 2 (inspections and checks for steam and pressure hazards)",
+    "DIN EN 16991 (risk-based inspection framework)",
+    "AwSV under the Wasserhaushaltsgesetz (installations handling water-hazardous substances)",
+    "Störfall-Verordnung, 12. BImSchV (Seveso implementation)",
+    "Pressure Equipment Directive 2014/68/EU (design and placing on the market)",
+    "API RP 580 and API RP 581 (risk-based inspection)",
+    "API RP 571 (damage mechanisms)",
+    "API 510, API 570 and API 653",
+    "ASME PCC-3 and EEMUA 159"
+  ],
+  "deliverables": [
+    "Equipment and piping register with corrosion loops and assigned damage mechanisms",
+    "Probability and consequence ratings with the basis for each",
+    "Proposed inspection period and scope per item, stated against the BetrSichV maximum periods",
+    "Draft technical basis for a Prüfkonzept, written for review and confirmation by the ZÜS",
+    "CML and TML optimisation for piping circuits",
+    "Data-gap log and field check list for the owner's inspectors",
+    "Reassessment triggers and a study report"
+  ],
+  "industries": [
+    "Refineries",
+    "Chemical and petrochemical parks",
+    "Tank storage and product terminals",
+    "Base oil and specialty production",
+    "Hydrogen and conversion projects"
+  ],
+  "faqs": [
+    {
+      "q": "Does German law allow risk-based inspection?",
+      "a": "Not as a way past the maximum periods. The BetrSichV sets a ceiling for each type of inspection, and the employer sets the actual period in its risk assessment underneath it. Risk-based methods are welcome in that assessment, and TRBS 1201 Part 2 says an inspection concept should rest on the method of a recognised rule or standard, with DIN EN 16991 as its example. So RBI shapes periods, scope and alternative methods within the legal frame rather than replacing it."
+    },
+    {
+      "q": "Can Atlantis act as our ZÜS or qualified person?",
+      "a": "No. A zugelassene Überwachungsstelle is a body approved under German law, and a person qualified to inspect is appointed by the employer under the ordinance. Atlantis is neither. It prepares the analysis, the register and the technical basis for a concept, and your ZÜS or qualified person decides what to accept, inspects the equipment and records the result."
+    },
+    {
+      "q": "Can an RBI study extend a period beyond the BetrSichV table?",
+      "a": "No. Only the competent authority can lengthen or shorten a maximum period in an individual case. A study can show that the evidence supports the maximum period for an item, or that a shorter period is needed, and it can support a ZÜS-confirmed concept that replaces an internal visual examination or a pressure test with other methods. It does not create a longer period by itself."
+    },
+    {
+      "q": "What does a Prüfkonzept need from the RBI side?",
+      "a": "TRBS 1201 Part 2 asks for every relevant damage mechanism to be identified and assessed for the specific plant, and for a written concept covering the operating window, the damage assessment data, the monitoring that remains in place, how changes are handled, software validation and the split between ZÜS partial inspections and employer checks. The RBI study supplies the mechanism review, the effectiveness reasoning and the monitoring logic; the ZÜS, or for items it may inspect the qualified person, confirms the concept."
+    },
+    {
+      "q": "Do storage tanks come under the BetrSichV?",
+      "a": "Atmospheric tanks for liquids are generally not pressure installations, so the BetrSichV pressure tables do not set their internal inspection dates. Their legal checks come mainly from the AwSV, where operators monitor tightness and safety devices and experts of a recognised organisation inspect installations at set intervals, and from explosion protection rules. The technical tank inspection usually follows EEMUA 159, API 653 or the owner's standard, which is where RBI ranking helps most."
+    },
+    {
+      "q": "We already run RBI in commercial software. Can you work from it?",
+      "a": "Yes. Many German sites keep their RBI programme in commercial software maintained by the group. Atlantis works from exports of that register, together with the inspection records and process data behind it, reviews the assumptions and the damage mechanism assignments, and returns findings and a revised plan in a form your team can load back. No particular software is required."
+    },
+    {
+      "q": "Does anyone need to travel to Germany?",
+      "a": "No. The study runs from a shared data room and video workshops, timed to the German working day. Anything that cannot be settled from documents, such as the condition of insulation on a line or the presence of a dead leg, goes on a written check list for your own inspection staff, your inspection contractor or your ZÜS, and their answers come back into the analysis."
+    },
+    {
+      "q": "Can the study cover units being converted to hydrogen or new feeds?",
+      "a": "Yes, as a review of the damage mechanisms the new service introduces and of the materials and inspection history that matter for it, for example hydrogen effects, changed sulfur or chloride levels and new temperature cycles. The review gives your engineers and your ZÜS a written basis for the inspection plan of the converted unit. Design approval and conformity under the Pressure Equipment Directive remain with the designers and notified bodies involved."
+    }
+  ],
+  "related": [
+    [
+      "/inspection/risk-based-inspection",
+      "Risk-based inspection services"
+    ],
+    [
+      "/inspection/risk-based-inspection/remote-rbi",
+      "Remote RBI studies"
+    ],
+    [
+      "/inspection/risk-based-inspection/pressure-vessel-rbi",
+      "RBI for pressure vessels"
+    ],
+    [
+      "/inspection/risk-based-inspection/piping-rbi",
+      "RBI for piping"
+    ],
+    [
+      "/inspection/risk-based-inspection/storage-tank-rbi",
+      "RBI for storage tanks"
+    ],
+    [
+      "/inspection/risk-based-inspection/damage-mechanism-review",
+      "Damage mechanism review and corrosion loops"
+    ],
+    [
+      "/inspection/risk-based-inspection/rbi-implementation",
+      "RBI programme implementation"
+    ],
+    [
+      "/inspection/risk-based-inspection/rbi-revalidation-audit",
+      "RBI revalidation and audit readiness"
+    ],
+    [
+      "/inspection/risk-based-inspection/netherlands",
+      "RBI in the Netherlands"
+    ],
+    [
+      "/standards/api-580",
+      "API 580 explained"
+    ],
+    [
+      "/contact",
+      "Contact Atlantis"
+    ]
+  ],
+  "sources": [
+    {
+      "fact": "BetrSichV Annex 2 Section 4 Table 1 ZÜS maximum periods: steam boilers 1/3/9 years; PED pressure vessels external 2 years only if overheating-prone, internal 5, strength 10; piping external 5, strength 5, no internal; qualified-person maximums 10 years, strength test extendable to 15 years if safe operation shown and documented in the risk assessment",
+      "url": "https://www.bgrci.de/fileadmin/BGRCI/Microsites/Anlagensicherheit/Onlineportal_Anlagensicherheit/2020-12-09-Pr%C3%BCfung_Druckbeh%C3%A4lter_nach_DGRL_ZW.pdf"
+    },
+    {
+      "fact": "BetrSichV Annex 2 Section 4: 5.4 period set within six months of commissioning; 5.6 internal inspection of piping can be omitted; 5.7 Prüfkonzept confirmed by a ZÜS, static pressure tests replaced by NDT, measures without shutdown, results not transferable between installations; 5.9 extension to 15 years for qualified-person equipment",
+      "url": "https://www.gesetze-im-internet.de/betrsichv_2015/anhang_2.html"
+    },
+    {
+      "fact": "TRBS 1201 Part 2 section 7: employer sets period in the risk assessment, based on manufacture, mode of operation, damage mechanisms, pre-commissioning results, safety measures, operating parameters, ambient conditions; competent authority may lengthen or shorten maximum periods in individual cases (§ 19(6) BetrSichV)",
+      "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/trbs1201_2/7.htm"
+    },
+    {
+      "fact": "TRBS 1201 Part 2 section 12: Prüfkonzept requirements; all relevant damage mechanisms; interdisciplinary team with ZÜS involvement; risk-based methods such as DIN EN 16991 as basis; written concept elements (operating window, damage data, monitoring, changes, software validation, ZÜS partial tests and employer checks); conservative treatment of uncertainty; ZÜS checks compliance at each recurring inspection",
+      "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/trbs1201_2/12.htm"
+    },
+    {
+      "fact": "DIN EN 16991 Risk-based inspection framework, German version EN 16991:2018",
+      "url": "https://www.dinmedia.de/en/standard/din-en-16991/274767830"
+    },
+    {
+      "fact": "AwSV § 46: operator monitoring of tightness and safety devices; inspections per Anlage 5 (outside) / Anlage 6 (protection and flood areas); authority may order extra inspections",
+      "url": "https://www.gesetze-im-internet.de/awsv/__46.html"
+    },
+    {
+      "fact": "AwSV expert inspections before commissioning, after substantial change, at decommissioning and recurring; above-ground hazard levels C and D every five years; stricter in protection and flood areas",
+      "url": "https://www.lfu.bayern.de/wasser/umgang_mit_wgs/anlagenpruefung_durch_sachverstaendige/index.htm"
+    },
+    {
+      "fact": "Germany: twelve refineries, just under 89 Mt capacity in 2025; tank storage about 62 million m3 (2021); crude via Wilhelmshaven, Brunsbüttel, Hamburg, Rostock and cross-border pipelines",
+      "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Energie/mineraloel-transport-lagerung-verarbeitung.html"
+    },
+    {
+      "fact": "BP completed sale of Gelsenkirchen refinery to Klesch Group (August 2026); BP retains Lingen",
+      "url": "https://www.hydrocarbonengineering.com/refining/03082026/bp-completes-sale-of-gelsenkirchen-refinery-to-klesch-group/"
+    },
+    {
+      "fact": "Shell Energy and Chemicals Park Rheinland: Wesseling hydrocracker converted to Group III base oils; Godorf continues crude processing",
+      "url": "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2024/shell-invests-to-repurpose-german-energy-and-chemicals-park-rheinland.html"
+    },
+    {
+      "fact": "German refinery sites and operators: Karlsruhe, Vohburg/Neustadt (Bavaria), Ingolstadt (Gunvor), Burghausen (OMV), Leuna (TotalEnergies), Holborn (Hamburg), Lingen (BP), Heide (Klesch)",
+      "url": "https://www.euronews.com/next/2022/09/19/germany-oil-refineries-factbox"
+    },
+    {
+      "fact": "Heide refinery at Hemmingstedt, Dithmarschen, North Sea coast, part of Klesch Group since 2010",
+      "url": "https://www.heiderefinery.com/en/about-us"
+    },
+    {
+      "fact": "Wesseling crude processing stopped in 2025 when the D500 distillation unit went offline; base oil production expected 2028; Godorf keeps processing crude",
+      "url": "https://www.lubesngreases.com/lubereport-americas/10_16/shells-wesseling-plant-producing-by-2028/"
+    },
+    {
+      "fact": "BetrSichV Annex 2 Section 4 point 5.6 (external inspection may be omitted unless fired, flue-gas or electrically heated) and 5.7 (qualified person may confirm the Prüfkonzept for items it may inspect)",
+      "url": "https://www.gesetze-im-internet.de/%62etrsichv_2015/anhang_2.html"
+    },
+    {
+      "fact": "AwSV Anlage 5: above-ground level B before commissioning/after substantial change only; C and D also recurring every 5 years and at decommissioning",
+      "url": "https://www.gesetze-im-internet.de/awsv/anlage_5.html"
+    },
+    {
+      "fact": "Gunvor operates the Ingolstadt refinery",
+      "url": "https://gunvorgroup.com/moving-energy/investments/refineries/gunvor-refinery-ingolstadt/"
+    }
+  ]
+}
