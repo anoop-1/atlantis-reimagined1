@@ -1,23 +1,7 @@
 {
  "generated": "2026-11-30",
  "rule": "take items in order; 5 pages a day; a page is done when its record exists and is reviewed",
- "drafts": [
-  {
-   "path": "/radiation-safety-training-new-york",
-   "kind": "course",
-   "note": "draft exists: fact-review it (review-brief.md), then set reviewed"
-  },
-  {
-   "path": "/radiation-safety-training-ohio",
-   "kind": "course",
-   "note": "draft exists: fact-review it (review-brief.md), then set reviewed"
-  },
-  {
-   "path": "/radiation-safety-training-pennsylvania",
-   "kind": "course",
-   "note": "draft exists: fact-review it (review-brief.md), then set reviewed"
-  }
- ],
+ "drafts": [],
  "radiationSafety": [
   {
    "path": "/radiation-safety-training-colorado",
