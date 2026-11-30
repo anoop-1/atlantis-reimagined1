@@ -85,13 +85,13 @@ const METHODS = {
   },
   'magnetic-particle-testing': {
     term: 'magnetic particle testing', short: 'MT', money: '/magnetic-particle-testing',
-    glossary: '/glossary/magnetic-particle-testing',
+    glossary: null, // 2026-11-30: retired, 301 to the MT complete guide (CLAUDE.md §91)
     guide: '/blog/magnetic-particle-testing-complete-guide',
     buy: 'wet fluorescent and dry powder examination on ferromagnetic welds, castings and fatigue-critical details',
   },
   'penetrant-testing': {
     term: 'penetrant testing', short: 'PT', money: '/penetrant-testing',
-    glossary: '/glossary/penetrant-testing',
+    glossary: null, // 2026-11-30: retired, 301 to the PT complete guide (CLAUDE.md §91)
     guide: '/blog/penetrant-testing-complete-guide',
     buy: 'visible and fluorescent penetrant examination on stainless, nickel alloy, aluminium and other non-magnetic material',
   },
@@ -170,8 +170,8 @@ export function applyMethodAuthority(routes, append) {
       out.cityUplinks++;
     }
 
-    const g = byPath.get(m.glossary);
-    if (g) { append(g, glossaryUplink(m)); out.glossary++; } else out.missing.push(m.glossary);
+    const g = m.glossary && byPath.get(m.glossary);
+    if (g) { append(g, glossaryUplink(m)); out.glossary++; } else if (m.glossary) out.missing.push(m.glossary);
 
     if (m.guide) {
       const b = byPath.get(m.guide);
@@ -244,7 +244,7 @@ const ENGINE_LINKS = [
     label: 'Section V Art. 6',
     sources: [
       ['/penetrant-testing', 'ASME Section V Article 6 requirements', 'Penetrant examination is governed method-by-method by Section V.'],
-      ['/glossary/penetrant-testing', 'Article 6 penetrant requirements', 'The governing article defines dwell, technique and evaluation.'],
+      ['/blog/penetrant-testing-complete-guide', 'Article 6 penetrant requirements', 'The governing article defines dwell, technique and evaluation.'],
     ],
   },
   {
@@ -352,7 +352,7 @@ export function assertAuthorityTargetsExist(routes) {
   const paths = new Set(routes.map((r) => r.path));
   const need = new Set();
   for (const m of Object.values(METHODS)) {
-    need.add(m.money); need.add(m.glossary);
+    need.add(m.money); if (m.glossary) need.add(m.glossary);
     if (m.guide) need.add(m.guide);
   }
   for (const d of ENGINE_LINKS) {
