@@ -1,0 +1,349 @@
+{
+  "title": "RBI in Cartagena (Escombreras): Refinery, LNG and Terminals",
+  "description": "Risk-based inspection for the Escombreras valley in Cartagena: Repsol refinery, Enagás LNG, fuel and chemical terminals, damage mechanisms and a remote study.",
+  "h1": "Risk-based inspection for Cartagena's Escombreras valley and port basin",
+  "eyebrow": "Risk-based inspection in Spain",
+  "intro": "East of Cartagena, the Escombreras valley packs a conversion refinery, a lube base oil plant, a renewable fuels unit, an LNG import terminal, combined-cycle power stations and a ring of fuel, chemical and LPG storage sites around one port basin. This page is for the inspection and integrity engineers who keep that equipment in service. It sets out what operates in the valley, which damage mechanisms the hot, dry, salt-laden coast and the heavy-crude process scheme bring forward, how the Spanish and Murcian rules shape an inspection plan, and how Atlantis runs an RBI study for a Cartagena site remotely, with no travel to Murcia.",
+  "highlights": [
+    {
+      "h": "A heavy-crude conversion site",
+      "p": "The refinery was expanded around hydrocracking and coking to run heavier, more sulphurous crudes. That choice drives the register: hot sulphidation, sour water, hydrogen service and coke drum fatigue sit next to the usual distillation and storage populations."
+    },
+    {
+      "h": "Old and new metal side by side",
+      "p": "Units built in the original refinery, the 2011 expansion, the base oil plant and the 2024 renewable fuels unit have different ages, materials and inspection histories. The study keeps each population separate instead of averaging a valley-wide picture."
+    },
+    {
+      "h": "Run from a data room and video calls",
+      "p": "Drawings, datasheets and inspection records come through a shared data room, workshops run by video in Spanish working hours, and every item that needs eyes or a gauge on site goes on a field check list for the owner's own inspectors or inspection contractor."
+    }
+  ],
+  "sections": [
+    {
+      "id": "escombreras-facilities",
+      "h": "What operates in the Escombreras valley",
+      "p": [
+        "The valley lies a few kilometres east of the city, behind the Escombreras basin of the Port of Cartagena, which the Autoridad Portuaria de Cartagena manages as its liquid and dry bulk harbour. Crude for the refinery is discharged at the Escombreras dock, and most of the valley's tank farms are tied to the same jetties by product lines.",
+        "Repsol's Cartagena refinery is the anchor. It has a crude distillation capacity of about 220,000 barrels a day, after an expansion that came on stream at the end of 2011 and added roughly thirty process units, among them a hydrocracker, a delayed coker, vacuum distillation, hydrogen plants and desulphurisation, so that the site could convert heavy crude into middle distillates. Next to it, the Iberian Lube Base Oils Company, a joint venture of SK Lubricants and Repsol, has produced Group II and Group III base oils since 2014. In April 2024 Repsol started a renewable fuels plant at the refinery that hydrotreats waste lipids such as used cooking oil into renewable diesel and sustainable aviation fuel, with a stated capacity of 250,000 tonnes a year.",
+        "Enagás operates the Cartagena LNG terminal in the valley, with five tanks holding about 587,000 cubic metres of LNG, a large-ship berth and a small-ship berth, truck loading bays, seawater vaporisers and send-out into the Spanish gas grid. The regional chemical emergency plan for the valley also lists fuel storage by Exolum and Tancar, chemical storage by Alkion, the Terminal Logística de Cartagena and Terlocar depots, LPG storage by Repsol Butano, a biofuels plant run by Masol Cartagena Biofuel and a strontium chemicals plant. Hafesa announced in November 2025 a Cartagena terminal of five tanks and about 110,000 cubic metres connected to the Exolum network. Iberdrola and ENGIE each run a combined-cycle gas power station in the area."
+      ],
+      "table": {
+        "head": [
+          "Asset group",
+          "Examples in the valley",
+          "Items that usually head the ranking"
+        ],
+        "rows": [
+          [
+            "Crude and vacuum units",
+            "Repsol atmospheric and vacuum distillation",
+            "High-temperature sulphidation in transfer lines and furnace outlets, overhead chloride and amine salt corrosion, naphthenic acid screening against crude assay"
+          ],
+          [
+            "Hydroprocessing and hydrocracking",
+            "Hydrocracker, hydrotreaters, renewable fuels hydrotreater",
+            "Ammonium bisulphide in reactor effluent air coolers, high temperature hydrogen attack screening, polythionic acid cracking during shutdowns, sulphidation with hydrogen"
+          ],
+          [
+            "Coking",
+            "Delayed coker drums, fractionator, blowdown",
+            "Thermal fatigue and bulging of coke drums, sulphidation, erosion at switch valves, fouling-driven corrosion"
+          ],
+          [
+            "Hydrogen and sulphur",
+            "Hydrogen plants, amine and sour water systems, sulphur recovery",
+            "Reformer tube creep, high temperature hydrogen exposure in the outlet system, wet H2S cracking and blistering, amine cracking, sulphuric acid corrosion in tail gas areas"
+          ],
+          [
+            "LNG and gas",
+            "Enagás tanks, seawater vaporisers, send-out lines, power station gas reception",
+            "Insulation and vapour barrier condition on cold lines, seawater-side corrosion in the vaporisers, foundation heating records, external corrosion of buried gas lines"
+          ],
+          [
+            "Tank farms and terminals",
+            "Refinery tankage, Exolum, Tancar, Alkion, Terlocar, Hafesa and LPG storage",
+            "Floor corrosion on both faces, settled-water zone corrosion, roof and wind girder atmospheric attack, change of service between fossil, bio and chemical products"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "murcia-coast-climate",
+      "h": "A dry Mediterranean coast is not a benign one",
+      "p": [
+        "Cartagena has a semi-arid climate with little rain, long hot summers, mild winters and strong sunshine. That sounds kind to steel, and inland it often is. On the coast, though, onshore breezes carry sea salt across the valley, high humidity builds at night close to the shore, and the salt that lands on structures is rarely rinsed off by rain. Chloride deposits accumulate on tank roofs, pipe racks, structural steel and the jacketing of insulated lines, and each morning's dew rewets them.",
+        "For the risk assessment this means atmospheric corrosion rates are taken from the site's own thickness and coating survey history, sorted by distance from the water and by orientation to the prevailing wind, rather than from a generic dry-climate figure. Jetty and basin-edge equipment is treated as marine splash and spray exposure. Pipe supports, clamps and the underside of lines resting on sleepers are given their own corrosion screening, because salt and moisture collect there out of sight.",
+        "Corrosion under insulation still matters, despite the low rainfall. Cooling-water lines, intermittent services, heat-traced heavy fuel oil and bitumen-type lines, and equipment cycling through the temperature range where condensate forms on hot metal are screened with API RP 583. Insulated austenitic stainless steel is assessed separately for external chloride stress corrosion cracking, which needs a crack-detection method rather than a thickness check."
+      ],
+      "list": [
+        "Salt deposits that build up on surfaces rain seldom washes",
+        "Dew cycles that rewet those deposits close to the shore",
+        "Hidden corrosion at pipe supports, clamps and sleepers",
+        "Insulation damaged by heat and ultraviolet ageing, letting water in during rare storms and wash-downs",
+        "Chloride cracking of insulated stainless steel at moderate temperature"
+      ]
+    },
+    {
+      "id": "conversion-damage",
+      "h": "Damage mechanisms in a refinery built to convert heavy crude",
+      "p": [
+        "The damage mechanism review starts from API RP 571 and the refinery's existing corrosion loops. In the hot sections of distillation, coking and the hydrocracker feed train, sulphidation is calculated with the actual sulphur content of the crude slate and measured metal temperatures, because heavier, more sour feed moves the rate up compared with the original design basis. Where crudes with significant acidity are processed, naphthenic acid corrosion is screened by temperature, velocity and alloy, with the crude assay history attached to each loop.",
+        "Hydroprocessing effluent trains are checked for ammonium bisulphide corrosion against the operating windows for wash water, velocity and bisulphide concentration, and for ammonium chloride salt deposition upstream of the wash water point. Carbon and low-alloy steel in hydrogen service is screened for high temperature hydrogen attack using API RP 941 and the actual hydrogen partial pressure and temperature, with special attention to equipment where the original material selection margin is small. Austenitic stainless reactor internals, heater tubes and piping are flagged for polythionic acid stress corrosion cracking so that shutdown neutralisation practice is part of the plan.",
+        "Wet H2S damage, including blistering, hydrogen-induced cracking and stress-oriented cracking, is assigned in sour water strippers, amine regenerators, overhead systems and coker gas plant equipment, with the plate specification and post-weld heat treatment record attached to each vessel. Coke drums are assessed for low-cycle thermal fatigue and bulging rather than simple wall loss, which leads to scanning and crack-detection methods in the inspection plan. Hydrogen plant reformer tubes and outlet manifolds sit in a creep and hot hydrogen population of their own."
+      ],
+      "links": [
+        [
+          "/standards/api-571",
+          "API 571 damage mechanisms"
+        ],
+        [
+          "/standards/api-584",
+          "API 584 integrity operating windows"
+        ]
+      ]
+    },
+    {
+      "id": "renewable-and-base-oils",
+      "h": "Renewable feed and base oil service: newer metal, different chemistry",
+      "p": [
+        "The renewable fuels unit treats lipids from waste streams. Compared with fossil diesel hydrotreating, that feed brings oxygen, free fatty acids, chlorides and trace metals, and the hydrotreating step makes water and carbon oxides. The study therefore does not copy the damage mechanisms of a fossil hydrotreater onto the renewable unit. It checks feed pretreatment and storage for organic acid corrosion, reactor effluent cooling for carbonic acid and chloride attack, and the sour or acidic water systems downstream, using the licensor's material selection basis and the plant's own early inspection data as the starting point.",
+        "A unit that started up in 2024 has little inspection history, so its likelihood of failure rests largely on design, materials and process monitoring. The RBI plan for such equipment sets baseline thickness and condition surveys at early opportunities, which gives later assessments measured rates instead of assumed ones. The same logic applies to the base oil plant, where hydrogen service, severe hydroprocessing and solvent or wax-handling sections each carry their own screening."
+      ]
+    },
+    {
+      "id": "escombreras-storage",
+      "h": "Tank farms and terminals around the basin",
+      "p": [
+        "Storage in the valley ranges from crude and intermediate tankage inside the refinery fence to commercial terminals holding gasoline, jet fuel, diesel, fuel oil, ethanol, methanol, biodiesel and chemicals, plus refrigerated LNG and pressurised LPG. For atmospheric steel tanks the study ranks each tank by floor condition on both faces, settled-water zone corrosion on the shell, roof and seal condition, and foundation and settlement history, then sets the next internal inspection by risk under API RP 580 and API 653 where the owner's programme and the Spanish rules allow.",
+        "Terminals that switch between fossil fuels, biofuels and chemicals are a recurring concern. Ethanol and methanol bring stress corrosion cracking and compatibility questions, biodiesel and its blends hold water that supports microbiologically influenced corrosion on floors, and chemicals bring their own coating and lining requirements. Each change of service is recorded and triggers a fresh damage mechanism check. LNG tanks and LPG spheres are handled with their own criteria: insulation and boil-off behaviour, foundation heating and settlement data for the cryogenic tanks, and cracking screening at nozzles and welds for the pressurised storage.",
+        "Many of these tanks stand on ground made up close to the water. Soil-side floor corrosion is treated as credible until cathodic protection readings, recent floor scans and leak detection records show otherwise."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/storage-tank-rbi",
+          "Storage tank RBI"
+        ],
+        [
+          "/consulting/api-653-tank-inspector-services",
+          "API 653 tank inspection"
+        ]
+      ]
+    },
+    {
+      "id": "spanish-rules-cartagena",
+      "h": "Spanish and Murcian rules that frame the plan",
+      "p": [
+        "Pressure equipment in service in Spain falls under Royal Decree 809/2021, which approved the pressure equipment regulation and its supplementary technical instructions. For refineries and petrochemical plants, ITC EP-3 sets inspection levels and maximum intervals by equipment class, splits the work between the user's own independent inspection service and an authorised control body (organismo de control habilitado), and allows levels or intervals to change where operating experience or advanced non-destructive testing justifies it, subject to a favourable control body report under the regulation's procedure. An RBI study gives the evidence for such a request; it does not change a statutory date on its own.",
+        "Petroleum storage parks follow the petroleum installations regulation and its technical instruction MI-IP02, which sets design rules and periodic reviews and inspections for storage installations. Chemical storage falls under the chemical storage regulation and its own instructions. Sites holding dangerous substances above the thresholds are covered by Royal Decree 840/2015, which transposes the Seveso III Directive, and the Región de Murcia keeps an external emergency plan for the chemical sites in the Escombreras valley. Day-to-day enforcement of industrial safety rests with the regional government's industry authority. The Spain country page explains the national framework in more detail."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/spain",
+          "RBI in Spain"
+        ]
+      ]
+    },
+    {
+      "id": "remote-study-cartagena",
+      "h": "How the study runs for a Cartagena site",
+      "p": [
+        "The study begins with a data request sent in English with Spanish document titles where the site uses them: P&IDs, process flow diagrams, heat and material balances, equipment datasheets, manufacturer's data and conformity documents, the inspection plan and its last results, thickness records, process chemistry and the integrity operating windows already in force. Documents in Spanish are reviewed as issued, and the register can be delivered with Spanish equipment descriptions retained so it maps onto the site's maintenance system.",
+        "Corrosion loops and damage mechanisms are then agreed in video workshops with operations, process, corrosion and inspection staff, scheduled inside Central European working hours. Likelihood and consequence are assessed qualitatively, semi-quantitatively or quantitatively to API RP 581, or to the operator's own RBI procedure if the site has one. The study needs no travel. Anything that has to be confirmed in the field, such as insulation condition at a support, a missing nameplate or a suspect thickness reading, goes on a written check list that the owner's inspectors or inspection contractor carry out, with the answer that would change the ranking stated next to each item."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/remote-rbi",
+          "Remote RBI studies"
+        ],
+        [
+          "/inspection/risk-based-inspection/quantitative-rbi-api-581",
+          "Quantitative RBI to API 581"
+        ]
+      ]
+    },
+    {
+      "id": "turnaround-planning",
+      "h": "Using the plan for turnarounds and statutory inspections",
+      "p": [
+        "Refinery units in the valley are opened in planned turnarounds, and statutory internal inspections for most vessels have to fall inside them. The risk register is most useful when it is ready well before the work list is frozen: it shows which vessels can safely move to the following turnaround on risk grounds, subject to the regulatory maximum, and which ones need an internal inspection or a different technique now. Piping circuits are given coverage and method by damage mechanism, so that on-stream thickness work can be done before the shutdown and the turnaround is kept for what really needs an opened unit.",
+        "Where damage is found during the turnaround, the remaining-strength or fitness-for-service assessment stays with the owner's engineer; Atlantis does not perform API 579 assessments. The register is updated with the new findings and any change in damage rate after the event."
+      ],
+      "links": [
+        [
+          "/inspection/turnarounds-shutdowns",
+          "Turnaround and shutdown inspection"
+        ]
+      ]
+    },
+    {
+      "id": "decisions-and-limits",
+      "h": "Who signs off, and what the study leaves to others",
+      "p": [
+        "The inspection intervals that go into the site's plan are approved by the owner's own inspection service and, where ITC EP-3 or another instruction requires it, by an authorised control body and the regional authority. Atlantis prepares the risk assessment and the recommended plan; it is not the inspector of record, it does not act as a control body, and it signs no regulatory certificate. Its role is to make the evidence behind each interval clear enough that the people who do sign can defend it.",
+        "The report states its own limits: which items were assessed with complete data, which rely on assumptions listed in the data-gap log, and which events, such as a new crude type, a change of tank service or a breach of an operating window, should trigger a reassessment before the next scheduled review."
+      ]
+    }
+  ],
+  "codes": [
+    "API RP 580 (risk-based inspection)",
+    "API RP 581 (RBI methodology)",
+    "ASME PCC-3 (inspection planning using risk-based methods)",
+    "API RP 571 (damage mechanisms)",
+    "API RP 583 (corrosion under insulation and fireproofing)",
+    "API RP 584 (integrity operating windows)",
+    "API RP 941 (high temperature hydrogen attack)",
+    "API 510, API 570 and API 653",
+    "Royal Decree 809/2021 and ITC EP-3 (refineries and petrochemical plants)",
+    "ITC MI-IP02 (petroleum storage parks)",
+    "Royal Decree 840/2015 (Seveso III in Spain)"
+  ],
+  "deliverables": [
+    "Facility map of process units, tank farms, jetties and transfer lines in scope",
+    "Corrosion loop drawings and damage mechanism assignment per loop",
+    "RBI register with likelihood, consequence and risk per item, cross-referenced to ITC EP-3 class and statutory dates",
+    "Recommended inspection plan per item: technique, coverage, effectiveness and due date",
+    "Tank ranking with change-of-service history",
+    "Baseline survey plan for recently built units",
+    "Field check list for the owner's inspectors",
+    "Data-gap log, reassessment triggers and final RBI report"
+  ],
+  "industries": [
+    "Refining",
+    "Lube base oils",
+    "Renewable fuels",
+    "LNG import and regasification",
+    "Fuel and chemical terminals",
+    "LPG storage",
+    "Power generation"
+  ],
+  "faqs": [
+    {
+      "q": "Can an RBI study extend the intervals set by ITC EP-3?",
+      "a": "Not on its own authority. ITC EP-3 sets maximum intervals by class and allows changes to levels or intervals only through the regulation's procedure, with a favourable report from an authorised control body. A risk study supplies the technical case: active damage mechanisms, measured rates, inspection effectiveness and consequence. Your inspection service decides whether to use that case, and the register shows clearly where risk supports the current interval and where it argues for an earlier inspection."
+    },
+    {
+      "q": "Do you need to visit Cartagena to do the study?",
+      "a": "No. The study is delivered remotely from documents in a shared data room and from video workshops with your staff. Checks that need someone on site are written up as a field list for your own inspectors or inspection contractor, with the reason for each check and the effect its result would have on the ranking, so the work can fit into normal rounds or a planned shutdown."
+    },
+    {
+      "q": "How is the renewable fuels unit handled when it has almost no inspection history?",
+      "a": "Its likelihood of failure is built from the licensor's material selection basis, the actual feed and water chemistry, process monitoring data and the design corrosion allowance. Because measured rates are not yet available, the plan recommends early baseline thickness and condition surveys at the points the damage mechanism review identifies, so the next assessment can replace assumptions with data."
+    },
+    {
+      "q": "Which damage mechanisms tend to dominate on the coast at Escombreras?",
+      "a": "Outside the process, marine atmospheric corrosion from salt that rain seldom removes, corrosion at pipe supports, corrosion under insulation on cycling or intermittent lines, and chloride cracking of insulated stainless steel. Inside the process, sulphidation, ammonium bisulphide, wet H2S damage and hot hydrogen effects lead the refinery list, with fatigue on the coke drums and floor corrosion in the tank farms."
+    },
+    {
+      "q": "Can the study cover LNG tanks and vaporisers as well as refinery equipment?",
+      "a": "Yes, as separate populations with their own criteria. LNG tanks are judged mainly on insulation behaviour, boil-off trends, foundation heating and settlement records and nozzle condition rather than wall loss, while seawater vaporisers and send-out piping get damage mechanisms of their own. The terminal operator's procedures and the gas system rules stay in charge of the inspection decisions."
+    },
+    {
+      "q": "Can you work from our existing RBI software and register?",
+      "a": "Yes. Many refineries already hold their RBI in a commercial package. We work from exports of the existing register, review the corrosion loops, damage mechanisms and consequence inputs, and return an updated register and plan in a form your team can load back. We do not require you to change tools, and we do not keep the RBI model in any Atlantis system."
+    },
+    {
+      "q": "Who approves the final intervals?",
+      "a": "Your own inspection service, which ITC EP-3 requires to be independent of production and maintenance, together with an authorised control body and the regional authority where the regulation requires their involvement. Atlantis is never the inspector of record or a control body. Our report sets out the evidence, the assumptions and the triggers that would reopen each recommendation."
+    }
+  ],
+  "related": [
+    [
+      "/inspection/risk-based-inspection",
+      "Risk-based inspection services"
+    ],
+    [
+      "/inspection/risk-based-inspection/spain",
+      "RBI in Spain"
+    ],
+    [
+      "/inspection/risk-based-inspection/storage-tank-rbi",
+      "Storage tank RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/piping-rbi",
+      "Piping RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/pressure-vessel-rbi",
+      "Pressure vessel RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/damage-mechanism-review",
+      "Damage mechanism review"
+    ],
+    [
+      "/inspection/risk-based-inspection/rbi-revalidation-audit",
+      "RBI revalidation and audit"
+    ],
+    [
+      "/standards/api-580",
+      "API 580 explained"
+    ],
+    [
+      "/standards/api-581",
+      "API 581 explained"
+    ],
+    [
+      "/inspection/asset-integrity-services",
+      "Asset integrity services"
+    ],
+    [
+      "/contact",
+      "Contact Atlantis"
+    ]
+  ],
+  "sources": [
+    {
+      "fact": "Repsol Cartagena refinery 220,000 b/d; 2011 expansion with ~30 new units incl. hydrocracker, coker, vacuum, hydrogen plants, desulphurisation; crude received at Escombreras dock; ILBOC JV (SK Lubricants 70%, Repsol 30%) base oils since Oct 2014",
+      "url": "https://www.nsenergybusiness.com/projects/repsol-cartagena-refinery/"
+    },
+    {
+      "fact": "Cartagena renewable fuels plant (C43) operable April 2024, 250,000 t/y renewable diesel and SAF from ~300,000 t/y waste lipids such as UCO, Axens Vegan hydrotreating",
+      "url": "https://ogj.com/energy-transition/article/55002061/repsols-cartagena-refinery-starts-up-spains-first-industrial-scale-biofuels-plant"
+    },
+    {
+      "fact": "Enagás Cartagena LNG terminal: 5 tanks, 587,000 m3 LNG, two docks (266,000 and 4,000 m3), 3 truck bays, seawater evaporators (tank containment type not stated, so not claimed)",
+      "url": "https://www.enagas.es/content/dam/enagas/en/files/enagas-communication-room/publications/otras-publicaciones/lng-terminals-brochure.pdf"
+    },
+    {
+      "fact": "Escombreras valley establishments under RD 840/2015 in the Murcia PLANQUIES plan: Alkion, Exolum, Enagás Transporte, Tancar, Fomdesa, Masol Cartagena Biofuel, Química del Estroncio, Repsol Butano, Repsol refinery, Terminal Logística de Cartagena, Vertex, Terlocar; Fomdesa and Vertex not named on the page (activity not verified)",
+      "url": "https://transparencia.carm.es/wres/transparencia/doc/Consejo_Gobierno/2023-12-21/punto_02_planquies.pdf"
+    },
+    {
+      "fact": "Hafesa Cartagena terminal at Escombreras port: five tanks, 110,000 m3, connected to Exolum network (Nov 2025)",
+      "url": "https://www.vozpopuli.com/economia/empresas/hafesa-amplia-hasta-660000-m3-capacidad-almacenamiento-nuevas-plantas-cartagena-malaga.html"
+    },
+    {
+      "fact": "Iberdrola combined cycle Escombreras",
+      "url": "https://www.iberdrolaespana.com/documents/d/sesp/emas_cc_escombreras"
+    },
+    {
+      "fact": "ENGIE Cartagena SL environmental statement 2024",
+      "url": "https://www.engie.es/wp-content/uploads/2026/04/231418-DMA-ENGIE-CARTAGENA-SL-2024_firmado.pdf"
+    },
+    {
+      "fact": "ITC EP-3 refineries and petrochemical plants: user's own independent inspection service and control bodies by class and level; changes to levels/intervals with favourable control body report",
+      "url": "https://normatia.com/es/normativa/equipos-presion-itc/2025/instruccion-tecnica-complementaria-itc-ep-3-refinerias-de-petroleos-y-plantas/"
+    },
+    {
+      "fact": "Royal Decree 809/2021 pressure equipment regulation",
+      "url": "https://www.boe.es/eli/es/rd/2021/09/21/809"
+    },
+    {
+      "fact": "ITC MI-IP02 storage parks (RD 1562/1998 modification of RD 2085/1994)",
+      "url": "https://boe.gob.es/boe/dias/1998/08/08/pdfs/A27124-27150.pdf"
+    },
+    {
+      "fact": "Cartagena expansion units: hydrocracker 2.5 Mt/y, coker 3 Mt/y, vacuum distillation, hydrogen production, desulphurisation",
+      "url": "https://www.offshore-technology.com/projects/cartagena-refinery/"
+    },
+    {
+      "fact": "Cartagena coker is a delayed coker (53,000 b/sd delayed coker unit)",
+      "url": "https://www.ogj.com/refining-processing/article/17267254/repsol-ypf-to-build-coker-complex-at-cartegena-refinery"
+    },
+    {
+      "fact": "ITC EP-3 Art. 6.6 modification with favourable report from organismo de control habilitado; Art. 9.2 independence of inspection service",
+      "url": "https://normatia.com/es/normativa/equipos-presion-itc/2025/instruccion-tecnica-complementaria-itc-ep-3-refinerias-de-petroleos-y-plantas/"
+    }
+  ]
+}

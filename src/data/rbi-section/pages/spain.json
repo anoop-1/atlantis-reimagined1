@@ -1,0 +1,308 @@
+{
+ "title": "Risk-Based Inspection in Spain: ITC EP-3, MI-IP and APQ Tanks",
+ "description": "How an RBI study fits Spain's pressure equipment rules, the refinery ITC EP-3, MI-IP storage depots and APQ chemical tanks, delivered remotely by Atlantis.",
+ "h1": "Risk-based inspection for Spanish refineries, petrochemical sites and storage depots",
+ "eyebrow": "Risk-based inspection in Spain",
+ "intro": "Spanish plants answer to a national pressure equipment regulation, a refinery-specific technical instruction, separate rules for petroleum depots and chemical storage, and seventeen regional industry departments that apply them. This page is for inspection heads, integrity engineers and plant managers at Spanish refineries, petrochemical complexes, Exolum-connected depots and independent terminals. It explains where a risk-based inspection study can carry weight under Spanish law, what the organismo de control and the comunidad autónoma expect to see, and how Atlantis runs the study remotely while the plant's own inspectors carry out every check on site.",
+ "highlights": [
+  {
+   "h": "The ITC sets the frame",
+   "p": "In a refinery or petrochemical plant, ITC EP-3 classifies each pressure item, decides who inspects it at each level and sets the longest period allowed. Risk ranking works inside that frame: it sharpens what each inspection looks for and builds the evidence for any formal request to change a level or period."
+  },
+  {
+   "h": "Equivalent safety is the test",
+   "p": "The refinery instruction lets inspection levels or periods be modified when operating experience or special non-destructive techniques give equivalent safety, following the procedure in the general regulation and with a favourable report from an authorised organismo de control. A documented risk study is the natural file for that case."
+  },
+  {
+   "h": "No travel, local checks",
+   "p": "The whole study runs from documents, data exports and video workshops. Walkdowns, thickness readings and condition checks that close data gaps are carried out by the owner's inspectors or the contractors the plant already uses, against a field list the study team writes."
+  }
+ ],
+ "sections": [
+  {
+   "id": "legal-frame",
+   "h": "The rulebooks behind a Spanish inspection plan",
+   "p": [
+    "Pressure equipment in service in Spain falls under Real Decreto 809/2021, which approved the current Reglamento de equipos a presión and its complementary technical instructions. The general regulation sets three inspection levels, defines who may carry out each one and gives maximum periods by equipment category and fluid group. Seven instructions then adapt those rules to particular settings: boilers (EP-1), power stations (EP-2), refineries and petrochemical plants (EP-3), cryogenic vessels (EP-4), breathing apparatus cylinders (EP-5), transportable pressure equipment (EP-6) and, new in this regulation, LNG terminals (EP-7).",
+    "Storage outside the pressure rules has its own texts. Petroleum product installations follow Real Decreto 2085/1994 and its technical instructions, the MI-IP series, with MI-IP01 covering refineries and MI-IP02 covering storage parks. Chemical storage follows the Reglamento de almacenamiento de productos químicos approved by Real Decreto 656/2017 and its MIE-APQ instructions. Major-accident duties come from Real Decreto 840/2015, which transposed the Seveso III Directive. An RBI study that ignores any of these produces a plan the plant cannot adopt without rework."
+   ],
+   "table": {
+    "head": [
+     "Equipment family",
+     "Main Spanish rule",
+     "Who carries out the statutory checks",
+     "Where RBI adds weight"
+    ],
+    "rows": [
+     [
+      "Vessels, columns, exchangers and piping in a refinery or petrochemical plant",
+      "Real Decreto 809/2021 with ITC EP-3",
+      "The user's own qualified inspector for the lower levels and classes; an authorised organismo de control for the higher ones",
+      "Inspection scope per item, and the technical file for a request to modify a level or period"
+     ],
+     [
+      "Boilers and fired heaters producing steam",
+      "ITC EP-1, or the general regulation where the item sits outside an ITC",
+      "Installer companies or an organismo de control, by level",
+      "Ranking tube and drum damage so that out-of-service work targets the right zones"
+     ],
+     [
+      "Pressure equipment at LNG terminals",
+      "ITC EP-7",
+      "As set by the instruction for each class",
+      "Cryogenic service, insulation condition and send-out piping priorities"
+     ],
+     [
+      "Atmospheric tanks in petroleum storage parks",
+      "Real Decreto 2085/1994, ITC MI-IP02",
+      "An organismo de control for the periodic inspection",
+      "Internal inspection timing and floor and shell priorities between statutory visits"
+     ],
+     [
+      "Chemical storage tanks and containers",
+      "Real Decreto 656/2017, MIE-APQ instructions",
+      "Periodic reviews and inspections as each instruction sets them",
+      "Grouping tanks by product, material and degradation so effort follows risk"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "itc-ep-3",
+   "h": "ITC EP-3 in practice: classes, own inspectors and the inspection manual",
+   "p": [
+    "The refinery instruction sorts pressure equipment into five classes using the product of maximum allowable pressure and volume together with the fluid group, with class 1 the most hazardous. The class drives who does what. The user's own qualified inspector, an inspector propio, carries out the in-service external inspections across the classes and the internal inspections on the lower ones, while an authorised organismo de control takes the internal inspections and pressure tests on the higher classes and on special equipment.",
+    "The instruction also asks the user to keep an inspection manual describing the organisation, personnel qualification, procedures and an inspection programme that meets the regulatory deadlines, and it requires the inspection service to be independent of production and maintenance. That independence matters for an outside study: the RBI work is input to the plant's own inspection service, which owns the programme and answers for it.",
+    "Piping larger than DN 50 with a PS×DN product above 1,000 needs at least a level B inspection on a period set by fluid group (six, ten or twelve years), carried out by the own inspector or an organismo de control; a pressure test is not mandatory and the line need not be opened for an internal examination unless a test calls for it. The text also expects corrosion margins to be tracked, residual-life prediction from wall-thickness records is encouraged, and corrosion under insulation, stress corrosion and erosion have to be considered. Those are exactly the questions a corrosion loop review answers, which is why piping is often where Spanish refineries see the quickest use of an RBI study."
+   ]
+  },
+  {
+   "id": "modifying-periods",
+   "h": "Changing an inspection level or period: building the equivalent-safety case",
+   "p": [
+    "ITC EP-3 does not name risk-based inspection. What it does contain is a route to modify inspection levels or periods where operating experience, or special non-destructive techniques, give a level of safety equivalent to the standard regime. The change follows the procedure in article 12 of the general regulation and needs a favourable report from an authorised organismo de control. The industry department of the comunidad autónoma where the plant sits is the authority that oversees its pressure equipment and receives the certificates of the out-of-service inspections, so the plant should confirm with it how such a request is handled.",
+    "A risk study prepared to API RP 580, with the probability and consequence basis traceable item by item, is a strong way to present that case, but it is not an automatic pass. The file has to show the damage mechanisms, the inspection history that supports the predicted rate, the inspection effectiveness proposed in place of the default internal visit, and the triggers that would pull the item back to the standard period. Atlantis writes the technical part of that file for the plant's inspection service to submit; the organismo de control forms its own opinion, and the change stands or falls under the regulation's procedure."
+   ],
+   "list": [
+    "Items where on-stream techniques such as corrosion mapping or phased array can replace an internal visit with equivalent detection",
+    "Equipment in clean, dry service with a long, consistent thickness record",
+    "Exchangers and drums whose internal entry adds hazard without adding much information",
+    "Groups of identical items where one inspected representative can stand for the rest, with the logic written down"
+   ]
+  },
+  {
+   "id": "storage-tanks",
+   "h": "Petroleum depots and chemical tanks: MI-IP02, APQ and the tank codes",
+   "p": [
+    "In a petroleum storage park the statutory frame is MI-IP02, under which an organismo de control carries out a periodic inspection of the installation on a fixed cycle. That inspection checks the installation against the instruction; it does not tell the owner when each tank floor needs to come out of service or which shell courses are thinning fastest. Most Spanish depot operators fill that gap with an international tank code, usually API 653 or EEMUA 159, and a risk-based study is how the internal inspection dates in that code get set and defended.",
+    "Under API 653 a validated RBI assessment, reviewed at least every ten years, can set the internal inspection interval. The study ranks each tank on floor and annular plate corrosion, shell and roof condition, product, foundation and leak consequence, including proximity to watercourses or the sea, which weighs heavily at coastal depots. Chemical storage under the APQ rules is handled the same way: the APQ periodic reviews and inspections stay as the regulation sets them, and the study decides where the technical inspection effort inside that schedule should go."
+   ]
+  },
+  {
+   "id": "capacity",
+   "h": "Where Spain's refining, petrochemical and storage capacity sits",
+   "p": [
+    "Spain runs eight crude refineries. Repsol operates five of them, at Cartagena on the Murcia coast, Tarragona in Catalonia, Puertollano inland in Castilla-La Mancha, A Coruña in Galicia and, through Petronor, near Bilbao in the Basque Country. Moeve, the name Cepsa adopted in 2024, operates the San Roque refinery on the Bay of Algeciras and the La Rábida refinery at Huelva. bp runs the Castellón refinery on the Valencian coast. Large petrochemical clusters sit beside several of them, with Tarragona home to a large chemical park and Huelva and Puertollano carrying their own derivative plants.",
+    "The product logistics backbone is Exolum, the name CLH took in 2021, whose pipeline network links the peninsular refineries and the main import ports to its inland storage plants and airport facilities. Strategic stocks are the responsibility of CORES, the strategic reserves corporation, much of whose stock is held in storage owned by others. Independent tank terminals cluster at the ports of Algeciras, Barcelona, Tarragona, Valencia, Huelva, Cartagena and Bilbao. The country page for an RBI programme in Spain therefore spans refinery units, chemical plants, a long inland pipeline-fed depot chain and coastal bulk terminals."
+   ]
+  },
+  {
+   "id": "damage",
+   "h": "What Spanish assets push up the risk register",
+   "p": [
+    "Climate varies more across Spain than visitors expect, and the register should reflect it. Coastal plants in Andalusia, Murcia, Valencia and Catalonia combine salt-laden air with high summer temperatures, which drives external corrosion of uninsulated steel and corrosion under insulation on piping that cycles through the dew point. Plants on the Atlantic and Cantabrian coasts at A Coruña and Bilbao see wetter conditions for more of the year, so insulation stays damp longer. Puertollano, inland on a high plateau, has cold winters and hot summers, which matters for thermal cycling of tanks and for supports."
+   ],
+   "list": [
+    "Sour water, amine and hydroprocessing effluent systems where wet H2S cracking and ammonium bisulfide corrosion concentrate",
+    "Crude and vacuum units processing a varied import slate, with high-temperature sulfidation and naphthenic acid corrosion to rank",
+    "Long product pipelines and depot manifolds where dead legs and low-flow sections are easy to miss",
+    "Tank floors and annular plates at older coastal depots, with soil-side and underside corrosion that only floor scanning finds",
+    "Units being converted for biofuels, renewable hydrogen or new feedstocks, whose damage mechanism assignment no longer matches the original design"
+   ]
+  },
+  {
+   "id": "what-owners-ask",
+   "h": "What Spanish owners typically ask an outside RBI team to do",
+   "p": [
+    "Requests from Spanish plants tend to fall into a few patterns. Inspection services with a mature programme want a second opinion on corrosion loops and damage mechanisms before a major turnaround, or a revalidation of an RBI study that has drifted since the unit's last revamp. Others want the technical file behind a request to modify inspection periods under ITC EP-3. Depot and terminal operators usually want a risk ranking of their tank population so that internal inspections are sequenced across several years instead of bunching.",
+    "Many plants already hold an RBI model in commercial software and simply lack the people to update it. In that case the study works from the plant's exports and returns updated data in the same structure, so the inspection service does not have to change its tools. Where the plant has no formal study, the work starts from the equipment register and inspection records and builds the model in whatever form the owner wants to keep."
+   ]
+  },
+  {
+   "id": "remote-delivery",
+   "h": "Running the study from Hyderabad and Houston for a Spanish plant",
+   "p": [
+    "Mainland Spain sits a few hours behind India and several hours ahead of the US Gulf Coast, so the working day overlaps with Hyderabad in the morning and with Houston in the afternoon. Workshops with operations, process, corrosion and inspection staff are booked in the Spanish morning, and data queries raised overnight are answered before the plant starts work. Documents arrive through a shared data room: P&IDs, process flow diagrams, heat and material balances, datasheets and manufacturer's records, inspection reports and thickness history, process chemistry and integrity operating windows.",
+    "Records in Spanish, Catalan or Basque are handled as they are; the study team builds a glossary for terms such as nivel de inspección, inspector propio, organismo de control and placa de inspecciones periódicas, and the report can be issued in English, Spanish or both. When damage is found that needs a fitness-for-service assessment to API 579-1, that assessment stays with the owner's engineer; it is not part of the Atlantis study."
+   ]
+  },
+  {
+   "id": "who-decides",
+   "h": "Who approves what, once the study is delivered",
+   "p": [
+    "The study proposes; Spanish law decides who disposes. The plant's inspection service adopts the inspection plan into its manual and programme. The organismo de control carries out the statutory inspections it is responsible for and gives its own report on any request to change a level or period. The industry department of the comunidad autónoma oversees the plant's compliance and receives the level B and level C inspection certificates; it is the body to ask how a change to a level or period will be handled in that region. Atlantis is not an organismo de control, does not sign statutory inspections and does not act as inspector of record for any item.",
+    "That division protects the plant. A study written to be read by an organismo de control and a regional engineer, with every assumption visible, is more useful than one written to persuade, because the people who sign the certificates have to be able to repeat the reasoning without the authors in the room."
+   ]
+  }
+ ],
+ "codes": [
+  "Real Decreto 809/2021, Reglamento de equipos a presión, and its ITC EP-1 to EP-7",
+  "ITC EP-3 (refineries and petrochemical plants)",
+  "Real Decreto 2085/1994, Reglamento de instalaciones petrolíferas, ITC MI-IP01 and MI-IP02",
+  "Real Decreto 656/2017, Reglamento de almacenamiento de productos químicos (MIE-APQ)",
+  "Real Decreto 840/2015 (Seveso III, Directive 2012/18/EU)",
+  "UNE 192011 series (inspection of pressure equipment)",
+  "Pressure Equipment Directive 2014/68/EU",
+  "API RP 580 and API RP 581 (risk-based inspection)",
+  "API RP 571 (damage mechanisms)",
+  "API 510, API 570 and API 653",
+  "ASME PCC-3 and EEMUA 159"
+ ],
+ "deliverables": [
+  "Equipment, piping and tank register tagged with its Spanish rule, ITC class and the party responsible for each statutory level",
+  "Corrosion loops and damage mechanisms assigned to API RP 571",
+  "Probability and consequence ratings with their basis, and a risk ranking",
+  "Inspection plan per item: technique, coverage, effectiveness and due date, shown beside the regulatory maximum",
+  "Technical file supporting any request to modify an inspection level or period under ITC EP-3",
+  "CML and TML optimisation for piping circuits",
+  "Data-gap log and field check list for the owner's inspectors",
+  "Reassessment triggers and a study report in English, Spanish or both"
+ ],
+ "industries": [
+  "Refineries",
+  "Petrochemical and chemical plants",
+  "Petroleum product depots and pipeline storage",
+  "Independent port tank terminals",
+  "LNG and gas installations"
+ ],
+ "faqs": [
+  {
+   "q": "Does Spanish law recognise risk-based inspection?",
+   "a": "Not by name. The pressure equipment regulation and ITC EP-3 work through fixed levels, classes and maximum periods, but the refinery instruction allows a level or period to be modified when operating experience or special non-destructive techniques give equivalent safety, through the procedure in the general regulation and with a favourable report from an authorised organismo de control. A well documented RBI study is the usual way to build that case. Inside the standard periods, risk ranking still decides what each inspection looks for and where."
+  },
+  {
+   "q": "Can Atlantis act as our organismo de control or inspector propio?",
+   "a": "No. Statutory inspections stay with the plant's own qualified inspectors and the authorised organismo de control the plant has appointed, and the comunidad autónoma remains the authority. Atlantis prepares the risk study, the inspection plan and the technical file, and it supports the inspection service in answering questions from the inspection body. It does not sign certificates, mark plates or act as inspector of record."
+  },
+  {
+   "q": "Which authority would read a request to change an inspection period?",
+   "a": "The request follows the procedure in article 12 of the pressure equipment regulation and needs a favourable report from an authorised organismo de control. The industry department of the comunidad autónoma where the plant is located oversees the plant's pressure equipment and receives the level B and level C certificates, so it is the body to consult on how the request will be handled. Practice differs a little between regions, so the technical file should be written to stand on its own: damage mechanisms, inspection history, proposed technique and effectiveness, and the triggers that would return the item to the standard regime."
+  },
+  {
+   "q": "Our depot follows MI-IP02. What does an RBI study add?",
+   "a": "MI-IP02 sets the periodic inspection of the storage installation by an organismo de control. It does not set an internal inspection date for each tank floor or rank the tanks against each other. The study does that, usually under API 653 or EEMUA 159, so internal inspections are spread across the depot by risk and the statutory visits find a programme already in order."
+  },
+  {
+   "q": "Does anyone need to travel to Spain for the study?",
+   "a": "No. The study is delivered remotely from documents, data exports and video workshops. Any walkdown, thickness reading or verification of the equipment register is carried out by the plant's own inspectors or its usual inspection contractors, working from a field check list prepared as part of the study."
+  },
+  {
+   "q": "Our records and procedures are in Spanish. Is that a problem?",
+   "a": "No. The study works from the documents as they exist, including inspection manuals, organismo de control certificates and regional correspondence in Spanish or a co-official language. A glossary keeps terms consistent, and the final report can be issued in Spanish, English or both so that the inspection service, the inspection body and any corporate integrity team abroad all read the same thing."
+  },
+  {
+   "q": "We already run RBI in commercial software. Can you work inside it?",
+   "a": "Yes. Many Spanish plants hold their model in a commercial RBI package. The study works from the plant's exports, updates corrosion loops, mechanisms, rates and consequence inputs, and returns the data in the same structure for the inspection service to load. No change of software is needed, and no Atlantis software is used to calculate risk."
+  },
+  {
+   "q": "Can the study cover units converted for biofuels or hydrogen?",
+   "a": "Yes, and those units are where an outdated register is most likely. A change of feedstock or service can introduce new mechanisms such as high-temperature hydrogen attack, chloride or organic acid corrosion and different fouling behaviour. The study reassigns mechanisms from the new process data, flags items whose material selection deserves a closer look and resets inspection plans accordingly."
+  }
+ ],
+ "related": [
+  [
+   "/inspection/risk-based-inspection",
+   "Risk-based inspection services"
+  ],
+  [
+   "/inspection/risk-based-inspection/remote-rbi",
+   "Remote RBI studies"
+  ],
+  [
+   "/inspection/risk-based-inspection/pressure-vessel-rbi",
+   "RBI for pressure vessels"
+  ],
+  [
+   "/inspection/risk-based-inspection/piping-rbi",
+   "RBI for piping"
+  ],
+  [
+   "/inspection/risk-based-inspection/storage-tank-rbi",
+   "RBI for storage tanks"
+  ],
+  [
+   "/inspection/risk-based-inspection/damage-mechanism-review",
+   "Damage mechanism review"
+  ],
+  [
+   "/inspection/risk-based-inspection/rbi-revalidation-audit",
+   "RBI revalidation and audit readiness"
+  ],
+  [
+   "/inspection/risk-based-inspection/france",
+   "RBI in France"
+  ],
+  [
+   "/standards/api-580",
+   "API 580 explained"
+  ],
+  [
+   "/standards/api-571",
+   "API 571 damage mechanisms"
+  ],
+  [
+   "/contact",
+   "Contact Atlantis"
+  ]
+ ],
+ "sources": [
+  {
+   "fact": "RD 809/2021 ITC list EP-1 to EP-7, inspection levels A/B/C, OCA vs installer roles, comunidad autónoma role, UNE 192011",
+   "url": "https://www.insst.es/documents/d/portal-insst/tema-39-el-real-decreto-809_2021-por-el-que-se-aprueba-el-reglamento-de-equipos-a-presion-y-sus-itc"
+  },
+  {
+   "fact": "RD 809/2021 official text",
+   "url": "https://www.boe.es/eli/es/rd/2021/09/21/809"
+  },
+  {
+   "fact": "ITC EP-3: five classes, inspector propio vs OC, inspection manual, independence of inspection service, Art. 6.6 modification of levels/periods with authorisation and favourable OC report, piping CUI/erosion/residual life",
+   "url": "https://normatia.com/es/normativa/equipos-presion-itc/2025/instruccion-tecnica-complementaria-itc-ep-3-refinerias-de-petroleos-y-plantas/"
+  },
+  {
+   "fact": "MI-IP02 periodic inspection by OCA; APQ periodic reviews and inspections; ITC EP-3 inspections by OC or own inspector",
+   "url": "https://www.bureauveritas.es/sites/g/files/zypfnx391/files/media/document/Inspecciones-reglamentarias-seguridad-industrial-2022.pdf"
+  },
+  {
+   "fact": "RD 2085/1994 Reglamento de instalaciones petrolíferas and MI-IP02 revision (RD 1562/1998)",
+   "url": "https://www.boe.es/eli/es/rd/1994/10/20/2085"
+  },
+  {
+   "fact": "RD 656/2017 Reglamento de almacenamiento de productos químicos",
+   "url": "https://www.boe.es/eli/es/rd/2017/06/23/656"
+  },
+  {
+   "fact": "Spanish refineries and operators, CLH pipeline network and storage, CORES strategic stocks held mostly in operators' facilities",
+   "url": "https://prod.iea.org/articles/spain-oil-security-policy"
+  },
+  {
+   "fact": "Cepsa rebranded as Moeve (2024)",
+   "url": "https://argusmedia.com/en/news-and-insights/latest-market-news/2623268-cepsa-rebrands-to-moeve-to-reflect-sustainability-shift"
+  },
+  {
+   "fact": "CLH became Exolum (2021)",
+   "url": "https://www.hydrocarbonengineering.com/tanks-terminals/03032021/clh-becomes-exolum/"
+  },
+  {
+   "fact": "ITC EP-3 Art. 3 classes 1-5 (class 1 most hazardous); Art. 6.2 own inspector/OC by class; Art. 6.3 piping DN>50 and PS×DN>1000 level B every 6/10/12 years, level C not mandatory; Art. 6.6 modification of levels/periods under Art. 12 of the Reglamento with favourable report of an organismo de control habilitado (authorising body not named in the ITC); Art. 9.2 manual and independence; Art. 9.3 corrosion margins, residual life, CUI, erosion",
+   "url": "https://normatia.com/es/normativa/equipos-presion-itc/2025/instruccion-tecnica-complementaria-itc-ep-3-refinerias-de-petroleos-y-plantas/"
+  },
+  {
+   "fact": "MI-IP02 storage parks: periodic inspection by OCA every 10 years; EP-3 piping level B by OC or own inspector",
+   "url": "https://www.bureauveritas.es/sites/g/files/zypfnx391/files/media/document/Inspecciones-reglamentarias-seguridad-industrial-2022.pdf"
+  },
+  {
+   "fact": "Cepsa becomes Moeve (announced October 2024)",
+   "url": "https://www.moeveglobal.com/stfls/corporativo/FICHEROS/np-cepsa-is-becoming-moeve.pdf"
+  }
+ ]
+}

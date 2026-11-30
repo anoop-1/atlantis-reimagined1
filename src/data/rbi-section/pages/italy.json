@@ -1,0 +1,379 @@
+{
+ "title": "Risk-Based Inspection in Italy: DM 329/2004, RBI and Seveso",
+ "description": "How an RBI study fits Italian periodic verifications under DM 329/2004, the Article 10 interval route, UNI 11325-8 and Seveso sites, delivered remotely.",
+ "h1": "Risk-based inspection for Italian refineries, biorefineries, chemical plants and depots",
+ "eyebrow": "Risk-based inspection in Italy",
+ "intro": "Italian operators inherit a deterministic system: tables in a 2004 ministerial decree fix how often each pressure vessel, boiler and pipe is verified, and a public body or an authorised one carries out the checks. This page is for inspection heads, maintenance engineers and integrity managers at Italian refineries, biorefineries, chemical sites and depots. It explains where a risk-based inspection study adds value inside that system, the derogation route that lets risk set a different interval, how Seveso inspectors read the evidence, and how Atlantis runs the study from abroad while the site's own inspectors do every field check.",
+ "highlights": [
+  {
+   "h": "Tables first, risk inside them",
+   "p": "Until a derogation is authorised, the intervals in Annexes A and B of DM 329/2004 stand. A risk-based study still earns its place within them, because it decides what each verification looks for, which technique it uses and where the inspector should spend the shutdown."
+  },
+  {
+   "h": "A national route for different intervals",
+   "p": "Article 10, paragraph 5 of the decree lets a user apply alternative inspections and different periods with ministerial authorisation and a technical report. UNI 11325-8:2025 now describes how an RBI study can support that request, adapting EN 16991 to Italian law."
+  },
+  {
+   "h": "Italian records stay Italian",
+   "p": "Libretti matricolari, verbali di verifica, thickness surveys and dossiers of construction usually arrive in Italian. The team reads them as they are, keeps the original terms beside the code terminology and writes the report in English, Italian or both."
+  }
+ ],
+ "sections": [
+  {
+   "id": "legal-frame",
+   "h": "The legal frame for pressure equipment in service",
+   "p": [
+    "Design and manufacture of new pressure equipment follow the Pressure Equipment Directive, transposed in Italy by legislative decree. Once the equipment is installed, a different set of rules takes over. The decree of the Ministry of Productive Activities of 1 December 2004, no. 329, covers putting pressure equipment and assemblies into service and their use, including the declaration of putting into service, periodic requalification, repairs and the equipment exempted from checks. Its functions now sit with the ministry responsible for enterprise and industry.",
+    "Workplace safety law adds a second layer. Article 71 of legislative decree 81/2008 obliges the employer to submit the work equipment listed in Annex VII, which includes pressure vessels, steam generators and piping above set limits, to periodic verifications. A later ministerial decree of 11 April 2011 set out how those verifications are organised and how public and private bodies are authorised to perform them.",
+    "The practical result is that an Italian inspection plan answers to two texts at once. DM 329/2004 tells the user what kind of check is due and how often; the workplace safety framework tells the user who carries it out and how the record is kept. An RBI register that ignores either text will not survive its first review by the site's verifying body."
+   ]
+  },
+  {
+   "id": "verification-types",
+   "h": "Functional checks, integrity checks and the default periods",
+   "p": [
+    "Periodic requalification under the decree has two parts. The verifica di funzionamento confirms that the equipment still operates within the conditions declared at putting into service and that its safety accessories work. The verifica di integrità is the deeper examination, normally with an internal visit and thickness readings, that confirms the shell and its welds can still hold pressure. Annex A sets periods for vessels and assemblies and Annex B for steam and hot water generators.",
+    "The periods depend on the fluid group and category of the equipment as classified under the directive, and the user is responsible for that classification. Regional guidelines on applying the decree note that dangerous fluids in group 1 attract a two-year functional check, while group 2 fluids such as air, nitrogen and carbon dioxide move to three or four years depending on category. The manufacturer's instructions may impose shorter periods, and those take precedence over the tables."
+   ],
+   "table": {
+    "head": [
+     "Element of the Italian regime",
+     "What it fixes",
+     "What a risk-based study adds"
+    ],
+    "rows": [
+     [
+      "Annex A and Annex B of DM 329/2004",
+      "Default periods for functional and integrity verification by fluid group and category",
+      "Content of each verification: damage mechanism, technique, coverage and location"
+     ],
+     [
+      "Article 10, paragraph 3",
+      "Power of the verifying officer to require additional internal visits or integrity checks",
+      "An argued list of where extra checks are justified and where they are not"
+     ],
+     [
+      "Article 10, paragraph 5",
+      "Alternative inspections and different periods, with ministerial authorisation and a technical report",
+      "The risk analysis that forms the core of the technical report, prepared to UNI 11325-8"
+     ],
+     [
+      "Article 11 exemptions",
+      "Equipment exempt from periodic requalification, some only where corrosion is absent",
+      "Evidence on whether credible corrosion mechanisms exist for the items claimed as exempt"
+     ],
+     [
+      "Manufacturer's instructions",
+      "Shorter periods where the manufacturer requires them",
+      "Confirms the instruction is reflected in the plan and flags conflicts"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "article-10",
+   "h": "Article 10, paragraph 5: the route to risk-based intervals",
+   "p": [
+    "The derogation in Article 10, paragraph 5 is the general route in Italian pressure equipment law for replacing the tabulated periods. It accepts alternative inspections and periods that differ from the annexes for specific cases, provided they give an equivalent level of protection, respect the manufacturer's instructions and are authorised in advance by the ministry on a request from the user accompanied by an adequate technical report. A course on RBI published by ISPRA, the national environmental protection institute, presents exactly this provision as the regulatory link between RBI and integrity verifications.",
+    "UNI 11325-8, published in February 2025, gives that link a technical method. It is part 8 of the Italian series on putting pressure equipment and assemblies into service and using them, and it covers planning inspection and maintenance with RBI methodologies. According to its published summary, it adopts the risk-based inspection and maintenance guidance of EN 16991:2018, adapts it to the Italian legal framework, and can be used both to prepare the Article 10 request and to apply different periods for continuous-cycle plants and essential services where the law allows.",
+    "For an operator this means the study cannot stop at a ranking. The technical report has to show the degradation mechanisms considered, the data behind each probability rating, the consequence basis, the inspection that would reveal each threat and the reasoning for the proposed period. Atlantis prepares that analysis and the draft report content; the user signs and submits the request, and the ministry decides."
+   ],
+   "links": [
+    [
+     "/standards/api-580",
+     "API 580 explained"
+    ],
+    [
+     "/standards/api-581",
+     "API 581 explained"
+    ],
+    [
+     "/inspection/risk-based-inspection/quantitative-rbi-api-581",
+     "Quantitative RBI to API 581"
+    ]
+   ]
+  },
+  {
+   "id": "who-verifies",
+   "h": "Who carries out the verifications",
+   "p": [
+    "Checks at putting into service and, under the 2011 decree, the first periodic verification belong to INAIL, which absorbed the former ISPESL. Later periodic verifications fall to the local health authority (ASL) or, in regions that assign the function to it, the regional environmental protection agency (ARPA). The employer names a public or private body authorised under the 2011 decree, a soggetto abilitato, when it requests a verification; the authority uses that body if it cannot act itself, and if it does not act within the decree's time limits the employer chooses one from the ministry's list, so the person who arrives to witness an internal visit may come from a private organisation working on the authority's behalf.",
+    "The 2004 decree also recognises inspectorates belonging to users, which may assess repairs alongside notified bodies and the public verifiers. Large refining and chemical groups have historically organised in-house inspection departments for this purpose. Whatever the arrangement at a given site, Atlantis is not INAIL, an ASL or ARPA, a soggetto abilitato, a notified body or a user inspectorate, and it signs no verbale. Its study supplies the reasoning those parties use when they decide."
+   ]
+  },
+  {
+   "id": "seveso",
+   "h": "Seveso sites under legislative decree 105/2015",
+   "p": [
+    "Italy transposed the Seveso III directive with legislative decree 105 of 26 June 2015. For upper-tier establishments the Ministry of the Interior is the competent authority, acting through a regional technical committee in each region. That committee, the CTR, is chaired by the regional director of the national fire and rescue service and brings together fire service engineers, the regional environmental agency, INAIL, the local health authority, the region and the municipality. It examines safety reports and plans and orders the routine inspections of the safety management system. The regions are responsible for inspecting lower-tier establishments.",
+    "Inspections of the safety management system look at how the operator controls its plant, manages change and reviews its own performance, and inspection and maintenance of critical equipment are part of that evidence. ISPRA prepares the national inspection plan with the Ministry of the Interior and inspects upper-tier sites itself where no regional agency inspector is available. A risk-based register that maps each item to the accident scenarios in the safety report, and explains why the inspection programme for those items is adequate, is easier to defend in that inspection than a list of due dates.",
+    "The consistency test works in both directions. If the safety report treats loss of containment from a hydrocarbon line as a credible major accident, the RBI register should not rate the same line as low consequence without a stated reason."
+   ]
+  },
+  {
+   "id": "storage-tanks",
+   "h": "Atmospheric storage tanks",
+   "p": [
+    "Atmospheric tanks are generally outside DM 329/2004, which deals with equipment under pressure, so their inspection rests on fire prevention rules, Seveso obligations where the site is in scope, environmental permits and the owner's own maintenance system. In practice Italian depots and refinery tank farms build their programmes on international tank codes, typically API 653 for in-service inspection and EN 14015 or API 650 as the construction basis, with EEMUA 159 used by some operators.",
+    "That leaves room for a risk-based programme without a ministerial derogation, but it also means the owner carries the burden of justifying intervals. API 653 allows a risk-based internal inspection interval when the assessment is validated and reviewed at least every ten years. The study ranks floors, shells and roofs separately, records the mechanisms behind each rating, such as soil-side corrosion under the floor or water-bottom pitting, and sets out the inspection that would confirm the assumption."
+   ],
+   "links": [
+    [
+     "/inspection/risk-based-inspection/storage-tank-rbi",
+     "RBI for storage tanks"
+    ],
+    [
+     "/standards/api-653",
+     "API 653 explained"
+    ],
+    [
+     "/consulting/api-653-tank-inspector-services",
+     "API 653 tank inspection support"
+    ]
+   ]
+  },
+  {
+   "id": "capacity",
+   "h": "Where Italian refining, biorefining and storage capacity sits",
+   "p": [
+    "Eni operates crude refineries at Sannazzaro de' Burgondi in Lombardy and at Taranto in Apulia, and shares the Milazzo refinery in Sicily equally with Kuwait Petroleum Italia. IP (Italiana Petroli) owns the refineries at Trecate in Piedmont and Falconara in the Marche, and Saras, acquired by Vitol in 2024, runs Sarroch near Cagliari in Sardinia. The Priolo and Augusta area of south-east Sicily concentrates refining, petrochemicals and coastal storage, with Sonatrach owning the Augusta refinery.",
+    "Conversion is reshaping the register at several sites. Eni turned Porto Marghera in Venice and Gela into biorefineries, is converting Livorno, has taken an investment decision for a biorefinery within the Sannazzaro complex and plans another at Priolo in a joint venture with Kuwait Petroleum Italia. Versalis chemical sites at Porto Marghera, Ravenna, Brindisi and Priolo are also changing, with new plastics recycling and battery projects announced on former petrochemical land.",
+    "Gas arrives through five regasification facilities: the onshore terminal at Panigaglia near La Spezia, the Adriatic LNG gravity-based structure offshore of the Po delta, floating units off Livorno and at Piombino, where a 2026 decree-law extended the unit's stay instead of moving it offshore of Vado Ligure as first planned, and the Ravenna floating unit that entered service in 2025. Product depots follow the ports and the inland logistics corridors of the north. Facility pages for individual Italian hubs are listed in this section once they are published."
+   ]
+  },
+  {
+   "id": "damage-mechanisms",
+   "h": "Damage mechanisms an Italian register should reopen",
+   "p": [
+    "Italy's assets run from Alpine-foothill sites with cold winters to Mediterranean coasts with salt air and long hot summers. A damage mechanism review to API 571 usually returns to the following points."
+   ],
+   "list": [
+    "External corrosion and corrosion under insulation on coastal Sicilian, Sardinian, Ligurian and Adriatic units, where marine aerosol and wet insulation combine with high surface temperatures in summer.",
+    "Chloride stress corrosion cracking of austenitic stainless steel under insulation and under deposits, aggravated by coastal chlorides and fire-water testing.",
+    "Changed corrosion behaviour in units converted from crude to vegetable oils, used cooking oil and animal fats, where free fatty acids, chlorides, phosphorus and water differ from the original design service.",
+    "Hydrogen-related damage and high-temperature hydrogen attack in hydrotreaters that now run at different partial pressures, temperatures or feed slates after conversion.",
+    "Sour water, ammonium bisulfide and wet sulfide cracking in refinery effluent and gas plant circuits whose operating windows have shifted since the loops were last defined.",
+    "Soil-side corrosion of tank floors on older pads, and product-side pitting where water settles below heavy fuels and crude.",
+    "Preservation damage in units mothballed or awaiting conversion, where the register still shows the last operating service rather than the lay-up condition."
+   ],
+   "links": [
+    [
+     "/inspection/risk-based-inspection/damage-mechanism-review",
+     "Damage mechanism review"
+    ],
+    [
+     "/standards/api-571",
+     "API 571 damage mechanisms"
+    ]
+   ]
+  },
+  {
+   "id": "requests",
+   "h": "What Italian operators typically ask an outside RBI team for",
+   "p": [
+    "Requests usually come from an inspection department that already handles the statutory verifications and wants analytical support for a specific decision. The recurring ones are below."
+   ],
+   "list": [
+    "Prepare the risk analysis and draft technical report for an Article 10, paragraph 5 derogation request on a continuous-cycle unit.",
+    "Re-run corrosion loops and damage mechanisms for a refinery unit converted to renewable feeds, before the first turnaround in the new service.",
+    "Rank tank farm assets and turn a calendar-based programme into an item-by-item plan with stated reasons.",
+    "Optimise thickness measurement locations on piping circuits so that each verification collects information that changes a decision.",
+    "Review an existing RBI register against UNI 11325-8 and EN 16991 before a ministerial request or a Seveso inspection.",
+    "Reconcile records after a change of owner, when tag lists, libretti and software exports from different systems do not match."
+   ],
+   "links": [
+    [
+     "/inspection/risk-based-inspection/rbi-revalidation-audit",
+     "RBI revalidation and audit readiness"
+    ],
+    [
+     "/inspection/turnarounds-shutdowns",
+     "Turnaround and shutdown inspection"
+    ]
+   ]
+  },
+  {
+   "id": "remote-delivery",
+   "h": "Running the study from Hyderabad and Houston",
+   "p": [
+    "The study needs no travel to Italy. The site shares P&IDs, process flow diagrams, heat and material balances, datasheets, construction dossiers, verification reports and thickness history, process chemistry and integrity operating windows through a data room, as originals or as exports from whatever register or RBI software it already uses.",
+    "Workshops with operations, process, corrosion and inspection staff run by video. Italian working hours overlap the Hyderabad afternoon, three and a half to four and a half hours ahead depending on daylight saving, and the Houston team joins sessions held late in the Italian day. Workshops are kept to one unit or one corrosion loop at a time so that the people who know that plant can attend without losing a shift.",
+    "Field checks that the study identifies, such as missing thickness readings, insulation condition on a suspect line or a tank floor scan, are listed in the data-gap log and carried out by the site's inspectors or its usual contractors. Their results go back into the data room, and the ratings are updated before the plan or the technical report is finalised. The user, its verifying bodies and, for a derogation, the ministry keep every decision on intervals. Where an inspection finds damage that needs a fitness-for-service assessment, that work stays with the owner's engineer; Atlantis does not offer it."
+   ],
+   "links": [
+    [
+     "/inspection/risk-based-inspection/remote-rbi",
+     "Remote RBI studies"
+    ]
+   ]
+  }
+ ],
+ "codes": [
+  "DM 1 December 2004, no. 329 (putting into service and use of pressure equipment)",
+  "Legislative decree 81/2008, Article 71 and Annex VII (periodic verifications)",
+  "Ministerial decree of 11 April 2011 (organisation of periodic verifications)",
+  "Legislative decree 105/2015 (Seveso III)",
+  "Pressure Equipment Directive 2014/68/EU",
+  "UNI 11325-8:2025 (RBI planning for pressure equipment)",
+  "EN 16991:2018 (risk-based inspection framework)",
+  "API RP 580 and API RP 581",
+  "API RP 571 (damage mechanisms)",
+  "API 510, API 570 and API 653",
+  "EN 14015 and API 650 (tank construction)"
+ ],
+ "deliverables": [
+  "Equipment, piping and tank register with fluid group, category and the governing Italian rule for each item",
+  "Corrosion loops and damage mechanisms assigned to API RP 571",
+  "Probability and consequence ratings with their basis, cross-checked against the Seveso safety report scenarios",
+  "Risk ranking and proposed inspection content per item: technique, coverage, effectiveness and due date",
+  "Tabulated period from DM 329/2004 shown beside each risk-based date",
+  "Draft technical report content for an Article 10, paragraph 5 request where the user intends to apply",
+  "Data-gap log with the field checks for the site's inspectors",
+  "Reassessment triggers and a report in English, Italian or both"
+ ],
+ "industries": [
+  "Refineries",
+  "Biorefineries",
+  "Petrochemical and chemical plants",
+  "Fuel and chemical storage depots",
+  "LNG terminals and gas facilities"
+ ],
+ "faqs": [
+  {
+   "q": "Is risk-based inspection allowed under Italian pressure equipment law?",
+   "a": "Yes, through two doors. Within the default periods of DM 329/2004, any operator can use RBI to decide the content of each verification. To change the periods themselves, Article 10, paragraph 5 allows alternative inspections and different intervals for specific cases with prior ministerial authorisation and a technical report, provided protection stays equivalent. UNI 11325-8:2025 describes how an RBI study can support that request."
+  },
+  {
+   "q": "Can Atlantis carry out the periodic verifications or sign the verbale?",
+   "a": "No. INAIL handles checks at putting into service and the first periodic verification, and later ones fall to the ASL or ARPA, which may use authorised bodies. Atlantis is none of these and is not a notified body or a user inspectorate. It prepares the risk analysis, the inspection plan content and, where the user applies for a derogation, draft material for the technical report, which the user and its verifying bodies own."
+  },
+  {
+   "q": "What does a technical report for an Article 10 request need from the RBI study?",
+   "a": "It needs to show how each item was assessed: the damage mechanisms considered and why others were excluded, the data and inspection history behind the probability rating, the consequence basis, the inspection that would detect each credible threat, and the reasoning for the proposed period. It should also state how the manufacturer's instructions are respected and when the assessment will be reviewed."
+  },
+  {
+   "q": "Do UNI 11325-8 and EN 16991 replace API 580 and API 581?",
+   "a": "No. EN 16991 sets a framework for risk-based inspection and maintenance, and UNI 11325-8 adapts it to Italian law. API RP 580 and API RP 581 remain widely used for the methodology and calculations. A study can follow API 581 for probability and consequence while presenting its results in the structure the Italian standard expects, and the report states which documents were followed."
+  },
+  {
+   "q": "Are atmospheric storage tanks covered by DM 329/2004?",
+   "a": "Generally not, because the decree deals with equipment under pressure. Tank inspection rests on fire prevention rules, Seveso duties where they apply, permits and the owner's own maintenance system, usually built on API 653 or similar codes. A risk-based tank programme therefore does not need a ministerial derogation, but the owner must be able to justify each interval to whoever reviews the programme."
+  },
+  {
+   "q": "Our units have just been converted to renewable feeds. Does the old register still hold?",
+   "a": "Rarely in full. New feeds bring different contaminants, such as free fatty acids, chlorides and phosphorus, and hydrotreaters often run at different conditions. The study reopens the corrosion loops and damage mechanisms for the new service, treats the inspection history from crude service with care, and lists the baseline inspections needed before risk-based periods can be relied on."
+  },
+  {
+   "q": "Our records are in Italian. Is that a problem?",
+   "a": "No. The team works from libretti matricolari, verbali di verifica, thickness surveys and construction dossiers in the original Italian, keeps the Italian terms in the register next to the code terminology so nothing is lost, and issues the report in English, Italian or both, depending on who will read it."
+  },
+  {
+   "q": "Does anyone need to travel to Italy?",
+   "a": "No. Data comes through a shared data room, workshops run by video and drafts are reviewed online. Any field check the study calls for, from thickness readings to insulation removal or a tank floor scan, is done by your inspectors or your usual contractors, and the results feed back into the register before the plan is issued."
+  }
+ ],
+ "related": [
+  [
+   "/inspection/risk-based-inspection",
+   "Risk-based inspection services"
+  ],
+  [
+   "/inspection/risk-based-inspection/remote-rbi",
+   "Remote RBI studies"
+  ],
+  [
+   "/inspection/risk-based-inspection/pressure-vessel-rbi",
+   "RBI for pressure vessels"
+  ],
+  [
+   "/inspection/risk-based-inspection/piping-rbi",
+   "RBI for piping"
+  ],
+  [
+   "/inspection/risk-based-inspection/storage-tank-rbi",
+   "RBI for storage tanks"
+  ],
+  [
+   "/inspection/risk-based-inspection/damage-mechanism-review",
+   "Damage mechanism review"
+  ],
+  [
+   "/inspection/risk-based-inspection/quantitative-rbi-api-581",
+   "Quantitative RBI to API 581"
+  ],
+  [
+   "/inspection/risk-based-inspection/rbi-revalidation-audit",
+   "RBI revalidation and audit readiness"
+  ],
+  [
+   "/inspection/risk-based-inspection/france",
+   "RBI in France"
+  ],
+  [
+   "/standards/api-580",
+   "API 580 explained"
+  ],
+  [
+   "/contact",
+   "Contact Atlantis"
+  ]
+ ],
+ "sources": [
+  {
+   "fact": "DM 329/2004 regional guidelines: ASL/ARPA periodic checks, ISPESL putting into service; Tables A and B (group 1 biennial; group 2 three or four years); manufacturer may set shorter periods; Art. 10 c.3 additional checks; Art. 10 c.5 different periods need ministerial authorisation; Art. 11 exemptions (some conditional on absence of corrosion); Art. 14 user inspectorates for repairs",
+   "url": "https://www.regione.toscana.it/documents/10180/70872/Linee%20guida%20per%20applicazione%20del%20D%20M%201%20dicembre%202004%20n%20329/d14add1b-aa30-4453-be22-ec8f1a2807d1"
+  },
+  {
+   "fact": "ISPRA RBI course: Art. 10 c.5 DM 329/2004 alternative inspections and different periods, equivalent protection, manufacturer instructions, prior ministerial authorisation, technical report; RBI link to integrity verifications",
+   "url": "https://www.isprambiente.gov.it/files2025/controlli-ambientali/06-corso-rbi-ispra-rbi.pdf"
+  },
+  {
+   "fact": "UNI 11325-8:2025 (20 February 2025): RBI planning for pressure equipment; usable for Art. 10 c.5 derogation and different periods for continuous-cycle and essential-service plants; adopts EN 16991:2018 adapted to Italian law",
+   "url": "https://www.certifico.com/normazione/209-documenti-riservati-normazione/organismi-normazione/documenti-uni/23550-uni-11325-8-2025"
+  },
+  {
+   "fact": "Ministerial decree of 11 April 2011 on periodic verifications under Art. 71 D.Lgs 81/2008",
+   "url": "https://archivio.unime.it/sites/default/files/2011.04.11%20DM%20Modalit%C3%A0%20Verifiche%20Periodiche%20art%2071%20DLgs%2081-08.pdf"
+  },
+  {
+   "fact": "D.Lgs 105/2015: Ministry of the Interior with CTR per region, CTR chaired by regional VVF director, composition (VVF, ARPA, INAIL, ASL, region, municipality), safety report review and routine inspections (art. 27); regions inspect lower-tier sites; SGS elements",
+   "url": "https://docenti.ing.unipi.it/~a005931/materialedidattico/Lez%20Sic%20e%20Analisi%20del%20Rischio/SEVESO_Marotta_2016.pdf"
+  },
+  {
+   "fact": "ISPRA prepares national inspection plan with Ministry of the Interior; inspects upper-tier sites where no ARPA inspector is available",
+   "url": "https://www.isprambiente.gov.it/it/servizi/controlli-sui-pericoli-di-incidente-rilevante-direttiva-seveso-iii/controlli-sui-pericoli-di-incidente-rilevante-direttiva-seveso-iii"
+  },
+  {
+   "fact": "Refinery ownership (April 2026): Sarroch (Saras, Vitol 2024), Milazzo (50/50 Eni and Kuwait Petroleum), Falconara and Trecate (IP), Sannazzaro and Taranto (Eni), Livorno conversion to biorefinery, Augusta (Sonatrach)",
+   "url": "https://en.startmag.it/energia/who-owns-the-oil-refineries-in-italy/"
+  },
+  {
+   "fact": "Eni biorefineries: Venice/Porto Marghera and Gela operating, Livorno conversion, Sannazzaro biorefinery FID, Priolo biorefinery JV with Q8 (April 2026)",
+   "url": "https://www.milanofinanza.it/news/eni-accelera-sulle-bioraffinerie-investimenti-gia-raddoppiati-e-corsa-al-jet-fuel-bio-202604271958093599"
+  },
+  {
+   "fact": "Priolo transformation (new biorefinery, plastics recycling); Brindisi Versalis site battery hub",
+   "url": "https://www.eni.com/it-IT/attivita/italia-trasformazione-priolo.html"
+  },
+  {
+   "fact": "Five Italian LNG facilities: Panigaglia onshore, Adriatic LNG GBS offshore, Livorno FSRU, Piombino FSRU, Ravenna FSRU operational since April 2025; Piombino status updated by later source",
+   "url": "https://www.trade.gov/market-intelligence/italy-energy-liquefied-natural-gas-lng"
+  },
+  {
+   "fact": "DM 11 April 2011: INAIL performs the first periodic verification (60 days), ASL subsequent ones (30 days); employer names a soggetto abilitato used if the authority cannot act; ministry list if deadlines missed",
+   "url": "https://ance.it/2011/05/disciplina-per-le-verifiche-periodiche-delle-attrezzature/"
+  },
+  {
+   "fact": "Piombino FSRU stays at Piombino: decree-law of 11 March 2026 extended its authorisation; Vado Ligure relocation abandoned",
+   "url": "https://www.ilpost.it/2026/03/15/rigassificatore-rimarra-piombino/"
+  },
+  {
+   "fact": "Eni and Q8 (Kuwait Petroleum Italia) partner to build the Priolo biorefinery (February 2026)",
+   "url": "https://www.eni.com/en-IT/media/press-release/2026/02/pr-eni-q8-partner-construction-priolo-biorefinery.html"
+  },
+  {
+   "fact": "Eni confirms investment decision for biorefining at Sannazzaro de' Burgondi (February 2026)",
+   "url": "https://www.eni.com/en-IT/media/press-release/2026/02/eni-investment-development-biorefining-sannazzaro-de-burgondi-is-confirmed.html"
+  }
+ ]
+}
