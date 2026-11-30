@@ -1,0 +1,638 @@
+{
+ "generated": "2026-11-30",
+ "note": "Built sitemap pages that name a CITGO facility (2026-11-28 build). Owner, 2026-11-30: \"keep older pages just upgrade them with high quality content\" \u2014 keep these pages and their existing facility references; upgrade the content. New pages still do not name CITGO.",
+ "pages": [
+  {
+   "path": "/ndt-training-chicago",
+   "own": 2851,
+   "impr90": 899,
+   "usImpr90": 758,
+   "usPos90": 61.7,
+   "pos90": 53.8
+  },
+  {
+   "path": "/3d-scanning-san-francisco",
+   "own": 1463,
+   "impr90": 545,
+   "usImpr90": 528,
+   "usPos90": 39.8,
+   "pos90": 39.1
+  },
+  {
+   "path": "/ndt-training-texas",
+   "own": 3796,
+   "impr90": 421,
+   "usImpr90": 312,
+   "usPos90": 65.9,
+   "pos90": 51.5
+  },
+  {
+   "path": "/inspection/weld-inspection-services-tampa",
+   "own": 614,
+   "impr90": 347,
+   "usImpr90": 280,
+   "usPos90": 24.1,
+   "pos90": 22.3
+  },
+  {
+   "path": "/inspection-services-louisiana",
+   "own": 2767,
+   "impr90": 394,
+   "usImpr90": 256,
+   "usPos90": 54.3,
+   "pos90": 41.4
+  },
+  {
+   "path": "/consulting/ndt-consulting-chicago",
+   "own": 1137,
+   "impr90": 294,
+   "usImpr90": 253,
+   "usPos90": 65.9,
+   "pos90": 59.4
+  },
+  {
+   "path": "/ndt-training-louisiana",
+   "own": 3221,
+   "impr90": 347,
+   "usImpr90": 240,
+   "usPos90": 65.6,
+   "pos90": 47.6
+  },
+  {
+   "path": "/3d-scanning-virginia",
+   "own": 0,
+   "impr90": 275,
+   "usImpr90": 220,
+   "usPos90": 50,
+   "pos90": 43.1
+  },
+  {
+   "path": "/inspection-services-texas",
+   "own": 2950,
+   "impr90": 330,
+   "usImpr90": 200,
+   "usPos90": 50.7,
+   "pos90": 38.1
+  },
+  {
+   "path": "/3d-scanning-seattle",
+   "own": 0,
+   "impr90": 220,
+   "usImpr90": 182,
+   "usPos90": 27.7,
+   "pos90": 25.9
+  },
+  {
+   "path": "/consulting/ndt-consulting-corpus-christi",
+   "own": 1231,
+   "impr90": 186,
+   "usImpr90": 143,
+   "usPos90": 51.6,
+   "pos90": 42.2
+  },
+  {
+   "path": "/3d-scanning-cincinnati",
+   "own": 0,
+   "impr90": 127,
+   "usImpr90": 115,
+   "usPos90": 33.8,
+   "pos90": 31.1
+  },
+  {
+   "path": "/inspection/weld-inspection-services-chicago",
+   "own": 13,
+   "impr90": 134,
+   "usImpr90": 89,
+   "usPos90": 51,
+   "pos90": 37.9
+  },
+  {
+   "path": "/api-653-tank-inspection-illinois",
+   "own": 3125,
+   "impr90": 139,
+   "usImpr90": 88,
+   "usPos90": 21.4,
+   "pos90": 16.4
+  },
+  {
+   "path": "/3d-scanning-new-york",
+   "own": 0,
+   "impr90": 93,
+   "usImpr90": 75,
+   "usPos90": 41.4,
+   "pos90": 36.6
+  },
+  {
+   "path": "/api-510-pressure-vessel-inspection-louisiana",
+   "own": 2943,
+   "impr90": 111,
+   "usImpr90": 69,
+   "usPos90": 23.6,
+   "pos90": 18.9
+  },
+  {
+   "path": "/inspection/third-party-inspection-corpus-christi",
+   "own": 3500,
+   "impr90": 102,
+   "usImpr90": 68,
+   "usPos90": 39.9,
+   "pos90": 30.1
+  },
+  {
+   "path": "/training/certification-requirements-corpus-christi",
+   "own": 3028,
+   "impr90": 94,
+   "usImpr90": 58,
+   "usPos90": 30.1,
+   "pos90": 23.1
+  },
+  {
+   "path": "/3d-scanning-los-angeles",
+   "own": 0,
+   "impr90": 62,
+   "usImpr90": 58,
+   "usPos90": 55.1,
+   "pos90": 51.9
+  },
+  {
+   "path": "/3d-scanning-kansas-city",
+   "own": 0,
+   "impr90": 111,
+   "usImpr90": 53,
+   "usPos90": 28.6,
+   "pos90": 18.3
+  },
+  {
+   "path": "/industry/aerospace-ndt-chicago",
+   "own": 538,
+   "impr90": 61,
+   "usImpr90": 51,
+   "usPos90": 62.6,
+   "pos90": 56
+  },
+  {
+   "path": "/training/oil-gas-ndt-training-corpus-christi",
+   "own": 3219,
+   "impr90": 96,
+   "usImpr90": 49,
+   "usPos90": 43.8,
+   "pos90": 27.9
+  },
+  {
+   "path": "/ndt-consulting-louisiana",
+   "own": 200,
+   "impr90": 72,
+   "usImpr90": 48,
+   "usPos90": 68.9,
+   "pos90": 48.8
+  },
+  {
+   "path": "/api-570-piping-inspection-texas",
+   "own": 3800,
+   "impr90": 64,
+   "usImpr90": 43,
+   "usPos90": 35.6,
+   "pos90": 28.2
+  },
+  {
+   "path": "/api-510-pressure-vessel-inspection-illinois",
+   "own": 3193,
+   "impr90": 72,
+   "usImpr90": 43,
+   "usPos90": 10.9,
+   "pos90": 9.3
+  },
+  {
+   "path": "/3d-scanning-nashville",
+   "own": 0,
+   "impr90": 60,
+   "usImpr90": 38,
+   "usPos90": 33.7,
+   "pos90": 25.4
+  },
+  {
+   "path": "/3d-scanning-new-jersey",
+   "own": 0,
+   "impr90": 58,
+   "usImpr90": 37,
+   "usPos90": 34.5,
+   "pos90": 27.1
+  },
+  {
+   "path": "/ndt-training-corpus-christi",
+   "own": 2290,
+   "impr90": 101,
+   "usImpr90": 32,
+   "usPos90": 60.5,
+   "pos90": 22.8
+  },
+  {
+   "path": "/3d-scanning-minneapolis",
+   "own": 0,
+   "impr90": 50,
+   "usImpr90": 31,
+   "usPos90": 36.7,
+   "pos90": 31.1
+  },
+  {
+   "path": "/training/certification-requirements-lake-charles",
+   "own": 2808,
+   "impr90": 68,
+   "usImpr90": 29,
+   "usPos90": 43.3,
+   "pos90": 23.8
+  },
+  {
+   "path": "/3d-scanning-atlanta",
+   "own": 0,
+   "impr90": 45,
+   "usImpr90": 27,
+   "usPos90": 28.1,
+   "pos90": 22.2
+  },
+  {
+   "path": "/blog/erp-for-corpus-christi-ndt-and-inspection-companies",
+   "own": 2129,
+   "impr90": 58,
+   "usImpr90": 24,
+   "usPos90": 28.6,
+   "pos90": 16.3
+  },
+  {
+   "path": "/3d-scanning-bakersfield",
+   "own": 0,
+   "impr90": 34,
+   "usImpr90": 21,
+   "usPos90": 14.9,
+   "pos90": 11
+  },
+  {
+   "path": "/api-510-pressure-vessel-inspection-texas",
+   "own": 3587,
+   "impr90": 50,
+   "usImpr90": 21,
+   "usPos90": 40.9,
+   "pos90": 24
+  },
+  {
+   "path": "/3d-scanning-raleigh",
+   "own": 0,
+   "impr90": 23,
+   "usImpr90": 21,
+   "usPos90": 17.6,
+   "pos90": 16.4
+  },
+  {
+   "path": "/3d-scanning-washington",
+   "own": 0,
+   "impr90": 23,
+   "usImpr90": 21,
+   "usPos90": 71.7,
+   "pos90": 65.9
+  },
+  {
+   "path": "/services/tofd-inspection-corpus-christi",
+   "own": 11,
+   "impr90": 22,
+   "usImpr90": 20,
+   "usPos90": 45.1,
+   "pos90": 42.6
+  },
+  {
+   "path": "/3d-scanning-detroit",
+   "own": 0,
+   "impr90": 32,
+   "usImpr90": 15,
+   "usPos90": 28.9,
+   "pos90": 23.1
+  },
+  {
+   "path": "/industry/petrochemical-ndt-corpus-christi",
+   "own": 45,
+   "impr90": 25,
+   "usImpr90": 14,
+   "usPos90": 34.1,
+   "pos90": 22.3
+  },
+  {
+   "path": "/eddy-current-testing-chicago",
+   "own": 651,
+   "impr90": 37,
+   "usImpr90": 13,
+   "usPos90": 75.6,
+   "pos90": 35.8
+  },
+  {
+   "path": "/ndt-training-lake-charles",
+   "own": 2181,
+   "impr90": 29,
+   "usImpr90": 13,
+   "usPos90": 44.8,
+   "pos90": 25.3
+  },
+  {
+   "path": "/api-570-piping-inspection-louisiana",
+   "own": 3042,
+   "impr90": 47,
+   "usImpr90": 11,
+   "usPos90": 63,
+   "pos90": 28.7
+  },
+  {
+   "path": "/3d-scanning-cleveland",
+   "own": 0,
+   "impr90": 17,
+   "usImpr90": 11,
+   "usPos90": 8,
+   "pos90": 9.5
+  },
+  {
+   "path": "/3d-scanning-philadelphia",
+   "own": 0,
+   "impr90": 13,
+   "usImpr90": 10,
+   "usPos90": 41,
+   "pos90": 34
+  },
+  {
+   "path": "/training/cwi-training-lake-charles",
+   "own": 3131,
+   "impr90": 28,
+   "usImpr90": 10,
+   "usPos90": 14.6,
+   "pos90": 12.2
+  },
+  {
+   "path": "/industry/power-generation-ndt-chicago",
+   "own": 10,
+   "impr90": 24,
+   "usImpr90": 9,
+   "usPos90": 49.3,
+   "pos90": 23.2
+  },
+  {
+   "path": "/training/maritime-ndt-training-lake-charles",
+   "own": 277,
+   "impr90": 12,
+   "usImpr90": 8,
+   "usPos90": 23.1,
+   "pos90": 18.1
+  },
+  {
+   "path": "/inspection/weld-inspection-services-corpus-christi",
+   "own": 14,
+   "impr90": 26,
+   "usImpr90": 6,
+   "usPos90": 23.7,
+   "pos90": 10.7
+  },
+  {
+   "path": "/3d-scanning-milwaukee",
+   "own": 0,
+   "impr90": 10,
+   "usImpr90": 6,
+   "usPos90": 47.5,
+   "pos90": 30.7
+  },
+  {
+   "path": "/3d-scanning-corpus-christi",
+   "own": 1481,
+   "impr90": 41,
+   "usImpr90": 5,
+   "usPos90": 19.4,
+   "pos90": 15.3
+  },
+  {
+   "path": "/inspection/risk-based-inspection/chicago",
+   "own": 2813,
+   "impr90": 7,
+   "usImpr90": 4,
+   "usPos90": 21.3,
+   "pos90": 29
+  },
+  {
+   "path": "/api-570-piping-inspection-illinois",
+   "own": 3031,
+   "impr90": 13,
+   "usImpr90": 4,
+   "usPos90": 69.8,
+   "pos90": 29.1
+  },
+  {
+   "path": "/services/paut-inspection-corpus-christi",
+   "own": 11,
+   "impr90": 10,
+   "usImpr90": 3,
+   "usPos90": 45.7,
+   "pos90": 27.4
+  },
+  {
+   "path": "/ndt-training-midwest",
+   "own": 2436,
+   "impr90": 9,
+   "usImpr90": 3,
+   "usPos90": 1,
+   "pos90": 7.2
+  },
+  {
+   "path": "/services/guided-wave-inspection-tampa",
+   "own": 540,
+   "impr90": 9,
+   "usImpr90": 2,
+   "usPos90": 20.5,
+   "pos90": 19
+  },
+  {
+   "path": "/3d-scanning-st-louis",
+   "own": 223,
+   "impr90": 11,
+   "usImpr90": 2,
+   "usPos90": 28,
+   "pos90": 8.5
+  },
+  {
+   "path": "/3d-scanning-pittsburgh",
+   "own": 0,
+   "impr90": 7,
+   "usImpr90": 2,
+   "usPos90": 18.5,
+   "pos90": 9.9
+  },
+  {
+   "path": "/services/mfl-inspection-chicago",
+   "own": 10,
+   "impr90": 7,
+   "usImpr90": 1,
+   "usPos90": 70,
+   "pos90": 14.7
+  },
+  {
+   "path": "/inspection/risk-based-inspection/corpus-christi",
+   "own": 2438,
+   "impr90": 6,
+   "usImpr90": 1,
+   "usPos90": 83,
+   "pos90": 50.8
+  },
+  {
+   "path": "/ndt-training-joliet",
+   "own": 2607,
+   "impr90": 2,
+   "usImpr90": 1,
+   "usPos90": 7,
+   "pos90": 5
+  },
+  {
+   "path": "/ndt-consulting-illinois",
+   "own": 159,
+   "impr90": 0,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": null
+  },
+  {
+   "path": "/digital-twin-lake-charles",
+   "own": 166,
+   "impr90": 7,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 3.6
+  },
+  {
+   "path": "/3d-scanning-charlotte",
+   "own": 0,
+   "impr90": 7,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 47.9
+  },
+  {
+   "path": "/training/cwi-training-corpus-christi",
+   "own": 2844,
+   "impr90": 6,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 7.2
+  },
+  {
+   "path": "/training/pipeline-ndt-training-lake-charles",
+   "own": 265,
+   "impr90": 7,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 4.9
+  },
+  {
+   "path": "/services/mfl-inspection-tampa",
+   "own": 552,
+   "impr90": 1,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 20
+  },
+  {
+   "path": "/services/paut-inspection-chicago",
+   "own": 10,
+   "impr90": 16,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 9.7
+  },
+  {
+   "path": "/inspection/risk-based-inspection/lake-charles",
+   "own": 2435,
+   "impr90": 2,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 26.5
+  },
+  {
+   "path": "/inspection/tank-inspection-services-chicago",
+   "own": 13,
+   "impr90": 0,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": null
+  },
+  {
+   "path": "/inspection/corrosion-inspection-services-chicago",
+   "own": 13,
+   "impr90": 4,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 5
+  },
+  {
+   "path": "/consulting/pipeline-ndt-consulting-lake-charles",
+   "own": 148,
+   "impr90": 0,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": null
+  },
+  {
+   "path": "/consulting/ultrasonic-testing-level-iii-corpus-christi",
+   "own": 3670,
+   "impr90": 18,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 6.3
+  },
+  {
+   "path": "/ndt-erp-lake-charles",
+   "own": 2201,
+   "impr90": 0,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": null
+  },
+  {
+   "path": "/3d-scanning-anchorage",
+   "own": 0,
+   "impr90": 8,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 5.5
+  },
+  {
+   "path": "/ndt-erp-corpus-christi",
+   "own": 2207,
+   "impr90": 3,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 8.7
+  },
+  {
+   "path": "/3d-scanning-california",
+   "own": 0,
+   "impr90": 2,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 10.5
+  },
+  {
+   "path": "/ndt-erp-chicago",
+   "own": 2787,
+   "impr90": 13,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 7.5
+  },
+  {
+   "path": "/3d-scanning-chicago",
+   "own": 0,
+   "impr90": 6,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 14
+  },
+  {
+   "path": "/ndt-erp-illinois",
+   "own": 2535,
+   "impr90": 6,
+   "usImpr90": 0,
+   "usPos90": null,
+   "pos90": 7
+  }
+ ]
+}

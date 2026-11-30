@@ -35,14 +35,23 @@ const base = JSON.parse(readFileSync(join(ROOT, 'src/data/editorial-page-upgrade
 for (const p of ASSET_CITY) if (!done.has(p) && base[p]?.replace && !asset.find((a) => a.path === p))
   asset.push({ path: p, kind: 'asset-city', brief: 'page-brief.md', note: 'remove its editorial-page-upgrades.json entry when the record ships', impr90: demand[p]?.i ?? null, usImpr90: demand[p]?.usI ?? null });
 
+// Owner, 2026-11-30: "keep older pages just upgrade them with high quality content" (answer on the older pages that
+// name CITGO facilities). These go before the general weak list: under 2,000 own words and 30+ impressions in 90 days.
+const older = JSON.parse(readFileSync(join(ROOT, 'scripts/page-upgrade-refine/older-citgo-pages-2026-11-30.json'), 'utf8')).pages
+  .filter((r) => r.own < 2000 && r.impr90 >= 30 && !skip(r.path) && !ASSET_CITY.includes(r.path))
+  .map((r) => ({ path: r.path, kind: 'service', brief: 'page-brief.md', note: 'older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content',
+    own: r.own, impr90: r.impr90, usImpr90: r.usImpr90 }));
+// 3D-scanning city pages draw mostly AEC searches (§20.6), so they come after the inspection, training and consulting pages.
+older.sort((a, b) => (a.path.startsWith('/3d-scanning') - b.path.startsWith('/3d-scanning')) || b.usImpr90 - a.usImpr90);
+const olderSet = new Set(older.map((r) => r.path));
 const weak = JSON.parse(readFileSync(join(ROOT, 'reports/weak-pages-2026-11-30.json'), 'utf8')).pages
-  .filter((r) => r.shape === 'longform' && !skip(r.path) && !ASSET_CITY.includes(r.path) && !/^\/(radiation-safety|maritime)/.test(r.path));
+  .filter((r) => r.shape === 'longform' && !skip(r.path) && !ASSET_CITY.includes(r.path) && !olderSet.has(r.path) && !/^\/(radiation-safety|maritime)/.test(r.path));
 const rank = (r) => ((r.pos90 ?? 99) <= 30 ? 0 : 1) * 1e9 - r.usImpr90 * 1000 - r.impr90;
 weak.sort((a, b) => rank(a) - rank(b));
 const guide = weak.map((r) => ({ path: r.path, kind: /^\/(blog|standards|resources|compliance|api-inspection|glossary)\//.test(r.path) ? 'guide' : 'service',
   brief: 'page-brief.md', own: r.own, impr90: r.impr90, usImpr90: r.usImpr90, pos90: r.pos90 }));
 
 const out = { generated: new Date().toISOString().slice(0, 10), rule: 'take items in order; 5 pages a day; a page is done when its record exists and is reviewed',
-  radiationSafety: rad, assetCity: asset, weak: guide };
+  radiationSafety: rad, assetCity: asset, olderPages: older, weak: guide };
 writeFileSync(join(ROOT, 'scripts/page-upgrade-refine/queue.json'), JSON.stringify(out, null, 1) + '\n');
-console.log(`queue: ${rad.length} radiation safety, ${asset.length} asset × city, ${guide.length} weak pages`);
+console.log(`queue: ${rad.length} radiation safety, ${asset.length} asset × city, ${older.length} older pages, ${guide.length} weak pages`);

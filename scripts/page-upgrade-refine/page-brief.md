@@ -53,7 +53,9 @@ with the US UT/MT/PT city and industry pages.
 - Never name a client, never say "trusted by" or "we have worked for". No prices, day rates or "cheap". No pass rates.
   No superlatives ("best", "leading", "#1"), no guarantees. The only time promise allowed: "we reply within one business day".
 - No accreditation Atlantis does not hold (no ISO 17020/17025, Nadcap, AS9100). It is certified to ISO 9001 and ISO 14001.
-- No NAS 410. No CITGO. Nothing about Russia, Venezuela or Iran. No incident or accident stories.
+- No NAS 410. Nothing about Russia, Venezuela or Iran. No incident or accident stories. CITGO: do not add it to a page
+  that does not already name it; on an older page that already names a CITGO facility, keep that factual reference
+  (owner, 2026-11-30: "keep older pages just upgrade them with high quality content").
 - The only email is info@atlantisndt.com.
 
 ## How to write

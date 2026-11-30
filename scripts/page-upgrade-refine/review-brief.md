@@ -13,7 +13,7 @@ You did not write this record. Review it as a sceptical NDT Level III and a care
 3. Check the rules in the writer brief: on-site only (no parts sent in, no lab); no CWI supply; no US radiography by
    Atlantis; owner's inspector is inspector of record; no FFS by Atlantis; no prices, clients, superlatives,
    guarantees, time promises other than "within one business day"; conventional methods only on asset-city and service
-   pages; no NAS 410, CITGO, Russia/Venezuela/Iran, incidents.
+   pages; no NAS 410, Russia/Venezuela/Iran, incidents; CITGO only where the older page already named it (owner 2026-11-30).
 4. Check that the page answers its queries in the first 80 words and that it reads well — cut filler.
 5. Edit the record in place. Run `node scripts/page-upgrades-2026-12.mjs --check <path> --dist /home/claude/wt/api-build/dist`
    until it prints ✓. Then set `"reviewed": "YYYY-MM-DD"` (today, UTC) and add the URLs you checked to `sources`.

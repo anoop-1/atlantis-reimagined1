@@ -61,6 +61,7 @@ Append one line per page to `scripts/page-upgrade-refine/log.md`: date, path, wo
 On-site inspection only (no parts sent in, no lab) · no CWI supply (CWI is a course) · no US radiography by Atlantis ·
 the owner's inspector is inspector of record · no FFS · conventional UT/MT/PT/VT on asset × city and service pages ·
 no prices, clients, superlatives, guarantees · "we reply within one business day" is the only time promise ·
-offices Houston and Hyderabad only · info@atlantisndt.com only · no CITGO, Russia, Venezuela, Iran, incident stories,
+offices Houston and Hyderabad only · info@atlantisndt.com only · CITGO only where an older page already names it (owner
+2026-11-30: keep older pages, upgrade them) · nothing on Russia, Venezuela, Iran, no incident stories,
 NAS 410 · radiation safety pages: Atlantis is not accredited, approved or authorized by any regulator or ASNT; the
 licensee and the certifying entity decide what counts · maritime pages are paused (do not touch).

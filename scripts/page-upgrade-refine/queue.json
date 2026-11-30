@@ -3,34 +3,6 @@
  "rule": "take items in order; 5 pages a day; a page is done when its record exists and is reviewed",
  "radiationSafety": [
   {
-   "path": "/radiation-safety-training",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "the course itself: who it is for, the 40 hours module by module, simulator, how it fits OJT and exams in the US and Canada, what Atlantis is not"
-  },
-  {
-   "path": "/radiation-safety-training-usa",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "US rules map: NRC vs the 41 Agreement States, 10 CFR 34.43, certifying entities (ASNT IRRSP, state programs), X-ray under state rules (SSRCR Part E), reciprocity (10 CFR 150.20), refresher and inspection program, state directory"
-  },
-  {
-   "path": "/radiation-safety-training-canada",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "CNSC EDO certification: 40 h vocational training, 320 h OJT, NRCan NDTCB written exam, practical exam, CSA PCP-09, trainee EDO; US crews moving to Canada; provinces regulate X-ray"
-  },
-  {
-   "path": "/radiation-safety-training-texas",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "Texas DSHS radiation control, 25 TAC 289.255; Texas issues its own radiographer/trainee certification; pipeline, refinery and fabrication radiography"
-  },
-  {
    "path": "/radiation-safety-training-louisiana",
    "kind": "course",
    "create": true,
@@ -292,6 +264,179 @@
    "note": "remove its editorial-page-upgrades.json entry when the record ships",
    "impr90": 51,
    "usImpr90": 23
+  }
+ ],
+ "olderPages": [
+  {
+   "path": "/consulting/ndt-consulting-chicago",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 1137,
+   "impr90": 294,
+   "usImpr90": 253
+  },
+  {
+   "path": "/consulting/ndt-consulting-corpus-christi",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 1231,
+   "impr90": 186,
+   "usImpr90": 143
+  },
+  {
+   "path": "/industry/aerospace-ndt-chicago",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 538,
+   "impr90": 61,
+   "usImpr90": 51
+  },
+  {
+   "path": "/ndt-consulting-louisiana",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 200,
+   "impr90": 72,
+   "usImpr90": 48
+  },
+  {
+   "path": "/eddy-current-testing-chicago",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 651,
+   "impr90": 37,
+   "usImpr90": 13
+  },
+  {
+   "path": "/3d-scanning-san-francisco",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 1463,
+   "impr90": 545,
+   "usImpr90": 528
+  },
+  {
+   "path": "/3d-scanning-virginia",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 275,
+   "usImpr90": 220
+  },
+  {
+   "path": "/3d-scanning-seattle",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 220,
+   "usImpr90": 182
+  },
+  {
+   "path": "/3d-scanning-cincinnati",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 127,
+   "usImpr90": 115
+  },
+  {
+   "path": "/3d-scanning-new-york",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 93,
+   "usImpr90": 75
+  },
+  {
+   "path": "/3d-scanning-los-angeles",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 62,
+   "usImpr90": 58
+  },
+  {
+   "path": "/3d-scanning-kansas-city",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 111,
+   "usImpr90": 53
+  },
+  {
+   "path": "/3d-scanning-nashville",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 60,
+   "usImpr90": 38
+  },
+  {
+   "path": "/3d-scanning-new-jersey",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 58,
+   "usImpr90": 37
+  },
+  {
+   "path": "/3d-scanning-minneapolis",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 50,
+   "usImpr90": 31
+  },
+  {
+   "path": "/3d-scanning-atlanta",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 45,
+   "usImpr90": 27
+  },
+  {
+   "path": "/3d-scanning-bakersfield",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 34,
+   "usImpr90": 21
+  },
+  {
+   "path": "/3d-scanning-detroit",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 0,
+   "impr90": 32,
+   "usImpr90": 15
+  },
+  {
+   "path": "/3d-scanning-corpus-christi",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "older page: keep its existing CITGO facility references (owner 2026-11-30), upgrade the content",
+   "own": 1481,
+   "impr90": 41,
+   "usImpr90": 5
   }
  ],
  "weak": [
@@ -681,15 +826,6 @@
    "impr90": 4319,
    "usImpr90": 183,
    "pos90": 7.3
-  },
-  {
-   "path": "/3d-scanning-seattle",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 0,
-   "impr90": 220,
-   "usImpr90": 182,
-   "pos90": 25.9
   },
   {
    "path": "/3d-scanning-louisville",
@@ -1374,15 +1510,6 @@
    "impr90": 796,
    "usImpr90": 54,
    "pos90": 8.3
-  },
-  {
-   "path": "/3d-scanning-kansas-city",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 0,
-   "impr90": 111,
-   "usImpr90": 53,
-   "pos90": 18.3
   },
   {
    "path": "/blog/asme-section-v-article-2-radiographic-testing-rt-requirements-explained",
@@ -3743,15 +3870,6 @@
    "pos90": 35.9
   },
   {
-   "path": "/3d-scanning-san-francisco",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1463,
-   "impr90": 545,
-   "usImpr90": 528,
-   "pos90": 39.1
-  },
-  {
    "path": "/3d-scanning-dallas",
    "kind": "service",
    "brief": "page-brief.md",
@@ -3824,15 +3942,6 @@
    "pos90": 46.3
   },
   {
-   "path": "/consulting/ndt-consulting-chicago",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1137,
-   "impr90": 294,
-   "usImpr90": 253,
-   "pos90": 59.4
-  },
-  {
    "path": "/eddy-current-testing",
    "kind": "service",
    "brief": "page-brief.md",
@@ -3840,15 +3949,6 @@
    "impr90": 676,
    "usImpr90": 234,
    "pos90": 49.8
-  },
-  {
-   "path": "/3d-scanning-virginia",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 0,
-   "impr90": 275,
-   "usImpr90": 220,
-   "pos90": 43.1
   },
   {
    "path": "/training/asnt-level-iii-training-cincinnati",
@@ -3912,15 +4012,6 @@
    "impr90": 328,
    "usImpr90": 158,
    "pos90": 45.6
-  },
-  {
-   "path": "/consulting/ndt-consulting-corpus-christi",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1231,
-   "impr90": 186,
-   "usImpr90": 143,
-   "pos90": 42.2
   },
   {
    "path": "/ndt-consulting-california",
@@ -4047,15 +4138,6 @@
    "impr90": 150,
    "usImpr90": 118,
    "pos90": 63.9
-  },
-  {
-   "path": "/3d-scanning-cincinnati",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 0,
-   "impr90": 127,
-   "usImpr90": 115,
-   "pos90": 31.1
   },
   {
    "path": "/visual-testing-nigeria",

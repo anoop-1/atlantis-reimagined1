@@ -54,6 +54,14 @@ link only pages in the plan that are already written, or built pages.
 - **Exam preparation**: it prepares candidates for the ASNT IRRSP computer-based exam and for state radiographer exams.
   The certifying entity or the state sets eligibility, runs and grades the exam. No pass rates, no guarantees.
 - Fees: quoted on request (the CTA is added automatically — do not write prices or "free").
+- **Certificate of completion (owner, 2026-11-30):** students who finish the course receive a certificate of completion
+  showing the 40 hours. It is documented training the student gives the licensee (for its training records) and, with an
+  application, the certifying entity or regulator; each of them decides what it counts toward. Never say it is accepted.
+- **Accepted course lists:** some regulators publish lists of accepted radiation safety courses (Texas DSHS, form
+  RC 255-C; the Atlantis course is not on it). For each state, look for such a list or an approval requirement and say
+  plainly whether one exists and that the Atlantis course is not on it; tell trainees to confirm with the regulator and
+  the employer's RSO before relying on an online course for a trainee card. Canada's CNSC page says "classroom
+  instruction" and does not say whether online study qualifies; the CNSC decides.
 
 ## What Atlantis is NOT (never contradict; say it plainly once per page)
 - Atlantis is **not accredited, approved, authorized, licensed, endorsed or recognized** by the NRC, any Agreement State
@@ -69,7 +77,7 @@ link only pages in the plan that are already written, or built pages.
 - No prices or ASNT/state fee figures (link to the fee page instead), no clients, no superlatives, no guarantees, the only
   time promise is "we reply within one business day", the only email is info@atlantisndt.com, offices are Houston and
   Hyderabad only (no office in any state page's state other than Texas, and say the course is online anyway).
-- No CITGO, nothing about Russia, Venezuela or Iran, no incident or accident stories, no NAS 410.
+- Do not name CITGO, nothing about Russia, Venezuela or Iran, no incident or accident stories, no NAS 410.
 
 ## Facts already verified (2026-11-30) — use them, cite them, do not change them
 - **10 CFR 34.43** (eCFR, https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.43):
