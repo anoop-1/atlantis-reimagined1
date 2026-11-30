@@ -1069,6 +1069,36 @@
     "fabrication",
     "structural"
    ]
+  },
+  {
+   "slug": "iris-tube-inspection-data-review",
+   "kind": "method",
+   "key": "iris",
+   "navLabel": "IRIS tube inspection data review"
+  },
+  {
+   "slug": "mfl-tank-floor-data-review",
+   "kind": "method",
+   "key": "mfl",
+   "navLabel": "MFL tank floor data review"
+  },
+  {
+   "slug": "automated-ut-girth-weld-data-review",
+   "kind": "method",
+   "key": "aut",
+   "navLabel": "Automated UT girth weld data review"
+  },
+  {
+   "slug": "guided-wave-data-review",
+   "kind": "method",
+   "key": "gw",
+   "navLabel": "Guided wave data review"
+  },
+  {
+   "slug": "pmi-report-review",
+   "kind": "method",
+   "key": "pmi",
+   "navLabel": "PMI report review"
   }
  ]
 }

@@ -1,0 +1,254 @@
+{
+  "title": "AUT Girth Weld Data Review | Independent Pipeline Check",
+  "description": "Independent review of automated ultrasonic girth weld data: zone set-up, calibration block reflectors, gates, strip charts, encoder records and ECA acceptance.",
+  "h1": "Automated ultrasonic testing of pipeline girth welds: an independent look at the data",
+  "eyebrow": "Method review: AUT girth welds",
+  "intro": "Automated ultrasonic testing has replaced radiography on many pipeline spreads because it is fast, recorded and suited to the fracture-mechanics acceptance that long-distance pipelines often use. It also produces a large digital record that few people outside the AUT crew ever open. We review AUT girth weld data independently: the calibration block and its reflectors, the zone and channel set-up, gate placement, strip chart interpretation, coupling, temperature and band position, and the acceptance criteria applied to each call. The review is done remotely from the files and documents you send, and the result is a written opinion tied to the procedure, the code and the evidence.",
+  "highlights": [
+    {
+      "h": "The block defines the inspection",
+      "p": "Every zone is tuned on a reflector machined into a calibration block cut from the project pipe. If the block does not match the bevel, wall and material, the whole spread is calibrated on the wrong target."
+    },
+    {
+      "h": "Strip charts read again",
+      "p": "Amplitude and time-of-flight channels, the TOFD strip and the mapping channels are reviewed for every weld we are given, not only for the welds that were called."
+    },
+    {
+      "h": "Acceptance traced to its source",
+      "p": "Workmanship tables and ECA-derived flaw limits produce different decisions from the same data. We check which criteria the contract named and whether they were applied as written."
+    }
+  ],
+  "sections": [
+    {
+      "h": "How AUT differs from a manual UT weld examination",
+      "p": [
+        "Manual ultrasonic testing depends on a technician moving a probe and deciding, signal by signal, what to record. AUT on a pipeline girth weld works the other way round. A band is clamped beside the weld, a scanner carrying phased array probes or an array of conventional probes travels once around the circumference, and the system records every channel at every position. The technician does not choose what to save. The interpretation happens afterwards, on screen, from strip charts that show the whole weld at once.",
+        "Most mainline systems use zonal discrimination. The weld is divided through its thickness into zones that follow the bevel, typically a root zone, a hot pass zone, several fill zones and a cap zone, and each zone is examined from both sides of the weld by focused beams aimed at the fusion face at that depth. TOFD channels and volumetric mapping channels usually run alongside to catch flaws that fall between zones or lie away from the fusion faces. The arrangement is fast and repeatable, and it is also highly specific to the bevel design. A change to the bevel, the wall thickness or the welding process can make a validated set-up unsuitable."
+      ]
+    },
+    {
+      "h": "Standards and specifications that govern AUT work",
+      "p": [
+        "AUT on girth welds sits under several documents at once. The pipeline code or company specification calls for the examination and sets acceptance, a method standard describes the technique, and a qualification or validation document shows that the particular system finds and sizes the flaws that matter. A report should name each one it relied on and the edition used. The table summarises what we check against."
+      ],
+      "table": {
+        "head": [
+          "Document",
+          "What it covers",
+          "What the review looks for"
+        ],
+        "rows": [
+          [
+            "API Standard 1104, 22nd edition (July 2021)",
+            "Welding and inspection of pipelines and related facilities, including ultrasonic examination and an annex for alternative acceptance based on fracture mechanics",
+            "The edition named in the contract, and whether US regulated work relied on the edition the federal rules incorporate"
+          ],
+          [
+            "API Standard 1104, 21st edition (September 2013)",
+            "The edition incorporated by reference in 49 CFR Parts 192 and 195; PHMSA's Periodic Standards Update II final rule, effective 10 January 2026, kept the 21st edition and left a decision on the 22nd for later review",
+            "That procedures, qualification and acceptance for regulated US lines follow the incorporated edition unless the operator has another basis"
+          ],
+          [
+            "ASTM E1961",
+            "Standard practice for mechanized ultrasonic testing of girth welds using zonal discrimination with focused search units; acceptance comes from an ECA or criteria set by the contracting agency",
+            "Zone layout, search unit arrangement and calibration as the practice describes, and acceptance taken from the contract rather than from the practice"
+          ],
+          [
+            "DNV-ST-F101, Appendix E",
+            "Automated ultrasonic girth weld testing for submarine pipeline systems",
+            "Where an offshore contract invokes it, the system qualification and project validation records it calls for"
+          ],
+          [
+            "DNV-RP-F118",
+            "Recommended practice for AUT system qualification and project-specific procedure validation",
+            "Qualification data showing probability of detection and sizing accuracy, and validation welds for the project set-up"
+          ],
+          [
+            "Company specification and AUT procedure",
+            "Project-specific zones, gates, thresholds, recording levels and reporting format",
+            "That the procedure was approved before production and that production settings match it"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Calibration blocks and the reflectors in each zone",
+      "p": [
+        "An AUT calibration block is cut from the project pipe and machined with a reflector for each zone: flat-bottomed holes on the fusion face at the depth of each fill zone, notches at the root and cap, and often additional holes for the volumetric and TOFD channels. The block is scanned before production starts and at intervals the procedure sets, and the response from each reflector fixes the gain for its zone.",
+        "The block is therefore the most important single item in an AUT review. We check that its drawing matches the weld bevel actually used on the spread, including land, root gap and bevel angles, that the wall thickness and material match the pipe being welded, and that each reflector sits where the zone design says it should. A block made for one bevel and used on a modified bevel calibrates beams on fusion-face positions the welder never produced.",
+        "We then follow the calibration through the shift. The procedure sets how often the block is rescanned, what amplitude and position tolerances apply, and what happens to welds examined since the last acceptable calibration when a check fails. A file set with one block scan in the morning and none afterwards cannot show that welds examined in the afternoon were examined at the validated sensitivity."
+      ]
+    },
+    {
+      "h": "Zones, channels and gate placement",
+      "p": [
+        "Each zone has its own channel, or a pair of channels upstream and downstream of the weld, with a gate set around the time at which a reflector on the fusion face at that depth would respond. The gate decides what the system records as a signal in that zone. A gate placed too early or too late, or too narrow for the beam path, moves the zone's sensitivity away from the fusion face it is supposed to examine.",
+        "On review we open the set-up file and compare each channel with the zone plan: focal depth, beam angle, gate start and width, recording threshold and the reference amplitude from the block. We check that adjacent zones overlap in depth, that the root and cap channels cover the regions near the surfaces where TOFD has blind zones, and that the volumetric channels reach the weld centre where flaws away from the fusion faces sit. Changes made during production, such as a gate moved to suppress geometry signals from a high cap, are compared with what the procedure allowed and whether they were recorded."
+      ]
+    },
+    {
+      "h": "Strip charts, coupling, temperature and band position",
+      "p": [
+        "The strip chart is the operator's view of the weld: amplitude and time-of-flight traces for each zone channel laid against circumferential position, with the TOFD image and mapping channels beside them. We read the charts for the welds in the data set, not only the indications listed in the report. Signals above the recording threshold that were not evaluated are listed in our opinion with their position and channel.",
+        "Coupling is monitored by a dedicated channel or by the back-wall response. Loss of coupling shows as a drop in that signal, and the section of weld scanned without coupling has not been examined. We look for coupling losses, check that the operator rescanned or recorded them, and confirm that the coverage claimed in the report allows for them.",
+        "Temperature matters more in AUT than many reports admit. Welds are often scanned warm, shortly after completion, and sound velocity in steel and in the wedge material changes with temperature. A set-up calibrated on a block at ambient conditions can shift beam angle and gate timing on a hot weld. We check the recorded pipe and block temperatures against the limits in the procedure.",
+        "Position comes from the band and the encoder. The band must sit at the specified distance from the weld centreline, square to the pipe, and the encoder must start from a recorded datum, usually top dead centre, so that indication positions can be found again for repair. A band offset from the design position moves every zone relative to the fusion face. We check the band offset records, the encoder calibration and the start and end overlap of each scan."
+      ]
+    },
+    {
+      "h": "Workmanship acceptance, ECA limits and who decides",
+      "p": [
+        "Two kinds of acceptance are used for AUT girth welds. Workmanship criteria limit flaw length by type in the way radiographic criteria do, and they apply when nothing else is specified. Alternative criteria based on an engineering critical assessment allow larger flaws provided their height and length stay within limits derived from fracture mechanics, the measured material toughness and the strains the pipeline will see. API 1104 provides for this through its alternative acceptance annex, and ASTM E1961 takes its flaw limits from an ECA or from criteria the contracting agency sets.",
+        "An ECA makes height sizing decisive. A flaw that fails a workmanship length limit may be acceptable under an ECA if its height is small enough, and a flaw that passes on length may fail on height. Our review checks that the acceptance criteria applied to each weld are the ones the contract named, that the height sizing method used was the one validated for the system, and that the sizing allowance from the qualification data was included where the procedure required it.",
+        "The assessment itself stays with the owner's engineer. Atlantis does not perform engineering critical assessments, fracture mechanics calculations or fitness-for-service evaluations, and it does not decide whether a pipeline may operate with a given flaw. Our opinion addresses whether the inspection data and the acceptance decisions recorded from it are consistent with the procedure, the qualification and the stated limits."
+      ]
+    },
+    {
+      "h": "Repair percentages and rejected-weld disputes",
+      "p": [
+        "AUT disputes on pipeline spreads often start with numbers rather than with a single weld. The proportion of welds sent for repair rises suddenly on one crew or one section, and the welding contractor, the AUT contractor and the owner's inspectors each see a different cause: welding practice, a set-up change, an over-sensitive threshold or a genuine materials issue.",
+        "For a disputed weld we reopen the raw data and check the zone, amplitude, time-of-flight and TOFD evidence behind the call, compare the indication with the block response recorded for that zone during the same shift, and confirm that the acceptance criteria were applied correctly. For a run of rejections we compare set-up files and calibration records across the period to see whether anything changed in the inspection rather than in the welding. Where repair welds were re-examined, we check that the repaired area was scanned with an appropriate set-up and that the repair was recorded against the original weld number."
+      ]
+    },
+    {
+      "h": "Digital inspection data: raw files, versions and electronic sign-off",
+      "p": [
+        "An AUT spread produces some of the largest digital inspection data sets in pipeline construction. Each weld leaves a raw acquisition file, a set-up or configuration file, calibration scans of the block, and often an analysis file holding the operator's interpretation. These are proprietary vendor formats, so the review needs either compatible software or the vendor's viewer, and the data set needs a manifest that ties every file to a weld number, a date and a crew.",
+        "Version control is where digital reporting of AUT tends to weaken. An analysis file saved over a raw file, a set-up file edited during the day without a new version number, or a weld report generated from a re-analysed file without the original kept, all remove evidence that a dispute will later need. We check acquisition dates against analysis dates, compare set-up files used on consecutive welds, and confirm that the original acquisition file for each reviewed weld exists unaltered.",
+        "Where results flow into a digital reporting platform or a weld tracking database, we compare the issued weld status with the analysis files, check that the operator's and the approver's electronic signatures are recorded with their dates, and look for an audit trail that shows any later change."
+      ]
+    },
+    {
+      "h": "Checks we run on an AUT data set",
+      "p": [
+        "The checks below form the core of an AUT review. They map onto the seven checks every report validation covers: procedure compliance, personnel, equipment and calibration, technique adequacy, acceptance criteria, interpretation and sizing, and completeness and traceability."
+      ],
+      "table": {
+        "head": [
+          "Area",
+          "What we open",
+          "What a finding looks like"
+        ],
+        "rows": [
+          [
+            "Procedure and qualification",
+            "AUT procedure, qualification report, project validation welds",
+            "Production bevel or wall thickness outside the validated range"
+          ],
+          [
+            "Calibration block",
+            "Block drawing, material certificate, block scans",
+            "Reflector positions that do not match the production bevel"
+          ],
+          [
+            "Zone set-up",
+            "Set-up files, zone plan, gate settings",
+            "Gate moved during production with no record or approval"
+          ],
+          [
+            "Calibration checks",
+            "Block scans through each shift",
+            "Long gaps between checks, or a failed check with no rescans"
+          ],
+          [
+            "Coupling and temperature",
+            "Coupling channel, temperature records",
+            "Unrecorded coupling losses or scans outside temperature limits"
+          ],
+          [
+            "Position",
+            "Band offset and encoder records",
+            "Calls that cannot be located because no datum was recorded"
+          ],
+          [
+            "Interpretation",
+            "Strip charts for each reviewed weld",
+            "Signals above threshold that were not evaluated"
+          ],
+          [
+            "Sizing and acceptance",
+            "Indication table, sizing method, acceptance criteria",
+            "Workmanship limits applied where an ECA was specified, or the reverse"
+          ],
+          [
+            "Personnel",
+            "Operator and interpreter certificates and system training",
+            "Interpretation signed by someone not qualified on the system"
+          ],
+          [
+            "Digital records",
+            "File manifest, signatures, audit trail",
+            "Report generated from a re-analysed file with no original kept"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Who carries out the review and how it runs",
+      "p": [
+        "Because AUT is an ultrasonic method, the ultrasonic side of each review is led by an ASNT NDT Level III whose certification covers UT, with RT, MT, PT and VT alongside it. Colleagues with backgrounds in nuclear, maritime, oil and gas and petrochemical work contribute where a data set touches their field. Atlantis does not review data from projects where it carried out the examination.",
+        "The review is carried out remotely. You share the data through a secure transfer, we confirm the scope and the software needed to open the files, and we reply within one business day with the scope and a quote. Atlantis works from its offices in Houston and Hyderabad and has no site presence on the spread. The written opinion lists each finding against the clause, the procedure step and the file it came from, and gives one of three verdicts: sound, deficient in documentation only, or deficient in disposition."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What files do you need to review AUT girth weld data?",
+      "a": "The raw acquisition files and set-up files for the welds in question, block scans covering the period, the calibration block drawing and certificate, the AUT procedure and its qualification and validation records, temperature and band offset records, operator certificates, and the issued weld reports or weld tracking export."
+    },
+    {
+      "q": "Can you review AUT data without the vendor software?",
+      "a": "Only partly. Without a way to open the raw files we can review the procedure, qualification, calibration paperwork and reports, but not the strip charts. Many AUT vendors supply a viewer; the opinion states plainly what could and could not be opened."
+    },
+    {
+      "q": "Do you perform the engineering critical assessment?",
+      "a": "No. The ECA and any fracture mechanics or fitness-for-service work stay with the owner's engineer. We check that the inspection data and the acceptance decisions are consistent with the flaw limits the ECA produced and the sizing method the qualification supports."
+    },
+    {
+      "q": "Which edition of API 1104 applies to our project?",
+      "a": "The one the contract and, for regulated US lines, the federal rules call for. PHMSA incorporates the 21st edition in 49 CFR Parts 192 and 195; the 22nd edition (July 2021) is used on many projects elsewhere. The review checks that the report names the edition it was judged against."
+    },
+    {
+      "q": "Our repair percentage jumped on one section. Can a review help?",
+      "a": "Yes. We compare set-up files, calibration records and the calls themselves across the period to show whether something changed in the inspection or whether the data support the rejections. The opinion separates supported calls from unsupported or undecidable ones."
+    },
+    {
+      "q": "Can you tell whether a gate change affected detection?",
+      "a": "Where the set-up files before and after the change are supplied, we compare the gate positions with the zone design and the block responses, and state whether the zone still covered its fusion-face depth and whether the change was recorded and approved."
+    },
+    {
+      "q": "Do you review offshore AUT qualified to DNV documents?",
+      "a": "We review the inspection records and check them against DNV-ST-F101 Appendix E and DNV-RP-F118 where the contract invokes them. Approval of the qualification itself remains with the parties and bodies the contract names."
+    }
+  ],
+  "related": [
+    [
+      "/report-validation/pipeline-girth-weld-report-review",
+      "Pipeline girth weld report review"
+    ],
+    [
+      "/report-validation/tofd-data-review",
+      "TOFD data review"
+    ],
+    [
+      "/report-validation/phased-array-data-review-paut",
+      "PAUT data review"
+    ],
+    [
+      "/report-validation/digital-inspection-data-review",
+      "Digital inspection data review"
+    ],
+    [
+      "/pipeline-inspection-services",
+      "Pipeline inspection services"
+    ]
+  ],
+  "sources": [
+    "https://store.astm.org/e1961-16r21.html",
+    "https://www.govinfo.gov/content/pkg/FR-2025-08-21/html/2025-15988.htm",
+    "https://www.federalregister.gov/documents/2025/08/21/2025-15988/pipeline-safety-periodic-standards-update-ii",
+    "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2025-08/American-Petroleum-Institute-Letter-PI-25-0010-8-18-2025-API-Standard-1104.pdf",
+    "https://www.dnv.com/energy/standards-guidelines/dnv-rp-f118-pipe-girth-weld-automated-ultrasonic-testing-system-qualification-and-project-specific-procedure-validation/",
+    "https://www.phmsa.dot.gov/rulemaking-implementation/ibr-standards-update/2025-ibr-standards-update-rule-overview"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "title": "PMI Report Review: XRF and OES Alloy Verification Records",
+  "description": "Independent review of positive material identification reports: XRF and OES results, API RP 578 programmes, reference checks, sampling and heat traceability.",
+  "h1": "Independent review of positive material identification (PMI) reports and analyzer data",
+  "eyebrow": "Method review: PMI",
+  "intro": "A positive material identification report makes a simple promise: every item on the list is the alloy the design called for. Refineries, chemical plants and fabrication shops lean on that promise when they release alloy piping, accept a vendor's spool or close out a repair, because a single wrong fitting in hot hydrogen, sulfidic or acid service can fail with little warning. We review PMI reports and the analyzer files behind them against API RP 578, ASTM E1476, your material specifications and the procedure the contractor worked to. Reviews are carried out remotely, on the reports, shot exports and photographs you send.",
+  "highlights": [
+    {
+      "h": "The analyzer file, not only the summary",
+      "p": "Handheld XRF and spark OES units store each shot with its time, chemistry and grade call. We compare those exports with the report so that every 'pass' traces to a reading taken on that item."
+    },
+    {
+      "h": "The right technique for the question",
+      "p": "XRF cannot see carbon, and its light-element results depend on the analyzer and the mode used. Where L or H grades, carbon equivalent or silicon matter, the review checks that OES or a laboratory method answered the question."
+    },
+    {
+      "h": "Coverage that matches the programme",
+      "p": "Percentage sampling, 100 percent verification, weld deposits and receiving inspection each have a place. We test what was examined against what the owner's material verification programme required."
+    }
+  ],
+  "sections": [
+    {
+      "h": "What a PMI report has to prove",
+      "p": [
+        "Most NDT reports describe the condition of a component: a crack, a wall loss, a lack of fusion. A PMI report describes its identity. It states that a valve body is 9Cr-1Mo, that a run of tubing is 316L, that a weld deposit carries the chromium and molybdenum the procedure specified. When that statement is wrong, nothing else in the inspection record protects the asset, because a correctly sized wall in the wrong alloy will still corrode or crack at the rate of the wrong alloy.",
+        "That is why a reviewer reads a PMI report differently from a thickness survey. The questions are about attribution and capability. Was each reading taken on the item listed against it? Could the instrument, set up as it was, distinguish the specified grade from the likely substitutes? Did the sampling plan cover the items the material verification programme said must be verified? A report can carry a tidy column of green ticks and still fail every one of those questions.",
+        "PMI is not one of the methods covered by ASNT SNT-TC-1A, so there is no Level III certification for it in the sense that applies to ultrasonic or magnetic particle work. Our review team draws on people from refining, petrochemical, nuclear and maritime work, and where a contract sets a particular qualification for a PMI reviewer, the proposal names a reviewer who holds it."
+      ]
+    },
+    {
+      "h": "API RP 578 and the documents a PMI review is measured against",
+      "p": [
+        "API RP 578 is the reference most refining and chemical owners build their programmes on. Its third edition of February 2018, 'Guidelines for a Material Verification Program (MVP) for New and Existing Assets', widened the scope from alloy piping to process equipment in general, including carbon steel where the wrong steel matters. A fourth edition followed in February 2023 under the title 'Material Verification Program for New and Existing Assets', covering ferrous and nonferrous alloys bought directly by the owner or through distributors, fabricators and contractors. The review first confirms which edition the owner's programme follows, since many site standards were written to an earlier edition and some contracts still cite it.",
+        "ASTM E1476, the Standard Guide for Metals Identification, Grade Verification, and Sorting, is a tutorial guide rather than an acceptance standard. It describes how nondestructive sorting and identification methods are chosen and applied, and contractors often cite it in their procedures. Acceptance comes from the purchase specification, the material standard and the owner's programme, so a report that cites E1476 as its pass criterion has misread what the guide is for.",
+        "For high-temperature sulfidic service, API RP 939-C addresses sulfidation corrosion and draws attention to carbon steel with low silicon content, which can corrode much faster than silicon-killed steel in the same stream. For hydrofluoric acid alkylation units, API RP 751 covers safe operation, and residual elements in carbon steel are a recognised concern that API RP 578 also names. The owner's specification sets the actual limits; the review checks that the PMI method chosen can measure the elements those limits are written in."
+      ],
+      "table": {
+        "head": [
+          "Document",
+          "Role in the review",
+          "Typical finding when it is missed"
+        ],
+        "rows": [
+          [
+            "API RP 578 (fourth edition, 2023, or the edition the programme cites)",
+            "Sets the framework for the owner's material verification programme: which items, at which stage, by which method",
+            "Report covers only the items the contractor chose, not the categories the programme lists"
+          ],
+          [
+            "ASTM E1476-04 (reapproved 2022)",
+            "Guides the choice and use of identification and sorting methods",
+            "Cited as an acceptance criterion it cannot supply"
+          ],
+          [
+            "API RP 939-C",
+            "Guidance on sulfidation corrosion, including low-silicon carbon steel",
+            "Carbon steel in sulfidic service verified for grade only, with silicon never measured"
+          ],
+          [
+            "API RP 751",
+            "Safe operation of HF alkylation units, including material considerations",
+            "Residual-element check run on an instrument or setting that cannot report the elements in question"
+          ],
+          [
+            "Owner's MVP and purchase specification",
+            "Defines acceptance, sampling extent and the records to keep",
+            "Acceptance taken from the analyzer's grade library instead of the specification"
+          ],
+          [
+            "Mill test reports (MTRs)",
+            "Show the heat chemistry the item was supplied to",
+            "PMI result never compared with the heat number on the item"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "XRF, OES and laboratory methods: what each can and cannot tell you",
+      "p": [
+        "Handheld X-ray fluorescence is the workhorse of field PMI because it is fast, leaves no mark and needs no consumables. Its blind spots are physical. It cannot measure carbon at all, and elements lighter than magnesium cannot be measured by XRF. Magnesium, aluminium, silicon, phosphorus and sulfur can be measured at low concentrations by some current analyzers, but whether a given unit reports them, and how well, depends on the detector, the analysis mode, the test time and the setup.",
+        "Those limits decide which questions XRF can answer. It separates 304 from 316 by molybdenum, Cr-Mo grades from each other and from carbon steel, and most nickel alloys from one another. It cannot tell 316L from 316H, cannot confirm that a stainless weld deposit is a low-carbon grade, and cannot report carbon equivalent. When a report uses XRF alone to accept an L grade, the review records that the specified property was never measured.",
+        "Spark optical emission spectroscopy measures carbon and light elements, needs argon and a ground surface, and leaves a small burn mark that some owners restrict on finished or pressure-retaining surfaces. Laser-induced breakdown spectroscopy (LIBS) is a handheld option that can measure carbon in the field and is increasingly found in contractor fleets. Laboratory analysis of a drilled or cut sample settles disputes. The review checks that the technique named in the report matches the elements the acceptance criterion depends on, and that any marks left by OES were permitted and recorded."
+      ]
+    },
+    {
+      "h": "Instrument verification, reference materials and grade libraries",
+      "p": [
+        "An analyzer's grade call is only as good as the check that preceded it. A sound procedure has the operator measure a certified reference material, of a composition close to the alloys being verified, at the start of the shift and at intervals during it, and record the result against the certificate values. If the check fails, readings since the last good check are suspect. We look for those records and for the certificate of the reference material itself.",
+        "Grade libraries need the same scrutiny. Analyzers compare each reading with a stored library of nominal chemistries and report the closest match, often with a confidence figure or a match number. Libraries differ between manufacturers, can be edited, and may hold several near-identical grades. A report should say which library and match threshold were used, and the procedure should say what happens when the best match is not the specified grade. A reading accepted because it was 'close enough' to the expected grade, without the element ranges being compared with the specification, is a common finding.",
+        "Surface preparation completes the setup. Paint, scale, coatings, plating and heavy oxide distort XRF readings and can make OES impossible; grinding with a contaminated disc can deposit foreign metal. The procedure should state how the test spot is prepared and the report or photograph should show that it was."
+      ]
+    },
+    {
+      "h": "Sampling plans, traceability and weld deposits",
+      "p": [
+        "Material verification programmes rarely call for the same coverage everywhere. Receiving inspection of a large lot of identical fittings may be sampled at a percentage, while alloy items in high-consequence service, field-installed components and replacements are often verified one by one. The review reads the sampling instruction in the owner's programme and in the contractor's scope, then counts what the report actually covers. Where a percentage was used, it checks what the procedure said should happen when a sampled item failed: whether the lot was then fully verified, quarantined or rejected.",
+        "Traceability ties the chemistry to the item. A useful report links each reading to a line number, isometric location, tag or spool mark, and to the heat number stamped on the component, so that the result can be compared with the mill test report for that heat. Where the heat number is missing or illegible, the report should say so rather than leave the column blank.",
+        "Weld deposits are a separate population. A pipe and its fittings can be the correct alloy while the root or fill pass was made with the wrong filler wire. Owners who verify welds normally ask for readings on the deposit itself after preparation, and on dissimilar joints they may ask which side of the fusion line each reading came from. The review checks that weld readings exist where the programme asks for them and that they were compared with the filler specification rather than the base metal grade."
+      ]
+    },
+    {
+      "h": "Service-specific chemistry: sulfidation and HF alkylation",
+      "p": [
+        "Two refinery services show why a plain grade call is not always enough. In high-temperature sulfidic streams, carbon steel with silicon below about 0.10 percent by weight can corrode several times faster than silicon-killed steel, and a single low-silicon fitting in an otherwise sound line can become the weak point. Programmes that address this ask for silicon to be measured on carbon steel components, which needs an analyzer and setup capable of reporting silicon at that level, or OES. A report that lists those components as 'carbon steel, acceptable' without a silicon value has answered a different question.",
+        "In HF alkylation units, owners commonly limit residual copper, nickel and chromium in carbon steel because those elements affect corrosion behaviour in acid service. The limit itself comes from the owner's specification. The review checks that the method can resolve those elements at the concentrations the limit sets, that each reading is reported as numbers rather than a pass flag, and that the comparison was made against the owner's limit rather than against the carbon steel grade's general chemistry."
+      ]
+    },
+    {
+      "h": "Digital inspection records: exports, photographs and sign-off",
+      "p": [
+        "PMI produces more digital inspection data than many people realise. Every shot on a modern analyzer carries a time stamp, a test duration, the full element list with uncertainties, the grade match and an operator ID, and many units also store a photograph of the test spot and a GPS position. Contractors increasingly deliver this through digital reporting platforms or spreadsheets generated from the analyzer software, with the paper report as a summary. An independent review of the digital side checks that the summary is faithful to the underlying data.",
+        "Practical checks include matching the count of shots in the export with the count of items in the report, looking for shots repeated on one item until a pass appeared, comparing time stamps with the dates and shift times on the work permit, and confirming that the reference-material checks sit in the same export as the production readings. Where a report has been edited after export, the edit history or the electronic signature record should show who changed what and when.",
+        "Data lineage matters when results move into an inspection database or an asset register. A grade typed by hand into a database field, separated from the shot that supports it, cannot be audited later. We note where the chain between the analyzer, the report and the owner's system is broken, and which records should be kept so that an auditor or a future inspector can reopen the evidence."
+      ]
+    },
+    {
+      "h": "Checks the review applies to every PMI report",
+      "p": [
+        "The table below sets out what the reviewer opens and what it is tested against. Each finding in our written opinion is tied to the clause, procedure step or specification line it breaches, and to the record that shows it."
+      ],
+      "table": {
+        "head": [
+          "Check",
+          "What we open",
+          "What a deficient report looks like"
+        ],
+        "rows": [
+          [
+            "Procedure and scope",
+            "Contractor procedure, owner's MVP, work order",
+            "Items required by the programme missing from the report"
+          ],
+          [
+            "Technique capability",
+            "Instrument model, mode, test time, element list",
+            "XRF used to accept L or H grades or a carbon limit"
+          ],
+          [
+            "Reference checks",
+            "Shift-start and interval readings, reference certificate",
+            "No check recorded, or check outside its certificate values"
+          ],
+          [
+            "Grade library and threshold",
+            "Library name, match setting, element ranges",
+            "Accepted on match number alone, ranges never compared"
+          ],
+          [
+            "Surface preparation",
+            "Procedure step, test-spot photographs",
+            "Readings through paint, scale or plating"
+          ],
+          [
+            "Sampling and coverage",
+            "Sampling instruction, item counts, failure handling",
+            "Percentage sample where 100 percent was required"
+          ],
+          [
+            "Traceability",
+            "Heat numbers, tags, isometrics, MTRs",
+            "Results not linked to heat or location"
+          ],
+          [
+            "Weld deposits",
+            "Weld map, filler specification, deposit readings",
+            "Only base metal verified on alloy welds"
+          ],
+          [
+            "Service chemistry",
+            "Silicon or residual-element readings",
+            "Pass flags with no numerical values"
+          ],
+          [
+            "Digital data",
+            "Analyzer export, edit history, signatures",
+            "Report totals that do not match the export"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Decisions that stay with the owner",
+      "p": [
+        "A PMI review gives an independent opinion on whether the report and its data support the material identity it claims. It does not accept or reject material. Whether a nonconforming item is replaced, whether a lot is quarantined, whether a unit may start up with an unverified component, and whether a substitution is acceptable for the service remain decisions for the owner's materials engineer and the inspector responsible for the equipment. Atlantis is not the inspector of record and does not sign as one.",
+        "Our opinion classes each report in one of three ways: sound; deficient in documentation only, where the evidence exists but the report fails to show it; or deficient in disposition, where the evidence does not support the acceptance given. Where re-verification is needed, the opinion says which items and by which technique. Atlantis does not review PMI work it carried out itself, so that the opinion has no stake in the result."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can XRF results be used to confirm a 316L or 304L grade?",
+      "a": "Not on their own. Handheld XRF cannot measure carbon, so it cannot distinguish low-carbon grades from their standard or high-carbon versions. If the specification depends on carbon, the review looks for OES, LIBS or laboratory results for those items."
+    },
+    {
+      "q": "Which edition of API RP 578 do you review against?",
+      "a": "The one the owner's material verification programme and the contract name. The current edition is the fourth, published in February 2023; many programmes were written to the 2018 third edition and some site standards still rest on older ones, so we state in the opinion which edition governed."
+    },
+    {
+      "q": "What do you need us to send?",
+      "a": "The PMI report, the contractor's procedure, the analyzer exports for the job, reference-material certificates and check readings, test-spot photographs if taken, the owner's MVP or sampling instruction, and the MTRs for the heats involved. We send a secure transfer link and reply within one business day."
+    },
+    {
+      "q": "Is there an ASNT Level III for PMI?",
+      "a": "No. PMI is not one of the methods covered by SNT-TC-1A. If your contract requires a particular qualification for the reviewer, the proposal names a reviewer who holds it."
+    },
+    {
+      "q": "Can you tell us whether a nonconforming fitting must be replaced?",
+      "a": "That decision stays with your materials engineer and the inspector responsible for the equipment. Our opinion states what the evidence shows about the fitting's identity and which records are missing or contradictory."
+    },
+    {
+      "q": "Do you review PMI on weld deposits?",
+      "a": "Yes. We check that deposit readings were taken where the programme asks for them, on a prepared surface, and compared with the filler metal specification rather than with the base metal grade."
+    },
+    {
+      "q": "Our contractor delivered results through an online portal. Can you review that?",
+      "a": "Yes. We ask for read access or a full export, then compare the portal records with the analyzer files, check edit histories and electronic signatures, and note where the digital reporting chain loses the link to the original shots."
+    },
+    {
+      "q": "Can you review PMI from a fabricator before we accept the spools?",
+      "a": "Yes. Vendor PMI on new spools is a common review. We test coverage against your purchase specification, check heat traceability to the MTRs and confirm that the technique could measure the elements your acceptance criteria name."
+    }
+  ],
+  "related": [
+    [
+      "/report-validation/refinery-inspection-report-review",
+      "Refinery inspection report review"
+    ],
+    [
+      "/report-validation/petrochemical-ndt-report-review",
+      "Petrochemical NDT report review"
+    ],
+    [
+      "/report-validation/fabrication-ndt-report-review",
+      "Fabrication inspection report review"
+    ],
+    [
+      "/report-validation/digital-inspection-data-review",
+      "Digital inspection data review"
+    ],
+    [
+      "/report-validation/third-party-review-vs-re-inspection",
+      "Third-party review vs re-inspection"
+    ]
+  ],
+  "sources": [
+    "https://inspectioneering.com/content/2019-11-19/8875/what-to-know-about-the-3rd-edition-of-api-rp-578",
+    "https://www.thermofisher.com/blog/metals/what-is-the-api-recommended-practice-578-3rd-edition-of-pmi-guidelines",
+    "https://standards.globalspec.com/std/10275327/api-rp-578",
+    "https://store.astm.org/e1476-04r22.html",
+    "https://www.thermofisher.com/blog/metals/pmi-technologies-whats-the-difference-between-xrf-libs-and-oes/",
+    "https://inspectioneering.com/content/2014-04-16/3874/is-your-killed-carbon-steel-re",
+    "https://inspectioneering.com/tag/api+rp+939-c",
+    "https://www.thermofisher.com/blog/metals/residual-elements-in-piping-can-cause-big-problems-in-refineries-how-elemental-analysis-can-help",
+    "https://www.mystandards.biz/standard/apirp-578-ed-4-1.2.2023.html",
+    "https://standards.globalspec.com/std/14593097/rp-578"
+  ]
+}

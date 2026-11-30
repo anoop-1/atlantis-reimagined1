@@ -1,0 +1,210 @@
+{
+  "title": "MFL Tank Floor Data Review | Independent Report Review",
+  "description": "Independent review of MFL tank floor scan data: calibration plates, thresholds, soil-side vs product-side calls, critical zone coverage, UT prove-up and maps.",
+  "h1": "Storage tank floor MFL data, reviewed plate by plate before it reaches the API 653 evaluation",
+  "eyebrow": "Method review: MFL tank floor scanning",
+  "intro": "A magnetic flux leakage floor scan turns an empty, cleaned tank into a plate-by-plate map of indications, followed by ultrasonic readings that confirm the worst of them. The owner's API 653 inspector then uses that map to judge the floor and plan the next internal inspection. If the scanner was set up badly, the threshold was too coarse or the edges were never scanned, the map looks complete and is not. We carry out an independent review of the digital inspection data and the floor report: setup, thresholds, coverage, discrimination, prove-up and reporting. We work remotely, from the scan files and documents the owner or contractor sends.",
+  "highlights": [
+    {
+      "h": "Thresholds that suit the floor",
+      "p": "An MFL scan reports what crosses its threshold. We check how the threshold was set against the calibration plate, the plate thickness and any lining, and what that means for the smallest loss the scan could flag."
+    },
+    {
+      "h": "Every indication proved up or explained",
+      "p": "MFL screens; ultrasonic readings measure. We trace each significant floor indication to a recorded UT reading or a written reason, and check the readings themselves against the UT procedure."
+    },
+    {
+      "h": "Coverage at the edges",
+      "p": "Scanners leave unscanned strips along welds, in plate corners and next to the shell. We check that those areas, including the critical zone, were covered by another method and reported as such."
+    }
+  ],
+  "sections": [
+    {
+      "h": "What a floor scan report has to support",
+      "p": [
+        "Aboveground storage tank floors fail from the soil side, from the product side, or both, and most of the floor cannot be seen from either side in service. An internal inspection with the tank out of service is the owner's chance to measure it. Magnetic flux leakage scanning is widely used for that because it covers large areas of plate quickly and flags metal loss on both surfaces. The report it produces becomes an input to the owner's evaluation under API 653, and through that to repair scope, the next internal inspection date and sometimes the decision to replace the floor.",
+        "That chain is why floor data deserves an independent review. The API 653 evaluation assumes the floor data describe the floor. If an area was never scanned, if soil-side pitting was missed because the threshold was set too high, or if the ultrasonic follow-up measured the wrong spot, the evaluation inherits the error. The person signing the evaluation is rarely the person who scanned the floor, and often works from a PDF summary and a coloured plate map.",
+        "Requests reach us at several points. An owner wants assurance before committing to a floor replacement. A terminal operator is reviewing vendor work across several tanks and wants the same yardstick applied to each. A buyer of a tank farm wants to know what the last floor inspection really covered. The proposal records the purpose so the written opinion answers it directly."
+      ]
+    },
+    {
+      "h": "Who reviews MFL work, and how",
+      "p": [
+        "MFL is not one of the methods in which the review lead holds Level III certification. For the MFL part of a floor review, the proposal names a reviewer holding the qualification the contract requires, and the opinion records it. The wider review team draws its members from nuclear, maritime, oil and gas and petrochemical work.",
+        "The ultrasonic prove-up readings are a different matter. They are ultrasonic testing, and that part of the review is led by an ASNT NDT Level III certified in UT, who checks the UT procedure, the instrument and probe records, the calibration and the readings themselves.",
+        "Personnel qualification for the scanning crew is checked as it stands on the date of the work. API 653 includes an annex titled 'Qualification of Tank Bottom Examination Procedures and Personnel' (Annex G, formerly Appendix G), which owners may call up in their specification to qualify scanning operators and procedures on sample floors with known defects. Where the owner's specification called for that qualification, we check that the records exist for the procedure and the people used; where it did not, the opinion notes how the crew was qualified instead."
+      ]
+    },
+    {
+      "h": "Scanner setup, calibration plates and thresholds",
+      "p": [
+        "An MFL floor scanner magnetises the plate close to saturation with strong magnets and measures the field that leaks out where wall has been lost. The size of the leakage signal depends on the volume and shape of the loss, the plate thickness, the lift-off caused by coatings or debris, and the scanner itself. To turn signals into a reporting decision, the operator sets a threshold using a reference plate of known thickness with machined defects. Indications that cross the threshold are marked for follow-up; everything below it is reported as clear.",
+        "On review we confirm the reference plate used, its thickness compared with the floor plates, the defects it carries and the evidence that the scanner responded to them before, during and after the job. We read the threshold settings and the reasoning in the procedure for choosing them. A threshold set for thin plate and applied to thicker annular plates, or one set on bare steel and applied through a lining, shifts what the scan can see, and the report should say so.",
+        "Equipment makers publish limits that frame the review. Manufacturer data for one widely used scanner gives a plate thickness range, a coating limit that falls as the plate gets thicker, and unscanned strips along welds and in plate corners. Those figures belong to the particular scanner and model, so we read them from the documentation for the equipment actually used rather than assuming values."
+      ],
+      "list": [
+        "Reference plate identity, thickness and machined defects recorded in the setup",
+        "Scanner response checked on the reference plate at the start, at intervals and at the end",
+        "Threshold settings recorded, with the basis for each plate thickness and any lining",
+        "Lift-off from coatings, scale or debris addressed in the procedure and the report",
+        "Model and limits of the scanner taken from the equipment's own documentation"
+      ]
+    },
+    {
+      "h": "Product-side and soil-side discrimination",
+      "p": [
+        "Basic MFL does not tell which surface the loss is on. A pit on the product side and one on the soil side can produce similar leakage signals. Many scanners therefore carry an additional surface sensor; manufacturers describe surface topology or air-gap reluctance sensors that respond to changes on the near surface, so the system can classify an indication as top-side or bottom-side. Product-side damage can usually be seen and measured directly once the floor is clean; soil-side damage cannot.",
+        "The distinction drives the owner's evaluation, because the two surfaces corrode for different reasons and respond to different repairs. Product-side pitting may be coated or patched; soil-side loss points to the foundation, drainage or cathodic protection, and its extent governs how the floor is judged. On review we check how each indication was classified, whether the classification was confirmed by visual examination of the product side, and whether indications marked bottom-side were proved up with UT.",
+        "Misclassification is a common weakness. A product-side pit hidden under scale can be logged as soil-side loss and inflate the apparent damage; a soil-side indication beneath a product-side mark can be dismissed when the visible pit is measured. The opinion lists any indications where the evidence does not support the classification in the report."
+      ]
+    },
+    {
+      "h": "Coverage near the shell, the critical zone and annular plates",
+      "p": [
+        "API 653, in its section on repairs to tank bottoms, defines the critical zone as the part of the tank bottom or annular plate within three inches of the inside edge of the shell, measured radially inward. It is the part of the floor where damage matters most to the shell-to-bottom joint, and it is also where a large floor scanner struggles to reach. Plate laps, weld seams, sumps, column bases and internal fittings create further strips the main scanner cannot cover.",
+        "A complete floor report shows how those areas were examined: with a smaller handheld scanner, with ultrasonic readings, with visual examination, or not at all. On review we compare the scanned areas on the plate map with the floor drawing and look for the unscanned strips and corners the equipment leaves, the annular ring, the area around sumps and the zone next to the shell. Each should be either covered by a recorded method or listed as a limitation.",
+        "Annular plates deserve particular attention because they are often thicker than the floor plates and carry different minimum thickness considerations in the owner's evaluation. A threshold chosen for the floor plates can miss loss in the annulus, and annular plate data is sometimes folded into the main map without the separate setup it needed. We check the setup and reporting for the annulus on its own terms."
+      ]
+    },
+    {
+      "h": "Ultrasonic prove-up of floor indications",
+      "p": [
+        "Prove-up is where screening becomes measurement. After the MFL scan, the indications above the threshold are located on the floor and examined with ultrasonic thickness readings, and sometimes with phased array or other techniques, to measure the remaining wall at the deepest point. Those readings, not the MFL signal, are what the owner's evaluation should use for the deepest losses.",
+        "We review prove-up as ultrasonic work. That means the UT procedure and instrument records, probe selection for pitted surfaces, calibration on a block of suitable thickness and velocity, and the method used to find the minimum in a pit rather than reading the nearest flat surface. Readings taken through coatings need the technique the procedure allows for that condition. We compare the recorded readings with the MFL indication list, so every significant indication has a reading or a stated reason why not.",
+        "We also look at the overall agreement between MFL estimates and UT readings. Where MFL consistently overstated or understated the loss, that pattern says something about the threshold and the setup, and it affects confidence in the many indications below the threshold that were never proved up. The report should discuss that agreement; if it does not, the opinion does."
+      ]
+    },
+    {
+      "h": "How floor data feeds the owner's API 653 evaluation",
+      "p": [
+        "The floor report supplies data; the evaluation belongs to the owner's API 653 inspector and engineer. They take the remaining thickness figures, the location of soil-side and product-side loss, the condition of the critical zone and the history of the tank, and judge the bottom against the standard and the owner's own rules. The minimum remaining thickness, the corrosion allowance assumed, the next internal inspection interval and any repair or replacement decision stay with them. Atlantis is not the inspector of record and does not calculate remaining life or set intervals.",
+        "What a review can do is make sure the evaluation stands on sound ground. We check that the data passed to the evaluation was the measured UT minimum rather than an MFL estimate, that soil-side and product-side figures were separated where the evaluation needs them, that untested areas were declared, and that repairs recorded on the map match the indications that prompted them. Where the report itself states a conclusion on intervals or remaining life, we note whether it came from the qualified person who owns that decision.",
+        "API 653 is current in its fifth edition of November 2014 with addenda issued since, the latest in July 2025, and the API 650 tanks it covers are now built to the fourteenth edition of August 2025. The review records the editions named in the owner's specification and reads the report against those."
+      ],
+      "table": {
+        "head": [
+          "Check",
+          "Evidence we read",
+          "Why it matters to the evaluation"
+        ],
+        "rows": [
+          [
+            "Reference plate and threshold",
+            "Setup files, threshold settings, procedure basis",
+            "Sets the smallest loss the scan could report"
+          ],
+          [
+            "Scan coverage",
+            "Plate map compared with the floor drawing",
+            "Unscanned areas cannot be called sound"
+          ],
+          [
+            "Critical zone and annulus",
+            "Supplementary scans, UT readings, visual records",
+            "Damage near the shell governs the joint"
+          ],
+          [
+            "Surface classification",
+            "Discrimination sensor data and visual confirmation",
+            "Separates product-side from soil-side loss"
+          ],
+          [
+            "UT prove-up",
+            "UT procedure, calibration and recorded minimums",
+            "Gives the measured thickness the evaluation uses"
+          ],
+          [
+            "Qualification",
+            "Annex G records where invoked, crew certifications",
+            "Shows the procedure and people were proven"
+          ],
+          [
+            "Reporting",
+            "Indication list, plate numbering, repair marks",
+            "Lets the inspector find each finding on the floor"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Digital reporting of floor maps",
+      "p": [
+        "Modern floor scanners produce digital inspection data, not just a printout. Manufacturer software imports the scan data, places each plate on a drawing of the floor and produces a colour-coded map with the location and estimated loss of each indication. That digital reporting is a strength: it allows an independent reviewer to reopen the floor plate by plate. It is also a source of error, because plate placement, numbering and orientation are set in software, and a map that is rotated or mirrored sends repair crews and inspectors to the wrong places.",
+        "For a review we ask for the scanner raw data and project files, the floor drawing, the indication list, the prove-up records, the photographs and the final report. We check plate numbering against the drawing, the orientation markers, the way plates were joined, and whether indications on the map match the indication list. The data lineage should connect each map entry to a scan file, a threshold and an operator.",
+        "Electronic approvals and signatures complete the record. The report should name the scanning technicians, the UT technicians and the person who approved the report, with signatures tied to a date. We check the qualification records for those people on the dates involved. Files reach us by secure transfer, and the written opinion returns each finding against the evidence and the procedure step it concerns."
+      ]
+    },
+    {
+      "h": "Where floor reports fall short",
+      "p": [
+        "Deficient floor reports tend to share a handful of patterns. The threshold is not stated, so the reader cannot tell what was below it. The edges, sumps and critical zone are coloured on the map as if scanned, with no method recorded. The prove-up list has fewer readings than the indication list and no explanation. Soil-side and product-side classifications are given without confirmation. Or the report presents an interval or replacement recommendation without identifying who made it.",
+        "Our opinion sorts findings into three verdicts. Sound means the data supports the conclusions passed to the evaluation. Deficient in documentation means the work appears adequate but the records do not prove it, and the gap can usually be closed with information the contractor holds. Deficient in disposition means a conclusion in the report is not supported and the owner should not rely on it without further work.",
+        "Atlantis does not review reports for projects where it carried out the examination. Keeping that line is what lets the review stay independent, and it is stated in every proposal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What should we send for an MFL floor data review?",
+      "a": "Send the scanner raw data and project files, the setup and threshold records, the reference plate details, the floor drawing, the indication list, the UT prove-up records, photographs, the procedure, crew qualification records and the final report. If you hold only some of these, we tell you what the opinion can cover before work starts."
+    },
+    {
+      "q": "Can you review a floor report from the PDF alone?",
+      "a": "Yes, as a documentation review. We can check procedure compliance, thresholds as stated, coverage declarations, prove-up against the indication list and reporting consistency. Without the raw data we cannot confirm what the scanner recorded, and the opinion states that limit."
+    },
+    {
+      "q": "Who reviews the MFL part of the work?",
+      "a": "The proposal names a reviewer with the qualification the contract requires for MFL. The ultrasonic prove-up readings are reviewed under the lead of an ASNT NDT Level III certified in UT."
+    },
+    {
+      "q": "Do you check coverage of the critical zone?",
+      "a": "Yes. We compare the scanned areas with the floor drawing and check how the zone within three inches of the shell, the annular plates, weld strips and corners were examined, and whether any unexamined area is declared as a limitation."
+    },
+    {
+      "q": "Will you set the next internal inspection interval?",
+      "a": "No. The evaluation, the minimum remaining thickness, the interval and any repair or replacement decision stay with the owner's API 653 inspector and engineer. We tell you whether the floor data given to them is sound."
+    },
+    {
+      "q": "Can you review MFL data on lined or coated floors?",
+      "a": "Yes. Linings add lift-off, which changes what the scanner can detect. We check how the procedure and the threshold addressed the lining, and whether the scanner's published limits for the lining and plate thickness were respected."
+    },
+    {
+      "q": "Do you compare floor data between inspections?",
+      "a": "Where earlier floor reports and data are available, we can compare them as part of the scope, noting differences in equipment, thresholds and coverage that affect whether the two data sets can be compared at all."
+    },
+    {
+      "q": "How do we start a floor data review?",
+      "a": "Use the form on this page or write to info@atlantisndt.com with the tank, the reason for the review and a list of the files you hold. We reply within one business day with the scope and a quote, and the review is carried out remotely on the records you send."
+    }
+  ],
+  "related": [
+    [
+      "/report-validation/ultrasonic-thickness-report-review",
+      "UT thickness report review"
+    ],
+    [
+      "/report-validation/corrosion-mapping-data-review",
+      "Corrosion mapping data review"
+    ],
+    [
+      "/report-validation/digital-inspection-data-review",
+      "Digital inspection data review"
+    ],
+    [
+      "/magnetic-flux-leakage-testing",
+      "Magnetic flux leakage testing"
+    ],
+    [
+      "/api-653-certification",
+      "API 653 certification"
+    ]
+  ],
+  "sources": [
+    "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf",
+    "https://www.api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/653/2026 files/March 2027_653_Publications Effectivity sheet_final.pdf",
+    "https://blog.eddyfi.com/en/inspecting-aboveground-storage-tanks-from-top-to-bottom",
+    "https://nexxis.com/wp-content/uploads/sites/3/2018/01/Floormap-MFL-tank-bottom-inspection.pdf",
+    "https://eng-tips.com/threads/api-653-appendix-g-scanning-quals.304904",
+    "https://open-exam-prep.com/study-guides/api-653/bottom-plate-annular-ring-evaluation/annular-plate-stress-critical-zones"
+  ]
+}

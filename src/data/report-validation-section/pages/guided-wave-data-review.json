@@ -1,0 +1,256 @@
+{
+  "title": "Guided Wave Data Review | Independent LRUT Screening Check",
+  "description": "Independent review of guided wave (LRUT) piping screening data: DAC from welds, test range, dead zone, modes, attenuation, call levels and follow-up.",
+  "h1": "Long-range guided wave screening reports, reviewed independently",
+  "eyebrow": "Method review: guided wave (LRUT)",
+  "intro": "Guided wave testing lets an inspection crew screen tens of metres of pipe from a single collar position, which is why it is used on pipe racks, road crossings, insulated lines and sleeved sections that would otherwise need excavation or scaffolding. It is a screening method: it shows where the cross-section of a pipe changes, not how thick the wall is. We review guided wave data and reports independently, remotely, from the files you send: the distance-amplitude curves built from welds, the test range claimed, the dead zone and near field, the modes used, the call levels, and whether every call was followed up with a method that can actually measure wall loss.",
+  "highlights": [
+    {
+      "h": "Screening read as screening",
+      "p": "A guided wave call says that something changed the pipe cross-section at a location. It does not size the wall loss. The review checks that the report says the same and that follow-up measurement exists."
+    },
+    {
+      "h": "Range proved, not assumed",
+      "p": "Coatings, soil, supports and bends absorb or scatter guided waves. We check that the range the report claims is supported by the signal-to-noise seen in the data, not by the range the crew hoped for."
+    },
+    {
+      "h": "Calls traced to follow-up",
+      "p": "Every significant and minor call should lead to a verification result from UT, corrosion mapping or another measuring method. We list calls with no follow-up and gaps in the coverage between test positions."
+    }
+  ],
+  "sections": [
+    {
+      "h": "What guided wave testing does, and what it cannot do",
+      "p": [
+        "In guided wave testing a ring of transducers, clamped around the pipe as a collar or wrapped as a magnetostrictive strip, sends low-frequency ultrasonic waves along the pipe wall in both directions. The waves travel as modes of the whole pipe rather than as a beam through the wall. Where the cross-section changes, at a weld, a flange, a support, a branch or a patch of corrosion, part of the energy reflects back to the collar, and the arrival time gives the distance to the feature.",
+        "That gives the method its value and its limits. It screens long lengths quickly, including lengths under insulation or sleeves where only a small window is opened for the collar. But the signal depends on the change in cross-sectional area and on the shape of the feature, so a deep, narrow pit can return less than a shallow, wide area of general wall loss. ASTM E2929 says directly that the method does not provide a direct measurement of wall thickness or the exact dimensions of discontinuities, and that follow-up inspection of suspected areas with ultrasonic testing or other methods is normally required. A report that turns a guided wave signal into a remaining wall figure has gone beyond what the method supports.",
+        "Our review therefore starts by reading the report as a screening record. The question is whether the screening was set up and interpreted soundly, whether its range and coverage claims hold, and whether the calls it made were passed to a method that can measure."
+      ]
+    },
+    {
+      "h": "Standards that describe guided wave screening of pipe",
+      "p": [
+        "Guided wave practice is set out in a small group of method documents. None of them sets acceptance criteria for pipe condition; acceptance and any engineering decisions come from the owner's integrity programme. The report should name the standard and the procedure it followed."
+      ],
+      "table": {
+        "head": [
+          "Document",
+          "Scope",
+          "Use in the review"
+        ],
+        "rows": [
+          [
+            "ASTM E2775",
+            "Standard practice for guided wave testing of above-ground steel pipework using piezoelectric effect transduction",
+            "Set-up, data collection and reporting for collar-type piezoelectric systems"
+          ],
+          [
+            "ASTM E2929",
+            "Standard practice for guided wave testing of above-ground steel piping with magnetostrictive transduction, covering carbon steel pipe from NPS 2 to NPS 48 with wall thickness between 0.15 and 1 in.",
+            "Screening role, follow-up requirement and the treatment of welds used for DAC or TCG outside the dead zone"
+          ],
+          [
+            "BS 9690-1:2011",
+            "General guidance and principles for non-destructive testing with guided stress waves",
+            "Terminology and the general principles the procedure should reflect"
+          ],
+          [
+            "BS 9690-2:2011",
+            "Basic requirements for guided wave testing of pipes, pipelines and structural tubulars in ferritic carbon and low-alloy steel, pulse-echo from transducers on the outside",
+            "Whether the case was a straightforward one inside Part 2, or a more complex one that needed a supplementary procedure agreed with the client"
+          ],
+          [
+            "Written procedure",
+            "Equipment, frequencies, modes, calibration on known features, call levels and reporting format",
+            "That production settings and interpretation followed it"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Distance-amplitude curves built from welds",
+      "p": [
+        "Guided wave systems are not calibrated on a block. Sensitivity is set in situ, usually by using the reflections from girth welds within the test range as known features. The amplitudes of those weld echoes at different distances define a distance-amplitude curve, or a time-corrected gain, that describes how the signal falls away with distance along that particular pipe. Call levels are then drawn relative to that curve, expressed as a percentage of cross-sectional area change.",
+        "The method rests on an assumption about how much a typical weld reflects. If the welds on the line have unusually high or low caps, or if one weld in the range is a different type, the curve is skewed. The review checks which welds were used, that they were outside the dead zone as ASTM E2929 expects, that they were identified correctly on the trace and the isometric, and that the curve shape is plausible for the coating and surroundings. A curve built from a flange or a support rather than a weld, or from only one feature, is a weak basis for every call level drawn from it.",
+        "We also check that the curves were set for each direction from the collar separately. Conditions upstream and downstream of a test position often differ, for example where a line enters a sleeve or passes from a rack into soil, and one curve applied to both sides misstates sensitivity on at least one of them."
+      ]
+    },
+    {
+      "h": "Test range, dead zone and near field",
+      "p": [
+        "Three zones along the pipe matter in every guided wave report. Immediately around the collar is a dead zone where the transmitted pulse masks any reflection, so nothing can be detected there. Beyond it is a near field where the wave modes have not yet settled into a clean form, and interpretation is less reliable. Beyond that lies the useful range, which ends where the signal has fallen so far that it can no longer be separated from noise.",
+        "A sound programme plans collar positions so that the dead zone and near field of one position are covered by the useful range of the next. On review we rebuild the coverage from the test positions, the directions tested and the range achieved at each, and mark any length of pipe that sits in a dead zone with no overlap, or beyond the last usable range. Those lengths have not been screened, whatever the summary says.",
+        "The range achieved is a measured result, not a property of the equipment. We look at the noise level on each trace and at the distance where the curve meets it, and compare that with the range the report claims. Reports sometimes quote the nominal range of the system rather than what was achieved on the day."
+      ],
+      "list": [
+        "Dead zone and near field stated for each test position",
+        "Coverage overlap between neighbouring positions",
+        "Achieved range in each direction, read from the noise floor",
+        "Lengths beyond the usable range listed as not screened",
+        "Features that block propagation, such as flanges, marked as the end of range"
+      ]
+    },
+    {
+      "h": "Torsional and longitudinal modes, frequency and focusing",
+      "p": [
+        "Pipe guided wave work mainly uses two families of axially symmetric modes: a torsional mode, which twists the pipe wall, and a longitudinal mode, which stretches and compresses it. The torsional mode is often preferred for general screening because it is little affected by liquid inside the pipe. Longitudinal modes respond differently to some features and can be useful as a check. A report should say which mode or modes were used and why.",
+        "Systems also excite non-symmetric flexural modes. A symmetric feature such as a weld returns mostly symmetric energy, whereas localised wall loss on one side of the pipe converts part of the energy into flexural modes. Comparing the two is how an analyst distinguishes a girth weld from a corrosion patch, and focusing or orientation plots show roughly where around the circumference a feature lies. The review checks that the report used this evidence and did not simply call every symmetric echo a weld.",
+        "Most systems test at several frequencies, because a feature that is weak at one frequency can be clear at another and the noise from coatings changes with frequency. We check that the frequencies in the procedure were collected, and that calls were confirmed across them where the procedure required it."
+      ]
+    },
+    {
+      "h": "Coatings, supports, bends and other features that limit the data",
+      "p": [
+        "Guided wave range and sensitivity depend heavily on what surrounds the pipe. Thin paint has little effect. Heavy bituminous wraps, concrete and soil absorb energy and shorten the range sharply. Pipe supports, clamps and saddles create reflections and can hide corrosion beneath them, which is often where the worst damage sits. Bends distort the modes so that signals beyond a bend are harder to interpret, and multiple bends close together may end useful screening. Branches, tees and valves produce strong echoes that limit what can be seen past them.",
+        "The review checks that the report identifies each of these on the trace and on the line drawing, and that it states the effect on the data. A support reported simply as a feature, with no comment on whether the contact area beneath it could be assessed, leaves a common corrosion location unscreened without saying so. BS 9690-2 treats many of these conditions as outside a straightforward case, needing a documented supplementary procedure agreed with the client, and we check whether one was used where it should have been."
+      ]
+    },
+    {
+      "h": "Call levels and follow-up verification",
+      "p": [
+        "Most procedures grade indications into categories, commonly a significant or higher category and a minor or lower category, each with a threshold drawn relative to the distance-amplitude curve and the expected weld response. The thresholds belong in the procedure, set before the work, not chosen after the traces were seen. We check that the categories and thresholds in the report match the procedure and that every indication above the lower threshold appears in the call table with its distance, direction and orientation.",
+        "Each call should then be passed to a measuring method. That is usually manual UT thickness readings or encoded corrosion mapping at the indicated location, sometimes radiographic profile work by the owner's licensed contractor, or visual examination after insulation removal. The follow-up result belongs in the same record, tied to the call it answers. A guided wave report whose calls were never verified is an unfinished screening, and we say so.",
+        "Remaining life, retirement thickness and fitness-for-service decisions stay with the owner's engineer and inspector. Our opinion addresses whether the screening data, the calls and the verification records are consistent and complete."
+      ]
+    },
+    {
+      "h": "Digital data and reporting for guided wave work",
+      "p": [
+        "A guided wave examination produces a raw data file for each test position, usually in the equipment maker's format, containing the traces at each frequency and mode, the curve settings and the analyst's markings. The issued report is a summary drawn from those files. For an independent review we ask for the raw files and, where possible, the analysis software or viewer, so that traces can be reopened and curve settings, noise levels and calls checked at source rather than from screenshots.",
+        "Traceability is the weak point of many digital inspection records for guided wave. Each data file must be tied to a test position marked on the line and to a datum, so that a call at a given distance can be found again on the pipe, and repeat tests in later years can be compared trace for trace. We check file names, position references and dates, look for files re-analysed without the original being kept, and confirm that the analyst's and approver's electronic signatures appear on the issued digital report. Where a line is monitored over time, a baseline trace stored in a usable form is what makes trend comparison possible."
+      ]
+    },
+    {
+      "h": "Review checks for a guided wave data set",
+      "p": [
+        "The table lists the checks we apply. They follow the seven areas of every report validation, adapted to a screening method."
+      ],
+      "table": {
+        "head": [
+          "Area",
+          "What we check",
+          "Typical finding"
+        ],
+        "rows": [
+          [
+            "Procedure",
+            "Standard and procedure named, case within its scope",
+            "Complex conditions screened under a basic procedure"
+          ],
+          [
+            "Personnel",
+            "Qualification for the system used and for interpretation",
+            "Analyst qualification not in the package"
+          ],
+          [
+            "Equipment",
+            "System, collar size, transducer configuration, software version",
+            "Collar size or configuration not recorded"
+          ],
+          [
+            "Calibration",
+            "Welds used for DAC or TCG, set for each direction",
+            "Curve built from a flange or a single feature"
+          ],
+          [
+            "Coverage",
+            "Dead zone, near field, achieved range, overlap",
+            "Unscreened lengths between test positions"
+          ],
+          [
+            "Interpretation",
+            "Modes, frequencies, flexural content, feature identification",
+            "Asymmetric signal called a weld"
+          ],
+          [
+            "Calls",
+            "Categories and thresholds from the procedure",
+            "Indications above the lower threshold missing from the call table"
+          ],
+          [
+            "Follow-up",
+            "Verification result for each call",
+            "Calls with no measurement at the location"
+          ],
+          [
+            "Records",
+            "Raw files, position references, signatures",
+            "Report screenshots with no raw data retained"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Who reviews guided wave data, and how",
+      "p": [
+        "Guided wave testing has its own qualification route. Personnel are commonly trained and certified on the specific system through schemes run by equipment manufacturers, often in addition to a conventional ultrasonic certification. For a guided wave review, the proposal names a reviewer holding the qualification or training the contract requires. The follow-up thickness data and any conventional UT in the package are reviewed under the lead of an ASNT NDT Level III certified in UT, RT, MT, PT and VT. Review team members come from nuclear, maritime, oil and gas and petrochemical work, and Atlantis does not review data from work it performed.",
+        "The review is remote. Send the reports and data through a secure transfer, and we reply within one business day with the scope and a quote. Atlantis works from Houston and Hyderabad. The written opinion ties each finding to the procedure step, the standard and the file, and closes with one of three verdicts: sound, deficient in documentation only, or deficient in disposition."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a guided wave report tell us how much wall is left?",
+      "a": "No. Guided wave testing detects changes in pipe cross-section and locates them. Wall thickness has to be measured at the call location with UT, corrosion mapping or another measuring method, and the review checks that this was done."
+    },
+    {
+      "q": "What files do you need for a guided wave data review?",
+      "a": "The raw data file for each test position, the procedure, the line drawing or isometric with test positions marked, personnel qualifications, the issued report, and the follow-up verification results for each call. A viewer for the vendor format helps us reopen the traces."
+    },
+    {
+      "q": "Why does the review question the range in our report?",
+      "a": "Because range depends on coating, soil, supports and bends on the day. If the noise floor in the data meets the curve sooner than the report claims, the extra length was not screened, and the opinion lists it."
+    },
+    {
+      "q": "Is a call under a pipe support a reliable result?",
+      "a": "Supports produce their own reflections and can mask or mimic corrosion at the contact point. A call there needs follow-up, and the absence of a call there does not prove the area is sound. The review checks how the report handled each support."
+    },
+    {
+      "q": "Do you review both piezoelectric and magnetostrictive systems?",
+      "a": "Yes. ASTM E2775 covers piezoelectric collar systems and ASTM E2929 covers magnetostrictive systems. The review checks the data against the standard and procedure that applied to the system used."
+    },
+    {
+      "q": "Who reviews guided wave data at Atlantis?",
+      "a": "The proposal names a reviewer with the guided wave qualification or training your contract requires. Conventional UT follow-up data in the same package is reviewed under an ASNT NDT Level III certified in UT."
+    },
+    {
+      "q": "Can you assess remaining life from the guided wave and UT data?",
+      "a": "No. Remaining life, retirement limits and fitness-for-service stay with the owner's engineer. We review whether the screening and follow-up records are sound enough to support that work."
+    },
+    {
+      "q": "Can earlier guided wave surveys be compared with a new one?",
+      "a": "Where the raw files from both surveys survive and the test positions match, we check whether changes between them are supported by the data. Without the earlier raw files, only the reported calls can be compared."
+    }
+  ],
+  "related": [
+    [
+      "/guided-wave-testing",
+      "Guided wave testing"
+    ],
+    [
+      "/report-validation/corrosion-mapping-data-review",
+      "Corrosion mapping data review"
+    ],
+    [
+      "/report-validation/digital-inspection-data-review",
+      "Digital inspection data review"
+    ],
+    [
+      "/report-validation/third-party-review-vs-re-inspection",
+      "Document review or re-inspection?"
+    ],
+    [
+      "/pipeline-inspection-services",
+      "Pipeline inspection services"
+    ]
+  ],
+  "sources": [
+    "https://store.astm.org/e2775-16.html",
+    "https://www.astm.org/news/guided-wave-testing-nd11",
+    "https://store.astm.org/e2929-18.html",
+    "https://standards.iteh.ai/catalog/standards/astm/ccc28ed1-8ea4-4b67-a1ed-3490c0b2e8ce/astm-e2929-18-2022",
+    "https://knowledge.bsigroup.com/products/non-destructive-testing-guided-wave-testing-general-guidance-and-principles",
+    "https://knowledge.bsigroup.com/products/non-destructive-testing-guided-wave-testing-basic-requirements-for-guided-wave-testing-of-pipes-pipelines-and-structural-tubulars",
+    "https://standards.iteh.ai/catalog/standards/astm/bb23c97d-93a6-4518-b9c6-279a0f5c08a7/astm-e2775-16-2023"
+  ]
+}

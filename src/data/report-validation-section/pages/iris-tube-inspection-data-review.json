@@ -1,0 +1,191 @@
+{
+  "title": "IRIS Tube Inspection Data Review | Independent UT Review",
+  "description": "Independent review of IRIS ultrasonic tube data: calibration tube, water coupling, centering, helical coverage, wall-loss sizing, tube maps and raw files.",
+  "h1": "IRIS heat exchanger and boiler tube data, reviewed from the calibration tube to the plugging list",
+  "eyebrow": "Method review: IRIS ultrasonic tube inspection",
+  "intro": "IRIS, the internal rotary inspection system, measures tube wall thickness ultrasonically from inside the bore while a water-driven mirror sweeps the beam around the circumference. A good IRIS file shows the whole wall of every tested tube; a weak one shows gaps, poor coupling and depth calls nobody can trace back to a reference. We carry out an independent review of that digital inspection data and the report built on it: calibration tube, setup, coverage, sizing, tube maps and the plugging list. The review runs remotely on the files and documents you send, and the written opinion says which conclusions hold and which do not.",
+  "highlights": [
+    {
+      "h": "Coverage you can demonstrate",
+      "p": "Helical scanning only covers the wall when rotation, pull speed and beam size agree. We read the acquisition settings and the data itself to show whether the scan left unrecorded bands along each tube."
+    },
+    {
+      "h": "Depths tied to a known reference",
+      "p": "Every reported wall-loss figure should trace to a calibration tube of matching material, diameter and wall, with measured machined defects. We check that chain before we accept a single number."
+    },
+    {
+      "h": "A UT-led opinion",
+      "p": "IRIS is an ultrasonic technique. The review is led by an ASNT NDT Level III certified in ultrasonic testing, who reopens a sample of tube files rather than reading the summary tables alone."
+    }
+  ],
+  "sections": [
+    {
+      "h": "Why IRIS data deserves a second look",
+      "p": [
+        "Owners usually commission IRIS when they want a measured wall thickness rather than an electromagnetic estimate. It is slower than bobbin eddy current or remote field work, it needs clean tubes and flooded water, and it is often run on a selected sample of tubes to confirm or size what a faster screening technique flagged. Because it is treated as the confirming measurement, its figures carry weight: a retubing decision, a plugging list or a change to the inspection plan can rest on a few dozen IRIS files.",
+        "That weight is the reason to review the data independently. The confirming technique is assumed to be right, so its weaknesses rarely get questioned. A tube that was poorly cleaned, a probe running off centre, a pull speed that outran the rotation, or a calibration tube cut from the wrong alloy can each produce a confident figure that does not describe the tube. Our job is to find out whether the IRIS work actually measured what the report says it measured."
+      ]
+    },
+    {
+      "h": "How the technique works, in the terms a reviewer uses",
+      "p": [
+        "An IRIS probe carries an immersion ultrasonic transducer that fires along the tube axis at a mirror. Water pumped into the probe spins a small turbine that turns the mirror, so the beam strikes the tube wall close to normal incidence and travels around the circumference as the probe is withdrawn. The result is a helical scan path. Each rotation yields a ring of thickness readings from the front-wall and back-wall echoes; the instrument stacks those rings into a continuous record of wall thickness along the tube.",
+        "From that principle come the things a reviewer must examine. The water column is the couplant, so air, scale or debris in the tube shows up as lost signal. The mirror must sit near the tube centre line, so centering devices matter. The beam has a finite width at the wall, so the spacing of successive rotations decides whether small pits fall between passes. And the technique measures by time of flight, so the sound velocity and the reference used to set it control every depth in the file.",
+        "Published guidance from equipment makers is candid about the limits. Vendor application notes describe IRIS as unable to detect cracking, sensitive to deposits and fins that are not defects, and hard to read on through-wall holes, which can look like missing data. A reviewer reads the report against those limits: a clean IRIS result says nothing about cracks, and a gap in the record is a question, not an absence of damage."
+      ]
+    },
+    {
+      "h": "Calibration tubes and reference defects",
+      "p": [
+        "The calibration tube is the anchor of an IRIS examination. It should be cut from the same material specification, outside diameter and nominal wall as the tubes being examined, and carry machined reference defects whose depths have been measured. Calibration tube makers list flat-bottom holes on the inside and outside surfaces, inside and outside grooves, thinning bands, milled flats, wear scars and tapered flaws, with depths usually stated as a percentage of the wall. The procedure or the owner's specification chooses which of those the job needed.",
+        "On review we confirm the calibration tube identity in the setup or calibration files, compare its material and dimensions with the bundle drawing, and look for the certificate of its measured defects. Then we check that the system actually resolved the reference defects the procedure calls for, at the gain and gate settings used for the production tubes. If the smallest specified flat-bottom hole was barely visible during calibration, any claim that pits of similar size were absent from the bundle is weak.",
+        "Calibration checks during acquisition matter as much as the opening calibration. We look for verification runs at the intervals the procedure sets and after any change of probe, centering device, cable or instrument. Where a later check shows drift beyond the procedure's tolerance, the tubes recorded since the last good check should have been retested or reanalysed, and the files show whether that happened."
+      ],
+      "list": [
+        "Calibration tube material, diameter and wall match the tube specification on the drawing",
+        "Certificate with the measured depth and size of each machined reference defect",
+        "Calibration tube identity recorded in the setup or calibration files used for analysis",
+        "Reference defects called for by the procedure are clearly resolved at production settings",
+        "Verification runs at the procedure's intervals, and after every hardware change",
+        "Tubes retested or reanalysed after any verification that showed unacceptable drift"
+      ]
+    },
+    {
+      "h": "Cleaning, water coupling and probe centering",
+      "p": [
+        "IRIS asks more of the tube preparation than any electromagnetic technique. The bore has to be cleaned close to bare metal, because scale, deposits and loose debris scatter the beam and can jam the turbine. The water supply has to be clean and continuous, with enough flow to keep the mirror turning at a steady speed. Neither of these is visible in a summary table, but both leave traces in the data: dropouts, noisy front-wall echoes, rotation that wanders, or thickness readings that jump between adjacent rings.",
+        "We ask for the cleaning record and any notes on tubes that could not be cleaned or would not pass a probe. Those tubes were not examined, whatever the map colour suggests, so they belong in the report as a list. We also read the raw files for signs of poor coupling and record how much of each sampled tube carries usable data.",
+        "Centering is the third preparation issue. The centering device keeps the mirror on the tube axis so the beam meets the wall at the right angle; an off-centre probe tilts the beam, weakens the back-wall echo and can make good wall look thin or thin wall look good on one side of the tube. Centering devices are made in sets, each covering a band of tube bores, so the device has to be chosen for the actual inside diameter. On review we check the device recorded against the tube size and look at the circumferential symmetry of the readings in uniform sections of wall."
+      ]
+    },
+    {
+      "h": "Rotation speed, pull speed and helical coverage",
+      "p": [
+        "Coverage in IRIS is a matter of geometry. While the mirror turns, the probe moves along the tube, so the beam traces a helix. The axial distance between successive turns, the helical pitch, depends on how far the probe travels during one rotation. If the pitch is smaller than the effective beam width at the wall, consecutive passes overlap and the wall is covered. If the probe is pulled faster than the rotation allows, the passes separate and bands of wall go unrecorded between them. Small isolated pits are exactly the damage that falls into those bands.",
+        "Equipment makers state plainly that pulling faster reduces coverage and loses data, and the achievable pull speed depends on the turbine's rotation rate, the beam size at the wall and the tube diameter. The procedure should therefore fix a maximum pull speed for the tube size and transducer used, and the files should show that it was respected. We read the recorded rotation speed, the pull speed or encoder record, and the readings per revolution, and work out the pitch for a sample of tubes."
+      ]
+    },
+    {
+      "h": "Reading the B-scan, C-scan and strip chart",
+      "p": [
+        "IRIS software presents the same data in several views. The A-scan shows the individual echoes from the front and back of the wall at one position. The B-scan shows a cross-section of the wall around the circumference at a chosen point. The C-scan unrolls the tube into a flat map of thickness along its length and around its circumference. A strip chart or projection view summarises the minimum thickness along the tube. Analysts usually scan the C-scan and strip chart to find indications and then move to the B-scan and A-scan to size them.",
+        "On review we use those views to answer specific questions. Was each reported indication sized on the A-scan echoes rather than read off a colour scale? Do the gates sit where the procedure says, so that the measurement uses the true back-wall echo and not a reflection from a deposit? Are outer-surface and inner-surface losses distinguished, since that affects how the owner's engineer interprets the damage? And do the reported minimum thicknesses agree with what the files show when we reopen them?"
+      ]
+    },
+    {
+      "h": "Wall-loss sizing, tube maps and plugging lists",
+      "p": [
+        "The figure most owners act on is the remaining wall or percentage wall loss for each tube, gathered into a tube sheet map and a list of tubes recommended for plugging, sleeving or further work. Every step in that chain can be checked. We confirm the nominal wall used as the reference for percentage loss, the velocity setting and how it was verified, the rounding and reporting conventions, and the threshold the report applied to decide which tubes go on the list.",
+        "The threshold matters because it is not an NDT value. A tube plugging or replacement criterion comes from the owner, the equipment specification or the owner's engineering standards. The IRIS contractor measures; the decision to plug, sleeve or retube stays with the owner's engineer. A report that applies a criterion nobody authorised, or that presents its own judgement as the owner's rule, is deficient even if every measurement is sound. We record which document each disposition in the report actually rests on.",
+        "We then check the map itself. Tube numbering must follow the bundle convention on the drawing, the inlet and outlet ends must be identified consistently, and the colour or symbol legend must match the thresholds in the text. Mistakes here have real consequences: a mirrored map plugs the wrong tubes. We compare a sample of map positions with the tube identities in the raw files to confirm that the tube called out on paper is the tube that was measured."
+      ],
+      "table": {
+        "head": [
+          "Item in the report",
+          "What we compare it with",
+          "Typical finding when it fails"
+        ],
+        "rows": [
+          [
+            "Remaining wall per tube",
+            "Reopened A-scan and B-scan readings for a sample of tubes",
+            "Figures read from the colour scale, not measured on the echoes"
+          ],
+          [
+            "Percentage wall loss",
+            "Nominal wall on the drawing and the velocity verification",
+            "Loss computed from an assumed wall that differs from the specification"
+          ],
+          [
+            "Tube sheet map",
+            "Bundle drawing, numbering convention and raw file identities",
+            "Map mirrored or rows offset, so positions do not match tubes"
+          ],
+          [
+            "Plugging or replacement list",
+            "Owner's criterion and the document that states it",
+            "A threshold applied that the owner never issued"
+          ],
+          [
+            "Untested tubes",
+            "Planned tube list against the files actually recorded",
+            "Obstructed or skipped tubes missing from the report"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How IRIS fits with ECT, RFT and NFT",
+      "p": [
+        "IRIS rarely stands alone. On nonferrous tubes, bobbin eddy current often screens the whole bundle and IRIS sizes a selection. On carbon steel tubes, remote field testing or near field testing may screen first; equipment makers and general references describe IRIS as a common follow-up that measures what the electromagnetic call suggested. Magnetic flux leakage may also appear in the same campaign. The quality of the final picture depends on how the techniques were combined, not just on each one alone.",
+        "On review we read the combined approach as a whole. Were the IRIS tubes chosen to represent the damage the screening found, including tubes near the plugging limit, or were they simply the easiest to clean? Did the report reconcile disagreements between the screening call and the IRIS measurement, and did it adjust the screening results where the IRIS figures showed a consistent bias? Where it did, we check the basis; where it did not, we say so.",
+        "For the electromagnetic part of a combined campaign, our proposal names a reviewer holding the certification that the contract requires. The companion page on eddy current tube data covers what that part of the review examines. The IRIS opinion and the electromagnetic opinion can be issued together, so the owner reads one account of the bundle rather than two disconnected reports."
+      ]
+    },
+    {
+      "h": "Digital inspection data: raw files, lineage and signatures",
+      "p": [
+        "IRIS data is fully digital, which makes independent review practical and also creates its own failure points. We ask for the vendor raw files for each tube, the setup and calibration files, the analysis or database file the analysts worked in, and the exported report. The exported PDF or spreadsheet is a summary; the raw files are the evidence. Reviewing the summary alone gives a paperwork opinion, and our report labels it as such.",
+        "Data lineage is the next check. File names, timestamps and tube identities should connect each entry in the final digital report to a recorded file, a calibration and an analyst. Where software versions changed during the job, or where files were reprocessed after acquisition, we want to know when and why. A digital reporting platform that keeps a history of edits makes this straightforward; a set of loose spreadsheets copied between laptops does not, and gaps in the chain go into the opinion.",
+        "Signatures close the record. The report should carry the identity and qualification of the technician who acquired the data and the analyst who sized it, with electronic signatures or approvals that can be tied to a person and a date. We check personnel qualification records for the date of the work against the employer's written practice. Secure transfer of the whole package to us is part of the remote workflow, and we return a written opinion with every finding tied to the procedure step or document it concerns."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What files should we send for an IRIS data review?",
+      "a": "Send the vendor raw files for the tubes, the setup and calibration files, the analysis file, the procedure and technique sheet, the calibration tube certificate, the bundle drawing, the planned tube list, the cleaning record, the final report and the personnel qualification records. If some of these are missing, we tell you what the opinion can and cannot cover before we start."
+    },
+    {
+      "q": "Can you review IRIS results if we only have the PDF report?",
+      "a": "Yes, but the review is then limited to the documentation: procedure compliance, calibration records, personnel qualification, reporting conventions and the consistency of the map with the tables. Without the raw files we cannot confirm coverage or sizing, and the written opinion states that limit plainly."
+    },
+    {
+      "q": "Who leads the review?",
+      "a": "An ASNT NDT Level III certified in ultrasonic testing leads it, since IRIS is an ultrasonic technique. Review team members come from nuclear, maritime, oil and gas and petrochemical work. For any electromagnetic data in the same campaign, the proposal names a reviewer with the certification the contract requires."
+    },
+    {
+      "q": "Do you re-analyse every tube?",
+      "a": "Usually not. We re-analyse a sample chosen to test the conclusions that matter: tubes near the plugging threshold, tubes with the deepest calls, tubes with poor coupling, and a spread across the bundle. The proposal states the sample size and the opinion reports exactly which tubes were reopened."
+    },
+    {
+      "q": "Will you decide which tubes should be plugged?",
+      "a": "No. Plugging, sleeving and retubing decisions stay with the owner's engineer, working from the owner's criteria. We tell you whether the measurements and the map can support that decision, and whether the report applied the criterion the owner actually issued."
+    },
+    {
+      "q": "Can IRIS miss cracks?",
+      "a": "It can. Equipment makers state that IRIS does not detect cracking, and through-wall holes can look like missing data. If cracking is a credible damage mechanism for the bundle, the review records whether another technique was used to address it."
+    },
+    {
+      "q": "How do we start an IRIS data review?",
+      "a": "Send a short description of the bundle, the reason for the review and a list of the files you hold, using the form on this page or info@atlantisndt.com. We reply within one business day, setting out the proposed scope and a quote for the IRIS work. The review is carried out remotely from Houston or Hyderabad on the records you send."
+    }
+  ],
+  "related": [
+    [
+      "/report-validation/eddy-current-tube-inspection-data-review",
+      "Eddy current tube data review"
+    ],
+    [
+      "/report-validation/ultrasonic-thickness-report-review",
+      "UT thickness report review"
+    ],
+    [
+      "/report-validation/digital-inspection-data-review",
+      "Digital inspection data review"
+    ],
+    [
+      "/eddy-current-tube-inspection",
+      "Eddy current tube inspection"
+    ],
+    [
+      "/ultrasonic-testing",
+      "Ultrasonic testing"
+    ]
+  ],
+  "sources": [
+    "https://eddyfi.com/en/appnote/high-performance-iris-testing-of-heat-exchanger-tubes",
+    "https://ndetech.org.in/Internal-Rotary-Inspection-System-Calibration-Tube-IRIS",
+    "https://ims.evidentscientific.com/en/probes/tube-inspection/iris"
+  ]
+}

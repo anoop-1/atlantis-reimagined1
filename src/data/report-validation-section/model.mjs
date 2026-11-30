@@ -48,9 +48,9 @@ export const METHOD_GUIDES = [
 ];
 /** Which method pages a city or industry page links, from the industries it lists (first four unique). */
 const METHODS_FOR = {
-  refinery: ['ect', 'cmap', 'cr', 'utweld'], petrochem: ['ect', 'cmap', 'dr', 'mtpt'], lng: ['tofd', 'dr', 'utweld', 'ect'],
-  'oil-gas': ['cmap', 'dr', 'utweld', 'vt'], pipeline: ['dr', 'tofd', 'cmap', 'utweld'], nuclear: ['ect', 'utweld', 'dr', 'vt'],
-  power: ['ect', 'utweld', 'mtpt', 'cr'], structural: ['utweld', 'mtpt', 'vt', 'tofd'], fabrication: ['utweld', 'mtpt', 'dr', 'vt'],
+  refinery: ['ect', 'cmap', 'cr', 'utweld', 'iris', 'pmi', 'mfl'], petrochem: ['ect', 'cmap', 'dr', 'mtpt', 'iris', 'pmi'], lng: ['tofd', 'dr', 'utweld', 'ect', 'aut'],
+  'oil-gas': ['cmap', 'dr', 'utweld', 'vt', 'mfl', 'gw'], pipeline: ['dr', 'tofd', 'cmap', 'utweld', 'aut', 'gw'], nuclear: ['ect', 'utweld', 'dr', 'vt'],
+  power: ['ect', 'utweld', 'mtpt', 'cr', 'iris'], structural: ['utweld', 'mtpt', 'vt', 'tofd'], fabrication: ['utweld', 'mtpt', 'dr', 'vt', 'pmi'],
 };
 
 const CTA = {
