@@ -49,7 +49,7 @@ const ndtMethods = [
         shortName: "PT",
         description: "Reveals surface-breaking defects by applying a colored or fluorescent dye that seeps into cracks and is made visible with developer.",
         applications: ["Non-ferrous metals", "Ceramics", "Plastics", "Welds"],
-        link: "/blog/penetrant-testing",
+        link: "/blog/penetrant-testing-complete-guide",
         color: "from-green-500 to-green-700"
     },
     {

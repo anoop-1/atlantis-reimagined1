@@ -103,3 +103,21 @@ if (process.argv[1] && process.argv[1].endsWith('geo-depth-2026-10.mjs') && proc
   console.log(`imported ${n} geo depth blocks`);
   if (rej.length) { console.log('REJECTED:'); rej.forEach((x) => console.log('  ' + x)); }
 }
+
+// CLI (2026-11-30): writer self-check.  node scripts/geo-depth-2026-10.mjs --check /inspection-services-indiana [...] [--dist dist]
+if (process.argv[1] && process.argv[1].endsWith('geo-depth-2026-10.mjs') && process.argv.includes('--check')) {
+  const args = process.argv.slice(process.argv.indexOf('--check') + 1);
+  const di = args.indexOf('--dist'); const dist = di >= 0 ? args[di + 1] : join(ROOT, 'dist');
+  const want = args.filter((a, i) => !a.startsWith('--') && !(di >= 0 && i === di + 1));
+  const known = { has: (p) => p === '/' || existsSync(join(dist, p.replace(/^\//, ''), 'index.html')) };
+  let bad = 0;
+  for (const p of want) {
+    const d = load().get(p.replace(/\/+$/, ''));
+    if (!d) { console.log(`${p}: no record in src/data/geo-depth-2026-10/`); bad++; continue; }
+    const probs = geoDepthProblems(d, known);
+    const w = text(d.html).split(' ').filter(Boolean).length;
+    console.log(probs.length ? `✗ ${p} (${w} words): ${probs.join('; ')}` : `✓ ${p} (${w} words)`);
+    if (probs.length) bad++;
+  }
+  process.exit(bad ? 1 : 0);
+}

@@ -1,0 +1,95 @@
+{
+ "_note": "CTR wave 20 (2026-11-30, CLAUDE.md §91): US short-query CTR gaps from the 90-day GSC pull (scripts/seo-trends-raw/2026-11-30). Titles <=60, descriptions 140-155.",
+ "/blog/mt-vs-pt-comparison": {
+  "title": "MT vs PT Testing: Differences, Uses and Which to Choose",
+  "description": "MT vs PT: magnetic particle finds surface and near-surface cracks in ferromagnetic steel; penetrant finds surface-breaking flaws in any non-porous metal."
+ },
+ "/api-inspection/verify-api-inspector-certificate": {
+  "title": "API Inspector Lookup: Verify a 510, 570 or 653 Certificate",
+  "description": "API inspector search and verification: look up an API 510, 570 or 653 inspector in API's directory, read the digital certificate and spot problems."
+ },
+ "/blog/asme-b31-1-power-piping-code-explained": {
+  "title": "ASME B31.1 Explained: Power Piping NDE, Welding, Testing",
+  "description": "ASME B31.1 power piping explained: service categories, 136.4 examination rules, Section IX welding, P91 and Cr-Mo, hydrotesting and B31.1 vs B31.3."
+ },
+ "/blog/cwi-certification-requirements-cost-career-impact": {
+  "title": "AWS CWI Certification: How to Qualify, Exam and Renewal",
+  "description": "How to get AWS CWI certification: eligibility by education and experience, the three exam parts, the vision test, and renewal on the nine-year cycle."
+ },
+ "/blog/paut-technician-salary-2026-region-cert-industry": {
+  "title": "Phased Array (PAUT) Technician Salary by Region and Level",
+  "description": "Phased array technician salary: PAUT pay against conventional UT by region, Level II and Level III, industry and offshore rotation, and what raises it."
+ },
+ "/blog/cwi-pass-rate-by-part-a-b-c-breakdown": {
+  "title": "CWI Exam Pass Rate: Where Candidates Fail, Part by Part",
+  "description": "CWI exam pass rate explained part by part: what the fundamentals, practical and code-book exams test, where candidates lose points, and how to prepare."
+ },
+ "/blog/asme-b31-8-gas-pipeline-code-2026-decoded": {
+  "title": "ASME B31.8 Gas Pipeline Code: Welding, NDE and Testing",
+  "description": "ASME B31.8 for gas transmission and distribution piping: weld examination and acceptance, pressure testing, in-service integrity and 49 CFR Part 192."
+ },
+ "/compare/atlantis-dt-vs-ge-predix": {
+  "title": "GE Predix Platform: What Happened and the Alternatives",
+  "description": "GE Predix after the GE breakup: what survives inside GE Vernova APM, the Predix platform today, and how inspection-native integrity platforms compare."
+ },
+ "/compliance/10-cfr-50-appendix-b": {
+  "title": "10 CFR 50 Appendix B: QA Criteria for NDT Suppliers",
+  "description": "10 CFR 50 Appendix B for NDT suppliers: who it binds, the 18 quality criteria, documents auditors ask for, common findings and Level III sign-off."
+ },
+ "/3d-scanning-fort-worth": {
+  "title": "3D Laser Scanning in Fort Worth: LiDAR, Drone, As-Built",
+  "description": "3D scanning in Fort Worth: LiDAR laser scanning, drone capture and photogrammetry for as-built models of plants, structures and sites. Quote on request."
+ },
+ "/asset-integrity-management-software": {
+  "title": "Asset Integrity Management Software for NDT Data and CMLs",
+  "description": "Asset integrity management software built on measured inspection data: CML thickness trends, damage mapping and reports on one model, compared honestly."
+ },
+ "/standards/asme-section-v-article-1": {
+  "title": "ASME Section V (BPVC): Article 1 General NDE Requirements",
+  "description": "ASME BPVC Section V Article 1: the general requirements behind every Section V examination, and why acceptance criteria come from the referencing Code."
+ },
+ "/blog/api-510-body-of-knowledge-2026-changes-explained": {
+  "title": "API 510 Body of Knowledge 2026: Editions and What Changed",
+  "description": "The 2026 API 510 Body of Knowledge for the September 2026, January and May 2027 windows: reference editions, new RP 571 mechanisms and the exam format."
+ },
+ "/blog/api-570-body-of-knowledge-2026-changes-explained": {
+  "title": "API 570 Body of Knowledge 2026: Editions and What Changed",
+  "description": "API 570 Body of Knowledge for 2026: the reference editions (API 570, RP 574, B31.3), the RP 571 damage mechanisms on the exam and what changed this year."
+ },
+ "/blog/fitness-for-service-api-579-consulting-when-you-need-an-outside-level-iii": {
+  "title": "Fitness-for-Service (API 579): The NDT Data an FFS Needs",
+  "description": "API 579-1/ASME FFS-1 assessments are made by the owner's engineer. The NDT data each assessment level needs, and when an outside Level III reviews it."
+ },
+ "/api-inspection/owner-user-inspection-organization": {
+  "title": "Owner-User Inspection Organization (OUIO, NB-371) Explained",
+  "description": "What an NB-371 owner-user inspection organization (OUIO) is: accreditation steps, IS commissions, the NB-381 quality system, state acceptance and API 510."
+ },
+ "/compliance/osha-psm-1910-119": {
+  "title": "OSHA PSM (1910.119) for NDT Contractors: What Applies",
+  "description": "OSHA PSM, 29 CFR 1910.119, for NDT contractors: who it applies to, personnel certification, documents auditors ask for, common findings, the audit."
+ },
+ "/compare/vs-meridium": {
+  "title": "Atlantis vs GE Meridium APM: Inspection Data Compared",
+  "description": "GE Meridium APM compared with Atlantis for inspection data: where Meridium is strong (its RBI engine), where an NDT-native system fits, how to migrate."
+ },
+ "/ultrasonic-testing": {
+  "title": "Ultrasonic Testing Services: UT Thickness, Weld Inspection",
+  "description": "Ultrasonic testing services on site across the US: UT thickness gauging at CMLs, shear-wave weld inspection and corrosion surveys by SNT-TC-1A technicians."
+ },
+ "/magnetic-particle-testing": {
+  "title": "Magnetic Particle Inspection Services: On-Site MT and MPI",
+  "description": "Magnetic particle inspection services at your site: wet and dry MT of welds, castings, forgings and lifting gear to ASTM E709 and ASME Section V Article 7."
+ },
+ "/consulting/api-510-pressure-vessel-inspector-services": {
+  "title": "Pressure Vessel Inspection Services (API 510) and NDE",
+  "description": "Pressure vessel inspection services for API 510 programs: on-site UT thickness, weld UT, MT, PT and VT, with records your API 510 inspector can sign off."
+ },
+ "/consulting/api-570-piping-inspector-services": {
+  "title": "Piping Inspection Services (API 570): CML UT and NDE",
+  "description": "Piping inspection services for API 570 programs: on-site UT thickness at CMLs, weld and nozzle MT/PT, VT and circuit records for your API 570 inspector."
+ },
+ "/consulting/api-653-tank-inspector-services": {
+  "title": "Storage Tank Inspection Services (API 653) and NDE",
+  "description": "Aboveground storage tank inspection services for API 653: on-site shell UT, weld MT/PT, VT and the NDE records your API 653 inspector needs for the report."
+ }
+}

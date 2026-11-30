@@ -50,6 +50,7 @@ import { CTR_WAVE12_OVERRIDES, assertWave12 } from './ctr-wave12-overrides.mjs';
 import { CTR_WAVE13_OVERRIDES, assertWave13 } from './ctr-wave13-overrides.mjs';
 import { CTR_WAVE18_OVERRIDES, assertWave18 } from './ctr-wave18-overrides.mjs'; // 2026-11-07 primary-product CTR from 90-day GSC queries (CLAUDE.md §70)
 import { CTR_WAVE19_OVERRIDES, assertWave19 } from './ctr-wave19-overrides.mjs'; // 2026-11-17 US inspection hubs + long training/code titles, from the first API pull (CLAUDE.md §78)
+import { CTR_WAVE20_OVERRIDES, assertWave20 } from './ctr-wave20-overrides.mjs'; // 2026-11-30 US short-query CTR gaps + national UT/MT/API service owners (CLAUDE.md §91)
 import { CTR_WAVE17_OVERRIDES, assertWave17 } from './ctr-wave17-overrides.mjs'; // 2026-10-26 North American competitor keywords (CLAUDE.md §64)
 import { CTR_WAVE16_OVERRIDES, assertWave16 } from './ctr-wave16-overrides.mjs'; // 2026-10-18 competitor-teardown snippets (five workstream files)
 import { CTR_WAVE15_OVERRIDES, assertWave15 } from './ctr-wave15-overrides.mjs'; // 2026-10-17 ERP/software snippets (owner per intent)
@@ -104,6 +105,7 @@ import { applyNaKeywordDepth, assertNaKeywordDepthClean, naKeywordStats } from '
 import { applyUsConventionalRoutes, applyUsConventionalHubRoute, assertUsConventionalClean } from './us-conventional-ndt-2026-11.mjs'; // 2026-11-14 owner: 2,000+ word MT/PT/UT city pages across the US + reworded US RT pages (no RT performed in the US)
 import { applyUsIndustryRoutes, applyUsIndustryHubRoute, applyUsIndustryStateHubRoute, assertUsIndustryClean } from './us-industry-ndt-2026-11.mjs'; // 2026-11-17 owner: US MT/PT/UT pages by industry and by job (39 rewritten, 17 new industry, 11 job)
 import { applyApiTrainingRoutes, assertApiTrainingClean } from './api-training-2026-11.mjs'; // 2026-11-28 owner: API 510/570/580/653 self-paced exam-prep course pages (national, USA hub, regions, cities)
+import { applyPageUpgradeRoutes, assertPageUpgradesClean } from './page-upgrades-2026-12.mjs'; // 2026-11-30 §91: weak-page + US asset x city rewrites (reviewed records only)
 import { applyAuditCwiRoutes, assertAuditCwiClean } from './audit-cwi-2026-11.mjs'; // 2026-11-18 owner: Level III audit-support pages (ASME, NBIC R, maritime class approval, NAS 410 documentation) + 6-day AWS CWI exam-prep pages
 import { applyGeoDepth, assertGeoDepthClean } from './geo-depth-2026-10.mjs'; // 2026-10-24: researched local blocks on earning geo pages
 import { applyNas410City, assertNas410CityClean } from './nas410-city-2026-11.mjs'; // 2026-11-23 §85: SNT-TC-1A vs NAS 410 sections on US aerospace training city pages
@@ -9789,7 +9791,7 @@ methodPages.forEach(m => {
     <h1>${m.method} (${m.short}) Services in ${cityName} 2026 — ASNT Level III Led</h1>
     <p><strong>Atlantis NDT</strong> delivers professional ${m.method} (${m.short}) inspection services in ${cityName} from ASNT NDT Level II + III certified inspectors. Specialising in ${m.detail}. ${localIndustries} ${localCerts}</p>
     <h2>${m.method} Method Overview</h2>
-    <p>${m.method} (${m.short}) is a core NDT method covered in detail at our <a href="/${m.slug}">${m.short} pillar hub</a>. Per ASME Section V, ASTM E-series, ISO 17635 + applicable method-specific standard. Atlantis NDT Level III approves every Procedure + signs off final disposition. Calibration block + reference standard traceable to NIST / NPL / PTB. Procedure pack + technique sheet + qualification block included.</p>
+    <p>${m.method} (${m.short}) is a core NDT method covered in detail at our <a href="/${m.slug}">${m.method.toLowerCase()} services</a>. Per ASME Section V, ASTM E-series, ISO 17635 + applicable method-specific standard. Atlantis NDT Level III approves every Procedure + signs off final disposition. Calibration block + reference standard traceable to NIST / NPL / PTB. Procedure pack + technique sheet + qualification block included.</p>
     <h2>Code Coverage and Personnel Certification</h2>
     <p>Code stack: ASME B&amp;PV V + VIII + IX + XI; ASME B31 piping series; API 510 + 570 + 571 + 579 + 580 + 581 + 653 + 1104 + 1169; ASTM E-series; ISO 17635/17636/17640/17643/17638; EN 13445/13480; NACE MR0175/MR0103; AWS D1.1/3.6; IACS Rec-20 marine. Personnel: technicians certified by their employer to its SNT-TC-1A written practice; where your specification calls for another scheme (ISO 9712 and others), it is confirmed per project.</p>
     <h2>Atlantis NDT Stack Integration</h2>
@@ -9797,7 +9799,7 @@ methodPages.forEach(m => {
     <h2>Delivery Model in ${cityName}</h2>
     <p>On-site mobilisation across North America, confirmed in your RFQ. Remote procedure authoring + ASNT NDT Level III sign-off. Hybrid model — local Level II + Atlantis Level III remote oversight — common pattern for multi-region EPC + asset-owner customers in ${cityName}.</p>
     <h2>Free Consultation + Tailored Quote</h2>
-    <p>Atlantis NDT publishes no pricing — pricing varies by region + scope + delivery model. <a href="/contact"><strong>Request your free 30-minute consultation</strong></a> with Atlantis NDT founder Anoop Rayavarapu (ASNT NDT Level III in UT, RT, MT, PT and VT). Every job is quoted on request. Affordable, accessible, fully customizable. See also <a href="/${m.slug}">${m.method} pillar</a>, <a href="/ndt-erp-${citySlug}">${cityName} ERP</a>, <a href="/ndt-training-${citySlug}">${cityName} training</a>, <a href="/consulting/ndt-consulting-${citySlug}">${cityName} consulting</a>.</p>
+    <p>Atlantis NDT publishes no pricing — pricing varies by region + scope + delivery model. <a href="/contact"><strong>Request your free 30-minute consultation</strong></a> with Atlantis NDT founder Anoop Rayavarapu (ASNT NDT Level III in UT, RT, MT, PT and VT). Every job is quoted on request. Affordable, accessible, fully customizable. See also <a href="/${m.slug}">${m.method} services</a>, <a href="/ndt-erp-${citySlug}">${cityName} ERP</a>, <a href="/ndt-training-${citySlug}">${cityName} training</a>, <a href="/consulting/ndt-consulting-${citySlug}">${cityName} consulting</a>.</p>
   </main>`,
     });
   });
@@ -9832,7 +9834,7 @@ routes.push({
     <p><strong>A:</strong> Pre-job, every 4 hours, after any major adjustment, end of shift, and on temperature change &gt; 14°C. Records timestamped + Level III signed via <a href="/erp">Atlantis NDT ERP</a>.</p>
     <h3>Q4: How is a UT inspection job priced?</h3>
     <p><strong>A:</strong> Atlantis NDT publishes no inspection prices: the scope, access, location and reporting decide it, so every job is quoted on request. We reply within one business day.</p>
-    <p><a href="/contact"><strong>Get a free UT consultation + tailored quote</strong></a>. See also <a href="/training">UT training pathway</a>, <a href="/asnt-certification">ASNT certification</a>, <a href="/phased-array-ut">PAUT pillar</a>, <a href="/tofd-testing">TOFD pillar</a>, <a href="/consulting/ndt-consulting-level-iii">Level III consulting</a>.</p>
+    <p><a href="/contact"><strong>Get a free UT consultation + tailored quote</strong></a>. See also <a href="/training">UT training pathway</a>, <a href="/asnt-certification">ASNT certification</a>, <a href="/phased-array-ut">phased array UT</a>, <a href="/tofd-testing">TOFD</a>, <a href="/consulting/ndt-consulting-level-iii">Level III consulting</a>.</p>
   </main>`,
 });
 
@@ -9935,7 +9937,7 @@ routes.push({
     <p><strong>A:</strong> Level II independent acquisition + interpretation; Level III procedure authoring + final disposition + multi-method oversight. Radiographers also need the radiation safety training and certification their regulator requires; that is outside Atlantis training, which covers RT method theory toward the employer's SNT-TC-1A certification.</p>
     <h3>Q5: Pricing for RT consulting + training?</h3>
     <p><strong>A:</strong> No published pricing — varies by region + scope + radiation-safety jurisdiction. Free 30-min consultation + tailored quote. Affordable, accessible, fully customizable.</p>
-    <p><a href="/contact"><strong>Get a free RT consultation</strong></a>. See also <a href="/training">RT training</a>, <a href="/asnt-certification">ASNT</a>, <a href="/ultrasonic-testing">UT pillar</a>, <a href="/consulting/ndt-consulting-level-iii">Level III consulting</a>, <a href="/ai-ndt-defect-detection">AI for NDT</a>.</p>
+    <p><a href="/contact"><strong>Get a free RT consultation</strong></a>. See also <a href="/training">RT training</a>, <a href="/asnt-certification">ASNT</a>, <a href="/ultrasonic-testing">ultrasonic testing services</a>, <a href="/consulting/ndt-consulting-level-iii">Level III consulting</a>, <a href="/ai-ndt-defect-detection">AI for NDT</a>.</p>
   </main>`,
 });
 
@@ -13153,6 +13155,7 @@ routes.push(apiGuideHubRoute());
   console.log(`🎯 CTR wave 17 (NA competitor keywords, 2026-10-26): ${assertWave17()} overrides`);
   console.log(`🎯 CTR wave 18 (primary products, 2026-11-07): ${assertWave18()} overrides`);
   console.log(`🎯 CTR wave 19 (US inspection hubs + long titles, 2026-11-17): ${assertWave19()} overrides`);
+  console.log(`🎯 CTR wave 20 (US short-query CTR, 2026-11-30): ${assertWave20()} overrides`);
   console.log(`🎯 CTR wave 16 (competitor teardown, 2026-10-18): ${assertWave16()} overrides`);
   assertWave15(); // 2026-10-17 ERP/software: geometry, no numerals, React copies in sync
   assertWave14();
@@ -14152,6 +14155,7 @@ if (pseoNoindexApplied > 0) {
   { const ui = applyUsIndustryRoutes(routes); console.log(`🔧 US MT/PT/UT industry + job pages: ${ui.updated} rewritten, ${ui.added} new routes`); } // 2026-11-17: after every prune/noindex/consolidation pass
   { const ac = applyAuditCwiRoutes(routes); console.log(`🔧 Audit-support consulting + AWS CWI exam-prep pages: ${ac.updated} rewritten, ${ac.added} new routes`); }
   { const at = applyApiTrainingRoutes(routes); console.log(`🔧 API 510/570/580/653 exam-prep pages: ${at.updated} rewritten, ${at.added} new routes`); } // 2026-11-28: after every prune/noindex/consolidation pass // 2026-11-18: after every prune/noindex/consolidation pass
+  { const pu = applyPageUpgradeRoutes(routes); console.log(`🔧 Page upgrades (2026-12): ${pu.applied} pages`); } // 2026-11-30 §91: after every prune/noindex/consolidation pass
 
   const meta = disambiguateMeta(routes);
   if (meta.fixedTitles || meta.fixedDescs) console.log(`🏷️  Meta disambiguation: ${meta.fixedTitles} duplicate titles + ${meta.fixedDescs} duplicate descriptions made unique`);
@@ -14223,6 +14227,7 @@ assertNas410CityClean(BUILT_PATHS); // 2026-11-23 §85: explanation only, page l
 assertWave17(BUILT_PATHS); // 2026-10-26: every wave 17 path is a built page
 assertWave18(BUILT_PATHS); // 2026-11-07: every wave 18 path is a built page
 assertWave19(BUILT_PATHS); // 2026-11-17: every wave 19 path is a built page
+assertWave20(BUILT_PATHS); // 2026-11-30: every wave 20 path is a built page
 assertNaKeywordDepthClean(BUILT_PATHS); // 2026-10-26 §64: competitor-keyword sections pass the content rules, link only to built pages
 assertIntentRoutesClean(BUILT_PATHS); // 2026-10-24: every routing destination is built
 assertErpSolutionsBuilt(BUILT_PATHS); // 2026-11-06: ERP solution guides clean, related targets built
@@ -14237,6 +14242,7 @@ assertUsConventionalClean(BUILT_PATHS); // 2026-11-14: every US MT/PT/UT city re
 assertUsIndustryClean(BUILT_PATHS); // 2026-11-17: every US MT/PT/UT industry and job record valid, every page and link built
 assertAuditCwiClean(BUILT_PATHS);
 assertApiTrainingClean(BUILT_PATHS); // 2026-11-28: every API exam-prep record valid (2,000+ own words, self-paced + instructor Q&A, API administers and certifies, no length/price/approval claims), every page and link built // 2026-11-18: every audit-support and CWI record valid (2,000+ words, NAS 410 only on its documentation pages, 6-day CWI offer), every page and link built
+await assertPageUpgradesClean(BUILT_PATHS); // 2026-11-30 §91: every reviewed upgrade record valid (2,000+ own words, links built, on-site only, no CWI supply)
 assertInspectionSectionClean(BUILT_PATHS); // 2026-10-18: inspection section links built, no prices/training offers/founder over-claims, >=400 words
 assertPracticeTestsClean(BUILT_PATHS); // 2026-10-16: practice-test sets valid, links built, retired duplicates 301 and not built, no FAQ-shaped markup
 assertPracticalSimClean(BUILT_PATHS); // 2026-10-17: Practical NDT simulator pages: links built, >=700 words, geometry, no prices/claims/presence/city names, sibling Jaccard < 0.55
@@ -14251,6 +14257,7 @@ assertTrafficClean(BUILT_PATHS); // 2026-10-18 traffic: FAQ-rebuild paths are bu
 const AUTHORED_GEOMETRY_WAVES = [
   CTR_WAVE7_OVERRIDES, CTR_WAVE8_OVERRIDES, CTR_WAVE9_OVERRIDES, CTR_WAVE10_OVERRIDES,
   CTR_WAVE11_OVERRIDES, CTR_WAVE12_OVERRIDES, CTR_WAVE13_OVERRIDES,
+  CTR_WAVE20_OVERRIDES,
   CTR_WAVE19_OVERRIDES,
   CTR_WAVE18_OVERRIDES,
   CTR_WAVE17_OVERRIDES,
@@ -14325,7 +14332,7 @@ routes.forEach(route => {
     // Wave 15 (2026-10-17, ERP/software paths only) outranks wave 14 (2026-10-17, non-software ranking release); see ctr-wave15/14-overrides.mjs.
     // Wave 17 (2026-10-26, NA competitor keywords) is the newest layer; see ctr-wave17-overrides.mjs.
     // Wave 18 (2026-11-07, primary products from 90-day GSC queries) is the newest layer; see ctr-wave18-overrides.mjs.
-    const w11 = CTR_WAVE19_OVERRIDES[route.path] || CTR_WAVE18_OVERRIDES[route.path] || CTR_WAVE17_OVERRIDES[route.path] || CTR_WAVE16_OVERRIDES[route.path] || CTR_WAVE15_OVERRIDES[route.path] || CTR_WAVE14_OVERRIDES[route.path] || CTR_WAVE13_OVERRIDES[route.path] || CTR_WAVE12_OVERRIDES[route.path] || CTR_WAVE11_OVERRIDES[route.path];
+    const w11 = CTR_WAVE20_OVERRIDES[route.path] || CTR_WAVE19_OVERRIDES[route.path] || CTR_WAVE18_OVERRIDES[route.path] || CTR_WAVE17_OVERRIDES[route.path] || CTR_WAVE16_OVERRIDES[route.path] || CTR_WAVE15_OVERRIDES[route.path] || CTR_WAVE14_OVERRIDES[route.path] || CTR_WAVE13_OVERRIDES[route.path] || CTR_WAVE12_OVERRIDES[route.path] || CTR_WAVE11_OVERRIDES[route.path];
     const w10 = w11 || CTR_WAVE10_OVERRIDES[route.path];
     if (w10) wave10Applied++;
     const w9 = w10 || CTR_WAVE9_OVERRIDES[route.path];

@@ -3420,10 +3420,6 @@ export default function RouteTable() { return (
                   <Route path="/phased-array-ut" element={<PhasedArrayUT />} />
                   <Route path="/tofd-testing" element={<TOFDTesting />} />
                   <Route
-                     path="/blog/penetrant-testing"
-                     element={<PenetrantTesting />}
-                  />
-                  <Route
                      path="/digital-twins"
                      element={<DigitalTwins />}
                   />

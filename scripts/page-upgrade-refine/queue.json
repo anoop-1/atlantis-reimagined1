@@ -1,0 +1,4547 @@
+{
+ "generated": "2026-11-30",
+ "rule": "take items in order; 5 pages a day; a page is done when its record exists and is reviewed",
+ "radiationSafety": [
+  {
+   "path": "/radiation-safety-training",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "the course itself: who it is for, the 40 hours module by module, simulator, how it fits OJT and exams in the US and Canada, what Atlantis is not"
+  },
+  {
+   "path": "/radiation-safety-training-usa",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "US rules map: NRC vs the 41 Agreement States, 10 CFR 34.43, certifying entities (ASNT IRRSP, state programs), X-ray under state rules (SSRCR Part E), reciprocity (10 CFR 150.20), refresher and inspection program, state directory"
+  },
+  {
+   "path": "/radiation-safety-training-canada",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "CNSC EDO certification: 40 h vocational training, 320 h OJT, NRCan NDTCB written exam, practical exam, CSA PCP-09, trainee EDO; US crews moving to Canada; provinces regulate X-ray"
+  },
+  {
+   "path": "/radiation-safety-training-texas",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Texas DSHS radiation control, 25 TAC 289.255; Texas issues its own radiographer/trainee certification; pipeline, refinery and fabrication radiography"
+  },
+  {
+   "path": "/radiation-safety-training-louisiana",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "LDEQ Radiation Section, LAC 33:XV Chapter 5 industrial radiography; Gulf Coast refineries, petrochemical, shipyards"
+  },
+  {
+   "path": "/radiation-safety-training-oklahoma",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Oklahoma DEQ radiation management; pipelines and midstream, Tulsa fabrication"
+  },
+  {
+   "path": "/radiation-safety-training-california",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "CDPH Radiologic Health Branch, 17 CCR; California issues industrial radiographer certificates; refineries, aerospace, shipyards"
+  },
+  {
+   "path": "/radiation-safety-training-washington",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Washington Department of Health Office of Radiation Protection, WAC 246-243; Puget Sound shipyards and refineries"
+  },
+  {
+   "path": "/radiation-safety-training-utah",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Utah DEQ Division of Waste Management and Radiation Control; refineries, mining, aerospace"
+  },
+  {
+   "path": "/radiation-safety-training-colorado",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "CDPHE Radiation Program, 6 CCR 1007-1 Part 5; pipelines, oil and gas"
+  },
+  {
+   "path": "/radiation-safety-training-pennsylvania",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "PA DEP Bureau of Radiation Protection, 25 Pa. Code Chapter 225 (industrial radiography); Marcellus pipelines, fabrication"
+  },
+  {
+   "path": "/radiation-safety-training-ohio",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Ohio Department of Health Bureau of Radiation Protection, OAC 3701:1-46; Utica pipelines, refineries, fabrication"
+  },
+  {
+   "path": "/radiation-safety-training-illinois",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "IEMA-OHS, 32 Ill. Adm. Code Part 350 (industrial radiography) and Part 405 (radiographer certification); refineries, pipelines"
+  },
+  {
+   "path": "/radiation-safety-training-new-york",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "NY State DOH Bureau of Environmental Radiation Protection (and NYC DOHMH within the city), 10 NYCRR Part 16; infrastructure, power"
+  },
+  {
+   "path": "/radiation-safety-training-new-jersey",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "NJ DEP Bureau of Environmental Radiation, N.J.A.C. 7:28; refineries, pipelines, shipyards"
+  },
+  {
+   "path": "/radiation-safety-training-florida",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Florida DOH Bureau of Radiation Control, 64E-5 FAC Part VI; power, shipyards, fabrication"
+  },
+  {
+   "path": "/radiation-safety-training-georgia",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Georgia EPD Radioactive Materials Program, Rule 391-3-17; fabrication, power"
+  },
+  {
+   "path": "/radiation-safety-training-alabama",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Alabama Department of Public Health Office of Radiation Control, 420-3-26; pipelines, shipyards, steel"
+  },
+  {
+   "path": "/radiation-safety-training-mississippi",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Mississippi State Department of Health Division of Radiological Health; shipbuilding, refining, pipelines"
+  },
+  {
+   "path": "/radiation-safety-training-north-dakota",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "ND Department of Environmental Quality Radiation Control Program; Bakken pipelines and gathering lines"
+  },
+  {
+   "path": "/radiation-safety-training-wyoming",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Wyoming DEQ (Agreement State since 2018; check what the agreement covers) and who regulates industrial radiography there; pipelines, oil and gas"
+  },
+  {
+   "path": "/radiation-safety-training-indiana",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "Agreement State since 30 September 2026 (NRC release); state program taking over from the NRC; steel, refinery, fabrication"
+  },
+  {
+   "path": "/radiation-safety-training-michigan",
+   "kind": "course",
+   "create": true,
+   "brief": "rad-safety-brief.md",
+   "note": "NRC jurisdiction for radioactive materials (Region III); Michigan EGLE regulates X-ray; automotive, power, pipelines"
+  }
+ ],
+ "assetCity": [
+  {
+   "path": "/inspection/corrosion-inspection-services-san-francisco",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "",
+   "impr90": 127,
+   "usImpr90": 99
+  },
+  {
+   "path": "/inspection/pipeline-inspection-services-los-angeles",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "",
+   "impr90": 110,
+   "usImpr90": 99
+  },
+  {
+   "path": "/inspection/weld-inspection-services-chicago",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "",
+   "impr90": 134,
+   "usImpr90": 89
+  },
+  {
+   "path": "/inspection/corrosion-inspection-services-new-york",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "",
+   "impr90": 51,
+   "usImpr90": 47
+  },
+  {
+   "path": "/inspection/tank-inspection-services-houston",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "",
+   "impr90": 132,
+   "usImpr90": 42
+  },
+  {
+   "path": "/inspection/tank-inspection-services-philadelphia",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "",
+   "impr90": 82,
+   "usImpr90": 39
+  },
+  {
+   "path": "/inspection/pipeline-inspection-services-dallas",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "",
+   "impr90": 53,
+   "usImpr90": 24
+  },
+  {
+   "path": "/inspection/tank-inspection-services-atlanta",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "",
+   "impr90": 63,
+   "usImpr90": 26
+  },
+  {
+   "path": "/inspection/pressure-vessel-inspection-services-phoenix",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "remove its editorial-page-upgrades.json entry when the record ships",
+   "impr90": 111,
+   "usImpr90": 100
+  },
+  {
+   "path": "/inspection/piping-inspection-services-corpus-christi",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "remove its editorial-page-upgrades.json entry when the record ships",
+   "impr90": 70,
+   "usImpr90": 57
+  },
+  {
+   "path": "/inspection/pressure-vessel-inspection-services-indianapolis",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "remove its editorial-page-upgrades.json entry when the record ships",
+   "impr90": 73,
+   "usImpr90": 52
+  },
+  {
+   "path": "/inspection/piping-inspection-services-phoenix",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "remove its editorial-page-upgrades.json entry when the record ships",
+   "impr90": 87,
+   "usImpr90": 45
+  },
+  {
+   "path": "/inspection/pressure-vessel-inspection-services-baton-rouge",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "remove its editorial-page-upgrades.json entry when the record ships",
+   "impr90": 52,
+   "usImpr90": 44
+  },
+  {
+   "path": "/inspection/pressure-vessel-inspection-services-corpus-christi",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "remove its editorial-page-upgrades.json entry when the record ships",
+   "impr90": 45,
+   "usImpr90": 39
+  },
+  {
+   "path": "/inspection/piping-inspection-services-indianapolis",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "remove its editorial-page-upgrades.json entry when the record ships",
+   "impr90": 31,
+   "usImpr90": 25
+  },
+  {
+   "path": "/inspection/piping-inspection-services-houston",
+   "kind": "asset-city",
+   "brief": "page-brief.md",
+   "note": "remove its editorial-page-upgrades.json entry when the record ships",
+   "impr90": 51,
+   "usImpr90": 23
+  }
+ ],
+ "weak": [
+  {
+   "path": "/blog/asme-b31-1-power-piping-code-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1888,
+   "impr90": 10288,
+   "usImpr90": 1479,
+   "pos90": 7.4
+  },
+  {
+   "path": "/api-653-certification",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1518,
+   "impr90": 4035,
+   "usImpr90": 962,
+   "pos90": 17.5
+  },
+  {
+   "path": "/asset-integrity-management-software",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1644,
+   "impr90": 2750,
+   "usImpr90": 884,
+   "pos90": 27.8
+  },
+  {
+   "path": "/blog/api-653-storage-tank-inspector-certification",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1428,
+   "impr90": 2313,
+   "usImpr90": 879,
+   "pos90": 18.1
+  },
+  {
+   "path": "/blog/asme-b31-9-building-services-piping-code-2026-decoded",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 132,
+   "impr90": 5011,
+   "usImpr90": 815,
+   "pos90": 7
+  },
+  {
+   "path": "/blog/radiographic-testing",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1531,
+   "impr90": 2608,
+   "usImpr90": 755,
+   "pos90": 27.4
+  },
+  {
+   "path": "/blog/wind-turbine-blade-inspection-and-monitoring",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1222,
+   "impr90": 2383,
+   "usImpr90": 681,
+   "pos90": 18.1
+  },
+  {
+   "path": "/blog/ultrasonic-testing-ultimate-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 904,
+   "impr90": 5255,
+   "usImpr90": 579,
+   "pos90": 10.8
+  },
+  {
+   "path": "/blog/surface-breaking-crack-detection-comprehensive-methods",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1509,
+   "impr90": 2596,
+   "usImpr90": 571,
+   "pos90": 26.9
+  },
+  {
+   "path": "/api-570-certification",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1136,
+   "impr90": 3514,
+   "usImpr90": 559,
+   "pos90": 16.5
+  },
+  {
+   "path": "/blog/mt-vs-pt-comparison",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1595,
+   "impr90": 2925,
+   "usImpr90": 520,
+   "pos90": 6.4
+  },
+  {
+   "path": "/blog/shear-wave-ut-for-thick-section-inspection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1410,
+   "impr90": 2827,
+   "usImpr90": 515,
+   "pos90": 9.2
+  },
+  {
+   "path": "/api-510-certification",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1020,
+   "impr90": 2380,
+   "usImpr90": 495,
+   "pos90": 23.7
+  },
+  {
+   "path": "/blog/api-icp-pass-rates-510-vs-570-vs-653-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 629,
+   "impr90": 2964,
+   "usImpr90": 455,
+   "pos90": 6.5
+  },
+  {
+   "path": "/compare/atlantis-dt-vs-ge-predix",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1058,
+   "impr90": 838,
+   "usImpr90": 386,
+   "pos90": 8.3
+  },
+  {
+   "path": "/blog/fired-heater-tube-inspection-methods-api-573",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1498,
+   "impr90": 1042,
+   "usImpr90": 383,
+   "pos90": 8.5
+  },
+  {
+   "path": "/blog/what-is-ndt-beginners-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1395,
+   "impr90": 1108,
+   "usImpr90": 366,
+   "pos90": 15.6
+  },
+  {
+   "path": "/blog/total-focusing-method-tfm-in-ut",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1296,
+   "impr90": 952,
+   "usImpr90": 366,
+   "pos90": 13.9
+  },
+  {
+   "path": "/blog/calibration-management-software-iso-17025-guide-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1412,
+   "impr90": 833,
+   "usImpr90": 360,
+   "pos90": 11.6
+  },
+  {
+   "path": "/blog/cwi-pass-rate-by-part-a-b-c-breakdown",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 887,
+   "impr90": 4443,
+   "usImpr90": 348,
+   "pos90": 5.2
+  },
+  {
+   "path": "/compliance/10-cfr-50-appendix-b",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 836,
+   "impr90": 1427,
+   "usImpr90": 333,
+   "pos90": 8
+  },
+  {
+   "path": "/blog/thermography-and-infrared-inspection-techniques",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 136,
+   "impr90": 894,
+   "usImpr90": 296,
+   "pos90": 19.6
+  },
+  {
+   "path": "/ndt-equipment-guide",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 743,
+   "impr90": 572,
+   "usImpr90": 286,
+   "pos90": 24.1
+  },
+  {
+   "path": "/blog/risk-based-inspection-rbi-implementation-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 794,
+   "impr90": 551,
+   "usImpr90": 284,
+   "pos90": 23.8
+  },
+  {
+   "path": "/compare/api-510-vs-api-570",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1335,
+   "impr90": 1421,
+   "usImpr90": 282,
+   "pos90": 9.7
+  },
+  {
+   "path": "/blog/api-570-piping-inspector-exam-requirements",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1054,
+   "impr90": 1559,
+   "usImpr90": 281,
+   "pos90": 12.5
+  },
+  {
+   "path": "/blog/ndt-level-iii-career-path-complete-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1531,
+   "impr90": 2016,
+   "usImpr90": 271,
+   "pos90": 11.5
+  },
+  {
+   "path": "/blog/weld-inspection-ndt-methods-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 911,
+   "impr90": 1267,
+   "usImpr90": 269,
+   "pos90": 15.6
+  },
+  {
+   "path": "/blog/ffs-api-579-digital-twin-fitness-for-service-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1156,
+   "impr90": 1515,
+   "usImpr90": 266,
+   "pos90": 20
+  },
+  {
+   "path": "/blog/api-579-fitness-for-service-assessment-procedures",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 227,
+   "impr90": 2019,
+   "usImpr90": 245,
+   "pos90": 16.8
+  },
+  {
+   "path": "/blog/acoustic-emission-testing-principles-industrial-applications",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 138,
+   "impr90": 1038,
+   "usImpr90": 242,
+   "pos90": 18.7
+  },
+  {
+   "path": "/blog/is-ndt-a-good-career",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1124,
+   "impr90": 1896,
+   "usImpr90": 237,
+   "pos90": 5.5
+  },
+  {
+   "path": "/standards/asme-b31-3",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1382,
+   "impr90": 1565,
+   "usImpr90": 234,
+   "pos90": 21.8
+  },
+  {
+   "path": "/3d-scanning-tank",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1049,
+   "impr90": 342,
+   "usImpr90": 230,
+   "pos90": 27.8
+  },
+  {
+   "path": "/blog/asme-section-viii-division-1-pressure-vessel-ndt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1282,
+   "impr90": 10803,
+   "usImpr90": 214,
+   "pos90": 6
+  },
+  {
+   "path": "/api-653-tank-inspection-baton-rouge",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1737,
+   "impr90": 273,
+   "usImpr90": 213,
+   "pos90": 21.7
+  },
+  {
+   "path": "/blog/asme-b31-5-refrigeration-piping-code-2026-decoded",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 18,
+   "impr90": 1563,
+   "usImpr90": 201,
+   "pos90": 8.1
+  },
+  {
+   "path": "/compare/vs-meridium",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 841,
+   "impr90": 388,
+   "usImpr90": 197,
+   "pos90": 19.3
+  },
+  {
+   "path": "/blog/immersion-ultrasonic-testing-for-complex-components",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 127,
+   "impr90": 603,
+   "usImpr90": 196,
+   "pos90": 22.7
+  },
+  {
+   "path": "/industry/oil-gas-ndt-new-york",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 44,
+   "impr90": 201,
+   "usImpr90": 196,
+   "pos90": 16.9
+  },
+  {
+   "path": "/blog/automated-ut-aut-systems-complete-overview",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1576,
+   "impr90": 856,
+   "usImpr90": 194,
+   "pos90": 29.8
+  },
+  {
+   "path": "/blog/aws-d1-1-structural-welding-code-2026-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1345,
+   "impr90": 2647,
+   "usImpr90": 190,
+   "pos90": 10
+  },
+  {
+   "path": "/blog/visual-testing",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1772,
+   "impr90": 4319,
+   "usImpr90": 183,
+   "pos90": 7.3
+  },
+  {
+   "path": "/3d-scanning-seattle",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 220,
+   "usImpr90": 182,
+   "pos90": 25.9
+  },
+  {
+   "path": "/3d-scanning-louisville",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1426,
+   "impr90": 184,
+   "usImpr90": 182,
+   "pos90": 13.2
+  },
+  {
+   "path": "/blog/compression-wave-vs-shear-wave-technical-differences",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 786,
+   "impr90": 1982,
+   "usImpr90": 180,
+   "pos90": 10
+  },
+  {
+   "path": "/snt-tc-1a-certification",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1108,
+   "impr90": 2010,
+   "usImpr90": 178,
+   "pos90": 8.1
+  },
+  {
+   "path": "/blog/ndt-equipment-calibration-and-maintenance-best-practices",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 143,
+   "impr90": 688,
+   "usImpr90": 173,
+   "pos90": 10.7
+  },
+  {
+   "path": "/3d-scanning-fort-worth",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 192,
+   "usImpr90": 169,
+   "pos90": 8.6
+  },
+  {
+   "path": "/blog/rail-and-locomotive-inspection-procedures",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1200,
+   "impr90": 577,
+   "usImpr90": 168,
+   "pos90": 17
+  },
+  {
+   "path": "/blog/renewable-energy-infrastructure-inspection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 983,
+   "impr90": 194,
+   "usImpr90": 158,
+   "pos90": 18.6
+  },
+  {
+   "path": "/resources/asnt-level-iii-study-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 912,
+   "impr90": 3088,
+   "usImpr90": 155,
+   "pos90": 9.4
+  },
+  {
+   "path": "/compliance/asme-nqa-1/written-practice",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 91,
+   "impr90": 426,
+   "usImpr90": 157,
+   "pos90": 19.6
+  },
+  {
+   "path": "/blog/conventional-ut-vs-phased-array-which-method-to-choose",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 149,
+   "impr90": 484,
+   "usImpr90": 156,
+   "pos90": 11.6
+  },
+  {
+   "path": "/3d-scanning-south-dakota",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 190,
+   "usImpr90": 153,
+   "pos90": 17.3
+  },
+  {
+   "path": "/services/paut-inspection-los-angeles",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 11,
+   "impr90": 150,
+   "usImpr90": 144,
+   "pos90": 22.5
+  },
+  {
+   "path": "/blog/pipeline-audit-preparation-what-operators-check",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 648,
+   "impr90": 175,
+   "usImpr90": 143,
+   "pos90": 11.7
+  },
+  {
+   "path": "/blog/ge-predix-alternatives-2026-asset-integrity-migration",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1238,
+   "impr90": 309,
+   "usImpr90": 140,
+   "pos90": 5.4
+  },
+  {
+   "path": "/standards/api-570",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1472,
+   "impr90": 1169,
+   "usImpr90": 138,
+   "pos90": 11.8
+  },
+  {
+   "path": "/blog/cwi-exam-cost-2026-total-investment-calculator",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 879,
+   "impr90": 881,
+   "usImpr90": 130,
+   "pos90": 9.9
+  },
+  {
+   "path": "/blog/api-510-certification-cost-2026-what-affects-your-quote",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 999,
+   "impr90": 825,
+   "usImpr90": 130,
+   "pos90": 8.8
+  },
+  {
+   "path": "/3d-scanning-phoenix",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1466,
+   "impr90": 131,
+   "usImpr90": 128,
+   "pos90": 24.9
+  },
+  {
+   "path": "/blog/api-570-body-of-knowledge-2026-changes-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 713,
+   "impr90": 1901,
+   "usImpr90": 126,
+   "pos90": 6.3
+  },
+  {
+   "path": "/blog/forging-defect-detection-and-assessment",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1913,
+   "impr90": 2475,
+   "usImpr90": 125,
+   "pos90": 6.4
+  },
+  {
+   "path": "/ndt-connect",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 321,
+   "impr90": 1066,
+   "usImpr90": 125,
+   "pos90": 9.9
+  },
+  {
+   "path": "/blog/dnvgl-rules-for-offshore-structures",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 188,
+   "impr90": 1482,
+   "usImpr90": 120,
+   "pos90": 10.9
+  },
+  {
+   "path": "/blog/how-to-become-ndt-technician",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1310,
+   "impr90": 438,
+   "usImpr90": 120,
+   "pos90": 21.7
+  },
+  {
+   "path": "/standards/iso-9712",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 183,
+   "impr90": 1366,
+   "usImpr90": 119,
+   "pos90": 12
+  },
+  {
+   "path": "/blog/asnt-level-3-fees-2026-complete-pricing-table",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 976,
+   "impr90": 3900,
+   "usImpr90": 116,
+   "pos90": 6.3
+  },
+  {
+   "path": "/3d-scanning-colorado-springs",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 184,
+   "usImpr90": 118,
+   "pos90": 29.4
+  },
+  {
+   "path": "/blog/phased-array-ultrasonic-testing-complete-technical-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 150,
+   "impr90": 565,
+   "usImpr90": 117,
+   "pos90": 16.3
+  },
+  {
+   "path": "/blog/us-ndt-inspection-services-market-structure",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 465,
+   "impr90": 156,
+   "usImpr90": 107,
+   "pos90": 29.4
+  },
+  {
+   "path": "/blog/api-617-centrifugal-compressor-inspection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1055,
+   "impr90": 2064,
+   "usImpr90": 103,
+   "pos90": 10.6
+  },
+  {
+   "path": "/compliance/navsea-t9074/rt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 61,
+   "impr90": 401,
+   "usImpr90": 101,
+   "pos90": 7.1
+  },
+  {
+   "path": "/blog/ndt-training-no-experience-what-you-need",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1056,
+   "impr90": 719,
+   "usImpr90": 96,
+   "pos90": 9.5
+  },
+  {
+   "path": "/standards/api-1104",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 181,
+   "impr90": 1724,
+   "usImpr90": 93,
+   "pos90": 7.5
+  },
+  {
+   "path": "/blog/ultimate-guide-ndt-digital-twins-asset-integrity-2025",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 732,
+   "impr90": 148,
+   "usImpr90": 92,
+   "pos90": 19.5
+  },
+  {
+   "path": "/standards/asme-section-v-article-6",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1417,
+   "impr90": 4727,
+   "usImpr90": 87,
+   "pos90": 4
+  },
+  {
+   "path": "/blog/digital-twin-corrosion-monitoring-vendors-comparison",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1631,
+   "impr90": 199,
+   "usImpr90": 91,
+   "pos90": 5.5
+  },
+  {
+   "path": "/services/paut-inspection-phoenix",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 10,
+   "impr90": 123,
+   "usImpr90": 89,
+   "pos90": 20.2
+  },
+  {
+   "path": "/blog/lloyds-register-classification-standards",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 173,
+   "impr90": 1359,
+   "usImpr90": 87,
+   "pos90": 10.3
+  },
+  {
+   "path": "/standards/astm-e709",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 102,
+   "impr90": 1701,
+   "usImpr90": 86,
+   "pos90": 6
+  },
+  {
+   "path": "/aviation-ndt-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1330,
+   "impr90": 231,
+   "usImpr90": 85,
+   "pos90": 23.8
+  },
+  {
+   "path": "/blog/tofd-inspection-time-of-flight-diffraction-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 141,
+   "impr90": 863,
+   "usImpr90": 84,
+   "pos90": 12.4
+  },
+  {
+   "path": "/blog/robotic-ndt-systems-for-confined-spaces",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1206,
+   "impr90": 223,
+   "usImpr90": 81,
+   "pos90": 27
+  },
+  {
+   "path": "/ndt-learning-path",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 605,
+   "impr90": 768,
+   "usImpr90": 80,
+   "pos90": 9.6
+  },
+  {
+   "path": "/acoustic-emission-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 951,
+   "impr90": 538,
+   "usImpr90": 80,
+   "pos90": 21.9
+  },
+  {
+   "path": "/blog/asme-section-xi-in-service-nuclear-inspection-code-2026-decoded",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 309,
+   "impr90": 236,
+   "usImpr90": 79,
+   "pos90": 13.9
+  },
+  {
+   "path": "/blog/ndt-level-iii-consulting-global-oil-gas-aerospace-nuclear-maritime",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 890,
+   "impr90": 118,
+   "usImpr90": 79,
+   "pos90": 23.7
+  },
+  {
+   "path": "/blog/nace-mr0175-iso-15156-sour-service-2028",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 42,
+   "impr90": 211,
+   "usImpr90": 78,
+   "pos90": 15.9
+  },
+  {
+   "path": "/blog/asme-section-v-article-4-ut-requirements-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1184,
+   "impr90": 5062,
+   "usImpr90": 73,
+   "pos90": 4.9
+  },
+  {
+   "path": "/blog/ndt-certification-nationwide-us-contracts-multi-site",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 673,
+   "impr90": 103,
+   "usImpr90": 77,
+   "pos90": 10.6
+  },
+  {
+   "path": "/aerospace-ndt-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1289,
+   "impr90": 368,
+   "usImpr90": 76,
+   "pos90": 15.9
+  },
+  {
+   "path": "/blog/ndt-inspector-continuing-education-requirements",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 20,
+   "impr90": 195,
+   "usImpr90": 75,
+   "pos90": 19.9
+  },
+  {
+   "path": "/compare/ge-predix-alternatives",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 443,
+   "impr90": 111,
+   "usImpr90": 75,
+   "pos90": 5.2
+  },
+  {
+   "path": "/blog/digital-twin-vs-apm-vs-eam-vs-historian-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1092,
+   "impr90": 210,
+   "usImpr90": 73,
+   "pos90": 8.9
+  },
+  {
+   "path": "/ndt-standards-comparison",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 755,
+   "impr90": 3128,
+   "usImpr90": 70,
+   "pos90": 6.5
+  },
+  {
+   "path": "/practical-ndt-new-york",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1894,
+   "impr90": 113,
+   "usImpr90": 73,
+   "pos90": 23.7
+  },
+  {
+   "path": "/3d-scanning-minnesota",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 101,
+   "usImpr90": 72,
+   "pos90": 29
+  },
+  {
+   "path": "/blog/mining-equipment-weld-inspection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1233,
+   "impr90": 202,
+   "usImpr90": 71,
+   "pos90": 19.3
+  },
+  {
+   "path": "/blog/asnt-level-3-basic-exam-prep",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1986,
+   "impr90": 1369,
+   "usImpr90": 69,
+   "pos90": 9.4
+  },
+  {
+   "path": "/standards/asme-section-v-article-5",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 144,
+   "impr90": 970,
+   "usImpr90": 68,
+   "pos90": 6.1
+  },
+  {
+   "path": "/ut-level-1-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1970,
+   "impr90": 258,
+   "usImpr90": 68,
+   "pos90": 15.9
+  },
+  {
+   "path": "/blog/mobile-ndt-applications-software-hardware",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1302,
+   "impr90": 165,
+   "usImpr90": 67,
+   "pos90": 27.7
+  },
+  {
+   "path": "/ndt-level-2-salary",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 737,
+   "impr90": 666,
+   "usImpr90": 66,
+   "pos90": 6.7
+  },
+  {
+   "path": "/ndt-level-2-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1900,
+   "impr90": 411,
+   "usImpr90": 66,
+   "pos90": 18.4
+  },
+  {
+   "path": "/blog/high-frequency-eddy-current-for-thin-wall-inspection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1364,
+   "impr90": 309,
+   "usImpr90": 66,
+   "pos90": 9.8
+  },
+  {
+   "path": "/blog/casting-quality-control-with-ndt-methods",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 977,
+   "impr90": 290,
+   "usImpr90": 66,
+   "pos90": 13.9
+  },
+  {
+   "path": "/tofd-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 383,
+   "impr90": 853,
+   "usImpr90": 65,
+   "pos90": 22.4
+  },
+  {
+   "path": "/blog/ndt-for-us-data-center-construction",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 407,
+   "impr90": 193,
+   "usImpr90": 65,
+   "pos90": 9.6
+  },
+  {
+   "path": "/compliance/nbic-nb-23/quality-manual",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 120,
+   "impr90": 196,
+   "usImpr90": 64,
+   "pos90": 23.7
+  },
+  {
+   "path": "/blog/digital-twin-platform-roi-calculator-examples-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1642,
+   "impr90": 113,
+   "usImpr90": 62,
+   "pos90": 19.3
+  },
+  {
+   "path": "/can-you-get-ndt-certified-online",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1706,
+   "impr90": 249,
+   "usImpr90": 59,
+   "pos90": 16.1
+  },
+  {
+   "path": "/blog/chemical-plant-safety-inspection-requirements",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1114,
+   "impr90": 242,
+   "usImpr90": 59,
+   "pos90": 14
+  },
+  {
+   "path": "/blog/accepting-ndt-certification-in-lieu-writing-policy",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 482,
+   "impr90": 101,
+   "usImpr90": 59,
+   "pos90": 21.5
+  },
+  {
+   "path": "/blog/what-happens-after-asnt-level-iii-career-paths-and-consulting-options",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1957,
+   "impr90": 138,
+   "usImpr90": 58,
+   "pos90": 15.1
+  },
+  {
+   "path": "/3d-scanning-baton-rouge",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 109,
+   "usImpr90": 58,
+   "pos90": 23
+  },
+  {
+   "path": "/blog/asnt-level-iii-ndt-consulting-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1625,
+   "impr90": 205,
+   "usImpr90": 57,
+   "pos90": 14.3
+  },
+  {
+   "path": "/compliance/nadcap-ac7114/ndt-procedures",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 137,
+   "impr90": 373,
+   "usImpr90": 55,
+   "pos90": 10.4
+  },
+  {
+   "path": "/blog/api-510-exam-prep-study-guide-tips",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1620,
+   "impr90": 796,
+   "usImpr90": 54,
+   "pos90": 8.3
+  },
+  {
+   "path": "/3d-scanning-kansas-city",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 111,
+   "usImpr90": 53,
+   "pos90": 18.3
+  },
+  {
+   "path": "/blog/asme-section-v-article-2-radiographic-testing-rt-requirements-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1715,
+   "impr90": 4523,
+   "usImpr90": 46,
+   "pos90": 4.1
+  },
+  {
+   "path": "/ndt-certification-guide",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 916,
+   "impr90": 905,
+   "usImpr90": 49,
+   "pos90": 11
+  },
+  {
+   "path": "/blog/magnetic-particle-inspection-procedure-interpretation",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 139,
+   "impr90": 588,
+   "usImpr90": 49,
+   "pos90": 13.1
+  },
+  {
+   "path": "/blog/nace-corrosion-management-standards",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 173,
+   "impr90": 561,
+   "usImpr90": 49,
+   "pos90": 17.2
+  },
+  {
+   "path": "/blog/asme-section-i-power-boilers-code-2026-decoded",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 185,
+   "impr90": 435,
+   "usImpr90": 49,
+   "pos90": 8
+  },
+  {
+   "path": "/consulting/ndt-consulting-toronto",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 408,
+   "impr90": 120,
+   "usImpr90": 49,
+   "pos90": 22.6
+  },
+  {
+   "path": "/compare/vs-ge-vernova-apm",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 300,
+   "impr90": 246,
+   "usImpr90": 48,
+   "pos90": 6.3
+  },
+  {
+   "path": "/compliance/nbic-nb-23/records-retention",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 141,
+   "impr90": 146,
+   "usImpr90": 48,
+   "pos90": 17.2
+  },
+  {
+   "path": "/blog/asnt-accp-level-2-level-3-complete-path-explained-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 898,
+   "impr90": 797,
+   "usImpr90": 46,
+   "pos90": 8.7
+  },
+  {
+   "path": "/ndt-for-aerospace",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 658,
+   "impr90": 290,
+   "usImpr90": 46,
+   "pos90": 18.7
+  },
+  {
+   "path": "/blog/radiography-technician-certification-requirements",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 34,
+   "impr90": 203,
+   "usImpr90": 46,
+   "pos90": 17.2
+  },
+  {
+   "path": "/blog/api-510-570-653-pass-rate-2026-verified-statistics-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 679,
+   "impr90": 454,
+   "usImpr90": 43,
+   "pos90": 7.2
+  },
+  {
+   "path": "/blog/offshore-platform-inspection-subsea-ndt-challenges",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 49,
+   "impr90": 146,
+   "usImpr90": 43,
+   "pos90": 28.3
+  },
+  {
+   "path": "/compliance/asnt-acsp/ndt-procedures",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 133,
+   "impr90": 387,
+   "usImpr90": 42,
+   "pos90": 12.9
+  },
+  {
+   "path": "/blog/api-653-body-of-knowledge-2026-changes-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 794,
+   "impr90": 858,
+   "usImpr90": 41,
+   "pos90": 6.8
+  },
+  {
+   "path": "/snt-tc-1a-employer-certification-program",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1493,
+   "impr90": 166,
+   "usImpr90": 41,
+   "pos90": 23.6
+  },
+  {
+   "path": "/blog/ndt-ojt-hours-log-requirements",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1961,
+   "impr90": 560,
+   "usImpr90": 38,
+   "pos90": 5.4
+  },
+  {
+   "path": "/blog/digital-radiography-vs-film-complete-migration-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1510,
+   "impr90": 202,
+   "usImpr90": 37,
+   "pos90": 14.9
+  },
+  {
+   "path": "/compliance/asnt-snt-tc-1a",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 535,
+   "impr90": 125,
+   "usImpr90": 37,
+   "pos90": 15.3
+  },
+  {
+   "path": "/blog/ndt-level-2-vs-level-3-comparison",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1847,
+   "impr90": 1339,
+   "usImpr90": 35,
+   "pos90": 5.8
+  },
+  {
+   "path": "/compliance/nadcap-ac7114/examination-records",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 146,
+   "impr90": 289,
+   "usImpr90": 36,
+   "pos90": 7.4
+  },
+  {
+   "path": "/ndt-methods-comparison",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 737,
+   "impr90": 842,
+   "usImpr90": 35,
+   "pos90": 8.4
+  },
+  {
+   "path": "/blog/ndt-technician-vs-welding-inspector",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1222,
+   "impr90": 645,
+   "usImpr90": 34,
+   "pos90": 6.1
+  },
+  {
+   "path": "/compliance/nupic/corrective-actions",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 115,
+   "impr90": 123,
+   "usImpr90": 34,
+   "pos90": 18.5
+  },
+  {
+   "path": "/blog/xrf-positive-material-identification-pmi-2028",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 44,
+   "impr90": 173,
+   "usImpr90": 33,
+   "pos90": 8.2
+  },
+  {
+   "path": "/blog/ndt-consultant-vs-full-time-inspector-comparison",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 42,
+   "impr90": 491,
+   "usImpr90": 32,
+   "pos90": 9.9
+  },
+  {
+   "path": "/compliance/navsea-t9074",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 651,
+   "impr90": 218,
+   "usImpr90": 32,
+   "pos90": 6
+  },
+  {
+   "path": "/3d-scanning-indonesia",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 296,
+   "usImpr90": 31,
+   "pos90": 18.6
+  },
+  {
+   "path": "/blog/asnt-level-3-cost-2026-what-affects-your-quote",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 867,
+   "impr90": 252,
+   "usImpr90": 30,
+   "pos90": 9.2
+  },
+  {
+   "path": "/blog/gear-tooth-inspection-and-wear-assessment",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 359,
+   "impr90": 155,
+   "usImpr90": 30,
+   "pos90": 13.2
+  },
+  {
+   "path": "/ndt-methods",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 240,
+   "impr90": 110,
+   "usImpr90": 30,
+   "pos90": 28.6
+  },
+  {
+   "path": "/blog/ndt-procedure-writing-guide-asme-section-v",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1183,
+   "impr90": 954,
+   "usImpr90": 29,
+   "pos90": 5.3
+  },
+  {
+   "path": "/compliance/asme-bpvc-section-v",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 716,
+   "impr90": 327,
+   "usImpr90": 29,
+   "pos90": 10.9
+  },
+  {
+   "path": "/resources",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 645,
+   "impr90": 1169,
+   "usImpr90": 28,
+   "pos90": 8.7
+  },
+  {
+   "path": "/blog/asme-b31-11-slurry-pipeline-code-2026-decoded",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 37,
+   "impr90": 325,
+   "usImpr90": 28,
+   "pos90": 7.4
+  },
+  {
+   "path": "/compliance/ansi-asnt-cp-189",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 372,
+   "impr90": 275,
+   "usImpr90": 28,
+   "pos90": 7.4
+  },
+  {
+   "path": "/compliance/asme-section-xi",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 867,
+   "impr90": 184,
+   "usImpr90": 28,
+   "pos90": 10.5
+  },
+  {
+   "path": "/blog/weld-defect-classification-and-detection-methods",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 145,
+   "impr90": 170,
+   "usImpr90": 28,
+   "pos90": 13
+  },
+  {
+   "path": "/compliance/abs-service-supplier/ndt-procedures",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 116,
+   "impr90": 258,
+   "usImpr90": 24,
+   "pos90": 6.5
+  },
+  {
+   "path": "/ndt-inspector-salary",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 689,
+   "impr90": 228,
+   "usImpr90": 24,
+   "pos90": 17
+  },
+  {
+   "path": "/blog/ndt-consulting-costs-pricing-guide-2025",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 639,
+   "impr90": 121,
+   "usImpr90": 24,
+   "pos90": 18.1
+  },
+  {
+   "path": "/api-510-india",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1183,
+   "impr90": 2029,
+   "usImpr90": 22,
+   "pos90": 9.6
+  },
+  {
+   "path": "/compliance/abs-service-supplier",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 659,
+   "impr90": 537,
+   "usImpr90": 23,
+   "pos90": 8.6
+  },
+  {
+   "path": "/blog/three-dimensional-ndt-mapping-techniques",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 141,
+   "impr90": 385,
+   "usImpr90": 23,
+   "pos90": 9
+  },
+  {
+   "path": "/asnt-ndt-level-ii-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1854,
+   "impr90": 807,
+   "usImpr90": 22,
+   "pos90": 8.7
+  },
+  {
+   "path": "/asnt-level-iii-rt-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1841,
+   "impr90": 662,
+   "usImpr90": 22,
+   "pos90": 6
+  },
+  {
+   "path": "/blog/aws-d1-1-vs-asme-ix-welder-qualification-2026-decoded",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 72,
+   "impr90": 363,
+   "usImpr90": 22,
+   "pos90": 11.8
+  },
+  {
+   "path": "/blog/affordable-erp-alternative-sap-oracle-netsuite-comparison",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1500,
+   "impr90": 103,
+   "usImpr90": 22,
+   "pos90": 10.4
+  },
+  {
+   "path": "/blog/asme-section-iii-nuclear-construction-code-2026-decoded",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 306,
+   "impr90": 361,
+   "usImpr90": 21,
+   "pos90": 6.7
+  },
+  {
+   "path": "/blog/ndt-training-complete-guide-courses-certification-global",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 972,
+   "impr90": 161,
+   "usImpr90": 21,
+   "pos90": 13
+  },
+  {
+   "path": "/blog/pcn-level-2-exam-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1682,
+   "impr90": 2338,
+   "usImpr90": 18,
+   "pos90": 6.5
+  },
+  {
+   "path": "/compare/atlantis-dt-vs-ptc-thingworx",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 524,
+   "impr90": 160,
+   "usImpr90": 20,
+   "pos90": 9.7
+  },
+  {
+   "path": "/blog/welder-to-ndt-technician-no-degree-path",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 702,
+   "impr90": 121,
+   "usImpr90": 20,
+   "pos90": 11
+  },
+  {
+   "path": "/blog/which-ndt-method-should-you-learn-first",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1052,
+   "impr90": 383,
+   "usImpr90": 19,
+   "pos90": 9.2
+  },
+  {
+   "path": "/blog/iso-9712-vs-asnt-decision-flowchart-which-cert-by-country",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1769,
+   "impr90": 1251,
+   "usImpr90": 18,
+   "pos90": 5.2
+  },
+  {
+   "path": "/resources/rbi-worksheet",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 404,
+   "impr90": 432,
+   "usImpr90": 18,
+   "pos90": 7.8
+  },
+  {
+   "path": "/compliance/aws-d1-1/ut",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 151,
+   "impr90": 393,
+   "usImpr90": 18,
+   "pos90": 7.9
+  },
+  {
+   "path": "/blog",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 149,
+   "impr90": 334,
+   "usImpr90": 18,
+   "pos90": 11
+  },
+  {
+   "path": "/zertify-alternatives",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1244,
+   "impr90": 2331,
+   "usImpr90": 16,
+   "pos90": 7.9
+  },
+  {
+   "path": "/compliance/nupic/et",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 122,
+   "impr90": 163,
+   "usImpr90": 18,
+   "pos90": 6.8
+  },
+  {
+   "path": "/compliance/asnt-snt-tc-1a/written-practice",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 165,
+   "impr90": 155,
+   "usImpr90": 18,
+   "pos90": 9.5
+  },
+  {
+   "path": "/penetrant-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1681,
+   "impr90": 149,
+   "usImpr90": 18,
+   "pos90": 15.2
+  },
+  {
+   "path": "/ndt-erp-vs-generic-erp",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1296,
+   "impr90": 114,
+   "usImpr90": 18,
+   "pos90": 7.4
+  },
+  {
+   "path": "/blog/defect-sizing-techniques-in-ultrasonic-inspection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 960,
+   "impr90": 1511,
+   "usImpr90": 16,
+   "pos90": 7.6
+  },
+  {
+   "path": "/ultrasonic-testing-bahrain",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 10,
+   "impr90": 140,
+   "usImpr90": 17,
+   "pos90": 9.3
+  },
+  {
+   "path": "/blog/astm-e1820-fracture-toughness-2028",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 43,
+   "impr90": 109,
+   "usImpr90": 17,
+   "pos90": 13.2
+  },
+  {
+   "path": "/3d-scanning-singapore",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 68,
+   "impr90": 866,
+   "usImpr90": 16,
+   "pos90": 20.6
+  },
+  {
+   "path": "/agilendt-alternatives",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1683,
+   "impr90": 526,
+   "usImpr90": 16,
+   "pos90": 2.9
+  },
+  {
+   "path": "/ndt-practice-tests",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 734,
+   "impr90": 511,
+   "usImpr90": 16,
+   "pos90": 7.3
+  },
+  {
+   "path": "/blog/highest-paying-ndt-specializations-in-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 40,
+   "impr90": 478,
+   "usImpr90": 16,
+   "pos90": 4.5
+  },
+  {
+   "path": "/blog/digital-radiography-vs-film-comparison",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1788,
+   "impr90": 302,
+   "usImpr90": 16,
+   "pos90": 14.6
+  },
+  {
+   "path": "/radiographic-testing-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1530,
+   "impr90": 240,
+   "usImpr90": 16,
+   "pos90": 13.1
+  },
+  {
+   "path": "/eddy-current-testing-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1514,
+   "impr90": 132,
+   "usImpr90": 16,
+   "pos90": 20
+  },
+  {
+   "path": "/blog/iso-3452-penetrant-testing-specification",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 38,
+   "impr90": 901,
+   "usImpr90": 15,
+   "pos90": 7.9
+  },
+  {
+   "path": "/drive-ndt-alternatives",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1741,
+   "impr90": 733,
+   "usImpr90": 15,
+   "pos90": 2.7
+  },
+  {
+   "path": "/resources/welder-qualification-test-wpqr",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 392,
+   "impr90": 512,
+   "usImpr90": 15,
+   "pos90": 7.1
+  },
+  {
+   "path": "/blog/api-653-current-edition-2026-vs-bok-window-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 311,
+   "impr90": 433,
+   "usImpr90": 15,
+   "pos90": 6.2
+  },
+  {
+   "path": "/compare/atlantis-dt-vs-aspen-mtell",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 506,
+   "impr90": 259,
+   "usImpr90": 15,
+   "pos90": 5.1
+  },
+  {
+   "path": "/blog/pressure-system-safety-during-hydrostatic-testing",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 113,
+   "impr90": 151,
+   "usImpr90": 15,
+   "pos90": 10.7
+  },
+  {
+   "path": "/blog/asset-integrity-management-guide-2025-rbi-digital-twins",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 389,
+   "impr90": 104,
+   "usImpr90": 15,
+   "pos90": 9
+  },
+  {
+   "path": "/blog/osha-requirements-for-ndt-technicians",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 111,
+   "impr90": 289,
+   "usImpr90": 14,
+   "pos90": 5.2
+  },
+  {
+   "path": "/visual-testing-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1472,
+   "impr90": 214,
+   "usImpr90": 14,
+   "pos90": 9.8
+  },
+  {
+   "path": "/compliance/nrcan-ndt-certification/written-practice",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 191,
+   "impr90": 197,
+   "usImpr90": 14,
+   "pos90": 22.3
+  },
+  {
+   "path": "/resources/inspection-test-plan-itp",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 408,
+   "impr90": 758,
+   "usImpr90": 13,
+   "pos90": 7.9
+  },
+  {
+   "path": "/blog/api-579-ffs-level-1-screening-assessment-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 65,
+   "impr90": 366,
+   "usImpr90": 13,
+   "pos90": 8.6
+  },
+  {
+   "path": "/compliance/inmetro/audit-preparation",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 479,
+   "impr90": 207,
+   "usImpr90": 13,
+   "pos90": 8.7
+  },
+  {
+   "path": "/blog/api-581-rbi-qualitative-method-explained-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 165,
+   "impr90": 118,
+   "usImpr90": 13,
+   "pos90": 11.4
+  },
+  {
+   "path": "/blog/coating-thickness-and-integrity-verification",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 366,
+   "impr90": 104,
+   "usImpr90": 13,
+   "pos90": 14.5
+  },
+  {
+   "path": "/compliance/absa-alberta/ut",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 208,
+   "impr90": 221,
+   "usImpr90": 12,
+   "pos90": 8.6
+  },
+  {
+   "path": "/compliance/absa-alberta",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 627,
+   "impr90": 596,
+   "usImpr90": 11,
+   "pos90": 12.3
+  },
+  {
+   "path": "/blog/api-570-certification-cost-2026-what-affects-your-quote",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 646,
+   "impr90": 484,
+   "usImpr90": 11,
+   "pos90": 7.8
+  },
+  {
+   "path": "/resources/api-510-inspection-report",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 413,
+   "impr90": 359,
+   "usImpr90": 11,
+   "pos90": 8
+  },
+  {
+   "path": "/blog/fiber-optic-cable-integrity-testing",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 972,
+   "impr90": 149,
+   "usImpr90": 11,
+   "pos90": 11.4
+  },
+  {
+   "path": "/blog/visual-inspection-and-borescopy-best-practices",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 141,
+   "impr90": 140,
+   "usImpr90": 11,
+   "pos90": 12.7
+  },
+  {
+   "path": "/blog/reference-standards-and-block-calibration-in-ut",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 670,
+   "impr90": 980,
+   "usImpr90": 10,
+   "pos90": 8
+  },
+  {
+   "path": "/blog/asme-pcc-2-repair-of-pressure-equipment-2026-decoded",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 72,
+   "impr90": 467,
+   "usImpr90": 10,
+   "pos90": 7.5
+  },
+  {
+   "path": "/blog/subsurface-defect-detection-with-advanced-ut",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 130,
+   "impr90": 228,
+   "usImpr90": 10,
+   "pos90": 10.3
+  },
+  {
+   "path": "/blog/api-581-rbi-quantitative-method-explained-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 189,
+   "impr90": 157,
+   "usImpr90": 10,
+   "pos90": 6.5
+  },
+  {
+   "path": "/api-653-india",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1209,
+   "impr90": 1110,
+   "usImpr90": 9,
+   "pos90": 5.3
+  },
+  {
+   "path": "/blog/ndt-software-for-aerospace-industry-2026-buyer-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 109,
+   "impr90": 101,
+   "usImpr90": 10,
+   "pos90": 18.3
+  },
+  {
+   "path": "/blog/iso-9934-magnetic-particle-testing-standards",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 42,
+   "impr90": 665,
+   "usImpr90": 9,
+   "pos90": 8.3
+  },
+  {
+   "path": "/compare/atlantis-dt-vs-cognite-data-fusion",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 490,
+   "impr90": 233,
+   "usImpr90": 9,
+   "pos90": 7.7
+  },
+  {
+   "path": "/resources/ndt-safety-checklist",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 924,
+   "impr90": 185,
+   "usImpr90": 9,
+   "pos90": 10.4
+  },
+  {
+   "path": "/blog/best-erp-software-malaysia-construction-oil-gas-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1947,
+   "impr90": 1126,
+   "usImpr90": 8,
+   "pos90": 16.2
+  },
+  {
+   "path": "/integrations/ge-vernova-apm",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 354,
+   "impr90": 119,
+   "usImpr90": 9,
+   "pos90": 11.2
+  },
+  {
+   "path": "/compliance/asme-section-xi/ut",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 167,
+   "impr90": 470,
+   "usImpr90": 8,
+   "pos90": 7.7
+  },
+  {
+   "path": "/compliance/aar-m-1003/audit-preparation",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 490,
+   "impr90": 440,
+   "usImpr90": 8,
+   "pos90": 6.1
+  },
+  {
+   "path": "/blog/magnetic-particle-level-ii-certification-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 22,
+   "impr90": 370,
+   "usImpr90": 8,
+   "pos90": 8.7
+  },
+  {
+   "path": "/blog/nozzle-inspection-and-stress-concentration-evaluation",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 368,
+   "impr90": 321,
+   "usImpr90": 8,
+   "pos90": 5.6
+  },
+  {
+   "path": "/standards/astm-e165",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 173,
+   "impr90": 264,
+   "usImpr90": 8,
+   "pos90": 7.6
+  },
+  {
+   "path": "/blog/remote-ndt-inspector-emerging-career-path",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 19,
+   "impr90": 151,
+   "usImpr90": 8,
+   "pos90": 6.1
+  },
+  {
+   "path": "/3d-scanning-philippines",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 1061,
+   "usImpr90": 7,
+   "pos90": 24.9
+  },
+  {
+   "path": "/ndt-training-manila",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 187,
+   "impr90": 1339,
+   "usImpr90": 6,
+   "pos90": 6.1
+  },
+  {
+   "path": "/resources/client-audit-evidence-pack-checklist",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 744,
+   "impr90": 319,
+   "usImpr90": 7,
+   "pos90": 9.7
+  },
+  {
+   "path": "/blog/inspection-management-software-vs-spreadsheets-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1099,
+   "impr90": 304,
+   "usImpr90": 7,
+   "pos90": 3.4
+  },
+  {
+   "path": "/ndt-connect-platform",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 206,
+   "impr90": 176,
+   "usImpr90": 7,
+   "pos90": 8.7
+  },
+  {
+   "path": "/blog/astm-e747-iqi-wire-type-2028",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 31,
+   "impr90": 148,
+   "usImpr90": 7,
+   "pos90": 9
+  },
+  {
+   "path": "/compliance/ansi-asnt-cp-189/mt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 100,
+   "impr90": 140,
+   "usImpr90": 7,
+   "pos90": 6.1
+  },
+  {
+   "path": "/penetrant-testing-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1344,
+   "impr90": 304,
+   "usImpr90": 6,
+   "pos90": 9.3
+  },
+  {
+   "path": "/rt-level-1-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1575,
+   "impr90": 232,
+   "usImpr90": 6,
+   "pos90": 5.7
+  },
+  {
+   "path": "/compliance/asme-section-xi/paut",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 169,
+   "impr90": 203,
+   "usImpr90": 6,
+   "pos90": 5.4
+  },
+  {
+   "path": "/compliance/asme-nqa-1/corrective-actions",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 105,
+   "impr90": 189,
+   "usImpr90": 6,
+   "pos90": 6.5
+  },
+  {
+   "path": "/blog/welder-continuity-log-tracking-2026-decoded",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 53,
+   "impr90": 184,
+   "usImpr90": 6,
+   "pos90": 5.6
+  },
+  {
+   "path": "/3d-scanning-oman",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1087,
+   "impr90": 179,
+   "usImpr90": 6,
+   "pos90": 13.4
+  },
+  {
+   "path": "/blog/ndt-career-progression-from-technician-to-manager",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1259,
+   "impr90": 175,
+   "usImpr90": 6,
+   "pos90": 7
+  },
+  {
+   "path": "/standards/iso-3452",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 137,
+   "impr90": 159,
+   "usImpr90": 6,
+   "pos90": 9.9
+  },
+  {
+   "path": "/3d-scanning-cape-town",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 201,
+   "impr90": 158,
+   "usImpr90": 6,
+   "pos90": 19.6
+  },
+  {
+   "path": "/blog/inclusion-detection-in-steel-forgings",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 345,
+   "impr90": 157,
+   "usImpr90": 6,
+   "pos90": 14.6
+  },
+  {
+   "path": "/resources/pwht-record",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 395,
+   "impr90": 125,
+   "usImpr90": 6,
+   "pos90": 6
+  },
+  {
+   "path": "/blog/stress-corrosion-cracking-scc-detection-methods",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 308,
+   "impr90": 108,
+   "usImpr90": 6,
+   "pos90": 9.3
+  },
+  {
+   "path": "/blog/api-579-ffs-level-2-detailed-assessment-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 58,
+   "impr90": 551,
+   "usImpr90": 5,
+   "pos90": 7
+  },
+  {
+   "path": "/blog/day-in-the-life-of-an-ndt-technician",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1467,
+   "impr90": 470,
+   "usImpr90": 5,
+   "pos90": 5.4
+  },
+  {
+   "path": "/blog/iiw-international-welding-standards",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 174,
+   "impr90": 328,
+   "usImpr90": 5,
+   "pos90": 10
+  },
+  {
+   "path": "/ut-level-2-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1664,
+   "impr90": 233,
+   "usImpr90": 5,
+   "pos90": 5.8
+  },
+  {
+   "path": "/blog/flat-bottom-hole-sensitivity-in-ut-inspection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 412,
+   "impr90": 183,
+   "usImpr90": 5,
+   "pos90": 6.9
+  },
+  {
+   "path": "/compliance/phmsa-49-cfr-192/records-retention",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 101,
+   "impr90": 137,
+   "usImpr90": 5,
+   "pos90": 8
+  },
+  {
+   "path": "/compliance/trinidad-tobago-ttbs",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 791,
+   "impr90": 129,
+   "usImpr90": 5,
+   "pos90": 7.4
+  },
+  {
+   "path": "/compliance/asme-bpvc-section-v/written-practice",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 229,
+   "impr90": 125,
+   "usImpr90": 5,
+   "pos90": 4.6
+  },
+  {
+   "path": "/compliance/asnt-acsp",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 744,
+   "impr90": 104,
+   "usImpr90": 5,
+   "pos90": 5.6
+  },
+  {
+   "path": "/standards/iso-17636",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 138,
+   "impr90": 597,
+   "usImpr90": 4,
+   "pos90": 6.1
+  },
+  {
+   "path": "/asnt-level-iii-ut-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1931,
+   "impr90": 475,
+   "usImpr90": 4,
+   "pos90": 5.9
+  },
+  {
+   "path": "/asnt-level-iii-vt-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1832,
+   "impr90": 354,
+   "usImpr90": 4,
+   "pos90": 5.3
+  },
+  {
+   "path": "/asnt-level-iii-mt-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1881,
+   "impr90": 331,
+   "usImpr90": 4,
+   "pos90": 6.3
+  },
+  {
+   "path": "/ndt-training-canada",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 834,
+   "impr90": 264,
+   "usImpr90": 4,
+   "pos90": 20.8
+  },
+  {
+   "path": "/compliance/can-cgsb-48-9712/personnel-certification-records",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 124,
+   "impr90": 261,
+   "usImpr90": 4,
+   "pos90": 14.1
+  },
+  {
+   "path": "/compliance/can-cgsb-48-9712/ndt-procedures",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 121,
+   "impr90": 195,
+   "usImpr90": 4,
+   "pos90": 10.3
+  },
+  {
+   "path": "/blog/api-579-ffs-creep-damage-assessment-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 49,
+   "impr90": 179,
+   "usImpr90": 4,
+   "pos90": 8.9
+  },
+  {
+   "path": "/ndt-training-marseille",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 139,
+   "impr90": 177,
+   "usImpr90": 4,
+   "pos90": 6.2
+  },
+  {
+   "path": "/3d-scanning-hong-kong",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 18,
+   "impr90": 174,
+   "usImpr90": 4,
+   "pos90": 15.7
+  },
+  {
+   "path": "/compliance/iso-17020/vt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 130,
+   "impr90": 156,
+   "usImpr90": 4,
+   "pos90": 8.3
+  },
+  {
+   "path": "/blog/iso-3452-penetrant-testing-2028",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 28,
+   "impr90": 138,
+   "usImpr90": 4,
+   "pos90": 20
+  },
+  {
+   "path": "/blog/water-treatment-facility-inspection-standards",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1050,
+   "impr90": 129,
+   "usImpr90": 4,
+   "pos90": 7.1
+  },
+  {
+   "path": "/paut-level-2-training-course",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1711,
+   "impr90": 115,
+   "usImpr90": 4,
+   "pos90": 20.2
+  },
+  {
+   "path": "/3d-scanning-halifax",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 109,
+   "usImpr90": 4,
+   "pos90": 12.7
+  },
+  {
+   "path": "/radiographic-testing-chennai",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 53,
+   "impr90": 107,
+   "usImpr90": 4,
+   "pos90": 12.5
+  },
+  {
+   "path": "/compliance/iso-17025/ndt-procedures",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 123,
+   "impr90": 107,
+   "usImpr90": 4,
+   "pos90": 9.9
+  },
+  {
+   "path": "/ndt-training-jubail",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 172,
+   "impr90": 1812,
+   "usImpr90": 2,
+   "pos90": 6.4
+  },
+  {
+   "path": "/3d-scanning-netherlands",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 597,
+   "usImpr90": 3,
+   "pos90": 27.8
+  },
+  {
+   "path": "/compare/atlantis-erp-vs-floodlight",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 730,
+   "impr90": 320,
+   "usImpr90": 3,
+   "pos90": 3
+  },
+  {
+   "path": "/blog/ndt-services-luanda-2028",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 44,
+   "impr90": 246,
+   "usImpr90": 3,
+   "pos90": 10.7
+  },
+  {
+   "path": "/rt-level-2-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1616,
+   "impr90": 190,
+   "usImpr90": 3,
+   "pos90": 4.9
+  },
+  {
+   "path": "/compliance/iso-17025",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 856,
+   "impr90": 182,
+   "usImpr90": 3,
+   "pos90": 8.9
+  },
+  {
+   "path": "/compliance/iacs-ur-z17",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 724,
+   "impr90": 156,
+   "usImpr90": 3,
+   "pos90": 5.3
+  },
+  {
+   "path": "/practical-ndt/ultrasonic-testing-simulator",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1276,
+   "impr90": 144,
+   "usImpr90": 3,
+   "pos90": 8.8
+  },
+  {
+   "path": "/ndt-erp-tula",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 102,
+   "impr90": 141,
+   "usImpr90": 3,
+   "pos90": 9.3
+  },
+  {
+   "path": "/compliance/iso-17020",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 759,
+   "impr90": 136,
+   "usImpr90": 3,
+   "pos90": 6.9
+  },
+  {
+   "path": "/eddy-current-testing-singapore",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 10,
+   "impr90": 102,
+   "usImpr90": 3,
+   "pos90": 19
+  },
+  {
+   "path": "/compliance/asme-nqa-1",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 691,
+   "impr90": 100,
+   "usImpr90": 3,
+   "pos90": 9
+  },
+  {
+   "path": "/standards/asme-section-v-article-23",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 109,
+   "impr90": 897,
+   "usImpr90": 2,
+   "pos90": 3.7
+  },
+  {
+   "path": "/standards/aws-d1-5",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 187,
+   "impr90": 649,
+   "usImpr90": 2,
+   "pos90": 6.6
+  },
+  {
+   "path": "/ndt-training-hyderabad",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 473,
+   "impr90": 528,
+   "usImpr90": 2,
+   "pos90": 12.6
+  },
+  {
+   "path": "/api-570-india",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1184,
+   "impr90": 524,
+   "usImpr90": 2,
+   "pos90": 6.9
+  },
+  {
+   "path": "/compliance/can-cgsb-48-9712/mt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 106,
+   "impr90": 327,
+   "usImpr90": 2,
+   "pos90": 10.4
+  },
+  {
+   "path": "/blog/cwi-vs-cswip-3-1-comparison-2028",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 39,
+   "impr90": 292,
+   "usImpr90": 2,
+   "pos90": 8.9
+  },
+  {
+   "path": "/ndt-training-kuwait",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 121,
+   "impr90": 289,
+   "usImpr90": 2,
+   "pos90": 6
+  },
+  {
+   "path": "/blog/asme-nb-5000-in-service-inspection-requirements",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 178,
+   "impr90": 255,
+   "usImpr90": 2,
+   "pos90": 7.5
+  },
+  {
+   "path": "/3d-scanning-nigeria",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 214,
+   "usImpr90": 2,
+   "pos90": 16.3
+  },
+  {
+   "path": "/ndt-training-australia",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 191,
+   "impr90": 203,
+   "usImpr90": 2,
+   "pos90": 15.9
+  },
+  {
+   "path": "/blog/nace-cp-1-vs-cp-2-vs-cp-3-vs-cp-4-2028",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 33,
+   "impr90": 175,
+   "usImpr90": 2,
+   "pos90": 7.1
+  },
+  {
+   "path": "/resources/training-requirements-matrix",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 505,
+   "impr90": 162,
+   "usImpr90": 2,
+   "pos90": 5.7
+  },
+  {
+   "path": "/consulting/ndt-consulting-accra",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 160,
+   "impr90": 154,
+   "usImpr90": 2,
+   "pos90": 14.9
+  },
+  {
+   "path": "/ndt-level-3-salary",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 822,
+   "impr90": 140,
+   "usImpr90": 2,
+   "pos90": 6.7
+  },
+  {
+   "path": "/3d-scanning-hyderabad",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 128,
+   "usImpr90": 2,
+   "pos90": 15
+  },
+  {
+   "path": "/blog/digital-twin-for-pressure-vessels-api-510-workflow-explained",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 841,
+   "impr90": 125,
+   "usImpr90": 2,
+   "pos90": 3.9
+  },
+  {
+   "path": "/compliance/aar-m-1003/personnel-certification-records",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 219,
+   "impr90": 124,
+   "usImpr90": 2,
+   "pos90": 7.8
+  },
+  {
+   "path": "/compliance/csa-w178-1/personnel-certification-records",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 79,
+   "impr90": 122,
+   "usImpr90": 2,
+   "pos90": 14
+  },
+  {
+   "path": "/compliance/nupic",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 818,
+   "impr90": 118,
+   "usImpr90": 2,
+   "pos90": 6.6
+  },
+  {
+   "path": "/magnetic-particle-testing-perth",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 104,
+   "impr90": 110,
+   "usImpr90": 2,
+   "pos90": 23.7
+  },
+  {
+   "path": "/blog/composite-laminate-delamination-detection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 293,
+   "impr90": 101,
+   "usImpr90": 2,
+   "pos90": 8.1
+  },
+  {
+   "path": "/standards/api-571",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 222,
+   "impr90": 489,
+   "usImpr90": 1,
+   "pos90": 6.5
+  },
+  {
+   "path": "/blog/singapore-ndt-services-and-offshore-sector",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 29,
+   "impr90": 484,
+   "usImpr90": 1,
+   "pos90": 28.6
+  },
+  {
+   "path": "/resources/ndt-inspection-checklist",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 722,
+   "impr90": 427,
+   "usImpr90": 1,
+   "pos90": 7.1
+  },
+  {
+   "path": "/ndt-training-norway",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 148,
+   "impr90": 408,
+   "usImpr90": 1,
+   "pos90": 7.5
+  },
+  {
+   "path": "/ndt-training-philippines",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 108,
+   "impr90": 362,
+   "usImpr90": 1,
+   "pos90": 6.5
+  },
+  {
+   "path": "/erp-oil-gas-malaysia",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1403,
+   "impr90": 290,
+   "usImpr90": 1,
+   "pos90": 17.2
+  },
+  {
+   "path": "/compliance/csa-w178-2",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 765,
+   "impr90": 287,
+   "usImpr90": 1,
+   "pos90": 10.1
+  },
+  {
+   "path": "/blog/chemical-safety-in-penetrant-testing-operations",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 108,
+   "impr90": 237,
+   "usImpr90": 1,
+   "pos90": 5.2
+  },
+  {
+   "path": "/blog/lamellar-tearing-inspection-in-heavy-forgings",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 396,
+   "impr90": 237,
+   "usImpr90": 1,
+   "pos90": 7.3
+  },
+  {
+   "path": "/compliance/asme-bpvc-section-v/rt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 146,
+   "impr90": 222,
+   "usImpr90": 1,
+   "pos90": 4.8
+  },
+  {
+   "path": "/blog/iso-11699-radiography-film-and-processing-standards",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 48,
+   "impr90": 210,
+   "usImpr90": 1,
+   "pos90": 7.7
+  },
+  {
+   "path": "/compare",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 209,
+   "impr90": 192,
+   "usImpr90": 1,
+   "pos90": 3.1
+  },
+  {
+   "path": "/compliance/nrcan-ndt-certification/mt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 106,
+   "impr90": 192,
+   "usImpr90": 1,
+   "pos90": 18.2
+  },
+  {
+   "path": "/ndt-training-oslo",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 168,
+   "impr90": 188,
+   "usImpr90": 1,
+   "pos90": 11.2
+  },
+  {
+   "path": "/compliance/aws-d1-1/mt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 153,
+   "impr90": 184,
+   "usImpr90": 1,
+   "pos90": 5
+  },
+  {
+   "path": "/blog/api-579-ffs-crack-like-flaw-assessment-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 54,
+   "impr90": 182,
+   "usImpr90": 1,
+   "pos90": 6.7
+  },
+  {
+   "path": "/3d-scanning-saudi-arabia",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 19,
+   "impr90": 181,
+   "usImpr90": 1,
+   "pos90": 21.7
+  },
+  {
+   "path": "/blog/personal-protective-equipment-ppe-in-ndt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 112,
+   "impr90": 158,
+   "usImpr90": 1,
+   "pos90": 4.4
+  },
+  {
+   "path": "/ndt-training-south-korea",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 129,
+   "impr90": 153,
+   "usImpr90": 1,
+   "pos90": 5.4
+  },
+  {
+   "path": "/standards/en-12668",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 158,
+   "impr90": 149,
+   "usImpr90": 1,
+   "pos90": 6.6
+  },
+  {
+   "path": "/asnt-level-iii-et-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1944,
+   "impr90": 148,
+   "usImpr90": 1,
+   "pos90": 5.6
+  },
+  {
+   "path": "/blog/virtual-reality-vr-ndt-training-simulations",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1397,
+   "impr90": 130,
+   "usImpr90": 1,
+   "pos90": 6.6
+  },
+  {
+   "path": "/blog/crack-inspection-technology-2026-methods-code-map-decision-matrix",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1127,
+   "impr90": 111,
+   "usImpr90": 1,
+   "pos90": 7.2
+  },
+  {
+   "path": "/consulting/ndt-consulting-hong-kong",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 135,
+   "impr90": 105,
+   "usImpr90": 1,
+   "pos90": 6.7
+  },
+  {
+   "path": "/ndt-training-qatar",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 120,
+   "impr90": 725,
+   "usImpr90": 0,
+   "pos90": 5.9
+  },
+  {
+   "path": "/ndt-training-batam",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 184,
+   "impr90": 600,
+   "usImpr90": 0,
+   "pos90": 8
+  },
+  {
+   "path": "/ndt-training-delhi",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 130,
+   "impr90": 530,
+   "usImpr90": 0,
+   "pos90": 11
+  },
+  {
+   "path": "/ndt-training-kolkata",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 109,
+   "impr90": 447,
+   "usImpr90": 0,
+   "pos90": 8.6
+  },
+  {
+   "path": "/blog/best-erp-software-singapore-construction-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1857,
+   "impr90": 403,
+   "usImpr90": 0,
+   "pos90": 13
+  },
+  {
+   "path": "/compliance/bcsa-british-columbia/quality-manual",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 79,
+   "impr90": 387,
+   "usImpr90": 0,
+   "pos90": 6.1
+  },
+  {
+   "path": "/resources/api-570-piping-inspection-record",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 456,
+   "impr90": 331,
+   "usImpr90": 0,
+   "pos90": 5.3
+  },
+  {
+   "path": "/ndt-training-sharjah",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 120,
+   "impr90": 326,
+   "usImpr90": 0,
+   "pos90": 8.8
+  },
+  {
+   "path": "/press/free-templates-2026-launch",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 698,
+   "impr90": 290,
+   "usImpr90": 0,
+   "pos90": 5.6
+  },
+  {
+   "path": "/ndt-training-montreal",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1942,
+   "impr90": 285,
+   "usImpr90": 0,
+   "pos90": 13.4
+  },
+  {
+   "path": "/3d-scanning-glasgow",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 280,
+   "usImpr90": 0,
+   "pos90": 22.3
+  },
+  {
+   "path": "/ndt-training-gdansk",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 154,
+   "impr90": 264,
+   "usImpr90": 0,
+   "pos90": 8.1
+  },
+  {
+   "path": "/ndt-training-oman",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 110,
+   "impr90": 262,
+   "usImpr90": 0,
+   "pos90": 5.8
+  },
+  {
+   "path": "/ndt-training-antwerp",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 166,
+   "impr90": 261,
+   "usImpr90": 0,
+   "pos90": 5.8
+  },
+  {
+   "path": "/3d-scanning-aberdeen",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 245,
+   "usImpr90": 0,
+   "pos90": 21.5
+  },
+  {
+   "path": "/ndt-training-khobar",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 168,
+   "impr90": 236,
+   "usImpr90": 0,
+   "pos90": 9.5
+  },
+  {
+   "path": "/ndt-training-pune",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 145,
+   "impr90": 225,
+   "usImpr90": 0,
+   "pos90": 7.7
+  },
+  {
+   "path": "/blog/reliability-centered-maintenance-rcm-vs-rbi-2026-decoded",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 48,
+   "impr90": 220,
+   "usImpr90": 0,
+   "pos90": 6.3
+  },
+  {
+   "path": "/compliance/nrcan-ndt-certification/vt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 104,
+   "impr90": 198,
+   "usImpr90": 0,
+   "pos90": 13
+  },
+  {
+   "path": "/compliance/bcsa-british-columbia",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 711,
+   "impr90": 186,
+   "usImpr90": 0,
+   "pos90": 8.3
+  },
+  {
+   "path": "/ndt-training-adelaide",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 155,
+   "impr90": 186,
+   "usImpr90": 0,
+   "pos90": 18.9
+  },
+  {
+   "path": "/ndt-training-bangkok",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 158,
+   "impr90": 182,
+   "usImpr90": 0,
+   "pos90": 8.2
+  },
+  {
+   "path": "/3d-scanning-kuwait",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 178,
+   "usImpr90": 0,
+   "pos90": 11.9
+  },
+  {
+   "path": "/compliance/dnv-service-supplier/rt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 162,
+   "impr90": 171,
+   "usImpr90": 0,
+   "pos90": 4.9
+  },
+  {
+   "path": "/corporate-ndt-training/aberdeen",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 246,
+   "impr90": 168,
+   "usImpr90": 0,
+   "pos90": 26.1
+  },
+  {
+   "path": "/ndt-training-balikpapan",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 162,
+   "impr90": 165,
+   "usImpr90": 0,
+   "pos90": 4.6
+  },
+  {
+   "path": "/standards/iso-17640",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 133,
+   "impr90": 164,
+   "usImpr90": 0,
+   "pos90": 5.9
+  },
+  {
+   "path": "/ndt-training-milan",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 170,
+   "impr90": 158,
+   "usImpr90": 0,
+   "pos90": 4
+  },
+  {
+   "path": "/3d-scanning-thailand",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 155,
+   "usImpr90": 0,
+   "pos90": 7.4
+  },
+  {
+   "path": "/compare/atlantis-dt-vs-cenosco-ims",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 592,
+   "impr90": 155,
+   "usImpr90": 0,
+   "pos90": 5.5
+  },
+  {
+   "path": "/standards/api-579",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 177,
+   "impr90": 152,
+   "usImpr90": 0,
+   "pos90": 19.1
+  },
+  {
+   "path": "/blog/canadian-ndt-market-and-industry-overview",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 23,
+   "impr90": 147,
+   "usImpr90": 0,
+   "pos90": 11.1
+  },
+  {
+   "path": "/ndt-training-muscat",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 118,
+   "impr90": 143,
+   "usImpr90": 0,
+   "pos90": 5
+  },
+  {
+   "path": "/blog/welding-fabrication-erp-software-guide-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1838,
+   "impr90": 135,
+   "usImpr90": 0,
+   "pos90": 8.3
+  },
+  {
+   "path": "/services/paut-inspection-singapore",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 10,
+   "impr90": 135,
+   "usImpr90": 0,
+   "pos90": 26.7
+  },
+  {
+   "path": "/3d-scanning-bahrain",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 131,
+   "usImpr90": 0,
+   "pos90": 7.8
+  },
+  {
+   "path": "/services/paut-inspection-dubai",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 12,
+   "impr90": 131,
+   "usImpr90": 0,
+   "pos90": 22
+  },
+  {
+   "path": "/ndt-training-stavanger",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 157,
+   "impr90": 126,
+   "usImpr90": 0,
+   "pos90": 8
+  },
+  {
+   "path": "/blog/veterans-transitioning-into-ndt",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1049,
+   "impr90": 123,
+   "usImpr90": 0,
+   "pos90": 7.1
+  },
+  {
+   "path": "/ultrasonic-testing-toronto",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 54,
+   "impr90": 116,
+   "usImpr90": 0,
+   "pos90": 23.9
+  },
+  {
+   "path": "/compliance/nr-13/audit-preparation",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 425,
+   "impr90": 112,
+   "usImpr90": 0,
+   "pos90": 6.9
+  },
+  {
+   "path": "/blog/nace-mr0103-amine-h2s-refining-2028",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 38,
+   "impr90": 111,
+   "usImpr90": 0,
+   "pos90": 6.4
+  },
+  {
+   "path": "/compliance/csa-z662/ut",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 53,
+   "impr90": 110,
+   "usImpr90": 0,
+   "pos90": 3.7
+  },
+  {
+   "path": "/radiographic-testing-abu-dhabi",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 93,
+   "impr90": 109,
+   "usImpr90": 0,
+   "pos90": 6.6
+  },
+  {
+   "path": "/compliance/aar-m-1003/records-retention",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 219,
+   "impr90": 104,
+   "usImpr90": 0,
+   "pos90": 7.4
+  },
+  {
+   "path": "/blog/hydrogen-assisted-cracking-in-welds-detection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 350,
+   "impr90": 101,
+   "usImpr90": 0,
+   "pos90": 10.7
+  },
+  {
+   "path": "/3d-scanning-trinidad",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 101,
+   "usImpr90": 0,
+   "pos90": 6.6
+  },
+  {
+   "path": "/compliance/saskatchewan-tsask",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 772,
+   "impr90": 101,
+   "usImpr90": 0,
+   "pos90": 8.8
+  },
+  {
+   "path": "/ndt-industry-statistics",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1332,
+   "impr90": 2320,
+   "usImpr90": 697,
+   "pos90": 35.9
+  },
+  {
+   "path": "/3d-scanning-san-francisco",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1463,
+   "impr90": 545,
+   "usImpr90": 528,
+   "pos90": 39.1
+  },
+  {
+   "path": "/3d-scanning-dallas",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 473,
+   "usImpr90": 414,
+   "pos90": 31.9
+  },
+  {
+   "path": "/3d-scanning-denver",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 454,
+   "usImpr90": 410,
+   "pos90": 40.1
+  },
+  {
+   "path": "/services/mfl-pipeline-inspection",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1379,
+   "impr90": 2477,
+   "usImpr90": 364,
+   "pos90": 42.5
+  },
+  {
+   "path": "/blog/aircraft-engine-component-inspection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1093,
+   "impr90": 659,
+   "usImpr90": 351,
+   "pos90": 37.6
+  },
+  {
+   "path": "/blog/underwater-infrastructure-inspection-techniques",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1225,
+   "impr90": 1041,
+   "usImpr90": 347,
+   "pos90": 32.6
+  },
+  {
+   "path": "/blog/automated-ultrasonic-testing-systems-overview-benefits",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 119,
+   "impr90": 784,
+   "usImpr90": 315,
+   "pos90": 36.4
+  },
+  {
+   "path": "/blog/ship-hull-and-propulsion-system-inspection",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1342,
+   "impr90": 1291,
+   "usImpr90": 277,
+   "pos90": 51
+  },
+  {
+   "path": "/3d-scanning-texas",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 300,
+   "usImpr90": 277,
+   "pos90": 46.3
+  },
+  {
+   "path": "/consulting/ndt-consulting-chicago",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1137,
+   "impr90": 294,
+   "usImpr90": 253,
+   "pos90": 59.4
+  },
+  {
+   "path": "/eddy-current-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 573,
+   "impr90": 676,
+   "usImpr90": 234,
+   "pos90": 49.8
+  },
+  {
+   "path": "/3d-scanning-virginia",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 275,
+   "usImpr90": 220,
+   "pos90": 43.1
+  },
+  {
+   "path": "/training/asnt-level-iii-training-cincinnati",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 25,
+   "impr90": 261,
+   "usImpr90": 192,
+   "pos90": 50.5
+  },
+  {
+   "path": "/blog/ped-directive-for-european-pressure-equipment",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 173,
+   "impr90": 1145,
+   "usImpr90": 189,
+   "pos90": 38.4
+  },
+  {
+   "path": "/blog/what-is-ndt-erp-inspection-management-software",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1249,
+   "impr90": 354,
+   "usImpr90": 188,
+   "pos90": 41.9
+  },
+  {
+   "path": "/resources/spreadsheet-to-system-migration-plan",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 768,
+   "impr90": 337,
+   "usImpr90": 188,
+   "pos90": 35.6
+  },
+  {
+   "path": "/magnetic-flux-leakage-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 850,
+   "impr90": 840,
+   "usImpr90": 183,
+   "pos90": 35
+  },
+  {
+   "path": "/mechanical-integrity-software",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1967,
+   "impr90": 292,
+   "usImpr90": 176,
+   "pos90": 53.7
+  },
+  {
+   "path": "/pipeline-inspection-services",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1712,
+   "impr90": 328,
+   "usImpr90": 158,
+   "pos90": 45.6
+  },
+  {
+   "path": "/consulting/ndt-consulting-corpus-christi",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1231,
+   "impr90": 186,
+   "usImpr90": 143,
+   "pos90": 42.2
+  },
+  {
+   "path": "/ndt-consulting-california",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 191,
+   "impr90": 179,
+   "usImpr90": 137,
+   "pos90": 59.3
+  },
+  {
+   "path": "/ndt-software-features",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 301,
+   "impr90": 265,
+   "usImpr90": 136,
+   "pos90": 50.7
+  },
+  {
+   "path": "/blog/medical-device-manufacturing-ndt-requirements",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 43,
+   "impr90": 184,
+   "usImpr90": 136,
+   "pos90": 46.7
+  },
+  {
+   "path": "/compliance/nbic-nb-23/ut",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 197,
+   "impr90": 240,
+   "usImpr90": 134,
+   "pos90": 31
+  },
+  {
+   "path": "/consulting/ndt-consulting-detroit",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1053,
+   "impr90": 158,
+   "usImpr90": 129,
+   "pos90": 50.2
+  },
+  {
+   "path": "/3d-scanning-florida",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 286,
+   "usImpr90": 128,
+   "pos90": 45.1
+  },
+  {
+   "path": "/erp/surveys-software-for-ndt-companies",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 270,
+   "impr90": 192,
+   "usImpr90": 128,
+   "pos90": 59.7
+  },
+  {
+   "path": "/penetrant-testing-jubail",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 54,
+   "impr90": 149,
+   "usImpr90": 128,
+   "pos90": 45
+  },
+  {
+   "path": "/consulting/ndt-consulting-huntsville",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1109,
+   "impr90": 150,
+   "usImpr90": 126,
+   "pos90": 52.3
+  },
+  {
+   "path": "/blog/ndt-pipeline-integrity-inspection-guide",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 756,
+   "impr90": 678,
+   "usImpr90": 125,
+   "pos90": 45.3
+  },
+  {
+   "path": "/blog/radiography-vs-digital-radiography-complete-comparison",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 129,
+   "impr90": 422,
+   "usImpr90": 124,
+   "pos90": 30.9
+  },
+  {
+   "path": "/erp/apps",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 273,
+   "impr90": 276,
+   "usImpr90": 121,
+   "pos90": 61.4
+  },
+  {
+   "path": "/services/paut-inspection-atlanta",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 137,
+   "usImpr90": 120,
+   "pos90": 37.5
+  },
+  {
+   "path": "/consulting/ndt-consulting-houston",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 932,
+   "impr90": 150,
+   "usImpr90": 118,
+   "pos90": 63.9
+  },
+  {
+   "path": "/3d-scanning-cincinnati",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 127,
+   "usImpr90": 115,
+   "pos90": 31.1
+  },
+  {
+   "path": "/visual-testing-nigeria",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 52,
+   "impr90": 155,
+   "usImpr90": 113,
+   "pos90": 43.6
+  },
+  {
+   "path": "/ndt-consulting-ohio",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 133,
+   "impr90": 132,
+   "usImpr90": 113,
+   "pos90": 59.1
+  },
+  {
+   "path": "/ndt-consulting-tennessee",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 48,
+   "impr90": 130,
+   "usImpr90": 105,
+   "pos90": 61.2
+  },
+  {
+   "path": "/ndt-consulting-new-jersey",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 46,
+   "impr90": 131,
+   "usImpr90": 101,
+   "pos90": 46.8
+  },
+  {
+   "path": "/ndt-consulting-georgia",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 38,
+   "impr90": 111,
+   "usImpr90": 98,
+   "pos90": 67.1
+  },
+  {
+   "path": "/3d-scanning-perth",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 62,
+   "impr90": 527,
+   "usImpr90": 97,
+   "pos90": 46.3
+  },
+  {
+   "path": "/3d-scanning-georgia",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 66,
+   "impr90": 119,
+   "usImpr90": 96,
+   "pos90": 32.8
+  },
+  {
+   "path": "/industry/aerospace-ndt-philadelphia",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 10,
+   "impr90": 122,
+   "usImpr90": 95,
+   "pos90": 47.8
+  },
+  {
+   "path": "/ndt-consulting-florida",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 40,
+   "impr90": 120,
+   "usImpr90": 95,
+   "pos90": 60.4
+  },
+  {
+   "path": "/blog/liquid-penetrant-inspection-surface-crack-detection-methods",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 152,
+   "impr90": 408,
+   "usImpr90": 94,
+   "pos90": 31.3
+  },
+  {
+   "path": "/ndt-for-power-generation",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 302,
+   "impr90": 310,
+   "usImpr90": 94,
+   "pos90": 51.4
+  },
+  {
+   "path": "/ultrasonic-testing-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1562,
+   "impr90": 143,
+   "usImpr90": 94,
+   "pos90": 56.4
+  },
+  {
+   "path": "/visual-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1273,
+   "impr90": 206,
+   "usImpr90": 89,
+   "pos90": 35.5
+  },
+  {
+   "path": "/ndt-consulting-south-carolina",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 530,
+   "impr90": 122,
+   "usImpr90": 89,
+   "pos90": 55.4
+  },
+  {
+   "path": "/ndt-consulting-michigan",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 169,
+   "impr90": 103,
+   "usImpr90": 88,
+   "pos90": 65.5
+  },
+  {
+   "path": "/3d-scanning-houston",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 111,
+   "usImpr90": 86,
+   "pos90": 41.7
+  },
+  {
+   "path": "/blog/digital-twin-vs-traditional-rbi-software-where-the-line-actually-is",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 1965,
+   "impr90": 161,
+   "usImpr90": 82,
+   "pos90": 42.8
+  },
+  {
+   "path": "/industry/marine-ndt-new-orleans",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 627,
+   "impr90": 152,
+   "usImpr90": 81,
+   "pos90": 40.4
+  },
+  {
+   "path": "/consulting/ndt-consulting-san-antonio",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1141,
+   "impr90": 106,
+   "usImpr90": 78,
+   "pos90": 68.1
+  },
+  {
+   "path": "/ndt-complete-guide",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1475,
+   "impr90": 435,
+   "usImpr90": 74,
+   "pos90": 47.2
+  },
+  {
+   "path": "/consulting/ndt-consulting-los-angeles",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 351,
+   "impr90": 101,
+   "usImpr90": 73,
+   "pos90": 59.1
+  },
+  {
+   "path": "/marine-offshore-ndt-services",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 482,
+   "impr90": 125,
+   "usImpr90": 72,
+   "pos90": 37.8
+  },
+  {
+   "path": "/consulting/ndt-consulting-mexico-city",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 30,
+   "impr90": 112,
+   "usImpr90": 71,
+   "pos90": 46.5
+  },
+  {
+   "path": "/consulting/ndt-consulting-oklahoma-city",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 835,
+   "impr90": 117,
+   "usImpr90": 70,
+   "pos90": 40.3
+  },
+  {
+   "path": "/consulting/ndt-consulting-dallas",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 829,
+   "impr90": 119,
+   "usImpr90": 66,
+   "pos90": 35.7
+  },
+  {
+   "path": "/ndt-erp-vs-field-service-software",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1700,
+   "impr90": 104,
+   "usImpr90": 65,
+   "pos90": 38.8
+  },
+  {
+   "path": "/blog/affordable-oil-gas-erp-malaysia-inspection-companies-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 458,
+   "impr90": 163,
+   "usImpr90": 56,
+   "pos90": 33.7
+  },
+  {
+   "path": "/blog/eddy-current-array-eca-2028-fastener-hole",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 179,
+   "impr90": 165,
+   "usImpr90": 55,
+   "pos90": 62.6
+  },
+  {
+   "path": "/erp-industries/calibration-laboratories",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 381,
+   "impr90": 123,
+   "usImpr90": 49,
+   "pos90": 32.8
+  },
+  {
+   "path": "/3d-scanning-new-zealand",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 19,
+   "impr90": 546,
+   "usImpr90": 47,
+   "pos90": 41
+  },
+  {
+   "path": "/services/paut-inspection-france",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 96,
+   "impr90": 453,
+   "usImpr90": 45,
+   "pos90": 37.9
+  },
+  {
+   "path": "/eddy-current-testing-aviation",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 21,
+   "impr90": 164,
+   "usImpr90": 29,
+   "pos90": 37.9
+  },
+  {
+   "path": "/eddy-current-testing-germany",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 52,
+   "impr90": 106,
+   "usImpr90": 24,
+   "pos90": 31.4
+  },
+  {
+   "path": "/eddy-current-testing-level-2-course",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 107,
+   "impr90": 102,
+   "usImpr90": 11,
+   "pos90": 30.2
+  },
+  {
+   "path": "/blog/iso-9712-vs-en-iso-9712-2028",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 41,
+   "impr90": 131,
+   "usImpr90": 10,
+   "pos90": 36.7
+  },
+  {
+   "path": "/3d-scanning-south-africa",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 18,
+   "impr90": 229,
+   "usImpr90": 5,
+   "pos90": 34.2
+  },
+  {
+   "path": "/corporate-ndt-training/calgary",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 223,
+   "impr90": 120,
+   "usImpr90": 5,
+   "pos90": 34
+  },
+  {
+   "path": "/digital-twins/data-center-singapore",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 1550,
+   "impr90": 270,
+   "usImpr90": 1,
+   "pos90": 47.2
+  },
+  {
+   "path": "/3d-scanning-scotland",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 130,
+   "usImpr90": 1,
+   "pos90": 44.2
+  },
+  {
+   "path": "/3d-scanning-abu-dhabi",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 19,
+   "impr90": 802,
+   "usImpr90": 0,
+   "pos90": 46.7
+  },
+  {
+   "path": "/ultrasonic-testing-singapore",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 898,
+   "impr90": 492,
+   "usImpr90": 0,
+   "pos90": 36.9
+  },
+  {
+   "path": "/3d-scanning-sydney",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 55,
+   "impr90": 399,
+   "usImpr90": 0,
+   "pos90": 65.8
+  },
+  {
+   "path": "/3d-scanning-dubai",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 60,
+   "impr90": 288,
+   "usImpr90": 0,
+   "pos90": 38.3
+  },
+  {
+   "path": "/ndt-erp-perth",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 739,
+   "impr90": 240,
+   "usImpr90": 0,
+   "pos90": 69.1
+  },
+  {
+   "path": "/inspection/pipeline-inspection-services-abu-dhabi",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 15,
+   "impr90": 205,
+   "usImpr90": 0,
+   "pos90": 38
+  },
+  {
+   "path": "/blog/construction-erp-software-singapore-inspection-companies-2026",
+   "kind": "guide",
+   "brief": "page-brief.md",
+   "own": 426,
+   "impr90": 161,
+   "usImpr90": 0,
+   "pos90": 37.5
+  },
+  {
+   "path": "/3d-scanning-london",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 55,
+   "impr90": 157,
+   "usImpr90": 0,
+   "pos90": 40.2
+  },
+  {
+   "path": "/ultrasonic-testing-melbourne",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 55,
+   "impr90": 141,
+   "usImpr90": 0,
+   "pos90": 36.2
+  },
+  {
+   "path": "/3d-scanning-edmonton",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 0,
+   "impr90": 130,
+   "usImpr90": 0,
+   "pos90": 32.9
+  },
+  {
+   "path": "/3d-scanning-melbourne",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 54,
+   "impr90": 129,
+   "usImpr90": 0,
+   "pos90": 58.3
+  },
+  {
+   "path": "/ndt-training-melbourne",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 163,
+   "impr90": 124,
+   "usImpr90": 0,
+   "pos90": 49.5
+  },
+  {
+   "path": "/erp/oil-gas-erp-malaysia",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 503,
+   "impr90": 114,
+   "usImpr90": 0,
+   "pos90": 69.1
+  },
+  {
+   "path": "/ultrasonic-testing-sydney",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 10,
+   "impr90": 112,
+   "usImpr90": 0,
+   "pos90": 46.4
+  },
+  {
+   "path": "/consulting/ndt-consulting-melbourne",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "own": 23,
+   "impr90": 100,
+   "usImpr90": 0,
+   "pos90": 64.7
+  }
+ ]
+}

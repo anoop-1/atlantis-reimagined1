@@ -1,0 +1,323 @@
+// Page upgrades — 2026-11-30 (CLAUDE.md §91).
+//
+// Owner, 2026-11-30: "need to increase US position for all products & services … further refine to get better CTR"
+// and, the same day, "upgrading all the weak low quality content with high quality content 2000+ words". Answers the
+// same day: inspection is on site only (customers do not send parts in); Atlantis does not supply CWIs (CWI is a
+// training course only).
+//
+// Evidence: scripts/weak-page-scan.mjs → reports/weak-pages-2026-11-30.json. 4,601 of 6,839 sitemap pages carry under
+// 2,000 words of their own; 286 of them earn 300+ impressions in 90 days (39% of the site's page impressions and
+// clicks). The 202 /inspection/{asset}-inspection-services-{city} pages are name-swapped templates (median 539 words,
+// ~0 own); 45 of them carry nearly all their US demand.
+//
+// One record per page: src/data/page-upgrades-2026-12/<path with / -> __>.json
+//   { path, kind, title, description, h1, html, faq: [{q, a}], sources: [2+ URLs], queries: [..], reviewed: "YYYY-MM-DD" }
+//   kind: "asset-city" (US asset × city inspection page) · "guide" (explainer / code / career article) ·
+//         "service" (service, certification or course page) · "course" (a course page; with "create": true the page is new)
+// New pages (create: true) also carry { breadcrumb: [[name, path], …], course: { name, hours } } and get a route,
+// Course + BreadcrumbList JSON-LD and a sitemap entry from applyPageUpgradeRoutes.
+// 2026-11-30 radiation safety training (owner): 40-hour self-paced online course for industrial radiographers and
+// assistant radiographers, designed by an ASNT NDT Level III (RT) with field experience, videos, study material,
+// quizzes and access to the Practical NDT radiography simulator; prepares for ASNT IRRSP and state radiographer
+// exams. Atlantis is not accredited, approved or authorized by the NRC, any Agreement State, the CNSC or ASNT.
+// A record goes live only when an independent fact reviewer has set "reviewed". Unreviewed drafts are validated but
+// not built. The published <main> is the record (editorial upgrade, replace: true), so React and crawler HTML match,
+// and FAQPage JSON-LD is rebuilt from the visible Q&A.
+//
+//   pageUpgrades()                     editorial upgrades for every reviewed record (merged in editorial-upgrades.mjs)
+//   applyPageUpgradeRoutes(routes)     title/description/canonical; clears noindex/prune on upgraded pages
+//   assertPageUpgradesClean(built)     build guard
+//   node scripts/page-upgrades-2026-12.mjs [--check <file-or-path> …] [--dist dist]   writer self-check
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+export const UPGRADE_DIR = join(ROOT, 'src', 'data', 'page-upgrades-2026-12');
+const SITE = 'https://atlantisndt.com';
+export const upgradeKey = (p) => p.replace(/^\//, '').replace(/\//g, '__');
+const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const textOf = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
+const wordCount = (html) => textOf(html).split(' ').filter((w) => /[A-Za-z0-9]/.test(w)).length;
+const faqHtml = (faq) => (Array.isArray(faq) ? faq : []).map((f) => `<h3>${esc(f.q)}</h3><p>${f.a}</p>`).join('');
+
+export function loadUpgradeRecords({ includeDrafts = false } = {}) {
+  const out = new Map();
+  if (!existsSync(UPGRADE_DIR)) return out;
+  for (const f of readdirSync(UPGRADE_DIR).filter((n) => n.endsWith('.json') && !n.startsWith('_')).sort()) {
+    const rec = JSON.parse(readFileSync(join(UPGRADE_DIR, f), 'utf8'));
+    rec._file = f;
+    if (!includeDrafts && !rec.reviewed) continue;
+    out.set(rec.path, rec);
+  }
+  return out;
+}
+
+const KINDS = new Set(['asset-city', 'guide', 'service', 'course']);
+const ALLOWED_TAGS = new Set(['p', 'h2', 'h3', 'ul', 'ol', 'li', 'strong', 'em', 'a', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'caption', 'br']);
+const EXTERNAL_OK = /^https:\/\/([a-z0-9-]+\.)*(gov|gc\.ca|canada\.ca|crcpd\.org|asme\.org|aws\.org|asnt\.org|api\.org|astm\.org|nationalboard\.org|iso\.org|ampp\.org|nfpa\.org|steeltank\.com|aisc\.org|onetonline\.org|bls\.gov)(\/|$)/i;
+const NEG = /\b(not|n['’]t|never|no longer|without|instead of|rather than|nor|no|separate(ly)?|outside (this|the) scope)\b/i;
+const sents = (t) => t.split(/(?<=[.!?])\s+(?=[A-Z0-9“"(])/);
+
+// Claims banned outright (all kinds).
+const FORBIDDEN = [
+  ['Atlantis price', /\b(Atlantis|our|we)\b[^.]{0,60}(\$\s?\d|\bUSD\s?\d|\bday rate\b|\bhourly rate\b)/i],
+  ['cheap/lowest cost', /\bcheap(est)?\b|\blowest cost\b/i],
+  ['local presence', /\b(our|atlantis(?:['’]s)?)\s+(local\s+)?(office|lab|laboratory|facility|branch|warehouse|base|yard|depot|shop)\s+(in|at|near|outside)\b|\blocal (office|branch|crew|team)\b|\b(we are|atlantis is) based (in|out of)\b|\bheadquarter/i],
+  ['time promise', /\b(same[- ]day|next[- ]day|24\/7|round[- ]the[- ]clock|rush service)\b|(report|results|turnaround|mobili[sz]\w*|arriv\w*|deliver\w*)[^.]{0,50}\bwithin\s+\d+/i],
+  ['client claim', /\b(our clients|clients (include|such as)|trusted by|we have (worked|served) (for|with)|customers include|client list)\b/i],
+  ['superlative', /\b(the best|#1|number one|top[- ]rated|premier|world[- ]class|industry[- ]leading|market[- ]leading|unmatched|unrivall?ed|leading provider)\b/i],
+  ['guarantee', /\bguarantee/i],
+  ['pass-rate claim', /\b\d{2,3}\s?% (first[- ]time )?pass/i],
+  ['ET or advanced method in the founder list', /Level III in [^.]{0,60}\b(ET|eddy|PAUT|TOFD)\b/i],
+  ['email other than info@', /[a-z0-9._-]+@(?!atlantisndt\.com)[a-z0-9-]+\.[a-z]{2,}/i],
+];
+// Claims allowed only negated (Atlantis does not …).
+const NEGATED_ONLY = [
+  ['offers radiography', /\b(we|atlantis|our (team|technicians|crews?))\b[^.]{0,60}\b(perform|offer|provide|carry out|conduct|shoot|expose|run)\w*\b[^.]{0,50}\b(radiograph\w*|RT|X-ray|gamma)\b/i],
+  ['parts sent in / laboratory', /\b(send|ship|bring|drop off|mail)\w*\b[^.]{0,30}\b(parts|components|samples|castings|forgings)\b[^.]{0,30}\b(to (us|atlantis|our)|for testing)\b|\b(our|atlantis(?:['’]s)?) (lab|laboratory|test shop)\b|\bin[- ]house laboratory\b/i],
+  ['supplies CWIs', /\b(we|atlantis|our)\b[^.]{0,50}\b(suppl\w*|provid\w*|staff\w*|furnish\w*|send\w*|deploy\w*|assign\w*)\b[^.]{0,40}\b(CWIs?|certified welding inspectors?)\b/i],
+  ['inspector of record', /\b(we|atlantis)\b[^.]{0,40}\b(is|are|act as|serve as|become)\b[^.]{0,30}\b(authori[sz]ed inspector|inspector of record|authori[sz]ed inspection agency|AIA)\b/i],
+  ['fitness-for-service / remaining life by Atlantis', /\b(we|atlantis|our)\b[^.]{0,50}\b(perform|calculat|determin|set|run|provid|offer)\w*\b[^.]{0,40}\b(fitness[- ]for[- ]service|FFS|API 579|remaining life)\b/i],
+  ['in-line inspection', /\b(we|atlantis|our)\b[^.]{0,50}\b(run|operate|perform|provide|offer)\w*\b[^.]{0,40}\b(in-line inspection|ILI|smart pig\w*)\b/i],
+  ['certifies people', /\b(we|atlantis)\b[^.]{0,30}\bcertif(y|ies)\b[^.]{0,40}\b(technicians|inspectors|personnel|you|candidates|welders)\b/i],
+  ['accreditation held', /\b(we|atlantis|our)\b[^.]{0,40}\b(accredited|ISO\s?\/?\s?(IEC\s*)?170(20|25|24)|Nadcap|AS\s?9100)\b/i],
+  ['airworthiness sign-off', /\b(we|atlantis|our)\b[^.]{0,50}\b(sign\w* off|approv\w*|return\w* to service|release\w*)\b[^.]{0,40}\b(airworth\w*|aircraft)\b/i],
+];
+// Advanced methods: asset-city and service pages are conventional (UT, MT, PT, VT); a mention must be negated or
+// say the work is quoted separately. Guides may explain them.
+const ADVANCED = /\b(PAUT|phased[- ]array|TOFD|time[- ]of[- ]flight|guided[- ]wave|LRUT|automated ultrasonic|AUT|MFL|magnetic flux leakage|eddy[- ]current|ACFM|acoustic emission|pulsed eddy|PEC|IRIS|digital radiography|computed radiography|thermograph\w*|TFM|full matrix)\b/i;
+const CODE_RE = /ASME Section (I|III|V|VIII|IX)\b|ASME (B31\.\d+|BPVC)|Article \d+|ASTM [AE]\s?\d{2,4}|AWS D\d\.\d+|API (RP |Std |Spec )?\d{1,4}[A-Z]?|B31\.\d+|NBIC|NB-\d+|\d{1,2} CFR (Part )?\d+(\.\d+)?|STI SP\d+|SNT-TC-1A|CP-189|PHMSA|OSHA|EPA|NRC|CNSC|IRRSP|Agreement State|\d+ TAC|Adm\. Code|NUREG-\d+|SOR\/\d+-\d+/g;
+
+let _nas = null;
+async function nasAllowed() { if (_nas) return _nas; const m = await import('../src/data/nas-410-clarification-2026-11.mjs'); _nas = m.isNas410Allowed; return _nas; }
+
+/** Paths other modules own (a page has one source). */
+export async function ownedElsewhere() {
+  const out = new Map();
+  const add = (paths, who) => { for (const p of paths) out.set(p, who); };
+  const { editorialUpgrades } = await import('./seo-editorial-2026-09-12.mjs');
+  add(Object.keys(editorialUpgrades).filter((p) => editorialUpgrades[p].replaceMain), 'seo-editorial-2026-09-12.mjs (replaceMain)');
+  const { usConventionalUpgrades } = await import('./us-conventional-ndt-2026-11.mjs'); add(Object.keys(usConventionalUpgrades()), 'us-conventional-ndt-2026-11');
+  const { usIndustryUpgrades } = await import('./us-industry-ndt-2026-11.mjs'); add(Object.keys(usIndustryUpgrades()), 'us-industry-ndt-2026-11');
+  const { apiTrainingUpgrades } = await import('./api-training-2026-11.mjs'); add(Object.keys(apiTrainingUpgrades()), 'api-training-2026-11');
+  const { auditCwiUpgrades } = await import('./audit-cwi-2026-11.mjs'); add(Object.keys(auditCwiUpgrades()), 'audit-cwi-2026-11');
+  const base = JSON.parse(readFileSync(join(ROOT, 'src/data/editorial-page-upgrades.json'), 'utf8'));
+  add(Object.keys(base).filter((p) => base[p] && base[p].replace), 'editorial-page-upgrades.json (replace)');
+  const { INSPECTION_PATHS } = await import('../src/data/inspection-section/index.mjs'); add([...INSPECTION_PATHS], 'inspection section (React)');
+  const { CONSULTING_PATHS } = await import('../src/data/consulting-section/index.mjs'); add([...CONSULTING_PATHS], 'consulting section (React)');
+  add(['/', '/about', '/contact', '/training', '/training-usa', '/training-me', '/training-india', '/consulting', '/consulting-usa', '/erp', '/ndt-inspection-software',
+    '/inspection-management-software', '/practical-ndt', '/digital-twins', '/digital-twin-reporting', '/inspection-services', '/ndt-training-online',
+    '/consulting/ndt-consulting-level-iii', '/snt-tc-1a-eligibility', '/ndt-training-faq', '/asnt-certification'], 'interactive or one-source page');
+  return out;
+}
+
+const norm = (s) => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const longSentences = (html) => sents(textOf(html)).map(norm).filter((s) => s.split(' ').length >= 10);
+const shingles = (html, n = 8) => { const w = norm(textOf(html)).split(' '); const s = new Set(); for (let i = 0; i + n <= w.length; i++) s.add(w.slice(i, i + n).join(' ')); return s; };
+const jaccard = (a, b) => { let i = 0; for (const x of a) if (b.has(x)) i++; return i / (a.size + b.size - i || 1); };
+
+function builtSet(dist) {
+  const d = dist || join(ROOT, 'dist');
+  return { has: (p) => p === '/' || existsSync(join(d, p.replace(/^\//, ''), 'index.html')), dist: d };
+}
+
+/** Problems for one record. */
+export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
+  const errs = [];
+  const w = rec.path || rec._file;
+  const isNas = await nasAllowed();
+  if (!rec.path || !rec.path.startsWith('/')) errs.push(`${w}: path missing`);
+  if (rec._file && rec.path && rec._file !== `${upgradeKey(rec.path)}.json`) errs.push(`${w}: file must be named ${upgradeKey(rec.path)}.json`);
+  if (!KINDS.has(rec.kind)) errs.push(`${w}: kind must be one of ${[...KINDS].join(', ')}`);
+  if (owned && owned.has(rec.path)) errs.push(`${w}: this page's copy is owned by ${owned.get(rec.path)}; edit it there`);
+  if (built && !rec.create && !built.has(rec.path)) errs.push(`${w}: page is not built`);
+  if (rec.create && built && built.has(rec.path) && built.dist) errs.push(`${w}: create: true but the page already exists; drop create`);
+  if (!Array.isArray(rec.sources) || rec.sources.filter((s) => /^https?:\/\//.test(s)).length < 2) errs.push(`${w}: list 2+ source URLs in "sources"`);
+  if (!rec.title || rec.title.length < 30 || rec.title.length > 60) errs.push(`${w}: title length ${rec.title?.length} (30-60)`);
+  if (!rec.description || rec.description.length < 140 || rec.description.length > 158) errs.push(`${w}: description length ${rec.description?.length} (140-158)`);
+  if (!rec.h1 || rec.h1.length < 20 || rec.h1.length > 110) errs.push(`${w}: h1 length ${rec.h1?.length} (20-110)`);
+  const html = String(rec.html || '');
+  for (const m of html.matchAll(/<\/?([a-z0-9]+)\b[^>]*>/gi)) if (!ALLOWED_TAGS.has(m[1].toLowerCase())) errs.push(`${w}: tag <${m[1]}> not allowed`);
+  if (/\sstyle=|\sclass=|\sid=|<script|<h1/i.test(html)) errs.push(`${w}: no style/class/id/script/h1 in html`);
+  const faq = Array.isArray(rec.faq) ? rec.faq : [];
+  const words = wordCount(html) + wordCount(faqHtml(faq));
+  const max = rec.kind === 'guide' ? 4200 : 3400;
+  if (words < 2050 || words > max) errs.push(`${w}: ${words} words (2,050-${max} for html + faq)`);
+  const h2 = (html.match(/<h2[ >]/gi) || []).length;
+  if (h2 < 6) errs.push(`${w}: ${h2} h2 (6+)`);
+  if (faq.length < 6) errs.push(`${w}: ${faq.length} FAQ (6+)`);
+  for (const f of faq) {
+    if (!f.q || !/\?$/.test(String(f.q).trim())) errs.push(`${w}: FAQ question must end with "?": ${String(f.q).slice(0, 60)}`);
+    if (wordCount(f.a) < 25) errs.push(`${w}: FAQ answer under 25 words: ${String(f.q).slice(0, 60)}`);
+    if (/<(?!\/?(a|strong|em)\b)/i.test(String(f.a))) errs.push(`${w}: FAQ answer may only use <a>, <strong>, <em>`);
+  }
+  const all = textOf(`${rec.title} ${rec.description} ${rec.h1} ${html} ${faqHtml(faq)}`);
+  for (const [label, re] of FORBIDDEN) { const m = all.match(re); if (m) errs.push(`${w}: ${label}: "${m[0]}"`); }
+  for (const s of sents(all)) {
+    for (const [label, re] of NEGATED_ONLY) {
+      if (label === 'offers radiography' && /\b(train\w*|course|lesson|module|simulator|exam|study)\b/i.test(s)) continue;
+      if (label === 'certifies people' && rec.topic === 'radiation-safety' && /\b(IRRSP|state|regulator|certifying entity|ASNT|CNSC)\b/.test(s)) continue;
+      if (re.test(s) && !NEG.test(s)) errs.push(`${w}: ${label} (only allowed negated): "${s.slice(0, 130)}"`);
+    }
+    if (rec.topic === 'radiation-safety' && /\b(accredit\w*|approv\w*|authori[sz]\w*|recogni[sz]\w*|endors\w*|licensed|certified)\b[^.]{0,40}\b(by|from)\b[^.]{0,40}\b(NRC|Nuclear Regulatory|Agreement State|state|CNSC|Canadian Nuclear|ASNT|department|commission|regulator)\b/i.test(s) && /\b(Atlantis|we|our|this course|the course)\b/i.test(s) && !NEG.test(s)) errs.push(`${w}: regulator approval claim (Atlantis is not accredited, approved or authorized): "${s.slice(0, 130)}"`);
+    if (rec.topic === 'radiation-safety' && /\b(NRC|state|CNSC|regulator)[- ](approved|accepted|recogni[sz]ed)\b/i.test(s) && !NEG.test(s)) errs.push(`${w}: "…-approved" wording: "${s.slice(0, 130)}"`);
+    if (rec.kind !== 'guide' && rec.kind !== 'course' && ADVANCED.test(s) && !NEG.test(s)) errs.push(`${w}: advanced method on a conventional page (negate it or say it is quoted separately): "${s.slice(0, 130)}"`);
+  }
+  if (/NAS\s?410|NANDTB/i.test(all) && !isNas(rec.path)) errs.push(`${w}: NAS 410 named outside the clarification/documentation allowlist`);
+  const codes = new Set((all.match(CODE_RE) || []).map((x) => x.replace(/\s+/g, ' ')));
+  if (codes.size < 3) errs.push(`${w}: cite at least three distinct codes, standards or regulators (found ${[...codes].join(', ') || 'none'})`);
+  // Links
+  const internal = new Set();
+  for (const m of (html + faqHtml(faq)).matchAll(/href="([^"]+)"/g)) {
+    const href = m[1];
+    if (/^https?:/i.test(href)) { if (!EXTERNAL_OK.test(href)) errs.push(`${w}: external link not on the allow list: ${href}`); continue; }
+    if (href.startsWith('/contact')) { internal.add('/contact'); continue; }
+    const p = href.split(/[?#]/)[0].replace(/\/$/, '') || '/';
+    internal.add(p);
+    if (p === rec.path) errs.push(`${w}: links to itself`);
+    if (built && !built.has(p) && !(createdPaths && createdPaths.has(p))) errs.push(`${w}: link target not built: ${href}`);
+  }
+  if (internal.size < 6) errs.push(`${w}: ${internal.size} internal link targets (6+)`);
+  if (rec.kind === 'asset-city') {
+    if (!/mobili[sz]|travel(s|ling)? to (your|the) (site|plant|facility|yard|shop|mill|terminal|refinery|unit)/i.test(all)) errs.push(`${w}: state the delivery model (technicians mobilized / travel to your site)`);
+    if (!/\bon[- ]site\b|\bat your (site|plant|facility)\b/i.test(all)) errs.push(`${w}: say the inspection is done on site`);
+    if (!/\b(United States|U\.S\.|US)\b/.test(all)) errs.push(`${w}: name the United States`);
+    if (!internal.has('/contact')) errs.push(`${w}: include one in-text quote link to /contact?service=inspection&subject=…`);
+    if (!/inspection-services-[a-z-]+/.test([...internal].join(' '))) errs.push(`${w}: link the state or city inspection hub (/inspection-services-…)`);
+    const method = [...internal].filter((p) => /^\/(ultrasonic|magnetic-particle|penetrant)-testing-[a-z-]+$/.test(p));
+    if (method.length < 2) errs.push(`${w}: link 2+ US UT/MT/PT city or industry pages (found ${method.length})`);
+  } else if (rec.kind === 'course') {
+    if (!rec.course || !rec.course.name || !rec.course.hours) errs.push(`${w}: course pages need course: { name, hours }`);
+    if (rec.topic === 'radiation-safety') {
+      for (const [label, re] of [['40 hours', /\b40[- ]hours?\b/i], ['self-paced', /self-paced/i], ['online', /\bonline\b/i], ['simulator', /simulator/i], ['Level III', /Level III/], ['quizzes', /quiz/i], ['videos', /video/i]]) if (!re.test(all)) errs.push(`${w}: must mention ${label}`);
+      if (!/\bnot (accredited|approved|authori[sz]ed)\b|\bis not (an? )?(accredited|approved|authori[sz]ed)\b/i.test(all)) errs.push(`${w}: state plainly that Atlantis is not accredited, approved or authorized by a regulator`);
+      if (!/\bon-the-job\b|\bOJT\b/i.test(all)) errs.push(`${w}: explain that hands-on source work and on-the-job training happen under a licensee`);
+    }
+    if (!internal.has('/contact')) errs.push(`${w}: include an enquiry link to /contact?service=training&subject=…`);
+    const product = [...internal].filter((p) => /^\/(training|radiation-safety-training|practical-ndt|radiographic-testing|rt-level-[123]-training|[a-z-]+-training|ndt-practice-tests|consulting|report-validation)/.test(p));
+    if (product.length < 4) errs.push(`${w}: link 4+ Atlantis training pages (found ${product.length})`);
+  } else {
+    const product = [...internal].filter((p) => /^\/(training|ndt-level|asnt-level|[a-z]+-level-[123]-training|[a-z-]+-training|practical-ndt|consulting|inspection|erp|ndt-practice-tests|ultrasonic-testing|magnetic-particle-testing|penetrant-testing|visual-testing|report-validation|api-[0-9]+-training|aws-cwi-training|weld-inspection)/.test(p));
+    if (product.length < 3) errs.push(`${w}: link 3+ Atlantis product or service pages (found ${product.length})`);
+  }
+  return errs;
+}
+
+/** Cross-record checks: shared long sentences and 8-word similarity, also against the US city and industry records. */
+export async function crossProblems(records, focusPaths) {
+  const errs = [];
+  const pages = [];
+  for (const rec of records) pages.push({ id: rec.path, own: true, s: longSentences(rec.html + faqHtml(rec.faq)), sh: shingles(rec.html + faqHtml(rec.faq)) });
+  try {
+    const { loadRecords: cityRecs } = await import('./us-conventional-validate.mjs');
+    for (const [slug, rec] of Object.entries(cityRecs(null))) for (const [k, pg] of Object.entries(rec.pages || {})) pages.push({ id: `city:${slug}/${k}`, s: longSentences(String(pg.html || '') + faqHtml(pg.faq)) });
+    const { loadRecords: indRecs } = await import('./us-industry-validate.mjs');
+    for (const [slug, rec] of Object.entries(indRecs(null))) pages.push({ id: `industry:${slug}`, s: longSentences(String(rec.html || '') + faqHtml(rec.faq)) });
+  } catch { /* the other modules validate themselves */ }
+  const seen = new Map();
+  for (const p of pages) for (const s of new Set(p.s)) { if (!seen.has(s)) seen.set(s, []); seen.get(s).push(p.id); }
+  const focus = new Set(focusPaths);
+  for (const [s, ids] of seen) if (ids.length > 1 && ids.some((id) => focus.has(id))) errs.push(`shared sentence on ${ids.slice(0, 3).join(', ')}: "${s.slice(0, 110)}"`);
+  const own = pages.filter((p) => p.own);
+  let maxSim = 0;
+  for (let i = 0; i < own.length; i++) for (let j = i + 1; j < own.length; j++) {
+    if (!focus.has(own[i].id) && !focus.has(own[j].id)) continue;
+    const sim = jaccard(own[i].sh, own[j].sh); if (sim > maxSim) maxSim = sim;
+    if (sim > 0.2) errs.push(`similar records ${own[i].id} ~ ${own[j].id}: 8-word Jaccard ${sim.toFixed(3)} (max 0.20)`);
+  }
+  return { errs, maxSim };
+}
+
+export function upgradeMain(rec) {
+  const faq = faqHtml(rec.faq);
+  let cta = '';
+  if (rec.kind === 'asset-city') {
+    const subject = encodeURIComponent(`Inspection quote - ${rec.h1}`.slice(0, 120));
+    cta = `<section data-page-upgrade-cta="2026-12"><h2>Request an inspection quote</h2><p>Send the asset list, drawings or the last inspection report, the code you inspect to, access and temperatures, and the site address. Inspection is done on site; we reply within one business day with the scope, the procedure and the next step.</p><p><a href="/contact?service=inspection&amp;subject=${subject}">Request an inspection quote</a> or email info@atlantisndt.com.</p></section>`;
+  }
+  if (rec.kind === 'course') {
+    const subject = encodeURIComponent(`Course enquiry - ${rec.course?.name || rec.h1}`.slice(0, 120));
+    cta = `<section data-page-upgrade-cta="2026-12"><h2>Enrol or ask about the course</h2><p>Tell us who the training is for (an individual or a crew), where they will work and which licence or state program applies. We reply within one business day with access details and fees for your region.</p><p><a href="/contact?service=training&amp;subject=${subject}">Ask about the course</a> or email info@atlantisndt.com.</p></section>`;
+  }
+  return `<h1>${esc(rec.h1)}</h1><div data-page-upgrade="2026-12">${rec.html}</div><h2>Frequently asked questions</h2>${faq}${cta}`;
+}
+
+/** Editorial upgrades for every reviewed record. */
+export function pageUpgrades() {
+  const out = {};
+  for (const [path, rec] of loadUpgradeRecords()) out[path] = { title: rec.title, description: rec.description, html: upgradeMain(rec), replace: true, faqSchema: true };
+  return out;
+}
+
+export const pageUpgradeStats = { applied: 0 };
+/** Route-level: head fields and indexability (after every prune/noindex pass). */
+const HEADER = '<header><nav aria-label="Main Navigation"><a href="/">Home</a><a href="/training">Training</a><a href="/inspection">Inspection</a><a href="/consulting">Consulting</a><a href="/contact">Contact</a></nav></header>';
+function schemaFor(rec) {
+  const url = SITE + rec.path;
+  const out = [];
+  if (rec.kind === 'course' && rec.course) out.push({ '@context': 'https://schema.org', '@type': 'Course', '@id': `${url}#course`, name: rec.course.name,
+    description: rec.description, url, inLanguage: 'en', provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
+    offers: { '@type': 'Offer', category: 'Paid', availability: 'https://schema.org/InStock' },
+    hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'Online', courseWorkload: `PT${rec.course.hours}H` } });
+  const crumbs = Array.isArray(rec.breadcrumb) && rec.breadcrumb.length ? rec.breadcrumb : [['Training', '/training']];
+  out.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+    ...crumbs.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 2, name, item: SITE + p })),
+    { '@type': 'ListItem', position: crumbs.length + 2, name: rec.h1, item: url }] });
+  return out;
+}
+export function applyPageUpgradeRoutes(routes) {
+  const recs = loadUpgradeRecords();
+  const have = new Set();
+  for (const r of routes) {
+    const rec = r && r.path && recs.get(r.path);
+    if (!rec) continue;
+    have.add(r.path);
+    r.title = rec.title; r.description = rec.description; r.canonical = SITE + rec.path;
+    r.noindex = false; r.noindexFollow = false; r.prunedByDemand = false;
+    if (rec.create) { r.bodyContent = `  ${HEADER}\n  <main>${upgradeMain(rec)}</main>`; r.structuredData = schemaFor(rec); }
+    pageUpgradeStats.applied++;
+  }
+  for (const rec of recs.values()) {
+    if (!rec.create || have.has(rec.path)) continue;
+    routes.push({ path: rec.path, title: rec.title, description: rec.description, canonical: SITE + rec.path,
+      bodyContent: `  ${HEADER}\n  <main>${upgradeMain(rec)}</main>`, structuredData: schemaFor(rec), publishedAt: rec.reviewed || '2026-11-30' });
+    pageUpgradeStats.applied++; pageUpgradeStats.created = (pageUpgradeStats.created || 0) + 1;
+  }
+  return pageUpgradeStats;
+}
+
+/** Build guard. */
+export async function assertPageUpgradesClean(builtPaths) {
+  const recs = [...loadUpgradeRecords().values()];
+  const built = builtPaths && builtPaths.size ? builtPaths : null;
+  const owned = await ownedElsewhere();
+  const errs = [];
+  const createdPaths = new Set(recs.filter((r) => r.create).map((r) => r.path));
+  for (const rec of recs) errs.push(...await recordProblems(rec, { built, owned, createdPaths }));
+  errs.push(...(await crossProblems(recs, recs.map((r) => r.path))).errs);
+  if (errs.length) throw new Error(`page-upgrades-2026-12: ${errs.length} problem(s):\n  ${errs.slice(0, 40).join('\n  ')}`);
+  return recs.length;
+}
+
+// CLI: writer self-check (drafts included).
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  const args = process.argv.slice(2);
+  const di = args.indexOf('--dist');
+  const built = builtSet(di >= 0 ? args[di + 1] : null);
+  const ci = args.indexOf('--check');
+  const all = [...loadUpgradeRecords({ includeDrafts: true }).values()];
+  const want = ci >= 0 ? args.slice(ci + 1).filter((a) => !a.startsWith('--') && a !== (di >= 0 ? args[di + 1] : '')) : null;
+  const focus = want ? all.filter((r) => want.some((x) => r.path === x || r._file === x || r._file === `${x}.json` || r._file === `${upgradeKey(x)}.json`)) : all;
+  if (want && !focus.length) { console.error(`no record matches ${want.join(', ')}`); process.exit(1); }
+  const owned = await ownedElsewhere();
+  const errs = [];
+  const createdPaths = new Set(all.filter((r) => r.create).map((r) => r.path));
+  for (const rec of focus) errs.push(...await recordProblems(rec, { built, owned, createdPaths }));
+  const { errs: cross, maxSim } = await crossProblems(all, focus.map((r) => r.path));
+  errs.push(...cross);
+  for (const rec of focus) console.log(`${rec.path}: ${wordCount(rec.html) + wordCount(faqHtml(rec.faq))} words, ${(rec.faq || []).length} FAQ, reviewed=${rec.reviewed || 'no'}`);
+  if (errs.length) { console.error(errs.join('\n')); console.error(`\n✗ ${errs.length} problem(s)`); process.exit(1); }
+  console.log(`✓ ${focus.length} record(s) pass · max 8-word similarity ${maxSim.toFixed(3)}`);
+}

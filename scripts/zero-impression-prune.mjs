@@ -60,6 +60,18 @@ const METHOD_INDUSTRY_SLUGS = [
 ];
 
 export const SCOPES = {
+  'asset-city': {
+    enabled: true, // 2026-11-30 §91 (owner: "upgrade all the weak low quality content"; audit plan accepted 2026-11-30)
+    // /inspection/{asset}-inspection-services-{city}: 202 name-swapped templates (median 539 words, ~0 own words,
+    // scripts/weak-page-scan.mjs). Pages that earn are rewritten to 2,000+ own words through
+    // scripts/page-upgrades-2026-12.mjs; the 50 with no impressions at all in 90 days go noindex,follow.
+    match: (p) => /^\/inspection\/(pressure-vessel|tank|piping|weld|corrosion|pipeline)-inspection-services-[a-z-]+$/.test(p),
+    // A rewrite or a researched local section is research.
+    research: /data-page-upgrade=|data-geo-depth=/,
+    // The committed seo-demand-90d.json is from 2026-08-16 (164 of these 202 pages were zero then, 50 now), so this
+    // family is judged on a fresh 90-day pull.
+    demandFile: 'asset-city-demand-2026-11-30.json',
+  },
   'dt-city': {
     enabled: true, // Phase D tranche, enabled 2026-08-16 (owner approved 08-16)
     match: (p) => /^\/digital-twin-/.test(p),
@@ -111,6 +123,13 @@ const RECENT_SHIP_PATTERNS = [
 
 const textOf = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 
+/** Scope-level demand snapshot (fresher than seo-demand-90d.json) — 2026-11-30. */
+const _scopeDemand = {};
+function scopeDemand(file) {
+  if (!_scopeDemand[file]) _scopeDemand[file] = JSON.parse(readFileSync(join(__dirname, file), 'utf8')).pages || {};
+  return _scopeDemand[file];
+}
+
 export function applyZeroImpressionPrune(routes, demand = {}) {
   const out = { pruned: 0, byFamily: {}, protectedRecent: 0, protectedEarning: 0, skippedResearched: 0 };
   const enabled = Object.entries(SCOPES).filter(([, s]) => s.enabled);
@@ -123,7 +142,7 @@ export function applyZeroImpressionPrune(routes, demand = {}) {
     if (!fam) continue;
 
     // Protection 1: any measured impressions at all.
-    const d = demand[r.path];
+    const d = (fam[1].demandFile ? scopeDemand(fam[1].demandFile) : demand)[r.path];
     if (d && d.i > 0) { out.protectedEarning++; continue; }
 
     // Protection 2: recently shipped — recrawl not yet possible.

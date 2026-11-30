@@ -3569,6 +3569,21 @@
       "source": "/inspection/third-party-inspection-kerteh",
       "destination": "/inspection",
       "statusCode": 301
+    },
+    {
+      "source": "/glossary/magnetic-particle-testing",
+      "destination": "/blog/magnetic-particle-testing-complete-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossary/penetrant-testing",
+      "destination": "/blog/penetrant-testing-complete-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/penetrant-testing",
+      "destination": "/blog/penetrant-testing-complete-guide",
+      "statusCode": 301
     }
   ],
   "rewrites": []

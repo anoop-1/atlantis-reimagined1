@@ -27,7 +27,7 @@ const METHODS = {
   ut: '/blog/ultrasonic-testing',
   rt: '/blog/radiographic-testing',
   mt: '/blog/magnetic-particle-testing',
-  pt: '/blog/penetrant-testing',
+  pt: '/blog/penetrant-testing-complete-guide',
   et: '/blog/eddy-current-testing',
   vt: '/blog/visual-testing',
   paut: '/blog/phased-array-ultrasonic-testing-paut-guide',

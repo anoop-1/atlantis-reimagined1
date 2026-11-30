@@ -1,0 +1,1017 @@
+{
+ "generated": "2026-11-30",
+ "window": "2026-08-30..2026-11-27 (GSC 90d, all countries; usI = USA shape pull)",
+ "note": "Fresh demand for the /inspection/{asset}-inspection-services-{city} prune scope (CLAUDE.md §91). Trailing-slash variants summed.",
+ "pages": {
+  "/inspection/corrosion-inspection-services-abu-dhabi": {
+   "i": 33,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-atlanta": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-bahrain": {
+   "i": 45,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-baltimore": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-bangalore": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-beaumont": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-charlotte": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-chicago": {
+   "i": 4,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-cincinnati": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-dammam": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-delhi": {
+   "i": 12,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-denver": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-detroit": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-dubai": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-indianapolis": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-jacksonville": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-jubail": {
+   "i": 2,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-kansas-city": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-kuwait": {
+   "i": 35,
+   "c": 1,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-los-angeles": {
+   "i": 2,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-miami": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-milwaukee": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-minneapolis": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-mumbai": {
+   "i": 3,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-new-york": {
+   "i": 51,
+   "c": 0,
+   "usI": 47
+  },
+  "/inspection/corrosion-inspection-services-oman": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-philadelphia": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-phoenix": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-pittsburgh": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-qatar": {
+   "i": 34,
+   "c": 1,
+   "usI": 1
+  },
+  "/inspection/corrosion-inspection-services-salt-lake-city": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-san-diego": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-san-francisco": {
+   "i": 127,
+   "c": 1,
+   "usI": 99
+  },
+  "/inspection/corrosion-inspection-services-saudi-arabia": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-tampa": {
+   "i": 2,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-tulsa": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-washington-dc": {
+   "i": 2,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/corrosion-inspection-services-yanbu": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pipeline-inspection-services-abu-dhabi": {
+   "i": 205,
+   "c": 2,
+   "usI": 0
+  },
+  "/inspection/pipeline-inspection-services-baltimore": {
+   "i": 13,
+   "c": 0,
+   "usI": 6
+  },
+  "/inspection/pipeline-inspection-services-chennai": {
+   "i": 4,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pipeline-inspection-services-dallas": {
+   "i": 53,
+   "c": 0,
+   "usI": 24
+  },
+  "/inspection/pipeline-inspection-services-denver": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pipeline-inspection-services-dubai": {
+   "i": 96,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pipeline-inspection-services-houston": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pipeline-inspection-services-los-angeles": {
+   "i": 110,
+   "c": 0,
+   "usI": 99
+  },
+  "/inspection/pipeline-inspection-services-new-york": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pipeline-inspection-services-pittsburgh": {
+   "i": 10,
+   "c": 0,
+   "usI": 1
+  },
+  "/inspection/pipeline-inspection-services-san-francisco": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pipeline-inspection-services-seattle": {
+   "i": 40,
+   "c": 2,
+   "usI": 5
+  },
+  "/inspection/piping-inspection-services-abu-dhabi": {
+   "i": 14,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-atlanta": {
+   "i": 3,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-bahrain": {
+   "i": 44,
+   "c": 0,
+   "usI": 10
+  },
+  "/inspection/piping-inspection-services-baltimore": {
+   "i": 11,
+   "c": 0,
+   "usI": 9
+  },
+  "/inspection/piping-inspection-services-bangalore": {
+   "i": 3,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-baton-rouge": {
+   "i": 19,
+   "c": 0,
+   "usI": 2
+  },
+  "/inspection/piping-inspection-services-beaumont": {
+   "i": 2,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-boston": {
+   "i": 7,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-charlotte": {
+   "i": 5,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-chennai": {
+   "i": 11,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-chicago": {
+   "i": 18,
+   "c": 1,
+   "usI": 11
+  },
+  "/inspection/piping-inspection-services-cincinnati": {
+   "i": 14,
+   "c": 0,
+   "usI": 5
+  },
+  "/inspection/piping-inspection-services-cleveland": {
+   "i": 10,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-corpus-christi": {
+   "i": 70,
+   "c": 0,
+   "usI": 57
+  },
+  "/inspection/piping-inspection-services-dallas": {
+   "i": 6,
+   "c": 0,
+   "usI": 2
+  },
+  "/inspection/piping-inspection-services-dammam": {
+   "i": 6,
+   "c": 1,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-delhi": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-denver": {
+   "i": 6,
+   "c": 0,
+   "usI": 3
+  },
+  "/inspection/piping-inspection-services-detroit": {
+   "i": 7,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-dubai": {
+   "i": 56,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-houston": {
+   "i": 51,
+   "c": 0,
+   "usI": 23
+  },
+  "/inspection/piping-inspection-services-indianapolis": {
+   "i": 31,
+   "c": 0,
+   "usI": 25
+  },
+  "/inspection/piping-inspection-services-jacksonville": {
+   "i": 2,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-jubail": {
+   "i": 4,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-kansas-city": {
+   "i": 28,
+   "c": 0,
+   "usI": 11
+  },
+  "/inspection/piping-inspection-services-kuwait": {
+   "i": 30,
+   "c": 0,
+   "usI": 6
+  },
+  "/inspection/piping-inspection-services-los-angeles": {
+   "i": 12,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-miami": {
+   "i": 7,
+   "c": 0,
+   "usI": 1
+  },
+  "/inspection/piping-inspection-services-milwaukee": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-minneapolis": {
+   "i": 4,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-mumbai": {
+   "i": 5,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-nashville": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-new-orleans": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-oman": {
+   "i": 21,
+   "c": 0,
+   "usI": 1
+  },
+  "/inspection/piping-inspection-services-philadelphia": {
+   "i": 18,
+   "c": 0,
+   "usI": 8
+  },
+  "/inspection/piping-inspection-services-phoenix": {
+   "i": 87,
+   "c": 0,
+   "usI": 45
+  },
+  "/inspection/piping-inspection-services-pittsburgh": {
+   "i": 6,
+   "c": 0,
+   "usI": 1
+  },
+  "/inspection/piping-inspection-services-portland": {
+   "i": 5,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-qatar": {
+   "i": 20,
+   "c": 2,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-salt-lake-city": {
+   "i": 11,
+   "c": 0,
+   "usI": 2
+  },
+  "/inspection/piping-inspection-services-san-diego": {
+   "i": 10,
+   "c": 0,
+   "usI": 3
+  },
+  "/inspection/piping-inspection-services-san-francisco": {
+   "i": 7,
+   "c": 0,
+   "usI": 1
+  },
+  "/inspection/piping-inspection-services-saudi-arabia": {
+   "i": 29,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-seattle": {
+   "i": 17,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-st-louis": {
+   "i": 22,
+   "c": 0,
+   "usI": 14
+  },
+  "/inspection/piping-inspection-services-tampa": {
+   "i": 12,
+   "c": 0,
+   "usI": 6
+  },
+  "/inspection/piping-inspection-services-tulsa": {
+   "i": 33,
+   "c": 0,
+   "usI": 11
+  },
+  "/inspection/piping-inspection-services-washington-dc": {
+   "i": 6,
+   "c": 2,
+   "usI": 0
+  },
+  "/inspection/piping-inspection-services-yanbu": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-abu-dhabi": {
+   "i": 37,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-atlanta": {
+   "i": 23,
+   "c": 0,
+   "usI": 18
+  },
+  "/inspection/pressure-vessel-inspection-services-bahrain": {
+   "i": 8,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-baltimore": {
+   "i": 13,
+   "c": 0,
+   "usI": 8
+  },
+  "/inspection/pressure-vessel-inspection-services-bangalore": {
+   "i": 11,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-baton-rouge": {
+   "i": 52,
+   "c": 0,
+   "usI": 44
+  },
+  "/inspection/pressure-vessel-inspection-services-beaumont": {
+   "i": 27,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-boston": {
+   "i": 6,
+   "c": 0,
+   "usI": 1
+  },
+  "/inspection/pressure-vessel-inspection-services-charlotte": {
+   "i": 11,
+   "c": 0,
+   "usI": 7
+  },
+  "/inspection/pressure-vessel-inspection-services-chennai": {
+   "i": 5,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-chicago": {
+   "i": 30,
+   "c": 1,
+   "usI": 25
+  },
+  "/inspection/pressure-vessel-inspection-services-cincinnati": {
+   "i": 11,
+   "c": 0,
+   "usI": 7
+  },
+  "/inspection/pressure-vessel-inspection-services-cleveland": {
+   "i": 34,
+   "c": 0,
+   "usI": 17
+  },
+  "/inspection/pressure-vessel-inspection-services-corpus-christi": {
+   "i": 45,
+   "c": 1,
+   "usI": 39
+  },
+  "/inspection/pressure-vessel-inspection-services-dallas": {
+   "i": 26,
+   "c": 1,
+   "usI": 16
+  },
+  "/inspection/pressure-vessel-inspection-services-dammam": {
+   "i": 9,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-delhi": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-denver": {
+   "i": 36,
+   "c": 0,
+   "usI": 29
+  },
+  "/inspection/pressure-vessel-inspection-services-detroit": {
+   "i": 40,
+   "c": 0,
+   "usI": 33
+  },
+  "/inspection/pressure-vessel-inspection-services-dubai": {
+   "i": 34,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-houston": {
+   "i": 436,
+   "c": 1,
+   "usI": 414
+  },
+  "/inspection/pressure-vessel-inspection-services-indianapolis": {
+   "i": 73,
+   "c": 1,
+   "usI": 52
+  },
+  "/inspection/pressure-vessel-inspection-services-jacksonville": {
+   "i": 4,
+   "c": 0,
+   "usI": 3
+  },
+  "/inspection/pressure-vessel-inspection-services-jubail": {
+   "i": 2,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-kansas-city": {
+   "i": 37,
+   "c": 1,
+   "usI": 22
+  },
+  "/inspection/pressure-vessel-inspection-services-kuwait": {
+   "i": 13,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-los-angeles": {
+   "i": 38,
+   "c": 2,
+   "usI": 21
+  },
+  "/inspection/pressure-vessel-inspection-services-miami": {
+   "i": 7,
+   "c": 0,
+   "usI": 5
+  },
+  "/inspection/pressure-vessel-inspection-services-milwaukee": {
+   "i": 11,
+   "c": 0,
+   "usI": 8
+  },
+  "/inspection/pressure-vessel-inspection-services-minneapolis": {
+   "i": 27,
+   "c": 0,
+   "usI": 18
+  },
+  "/inspection/pressure-vessel-inspection-services-mumbai": {
+   "i": 3,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-nashville": {
+   "i": 12,
+   "c": 0,
+   "usI": 12
+  },
+  "/inspection/pressure-vessel-inspection-services-new-orleans": {
+   "i": 11,
+   "c": 0,
+   "usI": 2
+  },
+  "/inspection/pressure-vessel-inspection-services-oman": {
+   "i": 17,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-philadelphia": {
+   "i": 22,
+   "c": 0,
+   "usI": 14
+  },
+  "/inspection/pressure-vessel-inspection-services-phoenix": {
+   "i": 111,
+   "c": 0,
+   "usI": 100
+  },
+  "/inspection/pressure-vessel-inspection-services-pittsburgh": {
+   "i": 9,
+   "c": 0,
+   "usI": 9
+  },
+  "/inspection/pressure-vessel-inspection-services-portland": {
+   "i": 16,
+   "c": 0,
+   "usI": 13
+  },
+  "/inspection/pressure-vessel-inspection-services-qatar": {
+   "i": 8,
+   "c": 1,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-salt-lake-city": {
+   "i": 12,
+   "c": 0,
+   "usI": 5
+  },
+  "/inspection/pressure-vessel-inspection-services-san-diego": {
+   "i": 29,
+   "c": 0,
+   "usI": 15
+  },
+  "/inspection/pressure-vessel-inspection-services-san-francisco": {
+   "i": 33,
+   "c": 0,
+   "usI": 23
+  },
+  "/inspection/pressure-vessel-inspection-services-saudi-arabia": {
+   "i": 13,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/pressure-vessel-inspection-services-seattle": {
+   "i": 23,
+   "c": 0,
+   "usI": 5
+  },
+  "/inspection/pressure-vessel-inspection-services-st-louis": {
+   "i": 34,
+   "c": 1,
+   "usI": 18
+  },
+  "/inspection/pressure-vessel-inspection-services-tampa": {
+   "i": 14,
+   "c": 0,
+   "usI": 12
+  },
+  "/inspection/pressure-vessel-inspection-services-tulsa": {
+   "i": 35,
+   "c": 0,
+   "usI": 28
+  },
+  "/inspection/pressure-vessel-inspection-services-washington-dc": {
+   "i": 62,
+   "c": 0,
+   "usI": 43
+  },
+  "/inspection/pressure-vessel-inspection-services-yanbu": {
+   "i": 13,
+   "c": 1,
+   "usI": 2
+  },
+  "/inspection/tank-inspection-services-abu-dhabi": {
+   "i": 50,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-atlanta": {
+   "i": 63,
+   "c": 1,
+   "usI": 26
+  },
+  "/inspection/tank-inspection-services-bahrain": {
+   "i": 23,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-baltimore": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-bangalore": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-baton-rouge": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-beaumont": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-charlotte": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-chicago": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-cincinnati": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-cleveland": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-dammam": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-delhi": {
+   "i": 8,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-denver": {
+   "i": 18,
+   "c": 0,
+   "usI": 1
+  },
+  "/inspection/tank-inspection-services-detroit": {
+   "i": 19,
+   "c": 0,
+   "usI": 14
+  },
+  "/inspection/tank-inspection-services-dubai": {
+   "i": 8,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-houston": {
+   "i": 132,
+   "c": 4,
+   "usI": 42
+  },
+  "/inspection/tank-inspection-services-indianapolis": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-jacksonville": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-jubail": {
+   "i": 31,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-kansas-city": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-kuwait": {
+   "i": 8,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-milwaukee": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-minneapolis": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-mumbai": {
+   "i": 5,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-nashville": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-new-york": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-oman": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-philadelphia": {
+   "i": 82,
+   "c": 1,
+   "usI": 39
+  },
+  "/inspection/tank-inspection-services-phoenix": {
+   "i": 8,
+   "c": 0,
+   "usI": 8
+  },
+  "/inspection/tank-inspection-services-pittsburgh": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-portland": {
+   "i": 2,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-qatar": {
+   "i": 12,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-salt-lake-city": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-san-diego": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-san-francisco": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-saudi-arabia": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-seattle": {
+   "i": 181,
+   "c": 2,
+   "usI": 154
+  },
+  "/inspection/tank-inspection-services-st-louis": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-tampa": {
+   "i": 3,
+   "c": 1,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-tulsa": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-washington-dc": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/tank-inspection-services-yanbu": {
+   "i": 1,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/weld-inspection-services-abu-dhabi": {
+   "i": 34,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/weld-inspection-services-atlanta": {
+   "i": 3,
+   "c": 0,
+   "usI": 2
+  },
+  "/inspection/weld-inspection-services-baton-rouge": {
+   "i": 49,
+   "c": 0,
+   "usI": 19
+  },
+  "/inspection/weld-inspection-services-chicago": {
+   "i": 134,
+   "c": 0,
+   "usI": 89
+  },
+  "/inspection/weld-inspection-services-corpus-christi": {
+   "i": 26,
+   "c": 1,
+   "usI": 6
+  },
+  "/inspection/weld-inspection-services-dubai": {
+   "i": 0,
+   "c": 0,
+   "usI": 0
+  },
+  "/inspection/weld-inspection-services-new-orleans": {
+   "i": 10,
+   "c": 0,
+   "usI": 2
+  },
+  "/inspection/weld-inspection-services-phoenix": {
+   "i": 152,
+   "c": 0,
+   "usI": 95
+  },
+  "/inspection/weld-inspection-services-tampa": {
+   "i": 347,
+   "c": 2,
+   "usI": 280
+  },
+  "/inspection/weld-inspection-services-us": {
+   "i": 57,
+   "c": 1,
+   "usI": 4
+  },
+  "/inspection/weld-inspection-services-yanbu": {
+   "i": 10,
+   "c": 0,
+   "usI": 1
+  }
+ }
+}

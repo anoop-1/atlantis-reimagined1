@@ -18,6 +18,7 @@ import { usConventionalUpgrades } from './us-conventional-ndt-2026-11.mjs'; // 2
 import { usIndustryUpgrades } from './us-industry-ndt-2026-11.mjs'; // 2026-11-17: US MT/PT/UT industry and job pages
 import { auditCwiUpgrades } from './audit-cwi-2026-11.mjs';
 import { apiTrainingUpgrades } from './api-training-2026-11.mjs'; // 2026-11-28: API 510/570/580/653 exam-prep pages // 2026-11-18: audit-support consulting + AWS CWI exam-prep pages
+import { pageUpgrades } from './page-upgrades-2026-12.mjs'; // 2026-11-30 §91: weak-page and US asset x city rewrites (reviewed records only)
 
 const readJson = (rel) => JSON.parse(readFileSync(new URL(rel, import.meta.url), 'utf8'));
 const base = readJson('../src/data/editorial-page-upgrades.json');
@@ -65,7 +66,9 @@ const USCONV = usConventionalUpgrades(), USIND = usIndustryUpgrades(), AUDITCWI 
 for (const p of Object.keys(USIND)) if (p in USCONV) throw new Error(`editorial-upgrades: ${p} is produced by both US city and US industry modules`);
 for (const p of Object.keys(APITRAIN)) if (p in USCONV || p in USIND || p in AUDITCWI) throw new Error(`editorial-upgrades: ${p} is produced by the API training module and another module`);
 for (const p of Object.keys(AUDITCWI)) if (p in USCONV || p in USIND) throw new Error(`editorial-upgrades: ${p} is produced by the audit/CWI module and a US NDT module`);
-const generated = { ...practice, ...asntCertificationUpgrade(ASNT_CERT, HOURS), ...USCONV, ...USIND, ...AUDITCWI, ...APITRAIN };
+const PAGEUP = pageUpgrades();
+for (const p of Object.keys(PAGEUP)) if (p in USCONV || p in USIND || p in AUDITCWI || p in APITRAIN || p in practice) throw new Error(`editorial-upgrades: ${p} is produced by page-upgrades-2026-12 and another module`);
+const generated = { ...practice, ...asntCertificationUpgrade(ASNT_CERT, HOURS), ...USCONV, ...USIND, ...AUDITCWI, ...APITRAIN, ...PAGEUP };
 for (const path of Object.keys(generated)) {
   if (base[path]) throw new Error(`editorial-upgrades: ${path} is in editorial-page-upgrades.json and is also generated; keep one source`);
 }
