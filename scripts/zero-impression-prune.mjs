@@ -61,7 +61,10 @@ const METHOD_INDUSTRY_SLUGS = [
 
 export const SCOPES = {
   'asset-city': {
-    enabled: true, // 2026-11-30 §91 (owner: "upgrade all the weak low quality content"; audit plan accepted 2026-11-30)
+    // DISABLED 2026-11-30 (owner, same day: "keep older pages just upgrade them with high quality content"). The test
+    // build also showed the scope reaching 116 pages, not the planned 50: pages missing from the demand file counted as
+    // zero. These pages stay indexed and go through the daily upgrade queue (scripts/page-upgrade-refine/) instead.
+    enabled: false,
     // /inspection/{asset}-inspection-services-{city}: 202 name-swapped templates (median 539 words, ~0 own words,
     // scripts/weak-page-scan.mjs). Pages that earn are rewritten to 2,000+ own words through
     // scripts/page-upgrades-2026-12.mjs; the 50 with no impressions at all in 90 days go noindex,follow.
