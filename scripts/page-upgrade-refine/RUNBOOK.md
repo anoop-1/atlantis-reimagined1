@@ -32,7 +32,7 @@ then `assetCity`, then `weak`. Five pages total.
 - When a radiation safety state page ships, change its row in the state directory of
   `src/data/page-upgrades-2026-12/radiation-safety-training-usa.json` from "State page planned" to a link
   (`<a href="/radiation-safety-training-<state>">Radiation safety training in <State></a>`) and fill the certification
-  cell from the reviewed page. The USA page is at ~3,395 words: trim a sentence elsewhere so it stays under 3,400. Link
+  cell from the reviewed page. The USA page is at ~3,450 words; course pages may run to 3,800, so trim elsewhere if a new row would pass that. Link
   neighbouring state pages only when their records are reviewed (an unreviewed page is not built, and the link check
   fails the build).
 

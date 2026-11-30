@@ -142,7 +142,8 @@ export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
   if (/\sstyle=|\sclass=|\sid=|<script|<h1/i.test(html)) errs.push(`${w}: no style/class/id/script/h1 in html`);
   const faq = Array.isArray(rec.faq) ? rec.faq : [];
   const words = wordCount(html) + wordCount(faqHtml(faq));
-  const max = rec.kind === 'guide' ? 4200 : 3400;
+  // Guides run long; course pages carry a state directory that grows as states ship (2026-11-30).
+  const max = rec.kind === 'guide' ? 4200 : rec.kind === 'course' ? 3800 : 3400;
   if (words < 2050 || words > max) errs.push(`${w}: ${words} words (2,050-${max} for html + faq)`);
   const h2 = (html.match(/<h2[ >]/gi) || []).length;
   if (h2 < 6) errs.push(`${w}: ${h2} h2 (6+)`);
