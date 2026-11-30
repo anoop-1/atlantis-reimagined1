@@ -1213,6 +1213,17 @@
    "st": "AL",
    "citySlug": "huntsville",
    "region": "Southeast"
+  },
+  {
+   "family": "cwi",
+   "kind": "city",
+   "mode": "new",
+   "path": "/training/cwi-training-little-rock",
+   "slug": "cwi-training-little-rock",
+   "city": "Little Rock",
+   "st": "AR",
+   "citySlug": "little-rock",
+   "region": "South Central"
   }
  ]
 }

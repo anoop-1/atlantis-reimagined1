@@ -35,7 +35,7 @@ export const CWI_CITIES = {
   knoxville: ['Knoxville', 'TN'], chattanooga: ['Chattanooga', 'TN'], savannah: ['Savannah', 'GA'], pascagoula: ['Pascagoula', 'MS'],
   peoria: ['Peoria', 'IL'], 'green-bay': ['Green Bay', 'WI'], 'greenville-south-carolina': ['Greenville', 'SC'], shreveport: ['Shreveport', 'LA'],
   // daily runs
-  'newport-news': ['Newport News', 'VA'], huntsville: ['Huntsville', 'AL'],
+  'newport-news': ['Newport News', 'VA'], huntsville: ['Huntsville', 'AL'], 'little-rock': ['Little Rock', 'AR'],
 };
 
 const STATE_CODE = {
@@ -48,7 +48,7 @@ const STATE_CODE = {
 };
 /** State -> the CWI page to send its pages to: the state's main CWI city, or the nearest one in a neighbouring state. */
 const STATE_DEFAULT = {
-  AL: 'birmingham', AK: 'anchorage', AZ: 'phoenix', AR: 'memphis', CA: 'los-angeles', CO: 'denver', CT: 'boston', DE: 'philadelphia', DC: 'washington-dc',
+  AL: 'birmingham', AK: 'anchorage', AZ: 'phoenix', AR: 'little-rock', CA: 'los-angeles', CO: 'denver', CT: 'boston', DE: 'philadelphia', DC: 'washington-dc',
   FL: 'tampa', GA: 'atlanta', HI: 'los-angeles', ID: 'salt-lake-city', IL: 'chicago', IN: 'indianapolis', IA: 'des-moines', KS: 'wichita', KY: 'louisville',
   LA: 'baton-rouge', ME: 'boston', MD: 'baltimore', MA: 'boston', MI: 'detroit', MN: 'minneapolis', MS: 'pascagoula', MO: 'st-louis', MT: 'billings',
   NE: 'omaha', NV: 'las-vegas', NH: 'boston', NJ: 'newark', NM: 'albuquerque', NY: 'new-york', NC: 'charlotte', ND: 'minneapolis', OH: 'columbus-ohio',
@@ -123,10 +123,11 @@ const API_CITY_META = {
   philadelphia: ['Philadelphia, PA', 'northeast'], newark: ['Newark, NJ', 'northeast'], denver: ['Denver, CO', 'mountain-plains'],
   'salt-lake-city': ['Salt Lake City, UT', 'mountain-plains'], billings: ['Billings, MT', 'mountain-plains'],
   'pasadena-texas': ['Pasadena, TX', 'gulf-coast'], 'texas-city': ['Texas City, TX', 'gulf-coast'],
+  freeport: ['Freeport, TX', 'gulf-coast'],
 };
 /** API cities whose four course pages are live (records written). Add a city only when all four exist; the
  *  API training guard (scripts/api-training-2026-11.mjs) fails if a listed city is missing a page. */
-export const API_LIVE_CITIES = ['houston', 'beaumont', 'corpus-christi', 'baton-rouge', 'los-angeles', 'chicago', 'midland', 'lake-charles', 'new-orleans', 'mobile', 'tulsa', 'san-francisco', 'seattle', 'toledo', 'st-louis', 'philadelphia', 'newark', 'denver', 'salt-lake-city', 'billings', 'pasadena-texas', 'texas-city'];
+export const API_LIVE_CITIES = ['houston', 'beaumont', 'corpus-christi', 'baton-rouge', 'los-angeles', 'chicago', 'midland', 'lake-charles', 'new-orleans', 'mobile', 'tulsa', 'san-francisco', 'seattle', 'toledo', 'st-louis', 'philadelphia', 'newark', 'denver', 'salt-lake-city', 'billings', 'pasadena-texas', 'texas-city', 'freeport'];
 export const API_CITIES = Object.fromEntries(API_LIVE_CITIES.map((s) => [s, API_CITY_META[s]]));
 const API_REGION_NAME = { 'gulf-coast': 'Gulf Coast', 'west-coast': 'West Coast', midwest: 'Midwest', northeast: 'Northeast and Mid-Atlantic', southeast: 'Southeast', 'mountain-plains': 'Mountain and Plains' };
 const API_STATE_REGION = {

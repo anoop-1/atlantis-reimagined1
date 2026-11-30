@@ -1057,6 +1057,50 @@
    "st": "TX",
    "citySlug": "texas-city",
    "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "510",
+   "kind": "city",
+   "path": "/training/api-510-training-freeport",
+   "slug": "api-510-training-freeport",
+   "city": "Freeport",
+   "st": "TX",
+   "citySlug": "freeport",
+   "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "570",
+   "kind": "city",
+   "path": "/training/api-570-training-freeport",
+   "slug": "api-570-training-freeport",
+   "city": "Freeport",
+   "st": "TX",
+   "citySlug": "freeport",
+   "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "580",
+   "kind": "city",
+   "path": "/training/api-580-training-freeport",
+   "slug": "api-580-training-freeport",
+   "city": "Freeport",
+   "st": "TX",
+   "citySlug": "freeport",
+   "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "653",
+   "kind": "city",
+   "path": "/training/api-653-training-freeport",
+   "slug": "api-653-training-freeport",
+   "city": "Freeport",
+   "st": "TX",
+   "citySlug": "freeport",
+   "region": "Gulf Coast"
   }
  ]
 }
