@@ -1,42 +1,24 @@
 {
  "generated": "2026-11-30",
  "rule": "take items in order; 5 pages a day; a page is done when its record exists and is reviewed",
+ "drafts": [
+  {
+   "path": "/radiation-safety-training-new-york",
+   "kind": "course",
+   "note": "draft exists: fact-review it (review-brief.md), then set reviewed"
+  },
+  {
+   "path": "/radiation-safety-training-ohio",
+   "kind": "course",
+   "note": "draft exists: fact-review it (review-brief.md), then set reviewed"
+  },
+  {
+   "path": "/radiation-safety-training-pennsylvania",
+   "kind": "course",
+   "note": "draft exists: fact-review it (review-brief.md), then set reviewed"
+  }
+ ],
  "radiationSafety": [
-  {
-   "path": "/radiation-safety-training-louisiana",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "LDEQ Radiation Section, LAC 33:XV Chapter 5 industrial radiography; Gulf Coast refineries, petrochemical, shipyards"
-  },
-  {
-   "path": "/radiation-safety-training-oklahoma",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "Oklahoma DEQ radiation management; pipelines and midstream, Tulsa fabrication"
-  },
-  {
-   "path": "/radiation-safety-training-california",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "CDPH Radiologic Health Branch, 17 CCR; California issues industrial radiographer certificates; refineries, aerospace, shipyards"
-  },
-  {
-   "path": "/radiation-safety-training-washington",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "Washington Department of Health Office of Radiation Protection, WAC 246-243; Puget Sound shipyards and refineries"
-  },
-  {
-   "path": "/radiation-safety-training-utah",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "Utah DEQ Division of Waste Management and Radiation Control; refineries, mining, aerospace"
-  },
   {
    "path": "/radiation-safety-training-colorado",
    "kind": "course",
@@ -45,32 +27,11 @@
    "note": "CDPHE Radiation Program, 6 CCR 1007-1 Part 5; pipelines, oil and gas"
   },
   {
-   "path": "/radiation-safety-training-pennsylvania",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "PA DEP Bureau of Radiation Protection, 25 Pa. Code Chapter 225 (industrial radiography); Marcellus pipelines, fabrication"
-  },
-  {
-   "path": "/radiation-safety-training-ohio",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "Ohio Department of Health Bureau of Radiation Protection, OAC 3701:1-46; Utica pipelines, refineries, fabrication"
-  },
-  {
    "path": "/radiation-safety-training-illinois",
    "kind": "course",
    "create": true,
    "brief": "rad-safety-brief.md",
-   "note": "IEMA-OHS, 32 Ill. Adm. Code Part 350 (industrial radiography) and Part 405 (radiographer certification); refineries, pipelines"
-  },
-  {
-   "path": "/radiation-safety-training-new-york",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "NY State DOH Bureau of Environmental Radiation Protection (and NYC DOHMH within the city), 10 NYCRR Part 16; infrastructure, power"
+   "note": "Illinois Emergency Management Agency, 32 Ill. Adm. Code Part 405 (radiographer certification; trainee certification on proof of an approved training program, 405.70) — the Atlantis course is not IEMA-approved, say so; refineries, pipelines"
   },
   {
    "path": "/radiation-safety-training-new-jersey",
@@ -98,14 +59,7 @@
    "kind": "course",
    "create": true,
    "brief": "rad-safety-brief.md",
-   "note": "Alabama Department of Public Health Office of Radiation Control, 420-3-26; pipelines, shipyards, steel"
-  },
-  {
-   "path": "/radiation-safety-training-mississippi",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "Mississippi State Department of Health Division of Radiological Health; shipbuilding, refining, pipelines"
+   "note": "Alabama Department of Public Health, Office of Radiation Control, 420-3-26. ADPH ended its own radiographer certification program (page updated Aug 2023) and honors unexpired ASNT cards and cards from states that contract with CRCPD — confirm and explain; pipelines, Mobile shipyards, steel"
   },
   {
    "path": "/radiation-safety-training-north-dakota",
@@ -119,7 +73,7 @@
    "kind": "course",
    "create": true,
    "brief": "rad-safety-brief.md",
-   "note": "Wyoming DEQ (Agreement State since 2018; check what the agreement covers) and who regulates industrial radiography there; pipelines, oil and gas"
+   "note": "Wyoming's NRC agreement (2018) covers uranium and thorium milling and 11e.(2) byproduct material, not sealed radiography sources, so industrial radiography with sources is NRC jurisdiction (Region IV) — confirm on nrc.gov; X-ray is state; pipelines, oil and gas"
   },
   {
    "path": "/radiation-safety-training-indiana",
@@ -502,15 +456,6 @@
    "impr90": 2383,
    "usImpr90": 681,
    "pos90": 18.1
-  },
-  {
-   "path": "/blog/ultrasonic-testing-ultimate-guide",
-   "kind": "guide",
-   "brief": "page-brief.md",
-   "own": 904,
-   "impr90": 5255,
-   "usImpr90": 579,
-   "pos90": 10.8
   },
   {
    "path": "/blog/surface-breaking-crack-detection-comprehensive-methods",

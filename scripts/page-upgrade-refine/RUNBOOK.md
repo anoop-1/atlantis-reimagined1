@@ -16,7 +16,8 @@ A baseline build is needed for link checks (`--dist`): `NODE_OPTIONS=--max-old-s
 
 ## 1. Pick today's pages
 `node scripts/page-upgrade-refine/build-queue.mjs` regenerates `queue.json` (it skips pages already upgraded, pages
-another module owns and retired URLs). Take, in order: unwritten `radiationSafety` rows first (2 a day until done),
+another module owns and retired URLs). Take, in order: `drafts` first (records without `reviewed`: review them, do not rewrite), then unwritten `radiationSafety`
+rows (2 a day until done),
 then `assetCity`, then `weak`. Five pages total.
 
 ## 2. Write (one agent per 1-2 pages; at most 4 agents at once)

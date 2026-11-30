@@ -13,12 +13,15 @@ import { ownedElsewhere, loadUpgradeRecords } from '../page-upgrades-2026-12.mjs
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const owned = await ownedElsewhere();
-const done = new Set([...loadUpgradeRecords({ includeDrafts: true }).keys()]);
+const all = loadUpgradeRecords({ includeDrafts: true });
+const done = new Set([...all.keys()].filter((p) => all.get(p).reviewed));
+// A record without "reviewed" is a draft: it is not built. The run reviews it before writing anything new.
+const drafts = [...all.keys()].filter((p) => !all.get(p).reviewed).map((p) => ({ path: p, kind: all.get(p).kind, note: 'draft exists: fact-review it (review-brief.md), then set reviewed' }));
 const retired = new Set(JSON.parse(readFileSync(join(ROOT, 'vercel.json'), 'utf8')).redirects.map((r) => r.source.replace(/\/$/, '')));
 const skip = (p) => owned.has(p) || done.has(p) || retired.has(p);
 
 const plan = JSON.parse(readFileSync(join(ROOT, 'scripts/page-upgrade-refine/rad-safety-plan.json'), 'utf8'));
-const rad = plan.pages.filter((r) => !done.has(r.path)).map((r) => ({ path: r.path, kind: 'course', create: true, brief: 'rad-safety-brief.md', note: r.hint || r.angle }));
+const rad = plan.pages.filter((r) => !all.has(r.path)).map((r) => ({ path: r.path, kind: 'course', create: true, brief: 'rad-safety-brief.md', note: r.hint || r.angle }));
 
 const ASSET_CITY = ['/inspection/corrosion-inspection-services-san-francisco', '/inspection/pipeline-inspection-services-los-angeles',
   '/inspection/weld-inspection-services-chicago', '/inspection/pressure-vessel-inspection-services-phoenix', '/inspection/piping-inspection-services-corpus-christi',
@@ -52,6 +55,6 @@ const guide = weak.map((r) => ({ path: r.path, kind: /^\/(blog|standards|resourc
   brief: 'page-brief.md', own: r.own, impr90: r.impr90, usImpr90: r.usImpr90, pos90: r.pos90 }));
 
 const out = { generated: new Date().toISOString().slice(0, 10), rule: 'take items in order; 5 pages a day; a page is done when its record exists and is reviewed',
-  radiationSafety: rad, assetCity: asset, olderPages: older, weak: guide };
+  drafts, radiationSafety: rad, assetCity: asset, olderPages: older, weak: guide };
 writeFileSync(join(ROOT, 'scripts/page-upgrade-refine/queue.json'), JSON.stringify(out, null, 1) + '\n');
-console.log(`queue: ${rad.length} radiation safety, ${asset.length} asset × city, ${older.length} older pages, ${guide.length} weak pages`);
+console.log(`queue: ${drafts.length} drafts to review, ${rad.length} radiation safety, ${asset.length} asset × city, ${older.length} older pages, ${guide.length} weak pages`);
