@@ -1,0 +1,15 @@
+{
+  "slug": "lincoln-nebraska",
+  "lat": 40.81,
+  "lng": -96.7,
+  "localContext": "Lincoln's NDT work comes from a few distinct sources. Kawasaki's plant on the north side builds rail cars alongside other manufacturing lines, BNSF's Havelock shops repair freight cars, and Duncan Aviation runs a full-service business-jet maintenance base at Lincoln Airport, where the Nebraska Air National Guard also flies. Fabricators, utilities and ag-processing plants add welded steel, boilers and pressure piping. Work runs to AWS welding codes, rail customer and AAR specifications, ASME pressure codes and aircraft manufacturers' maintenance data, so VT, MT, PT, UT and ET all see steady use.",
+  "certPathwayNote": "Lincoln employers certify their own technicians under a written practice based on ASNT SNT-TC-1A: the course supplies training hours, and the employer documents experience, examines and certifies. Aviation maintenance adds the aircraft manufacturer's NDT requirements and the repair station's own procedures, and rail and pressure-equipment customers impose specifications of their own. ASNT central certification is the portable alternative for technicians who change employers.",
+  "salaryFrom": "nebraska",
+  "siblings": [
+    "omaha",
+    "des-moines",
+    "kansas-city",
+    "wichita",
+    "cedar-rapids"
+  ]
+}

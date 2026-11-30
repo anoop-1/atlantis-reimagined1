@@ -71,6 +71,7 @@
     "charleston-west-virginia": ["Charleston", "WV", "USA", "west-virginia"],
     "longview-texas": ["Longview", "TX", "USA", "texas"],
     "west-palm-beach": ["West Palm Beach", "FL", "USA", "florida"],
-    "daytona-beach": ["Daytona Beach", "FL", "USA", "florida"]
+    "daytona-beach": ["Daytona Beach", "FL", "USA", "florida"],
+    "lincoln-nebraska": ["Lincoln", "NE", "USA", "nebraska"]
   }
 }

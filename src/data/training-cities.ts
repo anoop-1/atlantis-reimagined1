@@ -7388,6 +7388,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "west-palm-beach", label: "West Palm Beach" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "lincoln-nebraska",
+    city: "Lincoln",
+    country: "USA",
+    lat: 40.81, lng: -96.7,
+    localContext:
+      "Lincoln's NDT work comes from a few distinct sources. Kawasaki's plant on the north side builds rail cars alongside other manufacturing lines, BNSF's Havelock shops repair freight cars, and Duncan Aviation runs a full-service business-jet maintenance base at Lincoln Airport, where the Nebraska Air National Guard also flies. Fabricators, utilities and ag-processing plants add welded steel, boilers and pressure piping. Work runs to AWS welding codes, rail customer and AAR specifications, ASME pressure codes and aircraft manufacturers' maintenance data, so VT, MT, PT, UT and ET all see steady use.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Lincoln employers certify their own technicians under a written practice based on ASNT SNT-TC-1A: the course supplies training hours, and the employer documents experience, examines and certifies. Aviation maintenance adds the aircraft manufacturer's NDT requirements and the repair station's own procedures, and rail and pressure-equipment customers impose specifications of their own. ASNT central certification is the portable alternative for technicians who change employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 98,000–140,000/year",
+      usdReference: "USD 60,000–84,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "omaha", label: "Omaha" },
+      { slug: "des-moines", label: "Des Moines" },
+      { slug: "kansas-city", label: "Kansas City" },
+      { slug: "wichita", label: "Wichita" },
+      { slug: "cedar-rapids", label: "Cedar Rapids" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
