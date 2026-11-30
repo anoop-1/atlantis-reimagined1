@@ -95,6 +95,9 @@ def pull(outdir):
         'gsc-page-usa-B': lambda: gsc(tok, *w['B'], ['page'], 'usa'),
         'gsc-query-page-usa-A': lambda: gsc(tok, *w['A'], ['query', 'page'], 'usa'),
         'gsc-query-page-A': lambda: gsc(tok, *w['A'], ['query', 'page']),
+        # 90-day page pulls feed scripts/weak-page-scan.mjs (2026-11-30)
+        'gsc-page-90': lambda: gsc(tok, w['long'][1] - dt.timedelta(days=89), w['long'][1], ['page']),
+        'gsc-page-usa-90': lambda: gsc(tok, w['long'][1] - dt.timedelta(days=89), w['long'][1], ['page'], 'usa'),
         'ga4-date-channel': lambda: ga4(tok, *w['long'], ['date', 'sessionDefaultChannelGroup'],
                                         ['sessions', 'engagedSessions', 'keyEvents']),
         'ga4-country-A': lambda: ga4(tok, *w['A'], ['country'], ['sessions', 'engagedSessions', 'averageSessionDuration', 'keyEvents']),
