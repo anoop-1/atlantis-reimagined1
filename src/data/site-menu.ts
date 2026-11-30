@@ -33,6 +33,7 @@ export const TRAINING_NAV: MenuItem = {
       { name: "NDT Training in the USA", path: "/ndt-training-usa" },
       { name: "AWS CWI Training (6 Days)", path: "/aws-cwi-training" },
       { name: "API 510, 570, 580 & 653 Exam Prep", path: "/api-inspector-training-usa" }, // 2026-11-28 owner: self-paced API exam-prep courses
+      { name: "Radiation Safety Training (40 Hours)", path: "/radiation-safety-training" }, // 2026-11-30 owner: self-paced online course for radiographers and assistants
       { name: "NDT Practice Tests", path: "/ndt-practice-tests" },
       { name: "SNT-TC-1A Eligibility Check", path: "/snt-tc-1a-eligibility" },
    ],

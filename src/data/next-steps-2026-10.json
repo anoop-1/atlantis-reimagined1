@@ -630,6 +630,10 @@
         [
           "/blog/conventional-ndt-myths",
           "Conventional NDT myths that trip up new technicians"
+        ],
+        [
+          "/radiation-safety-training",
+          "40-hour online radiation safety course for radiographers and assistants"
         ]
       ]
     },
@@ -790,6 +794,10 @@
         [
           "/practical-ndt/welding-workshop",
           "Weld inspection simulator: the welding workshop"
+        ],
+        [
+          "/radiation-safety-training",
+          "40-hour online radiation safety course for radiographers and assistants"
         ]
       ]
     },
@@ -2646,6 +2654,98 @@
         [
           "/report-validation",
           "NDT report validation services"
+        ]
+      ]
+    },
+    "/rt-level-1-training": {
+      "h": "Radiation safety is a separate course",
+      "p": "RT method training does not cover the radiation safety training a licensee must give radiographers and assistants. Our 40-hour online course covers that subject list and prepares you for the IRRSP or state exam.",
+      "links": [
+        [
+          "/radiation-safety-training",
+          "40-hour online radiation safety course for radiographers and assistants"
+        ],
+        [
+          "/radiation-safety-training-usa",
+          "Radiation safety training requirements in the US: 10 CFR 34.43, IRRSP and state rules"
+        ],
+        [
+          "/practical-ndt/radiography-simulator",
+          "Radiography simulator: practise exposures without a source"
+        ]
+      ]
+    },
+    "/rt-level-2-training": {
+      "h": "Radiation safety training for RT crews",
+      "p": "Before anyone handles a source, the licensee needs them trained in radiation safety, examined and, for radiographers, certified. Our online course covers the classroom part; OJT and certification stay with the licensee and the certifying entity.",
+      "links": [
+        [
+          "/radiation-safety-training",
+          "40-hour online radiation safety course for radiographers and assistants"
+        ],
+        [
+          "/radiation-safety-training-usa",
+          "Radiation safety training requirements in the US: 10 CFR 34.43, IRRSP and state rules"
+        ],
+        [
+          "/radiation-safety-training-canada",
+          "Exposure device operator (EDO) training in Canada"
+        ]
+      ]
+    },
+    "/practical-ndt/radiography-simulator": {
+      "h": "Radiation safety training that uses this simulator",
+      "p": "The 40-hour online radiation safety course includes access to this simulator for rehearsing exposure set-up, surveys and boundaries. Real source work still happens under a licensee.",
+      "links": [
+        [
+          "/radiation-safety-training",
+          "40-hour online radiation safety course for radiographers and assistants"
+        ],
+        [
+          "/radiation-safety-training-usa",
+          "Radiation safety training requirements in the US: 10 CFR 34.43, IRRSP and state rules"
+        ]
+      ]
+    },
+    "/blog/ndt-safety-requirements-radiation-safety-guide": {
+      "h": "Training radiographers and assistants",
+      "p": "Site coordinators check that every radiographer and assistant has been trained and certified as the rules require. Our online course covers the radiation safety subject list for both roles.",
+      "links": [
+        [
+          "/radiation-safety-training",
+          "40-hour online radiation safety course for radiographers and assistants"
+        ],
+        [
+          "/radiation-safety-training-usa",
+          "Radiation safety training requirements in the US: 10 CFR 34.43, IRRSP and state rules"
+        ]
+      ]
+    },
+    "/blog/radiation-exposure-monitoring-and-alara": {
+      "h": "Radiation safety training for industrial radiography",
+      "p": "Dosimetry, survey meters and ALARA practice are core subjects of radiographer and assistant training.",
+      "links": [
+        [
+          "/radiation-safety-training",
+          "40-hour online radiation safety course for radiographers and assistants"
+        ],
+        [
+          "/radiation-safety-training-usa",
+          "Radiation safety training requirements in the US: 10 CFR 34.43, IRRSP and state rules"
+        ]
+      ]
+    },
+    "/glossary/radiation-safety-officer-rso": {
+      "h": "Training the people an RSO supervises",
+      "p": "The RSO decides what training counts toward the licensee’s program. Our 40-hour online course covers the classroom subjects for radiographers and assistants.",
+      "links": [
+        [
+          "/radiation-safety-training",
+          "40-hour online radiation safety course for radiographers and assistants"
+        ],
+        [
+          "/radiation-safety-training-usa",
+          "Radiation safety training requirements in the US: 10 CFR 34.43, IRRSP and state rules"
         ]
       ]
     }

@@ -41,7 +41,7 @@ link only pages in the plan that are already written, or built pages.
 - **40 hours, fully online and self-paced**: video lessons, study material, and a quiz after each module. No scheduled
   class times, no classroom, no cohorts, no dates.
 - **Access to the Practical NDT radiography simulator** (`/practical-ndt/radiography-simulator`) is included. It uses no
-  radiation. It lets the student rehearse exposure set-up, survey and boundary decisions on screen; it does **not**
+  radiation. It lets the student rehearse technique choice, IQI and film placement, the exposure and the survey after a gamma source is retracted (confirmed on the simulator page); it does not model boundaries or dose rates, and it does **not**
   replace on-the-job training with real sources.
 - **Designed by an ASNT NDT Level III in radiography (RT) with field radiography experience.** Never name the person;
   never say RSO; never tie anyone to a state license or card.
