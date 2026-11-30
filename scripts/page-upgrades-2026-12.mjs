@@ -121,6 +121,9 @@ function builtSet(dist) {
   const d = dist || join(ROOT, 'dist');
   return { has: (p) => p === '/' || existsSync(join(d, p.replace(/^\//, ''), 'index.html')), dist: d };
 }
+function builtByUs(dist, p) {
+  try { return readFileSync(join(dist, p.replace(/^\//, ''), 'index.html'), 'utf8').includes('data-page-upgrade="2026-12"'); } catch { return false; }
+}
 
 /** Problems for one record. */
 export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
@@ -132,7 +135,9 @@ export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
   if (!KINDS.has(rec.kind)) errs.push(`${w}: kind must be one of ${[...KINDS].join(', ')}`);
   if (owned && owned.has(rec.path)) errs.push(`${w}: this page's copy is owned by ${owned.get(rec.path)}; edit it there`);
   if (built && !rec.create && !built.has(rec.path)) errs.push(`${w}: page is not built`);
-  if (rec.create && built && built.has(rec.path) && built.dist) errs.push(`${w}: create: true but the page already exists; drop create`);
+  // After a build the created page is in dist; it counts as "already exists" only if something else built it
+  // (no page-upgrade marker), so the post-build --dist check passes on our own course pages (2026-11-30).
+  if (rec.create && built && built.has(rec.path) && built.dist && !builtByUs(built.dist, rec.path)) errs.push(`${w}: create: true but the page already exists; drop create`);
   if (!Array.isArray(rec.sources) || rec.sources.filter((s) => /^https?:\/\//.test(s)).length < 2) errs.push(`${w}: list 2+ source URLs in "sources"`);
   if (!rec.title || rec.title.length < 30 || rec.title.length > 60) errs.push(`${w}: title length ${rec.title?.length} (30-60)`);
   if (!rec.description || rec.description.length < 140 || rec.description.length > 158) errs.push(`${w}: description length ${rec.description?.length} (140-158)`);
