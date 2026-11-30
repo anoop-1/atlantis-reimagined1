@@ -66,13 +66,13 @@
     {
       "path": "/radiation-safety-training-pennsylvania",
       "state": "Pennsylvania",
-      "hint": "PA DEP Bureau of Radiation Protection, 25 Pa. Code Chapter 225 (industrial radiography); Marcellus pipelines, fabrication",
+      "hint": "PA DEP Bureau of Radiation Protection; 25 Pa. Code Chapter 225 Subchapter A (gamma, Part 34 by reference), Subchapter B (X-ray; §225.74(a)(3) 160 hours of instruction since the 2023 rule); reciprocity §217.203; Agreement State 31 March 2008; Marcellus pipelines, refining, fabrication",
       "wave": 1
     },
     {
       "path": "/radiation-safety-training-ohio",
       "state": "Ohio",
-      "hint": "Ohio Department of Health Bureau of Radiation Protection, OAC 3701:1-46; Utica pipelines, refineries, fabrication",
+      "hint": "Ohio Department of Health Bureau of Radiation Protection; gamma radiography OAC 3701:1-48 (training 3701:1-48-16, radiographer \"approved by the director\"), industrial X-ray 3701:1-68-02, reciprocity 3701:1-40-28 (not 3701:1-46); Utica pipelines, Toledo/Lima refineries, fabrication",
       "wave": 1
     },
     {
@@ -84,7 +84,7 @@
     {
       "path": "/radiation-safety-training-new-york",
       "state": "New York",
-      "hint": "NY State DOH Bureau of Environmental Radiation Protection (and NYC DOHMH within the city), 10 NYCRR Part 16; infrastructure, power",
+      "hint": "NY State DOH Bureau of Environmental Radiation Protection; new 10 NYCRR Part 16 effective 22 July 2026, §16.127 incorporates 10 CFR Part 34; the state (not NYC DOHMH) licenses industrial radioactive material statewide; infrastructure, power, fabrication",
       "wave": 1
     },
     {
