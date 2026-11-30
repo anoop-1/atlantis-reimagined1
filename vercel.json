@@ -3571,6 +3571,11 @@
       "statusCode": 301
     },
     {
+      "source": "/glossary/ultrasonic-testing",
+      "destination": "/blog/ultrasonic-testing-ultimate-guide",
+      "statusCode": 301
+    },
+    {
       "source": "/glossary/magnetic-particle-testing",
       "destination": "/blog/magnetic-particle-testing-complete-guide",
       "statusCode": 301

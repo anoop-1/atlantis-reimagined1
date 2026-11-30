@@ -72,7 +72,7 @@ const L = (href, text) => `<a href="${href}">${esc(text)}</a>`;
 const METHODS = {
   'ultrasonic-testing': {
     term: 'ultrasonic testing', short: 'UT', money: '/ultrasonic-testing',
-    glossary: '/glossary/ultrasonic-testing',
+    glossary: null, // 2026-11-30: retired, 301 to the UT guide (CLAUDE.md §91)
     guide: '/blog/ultrasonic-testing-ultimate-guide',
     // What the commercial page uniquely offers, so the link has a reason.
     buy: 'thickness surveys, weld examination, corrosion mapping and phased array performed to a qualified procedure',
