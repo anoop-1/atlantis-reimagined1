@@ -1,22 +1,8 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "rule": "take items in order; 5 pages a day; a page is done when its record exists and is reviewed",
  "drafts": [],
  "radiationSafety": [
-  {
-   "path": "/radiation-safety-training-colorado",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "CDPHE Radiation Program, 6 CCR 1007-1 Part 5; pipelines, oil and gas"
-  },
-  {
-   "path": "/radiation-safety-training-illinois",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "Illinois Emergency Management Agency, 32 Ill. Adm. Code Part 405 (radiographer certification; trainee certification on proof of an approved training program, 405.70) — the Atlantis course is not IEMA-approved, say so; refineries, pipelines"
-  },
   {
    "path": "/radiation-safety-training-new-jersey",
    "kind": "course",
@@ -75,30 +61,6 @@
   }
  ],
  "assetCity": [
-  {
-   "path": "/inspection/corrosion-inspection-services-san-francisco",
-   "kind": "asset-city",
-   "brief": "page-brief.md",
-   "note": "",
-   "impr90": 127,
-   "usImpr90": 99
-  },
-  {
-   "path": "/inspection/pipeline-inspection-services-los-angeles",
-   "kind": "asset-city",
-   "brief": "page-brief.md",
-   "note": "",
-   "impr90": 110,
-   "usImpr90": 99
-  },
-  {
-   "path": "/inspection/weld-inspection-services-chicago",
-   "kind": "asset-city",
-   "brief": "page-brief.md",
-   "note": "",
-   "impr90": 134,
-   "usImpr90": 89
-  },
   {
    "path": "/inspection/corrosion-inspection-services-new-york",
    "kind": "asset-city",
