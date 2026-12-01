@@ -1,0 +1,317 @@
+{
+  "title": "RBI in Jamnagar: Refinery, Petrochemical and Tank Farm Plans",
+  "description": "Remote RBI for the Jamnagar refining and petrochemical complex and the Sikka coast: salt air, CUI, crude-slate damage, OISD and PESO limits, data and approval.",
+  "h1": "Risk-based inspection for Jamnagar and the Sikka coast of the Gulf of Kutch",
+  "eyebrow": "Risk-based inspection in Gujarat",
+  "intro": "Jamnagar district, on the southern shore of the Gulf of Kutch, holds Reliance Industries' two side-by-side refineries, their petrochemical and gasification plants, large marine and refinery tank farms, and smaller neighbours such as the GSFC fertiliser plant near Sikka. This page is for the inspection, corrosion and reliability engineers responsible for that equipment. It sets out what operates on this stretch of coast, which damage mechanisms the dry, salt-laden climate and the crude slate push up the register, how the national rulebooks apply at a Gujarat site, and how Atlantis organises an RBI study for a Jamnagar asset without anyone travelling.",
+  "highlights": [
+    {
+      "h": "A supersite, not a refinery",
+      "p": "Two refineries, an off-gas cracker, petcoke gasification, a paraxylene complex, a captive power plant and marine terminals share utilities and feed one another. Consequence scoring has to follow those links, because the loss of one exchanger or line can reach units well beyond its own block."
+    },
+    {
+      "h": "Dry most of the year, wet briefly",
+      "p": "The district is classed as arid, yet the short monsoon and sea mist soak insulation that then stays damp inside cladding. Salt carried inland by the sea breeze adds chlorides to every wetting. CUI and external pitting are ranked on that pattern, not on annual rainfall."
+    },
+    {
+      "h": "Same clock as the study team",
+      "p": "Atlantis works from Hyderabad as well as Houston, so workshops with a Jamnagar unit run in India Standard Time. Nobody needs to travel: walkdowns and extra readings go to the facility's own inspectors against a list the report specifies."
+    }
+  ],
+  "sections": [
+    {
+      "id": "jamnagar-facilities",
+      "h": "What operates around Jamnagar and Sikka",
+      "p": [
+        "The Reliance complex lies near Motikhavdi village, west of Jamnagar city, between the Gulf of Kutch to the north and the Arabian Sea to the west. Its environmental documents describe two refineries operating side by side, one in a domestic tariff area and one in a special economic zone, with a petrochemical cluster, a gasification cluster, utilities and offsites around them. Reliance states the crude processing capacity at Jamnagar as 1.4 million barrels per day and names, among its units, a fluid catalytic cracker, a coker, alkylation, a paraxylene complex, a refinery off-gas cracker and petcoke gasification plants.",
+        "The marine side matters as much as the process side for an inspection planner. Crude arrives and products leave through deep-water single point moorings, liquid jetties and berths, with a sea-facing marine tank farm behind them, a refinery tank farm for day-to-day operation and a rail and road tank farm for dispatch. Seawater intake and outfall systems, desalination and a captive power plant that supplies the site's steam and electricity complete a population of static equipment in which storage, transfer lines and utilities make up a large share of the items.",
+        "Beyond the Reliance fence, Gujarat State Fertilizers and Chemicals runs a coastal fertiliser plant at Moti Khavdi, about ten kilometres from Sikka port, making diammonium phosphate and other grades from imported phosphoric acid and ammonia that come in over the Sikka jetty and are piped to the plant. Reliance is also building its Dhirubhai Ambani Green Energy Giga Complex at Jamnagar for solar panels, batteries, electrolysers and related products; most of that equipment falls outside a classic refinery RBI scope, but its hydrogen and storage systems may enter one later. Kandla and Mundra, with their own tank terminals, lie across the Gulf in Kutch district and are a separate planning question."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/india",
+          "RBI in India"
+        ],
+        [
+          "/inspection/risk-based-inspection/storage-tank-rbi",
+          "Storage tank RBI"
+        ]
+      ]
+    },
+    {
+      "id": "interdependence",
+      "h": "Why consequence scoring has to cross unit boundaries",
+      "p": [
+        "In a stand-alone refinery the consequence of a leak is usually judged on the unit where it happens: flammable or toxic release, damage area, people exposed, and the production lost while that unit is down. At an integrated site that last term is the weak point. Off-gas from the refining units feeds the cracker, coke from the cokers feeds gasification, syngas and steam return to the process, and the captive power plant keeps everything running. A failure in a shared header, a seawater cooling main or a gasifier feed line can reduce output across several blocks at once.",
+        "The study therefore builds a short dependency map before risk numbers are calculated. For each corrosion loop it records which downstream units lose feed, utilities or product routing if the loop is out of service, how long a typical repair takes, and whether a bypass, spare or alternative route exists. Those tags feed the business consequence term, so a modest-looking utility line that cannot be isolated without shutting several units ranks as it should, and a high-hazard item with good redundancy is not overstated."
+      ]
+    },
+    {
+      "id": "climate",
+      "h": "Salt, dust and a short wet season",
+      "p": [
+        "The Jamnagar coast is hot and dry for most of the year, but dry does not mean benign. Onshore winds carry salt from the Gulf of Kutch and deposit it on steel, insulation jacketing and structures, and fine dust holds that salt in place. When the monsoon arrives, or when dew forms on cool nights near the shore, the deposits become a concentrated chloride film. Uninsulated carbon steel pits under deposits and at crevices; insulated lines and vessels take in water at damaged jacketing, penetrations and supports and then dry out slowly, which keeps the steel surface wet long after the rain has stopped.",
+        "Corrosion under insulation is therefore ranked by operating temperature band, insulation and jacketing condition, coating age and orientation rather than by how many rainy days the district records. Austenitic stainless steel under insulation, common in hydrogen, aromatics and some utility services, is screened for external chloride stress corrosion cracking in its susceptible temperature range. Structural steel, pipe racks and tank shells exposed to the sea breeze get their own external corrosion loops, because a plan that only looks inside the pipe misses much of the damage a coastal site produces.",
+        "Seawater systems add another family of mechanisms: microbiologically influenced corrosion, under-deposit attack and erosion in intake and cooling circuits, galvanic attack where dissimilar metals meet, and chloride damage to the brine-side equipment of desalination plants. These items are often owned by utilities groups with their own records, so the study makes sure their inspection history reaches the data room alongside the process units."
+      ]
+    },
+    {
+      "id": "process-damage",
+      "h": "Process damage across a wide crude slate",
+      "p": [
+        "A high-conversion refinery that buys crudes from many sources has to assume that sulfur content and acidity will change over the life of any inspection plan. That puts high-temperature sulfidation of carbon and low-alloy steels high in crude, vacuum, coker and FCC feed circuits, with naphthenic acid corrosion screened wherever acidic crudes are run and temperatures fall in the vulnerable range. The study asks for the crude assay history and the integrity operating windows, so that each loop is assessed against the conditions it actually sees, and so that a change in slate triggers a reassessment rather than surprising the next turnaround.",
+        "Hydroprocessing units bring hot hydrogen and hydrogen sulfide. The register screens high-temperature hydrogen attack against the real material, temperature and hydrogen partial pressure of each item, assesses high-temperature hydrogen and hydrogen sulfide corrosion, and treats the reactor effluent train for ammonium bisulfide and ammonium chloride corrosion with attention to water wash, velocity and deposit sites. Sour water strippers, amine regeneration, sulfur recovery and the gasification complex's syngas cleanup carry wet hydrogen sulfide damage, amine cracking and corrosion where acid gases condense.",
+        "Austenitic stainless equipment that has run in sulfidic service is assessed for polythionic acid stress corrosion cracking at shutdowns, when sulfide scale meets air and moisture. The study checks whether the owner's shutdown procedures already include neutralisation or nitrogen blanketing for those items and records the dependence, because the plan's assumptions hold only if those steps are followed. Petrochemical units, the paraxylene complex and the off-gas cracker add their own mechanisms, such as carburisation and creep in hot sections and caustic or amine service elsewhere, which are assigned from each unit's process data rather than copied from the refinery template."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/damage-mechanism-review",
+          "Damage mechanism review"
+        ],
+        [
+          "/standards/api-571",
+          "API 571 explained"
+        ]
+      ]
+    },
+    {
+      "id": "storage",
+      "h": "Tank farms, spheres and ammonia storage",
+      "p": [
+        "The marine, refinery and dispatch tank farms hold crude, intermediates and finished products in a wide range of tank sizes and ages. For each tank the study looks at bottom-side corrosion from the foundation and soil, product-side corrosion from water and sediment, annular plate and chime condition where salt-laden water can collect at the shell-to-bottom junction, shell corrosion at the wind-swept upper courses, and roof and seal condition. Risk-based internal intervals are worked out from the tank's own floor scanning and thickness history, its cathodic protection and liner status, and the consequence of a bottom leak to the ground and the coast.",
+        "Liquefied gas held in pressure vessels, such as LPG and any ammonia stored under pressure, sits under PESO's rules for compressed gas vessels, with examinations and tests the RBI plan does not move. What the study can do is decide what those examinations should look for: stress corrosion cracking at welds and attachments, external corrosion at legs and supports, and whether the previous technique and coverage could have found it. Refrigerated ammonia storage, where a site has it, and phosphoric or sulphuric acid storage at a fertiliser plant need mechanisms and inspection methods quite different from hydrocarbon tanks, and are assessed on their own terms."
+      ]
+    },
+    {
+      "id": "rules-at-jamnagar",
+      "h": "How the national rulebooks apply at a Gujarat site",
+      "p": [
+        "A Jamnagar facility works within the same national framework as other Indian oil and gas sites, applied through central and state authorities. The table shows how each layer enters a study for equipment on this coast. Before any interval is proposed, the scope document records which edition of each OISD standard the site has adopted and who signs off a departure from its default practice."
+      ],
+      "table": {
+        "head": [
+          "Layer",
+          "Applied by",
+          "Equipment at a Jamnagar site",
+          "Effect on the RBI plan"
+        ],
+        "rows": [
+          [
+            "OISD inspection standards, among them OISD-STD-128 (Inspection of Unfired Pressure Vessels), OISD-STD-129 (Inspection of Storage Tanks) and OISD-STD-130 (Inspection of Piping Systems)",
+            "Oil Industry Safety Directorate, through its audits of oil industry installations",
+            "Process vessels, exchangers, columns, tanks and piping in the refineries and offsites",
+            "Fixed requirements stay as limits; the risk ranking chooses technique, coverage and timing inside them"
+          ],
+          [
+            "Petroleum Rules 2002",
+            "Petroleum and Explosives Safety Organisation",
+            "Licensed petroleum storage in the marine, refinery and dispatch tank farms",
+            "Licence conditions recorded per tank; the tank programme sets internal intervals where the licence does not"
+          ],
+          [
+            "Static and Mobile Pressure Vessels (Unfired) Rules 2016",
+            "Petroleum and Explosives Safety Organisation",
+            "LPG, ammonia and other compressed or liquefied gas vessels",
+            "Statutory examinations kept fixed; the study shapes their focus"
+          ],
+          [
+            "Boilers Act 2025, in force since 1 May 2025 in place of the Boilers Act 1923, with the Indian Boiler Regulations continuing until new regulations replace them",
+            "Central Boilers Board and Gujarat's Chief Inspector of Boilers",
+            "Captive power plant boilers, waste heat boilers and steam-side parts",
+            "Listed with certificate dates and kept outside the risk targets"
+          ],
+          [
+            "Manufacture, Storage and Import of Hazardous Chemical Rules 1989, with the Factories Act and Gujarat's factory rules",
+            "State factory and industrial safety authorities",
+            "Major accident hazard installations holding substances above threshold quantities",
+            "Inspection plans support the safety reporting and emergency planning these rules require"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "data",
+      "h": "Data a Jamnagar study needs, and where it usually sits",
+      "p": [
+        "Large integrated sites accumulate records in many systems: an inspection database for the refineries, separate spreadsheets for tank farms and jetties, utilities records held by the power and water groups, and engineering documents in a central repository. The data request is written around those owners so that each group knows what to send and in what form, and the study logs every document received so that results can be traced to their source.",
+        "The core set is the same for every item: P&IDs and PFDs, equipment datasheets and manufacturer's data reports, materials of construction, operating and design conditions, heat and material balances, process chemistry and the integrity operating windows, inspection and thickness history tied to condition monitoring locations, and repair and replacement records. For tanks, floor scan results, settlement surveys and cathodic protection readings are added. Where a reading cannot be matched to a current location or a past inspection does not record its coverage, the item goes on the data-gap log with a field check proposed for the site's inspectors."
+      ],
+      "list": [
+        "Crude assay history and any planned changes in the slate",
+        "Corrosion monitoring data: probes, coupons and injection point records",
+        "Insulation and coating surveys, including jacketing damage logs",
+        "Shutdown and turnaround reports with what was opened, found and repaired",
+        "Seawater and cooling water treatment records for utilities loops"
+      ]
+    },
+    {
+      "id": "remote-delivery",
+      "h": "Running the study remotely from Hyderabad and Houston",
+      "p": [
+        "The study begins with a scoping call and a shared data room, followed by a kick-off workshop on video that fixes the boundaries, the methodology (qualitative, semi-quantitative or quantitative to API RP 581, or the owner's own RBI procedure) and the risk matrix. Corrosion loop and damage mechanism workshops then run unit by unit with the operations, process, corrosion and inspection people who know the equipment, timed in Indian working hours around the site's own meetings. Because Hyderabad keeps the same clock as the site, follow-up questions from a workshop are taken up in Indian working hours, and the Houston team can carry drafting forward after the Indian day ends.",
+        "No one needs to travel to Jamnagar for the study. Verification of insulation condition, injection point locations, dead legs, tank annular plates and similar items is assigned to the facility's inspectors or its inspection contractor through a field check list, and their findings are fed back into the model before the plan is issued. Documents that cannot leave internal systems can be reviewed by screen share, with the review recorded in the document log."
+      ]
+    },
+    {
+      "id": "approval",
+      "h": "Who approves the plan, and what stays with the owner",
+      "p": [
+        "Intervals, techniques and scope that come out of the study are recommendations. They become the plan when the owner's inspection authority approves them, normally the head of inspection under the site's inspection manual, or an API inspector where the owner's procedures call for one. Statutory examinations under PESO's rules and the boiler regulations remain with the competent persons and inspectors those rules name, and Atlantis does not act as inspector of record for any item.",
+        "When an inspection finds damage beyond what the construction code allows, the assessment of whether the item can stay in service belongs to the owner's engineer; Atlantis does not perform fitness-for-service work. The study then takes the outcome, updates corrosion rates and damage states in the register, and recalculates the risk and the next due date so that the plan reflects what was found."
+      ]
+    }
+  ],
+  "codes": [
+    "API RP 580 (risk-based inspection)",
+    "API RP 581 (RBI methodology)",
+    "ASME PCC-3 (inspection planning using risk-based methods)",
+    "API RP 571 (damage mechanisms)",
+    "API RP 583 (corrosion under insulation)",
+    "API RP 584 (integrity operating windows)",
+    "API 510, API 570 and API 653",
+    "OISD-STD-128, OISD-STD-129 and OISD-STD-130",
+    "Petroleum Rules 2002 and the Static and Mobile Pressure Vessels (Unfired) Rules 2016",
+    "Boilers Act 2025 (replacing the Boilers Act 1923) and the Indian Boiler Regulations",
+    "Manufacture, Storage and Import of Hazardous Chemical Rules 1989"
+  ],
+  "deliverables": [
+    "RBI register with corrosion loops, damage mechanisms, probability, consequence and risk for each item",
+    "Dependency tags showing which other units lose feed, utilities or routing when an item is out of service",
+    "Inspection plan per item with technique, coverage, effectiveness and due date, inside OISD and statutory limits",
+    "CUI and external corrosion ranking with an insulation removal programme",
+    "Tank-by-tank internal interval review with floor, annular plate and roof findings",
+    "Statutory item list for PESO vessels and boilers",
+    "Data-gap log and field check list for the site's inspectors",
+    "Reassessment triggers, including crude slate changes, and the next review date"
+  ],
+  "industries": [
+    "Crude oil refining",
+    "Petrochemicals and aromatics",
+    "Petcoke gasification",
+    "Marine crude and product terminals",
+    "Fertiliser production",
+    "Captive power and desalination"
+  ],
+  "faqs": [
+    {
+      "q": "Can a study cover the whole Jamnagar complex at once?",
+      "a": "It can, but most owners split the work by block or asset family: a refinery train, the marine tank farm, the utilities, or a single complex such as gasification. Splitting keeps workshops focused and lets the first plans reach the next turnaround in time. The corrosion loop definitions, risk matrix and data conventions are set once at the start, so later blocks join the same register without being reworked, and the dependency tags still capture how one block affects another."
+    },
+    {
+      "q": "How does the arid climate change CUI ranking compared with a humid coastal refinery?",
+      "a": "It shifts the emphasis from constant wetness to wet and dry cycling with salt. Insulation that takes in water during the monsoon or from sea mist can stay damp inside its cladding for long periods while chlorides concentrate on the steel. The study weights jacketing condition, penetrations, low points and operating temperature heavily, and treats intermittent or cyclic services as more susceptible than the rainfall figures would suggest."
+    },
+    {
+      "q": "Do OISD standards allow inspection intervals to be set by risk?",
+      "a": "OISD-STD-128, for example, sets vessel inspection frequency from established corrosion rates, type of service, remaining corrosion allowance and expected life, and the OISD standards add fixed requirements that must be met regardless. An RBI study works inside that: it keeps every fixed requirement, uses the same corrosion data more carefully, and adds mechanisms and inspection effectiveness that a rate-only method misses. Any departure from the default practice of a standard follows the owner's own approval procedure and is recorded as such."
+    },
+    {
+      "q": "Are LPG and ammonia pressure vessels on the Sikka coast part of the RBI scope?",
+      "a": "They can be listed in the register, but their statutory examinations and tests under PESO's rules stay on their legal dates. The study adds value by reviewing the damage mechanisms those vessels face, such as stress corrosion cracking at welds or external corrosion at supports, and by specifying what the statutory examination should cover so that the outage looks for the damage that is credible."
+    },
+    {
+      "q": "What happens when the crude slate changes after the plan is issued?",
+      "a": "The report lists reassessment triggers, and a change in sulfur, acidity or chloride content of the crude basket is one of them. When it happens the affected loops are reviewed against the new conditions, corrosion rates and susceptibility are updated, and due dates are recalculated. Linking the plan to integrity operating windows means a breach of a window also prompts a review instead of waiting for the next scheduled revalidation."
+    },
+    {
+      "q": "Does Atlantis send people to Jamnagar during the study?",
+      "a": "The study is designed to need no travel. Everything is done from the shared data room and video workshops, and field verification is carried out by the facility's own inspectors or its inspection contractor using a field check list prepared for them. Their findings are entered into the register before the inspection plan is finalised."
+    },
+    {
+      "q": "Can the study use our existing RBI register or software exports?",
+      "a": "Yes. Many large sites already hold an RBI model in commercial software or a corporate database. Atlantis can work from exports of that register, review its loops, mechanisms and inputs, revalidate it against current data and return the results in a structure that loads back into the owner's system, rather than starting a parallel model."
+    }
+  ],
+  "related": [
+    [
+      "/inspection/risk-based-inspection",
+      "Risk-based inspection services"
+    ],
+    [
+      "/inspection/risk-based-inspection/india",
+      "RBI in India"
+    ],
+    [
+      "/inspection/risk-based-inspection/storage-tank-rbi",
+      "Storage tank RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/piping-rbi",
+      "RBI for process piping"
+    ],
+    [
+      "/inspection/risk-based-inspection/damage-mechanism-review",
+      "Damage mechanism review"
+    ],
+    [
+      "/inspection/risk-based-inspection/remote-rbi",
+      "How a remote RBI study works"
+    ],
+    [
+      "/inspection/risk-based-inspection/rbi-revalidation-audit",
+      "RBI revalidation and audit"
+    ],
+    [
+      "/inspection/risk-based-inspection/quantitative-rbi-api-581",
+      "Quantitative RBI to API 581"
+    ],
+    [
+      "/standards/api-580",
+      "API 580 explained"
+    ],
+    [
+      "/consulting-india",
+      "NDT consulting in India"
+    ],
+    [
+      "/inspection/turnarounds-shutdowns",
+      "Turnaround and shutdown inspection"
+    ],
+    [
+      "/contact",
+      "Contact Atlantis"
+    ]
+  ],
+  "sources": [
+    {
+      "fact": "Jamnagar crude processing capacity 1.4 million barrels per day; FCC, coker, alkylation, paraxylene, refinery off-gas cracker, petcoke gasification; marine facility",
+      "url": "https://ril.com/businesses/energy/refining-marketing"
+    },
+    {
+      "fact": "Motikhavdi village location; DTA and SEZ refineries side by side; petrochemical and gasification clusters; SPMs, liquid jetties, marine, refinery and rail/road tank farms; seawater intake, desalination, captive power; arid zone",
+      "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/16_Nov_2021_15451393352077545PFR.pdf"
+    },
+    {
+      "fact": "GSFC Sikka unit at Moti Khavdi, about 10 km from Sikka port; DAP from imported phosphoric acid and ammonia received at Sikka jetty and piped",
+      "url": "https://www.gsfclimited.com/other-unit"
+    },
+    {
+      "fact": "GSFC board approved phosphoric and sulphuric acid plants at Sikka",
+      "url": "https://www.indianchemicalnews.com/fertilizer/gsfc-to-set-up-600-mtpd-phos-acid-and-1800-mtpd-sulphuric-acid-plant-at-sikka-32280"
+    },
+    {
+      "fact": "Dhirubhai Ambani Green Energy Giga Complex in Jamnagar: PV, fuel cells, green hydrogen, energy storage, electrolyser and battery giga factories",
+      "url": "https://ril.com/businesses/new-energy-materials"
+    },
+    {
+      "fact": "MSIHC Rules 1989 framed under the Environment (Protection) Act 1986; MAH factories above threshold quantities; on-site emergency plans",
+      "url": "https://labour.delhi.gov.in/labour/manufacture-storage-and-import-rules-1989"
+    },
+    {
+      "fact": "Boilers Act 2025 in force from 1 May 2025, repealing the Boilers Act 1923; rules and regulations under the old Act saved until replaced; Central Boilers Board",
+      "url": "https://lexplosion.in/ministry-of-commerce-and-industry-notifies-1st-may-2025-as-the-effective-date-for-the-boilers-act-2025-introduces-a-centralized-safety-driven-regulatory-framework-for-registration-inspection-and"
+    },
+    {
+      "fact": "Boilers Act 2025 text",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/21395/1/A2025-12.pdf"
+    },
+    {
+      "fact": "OISD-STD-128 Inspection of unfired pressure vessels; OISD-STD-129 Inspection of storage tanks; OISD-STD-130 Inspection of Piping Systems (no OISD RBI document listed)",
+      "url": "https://www.pngrb.gov.in/pdf/public-notice/RGP19052020/OISD.pdf"
+    },
+    {
+      "fact": "OISD-STD-128 sets inspection frequency from established corrosion rates, service, remaining corrosion allowance and life expectancy",
+      "url": "https://pdfcoffee.com/oisd-128pdf-pdf-free.html"
+    }
+  ]
+}

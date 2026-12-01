@@ -1,0 +1,353 @@
+{
+  "title": "Risk-Based Inspection in Norway: DSB, Havtil and RBI",
+  "description": "How RBI fits DSB condition-inspection rules, Havtil-supervised onshore plants, NORSOK Z-008 and Seveso duties, and how Atlantis runs remote RBI studies.",
+  "h1": "Risk-based inspection for Norwegian gas plants, terminals and process industry",
+  "eyebrow": "Risk-based inspection in Norway",
+  "intro": "Norway has two quite different onshore integrity regimes. Seven petroleum plants on the coast answer to Havtil, the ocean industry authority, while other process plants, tank farms and chemical parks answer to DSB and the dangerous substances regulation. Both expect a systematic, planned inspection programme, and neither prescribes a single RBI method. This page is for integrity engineers, inspection leads and technical managers at Norwegian gas plants, oil terminals, petrochemical and fertiliser sites. It explains the rules, where the capacity sits, the damage that a wet, cold coastline drives, and how Atlantis delivers an RBI study remotely from Houston and Hyderabad.",
+  "highlights": [
+    {
+      "h": "A planned programme, not a fixed formula",
+      "p": "DSB's regulation asks owners to run systematic condition inspection to a set plan, with scope and frequency fitted to operating conditions and risk potential. That wording leaves room for a documented risk-based method, provided the plan, the reasoning and the inspection results stay traceable."
+    },
+    {
+      "h": "Your inspection body keeps the signature",
+      "p": "Where an independent technical inspection body, user inspectorate or accredited inspection body must carry out the condition inspection, that body decides what it accepts. Atlantis prepares the risk analysis and the proposed plan; it never signs an inspection result or acts as inspector of record."
+    },
+    {
+      "h": "No travel, Norwegian working hours",
+      "p": "Workshops run in the Norwegian morning, which is early afternoon in Hyderabad. The study works from documents, data exports and video sessions, and anything that needs eyes on the plant goes onto a written check list for your own inspectors or your inspection body."
+    }
+  ],
+  "sections": [
+    {
+      "id": "no-two-regimes",
+      "h": "Who regulates what: Havtil, DSB and the major-accident rules",
+      "p": [
+        "Havtil, the Norwegian Ocean Industry Authority and successor to the Petroleum Safety Authority, has had authority over a set of land-based petroleum plants since 2004. It lists seven of them: Hammerfest LNG on Melkøya, Tjeldbergodden, Nyhamna, Mongstad, Sture, Kollsnes and Kårstø. Havtil explains that many of its rules apply equally offshore and onshore, but that separate technical and operational provisions apply to the onshore plants alone. For an RBI study at one of these sites, those provisions and the operator's own governing documents set the expectations, not the DSB guidance that applies elsewhere.",
+        "Everywhere else, the regulation on handling flammable, reactive and pressurised substances, administered by DSB, the Directorate for Civil Protection, sets the in-service duties for pressure equipment, tanks and the installations around them. New pressure equipment is designed, manufactured and placed on the market under the Norwegian pressure equipment regulation, which takes the European Pressure Equipment Directive into Norwegian law. That regulation governs how a vessel arrives on site, not how it is inspected during its working life.",
+        "Sites that hold dangerous substances above the Seveso thresholds also fall under the major accident regulation, storulykkeforskriften. Its supervision is shared: Havtil, the Labour Inspection Authority, DSB, the Norwegian Environment Agency and the other authorities involved work together to synchronise the annual major-accident audits. A risk-based inspection plan is not a document those rules name, but it is the evidence an auditor reaches for when asking how the operator knows its containment is sound."
+      ],
+      "table": {
+        "head": [
+          "Instrument or body",
+          "What it covers",
+          "Where an RBI study fits"
+        ],
+        "rows": [
+          [
+            "Havtil and the onshore petroleum plant provisions",
+            "The seven land-based petroleum plants, including their process and storage systems",
+            "Supports the operator's maintenance and inspection programme under its own governing documents and Havtil's onshore provisions"
+          ],
+          [
+            "DSB regulation on handling dangerous substances",
+            "Use and storage of flammable, reactive and pressurised substances, with equipment and installations used for them",
+            "Gives a documented basis for the condition-inspection plan, its scope and the adjustment of intervals from operating experience"
+          ],
+          [
+            "Pressure equipment regulation (PED in Norwegian law)",
+            "Design, manufacture and conformity of new pressure equipment",
+            "Supplies the design data, materials and fabrication records an RBI study starts from"
+          ],
+          [
+            "Major accident regulation (Seveso)",
+            "Establishments above the threshold quantities of dangerous substances",
+            "Feeds the safety management system and the integrity evidence behind a safety report"
+          ],
+          [
+            "NORSOK Z-008 and DNV-RP-G101",
+            "Consequence classification for risk-based maintenance; RBI planning for offshore pressure systems",
+            "Frameworks Norwegian operators often already use, which the study can follow or map to API RP 580 and 581"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "no-condition-inspection",
+      "h": "Systematic condition inspection under DSB rules, and what RBI can adjust",
+      "p": [
+        "The DSB regulation requires the enterprise to ensure that equipment and installations undergo systematic condition inspection according to a set plan. DSB's thematic guidance on storage adds that the inspector needs the competence the regulation describes and knowledge of the inspection methods, and that as a main principle nobody should inspect their own work. Where the site needs DSB consent because of its major-accident status, the inspection must be carried out by an independent body: a technical inspection body, a user inspectorate or an inspection body accredited to NS-EN ISO/IEC 17020.",
+        "On intervals, the storage guidance indicates up to five years for external inspection of tanks and up to twenty years for internal inspection, and up to five years for other vessels, piping and equipment, unless conditions call for more frequent inspection or the supplier says otherwise. It also says that intervals can be adjusted on the basis of documented operating experience, and that scope and frequency must reflect operating conditions, risk potential, the manufacturer's recommendations and experience with similar plants. DSB's guidance on boiler installations takes a similar line: a normal five-year period for boilers and vessels, which a qualified inspection body may extend after assessing strength against actual operating loads, corrosion and fatigue, physical condition and earlier condition reports.",
+        "That is where a risk-based study earns its place in Norway. It is the structured, written form of the operating experience and risk potential the guidance already asks for. It does not let an owner set aside the guidance figures on its own authority, and it does not bind the inspection body. It gives the body a reasoned proposal, item by item, with the damage mechanisms, the evidence behind each rating and the inspection that would confirm or overturn it."
+      ]
+    },
+    {
+      "id": "no-norsok",
+      "h": "NORSOK Z-008, DNV-RP-G101 and API: working with what the operator already has",
+      "p": [
+        "Many Norwegian operators carry their maintenance philosophy from offshore to land. NORSOK Z-008 covers risk-based maintenance and consequence classification: functions and equipment are assigned a consequence class, and that class drives maintenance and inspection priorities. Standards Norway notes that although it was written for oil and gas, its principles apply to processing plants and energy facilities too. DNV-RP-G101, currently in its 2021 edition with a 2021 amendment, describes a method for setting up and maintaining an RBI plan for offshore pressure systems, and some onshore operators adapt it to their land-based process equipment.",
+        "An outside study should not replace a working consequence classification with a different vocabulary. Atlantis starts from the operator's existing classes and governing documents, then adds what the classification alone does not provide: corrosion loops, damage mechanisms assigned to API 571, a probability of failure that responds to measured wall loss and inspection history, and an inspection plan with method, coverage and effectiveness stated per item. Where the operator wants API RP 580 and API RP 581 used, the study maps its results back to the Z-008 classes so that maintenance planners and inspectors see one set of priorities, not two."
+      ]
+    },
+    {
+      "id": "no-capacity",
+      "h": "Where Norway's gas processing, terminal and process capacity sits",
+      "p": [
+        "Norway's onshore petroleum plants are spread along the west and north coast. North and west of Bergen sit Mongstad, where Equinor operates the oil terminal and the refinery, and the Technology Centre Mongstad tests carbon capture; Sture, the Equinor terminal that receives Oseberg crude and fractionates it into stable crude and an LPG blend; and Kollsnes, a gas processing plant operated by Gassco. Vestprosess in Alver separates naphtha and LPG from the NGL that comes from Kollsnes. Further south, Gassco operates the Kårstø gas and condensate processing plant in Tysvær.",
+        "On the Møre coast, Gassco operates Nyhamna gas processing at Aukra, and Equinor operates the methanol and air separation plants at Tjeldbergodden. In the far north, Equinor runs Hammerfest LNG on Melkøya. Outside Havtil's list, the former Esso refinery at Slagentangen in Vestfold stopped refining in 2021 and has operated as a fuel import terminal since then.",
+        "The Grenland area around Porsgrunn and Bamble holds a dense cluster of chemical process plant. At Rafnes, the INEOS cracker turns natural gas into ethylene and propylene, and INOVYN runs vinyl chloride monomer and chlor-alkali plants; INEOS Bamble makes low-density polyethylene at Rønningen. Yara's Porsgrunn site in the Herøya industrial park produces ammonia, nitric acid, complete fertiliser and calcium nitrate. Each of these sites falls under the DSB regime and, depending on inventory, the major accident regulation."
+      ],
+      "list": [
+        "Gas processing and fractionation: Kårstø, Kollsnes, Nyhamna, Vestprosess",
+        "Crude terminals and refining: Mongstad, Sture, Slagentangen (terminal only)",
+        "LNG and methanol: Hammerfest LNG on Melkøya, Tjeldbergodden",
+        "Petrochemicals: the Rafnes cracker, VCM and chlor-alkali plants, Bamble polyethylene",
+        "Fertiliser: Yara Porsgrunn at Herøya"
+      ]
+    },
+    {
+      "id": "no-damage",
+      "h": "Damage mechanisms that a Norwegian coastline and climate push up the ranking",
+      "p": [
+        "Almost every large Norwegian plant sits on salt water. Wind-driven spray and long periods of high humidity load external surfaces with chlorides, and paint systems that would last years inland break down sooner. Corrosion under insulation is the mechanism most likely to be underweighted: insulation on piping and vessels that cycle through ambient temperature stays wet for months, and freeze-thaw action opens jacketing seams and lets more water in. Havtil has run audits specifically on surface maintenance and corrosion under insulation at onshore plants, which tells owners how seriously the regulator takes it.",
+        "The process side adds its own list. Gas processing and fractionation units see wet CO2 corrosion where water condenses, and cold service in LNG and NGL units brings low-temperature embrittlement into the consequence picture if a depressurisation chills carbon steel below its design minimum. Mercury in some gas feeds is a liquid metal embrittlement concern for aluminium heat exchangers. Chlor-alkali plants carry caustic cracking and chloride stress corrosion cracking of stainless steels. Ammonia storage and nitric acid service at fertiliser sites bring ammonia stress corrosion cracking of carbon steel and nitrate-related cracking. A cracker adds high-temperature mechanisms in its furnaces and transfer lines.",
+        "An RBI study in Norway therefore needs coating and insulation condition data as much as wall thickness history. Where coating surveys, insulation removal records or CUI screening results are missing, the study logs them as data gaps rather than assuming a benign external environment."
+      ],
+      "table": {
+        "head": [
+          "Asset type",
+          "Mechanisms that usually lead the ranking",
+          "Data the study asks for"
+        ],
+        "rows": [
+          [
+            "Insulated piping and vessels on the coast",
+            "Corrosion under insulation, external chloride corrosion, damage to jacketing",
+            "Insulation removal and CUI screening records, coating surveys, operating temperature history"
+          ],
+          [
+            "Gas processing and NGL units",
+            "Wet CO2 corrosion, low-temperature embrittlement on depressurisation",
+            "Water dew point and composition data, minimum design metal temperatures, blowdown studies"
+          ],
+          [
+            "LNG trains and cold boxes",
+            "Brittle fracture risk in upset, liquid metal embrittlement where mercury may be present",
+            "Feed composition and mercury removal records, material certificates, cool-down history"
+          ],
+          [
+            "Chlor-alkali, VCM and cracker units",
+            "Caustic cracking, chloride stress corrosion cracking, high-temperature damage",
+            "Process chemistry, materials of construction, furnace and transfer line inspection history"
+          ],
+          [
+            "Ammonia and nitric acid plant and storage",
+            "Ammonia stress corrosion cracking, nitrate cracking, external corrosion of tanks",
+            "Weld inspection history, stress relief records, tank floor and shell thickness data"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "no-tanks",
+      "h": "Storage tanks: DSB intervals and API 653 thinking",
+      "p": [
+        "Norwegian tank farms at terminals, refineries and chemical sites run under the DSB storage rules unless they sit inside a Havtil-supervised plant. The guidance figures of up to five years between external and up to twenty years between internal inspections give the frame. Tanks built to NS-EN 14015 or older national standards are often inspected to a mixture of EEMUA 159 and API 653 practice, depending on the owner's history and the inspection body's preference.",
+        "A risk-based plan is most useful for the internal interval. Floor corrosion rates from previous out-of-service inspections, product corrosivity, water draw-off practice, bottom-side protection and leak detection decide whether a tank can be justified well inside the twenty-year figure or needs to come out sooner. API 653 allows RBI to set internal intervals provided the assessment is reviewed at least every ten years; in Norway that logic can inform the plan, but the inspection body's view of the DSB guidance decides what is accepted."
+      ]
+    },
+    {
+      "id": "no-what-owners-ask",
+      "h": "What Norwegian owners usually want from an outside RBI study",
+      "p": [
+        "Requests tend to fall into a few patterns. A process company in Grenland or a terminal owner may want a first formal RBI basis for an inspection plan that has grown by habit. A gas plant operator may want an independent review of an existing RBI register before a revalidation, or an outside team to carry part of the workload when its own integrity engineers are tied up with a turnaround. A site changing service, as Slagentangen did when it moved from refining to terminal operation, needs its corrosion loops and damage mechanisms reassessed because the old assumptions no longer hold."
+      ],
+      "list": [
+        "A first RBI study for tanks, vessels and piping under the DSB regime",
+        "Revalidation or gap review of an existing RBI register against the operator's governing documents",
+        "Damage mechanism review after a change of feed, product or operating window",
+        "Mapping between NORSOK Z-008 consequence classes and API RP 581 risk results",
+        "CML and thickness-measurement point optimisation for piping circuits",
+        "Support preparing the inspection body's review of extended intervals"
+      ]
+    },
+    {
+      "id": "no-remote",
+      "h": "How a remote study runs between Norway, Houston and Hyderabad",
+      "p": [
+        "Norway runs on Central European Time, with summer time from late March to late October. India is four and a half hours ahead in winter and three and a half in summer, so a Norwegian morning workshop falls in the Hyderabad afternoon. Houston is usually seven hours behind, which suits a short end-of-day session in Norway for questions that need the Houston team. Documents can be in Norwegian or English; the study's working language and report are in English unless agreed otherwise.",
+        "The sequence is the same as for any Atlantis RBI study, adapted to Norwegian documents. The owner opens a data room with P&IDs, process flow diagrams, heat and material balances, equipment datasheets, manufacturer's documentation, inspection and thickness history and integrity operating windows. Atlantis builds the register and corrosion loops, then holds video workshops with process, operations, corrosion and inspection people to assign damage mechanisms and agree consequence inputs. Probability and consequence are rated on the agreed basis, the risk ranking is reviewed with the owner, and the inspection plan, data-gap log and reassessment triggers are issued in a report.",
+        "The study itself needs no travel. Where a fact can only be confirmed at the plant, such as insulation condition, a nameplate, a dead leg or the state of a tank's bottom-side protection, it goes onto a field check list that the owner's inspectors or inspection body complete and feed back. If inspection later finds damage that needs a fitness-for-service assessment, that assessment stays with the owner's engineer; Atlantis does not provide it."
+      ]
+    },
+    {
+      "id": "no-deliverable",
+      "h": "What the owner and the inspection body receive",
+      "p": [
+        "The deliverable is written so that the inspection body can test it. Every interval proposal carries the damage mechanism it targets, the probability and consequence ratings and the inputs behind them, the inspection method and coverage that would detect the damage, and the evidence that is still missing. Items whose ratings rest on assumptions are flagged so the body can ask for confirmation before it accepts a longer interval. The register can be delivered in a format the owner's maintenance system or existing RBI software can import, so the plan does not live in a separate spreadsheet that nobody updates."
+      ]
+    }
+  ],
+  "codes": [
+    "DSB regulation on handling flammable, reactive and pressurised substances (forskrift om håndtering av farlig stoff)",
+    "Norwegian pressure equipment regulation (forskrift om trykkpåkjent utstyr, PED in Norwegian law)",
+    "Major accident regulation (storulykkeforskriften, Seveso III)",
+    "Havtil onshore technical and operational provisions for petroleum plants",
+    "NORSOK Z-008 (risk-based maintenance and consequence classification)",
+    "DNV-RP-G101 (risk-based inspection of offshore topsides static mechanical equipment)",
+    "API RP 580 and API RP 581 (risk-based inspection)",
+    "API RP 571 (damage mechanisms)",
+    "API 510, API 570 and API 653",
+    "NS-EN ISO/IEC 17020 (inspection bodies)"
+  ],
+  "deliverables": [
+    "Equipment, piping and tank register with corrosion loops and API 571 damage mechanisms",
+    "Probability and consequence ratings on the agreed basis, mapped to NORSOK Z-008 classes where used",
+    "Risk ranking and proposed inspection plan per item: method, coverage, effectiveness and due date",
+    "Interval proposals with supporting evidence for review by the inspection body",
+    "CUI and external corrosion screening priorities for insulated equipment",
+    "CML and TML optimisation for piping circuits",
+    "Data-gap log and field check list for the owner's inspectors",
+    "Reassessment triggers and a study report with workshop records"
+  ],
+  "industries": [
+    "Gas processing and fractionation plants",
+    "Crude oil and fuel terminals",
+    "Refining",
+    "LNG and methanol plants",
+    "Petrochemical and chlor-alkali plants",
+    "Fertiliser and ammonia production"
+  ],
+  "faqs": [
+    {
+      "q": "Does Norwegian law require risk-based inspection?",
+      "a": "No Norwegian regulation names RBI as a requirement. The DSB regulation requires systematic condition inspection to a set plan, and DSB's guidance asks that scope and frequency reflect operating conditions, risk potential, manufacturer's recommendations and experience. A documented risk-based study is one structured way to show how a plan meets those expectations. Havtil-supervised plants follow Havtil's onshore provisions and the operator's own governing documents, which may themselves call for risk-based maintenance and inspection."
+    },
+    {
+      "q": "Can an RBI study extend inspection intervals beyond the DSB guidance figures?",
+      "a": "The guidance allows intervals to be adjusted on documented operating experience, and DSB's guidance on boiler installations describes a qualified inspection body extending the normal period after assessment. An RBI study gives that body the evidence to decide. It does not authorise an extension by itself, and where an independent inspection body is required, its acceptance is what counts. Atlantis proposes; the owner and the inspection body decide."
+    },
+    {
+      "q": "Which onshore plants does Havtil supervise rather than DSB?",
+      "a": "Havtil lists seven land-based petroleum plants: Hammerfest LNG on Melkøya, Tjeldbergodden, Nyhamna, Mongstad, Sture, Kollsnes and Kårstø. Equinor operates Hammerfest LNG, Tjeldbergodden, Mongstad and Sture, and Gassco operates Nyhamna, Kollsnes and Kårstø. Other process plants and tank farms, such as the Grenland petrochemical and fertiliser sites, work under the DSB regime. The authorities synchronise their annual major-accident audits."
+    },
+    {
+      "q": "We already use NORSOK Z-008. Why would we need an RBI study as well?",
+      "a": "Consequence classification under Z-008 tells you how much a failure matters. It does not, by itself, tell you how likely failure is or which inspection would find the damage in time. An RBI study adds damage mechanisms, probability of failure based on measured condition, and an inspection plan per item. Atlantis keeps your consequence classes and builds the probability side and the inspection plan around them, so the two frameworks agree."
+    },
+    {
+      "q": "Do you need to visit our plant in Norway?",
+      "a": "No. The study is carried out from documents, data exports and video workshops. Anything that can only be confirmed on site, such as insulation condition or a missing nameplate, goes onto a field check list for your own inspectors or your inspection body to complete. Their findings come back into the data room and the ratings are updated before the plan is issued."
+    },
+    {
+      "q": "Can the study be done in Norwegian?",
+      "a": "Workshops and the report are normally in English. Atlantis can work from Norwegian source documents, such as inspection reports, procedures and DSB correspondence, and the report can quote Norwegian terms where the inspection body or the authority uses them. If a Norwegian-language report is a requirement, raise it at enquiry so the scope reflects it."
+    },
+    {
+      "q": "How do you deal with corrosion under insulation on a coastal plant?",
+      "a": "CUI is assessed as a mechanism of its own, not folded into general external corrosion. The study uses operating temperature history, insulation type, jacketing condition, past removal and screening results and the coating system to rank insulated items. Items with no external condition data are not assumed to be in good order; they go onto the data-gap log with a recommended screening method for your inspectors."
+    },
+    {
+      "q": "What happens if inspection finds damage that needs a fitness-for-service assessment?",
+      "a": "The RBI study identifies where damage is likely and plans the inspection that would find it. When inspection does find damage that needs an engineering assessment of whether the equipment can stay in service, that work belongs to the owner's engineer or a specialist the owner appoints. Atlantis updates the risk ranking and inspection plan once the owner's assessment is available."
+    }
+  ],
+  "related": [
+    [
+      "/inspection/risk-based-inspection",
+      "Risk-based inspection services"
+    ],
+    [
+      "/inspection/risk-based-inspection/remote-rbi",
+      "How remote RBI studies work"
+    ],
+    [
+      "/inspection/risk-based-inspection/storage-tank-rbi",
+      "Storage tank RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/pressure-vessel-rbi",
+      "Pressure vessel RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/piping-rbi",
+      "Piping RBI and CML optimisation"
+    ],
+    [
+      "/inspection/risk-based-inspection/damage-mechanism-review",
+      "Damage mechanism review"
+    ],
+    [
+      "/inspection/risk-based-inspection/rbi-revalidation-audit",
+      "RBI revalidation and audit"
+    ],
+    [
+      "/inspection/risk-based-inspection/quantitative-rbi-api-581",
+      "Quantitative RBI to API 581"
+    ],
+    [
+      "/inspection/risk-based-inspection/rbi-implementation",
+      "RBI programme implementation"
+    ],
+    [
+      "/inspection/risk-based-inspection/united-kingdom",
+      "RBI in the United Kingdom"
+    ],
+    [
+      "/inspection/risk-based-inspection/netherlands",
+      "RBI in the Netherlands"
+    ],
+    [
+      "/inspection/risk-based-inspection/germany",
+      "RBI in Germany"
+    ]
+  ],
+  "sources": [
+    {
+      "fact": "Havtil supervises seven onshore plants (Hammerfest LNG, Tjeldbergodden, Nyhamna, Mongstad, Sture, Kollsnes, Kårstø) with operators Equinor/Gassco; authority onshore since 2004; separate technical and operational provisions onshore; Havtil works with the Labour Inspection Authority, DSB, the Environment Agency and others to synchronise annual major-accident audits",
+      "url": "https://www.havtil.no/en/explore-technical-subjects2/technical-competence/features/2024/close-to-the-sea-but-separate/"
+    },
+    {
+      "fact": "Onshore facility functions: Mongstad oil terminal, refinery, TCM; Kårstø gas and condensate processing; Kollsnes gas processing; Sture fractionation of unstabilised Oseberg crude into stable crude and LPG blend; Melkøya LNG; Nyhamna gas processing; Tjeldbergodden methanol and air separation; Vestprosess receives unstabilised NGL from Kollsnes (Mongstad CHP left out: Equinor decided to phase it out, current status unclear)",
+      "url": "https://www.norskpetroleum.no/en/production-and-exports/onshore-facilites"
+    },
+    {
+      "fact": "Gassco operates Nyhamna, Kårstø and Kollsnes; facilities subject to the Major Accident Regulations",
+      "url": "https://gassco.eu/en/safety-and-preparedness/safety-and-preparedness-at-onshore-facilities/"
+    },
+    {
+      "fact": "DSB storage guidance: systematic condition inspection to a set plan; inspector competence; independent body (technical inspection body, user inspectorate, accredited inspection body) where consent under section 17 is required; tanks up to 5 years external and 20 years internal; other equipment up to 5 years; adjustment on documented operating experience; scope adapted to operating conditions and risk potential; NS-EN 14015 cited",
+      "url": "https://dsb.no/lover/farlige-stoffer/farlige-stoffer/veiledning-til-forskriftene/temaveiledning-om-oppbevaring-av-farlig-stoff/ExportWord"
+    },
+    {
+      "fact": "DSB guidance for boilers and pressure vessels: inspection normally every 5 years, extendable by a qualified control body after assessing strength, corrosion, condition and earlier reports; NS-EN ISO/IEC 17020 basis",
+      "url": "https://dsb.no/lover/farlige-stoffer/farlige-stoffer/veiledning-til-forskriftene/temaveiledning-om-bruk-av-farlig-stoff-del-2/ExportWord"
+    },
+    {
+      "fact": "Owners of tank installations and pressure equipment must ensure systematic condition inspection under the dangerous substances regulation",
+      "url": "https://www.kiwa.com/no/no/vaare-tjenester/inspeksjon/tilstandskontroll-nasjonal-forskrift/"
+    },
+    {
+      "fact": "DSB guidance to the pressure equipment regulation (design and placing on the market)",
+      "url": "https://dsb.no/siteassets/rapporter-og-publikasjoner/veileder/veiledning_til_forskrift_om_trykkpakjent_utstyr_v1.2.pdf"
+    },
+    {
+      "fact": "NORSOK Z-008 revised; risk-based maintenance and consequence classification; principles apply to processing plants and energy facilities",
+      "url": "https://standard.no/en/news/norsok-z-008-has-been-revised"
+    },
+    {
+      "fact": "DNV-RP-G101 edition 2021-01 amended 2021-09; RBI plan for offshore pressure systems",
+      "url": "https://www.dnv.com/energy/standards-guidelines/dnv-rp-g101-risk-based-inspection-of-offshore-topsides-static-mechanical-equipment/"
+    },
+    {
+      "fact": "Slagentangen refining stopped 2021; converted July 2021 to a fuel terminal receiving fuel from ExxonMobil's European refineries",
+      "url": "https://snl.no/Slagentangen_oljeraffineri"
+    },
+    {
+      "fact": "Havtil audit on surface maintenance and corrosion under insulation at an onshore plant",
+      "url": "https://www.havtil.no/en/supervision/audit-reports/2015/esso-slagentangen-surface-maintenance-and-corrosion-under-insulation-cui/"
+    },
+    {
+      "fact": "INEOS Rafnes cracker (natural gas to ethylene and propylene), INOVYN VCM and chlor-alkali at Rafnes, INEOS Bamble polyethylene",
+      "url": "https://www.ineos.com/sites/norway/manufacturing-products/"
+    },
+    {
+      "fact": "Yara Porsgrunn at Herøya: ammonia, nitric acid, NPK, calcium nitrate",
+      "url": "https://eng.heroya-industripark.no/en/companies-and-businesses-in-the-industrial-park/yara-porsgrunn"
+    },
+    {
+      "fact": "Equinor decided to phase out the Mongstad combined heat and power plant (ordinary operation to stop from end-2018; later postponed) — status unclear, so not stated",
+      "url": "https://www.equinor.com/no/news/archive/phasing-out-combined-heat-power-plant-mongstad"
+    }
+  ]
+}

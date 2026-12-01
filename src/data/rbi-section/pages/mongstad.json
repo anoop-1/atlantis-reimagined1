@@ -1,0 +1,301 @@
+{
+  "title": "Mongstad RBI: Refinery, Crude Terminal and NGL Plant Studies",
+  "description": "Remote RBI for the Mongstad and Bergen-area cluster: refinery units, crude terminal lines, Vestprosess NGL fractionation, Sture and Kollsnes plant.",
+  "h1": "Risk-based inspection for Mongstad and the energy plants north and west of Bergen",
+  "eyebrow": "Risk-based inspection in Mongstad",
+  "intro": "Mongstad, about 60 km north of Bergen, combines Equinor's refinery with a crude oil terminal, rock cavern storage, an NGL fractionation plant and a carbon capture test centre on one coastal site, with the Sture terminal and the Kollsnes gas plant a short distance away in Øygarden. This page is for the integrity, inspection and maintenance engineers who work on those plants. It sets out what is on each site, the damage the services and the Vestland weather produce, how an RBI study sits inside the Norwegian petroleum regulations, and how Atlantis runs one remotely.",
+  "highlights": [
+    {
+      "h": "One register across linked plants",
+      "p": "Crude, NGL and gas move between Kollsnes, Sture and Mongstad through shared pipelines. The study records where one plant's equipment ends and the next begins, so tie-in piping and receiving facilities are not counted twice or left out of everyone's plan."
+    },
+    {
+      "h": "Caverns kept apart from steel tanks",
+      "p": "Much of the crude and LPG in this cluster sits in rock caverns, not flat-bottomed steel tanks. The register treats cavern storage as the owner's separate programme and concentrates on the surface pipework, pumps, metering and above-ground tanks around it."
+    },
+    {
+      "h": "Fits the consequence classification you already have",
+      "p": "Norwegian petroleum plants usually maintain a consequence classification of systems and equipment. The RBI study reads that classification as an input and explains any item where its own consequence rating differs, rather than starting a parallel ranking."
+    }
+  ],
+  "sections": [
+    {
+      "id": "mongstad-site",
+      "h": "What sits on the Mongstad site",
+      "p": [
+        "The refinery began operating in 1975 and is wholly owned by Equinor, which runs it. Equinor says its production capacity exceeds 80 percent of Norway's total annual fuel demand. Products include petrol, diesel and jet fuel, and from the start the plant has also made a special grade of petroleum coke for the aluminium industry.",
+        "Around the refinery is a crude oil terminal that Equinor says receives about 40 percent of the oil produced on the Norwegian continental shelf. Pipelines bring crude from Troll B, Troll C and Johan Sverdrup, and the Norwegian petroleum authorities also list lines from Fram, Kvitebjørn, Valemon, Gjøa and Vega. Shuttle tankers deliver crude from fields such as Gullfaks, Statfjord, Draugen, Norne, Åsgard and Heidrun. The terminal has three jetties for ships up to 400,000 tonnes and six rock caverns holding about 1.5 million standard cubic metres of crude, and the port handles more than 1,500 ship calls a year.",
+        "Vestprosess, also on the site, takes unstabilised NGL from Kollsnes through a 56 km pipeline that passes the Sture terminal. Its first step splits naphtha, which feeds the refinery, from LPG, which a separate plant fractionates into propane and butane for cavern storage and export. Technology Centre Mongstad, a test facility for CO2 capture technologies, stands beside the refinery; it is owned by the Norwegian state through Gassnova with 43.6 percent and Equinor and TotalEnergies with 28.2 percent each, and the owners have agreed to keep it running until 31 December 2027. The whole complex lies on the Vestland coast, facing open sea to the west."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/norway",
+          "RBI in Norway"
+        ],
+        [
+          "/inspection/risk-based-inspection/storage-tank-rbi",
+          "RBI for storage tanks"
+        ]
+      ]
+    },
+    {
+      "id": "wider-cluster",
+      "h": "Sture and Kollsnes: the rest of the Bergen-area cluster",
+      "p": [
+        "The Sture terminal in Øygarden is run by Equinor. Oil and condensate from Oseberg and the fields tied back to it arrive by pipeline from Oseberg A, and the Grane oil pipeline brings crude from Grane, Svalin, Edvard Grieg and Ivar Aasen. A fractionation plant turns unstabilised Oseberg crude into stable crude and an LPG blend. Storage is in five crude caverns totalling about one million standard cubic metres, an LPG cavern and a ballast water cavern, and two jetties take tankers up to 300,000 tonnes.",
+        "Kollsnes, also in Øygarden, processes rich gas from Troll, Kvitebjørn, Visund and Fram. The plant is owned by Gassled, Gassco is the operator and Equinor the technical service provider. The plant dries and compresses the gas for export to continental Europe and separates the NGL that travels on to Mongstad, with processing capacity given as up to 143 million standard cubic metres of rich gas a day.",
+        "For an RBI study the three sites behave like one system with three owners' registers. The table below summarises the equipment families on each and the damage that usually decides their probability of failure."
+      ],
+      "table": {
+        "head": [
+          "Site",
+          "Main equipment families",
+          "Damage that tends to control probability"
+        ],
+        "rows": [
+          [
+            "Mongstad refinery",
+            "Crude and vacuum distillation, conversion and treating units, hydroprocessing, coke production, utilities",
+            "High-temperature sulfidation, sour water and amine damage, hydrogen-related damage in hydroprocessing, thermal fatigue in coke equipment, CUI"
+          ],
+          [
+            "Mongstad crude terminal",
+            "Jetty loading arms and lines, pipeline receiving facilities, pumps, metering, cavern surface piping",
+            "Marine atmospheric corrosion, CUI on heated or traced lines, internal corrosion where water settles in low-flow sections"
+          ],
+          [
+            "Vestprosess",
+            "NGL inlet, naphtha and LPG separation, propane and butane fractionation, cavern export lines",
+            "Low-temperature embrittlement during depressurisation, external corrosion and CUI on cold and cycling lines, corrosion at water draw-offs"
+          ],
+          [
+            "Sture terminal",
+            "Oseberg crude stabilisation and LPG fractionation, cavern piping, jetty systems",
+            "Corrosion where produced water carries over, CUI, marine atmospheric corrosion on jetty and shoreline piping"
+          ],
+          [
+            "Kollsnes gas plant",
+            "Inlet separation, dehydration, NGL separation, export compression",
+            "Erosion and corrosion in inlet and MEG systems, fatigue at compressor-connected piping, external corrosion on cold sections"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "caverns",
+      "h": "Rock caverns, steel tanks and where the RBI boundary falls",
+      "p": [
+        "Unlike most refining hubs, the bulk of the crude and LPG held in this cluster is in unlined rock caverns rather than API 650 style steel tanks. A cavern has no shell to gauge or floor to scan, and its integrity depends on rock stability, groundwater pressure and the containment arrangement the owner's geotechnical specialists manage. Applying tank inspection logic to it would produce numbers that mean nothing.",
+        "The study therefore draws the boundary at the cavern shaft and wellhead piping. Everything above that line goes into the register: fill and draw-off lines, pumps and their suction and discharge piping, metering skids, pressure relief, the transfer lines to the jetties and any above-ground day tanks, slop tanks or water tanks on site. Each of those items gets a damage mechanism review and an inspection plan like any other piping or vessel. Where an above-ground steel tank exists, its floor, annular plate and shell are assessed in the usual way.",
+        "The report then lists the cavern-related items that fall outside the RBI scope and names the programme that covers them, so an auditor reading the register can see that the exclusion was deliberate and who owns the rest."
+      ]
+    },
+    {
+      "id": "refinery-mechanisms",
+      "h": "Refinery units: how North Sea crude shapes the damage review",
+      "p": [
+        "Mongstad refines North Sea crude, and the slate changes with field production and with what arrives by tanker. That matters because sulphur content and acidity vary between crudes, and both drive corrosion in the hot sections of the crude and vacuum units. The damage mechanism review uses the refinery's own crude assay records and corrosion monitoring rather than assuming a single typical crude, and it marks the piping circuits where a slate change would move the probability of failure.",
+        "High-temperature sulfidation is assessed on carbon and low-alloy steel above the temperature range where it becomes active, with attention to piping components whose silicon content may be low, because those can thin faster than the rest of a circuit. Naphthenic acid corrosion is included wherever crude acidity, temperature and velocity together make it credible, and excluded with a written reason where they do not.",
+        "In the treating and conversion units the review covers wet hydrogen sulphide damage, ammonium bisulphide corrosion in effluent air coolers and their piping, amine corrosion and cracking, and chloride-driven corrosion in overhead systems. Hydroprocessing equipment is checked against hydrogen attack limits for its material and operating history. Coke production equipment is reviewed for thermal fatigue and bulging, where crack detection and dimensional surveys are worth more than thickness readings."
+      ]
+    },
+    {
+      "id": "vestland-weather",
+      "h": "Vestland weather as a probability driver",
+      "p": [
+        "The coast north of Bergen gets heavy rainfall through much of the year, and the plants face open sea air. Rain driven sideways by Atlantic wind gets under weather jacketing, cold nights cause condensation inside insulation, and salt deposits on pipe racks near the jetties stay damp for long periods. External corrosion and corrosion under insulation therefore deserve the same weight in the study as process-side damage.",
+        "Havtil has audited surface maintenance and corrosion under insulation at Mongstad, which shows how seriously the regulator treats the subject on land plants. In the RBI model insulated items are grouped by operating temperature, insulation and cladding type, coating age, and exposure to spray or to steam and water from nearby equipment. Lines that cycle between ambient and cold, such as those in NGL and LPG service, are singled out because repeated wetting and drying is where insulation hides the fastest damage.",
+        "The inspection plan for these groups usually combines visual surveys of cladding and seals, targeted removal of insulation at likely water entry points, and screening techniques that can cover long runs before insulation is stripped. Probability is not lowered for any insulated item on the strength of an inspection that looked only at the outside of the cladding."
+      ]
+    },
+    {
+      "id": "norwegian-rules",
+      "h": "The Norwegian rules an RBI study works within",
+      "p": [
+        "Norway applies its petroleum regulations to the land plants linked to offshore production in the same way as to the offshore installations, because the plants are closely integrated with that activity. Havtil, the Norwegian Ocean Industry Authority, which took that name in 2024 when the Petroleum Safety Authority was renamed, has supervised seven such land plants since 2004. Its consents for modifications at Mongstad and its audits there show that the refinery and terminal sit within that regime.",
+        "The framework, management and technical and operational regulations for onshore facilities set expectations for how an operator plans maintenance: failure modes and their consequences should be understood, equipment should be classified by the consequence of its failure, and the maintenance programme should follow from that analysis and be followed up. They do not prescribe a particular RBI method. An RBI study is one recognised way to meet those expectations for static equipment, provided it is documented and kept current.",
+        "NORSOK Z-008 is the Norwegian standard for risk based maintenance and consequence classification, and where a plant has built its classification on it, the study takes that classification as its starting point for consequence of failure and adds the probability side from API RP 571 and API RP 580 or 581, or from the operator's own RBI procedure where one exists. Where the RBI consequence rating and the Z-008 classification disagree for an item, the report states why, so the maintenance system can be updated with a clear trail."
+      ]
+    },
+    {
+      "id": "remote-delivery",
+      "h": "How a remote study for a Mongstad-area plant is organised",
+      "p": [
+        "The work needs no travel. Drawings, datasheets, inspection history, thickness data, process data and the consequence classification are shared through a data room, normally exported from the plant's maintenance and inspection systems. Field checks, such as confirming insulation condition, verifying materials or taking extra thickness readings, are carried out by the owner's own inspectors against a list the study produces.",
+        "Norway runs on Central European time. Hyderabad is several hours ahead and Houston several hours behind, so Norwegian mornings overlap the Hyderabad working afternoon and Norwegian afternoons overlap the Houston morning. Workshops with operations, process, corrosion and inspection staff are booked in those windows, kept short, and focused on one corrosion loop or unit at a time so that shift workers can join without long absences.",
+        "Many plant records in Norway are written partly or wholly in Norwegian. The owner's team identifies the fields that matter in each record type at the start, the register keeps the original terms alongside the English working entries, and the report is written in English unless agreed otherwise."
+      ]
+    },
+    {
+      "id": "outputs",
+      "h": "What the owner receives and what stays with the owner",
+      "p": [
+        "Each item ends with its damage mechanisms, probability and consequence ratings with the reasoning recorded, a proposed inspection method, coverage, effectiveness and due date, and the data gaps that limit confidence. The plan is structured so it can be loaded into the plant's maintenance system as work orders and grouped against planned shutdowns.",
+        "Approval of inspection intervals rests with the operator's own inspection authority, which also decides how the plan is implemented. If an inspection finds damage that needs a fitness-for-service assessment, that assessment stays with the owner's engineers; Atlantis does not offer it. The report closes with the triggers that should prompt reassessment, such as a new crude source, a change to Vestprosess feed composition, a modification consent or an inspection result outside the predicted range."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/rbi-implementation",
+          "Implementing an RBI programme"
+        ],
+        [
+          "/inspection/risk-based-inspection/rbi-revalidation-audit",
+          "Revalidating an existing RBI"
+        ]
+      ]
+    }
+  ],
+  "codes": [
+    "API RP 580 and API RP 581 (risk-based inspection)",
+    "API RP 571 (damage mechanisms)",
+    "API RP 584 (integrity operating windows)",
+    "API 510 and API 570",
+    "ASME PCC-3 (inspection planning using risk-based methods)",
+    "NORSOK Z-008 (risk based maintenance and consequence classification)",
+    "Framework, management and technical and operational regulations for onshore facilities (Norwegian petroleum regulations)"
+  ],
+  "deliverables": [
+    "Register of vessels, piping and above-ground tanks organised by plant and corrosion loop",
+    "Boundary schedule for shared pipelines, tie-ins and cavern surface piping",
+    "Damage mechanism assignment to API RP 571 with crude slate assumptions recorded",
+    "Probability and consequence ratings reconciled with the existing consequence classification",
+    "Inspection plan per item: method, coverage, effectiveness and due date",
+    "CUI grouping for insulated lines with priority locations",
+    "Field verification list for the owner's inspectors and a data-gap log",
+    "Reassessment triggers and the study report"
+  ],
+  "industries": [
+    "Crude oil refining",
+    "Crude oil terminals",
+    "NGL fractionation",
+    "Gas processing",
+    "Cavern storage terminals",
+    "Carbon capture testing"
+  ],
+  "faqs": [
+    {
+      "q": "Does an RBI study replace the consequence classification we already keep under NORSOK Z-008?",
+      "a": "No. The consequence classification remains the backbone of the maintenance programme. The study uses it as the starting point for consequence of failure, adds a documented probability assessment for static equipment, and produces inspection tasks. Where the two disagree for an item, the report gives the reason, so the classification and the inspection plan can be updated together rather than drifting apart over time."
+    },
+    {
+      "q": "Can the rock caverns be covered by the study?",
+      "a": "The surface equipment around them can: fill and draw-off piping, pumps, metering, relief systems and transfer lines to the jetties. The caverns themselves depend on rock and groundwater conditions that are managed under the owner's geotechnical programme, so they are listed as outside the RBI scope with the responsible programme named. That keeps the register honest without forcing tank inspection methods onto storage that has no steel shell."
+    },
+    {
+      "q": "Does Havtil require a particular RBI method for onshore plants?",
+      "a": "The regulations set expectations for maintenance planning, consequence classification and follow-up, but they do not name an RBI method. Qualitative, semi-quantitative and quantitative approaches can all serve, provided the basis is documented and the results feed the maintenance programme. The study follows the operator's own procedure where one exists, or API RP 580 and API RP 581 where the operator prefers those."
+    },
+    {
+      "q": "How does the study deal with changes in crude slate at Mongstad?",
+      "a": "It records the assay and monitoring data it relied on for each hot-section circuit and states which circuits are sensitive to sulphur content or acidity. A change in the crude supply beyond those assumptions is listed as a reassessment trigger. That way a new crude does not silently invalidate inspection intervals that were set for a different slate."
+    },
+    {
+      "q": "Do your people need to come to Mongstad, Sture or Kollsnes?",
+      "a": "No. The study is carried out from shared records and video workshops. Anything that has to be confirmed in the field, such as insulation condition, materials or extra thickness readings, goes on a verification list that the owner's own inspectors carry out, and the results are fed back into the register before the plan is finalised."
+    },
+    {
+      "q": "Who signs off the intervals proposed for a plant in this cluster?",
+      "a": "The operator's inspection authority. Atlantis proposes intervals with the reasoning behind each one, and the owner decides whether to adopt them, adjust them to fit planned shutdowns, or ask for more data first. Atlantis does not act as inspector of record for any plant in the cluster."
+    }
+  ],
+  "related": [
+    [
+      "/inspection/risk-based-inspection/norway",
+      "RBI in Norway"
+    ],
+    [
+      "/inspection/risk-based-inspection",
+      "Risk-based inspection services"
+    ],
+    [
+      "/inspection/risk-based-inspection/piping-rbi",
+      "RBI for process piping"
+    ],
+    [
+      "/inspection/risk-based-inspection/pressure-vessel-rbi",
+      "RBI for pressure vessels"
+    ],
+    [
+      "/inspection/risk-based-inspection/storage-tank-rbi",
+      "RBI for storage tanks"
+    ],
+    [
+      "/inspection/risk-based-inspection/damage-mechanism-review",
+      "Damage mechanism review"
+    ],
+    [
+      "/inspection/risk-based-inspection/quantitative-rbi-api-581",
+      "Quantitative RBI to API 581"
+    ],
+    [
+      "/inspection/risk-based-inspection/remote-rbi",
+      "How a remote RBI study works"
+    ],
+    [
+      "/standards/api-580",
+      "API 580 explained"
+    ],
+    [
+      "/standards/api-571",
+      "API 571 damage mechanisms"
+    ],
+    [
+      "/inspection/turnarounds-shutdowns",
+      "Turnaround and shutdown inspection"
+    ],
+    [
+      "/contact",
+      "Contact Atlantis"
+    ]
+  ],
+  "sources": [
+    {
+      "fact": "Mongstad ~60 km north of Bergen; operations began 1975; production capacity >80% of Norway's annual fuel demand; ~40% of NCS oil delivered to Mongstad; Johan Sverdrup, Troll B, Troll C pipelines; >1,500 ships a year",
+      "url": "https://www.equinor.com/energy/mongstad"
+    },
+    {
+      "fact": "Refinery became operational 1975; plant producing special coke for the aluminium industry",
+      "url": "https://equinor.industriminne.no/en/one-of-norways-biggest-postwar-industrial-ventures/"
+    },
+    {
+      "fact": "Statoil/Equinor became sole owner of Mongstad when the Shell swap ended (ownership year conflicts between sources, so no year is given)",
+      "url": "https://equinor.industriminne.no/en/refined-swap-deal/"
+    },
+    {
+      "fact": "Mongstad terminal: tanker crude from Gullfaks, Statfjord, Draugen, Norne, Åsgard, Heidrun; pipelines from Troll B/C, Fram, Kvitebjørn, Valemon, Gjøa, Vega; three jetties to 400,000 t; six caverns 1.5 million Sm3; Vestprosess 56 km from Kollsnes via Sture, naphtha/LPG, propane/butane; Sture fields, caverns and jetties; Kollsnes 143 MSm3/d",
+      "url": "https://www.norskpetroleum.no/en/production-and-exports/onshore-facilites"
+    },
+    {
+      "fact": "TCM owners Gassnova 43.6%, Equinor and TotalEnergies 28.2% each; operation secured to 31 December 2027",
+      "url": "https://gassnova.no/en/news/tcm-to-continue-operations-through-2027"
+    },
+    {
+      "fact": "Kollsnes: Gassco operator, Equinor TSP, Gassled owner; gas from Troll, Kvitebjørn, Visund, Fram",
+      "url": "https://equinor.com/energy/oygarden"
+    },
+    {
+      "fact": "Sture terminal operated by Equinor Energy AS",
+      "url": "https://www.equinor.com/energy/oygarden"
+    },
+    {
+      "fact": "PSA renamed Havtil in 2024; seven land plants under its responsibility since 2004; same regulations onshore and offshore",
+      "url": "https://www.havtil.no/en/about-us/role-and-area-of-responsibility/facts-petroleum-activities/"
+    },
+    {
+      "fact": "Havtil audit of surface maintenance and CUI at Mongstad against framework, management and technical and operational regulations for onshore facilities",
+      "url": "https://www.havtil.no/en/supervision/audit-reports/2016/statoil-mongstad-surface-maintenance-and-corrosion-under-inculation-cui/"
+    },
+    {
+      "fact": "Havtil consent for modification at Mongstad (Equinor operator)",
+      "url": "https://www.havtil.no/en/supervision/consents/2024/equinor-consent-for-modification-mongstad/"
+    },
+    {
+      "fact": "NORSOK Z-008 risk based maintenance and consequence classification, revised",
+      "url": "https://standard.no/en/news/norsok-z-008-has-been-revised"
+    },
+    {
+      "fact": "Kollsnes operated by Gassco since 2004, Equinor technical service provider; NGL piped to Vestprosess at Mongstad",
+      "url": "https://gassco.eu/wp-content/uploads/2023/04/091540-Kollsnes_ENGELSK_spreads_21.11.2019.pdf"
+    }
+  ]
+}
