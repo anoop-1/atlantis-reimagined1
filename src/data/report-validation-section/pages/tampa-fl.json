@@ -1,0 +1,148 @@
+{
+  "title": "NDT Report Validation in Tampa, FL | Independent Review",
+  "description": "Remote, independent review of NDT reports and digital inspection data from Tampa Bay power stations, phosphate plants, port tank farms and steel fabricators.",
+  "h1": "Independent NDT report review for Tampa Bay plants, terminals and fabricators",
+  "eyebrow": "Report validation · Tampa, Hillsborough and Polk counties",
+  "intro": "Tampa Bay runs on an unusual industrial mix: gas-fired generation on both sides of the bay, a phosphate fertilizer industry that makes its own sulfuric acid, a cargo port through which a large share of Florida's petroleum moves into terminal tank farms, and steel shops building girders for Florida's road and bridge programme. Every one of those operations depends on NDT reports that somebody other than the inspector has to trust. We give a second, independent reading of those reports and the digital inspection data behind them, checked against the procedure and code that governed the work. Atlantis has no Tampa office, and every review is carried out remotely from the records you send us.",
+  "highlights": [
+    {"h": "One reader, five Florida industries", "p": "Power, phosphate chemicals, petroleum storage, structural fabrication and plant maintenance each answer to a different code set. The opinion starts by naming the code, edition and procedure the work should have followed, then tests the report against it."},
+    {"h": "Raw data, not just the PDF", "p": "Where the examination produced phased array files, digital radiographs, thickness grids or tube data, the review opens them. A report that reads cleanly can still rest on a scan that missed part of the weld or a calibration that drifted."},
+    {"h": "No stake in what we find", "p": "Atlantis never validates an examination it performed, and it has nothing riding on whether a contractor's report passes. Findings are written so the inspection company, the owner and an insurer can all read the same page and agree on what it says."}
+  ],
+  "sections": [
+    {
+      "h": "Where Tampa Bay's inspection records come from",
+      "p": [
+        "Most review requests from this region trace back to a handful of asset types. The table sets out who usually holds the record, what kind of record it is, and the question the owner is really asking when they send it for a second opinion. It is a starting point rather than a rule: a single turnaround package can contain all five rows.",
+        "The common thread is that the person who signs the report is rarely the person who has to rely on it. A plant engineer accepting a contractor's close-out, a fabricator answering a department inspector, or a terminal manager deciding whether a tank goes back into service each needs to know that the paperwork proves what it claims."
+      ],
+      "table": {
+        "head": ["Source in the Tampa area", "Typical records", "What the owner wants to know"],
+        "rows": [
+          ["Combined cycle and gas-fired generating units", "HRSG tube thickness surveys, weld radiographs and UT on piping repairs, MT and PT on turbine and valve components", "Did the outage contractor examine everything in the scope, to the right acceptance table, before the unit returns to service?"],
+          ["Phosphate fertilizer and sulfuric acid plants", "Thickness mapping on acid piping and vessels, weld examinations on repairs, visual inspection of tanks and towers", "Are the corrosion readings trustworthy enough to set the next inspection date and plan replacement?"],
+          ["Port petroleum terminals and tank farms", "API 653 tank inspection reports, floor scanning data, shell thickness readings, weld examinations on repairs", "Does the report support returning the tank to service, and does it hand the right numbers to the engineer?"],
+          ["Structural steel and bridge fabrication shops", "UT and MT records on groove and fillet welds, RT films or digital images from contracted radiographers, visual reports", "Will this record survive the department's quality assurance review and the fabricator's own audit?"],
+          ["Manufacturing plants and building owners", "Boiler and pressure vessel inspection reports, weld examination records on new installations", "Is the contractor's report complete enough for the insurer and the owner's files?"]
+        ]
+      }
+    },
+    {
+      "h": "Generation on both shores: Big Bend, Polk and Bartow",
+      "p": [
+        "Tampa Electric's Big Bend Power Station sits at Apollo Beach in southern Hillsborough County. Its modernization project repowered Unit 1 as a natural gas two-on-one combined cycle facility of about 1,090 MW and retired Unit 2; the combined cycle came online at the end of 2022, and Tampa Electric dates the completed project to 2023. Further east, the utility's Polk Power Station near Mulberry began life as an integrated gasification combined cycle plant; its four simple cycle combustion turbines were later converted into a single combined cycle unit, Polk Unit 2, and Tampa Electric says Polk Unit 1 has recently been modernized with new equipment and controls so it can run on natural gas or a backup fuel. Across the bay, Duke Energy Florida's Bartow plant beside the Weedon Island Preserve in St. Petersburg has run as a natural gas plant since 2009, and in January 2026 the company reported that replacing gas turbine components with higher-efficiency parts had added capacity there.",
+        "Atlantis claims no work at any of these stations. They matter here because combined cycle outages produce the records that most often benefit from an independent reader: heat recovery steam generator tube thickness surveys where a missed row or an uncompensated temperature correction changes the picture, high-energy piping welds examined to ASME B31.1, and MT or PT on turbine-side components where surface preparation and lighting decide whether an indication could have been seen at all. When several contractors work one outage, the review also checks that their reports agree about what each one actually covered."
+      ]
+    },
+    {
+      "h": "Phosphate chemicals around Riverview",
+      "p": [
+        "Mosaic's Riverview plant has converted phosphate rock into crop nutrients since 1924. Its air permit lists three sulfuric acid plants, a two-train phosphoric acid plant, ammoniated phosphate and granulation plants and an auxiliary steam boiler, and Mosaic has moved phosphate rock, raw materials and finished fertilizer through Port Tampa Bay since the 1970s. Plants of this kind combine hot concentrated acid, steam systems and large rubber-lined or alloy vessels, so corrosion data and repair weld records are central to keeping them running.",
+        "We do not claim to work for Mosaic or any other fertilizer producer. For any plant in this sector, the reports that reward a second look are thickness surveys on acid service piping, where the grid spacing and the choice between pulse-echo and echo-to-echo readings through coatings or linings can move a minimum reading significantly, and weld examinations on alloy repairs, where the procedure must match the material and the acceptance criteria must come from the edition the owner's specification names. Where ammonia or other highly hazardous chemicals are present above threshold quantities, the mechanical integrity element of OSHA's process safety management standard expects the inspection records to be documented and to follow recognised practice; a review shows the owner whether the contractor's paperwork meets that expectation before an auditor asks."
+      ]
+    },
+    {
+      "h": "Petroleum tanks around Port Tampa Bay",
+      "p": [
+        "Port Tampa Bay says it delivers nearly fifteen million tons of petroleum products each year, gasoline, diesel and jet fuel among them, and that more than forty-five percent of Florida's petroleum flows through the port, most of it staying in west and central Florida. That volume sits in aboveground storage tanks on terminal properties around the port, and each tank's inspection history is a record that buyers, insurers and engineers lean on.",
+        "Tank reports to API 653 combine several kinds of data: magnetic flux leakage floor scans with UT follow-up on indications, shell thickness readings, settlement surveys, weld examinations on repairs, and a calculation section the owner's engineer uses to set the next internal inspection. Our review checks the inspection evidence that feeds those calculations: whether the floor scan covered the plate area the report claims, whether every MFL call above the reporting threshold was proved up with UT, whether shell readings were taken where the standard and the owner's plan direct, and whether repair welds were examined as the governing edition requires. The engineering judgement on minimum thickness and the next interval stays with the owner's engineer and the authorized tank inspector; we tell them whether the data they are relying on is sound."
+      ]
+    },
+    {
+      "h": "Bridge and structural steel for Florida's road programme",
+      "p": [
+        "Steel for Florida Department of Transportation projects is fabricated under a split of responsibility that shapes the paperwork. The fabricator, AISC certified and listed by the department as qualified, runs quality control under a plan the State Materials Office has accepted and keeps the inspection records; the department's quality assurance inspectors verify that work, approve the qualification records of the fabricator's NDE personnel, review examination reports, and must see nonconformances resolved before final acceptance. Bridge welding follows AASHTO/AWS D1.5, and fracture-critical members fall under the code's fracture control plan, with welded repairs only where the owner authorizes them in writing. Building steel in the region more often follows AWS D1.1.",
+        "A fabricator in the Tampa area may ask us to look over a batch of UT reports before the department's inspector reviews them, or to give an independent view when a weld has been rejected and the shop believes the call was wrong. In D1.5 work the review concentrates on the things that most often draw a finding: ultrasonic scanning patterns and reference levels taken from the right clause, indication ratings recorded against the correct table for tension or compression, MT technique and yoke checks, radiographic image quality indicator selection, and whether each technician's certification under the shop's written practice was current on the date of the test."
+      ]
+    },
+    {
+      "h": "Florida rules that sit behind a Tampa report",
+      "p": [
+        "Florida's boiler statute, Chapter 554, adopts the ASME Boiler and Pressure Vessel Code as the state boiler code and gives the Department of Financial Services a chief boiler inspector, but its inspection requirements apply to boilers in public assembly locations such as schools, hospitals and churches. Plant boilers at power stations and chemical works are therefore usually inspected under the owner's own programme and the insurer's requirements rather than a state inspection cycle, which makes the quality of the contractor's report even more important to the owner.",
+        "Florida is an Agreement State, and has been since 1964. The Department of Health's Bureau of Radiation Control licenses industrial radiography and sets personnel rules under Chapter 64E-5 of the Florida Administrative Code, including certification of radiographers by a certifying entity, formal instruction and on-the-job training, and periodic audits of radiographers by the radiation safety officer. We take no radiographs ourselves in the United States, Florida included. What we do is review radiographs, computed radiography and digital radiography images produced by the owner's licensed radiography contractor, checking technique, image quality and interpretation against the procedure and code.",
+        "Federal OSHA covers private employers in Florida, so process safety management at chemical and fuel facilities follows 29 CFR 1910.119 directly. Pressure vessels and process piping in those plants are inspected to API 510 and API 570, with ASME Section VIII and B31.3 governing new construction and repairs."
+      ]
+    },
+    {
+      "h": "Digital inspection data and digital reporting from the bay area",
+      "p": [
+        "More of the region's inspection work now arrives as digital inspection data rather than paper. Phased array and TOFD files from weld examinations, encoded corrosion maps from acid piping and tank shells, CR and DR image sets from radiography contractors, and MFL floor scan data from tank floors all carry information the summary report does not show. We ask for the native files where possible, together with the setup, calibration and scan plan that produced them.",
+        "Digital reporting brings its own checks. A report generated from a digital reporting platform should show who acquired the data, who analysed it and who signed, and the electronic signatures should correspond to people whose certifications were valid on those dates. We look at data lineage too: whether the image or scan file in the report is the one that was acquired on the day, whether settings were changed during analysis, and whether the archive the owner has received will still open when the next inspection needs it for comparison."
+      ],
+      "list": [
+        "Native PAUT and TOFD files with focal law, wedge and calibration records",
+        "CR and DR images in their original format, with exposure and image quality data",
+        "Encoded thickness and corrosion mapping grids rather than screenshots",
+        "MFL floor scan files with the reporting threshold and prove-up list",
+        "Audit trail or revision history from the digital reporting platform"
+      ]
+    },
+    {
+      "h": "The seven checks, applied to Tampa work",
+      "p": [
+        "Every review runs the same seven checks, but the weight each one carries depends on the asset. For a sulfuric acid line, the interpretation and sizing check on thickness data usually decides the outcome. For a bridge girder, personnel qualification and acceptance criteria tend to matter most because the department will look there first. For a tank, completeness and traceability often expose the gap, because the floor scan, the prove-up and the shell survey come from different crews.",
+        "The opinion ends with one of three verdicts: the report is sound; it is deficient in documentation only, meaning the examination looks right but the record does not prove it; or it is deficient in disposition, meaning the evidence does not support the accept or reject decision. Each finding cites the clause or procedure step and points to the page, image or file that shows the problem."
+      ],
+      "list": [
+        "Procedure compliance against the written procedure and the code it invokes",
+        "Personnel qualification and certification on the date of the examination",
+        "Equipment, calibration and reference standards, with traceability",
+        "Technique adequacy for the geometry, material and expected damage",
+        "Acceptance criteria from the right code, edition and table",
+        "Interpretation and sizing of indications or thickness readings",
+        "Completeness and traceability from scope to signed report"
+      ]
+    },
+    {
+      "h": "How a review runs from Tampa, and who does it",
+      "p": [
+        "Atlantis keeps no Tampa office; its two offices are in Houston and Hyderabad, and the review is done remotely: you send the reports and data through a secure transfer, we confirm the scope, and the reviewers work from what you have provided. If something the opinion needs is missing, such as a calibration certificate or a technician's certification, we list it rather than guess. Nobody needs to come to site, and the plant's own access and safety rules never come into play.",
+        "Reviews of UT, RT, MT, PT and VT records are led by an ASNT NDT Level III who holds certification in all five of those methods. The wider review team draws its people from nuclear, maritime, oil and gas and petrochemical backgrounds. Where a scope includes eddy current, MFL or another method outside those five, the proposal names a reviewer whose certification matches what the contract requires.",
+        "To start, send a description of the records and the decision they support. We reply within one business day with questions, the scope we propose and a quote."
+      ]
+    },
+    {
+      "h": "What the opinion does not do",
+      "p": [
+        "An independent review is a reading of the record, not a substitute for the people the code puts in charge. Fitness-for-service and remaining-life calculations stay with the owner's engineer. Acceptance of a tank, vessel or boiler for continued service stays with the authorized inspector or the owner's inspection organisation, and Atlantis does not act as inspector of record. Certifying NDT personnel stays with their employer under its written practice. What the opinion gives those people is a clear account of whether the inspection evidence in front of them is reliable, where it is not, and what would close each gap."
+      ]
+    }
+  ],
+  "faqs": [
+    {"q": "Can you review a combined cycle outage package from a Tampa Bay generating station?", "a": "Yes. We review HRSG tube thickness surveys, piping weld examinations to ASME B31.1, and MT and PT records on turbine and valve components. The review is remote, works from the reports and native data the owner or contractor sends, and is not a claim of work at any particular station."},
+    {"q": "Our thickness readings on acid piping look inconsistent. Can a review tell us whether to trust them?", "a": "That is one of the most common requests from chemical plants. We check the gauge and probe setup, calibration on the right reference block, the reading technique through any coating or lining, grid spacing and location records, and whether low readings were followed up. The opinion says which readings are reliable and which need to be repeated."},
+    {"q": "Do you inspect tanks at Port Tampa Bay terminals?", "a": "This page covers report review, which is done remotely. We review API 653 tank inspection reports, floor scan data and shell readings that the terminal or its inspection contractor sends. Decisions on minimum thickness and the next interval stay with the owner's engineer and the authorized tank inspector."},
+    {"q": "A department inspector rejected welds on our bridge girders. Can you give an independent view?", "a": "Yes. We read the UT, MT or RT record against AASHTO/AWS D1.5 and the shop's procedures, check the technician's certification and the reference levels, and state whether the evidence supports the rejection. The opinion is written so the fabricator can share it with the department if they choose."},
+    {"q": "Can Atlantis take radiographs at a Florida plant?", "a": "No. We do not expose radiographs at any American site, Florida plants included. We review radiographs, CR and DR images taken by the owner's licensed radiography contractor, checking technique, image quality indicators, density or signal-to-noise and the interpretation."},
+    {"q": "Does Atlantis have a Tampa office or a reviewer living in the area?", "a": "No. Atlantis's offices are in Houston and Hyderabad. Reviews for Tampa clients are carried out remotely from the records sent through a secure transfer, so no site visit is needed."},
+    {"q": "Our contractor delivered reports from a digital reporting platform. Can you review those?", "a": "Yes. We review the generated reports together with the native files where they are available, and check signatures, revision history and data lineage: who acquired, analysed and approved each record, and whether the file in the report is the one acquired on the day."},
+    {"q": "Will the review tell us whether a vessel or tank is fit for continued service?", "a": "No. Fitness-for-service and remaining-life assessment stay with the owner's engineer, and acceptance stays with the authorized inspector. The review tells them whether the NDT evidence they are using is complete and reliable."},
+    {"q": "How do we start a review from Tampa?", "a": "Send a short description of the records, the asset and the decision they support. We reply within one business day with any questions, a proposed scope and a quote."}
+  ],
+  "related": [
+    ["/inspection-services-florida", "Inspection services in Florida"],
+    ["/ultrasonic-testing-tampa", "Ultrasonic testing in Tampa"],
+    ["/magnetic-particle-testing-tampa", "Magnetic particle testing in Tampa"],
+    ["/ndt-training-tampa", "NDT training in Tampa"],
+    ["/training/cwi-training-tampa", "AWS CWI exam prep in Tampa"],
+    ["/ndt-consulting-florida", "NDT consulting in Florida"],
+    ["/consulting/ndt-consulting-level-iii", "ASNT Level III consulting"],
+    ["/report-validation/phased-array-data-review-paut", "PAUT data review"]
+  ],
+  "sources": [
+    "https://floridadep.gov/air/siting-coordination-office/content/big-bend-power-station",
+    "https://www.power-eng.com/coal/tampa-electric-to-modernize-one-big-bend-unit-retire-the-other/",
+    "https://dailyenergyinsider.com/news/38207-tampa-electric-completes-work-on-big-bend-modernization-project/",
+    "https://www.tampaelectric.com/blog/2026/Three-Ways-Were-Working-to-Keep-Power-Reliable-and-Costs-Down/",
+    "https://floridadep.gov/air/siting-coordination-office/content/polk-power-station",
+    "https://www.wusf.org/economy-business/2026-01-08/duke-completes-efficiency-upgrades-st-pete-plant",
+    "https://mosaicco.com/hillsborough",
+    "https://www.epa.gov/system/files/documents/2021-12/6.-mosaic-fertilizer-llc-permit-0570008-080-ac.pdf",
+    "https://porttb.com/cargo",
+    "https://www.fdot.gov/docs/default-source/programmanagement/Implemented/URLinSpecs/files/Section11.1V1.pdf",
+    "https://www.fdot.gov/materials/quality/programs/materialsacceptance/documentation/metals.shtm",
+    "https://flsenate.gov/Laws/Statutes/2026/Chapter554/All",
+    "https://www.nrc.gov/agreement-states/florida.html",
+    "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-64E-5-434"
+  ]
+}

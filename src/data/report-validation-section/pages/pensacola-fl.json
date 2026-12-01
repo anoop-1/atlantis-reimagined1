@@ -1,0 +1,244 @@
+{
+  "title": "NDT Report Review in Pensacola, FL | Remote Data Validation",
+  "description": "Independent, remote review of chemical plant, power station and fabrication NDT reports and digital inspection data from Pensacola and Escambia County.",
+  "h1": "Pensacola chemical, power and fabrication NDT records, read by an outside reviewer",
+  "eyebrow": "Report validation: Pensacola, Florida",
+  "intro": "Escambia County's industry is a mix that few Gulf Coast cities share: a large integrated nylon complex north of Pensacola, a former coal station rebuilt around natural gas, a pulp and paper mill at Cantonment and a factory turning out onshore wind turbines near the bay. Each produces NDT reports with a different purpose and a different code behind it. When an owner, a contractor or a buyer wants someone with no part in the work to say whether those reports hold up, Atlantis carries out an independent review. Atlantis keeps no office, staff or equipment in Pensacola, so every review is done remotely from Houston and Hyderabad on the records sent.",
+  "highlights": [
+    {
+      "h": "Chemical plant records read with process risk in mind",
+      "p": "Corrosive and high-temperature service changes which locations matter, so a thickness or weld report is judged against the damage the unit actually sees."
+    },
+    {
+      "h": "Rebuilt power plant files checked for continuity",
+      "p": "Where old units were converted and new turbines added, the inspection history can split into two record sets; the review tests whether they join up."
+    },
+    {
+      "h": "Shop weld reports judged against the purchase order",
+      "p": "Fabricated structures and machinery parts are accepted to whatever the buyer specified, so that is where the reviewer starts."
+    }
+  ],
+  "sections": [
+    {
+      "h": "Escambia County at a glance, from an inspection point of view",
+      "p": [
+        "The best way to understand Pensacola's NDT paperwork is by the job the record is meant to do. A thickness grid on a process line in a chemical plant supports a decision about the next inspection date. A weld examination on a fabricated frame supports acceptance by a buyer. A tube survey at a power station supports an outage scope. The table groups the area's industry by that purpose rather than by company size.",
+        "Facilities are named only to describe the industrial base; they are not Atlantis clients, and listing them does not imply that their records have been reviewed."
+      ],
+      "table": {
+        "head": [
+          "Industry",
+          "Example near Pensacola",
+          "What the inspection record is for",
+          "Report types usually involved"
+        ],
+        "rows": [
+          [
+            "Integrated nylon and intermediate chemicals",
+            "Ascend Performance Materials' Pensacola site, in production since 1953 on about 2,000 acres",
+            "Deciding inspection intervals and repairs under a mechanical integrity programme",
+            "Piping and vessel UT thickness, weld examinations, exchanger tube data, turnaround reports"
+          ],
+          [
+            "Gas-fired power generation",
+            "Gulf Clean Energy Center, formerly Plant Crist, now part of Florida Power & Light",
+            "Setting outage scope and accepting repairs",
+            "Boiler and HRSG tube surveys, high-energy piping weld reports, turbine-related NDT"
+          ],
+          [
+            "Pulp and paper",
+            "International Paper's Pensacola mill at Cantonment",
+            "Keeping recovery, power and digester equipment within its programme",
+            "Boiler tube thickness, pressure vessel inspections, weld repair records"
+          ],
+          [
+            "Wind turbine manufacturing and other fabrication",
+            "GE Vernova's onshore wind turbine factory in Pensacola, plus local steel shops",
+            "Accepting welded and machined parts to the buyer's specification",
+            "UT, MT, PT and VT weld reports, procedure and welder records, dimensional reports"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Petrochemical records from the nylon complex",
+      "p": [
+        "Ascend's Pensacola site, on Old Chemstrand Road north of the city, is an integrated nylon 6,6 complex, and the company's own announcement about its nitrous oxide abatement unit ties the site to adipic acid production. An integrated complex of that kind runs a long chain of units, from intermediates through to polymer, and in late 2024 Ascend announced plans to move polymer production from its Greenwood, South Carolina plant to Pensacola. The company emerged from Chapter 11 in December 2025, after the bankruptcy court confirmed its reorganization plan on 9 December, and local reporting at the time said the Pensacola plant kept operating throughout.",
+        "For an inspection reviewer the interesting features of a plant like this are the variety of service conditions and the regulatory frame. Process units handling hazardous chemicals above threshold quantities fall under OSHA's process safety management standard, whose mechanical integrity element expects inspection and testing to follow recognised and generally accepted good engineering practice and to be documented. For pressure vessels and process piping that practice is usually API 510 and API 570, read alongside ASME Section VIII and ASME B31.3 for repairs and alterations.",
+        "Reports from chemical service tend to fail review in recognisable ways. Thickness monitoring locations drift between surveys, so a trend is drawn between readings that were not taken in the same place. Weld examinations on alloy or stainless piping cite an acceptance table meant for carbon steel. Exchanger tube data arrives without the calibration standard that the signal amplitudes depend on. None of these makes a plant unsafe by itself, but each one weakens the evidence that a mechanical integrity decision rests on."
+      ]
+    },
+    {
+      "h": "Gulf Clean Energy Center: two generations of records in one plant",
+      "p": [
+        "Gulf Power renamed Plant Crist the Gulf Clean Energy Center in January 2021 to mark the end of coal burning there. The project converted existing coal units to natural gas, added four new combustion turbines and brought in a new gas pipeline to supply the station. Gulf Power had by then merged with Florida Power & Light, and the station today operates in FPL's northwest Florida territory.",
+        "A plant rebuilt that way tends to carry two sets of inspection history. The converted boiler units have decades of tube surveys, header and drum inspections and weld repair records, often in older formats and from several contractors. The newer turbine and heat recovery equipment arrived with fabrication and commissioning records of its own. When the owner, an insurer or a new contractor asks whether the inspection record supports the next outage plan, the first question is whether those two histories have been joined: baseline readings carried over, grid references reconciled, and repair records linked to the components they belong to.",
+        "Power plant reports are read against ASME Section I and B31.1 for construction and against the National Board Inspection Code for repairs. Florida's Boiler Safety Act, Chapter 554 of the Florida Statutes, is administered by the Department of Financial Services, which adopts the ASME Boiler and Pressure Vessel Code for new construction and certifies special boiler inspectors employed by authorised inspection agencies. The review checks that the edition and repair route cited in each report are consistent with that framework and the owner's programme."
+      ]
+    },
+    {
+      "h": "Fabrication: wind turbines, structural steel and machinery parts",
+      "p": [
+        "GE Vernova makes onshore wind turbines at its Pensacola factory, including repower turbines, and has invested in the site since 2023, adding a customer experience centre with direct access to the production floor. Around it, and around the port and the chemical and power plants, sit steel fabricators and machine shops that weld, machine and inspect parts for buyers elsewhere. Their inspection records are acceptance records: they show a part met the drawing and the specification before it shipped.",
+        "For that kind of work the reviewer's starting point is the purchase order and the specification it calls up, not the technician's habitual code. A structural weld might be accepted to AWS D1.1, a machinery component to an ASTM practice and the buyer's own acceptance level, a pressure part to ASME. Reports that apply the wrong document are a common finding, followed by gaps in welder qualification records and MT or PT reports that omit the technique details needed to show the examination was sensitive enough."
+      ],
+      "list": [
+        "The specification and acceptance level named in the purchase order, and whether the report applies them",
+        "Procedure and welder qualification records for the welds examined",
+        "MT technique details: equipment, field direction, particle type and lighting or black-light checks",
+        "PT technique details: penetrant system, dwell time, surface preparation and developer application",
+        "UT technique details: probe, angle, reference reflector and scanning coverage",
+        "Traceability from weld map or part number to each result"
+      ]
+    },
+    {
+      "h": "What reviewers look for, method by method",
+      "p": [
+        "The same seven checks run on every package: procedure compliance, personnel qualification, equipment and calibration, technique adequacy, acceptance criteria, interpretation and sizing, and completeness and traceability. The table shows where each method's reports from a Pensacola-type package most often fall short."
+      ],
+      "table": {
+        "head": [
+          "Method",
+          "Typical record in Escambia County",
+          "Where reports most often fail review"
+        ],
+        "rows": [
+          [
+            "UT thickness",
+            "Process piping circuits, boiler and HRSG tubes",
+            "Readings off the baseline grid, no temperature correction on hot surfaces, missing probe and calibration block details"
+          ],
+          [
+            "UT weld and PAUT",
+            "New piping, pressure parts, fabricated frames",
+            "Scan plan does not cover the weld volume; reference sensitivity not documented; encoded files not supplied"
+          ],
+          [
+            "Radiography, CR and DR",
+            "Piping welds from licensed contractors",
+            "Image quality indicator not visible or wrong designation; density or signal-to-noise not recorded; wrong acceptance table"
+          ],
+          [
+            "MT",
+            "Structural and machinery welds",
+            "Field strength or direction not evidenced; lighting conditions not recorded"
+          ],
+          [
+            "PT",
+            "Stainless and alloy welds in chemical service",
+            "Dwell time or cleaning steps missing; penetrant system sensitivity not identified"
+          ],
+          [
+            "VT",
+            "All welded construction",
+            "Acceptance criteria not stated; viewing conditions and access not recorded"
+          ],
+          [
+            "Eddy current tube data",
+            "Heat exchangers and condensers",
+            "Calibration standard and channels not documented; analysis notes not traceable to each tube"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Florida's regulators and where they appear in a record",
+      "p": [
+        "Several authorities stand behind the records produced around Pensacola. A review is easier to act on when it ties each finding to the rule or document involved, so the opinion names them.",
+        "Radiography sources in Florida are regulated by the Florida Department of Health's Bureau of Radiation Control under an NRC agreement dating from 1964, so a radiograph from a Pensacola site should come from a contractor licensed through that programme. Boilers fall under the Department of Financial Services through the Boiler Safety Act. Process plants handling covered chemicals answer to OSHA's process safety management standard, and pipelines to PHMSA and the operator's own procedures. Atlantis does not perform industrial radiography in the United States; reading the radiographs and digital images a licensed contractor produces is a document review, and that is what we offer."
+      ]
+    },
+    {
+      "h": "Digital inspection data and digital reporting in Pensacola packages",
+      "p": [
+        "A package from a chemical plant or power station today is as likely to contain data files as paper. Phased array and TOFD scans, CR images, DR exposures, eddy current tube data and thickness logs exported to an inspection data management system all count as digital inspection data, and each holds information the summary report leaves out.",
+        "Where the client can supply native files, the reviewer opens them. With phased array that means checking the setup, focal laws and encoded coverage against what the report claims. With CR and DR it means looking at the image as acquired and the processing applied to it. With thickness data it means confirming that the numbers in the report match the logger file and that grid labels survived the export.",
+        "Digital reporting brings questions of its own: who approved the template, whether the electronic signature belongs to the certified person named, whether the report can be traced back to its raw data without manual edits along the way, and how the records will be archived and retrieved. A tidy digital NDT report is still weak evidence if that lineage is broken, and the review says so."
+      ]
+    },
+    {
+      "h": "Situations that lead Pensacola owners to ask for a report review",
+      "p": [
+        "Independent report review is usually requested at a decision point. In Escambia County the occasions we would expect include:"
+      ],
+      "list": [
+        "Turnaround close-out at a chemical unit, when contractor reports must be accepted before restart",
+        "Joining converted-unit and new-equipment histories at a rebuilt power station ahead of an outage",
+        "Accepting a fabricator's weld records before parts ship to a buyer",
+        "A dispute over whether an indication should have been rejected",
+        "Due diligence on an asset changing hands, or after a corporate restructuring",
+        "Preparing for an insurer, jurisdictional or client audit",
+        "A contractor that wants its own reports read by an outside Level III before submission"
+      ]
+    },
+    {
+      "h": "How we work with you from Houston and Hyderabad",
+      "p": [
+        "The review is carried out remotely. You share the reports, procedure revisions, technician certificates, calibration records, inspection plans and any native data through a secure link. We list what was received and what is missing, agree the documents to review against, and return a written opinion with each finding tied to a clause or procedure step and to the evidence. Each package ends with one of three verdicts: sound, deficient in documentation only, or deficient in disposition.",
+        "Work in UT, RT, MT, PT and VT is led by an ASNT NDT Level III certified in exactly those five methods. Packages that depend on eddy current, acoustic emission, leak testing or another method get a reviewer named in the proposal who holds the certification your contract requires. Others on the review team come from nuclear, maritime, oil and gas and petrochemical work.",
+        "Some things stay with you. Atlantis does not act as inspector of record or Authorized Inspector, does not certify personnel, and does not carry out fitness-for-service, remaining strength or remaining-life calculations. We also decline to review any project on which Atlantis carried out the examination, so the opinion stays independent."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is there an Atlantis team in Pensacola?",
+      "a": "No. Atlantis keeps no office, staff or equipment in Pensacola or elsewhere in Florida. The review is carried out remotely from Houston and Hyderabad on the records you send."
+    },
+    {
+      "q": "Can you review turnaround reports from a chemical plant?",
+      "a": "Yes. We review contractor reports against the plant's inspection plan, the procedure revisions used and the API 510, API 570 or ASME requirements cited, and flag reports that would not support the mechanical integrity decision they are meant to support."
+    },
+    {
+      "q": "Our power station has records from before and after a fuel conversion. Can you check they line up?",
+      "a": "Yes. A review can test whether baseline thickness readings, grid references and repair records from the older units carry through to the current records, and whether new equipment has a complete starting record."
+    },
+    {
+      "q": "Do you take radiographs on site in Florida?",
+      "a": "No. Radiography exposures are not something Atlantis carries out anywhere in the United States; we review the radiographs, CR images and DR images produced by your licensed contractor."
+    },
+    {
+      "q": "Can you review weld reports for fabricated parts before they ship?",
+      "a": "Yes. The review starts from the purchase order and specification, then checks the UT, MT, PT or VT reports, procedure and welder records, and traceability to each part."
+    },
+    {
+      "q": "Will you tell us how long a corroded line can stay in service?",
+      "a": "No. The opinion covers whether the inspection evidence is reliable and whether each result was dispositioned correctly. Remaining-life and fitness-for-service decisions stay with your engineer and inspector."
+    },
+    {
+      "q": "Do you need the raw data files, or is the PDF report enough?",
+      "a": "We can review a PDF report, but native PAUT, TOFD, CR, DR, eddy current and thickness files let us check much more. The opinion states clearly what was and was not available."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Send the report or a description of the package. We reply within one business day, confirm what we need, and follow with a proposal setting out the scope and a quote."
+    }
+  ],
+  "related": [
+    ["/inspection-services-florida", "Inspection services in Florida"],
+    ["/ndt-consulting-florida", "NDT consulting in Florida"],
+    ["/ndt-training-pensacola", "NDT training in Pensacola"],
+    ["/practical-ndt-florida", "Practical NDT simulator in Florida"],
+    ["/consulting/ndt-consulting-level-iii", "ASNT Level III consulting"],
+    ["/ultrasonic-testing-chemical", "Ultrasonic testing for chemical plants"],
+    ["/penetrant-testing-chemical", "Penetrant testing for chemical plants"],
+    ["/ultrasonic-testing-wind", "Ultrasonic testing for wind energy"],
+    ["/inspection/risk-based-inspection", "Risk-based inspection, delivered remotely"]
+  ],
+  "sources": [
+    "https://www.ascendmaterials.com/corporate-fact-sheet",
+    "https://www.aap.com.au/aapreleases/cision20231201ae82393/",
+    "https://icis.com/explore/resources/news/2024/10/18/11042611/us-ascend-to-close-south-carolina-plant-move-polymer-production-to-florida",
+    "https://www.northescambia.com/2025/12/ascend-performance-materials-successfully-emerges-from-chapter-11",
+    "https://dailyenergyinsider.com/news/28845-plant-crist-in-florida-renamed-gulf-clean-energy-center-to-mark-transition-from-coal/?amp",
+    "https://www.power-eng.com/coal/fpl-shuts-down-its-last-coal-fired-plant-in-florida-and-converting-another-to-natural-gas/",
+    "https://www.fpl.com/northwest/clean-energy/pipeline.html",
+    "https://www.paper-world.com/en/company/international-paper-pensacola-mill-cantonment-1650491",
+    "https://www.gevernova.com/news/press-releases/ge-vernova-pensacola-energy-2-7-gw-wind-turbines-fuel-sunzia-us-wind-farm-upgrades",
+    "https://www.flsenate.gov/Laws/Statutes/2025/Chapter554/All",
+    "https://www.nrc.gov/agreement-states/florida",
+  "https://www.ascendmaterials.com/news/ascend-performance-materials-successfully-emerges-from-chapter-11",
+  "https://thecapitolist.com/new-era-brings-new-name-for-gulf-powers-plant-crist/",
+  "https://www.energyglobal.com/wind/28032025/ge-vernova-celebrates-pensacola-milestones/"
+  ]
+}

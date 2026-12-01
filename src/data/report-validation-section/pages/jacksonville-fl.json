@@ -1,0 +1,133 @@
+{
+  "title": "NDT Report Validation in Jacksonville, FL | Report Review",
+  "description": "Independent report review for Jacksonville utilities, LNG plants, bulk liquid terminals, mills and fabricators: NDT records and digital data checked remotely.",
+  "h1": "NDT report and inspection data review for Jacksonville and Northeast Florida",
+  "eyebrow": "Report validation · Jacksonville, Duval and Nassau counties",
+  "intro": "Jacksonville's inspection records follow the St. Johns River. A municipal utility runs solid-fuel and gas-fired generation along its banks and is planning another combined cycle plant; two small-scale LNG liquefaction plants supply fuel to the port; bulk liquid terminals store caustic soda, acids and fuels; a kraft paper mill operates just to the north in Fernandina Beach; and fabrication shops supply steel for bridges and industrial projects. When an owner needs to know whether an NDT report or a set of digital inspection data actually proves what it says, we read it independently against the procedure and code behind it. Atlantis has no Jacksonville office; reviews are done remotely from the records sent.",
+  "highlights": [
+    {"h": "Utility outages, read line by line", "p": "Fluidized bed boilers, conventional steam units and combined cycle plants each leave a different trail of thickness surveys, weld examinations and tube data. The review follows that trail and states where it breaks."},
+    {"h": "Cryogenic and corrosive service understood", "p": "LNG plants, caustic and acid storage, and pulp mill vessels fail in different ways, and an inspection record has to look for the right damage. The reviewer checks that the technique fitted the service, not just that a technique was used."},
+    {"h": "An opinion you can hand to the other side", "p": "Atlantis does not review examinations it carried out and has no interest in which way a dispute goes. The written opinion ties every point to a clause and an exhibit, so a contractor, an owner and an insurer can test it for themselves."}
+  ],
+  "sections": [
+    {
+      "h": "The river, the utility and the plants along it",
+      "p": [
+        "JEA, the city's municipal utility, owns the Northside Generating Station in north Jacksonville. Its Units 1 and 2 are circulating fluidized bed units, placed in service in 2002 when two oil- and gas-fired units were repowered with new boilers, and they burn mostly petroleum coke with coal; Unit 3 is a conventional steam unit completed in 1977 that runs mainly on natural gas with oil as a backup and is scheduled to retire in 2031. West of the city, at Baldwin, JEA's Brandy Branch Generating Station has three natural gas combustion turbines: one runs in simple cycle and the other two drive heat recovery steam generators feeding a steam turbine in a two-on-one combined cycle arrangement.",
+        "The utility is also adding capacity. In August 2025 JEA's board approved a 675 MW natural gas combined cycle plant on the site of the retired St. Johns River Power Park, intended to replace Northside Unit 3, and in August 2026 the Florida Public Service Commission approved the need for it, with operation expected in 2031. A project of that size will generate thousands of construction weld records, vendor data books for pressure parts and piping, and hydrotest packages long before it produces electricity.",
+        "Atlantis claims no work for JEA. The utility's fleet simply illustrates the variety of power records the region produces, from fluidized bed wear surveys to new-build piping examinations, and the variety of mistakes each kind of record can contain."
+      ]
+    },
+    {
+      "h": "Records a Northeast Florida owner typically sends us",
+      "p": [
+        "Requests from this part of the state fall into a few recurring patterns. The list below is drawn from the asset types present in the area, not from any particular client, and it shows the review question each type usually raises."
+      ],
+      "list": [
+        "Fluidized bed boiler outage surveys: waterwall and cyclone-area thickness readings where erosion is patchy and grid coverage decides whether the worst wastage was found",
+        "Combined cycle HRSG inspections: tube and header examinations, attemperator and drain line checks, and piping welds examined to ASME B31.1",
+        "New-build construction packages: radiographs and digital images from licensed contractors, phased array weld data, MT and PT on fittings and supports, with the welder and technician records that go with them",
+        "LNG and cryogenic plant records: weld examinations on stainless and nickel steel piping and on tank components, where the material decides which methods work",
+        "Bulk liquid terminal tanks: API 653 inspection reports, floor scan data, shell and nozzle thickness readings in caustic, acid and fuel service",
+        "Paper mill vessels and piping: thickness surveys on digesters, evaporators and liquor lines, and weld examinations on repairs completed during short outages",
+        "Structural and bridge steel: UT, MT and visual weld records prepared under a fabricator's quality control plan"
+      ]
+    },
+    {
+      "h": "Fluidized bed and steam boiler records",
+      "p": [
+        "Circulating fluidized bed boilers wear differently from pulverized fuel units. Bed material erodes tubes at the refractory interface and in specific zones of the furnace and cyclones, so an ultrasonic thickness survey is only as good as its grid and its access. When we review one, we check where the readings were taken compared with the areas the owner's own history flags, how the surface was prepared before gauging, which probe and calibration block were used for the tube wall range, and whether readings near the replacement threshold were confirmed rather than recorded once and moved past.",
+        "On conventional units and HRSGs the questions shift toward welds and fittings. Repair welds on tubes and headers are examined to the procedures and acceptance criteria the owner's specification names, usually from ASME Section I and B31.1 practice, and the review confirms that the right edition and table were used. MT and PT records are checked for technique, lighting, surface condition and the qualification of the technician on the day. Where eddy current or other electromagnetic tube data is part of the scope, the proposal names a reviewer certified for that method under the contract; our Level III's certifications cover UT, RT, MT, PT and VT and do not extend to eddy current."
+      ]
+    },
+    {
+      "h": "LNG liquefaction at Dames Point and west Jacksonville",
+      "p": [
+        "JAXPORT lists two LNG liquefaction and storage plants in the city. JAX LNG at Dames Point produces more than 120,000 gallons a day and fuels TOTE Maritime's ships, and Eagle LNG's operating plant in west Jacksonville can produce 200,000 gallons a day and, with a holding facility at Talleyrand, serves Crowley; a further Eagle LNG facility near Blount Island is still at the planning stage. Small-scale plants like these have the same inspection needs as larger ones in miniature: stainless or nickel steel process piping, cold boxes, storage tanks and transfer lines, built and maintained under federal and consensus standards for LNG facilities where they apply.",
+        "We make no claim to have worked at either plant. For LNG work in general, reviews tend to focus on whether the examination method suited the material, since austenitic and nickel steel welds respond differently to ultrasonic testing than carbon steel and MT is not usable on austenitic stainless; whether radiographs or digital images from the licensed contractor met the image quality the procedure demanded; and whether penetrant records on stainless components show the right materials and cleaning steps. Construction records for cryogenic piping often reach the owner as large digital packages, and completeness against the weld map is frequently where gaps appear."
+      ]
+    },
+    {
+      "h": "Bulk liquid terminals and the paper mill to the north",
+      "p": [
+        "At the Talleyrand Marine Terminal, JAXPORT describes BWC Terminals as holding more than 336,000 barrels of bulk liquid capacity, with caustic soda its largest product by volume, alongside acids, fertilizer, petroleum products, base oils, biodiesel, wax and food-grade liquids such as molasses and cooking oil. Mixed-service terminals like this one present a particular challenge for tank inspection reports, because the damage mechanisms differ tank by tank: caustic can attack welds and heat-affected zones, acids can thin floors and lower shell courses, and fuel tanks suffer underside floor corrosion. A review checks that the inspection plan and the method chosen for each tank match its service history.",
+        "Just north of the city, Smurfit Westrock's mill at Fernandina Beach in Nassau County makes kraft paper and has an integrated box plant. Kraft mills run digesters, evaporators, recovery and power boilers and long runs of liquor piping, and the company reports an evaporator upgrade, a reconfigured woodyard and a new vacuum washer among its recent projects there. For mills generally, the reports we see most often are thickness surveys on vessels and piping in alkaline service and weld examinations on repairs made during brief annual outages, where schedule pressure is the usual reason a record ends up incomplete."
+      ]
+    },
+    {
+      "h": "Which Florida rules shape a Jacksonville record",
+      "p": [
+        "Several regulators and codes can stand behind a single Northeast Florida report, and the opinion names the ones that applied before judging the work. The table summarises the main ones for the record types above."
+      ],
+      "table": {
+        "head": ["Record type", "Main rules and codes", "What the review checks against them"],
+        "rows": [
+          ["Boilers at plants and mills", "ASME Section I and B31.1; Florida Chapter 554 covers boilers in public assembly locations only; owner and insurer programmes for the rest", "Correct code edition, examination extent on repairs, acceptance criteria and inspector sign-off"],
+          ["Pressure vessels and process piping", "API 510 and API 570 in service; ASME Section VIII and B31.3 for construction and repair", "Thickness data quality, CML coverage, repair examination and the records the owner's inspector needs"],
+          ["Storage tanks", "API 653 in service; API 650 for construction", "Floor scan coverage, prove-up of indications, shell readings and repair weld examination"],
+          ["Radiography in Florida", "Florida Department of Health, Bureau of Radiation Control; Chapter 64E-5, Florida Administrative Code", "Image quality and interpretation of the licensed contractor's radiographs, CR and DR images"],
+          ["Chemical and fuel process safety", "Federal OSHA 29 CFR 1910.119 where threshold quantities apply", "Whether inspection records are documented and follow recognised practice"],
+          ["Bridge and structural steel", "AASHTO/AWS D1.5 for bridges, AWS D1.1 for buildings, FDOT fabrication quality control and assurance", "Scanning patterns, reference levels, indication ratings and technician certification dates"]
+        ]
+      }
+    },
+    {
+      "h": "Radiographs reviewed, never shot",
+      "p": [
+        "Florida has been an NRC Agreement State since 1964, so the Department of Health's Bureau of Radiation Control, rather than the NRC, licenses industrial radiography in Jacksonville. Its rules require radiographers to be certified by a certifying entity after formal instruction and supervised on-the-job training, and they require the radiation safety officer to audit each radiographer and assistant at set intervals. That licensing belongs to the contractor holding the licence.",
+        "Atlantis holds no radiography licence and takes no radiographs at any site in the country. What we offer is a document review of the images the licensed contractor produced: film density or digital signal levels, image quality indicator selection and placement, coverage against the weld map, and whether each indication was interpreted and dispositioned against the right acceptance table. For computed and digital radiography we ask for the original image files and the exposure records, not only exported pictures, because processing settings can hide or exaggerate an indication."
+      ]
+    },
+    {
+      "h": "Digital inspection data, digital reporting and how the review is run",
+      "p": [
+        "Much of what Jacksonville owners receive now is digital inspection data: encoded phased array and TOFD files from new-build welds, CR and DR image sets, thickness grids exported from data loggers, and floor scan files from tank inspections. Summary tables in a PDF can hide a scan that stopped short of the weld root or a thickness grid that skipped a corner of a header. We review the native files alongside the report, and we compare the data with the calibration and setup records that should accompany it.",
+        "Contractors increasingly deliver through digital reporting platforms, so the review also covers the record's history. We look at who acquired, analysed and approved each examination, whether electronic signatures match people who were certified on those dates, whether any data was edited after acquisition, and whether the owner has received an archive it can open for the next inspection's comparison.",
+        "The process itself is straightforward. Atlantis keeps offices in Houston and Hyderabad only, so there is no one in Jacksonville to visit and no need for site access. You send the records through a secure transfer, we confirm the scope in writing, and the reviewers work remotely from what you provide; anything missing is listed in the opinion rather than assumed. UT, RT, MT, PT and VT reviews are led by an ASNT NDT Level III certified in exactly those five methods, working with colleagues whose careers were built in nuclear, maritime, oil and gas and petrochemical settings."
+      ]
+    },
+    {
+      "h": "The verdict, and where the review stops",
+      "p": [
+        "Each review closes with a verdict in one of three forms. Sound means the record supports its conclusions. Deficient in documentation only means the examination itself appears adequate but the paperwork does not prove it, which is usually fixable from the contractor's files. Deficient in disposition means the evidence does not support the accept or reject call, which may need a repeat examination. Every finding is tied to the clause or procedure step and to the specific page, image or file.",
+        "The opinion is deliberately limited. Remaining-life and fitness-for-service assessments stay with the owner's engineer. Acceptance of a boiler, vessel or tank for further service stays with the authorized inspector or the owner's inspection organisation, and Atlantis does not act as inspector of record. Certification of NDT personnel stays with their employer. Within those limits, the review gives the people who carry those responsibilities an independent account of how far the inspection evidence can be trusted.",
+        "To request a review, describe the records and the decision they feed into. We reply within one business day with questions, a proposed scope and a quote."
+      ]
+    }
+  ],
+  "faqs": [
+    {"q": "Can you review a fluidized bed boiler outage survey?", "a": "Yes. We check the thickness grid against the erosion-prone zones, surface preparation, probe and calibration choice, confirmation of low readings, and the technician's certification. The opinion states which readings can be relied on for planning tube replacements and which should be repeated."},
+    {"q": "We are building a combined cycle plant. Can you review construction weld records before turnover?", "a": "Yes. We review radiographs and digital images from the licensed contractor, phased array weld data, and MT and PT records against the weld map and the governing code, and flag missing or inconsistent records before the owner accepts the package."},
+    {"q": "Do you review inspection records from LNG plants?", "a": "Yes, as an independent document and data review. We check that methods suited stainless and nickel steel welds, that image quality met the procedure, and that the records are complete. This is not a claim of work at any particular Jacksonville LNG facility."},
+    {"q": "Can you review tank reports from a terminal storing caustic soda and acids?", "a": "Yes. We review API 653 reports, floor scan data and shell readings and check that each tank's inspection plan and method fitted its service. Minimum thickness decisions and inspection intervals stay with the owner's engineer and the authorized tank inspector."},
+    {"q": "Does Atlantis carry out radiography in Jacksonville?", "a": "No. Atlantis holds no radiography licence and does not shoot radiographs anywhere in the country. We review the radiographs, CR and DR images that the owner's licensed contractor produced."},
+    {"q": "Does Atlantis keep staff or an office somewhere around Jacksonville?", "a": "No. Atlantis's offices are in Houston and Hyderabad. Jacksonville reviews are done remotely from records sent through a secure transfer, and no site visit is needed."},
+    {"q": "Our records are in a contractor's digital reporting platform. Can you work with that?", "a": "Yes. We review the generated reports and the native data, and check signatures, approval steps, edit history and whether the archive delivered to you will open for future comparison."},
+    {"q": "Will the review decide whether a boiler or vessel can stay in service?", "a": "No. That decision stays with the authorized inspector and the owner's engineer, who also own any fitness-for-service or remaining-life calculation. The review tells them how reliable the NDT evidence is."},
+    {"q": "What do you need to start a review from Jacksonville?", "a": "A description of the asset, the records you hold and the decision they support. We reply within one business day with questions, a proposed scope and a quote."}
+  ],
+  "related": [
+    ["/inspection-services-florida", "Inspection services in Florida"],
+    ["/ultrasonic-testing-jacksonville", "Ultrasonic testing in Jacksonville"],
+    ["/inspection/third-party-inspection-jacksonville", "Third-party inspection in Jacksonville"],
+    ["/ndt-training-jacksonville", "NDT training in Jacksonville"],
+    ["/ndt-consulting-florida", "NDT consulting in Florida"],
+    ["/ultrasonic-boiler-tube-inspection", "Ultrasonic boiler tube inspection"],
+    ["/consulting/ndt-consulting-level-iii", "ASNT Level III consulting"],
+    ["/practical-ndt-florida", "Practical NDT simulator in Florida"]
+  ],
+  "sources": [
+    "https://www.powermag.com/topplantnorthside-generating-station-jacksonville-florida",
+    "https://www.power-eng.com/environmental-emissions/jea-to-shut-northside-unit-3-by-the-end-of-2015/",
+    "https://www.utilitydive.com/news/jea-jacksonville-plans-675-mw-gas-plant/758981/",
+    "https://floridadep.gov/air/siting-coordination-office/content/brandy-branch-generating-station",
+    "https://www.news4jax.com/news/local/2026/08/19/florida-regulators-approve-additional-power-for-jeas-157-billion-675megawatt-naturalgas-plant/",
+    "https://www.jaxport.com/wp-content/uploads/2025/07/LNG-Fact-sheet-2025.pdf",
+    "https://www.jaxport.com/?p=22795",
+    "https://www.smurfitwestrock.com/locations/united-states/smurfit-westrock-fernandina-mill",
+    "https://flsenate.gov/Laws/Statutes/2026/Chapter554/All",
+    "https://www.nrc.gov/agreement-states/florida.html",
+    "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-64E-5-434",
+    "https://www.fdot.gov/docs/default-source/programmanagement/Implemented/URLinSpecs/files/Section11.1V1.pdf"
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "title": "NDT Report Validation in Jackson, MS | Independent Review",
+  "description": "Remote, independent review of nuclear, power plant and pipeline NDT reports and digital inspection data from Jackson and central Mississippi.",
+  "h1": "Independent NDT report review for central Mississippi's nuclear, power and pipeline owners",
+  "eyebrow": "Report validation: Jackson, Mississippi",
+  "intro": "Jackson sits at the centre of a part of Mississippi where power generation and gas transmission matter more than heavy processing. A boiling water reactor runs to the south-west near Port Gibson, gas-fired units supply the capital itself, and transmission and distribution lines cross Hinds, Madison and Rankin counties. The NDT records those assets produce, from outage examination packages to girth weld films and thickness surveys, sometimes need a reader who had no part in the work. That is what a report review from Atlantis provides. Atlantis keeps no office, staff or equipment in Jackson: the review is done remotely from Houston and Hyderabad on the records you send.",
+  "highlights": [
+    {
+      "h": "A second opinion that sits outside the contract",
+      "p": "The reviewer did not perform the examination, did not write the procedure and has no stake in whether a weld is accepted or repaired, which is the point of asking."
+    },
+    {
+      "h": "Outage, plant and pipeline records read in their own context",
+      "p": "Nuclear in-service records, fossil plant boiler files and pipeline weld packages answer to different codes; the review starts by fixing which one governs."
+    },
+    {
+      "h": "Digital files opened, not just the summary sheet",
+      "p": "Where the data was captured digitally, the raw scans, images and calibration files are checked against the signed report rather than taken on trust."
+    }
+  ],
+  "sections": [
+    {
+      "h": "The assets around Jackson and the records they leave",
+      "p": [
+        "Central Mississippi's industrial base is quieter than the coast's, but it is not small. It is weighted towards electricity: nuclear generation down the Mississippi River, gas-fired plant within the city, and the transmission networks that move gas into those units and onward to homes and factories. Each kind of asset produces a recognisable family of inspection paperwork, and a report reviewer has to know which family a package belongs to before judging whether it is complete.",
+        "The table below sketches that map. Facilities are named to describe the area's industrial base, not as Atlantis clients, and naming them does not mean their records have been reviewed by us."
+      ],
+      "table": {
+        "head": [
+          "Asset type",
+          "Example in the region",
+          "Records that typically come up for review"
+        ],
+        "rows": [
+          [
+            "Nuclear generation",
+            "Grand Gulf Nuclear Station near Port Gibson, a boiling water reactor licensed to Entergy Operations",
+            "Vendor examination reports for non-safety scope, procedure and personnel packages, UT and PT data from outage work, owner-requested second opinions"
+          ],
+          [
+            "Gas-fired generation",
+            "Entergy Mississippi's Hinds Energy Facility in Jackson",
+            "Boiler and heat recovery tube thickness surveys, high-energy piping weld examinations, outage NDT summaries"
+          ],
+          [
+            "Natural gas transmission and distribution",
+            "Intrastate and interstate lines crossing Hinds, Madison and Rankin counties",
+            "Girth weld radiographs and UT records, construction weld logs, operator qualification evidence, integrity dig reports"
+          ],
+          [
+            "Refining and specialty products",
+            "Ergon, headquartered in Flowood, with its refinery at Vicksburg",
+            "Turnaround inspection reports, vessel and piping thickness data, tank inspection records"
+          ],
+          [
+            "Fabrication and repair shops",
+            "Steel and pipe shops serving utilities and contractors in the metro area",
+            "Weld inspection reports by UT, MT, PT and VT, welder and procedure records"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Grand Gulf and the shape of a nuclear review request",
+      "p": [
+        "Grand Gulf Nuclear Station sits about twenty miles south-west of Vicksburg near Port Gibson. The NRC lists Entergy Operations, Inc. as licensee for the single General Electric Type 6 boiling water reactor and records a renewed operating licence that runs to November 2044. Entergy's own page gives System Energy Resources a ninety per cent share and Cooperative Energy the remaining ten, with commercial operation dating from July 1985. NRC Region IV oversees the station.",
+        "Inspection work on a plant of that kind is governed by the licensee's quality assurance programme, ASME Section XI for in-service inspection of code components and the NRC's incorporation of those code editions by regulation. Atlantis is not on any licensee's Appendix B or NQA-1 approved supplier list and does not claim to be. What we offer a nuclear owner, its contractors or its vendors is an independent technical opinion on a set of records, and the licensee's QA organisation decides how, or whether, to use it.",
+        "In practice that tends to mean non-safety-related scope such as balance-of-plant piping, an owner who wants a second reader on a vendor's examination before accepting it, a contractor preparing its own package for owner audit, or a technical disagreement between two parties over whether an indication was sized and dispositioned correctly. We do not claim any experience at Grand Gulf, and naming it here describes the region, nothing more."
+      ]
+    },
+    {
+      "h": "Gas-fired plant: boiler, HRSG and high-energy piping files",
+      "p": [
+        "Entergy Mississippi bought the Hinds Energy Facility in Jackson in 2012, a natural gas plant the company describes as 450 megawatts. Older steam stations that once served the region, including the Rex Brown station in Jackson itself, are no longer generating, so the city's generation records today come mostly from gas turbine and heat recovery plant rather than from the conventional boilers of the last century.",
+        "Combined cycle and steam plant leave a familiar inspection trail: UT thickness grids on economiser, evaporator and superheater tubes, examinations of high-energy piping welds to ASME B31.1, repair weld records under ASME Section I and the National Board Inspection Code, and outage summaries that try to pull it all into one picture. The weak points in those files are usually continuity and coverage. A thickness reading only says something about wall loss if it was taken on the same grid location as the baseline, with a stated probe, couplant and temperature correction. A weld examination only supports acceptance if the scan plan actually covered the volume the code asks for."
+      ],
+      "list": [
+        "Tube thickness surveys checked for grid continuity, minimum-wall flags and the method used for scale-covered or hot surfaces",
+        "High-energy piping weld reports checked for the governing B31.1 edition, the examination method the code calls for and the acceptance table cited",
+        "Repair records checked against the NBIC repair route the owner chose and the examination it requires",
+        "Outage summaries checked for findings that appear in the data but never reached the summary sheet"
+      ]
+    },
+    {
+      "h": "Pipelines: girth welds, integrity digs and operator records",
+      "p": [
+        "Natural gas transmission and distribution make up the pipeline side of central Mississippi's inspection work. Interstate lines fall to PHMSA directly. Intrastate transmission, distribution, municipal and master-meter systems and jurisdictional gathering lines are inspected by the Pipeline Safety Division of the Mississippi Public Service Commission, which holds a certification agreement with PHMSA and enforces both state and federal pipeline safety rules.",
+        "The NDT records that follow from that work are mostly construction and repair weld records and integrity verification data. Girth weld radiographs and AUT or manual UT records are judged against API 1104 and the operator's construction specification; dig reports carry UT thickness, pit depth and coating notes that feed the operator's integrity decisions. A reviewer looks first at whether the acceptance standard cited is the edition the operator's procedures adopt, then at whether each weld can be traced from the weld map to the film or scan file and back again.",
+        "Atlantis does not run in-line inspection tools, does not calculate remaining strength or remaining life, and does not perform industrial radiography in the United States. Reviewing radiographs, CR and DR images produced by the operator's licensed radiography contractor is a document review, and that is offered."
+      ]
+    },
+    {
+      "h": "Mississippi rules that frame an inspection record",
+      "p": [
+        "Several regulators touch the records produced around Jackson, and a review is easier to act on when it says plainly which rule a deficiency relates to. The summary below covers the ones that come up most often; the owner's own procedures and contracts sit on top of them."
+      ],
+      "table": {
+        "head": [
+          "Area",
+          "Who sets the rule",
+          "What the reviewer checks it against"
+        ],
+        "rows": [
+          [
+            "Boilers and pressure vessels",
+            "Boiler and Pressure Vessel Safety Division of the Mississippi State Department of Health, under the 1974 Boiler and Pressure Vessel Safety Act",
+            "Whether the construction code and repair route cited in the report match the jurisdictional requirements and the owner's programme"
+          ],
+          [
+            "Radioactive materials, including industrial radiography sources",
+            "Mississippi State Department of Health, Division of Radiological Health, an NRC Agreement State programme since 1962",
+            "That radiographs come from a licensed contractor and that the report identifies source, technique and exposure parameters"
+          ],
+          [
+            "Commercial nuclear power",
+            "NRC, Region IV for Grand Gulf",
+            "That the code edition and the licensee's procedure govern; the licensee's QA decides how the opinion is used"
+          ],
+          [
+            "Intrastate gas pipelines",
+            "Mississippi Public Service Commission Pipeline Safety Division, certified with PHMSA",
+            "Construction and repair weld acceptance under the operator's specification and API 1104"
+          ],
+          [
+            "Interstate pipelines",
+            "PHMSA",
+            "The same weld and integrity records, judged against the federal rules the operator follows"
+          ],
+          [
+            "Process plants with covered chemicals",
+            "OSHA process safety management, mechanical integrity element",
+            "That inspection and testing follow recognised good engineering practice and that results are documented"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "The seven checks, applied to a central Mississippi package",
+      "p": [
+        "Every review runs the same seven checks whatever the asset, but the weight each one carries shifts with the record. On a pipeline package, personnel and acceptance-standard checks often decide the outcome; on a power plant thickness survey, technique and traceability usually do. The order below is the order in which the reviewer works, because a failure early on can make later checks moot."
+      ],
+      "list": [
+        "Procedure compliance: the procedure exists, is the revision named in the report, and was approved by the person the written practice requires",
+        "Personnel qualification: each technician's certification was current in the method and level claimed on the date the work was done",
+        "Equipment and calibration: instrument, probe or source, calibration block and calibration interval are identified and in date",
+        "Technique adequacy: angle, frequency, coverage, film or detector type and sensitivity are fit for the geometry and the flaws sought",
+        "Acceptance criteria: the right code, edition and table were applied, and the report says which",
+        "Interpretation and sizing: indications were characterised and sized in a way the data supports",
+        "Completeness and traceability: every weld, location or component in scope can be followed from plan to data to signed result"
+      ]
+    },
+    {
+      "h": "Digital inspection data and digital reporting from the region",
+      "p": [
+        "More of what arrives from central Mississippi is digital than it was a few years ago. Utilities and pipeline operators increasingly receive PAUT and TOFD files, CR plates scanned to image files, DR exposures from flat-panel detectors, and thickness data exported straight from a data logger into a spreadsheet or an inspection management platform. Each of those has its own failure mode, and a review that reads only the PDF summary misses most of them.",
+        "With digital inspection data the reviewer opens the native files where the client can supply them. For phased array that means checking focal laws, gate settings and the encoded scan against the report's claimed coverage. For CR and DR it means looking at the image as acquired, the processing applied and whether an image quality indicator and duplex wire result support the stated sensitivity. For thickness loggers it means confirming that the readings in the report are the readings in the file, with the grid labels intact.",
+        "Digital reporting raises its own questions. When the final report is generated by a platform, who approved the template, and does the electronic signature belong to the person whose certification is listed? Can the report be traced back to the raw data with a clear lineage, or has someone edited a value downstream? A digital NDT report can be cleaner to read than a handwritten one and still be weaker as evidence if that chain is broken."
+      ]
+    },
+    {
+      "h": "When owners and contractors around Jackson ask for an independent review",
+      "p": [
+        "Report review is not a routine step for most owners; it is something they reach for when a decision depends on the records and they are not sure the records will hold. Around Jackson, the triggers we would expect to see are fairly predictable."
+      ],
+      "list": [
+        "Before accepting a vendor's examination package after a plant outage, when the owner's own staff are stretched",
+        "When two contractors or a contractor and an owner disagree about whether an indication is rejectable",
+        "During a pipeline project close-out, when the weld record must be complete before turnover",
+        "When a buyer or lender wants an outside view of the inspection history of an asset changing hands",
+        "Ahead of a regulatory or insurer audit, to find the gaps before someone else does",
+        "When a contractor wants its own reports read by a second Level III before they go to the client"
+      ]
+    },
+    {
+      "h": "How a remote review runs from Jackson",
+      "p": [
+        "You send the records through a secure transfer link: the reports, the procedure, personnel certificates, calibration records and, where they exist, the native data files. We confirm what was received and what is missing, agree the scope and the standard to review against, and come back with a written opinion. Each finding is tied to the clause or procedure step it relates to and to the piece of evidence it is based on, and the package is given one of three verdicts: sound, deficient in documentation only, or deficient in disposition.",
+        "Reviews in UT, RT, MT, PT and VT are led by an ASNT NDT Level III who holds certification in those five methods. Where a package turns on eddy current, acoustic emission, leak testing or another method, the proposal names a reviewer holding the certification your contract calls for. The wider review team draws on people who have worked in nuclear, maritime, oil and gas and petrochemical settings, which helps when a package crosses industries.",
+        "The opinion is ours alone. Atlantis does not act as inspector of record, Authorized Inspector or ANI, does not certify anyone's personnel, and does not carry out fitness-for-service or remaining-life calculations; those decisions stay with the owner's engineer and inspector. We also do not review reports for projects on which Atlantis performed the examination."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Atlantis have staff in Jackson who can collect the records?",
+      "a": "No. Atlantis keeps no office, staff or equipment in Jackson or anywhere else in Mississippi. Records are sent to us electronically and the review is carried out remotely from Houston and Hyderabad."
+    },
+    {
+      "q": "Can you review outage examination records from a nuclear plant?",
+      "a": "We can give an independent technical opinion on records a licensee, contractor or vendor sends us. Atlantis is not on any Appendix B or NQA-1 approved supplier list, so the licensee's QA organisation decides whether and how that opinion is used, typically for non-safety-related scope, vendor oversight or a disputed result."
+    },
+    {
+      "q": "We have girth weld films from a gas line in Rankin County. Can you read them?",
+      "a": "Yes. Reviewing radiographs and digital radiographic images from your licensed contractor is a document review, and we check density or signal-to-noise, image quality indicator results, technique and the API 1104 or specification acceptance applied. We do not shoot radiography in the United States."
+    },
+    {
+      "q": "Which code do you review a power plant tube survey against?",
+      "a": "Whatever governs the asset and the owner's programme: commonly ASME Section I and B31.1 for construction and the National Board Inspection Code for repairs, with the owner's minimum-wall criteria for thickness. The report states which documents were applied."
+    },
+    {
+      "q": "What do you need us to send?",
+      "a": "The reports, the procedure revision used, technician certificates, instrument and probe calibration records, the inspection plan or weld map, and native data files for PAUT, TOFD, CR, DR or thickness loggers where you have them. A short note on the decision the review supports helps us set the scope."
+    },
+    {
+      "q": "Will the review tell us whether a pipe or tube can stay in service?",
+      "a": "No. We judge whether the NDT evidence is sound and correctly dispositioned. Remaining strength, remaining life and fitness-for-service decisions stay with your engineer and inspector."
+    },
+    {
+      "q": "Can you review eddy current data from condenser or exchanger tubes?",
+      "a": "Yes, as data review. Our Level III certification covers UT, RT, MT, PT and VT, so for eddy current the proposal names a reviewer who holds the certification your contract requires."
+    },
+    {
+      "q": "How quickly do you respond after we get in touch?",
+      "a": "We reply within one business day to confirm what is needed and to agree the scope; the proposal then sets out the review plan and a quote."
+    }
+  ],
+  "related": [
+    ["/inspection-services-mississippi", "Inspection services in Mississippi"],
+    ["/ndt-consulting-mississippi", "NDT consulting in Mississippi"],
+    ["/ndt-training-jackson", "NDT training in Jackson"],
+    ["/consulting/ndt-consulting-level-iii", "ASNT Level III consulting"],
+    ["/ultrasonic-boiler-tube-inspection", "Ultrasonic boiler tube inspection"],
+    ["/ultrasonic-testing-power", "Ultrasonic testing for power plants"],
+    ["/ultrasonic-testing-pipeline", "Ultrasonic testing for pipelines"],
+    ["/report-validation/phased-array-data-review-paut", "PAUT data review"]
+  ],
+  "sources": [
+    "https://www.nrc.gov/info-finder/reactors/gg1",
+    "https://www.entergy.com/nuclear/grand-gulf",
+    "https://www.entergy.com/hinds-celebrates-five-years-as-entergy-mississippi-generating-plant",
+    "https://www.entergy.com/legacy-generation-plants-power-mississippi-through-20th-century-beyond",
+    "https://msdh.ms.gov/Page/30,0,193.html",
+    "https://www.nrc.gov/agreement-states/mississippi.html",
+    "https://www.psc.ms.gov/node/77",
+    "https://ergon.com/ergon-celebrates-headquarters-expansion-with-groundbreaking-ceremony-30-07-24/",
+    "https://www.areadevelopment.com/newsItems/3-26-2025/ergon-refining-vicksburg-mississippi.shtml",
+  "https://www.entergy.com/news/entergy-mississippi-purchases-hinds-energy-facility"
+  ]
+}

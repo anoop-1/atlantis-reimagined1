@@ -1099,6 +1099,75 @@
    "kind": "method",
    "key": "pmi",
    "navLabel": "PMI report review"
+  },
+  {
+   "slug": "jackson-ms",
+   "kind": "city",
+   "navLabel": "Report validation in Jackson, MS",
+   "place": "Jackson",
+   "region": "Mississippi",
+   "country": "United States",
+   "label": "MS",
+   "industries": [
+    "nuclear",
+    "power",
+    "pipeline"
+   ]
+  },
+  {
+   "slug": "tampa-fl",
+   "kind": "city",
+   "navLabel": "Report validation in Tampa, FL",
+   "place": "Tampa",
+   "region": "Florida",
+   "country": "United States",
+   "label": "FL",
+   "industries": [
+    "power",
+    "fabrication",
+    "structural"
+   ]
+  },
+  {
+   "slug": "jacksonville-fl",
+   "kind": "city",
+   "navLabel": "Report validation in Jacksonville, FL",
+   "place": "Jacksonville",
+   "region": "Florida",
+   "country": "United States",
+   "label": "FL",
+   "industries": [
+    "power",
+    "fabrication"
+   ]
+  },
+  {
+   "slug": "miami-fl",
+   "kind": "city",
+   "navLabel": "Report validation in Miami, FL",
+   "place": "Miami",
+   "region": "Florida",
+   "country": "United States",
+   "label": "FL",
+   "industries": [
+    "nuclear",
+    "power",
+    "structural"
+   ]
+  },
+  {
+   "slug": "pensacola-fl",
+   "kind": "city",
+   "navLabel": "Report validation in Pensacola, FL",
+   "place": "Pensacola",
+   "region": "Florida",
+   "country": "United States",
+   "label": "FL",
+   "industries": [
+    "petrochem",
+    "power",
+    "fabrication"
+   ]
   }
  ]
 }

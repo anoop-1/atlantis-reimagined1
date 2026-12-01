@@ -1,0 +1,249 @@
+{
+ "title": "NDT Report Validation in Miami, FL | Independent Review",
+ "description": "Remote, independent review of NDT reports and digital inspection data from Miami-Dade: Turkey Point vendors, power, high-rise steel, port cranes, bridges.",
+ "h1": "Independent NDT report review for Miami-Dade and South Florida",
+ "eyebrow": "Report validation · Miami, Florida",
+ "intro": "Miami-Dade produces inspection records for reasons most cities never deal with. A two-unit nuclear plant and a large gas-fired unit share one site at Turkey Point near Homestead. High-rise structural steel is built to the hurricane provisions of the Florida Building Code, and older towers come back for recertification on a fixed calendar. Container cranes work the wharves at PortMiami, and bridges cross Biscayne Bay and the river. When an owner, engineer or contractor needs to know whether an ultrasonic, magnetic particle, penetrant, visual or radiographic report actually supports its conclusion, we read it independently, against its procedure and code, and the whole review is done remotely from the files you send.",
+ "highlights": [
+  {
+   "h": "Read against the document that governed the work",
+   "p": "A weld report for a Brickell tower, a vendor package for a reactor supplier and a crane girder survey each answer to a different code and edition. The opinion names that basis before it judges anything else."
+  },
+  {
+   "h": "Nobody here, nothing to defend",
+   "p": "Atlantis has no office, staff or laboratory in Miami; its offices are in Houston and Hyderabad. We never review an examination we performed, so the verdict carries no commercial interest in either direction."
+  },
+  {
+   "h": "Digital records opened, not just the PDF",
+   "p": "Where a phased array file, a computed radiography image or a thickness grid sits behind the report, we ask for it and check that the digital inspection data and the issued digital report tell the same story."
+  }
+ ],
+ "sections": [
+  {
+   "h": "What Miami-Dade builds, runs and inspects",
+   "p": [
+    "Florida Power & Light's Turkey Point site sits on the shore of Biscayne Bay south of Homestead, at 9700 SW 344 Street. The state's siting records list two nominal 800 MW pressurized water reactors, Units 3 and 4, beside Unit 5, a nominal 1,150 MW natural gas combined cycle unit with four combustion turbines, four heat recovery steam generators and one steam turbine. In September 2024 the NRC restored the expiry dates of the two reactors' subsequent renewed licences to July 2052 for Unit 3 and April 2053 for Unit 4; opponents have continued to challenge the extension in court. NRC Region II, whose regional office is in Atlanta, oversees the plant.",
+    "North of the plant the county is dense urban construction. Downtown, Brickell, Edgewater and the beach cities keep adding towers whose steel, connections and post-tensioned concrete generate inspection paperwork from the mill to the final structural walk-down. Miami International Airport, a major gateway for international air freight, supports cargo handlers and aircraft maintenance hangars. PortMiami handles cruise and container traffic with a fleet of thirteen gantry cranes, six of them super post-Panamax units, according to the county.",
+    "Each of these produces a different kind of record and a different reader for it. That variety is why a report review in Miami starts with a simple question: which rulebook is this document supposed to satisfy?"
+   ]
+  },
+  {
+   "h": "The people who send Miami records for a second reading",
+   "p": [
+    "Requests from South Florida tend to fall into a handful of patterns. Knowing which one applies tells the reviewer where to spend the hours."
+   ],
+   "list": [
+    "A supplier or machine shop assembling a data book for a nuclear customer, wanting the ultrasonic and penetrant records checked before receipt inspection",
+    "A structural engineer of record who has a fabricator's weld inspection reports and wants an independent look before signing off on a submittal",
+    "A condominium association or its engineer whose recertification or milestone work used nondestructive testing and who wants to know what those test reports can and cannot show",
+    "A generating plant or district energy owner accepting outage examination packages from several contractors after a short maintenance window",
+    "A crane owner, terminal operator or insurer reading a girder, sheave or weld survey before a lift season or a renewal",
+    "An attorney, adjuster or buyer weighing an inspection history in a dispute, claim or acquisition"
+   ]
+  },
+  {
+   "h": "Nuclear supply chain and plant records, framed honestly",
+   "p": [
+    "Records tied to a reactor follow commercial nuclear practice: ASME Section III for construction, Section XI for inservice examination and repair, NRC conditions on both, and the licensee's quality programme for accepting supplier documents. The documents that most often benefit from a second reader are vendor certifications for replacement parts, examination reports from outages, modification weld records and heat exchanger tube data.",
+    "Atlantis is not on any licensee's 10 CFR 50 Appendix B or NQA-1 approved supplier list, and we make no claim of experience at Turkey Point. What a Miami vendor, contractor or utility engineer gets is an independent technical opinion: whether the examination followed the procedure the purchase order called up, whether the examiner's certification was valid on the date of the work, whether instruments and reference blocks were traceable, and whether the acceptance criteria came from the edition the contract named. The licensee's quality organisation decides what weight, if any, to give it.",
+    "Tube data from eddy current examination is a separate matter. The ASNT NDT Level III who leads our ultrasonic, radiographic, magnetic particle, penetrant and visual reviews does not hold an eddy current certification, so the proposal names a reviewer whose credentials match what the contract requires for that data."
+   ]
+  },
+  {
+   "h": "Power generation: combined cycle units and the boilers around them",
+   "p": [
+    "A combined cycle unit such as the one at Turkey Point concentrates inspection work in the heat recovery steam generators, the high-energy piping, the steam turbine and the balance of plant. Outage reports arrive as ultrasonic thickness readings on economiser and evaporator tubes, weld examinations on attachment and header welds, magnetic particle and penetrant results on turbine components, and visual reports on supports and hangers. Piping records usually cite ASME B31.1, and the boilers themselves cite Section I.",
+    "Florida's boiler law, chapter 554 of the Florida Statutes, is administered by the Department of Financial Services through a chief boiler inspector, adopts the ASME Boiler and Pressure Vessel Code for new construction, and directs its certificate inspections at boilers in places of public assembly. Insured boilers are inspected by special inspectors from an authorised inspection agency. Our review sits alongside that system, never in place of it: the commissioned inspector, the owner's engineer and the jurisdiction keep their roles, and any remaining-life or fitness-for-service judgement stays with the owner's engineer."
+   ]
+  },
+  {
+   "h": "High-rise steel, recertification and threshold buildings",
+   "p": [
+    "Structural work in Miami-Dade answers to the Florida Building Code, including the high-velocity hurricane zone provisions that apply in Miami-Dade and Broward. The 2023 eighth edition governs permits applied for before the changeover; the ninth edition takes effect on 31 December 2026, and the county has said online submissions received after 4 p.m. on 30 December 2026 fall under the new edition. Weld inspection reports on these projects normally cite AWS D1.1 for building steel and the project specification for the frequency of ultrasonic and magnetic particle testing.",
+    "Florida law also defines threshold buildings. For those, the engineer or architect of record prepares a structural inspection plan that the building department approves before the permit is issued, and the owner engages a special inspector, a licensed engineer or architect, who answers to the enforcing agency. Atlantis does not act as special inspector or threshold inspector, does not sign or seal anything, and is not the engineer of record. What we can do is read the NDT reports that feed that process and tell the engineer whether each one is technically sound.",
+    "Existing buildings bring a second stream. Miami-Dade moved its recertification programme from a 40-year to a 30-year initial review, with structural and electrical reports filed for compliance, and the county describes its rules as stricter than the state milestone inspection under section 553.899. The state statute makes nondestructive testing an option in phase two, at the licensed inspector's discretion, when phase one finds substantial structural deterioration. Those test results, rebound, cover, ultrasonic or otherwise, are attachments to a sealed engineering report; an independent read can tell the engineer whether the testing method, calibration and reporting hold up, but the structural conclusions remain the engineer's."
+   ]
+  },
+  {
+   "h": "Port cranes, bridges and other structural steel",
+   "p": [
+    "PortMiami's gantry cranes and container handling equipment are managed and maintained by Port of Miami Crane Management, Inc., according to the county. Crane structures see fatigue at boom hinge connections, forestays, sill beams and trolley girders, and in salt air the corrosion picture changes quickly. Surveys tend to combine visual reports with magnetic particle testing of welds and ultrasonic thickness readings on members, and the question we answer is whether those reports located, sized and dispositioned indications the way their procedure says.",
+    "Bridges in Miami-Dade are inspected under the federal National Bridge Inspection Standards through the Florida Department of Transportation, whose District Six covers Miami-Dade and Monroe and whose inspection teams are led by certified team leaders. Steel bridge fabrication records usually cite AASHTO/AWS D1.5. Where a fabricator, a consultant or a local agency wants an independent look at the ultrasonic and magnetic particle reports on girders, floor beams or tension members, the review checks them against D1.5 and the contract documents without second-guessing the department's own inspection findings."
+   ]
+  },
+  {
+   "h": "Report types from South Florida and the first thing we test in each",
+   "p": [
+    "Most Miami packages contain several of the documents below. This is where the review usually begins for each one."
+   ],
+   "table": {
+    "head": [
+     "Record",
+     "Typical source",
+     "First check"
+    ],
+    "rows": [
+     [
+      "Ultrasonic weld report (AWS D1.1)",
+      "High-rise steel fabricators and erectors",
+      "Whether the scanning levels and acceptance table match the connection type and the edition on the drawings"
+     ],
+     [
+      "Magnetic particle report",
+      "Crane surveys, structural steel, turbine parts",
+      "Yoke lift check, field direction, surface condition and whether indications were measured before disposition"
+     ],
+     [
+      "Penetrant report",
+      "Nuclear vendors, stainless and nonferrous parts",
+      "Penetrant system, dwell and development times, and material certification for low halogen and sulfur where the contract requires it"
+     ],
+     [
+      "Ultrasonic thickness grid",
+      "HRSG tubes, port structures, tanks",
+      "Calibration on the right material, grid traceable to a drawing, and whether minimum readings were followed up"
+     ],
+     [
+      "Radiographs, CR and DR images",
+      "Owner's licensed radiography contractor",
+      "Image quality indicator placement and sensitivity, density or normalised signal, and interpretation against the right code"
+     ],
+     [
+      "Phased array data file",
+      "Power piping and heavy structural welds",
+      "Scan plan coverage, focal laws, encoder use and whether the reported indications are in the raw file"
+     ],
+     [
+      "Visual inspection report",
+      "Recertification, outages, supports and hangers",
+      "Who examined, under what lighting and access, and whether the report says what was not visible"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "The digital side of a Miami record",
+   "p": [
+    "More of what arrives from Miami now comes as digital inspection data rather than paper: phased array and TOFD files, computed and digital radiography images, thickness grids exported from data loggers, and reports issued from digital reporting platforms with electronic signatures. A digital report can look complete and still be detached from its evidence, for example when the setup file in the raw data does not match the procedure on the cover sheet, or when an image has been processed in a way the procedure does not allow.",
+    "Our report review follows the data lineage. We check that file names, serial numbers and dates line up between raw data and report, that the signature belongs to someone certified on that date, that an edited report shows its revision history, and that viewer software settings used for interpretation are recorded. When the source files cannot be supplied, the opinion says plainly which conclusions rest on the issued report alone."
+   ]
+  },
+  {
+   "h": "Rules a Miami record answers to",
+   "p": [
+    "Florida is an NRC Agreement State. The Department of Health regulates industrial radiography under chapter 64E-5 of the Florida Administrative Code, which sets radiographer training, examination, certification and audit requirements for licensees. Atlantis does not perform industrial radiography in the United States; we review the radiographs, CR and DR images your licensed contractor produced."
+   ],
+   "list": [
+    "NRC Region II for Turkey Point Units 3 and 4, with ASME Section III and Section XI and the licensee's quality programme",
+    "Florida Statutes chapter 554 and the ASME code for boilers, through the chief boiler inspector and authorised inspection agencies",
+    "Florida Building Code, high-velocity hurricane zone provisions, threshold building inspection plans and the county recertification programme",
+    "Florida Statutes section 553.899 milestone inspections for condominium and cooperative buildings of three or more habitable stories",
+    "National Bridge Inspection Standards through FDOT District Six, and AASHTO/AWS D1.5 for steel bridge fabrication",
+    "The Florida Public Service Commission for intrastate gas pipeline safety, under federal PHMSA rules",
+    "OSHA requirements for process safety where covered processes exist, and the plant owner's own inspection programme"
+   ]
+  },
+  {
+   "h": "How a remote review runs from Miami",
+   "p": [
+    "Miami has no Atlantis office, and this work does not need one. You send the report, the procedure it was performed to, the personnel certifications and calibration records, and the raw digital files where they exist, by secure transfer. We confirm the scope, tell you which code and edition we will read it against, and give you a scope and a quote. We reply within one business day.",
+    "The finished opinion runs the same seven checks on every record: procedure compliance, personnel qualification on the date of work, equipment and calibration, technique adequacy, acceptance criteria, interpretation and sizing, and completeness and traceability. Each report receives one of three verdicts, sound, deficient in documentation only, or deficient in disposition, and every finding cites the clause or procedure step and the evidence behind it. Video calls with your engineer or the original contractor can be arranged across the Eastern time zone when a finding needs discussion. Review team members come from nuclear, maritime, oil and gas and petrochemical work, so a question about a reactor vendor's file or a port structure lands with someone who has read that kind of record before."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is there an Atlantis office or inspector in Miami?",
+   "a": "No. Atlantis has offices in Houston and Hyderabad. Every Miami review is carried out remotely from the records you send, and nobody travels to site for it."
+  },
+  {
+   "q": "Can you review records connected with Turkey Point?",
+   "a": "We can give an independent technical opinion on NDT records from vendors, contractors or the plant's own engineers. Atlantis is not an approved nuclear supplier under Appendix B or NQA-1 and claims no experience at the plant, so the licensee's quality organisation decides how to use the opinion."
+  },
+  {
+   "q": "Will you act as threshold inspector or special inspector on a high-rise?",
+   "a": "No. Under Florida law those roles belong to a licensed engineer or architect engaged by the owner and answerable to the building department. We review the NDT reports that support their work and do not sign, seal or certify anything."
+  },
+  {
+   "q": "Can you check the testing in a recertification or milestone report?",
+   "a": "Yes, as a technical read of the nondestructive testing attachments: method, calibration, locations and how results were reported. The structural findings and repair recommendations remain the responsibility of the licensed engineer or architect who sealed the report."
+  },
+  {
+   "q": "Do you take radiographs in Florida?",
+   "a": "No. Radiography in Florida is licensed under the Department of Health's rules, and Atlantis holds no such licence and exposes no film or plates in any US state. We interpret and review radiographs, computed radiography and digital radiography images that a licensed contractor produced."
+  },
+  {
+   "q": "Who reviews eddy current tube data from a power plant?",
+   "a": "The Level III who leads our UT, RT, MT, PT and VT reviews does not hold eddy current certification. For tube data the proposal names a reviewer whose certification matches what your contract requires."
+  },
+  {
+   "q": "Can you say how long a corroded crane member or boiler tube will last?",
+   "a": "No. Remaining-life and fitness-for-service assessments stay with the owner's engineer. We tell you whether the thickness or flaw data you are relying on was gathered and reported correctly."
+  },
+  {
+   "q": "What do we need to send for a digital inspection review?",
+   "a": "The issued digital report, the raw data files, the procedure and scan plan, calibration records and examiner certifications. If the viewer software is unusual, tell us the name and version so the files open the way they were analysed."
+  },
+  {
+   "q": "How do we request a review and a quote?",
+   "a": "Use the form on this page or write to info@atlantisndt.com with a short description of the records and why you need the review. A reply comes within one business day, setting out what we would read and the quote for it."
+  }
+ ],
+ "related": [
+  [
+   "/inspection-services-florida",
+   "Inspection services in Florida"
+  ],
+  [
+   "/ndt-consulting-florida",
+   "NDT consulting in Florida"
+  ],
+  [
+   "/consulting/ndt-consulting-level-iii",
+   "ASNT NDT Level III consulting"
+  ],
+  [
+   "/ndt-training-miami",
+   "NDT training in Miami"
+  ],
+  [
+   "/practical-ndt-florida",
+   "Practical NDT simulator in Florida"
+  ],
+  [
+   "/ultrasonic-testing",
+   "Ultrasonic testing"
+  ],
+  [
+   "/report-validation/phased-array-data-review-paut",
+   "Phased array data review"
+  ],
+  [
+   "/standards/aws-d1-5",
+   "AWS D1.5 bridge welding code"
+  ],
+  [
+   "/standards/aws-d1-1",
+   "AWS D1.1 structural welding code"
+  ]
+ ],
+ "sources": [
+  "https://floridadep.gov/air/siting-coordination-office/content/turkey-point-power-plant",
+  "https://world-nuclear-news.org/articles/turkey-point-subsequent-renewed-licences-reinstated",
+  "https://newsroom.fpl.com/2024-09-18-NRC-Authorizes-FPLs-Turkey-Point-Nuclear-Power-Plant-to-Operate-for-Another-20-Years",
+  "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-010-ii.pdf",
+  "https://m.flsenate.gov/Statutes/553.899",
+  "https://flsenate.gov/Laws/statutes/2022/553.79",
+  "https://cloud.info.miamidade.gov/cornerstone-septemeber-2025",
+  "https://www.gtlaw.com/ar/insights/2026/11/new-florida-building-code-edition-takes-effect-dec-31-2026-permitting-implications-and-key-changes",
+  "https://en.wikipedia.org/wiki/Florida_Building_Code",
+  "https://flsenate.gov/Laws/Statutes/2026/Chapter554/All",
+  "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-64E-5-434",
+  "https://www.miamidade.gov/portmiami/post-panamax-cranes.page",
+  "https://www.fdot.gov/maintenance/inspection.shtm",
+  "https://news.miami-airport.com/aircraft-maintenance-facility-expansion-at-mia-approved/",
+  "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/docs/subdoc/3546/flpsc-2017-gas-program-evaluation.pdf",
+  "https://www.miamidade.gov/resources/economy/building/documents/fbc-ninth-code-change.pdf",
+  "https://www.local10.com/news/local/2026/05/06/miami-waterkeeper-appeals-feds-approval-of-turkey-point-nuclear-power-plants-operating-license/"
+ ]
+}
