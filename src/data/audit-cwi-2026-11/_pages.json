@@ -1224,6 +1224,17 @@
    "st": "AR",
    "citySlug": "little-rock",
    "region": "South Central"
+  },
+  {
+   "family": "cwi",
+   "kind": "city",
+   "mode": "new",
+   "path": "/training/cwi-training-sacramento",
+   "slug": "cwi-training-sacramento",
+   "city": "Sacramento",
+   "st": "CA",
+   "citySlug": "sacramento",
+   "region": "West"
   }
  ]
 }

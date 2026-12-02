@@ -1101,6 +1101,50 @@
    "st": "TX",
    "citySlug": "freeport",
    "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "510",
+   "kind": "city",
+   "path": "/training/api-510-training-port-arthur",
+   "slug": "api-510-training-port-arthur",
+   "city": "Port Arthur",
+   "st": "TX",
+   "citySlug": "port-arthur",
+   "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "570",
+   "kind": "city",
+   "path": "/training/api-570-training-port-arthur",
+   "slug": "api-570-training-port-arthur",
+   "city": "Port Arthur",
+   "st": "TX",
+   "citySlug": "port-arthur",
+   "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "580",
+   "kind": "city",
+   "path": "/training/api-580-training-port-arthur",
+   "slug": "api-580-training-port-arthur",
+   "city": "Port Arthur",
+   "st": "TX",
+   "citySlug": "port-arthur",
+   "region": "Gulf Coast"
+  },
+  {
+   "family": "api",
+   "course": "653",
+   "kind": "city",
+   "path": "/training/api-653-training-port-arthur",
+   "slug": "api-653-training-port-arthur",
+   "city": "Port Arthur",
+   "st": "TX",
+   "citySlug": "port-arthur",
+   "region": "Gulf Coast"
   }
  ]
 }
