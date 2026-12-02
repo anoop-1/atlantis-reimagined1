@@ -228,5 +228,6 @@ export const US_TRAINING_PAGES = {
   "/ndt-training-west-palm-beach": "West Palm Beach, FL", // 2026-11-11
   "/ndt-training-daytona-beach": "Daytona Beach, FL", // 2026-11-11
   "/ndt-training-lincoln-nebraska": "Lincoln, NE", // 2026-11-11
+  "/ndt-training-boise": "Boise, ID", // 2026-11-11
 };
 export const US_TRAINING_PATHS = Object.keys(US_TRAINING_PAGES);

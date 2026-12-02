@@ -7419,6 +7419,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "cedar-rapids", label: "Cedar Rapids" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "boise",
+    city: "Boise",
+    country: "USA",
+    lat: 43.62, lng: -116.2,
+    localContext:
+      "Boise and the wider Treasure Valley employ NDT technicians across several sectors. Micron Technology is building new memory fabs beside its Boise headquarters site, bringing structural steel, process piping and weld inspection work. Food processors, including J.R. Simplot (headquartered in Boise) and Amalgamated Sugar's Nampa factory, run boilers, vessels, refrigeration systems and stainless piping. Idaho Power's Snake River hydro assets and many steel fabricators in Meridian, Nampa and Caldwell add more. Work follows AWS D1.1, ASME and owner specifications, mostly in VT, MT, PT and UT.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Boise employers generally certify technicians under a written practice built on ASNT SNT-TC-1A, setting hours, examinations and vision checks themselves. Construction owners and food processors add their own contractor qualification rules, and military aviation work follows its own maintenance programs. ASNT central certification suits technicians who move between employers, and gamma radiography in Idaho falls under NRC licensing.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 50,000–65,000/year",
+      levelII: "USD 70,000–98,000/year",
+      levelIII: "USD 115,000–162,000/year",
+      usdReference: "USD 70,000–98,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "idaho-falls", label: "Idaho Falls" },
+      { slug: "salt-lake-city", label: "Salt Lake City" },
+      { slug: "spokane", label: "Spokane" },
+      { slug: "portland", label: "Portland" },
+      { slug: "richland", label: "Richland" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────

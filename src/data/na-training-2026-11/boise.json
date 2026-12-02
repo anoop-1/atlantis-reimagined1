@@ -1,0 +1,15 @@
+{
+  "slug": "boise",
+  "lat": 43.62,
+  "lng": -116.2,
+  "localContext": "Boise and the wider Treasure Valley employ NDT technicians across several sectors. Micron Technology is building new memory fabs beside its Boise headquarters site, bringing structural steel, process piping and weld inspection work. Food processors, including J.R. Simplot (headquartered in Boise) and Amalgamated Sugar's Nampa factory, run boilers, vessels, refrigeration systems and stainless piping. Idaho Power's Snake River hydro assets and many steel fabricators in Meridian, Nampa and Caldwell add more. Work follows AWS D1.1, ASME and owner specifications, mostly in VT, MT, PT and UT.",
+  "certPathwayNote": "Boise employers generally certify technicians under a written practice built on ASNT SNT-TC-1A, setting hours, examinations and vision checks themselves. Construction owners and food processors add their own contractor qualification rules, and military aviation work follows its own maintenance programs. ASNT central certification suits technicians who move between employers, and gamma radiography in Idaho falls under NRC licensing.",
+  "salaryFrom": "idaho-falls",
+  "siblings": [
+    "idaho-falls",
+    "salt-lake-city",
+    "spokane",
+    "portland",
+    "richland"
+  ]
+}
