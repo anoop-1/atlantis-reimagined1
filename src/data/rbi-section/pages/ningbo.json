@@ -1,0 +1,346 @@
+{
+  "title": "RBI in Ningbo: Zhenhai, Daxie and the Petrochemical Zone",
+  "description": "Remote risk-based inspection support for Ningbo refineries, olefins units, chemical plants and tank terminals, set beside TSG 21 and GB/T 26610.",
+  "h1": "Risk-based inspection for Ningbo's refineries, chemical plants and liquid terminals",
+  "eyebrow": "Risk-based inspection in China",
+  "intro": "Ningbo holds two refineries of China's national oil companies, a state-level chemical zone on Hangzhou Bay, chemical producers in Beilun and some of the busiest liquid berths on the Chinese coast. This page is for integrity, inspection and corrosion engineers at those sites, and for international shareholders who sit on their boards. It covers the asset mix, the damage mechanisms that a large refinery, its crackers and the surrounding chemical plants push up a risk register, how China's statutory inspection and RBI rules frame the work, and how Atlantis supports the owner with a remote study that sits beside the statutory system.",
+  "highlights": [
+    {
+      "h": "Engineering for the owner",
+      "p": "Statutory RBI in China is done by qualified inspection institutions. The Atlantis study prepares the owner's side of that work: loops, damage mechanisms, inspection effectiveness and a data-gap log, labelled as owner's engineering so nobody confuses it with a statutory conclusion."
+    },
+    {
+      "h": "Several plants on one estuary",
+      "p": "Zhenhai, Daxie and Beilun each have their own unit mix and their own exposure to the sea. The study treats a refinery train, a heavy-oil olefins unit and an isocyanates plant as different problems instead of applying one refinery template to everything."
+    },
+    {
+      "h": "Tanks and berths included",
+      "p": "Atmospheric tanks sit outside the pressure equipment codes. Crude, product and chemical tanks at the complexes and terminals can be planned on a risk basis under the owner's procedure, with API 653 where the owner adopts it."
+    }
+  ],
+  "sections": [
+    {
+      "id": "ningbo-sites",
+      "h": "The plants and terminals around the Yong River mouth",
+      "p": [
+        "Ningbo sits where the Yong River meets the sea, at the southern side of Hangzhou Bay, and its process industry falls into three areas a few kilometres apart. Zhenhai, on the north bank of the river mouth, is home to Sinopec Zhenhai Refining and Chemical, usually shortened to ZRCC, and to the Zhejiang Ningbo Petrochemical Industrial Base around it. Beilun, south of the river, carries the main container and bulk port and a cluster of chemical producers. Daxie Island, to the east, holds a CNOOC refinery and large crude storage with deep-water oil berths.",
+        "ZRCC is Sinopec's integrated refining and chemical company at the base. Its second-phase expansion, completed on 19 December 2024, raised crude capacity to 40 million tonnes a year and brought eighteen new production units, among them atmospheric distillation, catalytic cracking, polypropylene and propane dehydrogenation. Ethylene capacity stands at 2.2 million tonnes a year. Sinopec puts the total refining capacity of the base above 50 million tonnes a year.",
+        "On Daxie Island, CNOOC completed a refining and chemicals integration project in August 2025 built around a unit that converts heavy oil directly into polymer-grade ethylene and propylene, with a stated output of 1.2 million tonnes a year. Reuters reported in March 2025 that the upgrade added a 120,000 barrel a day crude unit and raised the refinery's crude capacity by half, to about 240,000 barrels a day, while a smaller crude unit was mothballed.",
+        "The Ningbo Petrochemical Economic and Technological Development Zone, founded in 1997 and a state-level zone since 2010, covers a planned 40 square kilometres on the south bank of Hangzhou Bay next to the refinery. Its tenants include LG Yongxing, Daicel, Juhua and Nouryon, the former AkzoNobel specialty chemicals business, whose Ningbo site makes chelates, ethylene amines, cellulosic derivatives, organic peroxides and surfactants. In Beilun, Formosa Plastics runs an ABS and polystyrene plant beside the port, and Wanhua Chemical operates MDI units in the city. Vopak runs a chemical terminal at Zhenhai port, within twenty kilometres of the petrochemical zone, with seven barge berths, seven ship berths and tanks of a few hundred to several thousand cubic metres."
+      ]
+    },
+    {
+      "id": "ningbo-units",
+      "h": "Where risk usually concentrates, site by site",
+      "p": [
+        "The table is a starting point for the damage mechanism workshops at a Ningbo site, not a ranking. Actual results depend on the crude slate, the operating windows and the inspection history the owner supplies.",
+        "Two points follow from it. A complex as large as Zhenhai needs equipment grouping and screening before any item-by-item assessment, or the workshops never finish. And the newest units, commissioned in 2024 and 2025, have little in-service history: their first RBI rests on design data, construction records and baseline thickness readings, and the study says plainly that their probability of failure is estimated from susceptibility, not from measured rates."
+      ],
+      "table": {
+        "head": [
+          "Site or unit family",
+          "Items that usually carry the risk",
+          "Mechanisms to screen first"
+        ],
+        "rows": [
+          [
+            "Zhenhai crude and vacuum trains",
+            "Furnace outlets, transfer lines, vacuum column internals and bottoms, overhead condensers and drums",
+            "High-temperature sulfidation, naphthenic acid corrosion with higher-acid crudes, overhead hydrochloric acid and ammonium chloride attack"
+          ],
+          [
+            "Zhenhai hydroprocessing and sulfur recovery",
+            "Reactor effluent exchangers and air coolers, cold separators, amine regenerators, sour water strippers",
+            "Ammonium bisulfide corrosion, wet hydrogen sulfide blistering and cracking, high-temperature hydrogen attack in susceptible steels, amine cracking"
+          ],
+          [
+            "Catalytic cracking at Zhenhai and the Daxie olefins unit",
+            "Reactor and regenerator internals, cyclones, flue gas lines, main fractionator bottoms and overhead, wet gas compression",
+            "Erosion and refractory loss, high-temperature creep and graphitisation, carbonate cracking, polythionic acid cracking of austenitic parts at shutdown"
+          ],
+          [
+            "Steam crackers and propane dehydrogenation",
+            "Radiant coils and transfer line exchangers, quench and caustic wash towers, cold sections",
+            "Carburisation and creep in coils, caustic cracking, low-temperature embrittlement on depressuring, metal dusting in the hottest areas"
+          ],
+          [
+            "Chemical zone and Beilun producers",
+            "Reactors, solvent and monomer recovery, chlorinated and acidic streams, insulated stainless columns",
+            "Chloride cracking of austenitic steel, acid corrosion, under-deposit attack; many polymer trains are mild service"
+          ],
+          [
+            "Terminals and tank farms",
+            "Crude and product tank floors and annular plates, floating roofs, jetty headers and loading arms",
+            "Soil-side and product-side floor corrosion, atmospheric corrosion in salt spray, corrosion at supports and under insulation on heated lines"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ningbo-climate",
+      "h": "Estuary air, typhoon rain and corrosion under insulation",
+      "p": [
+        "Ningbo has a humid subtropical climate. Summers are hot and wet, a plum rain season in early summer keeps insulation damp for weeks, and typhoons pass close enough in late summer to drive rain sideways into jacketing seams and box-ups. The estuary and the bay add chloride, so external damage is rarely a footnote in a Ningbo register.",
+        "For carbon steel the question is corrosion under insulation in the temperature band where moisture stays liquid, and especially on lines that cycle in and out of it: intermittent steam tracing, standby pumps, relief headers and lines that heat up only during regeneration. For insulated austenitic stainless steel, which is common in the chemical zone and in aromatics and recovery sections, external chloride stress corrosion cracking is a separate population with its own techniques and should be ranked on its own rather than as a variant of carbon steel corrosion under insulation.",
+        "Typhoon season also affects inspection planning in a practical way. Scaffold-heavy external surveys on tall columns and flare stacks are best scheduled outside the months when high winds stop work at height, and the study can mark which recommendations depend on access that the weather may interrupt."
+      ]
+    },
+    {
+      "id": "ningbo-rules",
+      "h": "TSG 21, pressure piping rules and the GB/T 26610 series",
+      "p": [
+        "Pressure vessels, pressure piping and boilers at Ningbo sites are special equipment under Chinese law. Stationary vessels follow TSG 21, whose RBI route places the analysis, the inspection strategy and the RBI report with an inspection institution approved by the national authority, after the user has met the code's management and records conditions. Industrial pressure piping has followed TSG 31-2025, the Safety Technology Regulation for Industrial Pressure Pipe, since 1 January 2026, when it replaced TSG D0001-2009 and the periodic inspection regulation TSG D7005-2018. The China page explains the TSG 21 route in detail; this section adds what matters locally.",
+        "The national method standard for that work is GB/T 26610, a five-part series on risk-based inspection of pressure equipment systems. Its parts deal with basic requirements and the implementation procedure, inspection strategies, qualitative risk analysis, and quantitative analysis of failure probability and of failure consequences; Part 1 was revised in 2022. A qualified institution working at a Ningbo site will normally work to it.",
+        "For an owner, the practical value of knowing the series is alignment. If the owner's own engineering uses API RP 571 damage mechanism names, API RP 581 effectiveness categories and a group risk matrix, the study can record how each of those maps onto the terms the institution will use, so data prepared for the owner can be handed over without rework.",
+        "Atmospheric storage tanks fall outside the pressure equipment codes. In Ningbo they are inspected under national and industry tank standards, hazardous chemicals rules and the owner's own procedures, which leaves the owner more room to adopt risk-based tank planning on its own initiative."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/china",
+          "RBI in China and the TSG 21 route"
+        ],
+        [
+          "/standards/api-580",
+          "API 580 explained"
+        ],
+        [
+          "/standards/api-581",
+          "API 581 explained"
+        ]
+      ]
+    },
+    {
+      "id": "ningbo-support",
+      "h": "What the remote study prepares for a Ningbo owner",
+      "p": [
+        "Atlantis is not an inspection institution in China and does not carry out statutory inspection there. Its study is engineering support for the owner. In Ningbo that work usually takes one or more of the forms below, chosen to fit what the site already has.",
+        "Each output is labelled as the owner's engineering. Statutory inspection dates, safety grades and RBI conclusions come from the authorised institutions and are copied into the study's records only as references."
+      ],
+      "list": [
+        "Readiness review before a site applies for the TSG 21 RBI route: completeness of equipment records, process data and inspection history against the code's conditions, with a prioritised data-gap log.",
+        "Corrosion loops and damage mechanism assignment to API RP 571 for a unit or a whole site, with integrity operating windows to API RP 584 for the variables that drive the main mechanisms.",
+        "Baseline RBI for newly commissioned units, built from design and construction records, so the first periodic inspection targets the mechanisms that matter rather than a general survey.",
+        "Inspection effectiveness grading of past campaigns, item by item, showing which records actually demonstrate condition for each mechanism.",
+        "Risk-based plans for atmospheric tanks, jetty lines and utilities outside the pressure equipment codes, under the owner's procedure and API 653 where the owner adopts it.",
+        "A crosswalk between a shareholder's API RP 580 or API RP 581 register and the statutory record, so group reporting and Chinese compliance describe the same equipment."
+      ]
+    },
+    {
+      "id": "ningbo-new-units",
+      "h": "First RBI for units commissioned in 2024 and 2025",
+      "p": [
+        "Both the Zhenhai expansion and the Daxie olefins project put large amounts of new equipment into service within a year of each other. New units are often left out of RBI until their first statutory inspection, which wastes the one moment when design intent, fabrication records and a clean baseline are all available at once.",
+        "A first RBI for a new unit works from the heat and material balance, the materials selection diagrams, equipment datasheets and the manufacturers' data reports. Damage mechanisms are assigned from design conditions and checked against early operating data, and probability of failure is set from susceptibility because no measured corrosion rate exists yet. The study then specifies where baseline thickness readings and condition records are needed so that the second assessment can use real rates.",
+        "Commissioning upsets matter more than in a mature unit. Start-up excursions, off-specification feed, wet start-ups and early water washing can initiate damage before steady operation begins. The study asks for commissioning logs and event records and flags items whose early history suggests an inspection sooner than the design basis alone would indicate.",
+        "The heavy-oil olefins unit on Daxie deserves particular care because published detail on its process route is limited. Its damage review starts from CNOOC's own process description and design documents rather than from assumptions borrowed from a conventional catalytic cracker, and any mechanism assigned by analogy is marked as such until inspection confirms it."
+      ]
+    },
+    {
+      "id": "ningbo-tanks",
+      "h": "Tank farms on reclaimed and coastal ground",
+      "p": [
+        "Crude storage on Daxie Island, the tank farms inside the Zhenhai base and the chemical terminals at Zhenhai port and in Beilun span very different equipment: large-diameter floating-roof crude tanks, fixed-roof intermediate and product tanks, small stainless and lined tanks for chemicals, and pressurised spheres for liquefied gases. The spheres are pressure vessels and stay within TSG 21. The atmospheric tanks are where risk-based planning gives the owner the most freedom.",
+        "Much of the ground near the shore is soft coastal or reclaimed land with a high water table. Foundation settlement, water ingress under the bottom and soil-side corrosion of floor plates are therefore central to the probability of failure for the larger tanks, and the study asks for settlement surveys and cathodic protection records alongside floor scan data. Product-side corrosion under water bottoms and sludge, roof drains that must cope with heavy rain, and seals and pontoons stressed by typhoon winds complete the picture.",
+        "For chemical tanks the drivers shift to product compatibility, lining condition and the temperature and moisture in vapour spaces. The study records the product history of each tank, because a tank that has changed service several times may carry damage from a product it no longer stores. Where the owner follows API 653, internal intervals can be set by a risk-based assessment that meets that standard's conditions, including validation and a review at least every ten years."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/storage-tank-rbi",
+          "Storage tank RBI"
+        ],
+        [
+          "/standards/api-653",
+          "API 653 explained"
+        ],
+        [
+          "/corrosion-mapping",
+          "Corrosion mapping"
+        ]
+      ]
+    },
+    {
+      "id": "ningbo-delivery",
+      "h": "Running the study remotely from Hyderabad and Houston",
+      "p": [
+        "The study is delivered remotely. Ningbo keeps Beijing time, so workshops sit in the late morning and afternoon there, which is the working morning and midday in Hyderabad. Houston picks up review and model work overnight Ningbo time. A typical study runs as a data request, a series of video workshops by unit or loop, an interim register for the owner's comments, and a final report with plans and a data-gap log.",
+        "Workshops are in English, normally with the owner's bilingual engineers in the room, and Chinese equipment tags and document numbers are kept exactly as they appear in the owner's systems. Where data must stay inside China under the owner's rules, the team works through screen-shared reviews, summary sheets or redacted extracts and records which form of each document was used.",
+        "No travel is needed. Items that have to be seen on the plant, such as insulation condition at a damaged section, injection point arrangements, dead legs or tank annular plates, go on a verification list for the owner's inspectors or for raising with the inspection institution during a periodic inspection. Findings return to the register before plans are issued, and interval decisions stay with the owner's inspection authority or the statutory body that holds them. If damage needs an engineering assessment, that remains with the owner's engineer; fitness-for-service assessment is not part of the Atlantis service."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/remote-rbi",
+          "How a remote RBI study works"
+        ],
+        [
+          "/inspection/risk-based-inspection/damage-mechanism-review",
+          "Damage mechanism review"
+        ]
+      ]
+    }
+  ],
+  "codes": [
+    "Law of the People's Republic of China on Special Equipment Safety",
+    "TSG 21-2016 Supervision Regulation on Safety Technology for Stationary Pressure Vessels",
+    "TSG 31-2025 Safety Technology Regulation for Industrial Pressure Pipe (from 1 January 2026)",
+    "GB/T 26610 risk-based inspection of pressure equipment systems (five parts)",
+    "API RP 580 and API RP 581 (where the owner or shareholder adopts them)",
+    "API RP 571 (damage mechanisms)",
+    "API RP 584 (integrity operating windows)",
+    "API 653 (atmospheric storage tanks, where adopted)",
+    "ASME PCC-3 (risk-based inspection planning)"
+  ],
+  "deliverables": [
+    "Readiness review against the TSG 21 RBI route conditions, with a data-gap log",
+    "Corrosion loops and damage mechanism basis to API RP 571",
+    "Baseline RBI for newly commissioned units",
+    "Inspection effectiveness grading of past campaigns",
+    "Risk-based plans for atmospheric tanks, jetty lines and utilities",
+    "Crosswalk between a group API RP 580 register, GB/T 26610 terms and the statutory record",
+    "Verification list for the owner's inspectors"
+  ],
+  "industries": [
+    "Integrated refining and petrochemicals",
+    "Heavy oil to olefins",
+    "Isocyanates, polymers and specialty chemicals",
+    "Crude, product and chemical terminals",
+    "Joint ventures with international shareholders"
+  ],
+  "faqs": [
+    {
+      "q": "Can the Atlantis study replace the qualified institution's RBI at a Ningbo plant?",
+      "a": "No. Under TSG 21 the RBI analysis, strategy and report for stationary pressure vessels come from an inspection institution approved by the national authority, and the user files the conclusion with the registration authority. The Atlantis study is the owner's own engineering: it organises the data, damage mechanisms and inspection history that the institution will need, and helps the owner understand and challenge the results."
+    },
+    {
+      "q": "Which Chinese standard do qualified institutions use for RBI?",
+      "a": "The national series is GB/T 26610, in five parts covering the basic requirements and procedure, inspection strategies, qualitative risk analysis, and quantitative analysis of failure probability and failure consequences. The study can map an owner's API RP 581 terms and risk matrix onto the categories the institution will use, so the owner's data can be handed over without being reworked."
+    },
+    {
+      "q": "Is it worth doing RBI on units that only started up in 2024 or 2025?",
+      "a": "Usually yes. A first assessment built from design and construction records sets the right baseline readings and focuses the first periodic inspection on credible mechanisms. Without measured corrosion rates the probability of failure rests on susceptibility, and the report says so. The second assessment then replaces those estimates with rates from real data."
+    },
+    {
+      "q": "How is the heavy-oil olefins unit on Daxie handled?",
+      "a": "From the operator's own process description and design documents. Published detail on the conversion route is limited, so the study does not simply copy a catalytic cracker's damage list. Any mechanism assigned by analogy with other cracking units is marked as an assumption, and the verification list asks for the inspections that will confirm or remove it."
+    },
+    {
+      "q": "What makes corrosion under insulation a priority in Ningbo?",
+      "a": "A long humid summer, an early-summer rainy season, typhoon rain and chloride from the bay and estuary all keep insulation wet and contaminated. Carbon steel cycling through the wet temperature band and insulated austenitic stainless steel exposed to chlorides are the two populations the study ranks first, each with its own inspection techniques and coverage."
+    },
+    {
+      "q": "Do the TSG codes apply to our tank terminal?",
+      "a": "Pressurised spheres and bullets for liquefied gases are pressure vessels and fall under TSG 21. Atmospheric crude, product and chemical tanks do not; they follow national and industry tank standards, hazardous chemicals rules and the operator's procedures. That gives a terminal operator room to plan tank inspection on a risk basis, for example to API 653 if the operator adopts it."
+    },
+    {
+      "q": "Our drawings cannot leave China. Can the study still run?",
+      "a": "In most cases. The team can review documents by screen share on the owner's systems and work from summary data sheets or redacted extracts, recording which form of each document it relied on. The owner's legal and compliance teams should confirm what may be shared outside China before the data request is answered."
+    },
+    {
+      "q": "Will anyone from Atlantis need to visit the site?",
+      "a": "The study is built to need no travel. Anything that must be checked on the equipment goes on a verification list for the owner's inspectors, or for raising with the inspection institution during its periodic inspection, and the findings are fed back into the assessment before plans are issued."
+    },
+    {
+      "q": "Who approves the inspection dates that come out of the study?",
+      "a": "For pressure equipment, statutory dates and RBI conclusions stay with the authorised institutions under TSG 21. For equipment outside the codes, such as atmospheric tanks, the owner's inspection authority approves intervals under its own procedure. Atlantis recommends and documents; it does not act as inspector of record or as an inspection institution."
+    }
+  ],
+  "related": [
+    [
+      "/inspection/risk-based-inspection/china",
+      "RBI in China"
+    ],
+    [
+      "/inspection/risk-based-inspection",
+      "Risk-based inspection services"
+    ],
+    [
+      "/inspection/risk-based-inspection/remote-rbi",
+      "How a remote RBI study works"
+    ],
+    [
+      "/inspection/risk-based-inspection/damage-mechanism-review",
+      "Damage mechanism review and corrosion loops"
+    ],
+    [
+      "/inspection/risk-based-inspection/pressure-vessel-rbi",
+      "Pressure vessel RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/piping-rbi",
+      "Piping RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/storage-tank-rbi",
+      "Storage tank RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/quantitative-rbi-api-581",
+      "Quantitative RBI to API 581"
+    ],
+    [
+      "/standards/api-571",
+      "API 571 damage mechanisms"
+    ],
+    [
+      "/standards/api-584",
+      "API 584 integrity operating windows"
+    ],
+    [
+      "/contact",
+      "Contact Atlantis"
+    ]
+  ],
+  "sources": [
+    {
+      "fact": "ZRCC second-phase expansion: refinery 40 Mt/yr, ethylene 2.2 Mt/yr, 18 production units incl. atmospheric distillation, catalytic cracking, polypropylene, PDH; base refining capacity above 50 Mt/yr (superlative 'largest' removed from page)",
+      "url": "https://www.textileworld.com/textile-world/2025/01/sinopec-completes-construction-of-chinas-largest-petrochemical-industrial-base/"
+    },
+    {
+      "fact": "ZRCC expansion completed 19 December 2024 (crude capacity +17 Mt/yr to 40 Mt/yr; 18 new units; existing ethylene 2.2 Mt/yr)",
+      "url": "https://ogj.com/refining-processing/petrochemicals/article/55251975/sinopecs-zrcc-completes-ningbo-integrated-refinery-and-petrochemical-expansion"
+    },
+    {
+      "fact": "CNOOC Daxie Petrochemical project in Ningbo completed: heavy oil direct conversion to 1.2 Mt/yr polymer-grade ethylene and propylene",
+      "url": "https://www.chinadaily.com.cn/a/202508/26/WS68ad0fa5a3108622abc9d240.html"
+    },
+    {
+      "fact": "Reuters (March 2025, via Baird Maritime): Daxie upgrade adds a 120,000 bpd crude unit, raising crude capacity 50% to 240,000 bpd; a smaller crude unit mothballed",
+      "url": "https://www.bairdmaritime.com/shipping/ports/after-27b-ningbo-upgrade-chinas-cnooc-to-launch-refinery-expansion"
+    },
+    {
+      "fact": "Ningbo Petrochemical Economic and Technological Development Zone: south bank of Hangzhou Bay, 40 sq km planned, est. Nov 1997, provincial 2006, state-level 2010; tenants Akzo Nobel, LG Yongxing, Daicel, Juhua, ZRCC",
+      "url": "https://govt.chinadaily.com.cn/s/201812/20/WS5c524a5f498e27e338037ec3/ningbo-petrochemical-economic-technological-development-zone.html"
+    },
+    {
+      "fact": "Nouryon (formerly AkzoNobel Specialty Chemicals) Ningbo site: chelates, ethylene amines, cellulosic derivatives, organic peroxides, surfactants",
+      "url": "https://nouryon.com/news-and-events/news-overview/2018/AkzoNobel-Specialty-Chemicals-celebrates-10-years-at-Ningbo-site"
+    },
+    {
+      "fact": "Formosa Plastics (Ningbo): Beilun district next to Beilun Port; ABS resin and polystyrene",
+      "url": "https://govt.chinadaily.com.cn/s/201903/18/WS5c8ef7f9498e27e33803a7b5/formosa-plastics-ningbo-co-ltd.html"
+    },
+    {
+      "fact": "Wanhua Chemical operates MDI units (400,000 t/yr and 800,000 t/yr) at its Ningbo complex in Zhejiang",
+      "url": "https://www.argusmedia.com/pt/news-and-insights/latest-market-news/2526092-china-s-wanhua-restarts-ningbo-mdi-unit"
+    },
+    {
+      "fact": "Vopak Terminal Ningbo: Zhenhai port, within 20 km of the Ningbo petrochemical zone, chemicals, 7 barge berths and 7 vessel berths, tanks 250 to 5,500 cbm",
+      "url": "https://www.vopak.com/terminals/vopak-terminal-ningbo"
+    },
+    {
+      "fact": "Daxie oil terminal (300,000-ton class) operational from October 2009; PetroChina crude storage on Daxie",
+      "url": "https://tankterminals.com/news/daxie-oil-terminal-begins-operations-in-ningbo/"
+    },
+    {
+      "fact": "GB/T 26610 series: Part 1 basic requirements and implementation procedure, GB/T 26610.1-2022 replaced the 2011 edition; editions of the other parts not confirmed, so the page states only Part 1's revision",
+      "url": "https://www.chinesestandard.net/Related.aspx/GBT26610.1-2022"
+    },
+    {
+      "fact": "TSG 21 RBI route and national framework (from the China page)",
+      "url": "https://bwc.shutcm.edu.cn/_upload/article/files/a5/09/6bdb99e94565bbac26468c785e58/64123017-682d-4e66-84d8-d3632952e8f4.pdf"
+    },
+    {
+      "fact": "TSG 31-2025 issued 15 Oct 2025, implemented 1 Jan 2026, replaces TSG D0001-2009 and TSG D7005-2018",
+      "url": "https://www.codeofchina.com/standard/TSG31-2025.html"
+    }
+  ]
+}

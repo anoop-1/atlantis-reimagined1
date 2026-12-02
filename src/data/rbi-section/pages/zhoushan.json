@@ -1,0 +1,334 @@
+{
+  "title": "RBI in Zhoushan: Yushan Island Refinery, Oil and LNG Storage",
+  "description": "Risk-based inspection for Zhoushan's island refinery, crude and bunker fuel tank farms and LNG terminal, organised remotely around China's TSG rules.",
+  "h1": "Risk-based inspection for the Zhoushan archipelago's refinery, tank islands and LNG terminal",
+  "eyebrow": "Risk-based inspection in China",
+  "intro": "Zhoushan is an archipelago off the Zhejiang coast where crude arrives by very large tanker, is stored on several islands, is refined on Yushan Island and leaves again as fuels, chemicals and marine bunker fuel. LNG is received and stored here too. This page is written for the integrity, inspection and terminal engineers who look after that equipment. It sets out what sits on the islands, which damage mechanisms the sea and the crude slate bring, how China's special equipment codes treat vessels, piping and tanks, and how Atlantis runs an RBI study for a Zhoushan facility remotely, as engineering support for the owner.",
+  "highlights": [
+    {
+      "h": "Salt air on every island",
+      "p": "No unit in Zhoushan is far from the sea. Chloride deposits, driving typhoon rain and long humid summers make external corrosion and corrosion under insulation rank alongside process damage, so the study gives the outside of the plant the same rigour as the inside."
+    },
+    {
+      "h": "Storage that dwarfs the units",
+      "p": "Island tank farms for crude, refined products and bonded marine fuel hold far more steel than any single process unit. Tank floors on reclaimed ground and floating roofs in typhoon weather get their own risk logic rather than being treated as an appendix to the refinery."
+    },
+    {
+      "h": "Owner's engineering, not a statutory report",
+      "p": "Statutory inspection and the formal RBI route in China belong to authorised inspection institutions. The remote study prepares the owner's data, damage basis and plans so that work starts from a sound record, and it says plainly what it is."
+    }
+  ],
+  "sections": [
+    {
+      "id": "zhoushan-assets",
+      "h": "What sits on the Zhoushan islands",
+      "p": [
+        "The refining centre of gravity is the Zhoushan Green Petrochemical Base on Yushan Island, where Zhejiang Petroleum and Chemical, known as ZPC, runs an integrated refinery and petrochemical complex. Rongsheng Petrochemical holds 51 percent of ZPC, and Saudi Aramco supplies Arabian crude to the complex under a long-term agreement. The first phase came into service at the end of 2018, and a second phase, brought on stream in stages, had nearly doubled the site's refining and production capability by the end of 2022. Building continues: in September 2026 Lummus and Clariant announced that ZPC had chosen their technology for a new propane dehydrogenation unit, and an adipic acid plant is also part of the site.",
+        "Around the refinery, Zhoushan has become one of China's main oil storage and marine fuel centres within the China (Zhejiang) Pilot Free Trade Zone. Local figures reported in November 2025 put oil storage capacity at about 38 million cubic metres, with bonded storage above 22 million cubic metres, and bonded marine fuel supply at just over six million tonnes in the first nine months of that year. The archipelago also hosts a national strategic crude reserve base, built with 100,000 cubic metre tanks and served by berths able to take tankers of up to 300,000 tonnes, and ENN's Zhoushan LNG receiving terminal, whose third phase brings it to eight full-size storage tanks.",
+        "For an RBI programme this means four quite different asset families in one place: a large and still-growing process complex, very large atmospheric crude and product tanks, heated fuel oil storage tied to bunkering, and cryogenic LNG plant. The table sets out how each is usually approached."
+      ],
+      "table": {
+        "head": [
+          "Asset family",
+          "Examples in Zhoushan",
+          "Where the study concentrates"
+        ],
+        "rows": [
+          [
+            "Integrated refinery and chemicals",
+            "ZPC crude, hydroprocessing, aromatics and olefins units on Yushan Island",
+            "Corrosion loops by unit, high-consequence hydrocarbon and hydrogen service, statutory vessels and piping under TSG rules"
+          ],
+          [
+            "Crude and strategic storage",
+            "Reserve and commercial crude tank farms served by deepwater berths",
+            "Floor and annular plate risk, settlement on reclaimed land, floating-roof drainage and seals"
+          ],
+          [
+            "Refined products and bonded marine fuel",
+            "Bonded tanks supplying the bunkering trade, blending and transfer lines",
+            "Heated residual fuel service, water bottoms, microbiological corrosion, jetty and hose connections"
+          ],
+          [
+            "LNG receiving and send-out",
+            "ENN Zhoushan LNG terminal tanks, regasification equipment and send-out piping",
+            "Cryogenic piping and supports, insulation integrity, regasification and heating-medium systems; tanks are monitored rather than opened"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "archipelago-climate",
+      "h": "An archipelago climate: what it does to steel",
+      "p": [
+        "Zhoushan sits in the path of East China Sea weather. Summers are hot and saturated with moisture, the plum rain season brings weeks of persistent wet weather, and typhoons arrive with wind-driven rain that finds its way past weather jacketing and into insulation. Sea spray and salt fog leave chloride on structures well inland on every island, because on an archipelago there is no inland.",
+        "The external mechanisms that follow are well understood but easy to under-rate when an RBI study is built from process data alone. Corrosion under insulation on carbon steel operating in the range where condensation and evaporation cycle is usually the leading external mechanism. Insulated austenitic stainless steel faces external chloride stress corrosion cracking once wet chlorides concentrate at the surface. Uninsulated pipe on racks, tank roofs, jetty trestles and bolting suffer atmospheric corrosion that runs faster than on a sheltered inland site, and crevices at pipe supports hold water for days after each storm.",
+        "The study treats insulation condition as data, not assumption. Where the owner has insulation survey records, damaged cladding logs or thermographic findings, they are used to adjust the likelihood of CUI item by item. Where nothing exists, the gap is logged and the plan asks the owner's inspectors for a targeted survey of the circuits whose consequence would matter most, rather than assuming the whole plant is equally wet or equally dry."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/damage-mechanism-review",
+          "Damage mechanism review"
+        ],
+        [
+          "/corrosion-mapping",
+          "Corrosion mapping"
+        ]
+      ]
+    },
+    {
+      "id": "crude-slate-units",
+      "h": "Arabian crude and the process units on Yushan Island",
+      "p": [
+        "A refinery fed largely on Arabian grades processes a sulphur-bearing slate, and sulphur is the main input to high-temperature sulfidation in crude, vacuum and coker-type hot sections. The study takes sulphur content and operating temperature for each circuit, checks whether the installed metallurgy matches what the design basis assumed, and uses the owner's thickness history to test whether predicted rates match measured ones. If the slate changes, for example towards higher acid crudes, naphthenic acid corrosion becomes credible and the change is written into the plan as a reassessment trigger.",
+        "Downstream, hydroprocessing effluent systems are the classic concentration of risk in a modern refinery: ammonium bisulfide corrosion in air coolers and separators, wet hydrogen sulfide cracking in carbon steel, and high-temperature hydrogen attack wherever steel grade, hydrogen partial pressure and temperature put an item near the current API RP 941 curves. Overheads see hydrochloric acid and ammonium chloride. Amine and sour water units carry their own cracking and corrosion risks.",
+        "Aromatics and paraxylene trains, which make up a large share of this complex, mostly operate in clean, mildly corrosive service. Their RBI value lies in demonstrating that condition, so the owner can focus inspection resources where the damage is, within whatever the statutory route permits. Fired heaters and cracking furnaces add creep, carburisation and oxidation, which are usually handled through the owner's heater programme and API RP 573 practice alongside the RBI register."
+      ],
+      "list": [
+        "Hot crude and vacuum circuits: sulfidation driven by sulphur and temperature; metallurgy verification for low-chrome steel.",
+        "Hydrotreaters and hydrocrackers: ammonium bisulfide, wet hydrogen sulfide damage, high-temperature hydrogen attack screening.",
+        "Overhead systems: hydrochloric acid and ammonium chloride under-deposit corrosion, wash water practice as an operating window.",
+        "Amine, sour water and sulphur recovery: amine cracking, sour water corrosion, sulphuric acid where it condenses.",
+        "Aromatics and olefins: generally mild service, with caustic, low-temperature embrittlement and fouling-related damage where present.",
+        "Utilities: cooling water corrosion and fouling, microbiologically influenced corrosion in firewater, and seawater intake systems."
+      ]
+    },
+    {
+      "id": "new-units-register",
+      "h": "Keeping the register up with a site that is still being built",
+      "p": [
+        "A complex that has gained a second phase within a few years and is now adding a propane dehydrogenation unit and an adipic acid plant has a moving equipment list. RBI registers in that situation drift: new items are added late, early inspection findings stay in commissioning files, and the risk ranking describes a plant that no longer exists.",
+        "The study sets a simple rule for each new unit. Its equipment enters the register with the design basis, materials and baseline thickness readings captured at commissioning, and its first inspections are planned to confirm the predicted damage rather than to stretch intervals. Propane dehydrogenation brings its own service, including hot hydrogen and hydrocarbon at high temperature in reactor sections, so it receives a fresh damage mechanism workshop instead of inheriting assumptions from older units. Where the owner already runs a corporate RBI register, the study adds to that structure rather than creating a parallel one."
+      ]
+    },
+    {
+      "id": "tank-islands",
+      "h": "Crude, product and bunker fuel tanks on reclaimed island ground",
+      "p": [
+        "Most Zhoushan tank farms are built on levelled or reclaimed coastal ground with a shallow water table and salt in the soil. Soil-side corrosion of tank floors is the mechanism that usually governs internal inspection timing for large crude tanks here, and its likelihood depends on foundation design, cathodic protection, leak detection and whatever previous floor scans show. Settlement of new ground deserves its own attention, because edge settlement and distortion change the stress at the annular plate and the shell-to-bottom weld.",
+        "Floating roofs face the archipelago's weather head-on. Roof drains, pontoons and seals have to clear the water from a typhoon downpour, and a blocked drain or a leaking pontoon is an operational hazard as well as a corrosion one. The study ties roof condition records and drain test results into the tank's risk rather than leaving them in a separate maintenance list.",
+        "Bonded marine fuel storage is a different service. Heated residual fuels and blends hold water that settles to the floor, sludge accumulates, and microbiologically influenced corrosion can develop under deposits. Frequent product changes, blending and high throughput for the bunkering trade mean more nozzles, mixers, heating coils and transfer lines to cover. Where the owner's programme follows API 653, the internal interval can be set from a risk-based assessment provided it is validated and reviewed at least every ten years, and the owner's procedure records who signs it off."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/storage-tank-rbi",
+          "Storage tank RBI"
+        ],
+        [
+          "/standards/api-653",
+          "API 653 explained"
+        ]
+      ]
+    },
+    {
+      "id": "lng-terminal",
+      "h": "The LNG receiving terminal",
+      "p": [
+        "ENN's Zhoushan LNG terminal started commercial operation in 2018 and completed a second phase in 2021, giving four tanks of 160,000 cubic metres. A third phase adds four 220,000 cubic metre tanks, raising storage from 640,000 to about 1.52 million cubic metres; the first of the new tanks took its first cargo in August 2025. LNG plant changes the shape of an RBI study. Full containment tanks are not opened for routine internal inspection, so their integrity case rests on monitoring, settlement and temperature records, and the design and construction file.",
+        "The risk tends to sit in the systems around the tanks: cryogenic piping and its supports, where insulation damage invites icing and external corrosion on warmer sections; the vaporisers and whatever heating medium serves them, which brings erosion, fouling and marine corrosion wherever seawater is that medium; boil-off gas handling; and the pressure vessels and piping that come under the national special equipment codes. The study maps these by consequence, since a release at a jetty manifold differs greatly from one in a utility line, and plans inspection to the mechanisms that can actually occur at each temperature."
+      ]
+    },
+    {
+      "id": "zhoushan-rules",
+      "h": "Which Chinese rules apply to which equipment",
+      "p": [
+        "Stationary pressure vessels follow TSG 21, including its route for statutory risk-based inspection, which is carried out by a qualified inspection institution; the China page explains that route in detail. Industrial pressure piping moved to a new code on 1 January 2026: TSG 31-2025, the Safety Technology Regulation for Industrial Pressure Pipe, which replaced the earlier piping supervision regulation TSG D0001-2009 and the periodic inspection regulation TSG D7005-2018. The 2018 regulation expressly allowed periodic inspection of piping to use risk-based inspection. Owners should confirm with their inspection institution how the new code handles that question before relying on an RBI-based interval for statutory piping.",
+        "The national RBI method sits in the GB/T 26610 series, whose parts cover basic requirements and the implementation procedure, inspection strategies, and qualitative and quantitative analysis of probability and consequence. A remote study can align its own loops, damage basis and terminology with that series, so the owner's engineering speaks the same language as the qualified institution's assessment. Atmospheric storage tanks are not special equipment, so their inspection rests on national and industry tank standards, hazardous chemical rules where they apply, and the owner's own procedure."
+      ],
+      "table": {
+        "head": [
+          "Equipment",
+          "Governing framework",
+          "What the remote study contributes"
+        ],
+        "rows": [
+          [
+            "Stationary pressure vessels, including LPG spheres",
+            "TSG 21; statutory RBI only through a qualified institution",
+            "Readiness review, damage basis to API RP 571, inspection effectiveness history, data-gap log"
+          ],
+          [
+            "Industrial pressure piping",
+            "TSG 31-2025 from 1 January 2026",
+            "Circuit definition, condition monitoring location review, damage basis, inputs for the institution"
+          ],
+          [
+            "Atmospheric crude, product and fuel tanks",
+            "National and industry tank standards and the owner's procedure",
+            "Risk-based tank plans, to API 653 and API RP 580 where the owner adopts them"
+          ],
+          [
+            "Group-level programme of an international shareholder",
+            "API RP 580 and API RP 581 at group level",
+            "Mapping between the group register and the statutory record"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "remote-organisation",
+      "h": "How the study is organised without travel to the islands",
+      "p": [
+        "Zhoushan runs on Beijing time. The study team works from Hyderabad and Houston, so live workshops are held in the Chinese working day and document review continues while the site is offline. Data arrive through a shared data room or, where the owner's rules keep drawings and process data on Chinese systems, through screen-shared review sessions and redacted extracts, and the study notes which form of each document it relied on.",
+        "Work starts with the equipment register, P&IDs, process flow and heat and material balance data, materials, inspection and thickness history, and the operating windows already in force. Workshops with the owner's process, corrosion, inspection and operations people then assign corrosion loops and damage mechanisms, after which probability and consequence are assessed, qualitatively, semi-quantitatively or to API RP 581, or to the owner's own method or the GB/T 26610 approach where preferred.",
+        "No one needs to visit the islands for the study itself. Anything that has to be seen on the plant, such as insulation and cladding condition, injection points, dead legs, tank annular plates or roof drains, goes on a written verification list for the owner's inspectors, who return their findings for the model before the plan is issued. The output is a risk-ranked inspection plan with method, coverage, effectiveness and due date for each item, a condition monitoring location review, a data-gap log and reassessment triggers."
+      ]
+    },
+    {
+      "id": "who-signs",
+      "h": "Who decides what in a Zhoushan programme",
+      "p": [
+        "Statutory conclusions stay with the bodies the Chinese codes name: periodic inspection grades and RBI conclusions under the special equipment codes with the authorised institution, and filing with the registration authority. Tank intervals and group-level plans rest with the owner's inspection authority under its procedures. Atlantis is not an authorised inspection institution in China and does not act as inspector of record.",
+        "When inspection finds damage that needs an engineering judgement on continued service, that assessment remains with the owner's engineer or the body the rules require. Atlantis does not perform fitness-for-service assessments."
+      ]
+    }
+  ],
+  "codes": [
+    "TSG 21-2016 Supervision Regulation on Safety Technology for Stationary Pressure Vessels",
+    "TSG 31-2025 Safety Technology Regulation for Industrial Pressure Pipe (from 1 January 2026)",
+    "GB/T 26610 series (risk-based inspection of pressure equipment)",
+    "API RP 580 and API RP 581 (where the owner or its group adopts them)",
+    "API RP 571 (damage mechanisms)",
+    "API RP 584 (integrity operating windows)",
+    "API RP 941 (high-temperature hydrogen attack)",
+    "API 653 (atmospheric storage tanks, where adopted)"
+  ],
+  "deliverables": [
+    "Corrosion loops and damage mechanism basis to API RP 571",
+    "Risk ranking of vessels, piping circuits and tanks",
+    "Inspection plan with method, coverage, effectiveness and due date per item",
+    "Condition monitoring location review",
+    "Verification list for the owner's inspectors",
+    "Data-gap log and reassessment triggers",
+    "Report labelled as owner's engineering, separate from statutory conclusions"
+  ],
+  "industries": [
+    "Integrated refining and petrochemicals",
+    "Crude oil reserve and commercial storage",
+    "Bonded marine fuel storage and bunkering",
+    "LNG receiving terminals",
+    "Propane dehydrogenation and chemicals"
+  ],
+  "faqs": [
+    {
+      "q": "Can a remote study cover equipment spread across several Zhoushan islands?",
+      "a": "Yes. The study is built from the owner's registers, drawings and inspection records, so geography matters less than how the data are organised. Each island or terminal becomes its own section of the register, with shared items such as jetties, interconnecting lines and utilities assigned to one owner and one inspection plan, so nothing is planned twice and nothing falls between two sites."
+    },
+    {
+      "q": "How does typhoon exposure change the risk ranking?",
+      "a": "It raises the likelihood of external damage. Wind-driven rain penetrates insulation and cladding, so corrosion under insulation and external chloride cracking of insulated stainless steel become more likely, and floating roofs and drains carry more load. The study adjusts likelihood using the owner's insulation and roof condition records, and where those are missing it asks for targeted surveys on the highest-consequence circuits first."
+    },
+    {
+      "q": "Does the new piping code allow risk-based intervals for statutory piping?",
+      "a": "TSG 31-2025 replaced TSG D7005-2018 on 1 January 2026, and the 2018 regulation allowed piping periodic inspection to use RBI. How the new code treats risk-based intervals should be confirmed with the owner's inspection institution before any statutory piping interval depends on it. The remote study can prepare the circuit definitions, damage basis and inspection history whichever route applies."
+    },
+    {
+      "q": "How are bonded marine fuel tanks treated differently from crude tanks?",
+      "a": "Their service differs. Heated residual fuels and blends drop water and sludge to the floor, which favours under-deposit and microbiologically influenced corrosion, while frequent product changes add heating coils, mixers and nozzles to the inspection scope. Crude tanks are usually governed by floor corrosion and floating-roof condition. The study assigns mechanisms and plans to each tank's actual service history."
+    },
+    {
+      "q": "Are LNG storage tanks opened as part of an RBI plan?",
+      "a": "Usually not. Full containment LNG tanks are designed to stay in service and are assessed through monitoring, settlement and temperature records and their construction file. The RBI effort goes into the systems around them: cryogenic piping and supports, regasification and heating-medium systems, boil-off gas handling and the pressure vessels and piping covered by the special equipment codes."
+    },
+    {
+      "q": "Can the study use the GB/T 26610 method instead of API RP 581?",
+      "a": "The study can follow the owner's chosen method. Where an owner wants its engineering to match the national RBI series used by qualified institutions, loops, damage basis and terminology are aligned with GB/T 26610. Where an international shareholder works to API RP 580 and API RP 581, the study can run that method and map the results to the statutory record."
+    },
+    {
+      "q": "We are adding a new process unit. When should it enter the RBI register?",
+      "a": "Before start-up, ideally. Capturing the design basis, materials, post-weld heat treatment records and baseline thickness readings at commissioning gives a true starting point for corrosion rates. The unit's first inspections are then planned to confirm that the predicted damage is right, and intervals lengthen only once measured condition supports it."
+    },
+    {
+      "q": "Does the study need anyone from Atlantis on site in Zhoushan?",
+      "a": "No travel is needed for the study. Checks that must be made on the equipment go on a written verification list for the owner's inspectors, and their findings come back into the assessment before the plan is issued. Workshops run by video in the Chinese working day."
+    }
+  ],
+  "related": [
+    [
+      "/inspection/risk-based-inspection",
+      "Risk-based inspection services"
+    ],
+    [
+      "/inspection/risk-based-inspection/china",
+      "RBI in China"
+    ],
+    [
+      "/inspection/risk-based-inspection/storage-tank-rbi",
+      "Storage tank RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/piping-rbi",
+      "Piping RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/pressure-vessel-rbi",
+      "Pressure vessel RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/damage-mechanism-review",
+      "Damage mechanism review"
+    ],
+    [
+      "/inspection/risk-based-inspection/remote-rbi",
+      "How a remote RBI study works"
+    ],
+    [
+      "/inspection/risk-based-inspection/quantitative-rbi-api-581",
+      "Quantitative RBI to API 581"
+    ],
+    [
+      "/standards/api-571",
+      "API 571 damage mechanisms"
+    ],
+    [
+      "/standards/api-584",
+      "API 584 integrity operating windows"
+    ],
+    [
+      "/contact",
+      "Contact Atlantis"
+    ]
+  ],
+  "sources": [
+    {
+      "fact": "ZPC integrated complex on Yushan Island; first 400,000 b/d phase entered service late 2018; second phase nearly doubled refining and production capability by yearend 2022 (china.json says 'fully operational in early 2022' - OGJ wording used here); 1.2 Mtpa PDH unit, Lummus CATOFIN technology and Clariant catalyst, announced 10 September 2026; 450,000 tpy adipic acid plant at the site",
+      "url": "https://www.ogj.com/refining-processing/news/55404427/zpc-to-expand-zhoushan-complex-with-new-pdh-unit"
+    },
+    {
+      "fact": "Rongsheng Petrochemical holds 51% of ZPC; Aramco supplies 480,000 bpd of Arabian crude to ZPC under a long-term supply agreement; Aramco holds 10% of Rongsheng (not of ZPC)",
+      "url": "https://china.aramco.com/en/what-we-do/our-portfolio/rongsheng"
+    },
+    {
+      "fact": "Zhoushan oil storage capacity 38.18 million m3 (Jan-Sep 2025); bonded storage over 22 million m3; bonded fuel oil supply 6.06 million tons in first three quarters; China (Zhejiang) Pilot FTZ Zhoushan area; base refining 40 Mt and ethylene 4.2 Mt",
+      "url": "https://regional.chinadaily.com.cn/ezhejiang/2025-11/12/c_1140201.htm"
+    },
+    {
+      "fact": "Zhoushan national strategic petroleum reserve base: first phase six 100,000 m3 tanks; 250,000-ton and 100,000-ton berths handling tankers up to 300,000 tons; berths and main piping belong to Sinochem-Xingzhong Oil Staging (Zhoushan)",
+      "url": "https://www.industrialinfo.com/news/article/zhoushan-national-strategic-petroleum-reserve-base-ready-to-store-oil--113351"
+    },
+    {
+      "fact": "Zhoushan LNG terminal phases one (2018) and two (2021): four 160,000 m3 tanks; phase three four 220,000 m3 tanks raising storage from 640,000 to 1.52 million m3; No. 7 tank received first LNG cargo (August 2025). Vaporiser type not stated, so the page describes regasification and heating-medium systems generically",
+      "url": "https://regional.chinadaily.com.cn/ezhejiang/zhoushan/2025-08/12/c_1116178.htm"
+    },
+    {
+      "fact": "Zhoushan LNG terminal owned by ENN (Zhoushan) LNG Co., subsidiary of ENN Natural Gas; commercial operations began October 2018",
+      "url": "https://gem.wiki/Zhoushan_LNG_Terminal"
+    },
+    {
+      "fact": "TSG D7005-2018 Periodic inspection regulation for industrial pressure piping (issued 26 Jan 2018, effective 1 May 2018) section 1.6.2 allowed periodic inspection of piping to use RBI; listed as replaced by TSG 31-2025",
+      "url": "https://www.chinesestandard.net/PDF.aspx/TSGD7005-2018"
+    },
+    {
+      "fact": "TSG 31-2025 Safety Technology Regulation for Industrial Pressure Pipe, issued by SAMR 15 Oct 2025, implemented 1 Jan 2026; replaces TSG D0001-2009 and TSG D7005-2018",
+      "url": "https://www.codeofchina.com/standard/TSG31-2025.html"
+    },
+    {
+      "fact": "GB/T 26610 parts: Part 1 basic requirements and implementation procedure (2022); Part 2 RBI strategies; Part 3 qualitative analysis; Part 4 quantitative failure probability; Part 5 quantitative failure consequences",
+      "url": "https://www.chinesestandard.net/Related.aspx/GBT26610.1-2022"
+    },
+    {
+      "fact": "No OFAC designation of Zhejiang Petrochemical or Rongsheng found; ownership is Chinese (Rongsheng 51%) with Aramco holding 10% of Rongsheng",
+      "url": "https://china.aramco.com/en/what-we-do/our-portfolio/rongsheng"
+    }
+  ]
+}

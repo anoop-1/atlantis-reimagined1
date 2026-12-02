@@ -1,0 +1,315 @@
+{
+  "title": "RBI in Huizhou (Daya Bay): Refinery, Crackers and Terminals",
+  "description": "Risk-based inspection for the Daya Bay complexes in Huizhou: high-acid crude, two cracker owners, island crude berths and a typhoon coast, planned remotely.",
+  "h1": "Risk-based inspection for the Daya Bay petrochemical base in Huizhou",
+  "eyebrow": "Risk-based inspection in China",
+  "intro": "The Daya Bay Petrochemical Industrial Park in Huizhou, Guangdong, puts a refinery built for acidic offshore crude, steam crackers run by two different owners, and crude berths on an offshore island into one stretch of typhoon coast. This page is for inspection and integrity engineers working there. It sets out which assets drive risk on this particular site, how the refinery's crude design shapes the damage mechanism basis, where Chinese statutory inspection ends and the owner's own planning begins, and how Atlantis runs a remote RBI study that supports, rather than replaces, the authorised inspection institution.",
+  "highlights": [
+    {
+      "h": "Acid crude in the design basis",
+      "p": "The CNOOC refinery was designed around Penglai 19-3, an acidic heavy crude from Bohai Bay. Naphthenic acid corrosion therefore belongs in the corrosion loops from the outset, with materials, velocity and temperature recorded loop by loop instead of assumed."
+    },
+    {
+      "h": "Several crackers, several standards",
+      "p": "The park holds crackers belonging to the CNOOC and Shell joint venture and to ExxonMobil's wholly owned complex. Each company runs its own procedures and risk matrix, so a study for any one of them starts by fixing whose standard governs every boundary and shared line."
+    },
+    {
+      "h": "No travel needed",
+      "p": "The study runs from a data room and video workshops held in Beijing time. Anything that must be seen on the plant goes on a written check list for the owner's inspectors, or is raised with the inspection institution at its next periodic visit, and the findings return into the register."
+    }
+  ],
+  "sections": [
+    {
+      "id": "daya-bay-park",
+      "h": "What sits around Daya Bay",
+      "p": [
+        "Daya Bay lies on the Guangdong coast east of Shenzhen, and the Huizhou side of the bay has been developed since the 2000s as a dedicated petrochemical park. Three groups of plant dominate it. CNOOC's Huizhou refining complex combines two refining phases; the second, whose units were started up and tested in October 2017, added 10 million tonnes a year and lifted site crude capacity to 22 million tonnes a year. The ethylene cracker built alongside that phase was taken over in 2016 by the CNOOC and Shell joint venture. The CNOOC and Shell Petrochemicals joint venture, known as CSPC, operates crackers and derivative units that came in stages, its second phase, built around a cracker of 1.2 million tonnes a year, coming on stream in 2018. ExxonMobil's Huizhou chemical complex, wholly owned and built from 2020, began operating in July 2025 with a flexible feedstock steam cracker of 1.6 million tonnes a year of ethylene and polyethylene and polypropylene units.",
+        "More is under way. CSPC approved a third phase that adds another cracker of 1.6 million tonnes a year and a polycarbonate chain covering bisphenol A, diphenyl carbonate and polycarbonate, with completion expected in 2028. For inspection planning that means a site where some equipment is approaching two decades of service, some has only just been commissioned and some is still being built, often within a short walk of each other.",
+        "Those ages call for different questions. Older refinery and cracker equipment needs its damage history read carefully and its inspection effectiveness graded honestly. New units need a baseline survey strategy and a first inspection set before the statutory clock starts to bite. Plant under construction is the easiest point at which to place thickness monitoring locations, insulation inspection ports and access so later inspection is possible at all."
+      ]
+    },
+    {
+      "id": "acid-crude",
+      "h": "A refinery designed for acidic offshore crude",
+      "p": [
+        "The first Huizhou refinery was conceived as a full-conversion refinery for high-acid heavy crude, with its crude and vacuum distillation unit designed around Penglai 19-3 from CNOOC's Bohai Bay fields. Published accounts of its operation describe a design basis of 3.57 mg KOH/g total acid number for the distillation unit, and a crude slate that over the years has included a range of crudes with lower acid numbers. That history matters more for RBI than the nameplate, because naphthenic acid corrosion responds to the actual blend, temperature and flow, not to the crude the plant was drawn for.",
+        "In practice the study asks for the crude assay history, the blends processed in each period and the operating temperatures of every circuit between roughly the atmospheric heater inlet and the vacuum residue rundown. Naphthenic acid attack concentrates where velocity is high or flow changes direction, at heater outlets, transfer lines, column flash zones and pump internals, and where it condenses in vacuum column side streams. It interacts with sulfidation, since sulfide scales can protect or fail to protect depending on the sulfur to acid balance. Each loop therefore records alloy, molybdenum content of stainless where relevant, temperature band, velocity concern and the acid range assumed, so the probability of failure moves when the crude slate moves.",
+        "Downstream conversion units bring their own mechanisms: wet hydrogen sulfide cracking and blistering, ammonium bisulfide corrosion in reactor effluent air coolers and high-pressure separators, ammonium chloride fouling and under-deposit corrosion, high-temperature hydrogen attack where steels, temperature and hydrogen partial pressure make it credible, and polythionic acid stress corrosion cracking of sensitised stainless when units are opened. The study assigns these to API RP 571 and to GB/T 30579, the Chinese standard for identifying damage modes in pressure equipment, so the basis reads the same to the group engineers and to the Chinese inspection institution."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/damage-mechanism-review",
+          "Damage mechanism review"
+        ],
+        [
+          "/standards/api-571",
+          "API 571 damage mechanisms"
+        ]
+      ]
+    },
+    {
+      "id": "crackers",
+      "h": "Cracking furnaces, quench and cold sections",
+      "p": [
+        "Ethylene plants concentrate risk in a few places that are not well served by a generic corrosion model. Radiant coils run hot enough for creep and carburisation, decoking cycles add thermal fatigue, and the furnace outlet, transfer line exchangers and quench system see coke erosion and fouling. Further along, the dilute steam and quench water circuits can suffer acidic corrosion when organic acids build up, the caustic tower and spent caustic system raise caustic cracking of carbon steel welds that were not stress relieved, and the cold box and low-temperature sections depend on brittle fracture screening at the minimum design metal temperature.",
+        "Most owners keep radiant coils in a separate furnace tube programme based on creep life and measurement campaigns, with the RBI register picking up from the coil outlet. The study writes that hand-off down item by item so that no length of tube or header falls between the two programmes. On a park where several cracker owners run plants of different vintages, the same split is usually drawn in different places, which is another reason each owner's study is built on its own procedure.",
+        "Derivative units such as polyethylene and polypropylene reactors, ethylene oxide and glycol units or the coming polycarbonate chain are mostly mild in corrosion terms but carry high consequence: flammable inventories under pressure, toxic intermediates and long restart times. Their risk ranking is driven by consequence, and the inspection plan concentrates on the few mechanisms that can lead to loss of containment, such as chloride cracking of insulated stainless, fatigue at reciprocating compressor piping and corrosion at dead legs."
+      ]
+    },
+    {
+      "id": "coast-climate",
+      "h": "Typhoons, monsoon rain and salt air",
+      "p": [
+        "Huizhou has a humid subtropical climate: long hot summers, heavy monsoon rain, high humidity most of the year and a typhoon season that brings driving rain and strong winds off the South China Sea. Equipment on the shore and on Mabian Island stands in salt-laden air, and insulation systems are soaked repeatedly. For a register that combination usually lifts external mechanisms as high as many process ones.",
+        "Corrosion under insulation on carbon and low-alloy steel operating in the wet temperature range, and external chloride stress corrosion cracking of insulated austenitic stainless steel above roughly ambient, are screened as two separate populations with their own probabilities and inspection techniques. Jacketing damaged by wind, failed sealing at nozzles and supports, and insulation that was wetted during construction are recorded as condition inputs, and the owner's own inspection of jacketing after each typhoon season becomes an effectiveness input in its own right.",
+        "Pipe racks to the jetties, piping on sleepers and support points on tank farm manifolds face atmospheric and contact-point corrosion, while firewater and cooling water systems using seawater have internal mechanisms of their own. None of these is exotic, but on a coastal park they account for a large share of the items that end up near the top of the ranking."
+      ]
+    },
+    {
+      "id": "risk-table",
+      "h": "Where risk usually concentrates on this site",
+      "p": [
+        "The table below is a starting map for the damage mechanism workshops on a Daya Bay asset, not a finding. Every row is confirmed or rejected against the owner's process data and history."
+      ],
+      "table": {
+        "head": [
+          "Asset group",
+          "Typical drivers on this coast",
+          "Planning emphasis"
+        ],
+        "rows": [
+          [
+            "Crude and vacuum distillation",
+            "Naphthenic acid and high-temperature sulfidation, varying with blend and temperature",
+            "Loop-by-loop acid range, alloy verification, targeted thickness and velocity hot spots"
+          ],
+          [
+            "Hydroprocessing and sour water",
+            "Ammonium bisulfide, wet H2S damage, HTHA where credible",
+            "Effluent air coolers and separators, integrity operating windows on wash water and chlorides"
+          ],
+          [
+            "Cracking furnaces and quench",
+            "Creep, carburisation, coke erosion, acidic quench water",
+            "Clear split with the furnace tube programme, quench system inspection"
+          ],
+          [
+            "Caustic and spent caustic",
+            "Caustic cracking of non-stress-relieved steel",
+            "Weld population review, wet fluorescent magnetic particle or other crack-sensitive techniques"
+          ],
+          [
+            "Insulated stainless and carbon steel",
+            "CUI and external chloride cracking in salt air and rain",
+            "Separate populations, jacketing condition after typhoon season"
+          ],
+          [
+            "Crude and product tanks",
+            "Soil-side floor corrosion on reclaimed coastal ground, water bottoms, roof drainage under heavy rain",
+            "Floor scanning strategy, annular plate checks, roof drain and seal condition"
+          ],
+          [
+            "Liquefied gas spheres and bullets",
+            "Wet H2S cracking where sour, external corrosion at supports",
+            "Statutory periodic inspection under TSG 21 with risk input to its scope"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "berths-tanks",
+      "h": "Island crude berths and coastal tank farms",
+      "p": [
+        "Crude reaches the park by sea. Mabian Island, in the Dongma port area of Huizhou Port, carries deep-water crude berths able to take very large crude carriers, serving the CNOOC complex and other users, while product, chemical and public terminals line the shore of the Dongma and Quanwan areas. Pipelines and jetty lines between the island, the shore tank farms and the process units are among the items whose consequence of failure reaches beyond one plant boundary, into the bay itself.",
+        "Atmospheric tanks fall outside China's pressure equipment codes, so the owner sets their inspection under national tank standards and its own system. Where the owner adopts API 653, the internal inspection interval can rest on a risk-based assessment that meets that standard's conditions, including validation and review at least every ten years. Large floating-roof crude tanks on coastal fill raise soil-side floor corrosion, settlement and annular plate questions; product and intermediate tanks raise water-bottom corrosion and coating breakdown. Heavy rain makes roof drains, pontoons and seals a planning item rather than an afterthought.",
+        "Jetty piping, loading arms and marine hoses are usually inspected under terminal procedures, but the study can rank the fixed piping from the berth head to the first tank valve with the rest of the plant, so that a line running across open water is not planned on the same footing as one in a pipe rack."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/storage-tank-rbi",
+          "Storage tank RBI"
+        ],
+        [
+          "/standards/api-653",
+          "API 653 explained"
+        ]
+      ]
+    },
+    {
+      "id": "statutory-boundary",
+      "h": "Statutory inspection and the owner's plan",
+      "p": [
+        "Pressure vessels and pressure piping in Huizhou sit in China's special equipment framework, with periodic inspection carried out by authorised inspection institutions and, for stationary vessels, a formal RBI route in TSG 21 that only a qualified institution can perform. The country page explains that framework. On a site of this kind three practical consequences follow for an outside study.",
+        "First, the study is labelled as the owner's engineering and is kept distinct from any statutory RBI report; Atlantis is not an authorised inspection institution and does not prepare statutory reports. Second, the study is built to be useful to the institution: the corrosion loops, damage mechanism basis and graded inspection history are the inputs a qualified institution needs, and the national guidelines for implementing RBI on pressure equipment systems, the GB/T 26610 series, describe the same building blocks the API approach uses. Third, everything outside the pressure equipment codes, such as atmospheric tanks, many utilities and the owner's group-level planning, can be planned on the owner's own risk basis.",
+        "International shareholders often add one more need: an API RP 580 or API RP 581 view of the plant for group reporting. The study can hold both pictures side by side, with every statutory date marked as such so that nobody mistakes a group recommendation for the date the regulator expects."
+      ]
+    },
+    {
+      "id": "remote-delivery",
+      "h": "Running the study from Hyderabad and Houston",
+      "p": [
+        "Huizhou works on Beijing time, two and a half hours ahead of Hyderabad and thirteen or fourteen hours ahead of Houston. Damage mechanism and consequence workshops are booked in the Huizhou morning and early afternoon, with the analysis and drafting carried on through the Chinese night, so the site team sees revised loops and rankings at the start of its next working day.",
+        "The data request is phased: first the equipment list, P&IDs and corrosion loop drawings if they exist, then crude assays, operating data and integrity operating windows, then inspection records and thickness history item by item. Where data rules or company policy keep documents on the owner's systems, the work runs through screen-shared reviews and summary sheets, and the register notes which form of each document it relied on. Chinese tag numbers and document references are carried exactly as written so the register can be traced back to the plant files.",
+        "Field verification, for example of jacketing condition, injection points, dead legs, small-bore connections and tank annular plates, is listed for the owner's inspectors, with the reason each check matters and what result would change the ranking. Those results come back before the plan is issued."
+      ],
+      "links": [
+        [
+          "/inspection/risk-based-inspection/remote-rbi",
+          "How remote RBI works"
+        ]
+      ]
+    },
+    {
+      "id": "decisions",
+      "h": "Who approves what",
+      "p": [
+        "Statutory conclusions, safety grades and RBI results under TSG 21 belong to the authorised institutions, and filing stays with the user and the registration authority. Intervals for equipment outside the codes are approved by the owner's inspection authority under its procedures. Atlantis prepares engineering for those decisions and does not act as inspector of record. Where inspection finds damage that needs an engineering assessment of continued service, that assessment remains with the owner's engineer or the body Chinese rules require; Atlantis does not carry out fitness-for-service work."
+      ]
+    }
+  ],
+  "codes": [
+    "TSG 21-2016 Supervision Regulation on Safety Technology for Stationary Pressure Vessels",
+    "TSG 31-2025 Safety Technology Regulation for Industrial Pressure Pipe (from 1 January 2026)",
+    "GB/T 26610 series (implementation guideline for RBI of pressure equipment systems)",
+    "GB/T 30579 (damage modes identification for pressure equipment)",
+    "API RP 580 and API RP 581 (where the owner or its group adopts them)",
+    "API RP 571 (damage mechanisms)",
+    "API RP 584 (integrity operating windows)",
+    "API 653 (atmospheric storage tanks, where adopted)",
+    "ASME PCC-3 (inspection planning using risk-based methods)"
+  ],
+  "deliverables": [
+    "Corrosion loops with crude acid range and temperature bands recorded per loop",
+    "Damage mechanism basis cross-referenced to API RP 571 and GB/T 30579",
+    "Graded inspection effectiveness of past inspections",
+    "Risk ranking and inspection plan for equipment outside the pressure codes",
+    "Furnace and jetty boundary register showing hand-offs to other programmes",
+    "Field verification list for the owner's inspectors",
+    "Data-gap log and reassessment triggers, including crude slate changes"
+  ],
+  "industries": [
+    "Refining of acidic and heavy crude",
+    "Ethylene and olefin derivatives",
+    "Polycarbonate and specialty chemicals",
+    "Crude and product terminals",
+    "Liquefied gas storage"
+  ],
+  "faqs": [
+    {
+      "q": "Why does crude acidity matter so much for an RBI study in Huizhou?",
+      "a": "Because the CNOOC refinery was designed for acidic offshore crude, and naphthenic acid corrosion rates depend on the acid number of the blend, the temperature and the flow conditions in each circuit. A register that treats every hot circuit the same will misjudge where thinning happens. The study records the acid range assumed per loop and sets a crude slate change as a reassessment trigger, so the plan moves when the feed moves."
+    },
+    {
+      "q": "Can the study replace the periodic inspection done by the inspection institution?",
+      "a": "No. Periodic inspection of pressure vessels and piping, and any RBI under TSG 21, is carried out by authorised institutions in China. The remote study is the owner's engineering. It can make the institution's work easier by providing a clear damage mechanism basis, graded history and data-gap list, and it can plan equipment that the pressure equipment codes do not cover, such as atmospheric storage tanks."
+    },
+    {
+      "q": "We have just commissioned new units. Is it too early for RBI?",
+      "a": "Usually not. New units benefit from a baseline: deciding where thickness monitoring locations go, which welds need a first crack-sensitive inspection, and which insulated lines need inspection ports, before the first statutory inspection comes due. Without that baseline the first inspection has nothing to compare against, and later corrosion rates are guesses. Plant still under construction is the best moment to fix access."
+    },
+    {
+      "q": "How are cracking furnace coils handled?",
+      "a": "Most owners keep radiant coils in a separate furnace tube programme based on creep and carburisation measurements. The study does not duplicate that programme. It records exactly where the RBI register takes over, typically at the coil outlet or transfer line exchanger inlet, and makes sure headers, crossovers and quench connections are covered by one programme or the other."
+    },
+    {
+      "q": "Do typhoons change the inspection plan?",
+      "a": "They change the inputs. Repeated wetting of insulation, wind damage to jacketing and heavy rain on floating roofs raise the probability of corrosion under insulation, external chloride cracking and roof drain problems. The study uses the owner's post-season jacketing and roof inspections as effectiveness evidence, and lists specific checks to make after a severe storm."
+    },
+    {
+      "q": "Does Atlantis need to visit Daya Bay?",
+      "a": "The study is designed to need no travel. Data comes through a shared data room, workshops run by video in Beijing working hours, and anything that has to be seen on the plant is written up as a check list for the owner's inspectors, with the results fed back into the ranking before the plan is issued."
+    },
+    {
+      "q": "Can the register show both an API and a Chinese view of the same equipment?",
+      "a": "Yes. Joint ventures and international groups often want API RP 580 or API RP 581 results for group reporting while the statutory record follows TSG 21. The study maps equipment, loops, mechanisms and dates between the two and flags every statutory date clearly, so the two records stay consistent and neither is mistaken for the other."
+    },
+    {
+      "q": "Who signs off the intervals?",
+      "a": "For pressure equipment, the authorised inspection institution sets statutory periods. For equipment outside the codes, the owner's inspection authority approves intervals under its own procedure. Atlantis provides the engineering basis and does not act as inspector of record, and any assessment of damage found in service stays with the owner's engineer."
+    }
+  ],
+  "related": [
+    [
+      "/inspection/risk-based-inspection",
+      "Risk-based inspection services"
+    ],
+    [
+      "/inspection/risk-based-inspection/china",
+      "RBI in China"
+    ],
+    [
+      "/inspection/risk-based-inspection/damage-mechanism-review",
+      "Damage mechanism review"
+    ],
+    [
+      "/inspection/risk-based-inspection/storage-tank-rbi",
+      "Storage tank RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/piping-rbi",
+      "Piping RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/pressure-vessel-rbi",
+      "Pressure vessel RBI"
+    ],
+    [
+      "/inspection/risk-based-inspection/quantitative-rbi-api-581",
+      "Quantitative RBI to API 581"
+    ],
+    [
+      "/inspection/turnarounds-shutdowns",
+      "Turnarounds and shutdowns"
+    ],
+    [
+      "/standards/api-584",
+      "API 584 integrity operating windows"
+    ],
+    [
+      "/contact",
+      "Contact Atlantis"
+    ]
+  ],
+  "sources": [
+    {
+      "fact": "CNOOC Huizhou refinery phase 2: 15 units started up and tested early October 2017; +10 Mt/yr to 22 Mt/yr site total; the 1.2 Mt/yr ethylene cracker is CSPC's (50-50 CNOOC/Shell), mechanical completion early 2018",
+      "url": "https://www.ogj.com/refining-processing/article/17289436/cnoocs-huizhou-refinery-completes-10-milliontpy-expansion"
+    },
+    {
+      "fact": "CNOOC-Shell JV assumed ownership of CNOOC's ongoing ethylene cracker and derivatives project (November 2016)",
+      "url": "https://www.shell.com/business-customers/chemicals/media-releases/2016-media-releases/shell-cnooc-jv-to-take-over-new-petrochemical-complex-in-china.html"
+    },
+    {
+      "fact": "Huizhou refinery designed for full conversion of high TAN crude; CDU/VDU designed for Penglai 19-3 crude, acid value 3.57 mg KOH/g; processed oils of 0.3 to 3.57 mg KOH/g",
+      "url": "https://digitalrefining.com/article/1000427/processing-high-tan-crude-part-ii"
+    },
+    {
+      "fact": "CSPC Phase 3: third cracker 1.6 Mt/yr ethylene, PC 260 kt, BPA 240 kt, DPC 220 kt, completion expected 2028, Daya Bay Huizhou",
+      "url": "https://www.engineeringnews.co.za/article/huizhou-phase-3-ethylene-and-polycarbonate-projects-china-2025-04-04"
+    },
+    {
+      "fact": "CNOOC and Shell start production at second phase of Huizhou petrochemicals complex, 2018",
+      "url": "https://www.hydrocarbonengineering.com/petrochemicals/02052018/cnooc-and-shell-start-production-at-petrochemicals-complex/amp/"
+    },
+    {
+      "fact": "ExxonMobil Huizhou complex began operation 15 July 2025 in Daya Bay Petrochemical Industrial Park; first phase 1.6 Mt/yr flexible feedstock cracker plus PE and PP units; construction began April 2020; wholly owned",
+      "url": "https://en.people.cn/n3/2025/0715/c90000-20340526.html"
+    },
+    {
+      "fact": "Huizhou Port: Dongma port area (Mabian Island) focuses on petrochemicals and LNG with deep-water crude berths up to 300,000 DWT incl. CNOOC Mabian Island crude terminal; Quanwan area oil terminals; Oiltanking public terminal in Dongma",
+      "url": "https://en.wikipedia.org/wiki/Port_of_Huizhou"
+    },
+    {
+      "fact": "GB/T 26610 series: Guideline for implementation of risk-based inspection of pressure equipment system (Part 4-2022 quantitative failure likelihood)",
+      "url": "https://webstore.ansi.org/standards/spc/gb266102022"
+    },
+    {
+      "fact": "GB/T 30579 Damage modes identification for pressure equipment; 2022 edition replaced 2014 (page cites no year)",
+      "url": "https://www.chinesestandard.net/Related.aspx/GBT30579-2022"
+    },
+    {
+      "fact": "TSG 31-2025 issued 15 Oct 2025, implemented 1 Jan 2026, replaces TSG D0001-2009 and TSG D7005-2018",
+      "url": "https://www.codeofchina.com/standard/TSG31-2025.html"
+    }
+  ]
+}
