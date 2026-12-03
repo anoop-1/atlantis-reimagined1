@@ -73,6 +73,7 @@
     "west-palm-beach": ["West Palm Beach", "FL", "USA", "florida"],
     "daytona-beach": ["Daytona Beach", "FL", "USA", "florida"],
     "lincoln-nebraska": ["Lincoln", "NE", "USA", "nebraska"],
-    "boise": ["Boise", "ID", "USA", "idaho"]
+    "boise": ["Boise", "ID", "USA", "idaho"],
+    "lubbock": ["Lubbock", "TX", "USA", "texas"]
   }
 }

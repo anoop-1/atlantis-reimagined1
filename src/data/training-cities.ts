@@ -7450,6 +7450,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "richland", label: "Richland" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "lubbock",
+    city: "Lubbock",
+    country: "USA",
+    lat: 33.58, lng: -101.86,
+    localContext:
+      "Lubbock sits at the northern edge of the Permian Basin, and much of its NDT work follows the oilfield: service companies, pipe yards, compressor stations and gathering lines that run north from Midland and Odessa. Xcel Energy's gas-fired Jones Generating Station on the city's east side runs boilers, turbines and high-energy piping. Steel fabricators, agricultural equipment makers, cotton processing plants and university construction add structural and pressure work. Most inspection runs to API, ASME and AWS D1.1, chiefly in VT, MT, PT and UT.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Lubbock employers usually certify technicians under their own written practice built on ASNT SNT-TC-1A, setting training hours, experience, exams and eye checks. Oilfield operators and pipeline owners add their own contractor qualification rules on top. ASNT central certification helps technicians who move between West Texas employers. Industrial radiographers in Texas are certified by the Department of State Health Services, separately from any NDT course.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 48,000–64,000/year",
+      levelII: "USD 70,000–105,000/year (Permian premium + per diem)",
+      levelIII: "USD 115,000–170,000/year",
+      usdReference: "USD 70,000–105,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "amarillo", label: "Amarillo" },
+      { slug: "midland", label: "Midland" },
+      { slug: "odessa", label: "Odessa" },
+      { slug: "fort-worth", label: "Fort Worth" },
+      { slug: "el-paso", label: "el-paso" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
