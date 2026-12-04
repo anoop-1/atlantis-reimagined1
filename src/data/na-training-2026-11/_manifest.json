@@ -74,6 +74,7 @@
     "daytona-beach": ["Daytona Beach", "FL", "USA", "florida"],
     "lincoln-nebraska": ["Lincoln", "NE", "USA", "nebraska"],
     "boise": ["Boise", "ID", "USA", "idaho"],
-    "lubbock": ["Lubbock", "TX", "USA", "texas"]
+    "lubbock": ["Lubbock", "TX", "USA", "texas"],
+    "victoria-texas": ["Victoria", "TX", "USA", "texas"]
   }
 }

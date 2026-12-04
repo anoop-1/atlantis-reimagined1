@@ -59,7 +59,7 @@ const STATE_DEFAULT = {
 const CITY_OVERRIDE = {
   // Texas
   baytown: 'houston', 'deer-park': 'houston', 'pasadena-texas': 'houston', galveston: 'houston', 'texas-city': 'houston', 'sugar-land': 'houston', freeport: 'houston',
-  'port-arthur': 'beaumont', austin: 'san-antonio', brownsville: 'corpus-christi', midland: 'fort-worth', odessa: 'midland', 'el-paso': 'phoenix', 'longview-texas': 'shreveport', lubbock: 'midland',
+  'port-arthur': 'beaumont', austin: 'san-antonio', brownsville: 'corpus-christi', midland: 'fort-worth', odessa: 'midland', 'el-paso': 'phoenix', 'longview-texas': 'shreveport', lubbock: 'midland', 'victoria-texas': 'corpus-christi',
   // California
   'san-jose': 'san-francisco', martinez: 'san-francisco', sacramento: 'san-francisco', 'el-segundo': 'los-angeles', 'long-beach': 'los-angeles', bakersfield: 'los-angeles',
   // Florida

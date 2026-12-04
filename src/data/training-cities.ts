@@ -7481,6 +7481,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "el-paso", label: "el-paso" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "victoria-texas",
+    city: "Victoria",
+    country: "USA",
+    lat: 28.81, lng: -97,
+    localContext:
+      "Victoria is the industrial center of the Crossroads region between Houston and Corpus Christi. South of town, the plastics complex on the Victoria Barge Canal hosts Invista's nylon intermediates operation and LyondellBasell's polyethylene plant. Dow runs a large manufacturing site at Seadrift, Formosa Plastics operates its Point Comfort complex across Lavaca Bay, and Caterpillar has an excavator assembly plant in Victoria. Process piping, vessels and tanks follow ASME and API codes and structural welds follow AWS D1.1, so UT thickness, VT, MT and PT see daily use.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Victoria-area employers, mainly plant maintenance and inspection contractors, fabricators and equipment builders, certify technicians under their own written practices based on ASNT SNT-TC-1A, which set hours, exams and vision checks. Chemical plant owners add mechanical integrity and contractor qualification rules on top. ASNT central certification helps technicians who move between Coastal Bend and Houston employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 45,000–60,000/year",
+      levelII: "USD 64,000–92,000/year",
+      levelIII: "USD 108,000–155,000/year",
+      usdReference: "USD 64,000–92,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "corpus-christi", label: "Corpus Christi" },
+      { slug: "houston", label: "Houston" },
+      { slug: "texas-city", label: "Texas City" },
+      { slug: "san-antonio", label: "San Antonio" },
+      { slug: "pasadena-texas", label: "Pasadena" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────

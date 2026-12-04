@@ -1,0 +1,15 @@
+{
+  "slug": "victoria-texas",
+  "lat": 28.81,
+  "lng": -97.0,
+  "localContext": "Victoria is the industrial center of the Crossroads region between Houston and Corpus Christi. South of town, the plastics complex on the Victoria Barge Canal hosts Invista's nylon intermediates operation and LyondellBasell's polyethylene plant. Dow runs a large manufacturing site at Seadrift, Formosa Plastics operates its Point Comfort complex across Lavaca Bay, and Caterpillar has an excavator assembly plant in Victoria. Process piping, vessels and tanks follow ASME and API codes and structural welds follow AWS D1.1, so UT thickness, VT, MT and PT see daily use.",
+  "certPathwayNote": "Victoria-area employers, mainly plant maintenance and inspection contractors, fabricators and equipment builders, certify technicians under their own written practices based on ASNT SNT-TC-1A, which set hours, exams and vision checks. Chemical plant owners add mechanical integrity and contractor qualification rules on top. ASNT central certification helps technicians who move between Coastal Bend and Houston employers.",
+  "salaryFrom": "corpus-christi",
+  "siblings": [
+    "corpus-christi",
+    "houston",
+    "texas-city",
+    "san-antonio",
+    "pasadena-texas"
+  ]
+}

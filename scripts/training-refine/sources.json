@@ -528,5 +528,33 @@
  "/ndt-training-newark": [
   "https://www.ccp.edu/nondestructive-testing",
   "https://www.psu.edu/news/penn-college/story/penn-college-student-finds-her-calling-nondestructive-testing"
+ ],
+ "/ndt-training-victoria-texas": [
+  "https://www.Lyondellbasell.com/4a4d58/globalassets/lyb-around-the-world/plant-sites/fact-sheets/factsheet-victoria.pdf",
+  "https://clui.org/ludb/site/victoria-plastics-complex",
+  "https://clui.org/ludb/site/dow-seadrift",
+  "https://gov.texas.gov/news/post/governor-abbott-announces-new-formosa-plastics-facility-in-jackson-county",
+  "https://victoriacollege.edu/Explore/ProgramsCourses/IndustrialTrades/Welding",
+  "https://www.cranesy.com/caterpillar-celebrates-grand-opening-of-hydraulic-excavator-facility-in-victoria-texas/",
+  "https://www.victoriaedc.com/news-and-media/p/item/62329/vistra-announces-plans-to-repower-coleto-creek-power-plant-to-natural-gas"
+ ],
+ "/ndt-training-pennsylvania": [
+  "https://www.psu.edu/news/penn-college/story/penn-college-offers-pathways-aspiring-non-destructive-testing-inspectors",
+  "https://www.pct.edu/academics/et/non-destructive-testing",
+  "https://www.ccp.edu/nondestructive-testing",
+  "https://www.nrc.gov/agreement-states/pennsylvania"
+ ],
+ "/ndt-training-wisconsin": [
+  "https://nwtc.edu/academics-and-training/weld-inspection",
+  "https://www.wtcsystem.edu/programs/find-your-program/weld-inspection-certificate/",
+  "https://www.wtcsystem.edu/programs/find-your-program/material-testing-inspector/",
+  "https://dwd.wisconsin.gov/ETPL/Home/Details/1345",
+  "https://www.dhs.wisconsin.gov/radiation/radioactivematerials/index.htm"
+ ],
+ "/ndt-training-washington-dc": [
+  "https://www.nvcc.edu/academics/programs/welding.html",
+  "https://courses.vccs.edu/colleges/nova/courses/WEL146-WeldingQualityControl",
+  "https://courses.vccs.edu/colleges/cvcc/courses/IND105-NondestructiveInspectionNDIandTesting",
+  "https://www.ccp.edu/nondestructive-testing"
  ]
 }
