@@ -1,0 +1,15 @@
+{
+  "slug": "linden-new-jersey",
+  "lat": 40.63,
+  "lng": -74.24,
+  "localContext": "Linden's inspection work sits on the Arthur Kill. Phillips 66 runs the Bayway refinery, the largest on the East Coast, with its own Linden terminal; Kinder Morgan stores ethanol in a tank farm at Tremley Point, and more bulk liquid terminals line the waterway toward Carteret. Two large gas-fired plants, Linden Cogeneration and the Linden Generating Station, operate in the city, and Port Newark and Port Elizabeth lie just north. Work runs to ASME B31.3, API 510, 570 and 653, API 650, ASME Section VIII and AWS D1.1.",
+  "certPathwayNote": "Linden employers certify NDT technicians under their own written practices, almost always based on ASNT SNT-TC-1A, with a Level III setting hours, examinations and vision checks. Refinery and terminal owners add contractor qualification rules and audit technician files before turnarounds, and API inspectors rely on those NDT results. A course does not certify anyone; ASNT central certification is a portable alternative for technicians who change contractors.",
+  "salaryFrom": "new-york",
+  "siblings": [
+    "newark",
+    "new-york",
+    "philadelphia",
+    "allentown",
+    "harrisburg"
+  ]
+}

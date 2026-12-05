@@ -556,5 +556,24 @@
   "https://courses.vccs.edu/colleges/nova/courses/WEL146-WeldingQualityControl",
   "https://courses.vccs.edu/colleges/cvcc/courses/IND105-NondestructiveInspectionNDIandTesting",
   "https://www.ccp.edu/nondestructive-testing"
+ ],
+ "/ndt-training-great-lakes": [
+  "https://www.monroeccc.edu/programs/non-destructive-testing",
+  "https://www.tri-c.edu/workforce/advanced-manufacturing-and-engineering/manufacturing/nondestructive-testing-ndt.html",
+  "https://www.aws.org/magazines-and-media/inspection-trends/it-may-24-feature-03-pascal/",
+  "https://ridgewater.edu/academics/areas-of-study/advanced-manufacturing-engineering/nondestructive-testing-technology-ndt/"
+ ],
+ "/ndt-training-buffalo": [
+  "https://regionalcouncils.ny.gov/success-story/northland-workforce-training-center",
+  "https://ewi.org/cwi-coursepromotionbflo_0223-pilot",
+  "https://www.psu.edu/news/story/penn-college-adds-non-destructive-testing-welding-degree",
+  "https://www.tri-c.edu/workforce/advanced-manufacturing-and-engineering/manufacturing/nondestructive-testing-ndt.html"
+ ],
+ "/ndt-training-texas-inland": [
+  "https://www.tccd.edu/academics/courses-and-programs/programs-a-z/credit/nondestructive-inspection-testing-evaluation/index.html",
+  "https://www.actx.edu/ndt/program-information",
+  "https://publications.sanjac.edu/areas-study/construction-industry-manufacturing-transportation/ndt-nondestructive-testing-technology-aas/",
+  "https://www.lonestar.edu/programs-of-study/ultrasonic-examination-certificate-level-I",
+  "https://delmar.edu/degrees/nondestructive-testing/index.html"
  ]
 }
