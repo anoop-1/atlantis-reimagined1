@@ -7543,6 +7543,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "harrisburg", label: "Harrisburg" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "wilmington-delaware",
+    city: "Wilmington",
+    country: "USA",
+    lat: 39.74, lng: -75.55,
+    localContext:
+      "Wilmington sits at the northern end of Delaware's stretch of the Delaware River industrial corridor. PBF Energy's Delaware City refinery lies a short drive south, PBF's Paulsboro refinery and PSEG's Salem and Hope Creek nuclear units are across the river in New Jersey, and the Port of Wilmington handles cargo while a new container terminal is built at Edgemoor. Chemical company headquarters, process plants, power stations, bridges and fabrication shops add steady demand for ultrasonic, magnetic particle, penetrant and visual inspection to ASME, API and AWS codes.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Most Wilmington-area employers certify technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the examinations and signs the certification. Refinery and chemical owners add contractor qualification rules, and nuclear supply-chain work across the river carries extra quality-program requirements. ASNT central certification suits technicians who move between employers in the corridor.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 46,000–60,000/year",
+      levelII: "USD 62,000–86,000/year",
+      levelIII: "USD 102,000–148,000/year",
+      usdReference: "USD 62,000–86,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "philadelphia", label: "Philadelphia" },
+      { slug: "baltimore", label: "Baltimore" },
+      { slug: "linden-new-jersey", label: "Linden" },
+      { slug: "allentown", label: "Allentown" },
+      { slug: "harrisburg", label: "Harrisburg" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
