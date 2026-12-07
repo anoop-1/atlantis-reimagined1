@@ -34,7 +34,9 @@ const RULES = [
     // 2026-11-17: US MT/PT/UT job pages (src/data/us-industry-ndt-2026-11)
     || /^\/(ultrasonic-(pipe-thickness-testing|weld-inspection|boiler-tube-inspection)|magnetic-particle-(weld-inspection|inspection-[a-z-]+))$/.test(p)
     // 2026-12-07 (§93): upgraded service pages that had no quote form.
-    || /^\/(tofd-testing|weld-inspection)$/.test(p)],
+    || /^\/(tofd-testing|weld-inspection)$/.test(p)
+    // 2026-12-07 (§94): upgraded inspection service pages quoted on request.
+    || /^\/(pipeline-inspection-services|magnetic-flux-leakage-testing|acoustic-emission-testing)$/.test(p)],
   // Codes and standards guides: readers who need a procedure written or qualified to the code.
   ['consulting', (p) => /^\/(standards|blog)\//.test(p) && W('asme|aws|b31|astm|nbic|code|codes|standard|standards|section-v|api-(5|6|1)\\d\\d').test(p)],
 ];
