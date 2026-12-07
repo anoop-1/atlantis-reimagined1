@@ -52,7 +52,7 @@ const methodHours = METHOD_ROWS.map(([k, method, slug]) => ({
 }));
 
 const timeline = [
-  { step: "1", title: "Vision screening", detail: "A near-vision acuity test (Jaeger 1 or equivalent) at least once a year, and a color-contrast test on the schedule your employer's written practice sets. This gate is checked first because failing it stops the pathway before any training hours are spent." },
+  { step: "1", title: "Vision screening", detail: "A near-vision acuity test (Jaeger J-2 or equivalent at not less than 12 inches) at least once a year, and a color-contrast test on the schedule your employer's written practice sets. This gate is checked first because failing it stops the pathway before any training hours are spent." },
   { step: "2", title: "Classroom theory hours", detail: "The minimum classroom hours for your chosen method — 4 to 40 hours depending on method (table below). Delivered as a continuous block or spread across weeks; online-delivered theory is accepted under SNT-TC-1A as long as the hours are documented." },
   { step: "3", title: "Logged on-the-job experience", detail: "70 to 210 hours of supervised, documented experience in the method under a certified Level II or Level III, depending on method. This is usually the longest step and its pace depends entirely on how much of that method's work is available to you." },
   { step: "4", title: "Written and practical examination", detail: "A general exam, a method-specific exam, and a practical demonstration on reference specimens. Format (open-book vs closed-book, pass threshold) is set by your employer's Written Practice, not by a single fixed national standard." },
@@ -144,7 +144,7 @@ export default function NdtLevel1Training() {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  A near-vision acuity test (Jaeger 1 or equivalent, natural or corrected) at least once a year, and a color-contrast test on the schedule your employer's written practice sets, both documented. This is checked before training begins because it disqualifies some candidates outright — it is worth confirming before you commit time to the rest of the pathway.
+                  A near-vision acuity test (Jaeger J-2 or equivalent at not less than 12 inches, natural or corrected) at least once a year, and a color-contrast test on the schedule your employer's written practice sets, both documented. This is checked before training begins because it disqualifies some candidates outright — it is worth confirming before you commit time to the rest of the pathway.
                 </p>
               </CardContent>
             </Card>
