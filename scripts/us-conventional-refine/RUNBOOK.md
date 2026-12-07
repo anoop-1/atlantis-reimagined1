@@ -10,6 +10,8 @@ Never push a failing build. Never force-push. Publish only reviewed cities; unfi
 
 ## Steps
 1. `git pull --rebase origin main`. Read CLAUDE.md §76, §77 and §93, then this file.
+   Run a baseline build NOW (before step 2) so `dist/` exists for the writers' link checks: once weekly cities are
+   added, the build guard fails until they are reviewed. (Or build a clean worktree of origin/main and copy its dist/.)
 2. `node scripts/us-conventional-refine/next.mjs 25 --add` — prints the 25 cities and adds them to `_cities.json`
    (marked `weekly: true`) so the validator knows them.
 3. Writers (general-purpose agents, at most 4 running at once, 2 cities per agent): give each agent the brief
