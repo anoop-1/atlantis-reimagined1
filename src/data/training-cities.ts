@@ -7574,6 +7574,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "harrisburg", label: "Harrisburg" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "youngstown",
+    city: "Youngstown",
+    country: "USA",
+    lat: 41.1, lng: -80.65,
+    localContext:
+      "Youngstown and the wider Mahoning Valley still make steel and pipe. Vallourec's Youngstown site melts scrap, rolls seamless tube and threads oil country tubular goods, and began building a premium threading line for VAM connections in 2025. The valley is also full of foundries, fabrication shops, machine shops and metal processors. The 910th Airlift Wing flies from Youngstown Air Reserve Station. Pipe inspection follows API specifications, castings and forgings follow ASTM and customer drawings, and structural welds follow AWS.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Mills, foundries and fabricators in the Mahoning Valley certify their own NDT personnel under a written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the examinations and signs the certification. Pipe customers and energy operators add their own inspection and qualification requirements through purchase orders. Technicians who expect to change employers often add ASNT central certification.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 100,000–142,000/year",
+      usdReference: "USD 60,000–84,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "akron", label: "Akron" },
+      { slug: "cleveland", label: "Cleveland" },
+      { slug: "pittsburgh", label: "Pittsburgh" },
+      { slug: "erie", label: "Erie" },
+      { slug: "columbus-ohio", label: "columbus-ohio" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────

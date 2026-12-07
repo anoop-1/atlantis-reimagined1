@@ -77,6 +77,7 @@
     "lubbock": ["Lubbock", "TX", "USA", "texas"],
     "victoria-texas": ["Victoria", "TX", "USA", "texas"],
     "linden-new-jersey": ["Linden", "NJ", "USA", "new-jersey"],
-    "wilmington-delaware": ["Wilmington", "DE", "USA", "delaware"]
+    "wilmington-delaware": ["Wilmington", "DE", "USA", "delaware"],
+    "youngstown": ["Youngstown", "OH", "USA", "ohio"]
   }
 }

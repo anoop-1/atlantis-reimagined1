@@ -1,0 +1,15 @@
+{
+  "slug": "youngstown",
+  "lat": 41.10,
+  "lng": -80.65,
+  "localContext": "Youngstown and the wider Mahoning Valley still make steel and pipe. Vallourec's Youngstown site melts scrap, rolls seamless tube and threads oil country tubular goods, and began building a premium threading line for VAM connections in 2025. The valley is also full of foundries, fabrication shops, machine shops and metal processors. The 910th Airlift Wing flies from Youngstown Air Reserve Station. Pipe inspection follows API specifications, castings and forgings follow ASTM and customer drawings, and structural welds follow AWS.",
+  "certPathwayNote": "Mills, foundries and fabricators in the Mahoning Valley certify their own NDT personnel under a written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the examinations and signs the certification. Pipe customers and energy operators add their own inspection and qualification requirements through purchase orders. Technicians who expect to change employers often add ASNT central certification.",
+  "salaryFrom": "cleveland",
+  "siblings": [
+    "akron",
+    "cleveland",
+    "pittsburgh",
+    "erie",
+    "columbus-ohio"
+  ]
+}

@@ -69,7 +69,7 @@ const CITY_OVERRIDE = {
   // Alabama
   huntsville: 'birmingham', montgomery: 'birmingham',
   // Ohio
-  toledo: 'detroit', 'lima-ohio': 'toledo', dayton: 'cincinnati', akron: 'cleveland',
+  toledo: 'detroit', 'lima-ohio': 'toledo', dayton: 'cincinnati', akron: 'cleveland', youngstown: 'pittsburgh',
   // Pennsylvania and New York
   erie: 'buffalo', allentown: 'philadelphia', albany: 'new-york',
   // Missouri, Tennessee, Kentucky, Illinois, Indiana

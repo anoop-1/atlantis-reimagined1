@@ -233,5 +233,6 @@ export const US_TRAINING_PAGES = {
   "/ndt-training-victoria-texas": "Victoria, TX", // 2026-11-11
   "/ndt-training-linden-new-jersey": "Linden, NJ", // 2026-11-11
   "/ndt-training-wilmington-delaware": "Wilmington, DE", // 2026-11-11
+  "/ndt-training-youngstown": "Youngstown, OH", // 2026-11-11
 };
 export const US_TRAINING_PATHS = Object.keys(US_TRAINING_PAGES);
