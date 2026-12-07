@@ -4589,3 +4589,37 @@ CITGO to a page that does not already name it; keep it where an older page alrea
   the 23 wave-20 titles' CTR vs the 90d baseline; "ultrasonic testing" landing page (guide, not glossary).
 - 2026-12-28: US position for the hub-section queries (Indiana/Michigan/Ohio MT, NJ welding, Florida QC1, Phoenix NDT
   companies) vs p9–45; GA4 training_enquiry from /radiation-safety-training*.
+
+---
+
+## 92. CTR diagnosis and 13-week CTR plan — 2026-12-07 (plan only, nothing shipped)
+
+Owner, 2026-12-07: "our average CTR for the overall website is too low, suggest me what can be done to improve it.
+come up with a plan." Plan (Claude Doc): https://claude.ai/artifact/M1CRELA5LRqLynGxRPrTCU. Baseline pull:
+`reports/seo-trends-2026-12-07.json` (A = 7 Nov–4 Dec, B = 10 Oct–6 Nov 2026).
+
+### 92.1 Findings
+- Site CTR 1.62% → 1.27% while clicks rose 30% (4,875 → 6,361); impressions +67% (300k → 501k), position 12.2 → 14.3.
+- Page-report decomposition: of the 0.30-point fall (1.46% → 1.16% summed by page), 0.17 is position mix and 0.13 lower
+  CTR within the same positions. Positions 1–8 fell from 51% to 35% of impressions; position 8 or lower +118%.
+- Named queries cover only 37% of impressions and 12% of clicks (anonymised long tail carries the rest).
+- AI-agent prompt queries (≥12 words or "draft/write/map…"): 440 named, 6,992 impressions, 1 click; excluded from CTR reporting.
+- Thanksgiving 27–29 Nov ran 0.70–1.01% daily CTR; do not read holiday weeks as trends.
+- Format beats title: resources 4.74%, tools 4.45%, blog 1.15%, glossary 0.21% (+29k impressions at p26).
+- 73 of the top 80 pages already have query-first titles ≤60 chars — no 21st cosmetic title wave.
+- Diagnostics (A window): page CTR leaks (pos ≤8, ≥500 impr, under floor) 49 pages / ~484 clicks short; query leaks 12;
+  striking distance (pos 8–20, ≥100 impr, non-brand) 92 pairs / 19,164 impr / 50 clicks; cannibalised queries 130 /
+  29,442 impr / 33 clicks (40 involve a glossary entry; the pattern is glossary + blog + standards page per head term).
+
+### 92.2 The plan (owner decisions pending)
+Workstreams: (1) weekly clean CTR report (site, page-one, non-brand); (2) merge duplicates — first batch of 11 clusters
+(RT, ECT, API 581, API 653, API 579, API 570, CUI, B31.4, ASME V Article 2, API 1104; ASME V split by intent) by 23 Dec,
+B31 codes + other Section V articles in batch two; (3) fix the 49 top-8 leaks by adding what the answer box cannot
+(tables, printable charts, calculators, downloads) and naming it in the title; (4) striking-distance work Jan–Feb;
+(5) **owner decision**: point the report-validation and RBI daily runs at workstreams 2–4 for six weeks; (6) authority
+for US money pages (owner). Merge rule: keep the strongest page; never merge away a page at pos ≤2.5 with ≥85% of clicks;
+different intents (certification vs code guide, service vs guide) stay separate with distinct titles.
+
+### 92.3 Checkpoints
+2027-01-11 (holiday window: judge on positions and counts) and 2027-03-08: clicks ≥7,400/28d, site CTR ≥1.5%, page-one
+CTR 2.0%, leaks <20, cannibalised queries <70, US position ≤15.
