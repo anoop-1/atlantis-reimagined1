@@ -100,6 +100,7 @@ import { maritimeSectionRoutes, assertMaritimeSectionClean } from './maritime-se
 import { rbiSectionRoutes, assertRbiSectionClean } from './rbi-section-2026-11.mjs'; // 2026-11-23 owner: RBI as a remote service (topics, countries, tank/refining hubs)
 import { rvSectionRoutes, assertRvSectionClean } from './report-validation-section-2026-11.mjs'; // 2026-11-23 owner: NDT report validation hub + industry, method, digital and city pages (US except North Carolina, Middle East)
 import { inspectionSectionRoutes, assertInspectionSectionClean, applyInspectionRegionalRoute } from './inspection-section-2026-10.mjs'; // 2026-10-18/19 inspection section + regional up-links
+import { assertInspectionDepthClean } from './inspection-depth-2026-12.mjs'; // 2026-12-07 inspection-section depth guard (CLAUDE.md §93)
 import { consultingSectionRoutes, assertConsultingSectionClean, applyConsultingRoute, applyConsultingIndexable, consultingSectionStats } from './consulting-section-2026-10.mjs'; // 2026-10-19 Level III consulting topic pages, services cards, topic up-links // 2026-10-18 inspection section (src/data/inspection-section)
 import { applyNaKeywordDepth, assertNaKeywordDepthClean, naKeywordStats } from './na-keyword-depth-2026-10.mjs'; // 2026-10-26 §64: competitor-keyword sections + H1 synonyms on owner pages
 import { applyUsConventionalRoutes, applyUsConventionalHubRoute, assertUsConventionalClean } from './us-conventional-ndt-2026-11.mjs'; // 2026-11-14 owner: 2,000+ word MT/PT/UT city pages across the US + reworded US RT pages (no RT performed in the US)
@@ -14244,6 +14245,7 @@ assertAuditCwiClean(BUILT_PATHS);
 assertApiTrainingClean(BUILT_PATHS); // 2026-11-28: every API exam-prep record valid (2,000+ own words, self-paced + instructor Q&A, API administers and certifies, no length/price/approval claims), every page and link built // 2026-11-18: every audit-support and CWI record valid (2,000+ words, NAS 410 only on its documentation pages, 6-day CWI offer), every page and link built
 await assertPageUpgradesClean(BUILT_PATHS); // 2026-11-30 §91: every reviewed upgrade record valid (2,000+ own words, links built, on-site only, no CWI supply)
 assertInspectionSectionClean(BUILT_PATHS); // 2026-10-18: inspection section links built, no prices/training offers/founder over-claims, >=400 words
+await assertInspectionDepthClean(BUILT_PATHS); // 2026-12-07: inspection-section depth modules (scripts/inspection-depth-2026-12.mjs, CLAUDE.md §93)
 assertPracticeTestsClean(BUILT_PATHS); // 2026-10-16: practice-test sets valid, links built, retired duplicates 301 and not built, no FAQ-shaped markup
 assertPracticalSimClean(BUILT_PATHS); // 2026-10-17: Practical NDT simulator pages: links built, >=700 words, geometry, no prices/claims/presence/city names, sibling Jaccard < 0.55
 assertRankWave14Clean(BUILT_PATHS); // 2026-10-17 §58: answer lengths, no prices/turnaround promises, link targets built

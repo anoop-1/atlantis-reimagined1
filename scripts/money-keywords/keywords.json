@@ -1,0 +1,352 @@
+{
+  "note": "Owner, 2026-12-07: measure position and CTR on a fixed money-keyword list (goal: top 5 and 6%+ CTR), reported every Monday. Site-wide averages are not the target: pages ranking 1-5 here averaged 2.26% CTR (28d to 2026-12-04) and every new page pulls the site average down. One target page per keyword (the page we want ranking). Keywords chosen from GSC queries with impressions in the 28 days to 2026-12-04. Edit this file to change the list; the report reads it. \"any\": true marks local-intent keywords where Google shows the Atlantis city page nearest the searcher; for those the goal is measured on the best Atlantis page, not one target.",
+  "goal": {
+    "position": 5,
+    "ctr": 6
+  },
+  "keywords": [
+    {
+      "kw": "ultrasonic testing services",
+      "target": "/ultrasonic-testing",
+      "group": "UT/MT/PT inspection",
+      "any": true
+    },
+    {
+      "kw": "ultrasonic inspection services",
+      "target": "/ultrasonic-testing",
+      "group": "UT/MT/PT inspection",
+      "any": true
+    },
+    {
+      "kw": "ultrasonic testing companies",
+      "target": "/ultrasonic-testing",
+      "group": "UT/MT/PT inspection",
+      "any": true
+    },
+    {
+      "kw": "magnetic particle inspection services",
+      "target": "/magnetic-particle-testing",
+      "group": "UT/MT/PT inspection",
+      "any": true
+    },
+    {
+      "kw": "magnetic particle testing services",
+      "target": "/magnetic-particle-testing",
+      "group": "UT/MT/PT inspection",
+      "any": true
+    },
+    {
+      "kw": "magnetic particle inspection",
+      "target": "/magnetic-particle-testing",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "liquid penetrant testing services",
+      "target": "/penetrant-testing",
+      "group": "UT/MT/PT inspection",
+      "any": true
+    },
+    {
+      "kw": "dye penetrant testing services",
+      "target": "/penetrant-testing",
+      "group": "UT/MT/PT inspection",
+      "any": true
+    },
+    {
+      "kw": "magnetic particle inspection indiana",
+      "target": "/inspection-services-indiana",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "magnetic particle inspection ohio",
+      "target": "/magnetic-particle-testing-toledo",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "magnetic particle inspection michigan",
+      "target": "/magnetic-particle-testing-grand-rapids",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "magnetic particle inspection services michigan",
+      "target": "/magnetic-particle-testing-grand-rapids",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "magnetic particle inspection illinois",
+      "target": "/magnetic-particle-testing-peoria",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "ultrasonic pipe thickness testing",
+      "target": "/ultrasonic-pipe-thickness-testing",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "ultrasonic weld inspection",
+      "target": "/ultrasonic-weld-inspection",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "ultrasonic weld testing services",
+      "target": "/ultrasonic-weld-inspection",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "mpi weld inspection",
+      "target": "/magnetic-particle-weld-inspection",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "ultrasonic inspection of castings",
+      "target": "/ultrasonic-testing-castings-forgings",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "weld inspection services",
+      "target": "/weld-inspection",
+      "group": "UT/MT/PT inspection",
+      "any": true
+    },
+    {
+      "kw": "ndt visual inspection",
+      "target": "/visual-testing",
+      "group": "UT/MT/PT inspection"
+    },
+    {
+      "kw": "ndt inspection services",
+      "target": "/inspection/ndt-inspection-services",
+      "group": "Inspection services",
+      "any": true
+    },
+    {
+      "kw": "nondestructive testing services",
+      "target": "/inspection/ndt-inspection-services",
+      "group": "Inspection services",
+      "any": true
+    },
+    {
+      "kw": "conventional ndt",
+      "target": "/inspection/ndt-inspection-services/conventional-ndt",
+      "group": "Inspection services"
+    },
+    {
+      "kw": "heat exchanger tube inspection",
+      "target": "/eddy-current-tube-inspection",
+      "group": "Inspection services"
+    },
+    {
+      "kw": "tofd testing",
+      "target": "/tofd-testing",
+      "group": "Inspection services"
+    },
+    {
+      "kw": "eddy current testing services",
+      "target": "/eddy-current-testing",
+      "group": "Inspection services",
+      "any": true
+    },
+    {
+      "kw": "corrosion mapping services",
+      "target": "/corrosion-mapping",
+      "group": "Inspection services"
+    },
+    {
+      "kw": "turnaround inspection services",
+      "target": "/inspection/turnarounds-shutdowns",
+      "group": "Inspection services"
+    },
+    {
+      "kw": "risk based inspection services",
+      "target": "/inspection/risk-based-inspection",
+      "group": "Inspection services"
+    },
+    {
+      "kw": "risk based inspection consulting",
+      "target": "/inspection/risk-based-inspection",
+      "group": "Inspection services"
+    },
+    {
+      "kw": "asset integrity services",
+      "target": "/inspection/asset-integrity-services",
+      "group": "Inspection services"
+    },
+    {
+      "kw": "shutdown inspection services",
+      "target": "/inspection/turnarounds-shutdowns",
+      "group": "Inspection services"
+    },
+    {
+      "kw": "tofd inspection",
+      "target": "/tofd-testing",
+      "group": "Inspection services"
+    },
+    {
+      "kw": "ndt consulting",
+      "target": "/consulting",
+      "group": "Level III consulting",
+      "any": true
+    },
+    {
+      "kw": "ndt consulting services",
+      "target": "/consulting",
+      "group": "Level III consulting",
+      "any": true
+    },
+    {
+      "kw": "asnt level iii consulting",
+      "target": "/consulting/ndt-consulting-level-iii",
+      "group": "Level III consulting"
+    },
+    {
+      "kw": "ndt level 3 consultant",
+      "target": "/consulting/ndt-consulting-level-iii",
+      "group": "Level III consulting"
+    },
+    {
+      "kw": "ndt level 3 consulting services",
+      "target": "/consulting/ndt-consulting-level-iii",
+      "group": "Level III consulting"
+    },
+    {
+      "kw": "ndt level iii consulting",
+      "target": "/consulting/ndt-consulting-level-iii",
+      "group": "Level III consulting"
+    },
+    {
+      "kw": "ndt written practice development",
+      "target": "/ndt-written-practice-development",
+      "group": "Level III consulting"
+    },
+    {
+      "kw": "ndt procedure writing",
+      "target": "/consulting/ndt-technical-procedure-development",
+      "group": "Level III consulting"
+    },
+    {
+      "kw": "ndt training",
+      "target": "/training",
+      "group": "Training",
+      "any": true
+    },
+    {
+      "kw": "ndt training near me",
+      "target": "/training",
+      "group": "Training",
+      "any": true
+    },
+    {
+      "kw": "ndt courses",
+      "target": "/training",
+      "group": "Training",
+      "any": true
+    },
+    {
+      "kw": "ndt certification",
+      "target": "/training",
+      "group": "Training",
+      "any": true
+    },
+    {
+      "kw": "ndt school",
+      "target": "/ndt-school",
+      "group": "Training",
+      "any": true
+    },
+    {
+      "kw": "online ndt courses",
+      "target": "/ndt-training-online",
+      "group": "Training"
+    },
+    {
+      "kw": "ndt level 1 certification",
+      "target": "/ndt-level-1-training",
+      "group": "Training"
+    },
+    {
+      "kw": "ndt level 2 certification",
+      "target": "/ndt-level-2-training",
+      "group": "Training"
+    },
+    {
+      "kw": "asnt level 3 online training",
+      "target": "/asnt-level-iii-training",
+      "group": "Training"
+    },
+    {
+      "kw": "ultrasonic testing training",
+      "target": "/ultrasonic-testing-training",
+      "group": "Training"
+    },
+    {
+      "kw": "ultrasonic testing level 1 training",
+      "target": "/ultrasonic-testing-training",
+      "group": "Training"
+    },
+    {
+      "kw": "penetrant testing training",
+      "target": "/penetrant-testing-training",
+      "group": "Training"
+    },
+    {
+      "kw": "cwi course",
+      "target": "/aws-cwi-training",
+      "group": "Training"
+    },
+    {
+      "kw": "api 510 training",
+      "target": "/api-510-training",
+      "group": "Training"
+    },
+    {
+      "kw": "api 570 training",
+      "target": "/api-570-training",
+      "group": "Training"
+    },
+    {
+      "kw": "api 653 training",
+      "target": "/api-653-training",
+      "group": "Training"
+    },
+    {
+      "kw": "40 hour radiation safety course",
+      "target": "/radiation-safety-training",
+      "group": "Training"
+    },
+    {
+      "kw": "nde level iii certification exam preparation course",
+      "target": "/asnt-level-iii-training",
+      "group": "Training"
+    },
+    {
+      "kw": "ndt software",
+      "target": "/best-ndt-reporting-software-2026",
+      "group": "Software and digital"
+    },
+    {
+      "kw": "ndt inspection software",
+      "target": "/ndt-inspection-software",
+      "group": "Software and digital"
+    },
+    {
+      "kw": "ndt reporting software",
+      "target": "/best-ndt-reporting-software-2026",
+      "group": "Software and digital"
+    },
+    {
+      "kw": "inspection management software",
+      "target": "/inspection-management-software",
+      "group": "Software and digital"
+    },
+    {
+      "kw": "ndt simulation software",
+      "target": "/practical-ndt",
+      "group": "Software and digital"
+    },
+    {
+      "kw": "asset integrity digital twin",
+      "target": "/digital-twins",
+      "group": "Software and digital"
+    }
+  ]
+}

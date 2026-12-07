@@ -11,6 +11,7 @@ import {
   inspectionRegionalLinksFor, inspectionRegionalHtml, INSPECTION_REGIONAL_MARKER,
 } from '../src/data/inspection-section/index.mjs';
 import { rfqFallbackForm } from './inspection-l3.mjs';
+import { withDepth } from '../src/data/inspection-section/depth-2026-12/index.mjs'; // 2026-12-07 depth (CLAUDE.md §93)
 
 export const inspectionSectionStats = { routes: 0, regional: 0, regionalByFamily: {} };
 
@@ -29,7 +30,7 @@ const pageHtml = (page) => inspectionHtml(page, { icon, rfqHtml: rfqFallbackForm
 
 export function inspectionSectionRoutes() {
   inspectionSectionStats.routes = INSPECTION_PAGES.length;
-  return INSPECTION_PAGES.map((page) => ({
+  return INSPECTION_PAGES.map(withDepth).map((page) => ({
     path: page.path,
     title: page.title,
     description: page.description,
@@ -74,7 +75,7 @@ const PROMISES = /\b24[- ]hour turnaround\b|\bteam of Level IIIs\b|\bguarantee/i
 export function assertInspectionSectionClean(knownPaths) {
   const problems = [];
   const titles = new Set();
-  for (const page of INSPECTION_PAGES) {
+  for (const page of INSPECTION_PAGES.map(withDepth)) {
     const html = inspectionHtml(page); // without the shared RFQ fallback form, which carries its own copy
     const text = html.replace(/<[^>]+>/g, ' ');
     if (knownPaths && !knownPaths.has(page.path)) problems.push(`${page.path} is not a built route`);

@@ -900,7 +900,7 @@ export const dtCompetitorKnowledge: Record<string, CompetitorKnowledge> = {
     "faqs": [
       [
         "Is Cenosco IMS better than Atlantis for RBI?",
-        "For a large owner-operator with a mature integrity engineering function and a formal audited RBI programme, Cenosco's engineering depth is a genuine strength and may well be the better fit. Atlantis does not offer RBI; its advantage is 3D visualisation of CML thickness trends, corrosion rates and remaining life carried with full inspection provenance, and that the same platform manages the inspection execution producing that data. Many sites benefit from both."
+        "For a large owner-operator with a mature integrity engineering function and a formal audited RBI programme, Cenosco's engineering depth is a genuine strength and may well be the better fit. The Atlantis platform does not run RBI calculations (Atlantis offers RBI studies separately, as a remote service); its advantage is 3D visualisation of CML thickness trends, corrosion rates and remaining life carried with full inspection provenance, and that the same platform manages the inspection execution producing that data. Many sites benefit from both."
       ],
       [
         "Can Atlantis feed an existing Cenosco deployment?",

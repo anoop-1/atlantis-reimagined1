@@ -54,7 +54,22 @@ weak.sort((a, b) => rank(a) - rank(b));
 const guide = weak.map((r) => ({ path: r.path, kind: /^\/(blog|standards|resources|compliance|api-inspection|glossary)\//.test(r.path) ? 'guide' : 'service',
   brief: 'page-brief.md', own: r.own, impr90: r.impr90, usImpr90: r.usImpr90, pos90: r.pos90 }));
 
-const out = { generated: new Date().toISOString().slice(0, 10), rule: 'take items in order; 5 pages a day; a page is done when its record exists and is reviewed',
-  drafts, radiationSafety: rad, assetCity: asset, olderPages: older, weak: guide };
+// Owner, 2026-12-07 (§93): "so many products and services that we already offer lag with position and ranking, & CTR,
+// lets focus on the weak ones and improve those". Product and service pages (US first) with under 2,000 own words and
+// 40+ impressions in 90 days, ranked by US impressions: API certification explainers, US consulting city pages, method
+// and training pages. Non-US city pages and interactive tools are left out (North America first; tools are not prose).
+const MONEY = /^\/(ultrasonic-testing|magnetic-particle-testing|penetrant-testing|visual-testing|eddy-current-testing|radiographic-testing|tofd-testing|corrosion-mapping|weld-inspection|pipeline-inspection-services|guided-wave-testing|acoustic-emission-testing|magnetic-flux-leakage-testing|eddy-current-tube-inspection|3d-scanning-services|ndt-written-practice-development|ndt-school|report-validation|inspection\/(phased-array|[a-z-]+-services$)|consulting\/|ndt-level-[123]|asnt-level|[a-z]{2}-level-[123]-training|[a-z-]+-training$|api-(510|570|580|653)-(training|certification)|aws-cwi|erp\/apps|erp\/solutions|digital-twin|practical-ndt\/|ultrasonic-(pipe|weld|boiler)|magnetic-particle-(weld|inspection)|penetrant-testing-(welds|stainless|castings))/;
+const NOT_US = /-(jubail|nigeria|bahrain|germany|singapore|chennai|accra|mexico-city|perth|toronto|dubai|abu-dhabi|india|uk|london|saudi|qatar|kuwait|oman|malaysia|indonesia|australia|canada|calgary|edmonton|vancouver|montreal)(-|$)/;
+const moneySet = new Set();
+const money = JSON.parse(readFileSync(join(ROOT, 'reports/weak-pages-2026-11-30.json'), 'utf8')).pages
+  .filter((r) => MONEY.test(r.path) && !NOT_US.test(r.path) && r.shape === 'longform' && r.own < 2000 && r.impr90 >= 40 && !skip(r.path) && !ASSET_CITY.includes(r.path))
+  .sort((a, b) => (b.usImpr90 || 0) - (a.usImpr90 || 0) || b.impr90 - a.impr90)
+  .map((r) => { moneySet.add(r.path); return { path: r.path, kind: /^\/(blog|standards|glossary)\//.test(r.path) ? 'guide' : 'service', brief: 'page-brief.md',
+    note: /^\/api-(510|570|653)-certification$/.test(r.path) ? 'certification explainer: keep the live title unless clearly worse; link the matching API exam-prep course' : '',
+    own: r.own, impr90: r.impr90, usImpr90: r.usImpr90, pos90: r.pos90 }; });
+const weakRest = guide.filter((g) => !moneySet.has(g.path));
+
+const out = { generated: new Date().toISOString().slice(0, 10), rule: 'take items in order; 5 pages a day (drafts first, then at most 1 radiation safety row, then moneyPages); a page is done when its record exists and is reviewed',
+  drafts, moneyPages: money, radiationSafety: rad, assetCity: asset, olderPages: older, weak: weakRest };
 writeFileSync(join(ROOT, 'scripts/page-upgrade-refine/queue.json'), JSON.stringify(out, null, 1) + '\n');
-console.log(`queue: ${drafts.length} drafts to review, ${rad.length} radiation safety, ${asset.length} asset × city, ${older.length} older pages, ${guide.length} weak pages`);
+console.log(`queue: ${drafts.length} drafts to review, ${money.length} money pages, ${rad.length} radiation safety, ${asset.length} asset × city, ${older.length} older pages, ${weakRest.length} weak pages`);

@@ -178,6 +178,8 @@ export function assertUsConventionalClean(builtPaths) {
   const built = builtPaths instanceof Set ? builtPaths : new Set(builtPaths || []);
   const { errors } = validateUsConventional(null, { requireAll: process.env.USCONV_ALLOW_PARTIAL !== '1', targets: built.size ? built : null });
   for (const path of usConventionalPaths().keys()) if (built.size && !built.has(path)) errors.push(`${path}: not built`);
+  // 2026-12-07 (§93): cities added by the Monday run go live only once an independent reviewer has signed them off.
+  { const recs = loadRecords(null); for (const c of CITIES) if (c.weekly && !recs[c.slug]?.reviewed) errors.push(`${c.slug}: weekly city without a reviewed record (run scripts/us-conventional-refine/next.mjs --prune)`); }
   const rtWant = CITIES.filter((c) => c.rt).map((c) => `/radiographic-testing-${c.slug}`).sort().join(',');
   if ([...US_NO_RT_PATHS].sort().join(',') !== rtWant) errors.push('src/data/us-conventional-ndt-2026-11/rt-paths.mjs is out of date with _cities.json (regenerate it)');
   if (errors.length) throw new Error(`us-conventional-ndt: ${errors.length} problem(s):\n  ${errors.slice(0, 40).join('\n  ')}`);

@@ -16,9 +16,11 @@ A baseline build is needed for link checks (`--dist`): `NODE_OPTIONS=--max-old-s
 
 ## 1. Pick today's pages
 `node scripts/page-upgrade-refine/build-queue.mjs` regenerates `queue.json` (it skips pages already upgraded, pages
-another module owns and retired URLs). Take, in order: `drafts` first (records without `reviewed`: review them, do not rewrite), then unwritten `radiationSafety`
-rows (2 a day until done),
-then `assetCity`, then `weak`. Five pages total.
+another module owns and retired URLs). Take, in order: `drafts` first (records without `reviewed`: review them, do not rewrite), then at most one unwritten
+`radiationSafety` row, then `moneyPages` (owner, 2026-12-07: weak product and service pages first — API certification
+explainers, US consulting city pages, method and training pages), then `assetCity`, `olderPages` and `weak`. Five pages
+total. Money pages show their position in the Monday money-keyword report (`reports/money-keywords/`), which is how the
+owner judges this work: position 5 or better and 6%+ CTR on the money-keyword list (CLAUDE.md §93).
 
 ## 2. Write (one agent per 1-2 pages; at most 4 agents at once)
 - Radiation safety pages: brief `scripts/page-upgrade-refine/rad-safety-brief.md`, plan row in `rad-safety-plan.json`.

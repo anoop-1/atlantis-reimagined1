@@ -7,8 +7,11 @@ import { useLocation } from "react-router-dom";
 import ServiceSectionPage from "@/components/ServiceSectionPage";
 import InspectionRfqWizard from "@/components/InspectionRfqWizard";
 import { INSPECTION_SECTION } from "@/data/inspection-section/index.mjs";
+import { withDepthSection } from "@/data/inspection-section/depth-2026-12/index.mjs"; // 2026-12-07 depth (CLAUDE.md §93)
+
+const SECTION = withDepthSection(INSPECTION_SECTION);
 
 export default function InspectionSection() {
   const { pathname } = useLocation();
-  return <ServiceSectionPage section={INSPECTION_SECTION} path={pathname} form={<InspectionRfqWizard />} />;
+  return <ServiceSectionPage section={SECTION} path={pathname} form={<InspectionRfqWizard />} />;
 }

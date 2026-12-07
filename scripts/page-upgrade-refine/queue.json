@@ -1,22 +1,480 @@
 {
- "generated": "2026-12-01",
- "rule": "take items in order; 5 pages a day; a page is done when its record exists and is reviewed",
+ "generated": "2026-12-07",
+ "rule": "take items in order; 5 pages a day (drafts first, then at most 1 radiation safety row, then moneyPages); a page is done when its record exists and is reviewed",
  "drafts": [],
+ "moneyPages": [
+  {
+   "path": "/api-653-certification",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "certification explainer: keep the live title unless clearly worse; link the matching API exam-prep course",
+   "own": 1518,
+   "impr90": 4035,
+   "usImpr90": 962,
+   "pos90": 17.5
+  },
+  {
+   "path": "/api-570-certification",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "certification explainer: keep the live title unless clearly worse; link the matching API exam-prep course",
+   "own": 1136,
+   "impr90": 3514,
+   "usImpr90": 559,
+   "pos90": 16.5
+  },
+  {
+   "path": "/api-510-certification",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "certification explainer: keep the live title unless clearly worse; link the matching API exam-prep course",
+   "own": 1020,
+   "impr90": 2380,
+   "usImpr90": 495,
+   "pos90": 23.7
+  },
+  {
+   "path": "/consulting/ndt-consulting-chicago",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1137,
+   "impr90": 294,
+   "usImpr90": 253,
+   "pos90": 59.4
+  },
+  {
+   "path": "/eddy-current-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 573,
+   "impr90": 676,
+   "usImpr90": 234,
+   "pos90": 49.8
+  },
+  {
+   "path": "/magnetic-flux-leakage-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 850,
+   "impr90": 840,
+   "usImpr90": 183,
+   "pos90": 35
+  },
+  {
+   "path": "/pipeline-inspection-services",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1712,
+   "impr90": 328,
+   "usImpr90": 158,
+   "pos90": 45.6
+  },
+  {
+   "path": "/consulting/ndt-consulting-corpus-christi",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1231,
+   "impr90": 186,
+   "usImpr90": 143,
+   "pos90": 42.2
+  },
+  {
+   "path": "/consulting/ndt-consulting-detroit",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1053,
+   "impr90": 158,
+   "usImpr90": 129,
+   "pos90": 50.2
+  },
+  {
+   "path": "/consulting/ndt-consulting-huntsville",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1109,
+   "impr90": 150,
+   "usImpr90": 126,
+   "pos90": 52.3
+  },
+  {
+   "path": "/erp/apps",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 273,
+   "impr90": 276,
+   "usImpr90": 121,
+   "pos90": 61.4
+  },
+  {
+   "path": "/consulting/ndt-consulting-houston",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 932,
+   "impr90": 150,
+   "usImpr90": 118,
+   "pos90": 63.9
+  },
+  {
+   "path": "/ultrasonic-testing-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1562,
+   "impr90": 143,
+   "usImpr90": 94,
+   "pos90": 56.4
+  },
+  {
+   "path": "/visual-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1273,
+   "impr90": 206,
+   "usImpr90": 89,
+   "pos90": 35.5
+  },
+  {
+   "path": "/aviation-ndt-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1330,
+   "impr90": 231,
+   "usImpr90": 85,
+   "pos90": 23.8
+  },
+  {
+   "path": "/acoustic-emission-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 951,
+   "impr90": 538,
+   "usImpr90": 80,
+   "pos90": 21.9
+  },
+  {
+   "path": "/consulting/ndt-consulting-san-antonio",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1141,
+   "impr90": 106,
+   "usImpr90": 78,
+   "pos90": 68.1
+  },
+  {
+   "path": "/aerospace-ndt-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1289,
+   "impr90": 368,
+   "usImpr90": 76,
+   "pos90": 15.9
+  },
+  {
+   "path": "/consulting/ndt-consulting-los-angeles",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 351,
+   "impr90": 101,
+   "usImpr90": 73,
+   "pos90": 59.1
+  },
+  {
+   "path": "/consulting/ndt-consulting-oklahoma-city",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 835,
+   "impr90": 117,
+   "usImpr90": 70,
+   "pos90": 40.3
+  },
+  {
+   "path": "/ut-level-1-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1970,
+   "impr90": 258,
+   "usImpr90": 68,
+   "pos90": 15.9
+  },
+  {
+   "path": "/ndt-level-2-salary",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 737,
+   "impr90": 666,
+   "usImpr90": 66,
+   "pos90": 6.7
+  },
+  {
+   "path": "/ndt-level-2-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1900,
+   "impr90": 411,
+   "usImpr90": 66,
+   "pos90": 18.4
+  },
+  {
+   "path": "/consulting/ndt-consulting-dallas",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 829,
+   "impr90": 119,
+   "usImpr90": 66,
+   "pos90": 35.7
+  },
+  {
+   "path": "/tofd-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 383,
+   "impr90": 853,
+   "usImpr90": 65,
+   "pos90": 22.4
+  },
+  {
+   "path": "/eddy-current-testing-aviation",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 21,
+   "impr90": 164,
+   "usImpr90": 29,
+   "pos90": 37.9
+  },
+  {
+   "path": "/asnt-level-iii-rt-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1841,
+   "impr90": 662,
+   "usImpr90": 22,
+   "pos90": 6
+  },
+  {
+   "path": "/penetrant-testing",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1681,
+   "impr90": 149,
+   "usImpr90": 18,
+   "pos90": 15.2
+  },
+  {
+   "path": "/radiographic-testing-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1530,
+   "impr90": 240,
+   "usImpr90": 16,
+   "pos90": 13.1
+  },
+  {
+   "path": "/eddy-current-testing-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1514,
+   "impr90": 132,
+   "usImpr90": 16,
+   "pos90": 20
+  },
+  {
+   "path": "/visual-testing-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1472,
+   "impr90": 214,
+   "usImpr90": 14,
+   "pos90": 9.8
+  },
+  {
+   "path": "/eddy-current-testing-level-2-course",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 107,
+   "impr90": 102,
+   "usImpr90": 11,
+   "pos90": 30.2
+  },
+  {
+   "path": "/penetrant-testing-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1344,
+   "impr90": 304,
+   "usImpr90": 6,
+   "pos90": 9.3
+  },
+  {
+   "path": "/rt-level-1-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1575,
+   "impr90": 232,
+   "usImpr90": 6,
+   "pos90": 5.7
+  },
+  {
+   "path": "/ut-level-2-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1664,
+   "impr90": 233,
+   "usImpr90": 5,
+   "pos90": 5.8
+  },
+  {
+   "path": "/maritime-ndt-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1000,
+   "impr90": 172,
+   "usImpr90": 5,
+   "pos90": 14.5
+  },
+  {
+   "path": "/asnt-level-iii-ut-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1931,
+   "impr90": 475,
+   "usImpr90": 4,
+   "pos90": 5.9
+  },
+  {
+   "path": "/asnt-level-iii-vt-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1832,
+   "impr90": 354,
+   "usImpr90": 4,
+   "pos90": 5.3
+  },
+  {
+   "path": "/asnt-level-iii-mt-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1881,
+   "impr90": 331,
+   "usImpr90": 4,
+   "pos90": 6.3
+  },
+  {
+   "path": "/rt-level-2-training",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1616,
+   "impr90": 190,
+   "usImpr90": 3,
+   "pos90": 4.9
+  },
+  {
+   "path": "/practical-ndt/ultrasonic-testing-simulator",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1276,
+   "impr90": 144,
+   "usImpr90": 3,
+   "pos90": 8.8
+  },
+  {
+   "path": "/ndt-level-3-salary",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 822,
+   "impr90": 140,
+   "usImpr90": 2,
+   "pos90": 6.7
+  },
+  {
+   "path": "/asnt-level-iii-et-exam-prep",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 1944,
+   "impr90": 148,
+   "usImpr90": 1,
+   "pos90": 5.6
+  },
+  {
+   "path": "/consulting/ndt-consulting-hong-kong",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 135,
+   "impr90": 105,
+   "usImpr90": 1,
+   "pos90": 6.7
+  },
+  {
+   "path": "/ultrasonic-testing-melbourne",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 55,
+   "impr90": 141,
+   "usImpr90": 0,
+   "pos90": 36.2
+  },
+  {
+   "path": "/ultrasonic-testing-sydney",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 10,
+   "impr90": 112,
+   "usImpr90": 0,
+   "pos90": 46.4
+  },
+  {
+   "path": "/consulting/ndt-consulting-melbourne",
+   "kind": "service",
+   "brief": "page-brief.md",
+   "note": "",
+   "own": 23,
+   "impr90": 100,
+   "usImpr90": 0,
+   "pos90": 64.7
+  }
+ ],
  "radiationSafety": [
-  {
-   "path": "/radiation-safety-training-new-jersey",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "NJ DEP Bureau of Environmental Radiation, N.J.A.C. 7:28; refineries, pipelines, shipyards"
-  },
-  {
-   "path": "/radiation-safety-training-florida",
-   "kind": "course",
-   "create": true,
-   "brief": "rad-safety-brief.md",
-   "note": "Florida DOH Bureau of Radiation Control, 64E-5 FAC Part VI; power, shipyards, fabrication"
-  },
   {
    "path": "/radiation-safety-training-georgia",
    "kind": "course",
@@ -61,30 +519,6 @@
   }
  ],
  "assetCity": [
-  {
-   "path": "/inspection/corrosion-inspection-services-new-york",
-   "kind": "asset-city",
-   "brief": "page-brief.md",
-   "note": "",
-   "impr90": 51,
-   "usImpr90": 47
-  },
-  {
-   "path": "/inspection/tank-inspection-services-houston",
-   "kind": "asset-city",
-   "brief": "page-brief.md",
-   "note": "",
-   "impr90": 132,
-   "usImpr90": 42
-  },
-  {
-   "path": "/inspection/tank-inspection-services-philadelphia",
-   "kind": "asset-city",
-   "brief": "page-brief.md",
-   "note": "",
-   "impr90": 82,
-   "usImpr90": 39
-  },
   {
    "path": "/inspection/pipeline-inspection-services-dallas",
    "kind": "asset-city",
@@ -350,15 +784,6 @@
    "pos90": 7.4
   },
   {
-   "path": "/api-653-certification",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1518,
-   "impr90": 4035,
-   "usImpr90": 962,
-   "pos90": 17.5
-  },
-  {
    "path": "/asset-integrity-management-software",
    "kind": "service",
    "brief": "page-brief.md",
@@ -413,15 +838,6 @@
    "pos90": 26.9
   },
   {
-   "path": "/api-570-certification",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1136,
-   "impr90": 3514,
-   "usImpr90": 559,
-   "pos90": 16.5
-  },
-  {
    "path": "/blog/mt-vs-pt-comparison",
    "kind": "guide",
    "brief": "page-brief.md",
@@ -438,15 +854,6 @@
    "impr90": 2827,
    "usImpr90": 515,
    "pos90": 9.2
-  },
-  {
-   "path": "/api-510-certification",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1020,
-   "impr90": 2380,
-   "usImpr90": 495,
-   "pos90": 23.7
   },
   {
    "path": "/blog/api-icp-pass-rates-510-vs-570-vs-653-2026",
@@ -1061,15 +1468,6 @@
    "pos90": 6
   },
   {
-   "path": "/aviation-ndt-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1330,
-   "impr90": 231,
-   "usImpr90": 85,
-   "pos90": 23.8
-  },
-  {
    "path": "/blog/tofd-inspection-time-of-flight-diffraction-explained",
    "kind": "guide",
    "brief": "page-brief.md",
@@ -1095,15 +1493,6 @@
    "impr90": 768,
    "usImpr90": 80,
    "pos90": 9.6
-  },
-  {
-   "path": "/acoustic-emission-testing",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 951,
-   "impr90": 538,
-   "usImpr90": 80,
-   "pos90": 21.9
   },
   {
    "path": "/blog/asme-section-xi-in-service-nuclear-inspection-code-2026-decoded",
@@ -1149,15 +1538,6 @@
    "impr90": 103,
    "usImpr90": 77,
    "pos90": 10.6
-  },
-  {
-   "path": "/aerospace-ndt-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1289,
-   "impr90": 368,
-   "usImpr90": 76,
-   "pos90": 15.9
   },
   {
    "path": "/blog/ndt-inspector-continuing-education-requirements",
@@ -1241,15 +1621,6 @@
    "pos90": 6.1
   },
   {
-   "path": "/ut-level-1-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1970,
-   "impr90": 258,
-   "usImpr90": 68,
-   "pos90": 15.9
-  },
-  {
    "path": "/blog/mobile-ndt-applications-software-hardware",
    "kind": "guide",
    "brief": "page-brief.md",
@@ -1257,24 +1628,6 @@
    "impr90": 165,
    "usImpr90": 67,
    "pos90": 27.7
-  },
-  {
-   "path": "/ndt-level-2-salary",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 737,
-   "impr90": 666,
-   "usImpr90": 66,
-   "pos90": 6.7
-  },
-  {
-   "path": "/ndt-level-2-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1900,
-   "impr90": 411,
-   "usImpr90": 66,
-   "pos90": 18.4
   },
   {
    "path": "/blog/high-frequency-eddy-current-for-thin-wall-inspection",
@@ -1293,15 +1646,6 @@
    "impr90": 290,
    "usImpr90": 66,
    "pos90": 13.9
-  },
-  {
-   "path": "/tofd-testing",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 383,
-   "impr90": 853,
-   "usImpr90": 65,
-   "pos90": 22.4
   },
   {
    "path": "/blog/ndt-for-us-data-center-construction",
@@ -1808,15 +2152,6 @@
    "pos90": 8.7
   },
   {
-   "path": "/asnt-level-iii-rt-exam-prep",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1841,
-   "impr90": 662,
-   "usImpr90": 22,
-   "pos90": 6
-  },
-  {
    "path": "/blog/aws-d1-1-vs-asme-ix-welder-qualification-2026-decoded",
    "kind": "guide",
    "brief": "page-brief.md",
@@ -1952,15 +2287,6 @@
    "pos90": 9.5
   },
   {
-   "path": "/penetrant-testing",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1681,
-   "impr90": 149,
-   "usImpr90": 18,
-   "pos90": 15.2
-  },
-  {
    "path": "/ndt-erp-vs-generic-erp",
    "kind": "service",
    "brief": "page-brief.md",
@@ -2042,24 +2368,6 @@
    "pos90": 14.6
   },
   {
-   "path": "/radiographic-testing-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1530,
-   "impr90": 240,
-   "usImpr90": 16,
-   "pos90": 13.1
-  },
-  {
-   "path": "/eddy-current-testing-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1514,
-   "impr90": 132,
-   "usImpr90": 16,
-   "pos90": 20
-  },
-  {
    "path": "/blog/iso-3452-penetrant-testing-specification",
    "kind": "guide",
    "brief": "page-brief.md",
@@ -2130,15 +2438,6 @@
    "impr90": 289,
    "usImpr90": 14,
    "pos90": 5.2
-  },
-  {
-   "path": "/visual-testing-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1472,
-   "impr90": 214,
-   "usImpr90": 14,
-   "pos90": 9.8
   },
   {
    "path": "/compliance/nrcan-ndt-certification/written-practice",
@@ -2465,24 +2764,6 @@
    "pos90": 6.1
   },
   {
-   "path": "/penetrant-testing-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1344,
-   "impr90": 304,
-   "usImpr90": 6,
-   "pos90": 9.3
-  },
-  {
-   "path": "/rt-level-1-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1575,
-   "impr90": 232,
-   "usImpr90": 6,
-   "pos90": 5.7
-  },
-  {
    "path": "/compliance/asme-section-xi/paut",
    "kind": "guide",
    "brief": "page-brief.md",
@@ -2600,15 +2881,6 @@
    "pos90": 10
   },
   {
-   "path": "/ut-level-2-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1664,
-   "impr90": 233,
-   "usImpr90": 5,
-   "pos90": 5.8
-  },
-  {
    "path": "/blog/flat-bottom-hole-sensitivity-in-ut-inspection",
    "kind": "guide",
    "brief": "page-brief.md",
@@ -2661,33 +2933,6 @@
    "impr90": 597,
    "usImpr90": 4,
    "pos90": 6.1
-  },
-  {
-   "path": "/asnt-level-iii-ut-exam-prep",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1931,
-   "impr90": 475,
-   "usImpr90": 4,
-   "pos90": 5.9
-  },
-  {
-   "path": "/asnt-level-iii-vt-exam-prep",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1832,
-   "impr90": 354,
-   "usImpr90": 4,
-   "pos90": 5.3
-  },
-  {
-   "path": "/asnt-level-iii-mt-exam-prep",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1881,
-   "impr90": 331,
-   "usImpr90": 4,
-   "pos90": 6.3
   },
   {
    "path": "/ndt-training-canada",
@@ -2843,15 +3088,6 @@
    "pos90": 10.7
   },
   {
-   "path": "/rt-level-2-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1616,
-   "impr90": 190,
-   "usImpr90": 3,
-   "pos90": 4.9
-  },
-  {
    "path": "/compliance/iso-17025",
    "kind": "guide",
    "brief": "page-brief.md",
@@ -2868,15 +3104,6 @@
    "impr90": 156,
    "usImpr90": 3,
    "pos90": 5.3
-  },
-  {
-   "path": "/practical-ndt/ultrasonic-testing-simulator",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1276,
-   "impr90": 144,
-   "usImpr90": 3,
-   "pos90": 8.8
   },
   {
    "path": "/ndt-erp-tula",
@@ -3030,15 +3257,6 @@
    "impr90": 154,
    "usImpr90": 2,
    "pos90": 14.9
-  },
-  {
-   "path": "/ndt-level-3-salary",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 822,
-   "impr90": 140,
-   "usImpr90": 2,
-   "pos90": 6.7
   },
   {
    "path": "/3d-scanning-hyderabad",
@@ -3284,15 +3502,6 @@
    "pos90": 6.6
   },
   {
-   "path": "/asnt-level-iii-et-exam-prep",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1944,
-   "impr90": 148,
-   "usImpr90": 1,
-   "pos90": 5.6
-  },
-  {
    "path": "/blog/virtual-reality-vr-ndt-training-simulations",
    "kind": "guide",
    "brief": "page-brief.md",
@@ -3309,15 +3518,6 @@
    "impr90": 111,
    "usImpr90": 1,
    "pos90": 7.2
-  },
-  {
-   "path": "/consulting/ndt-consulting-hong-kong",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 135,
-   "impr90": 105,
-   "usImpr90": 1,
-   "pos90": 6.7
   },
   {
    "path": "/ndt-training-qatar",
@@ -3833,15 +4033,6 @@
    "pos90": 46.3
   },
   {
-   "path": "/eddy-current-testing",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 573,
-   "impr90": 676,
-   "usImpr90": 234,
-   "pos90": 49.8
-  },
-  {
    "path": "/training/asnt-level-iii-training-cincinnati",
    "kind": "service",
    "brief": "page-brief.md",
@@ -3878,15 +4069,6 @@
    "pos90": 35.6
   },
   {
-   "path": "/magnetic-flux-leakage-testing",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 850,
-   "impr90": 840,
-   "usImpr90": 183,
-   "pos90": 35
-  },
-  {
    "path": "/mechanical-integrity-software",
    "kind": "service",
    "brief": "page-brief.md",
@@ -3894,15 +4076,6 @@
    "impr90": 292,
    "usImpr90": 176,
    "pos90": 53.7
-  },
-  {
-   "path": "/pipeline-inspection-services",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1712,
-   "impr90": 328,
-   "usImpr90": 158,
-   "pos90": 45.6
   },
   {
    "path": "/ndt-consulting-california",
@@ -3941,15 +4114,6 @@
    "pos90": 31
   },
   {
-   "path": "/consulting/ndt-consulting-detroit",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1053,
-   "impr90": 158,
-   "usImpr90": 129,
-   "pos90": 50.2
-  },
-  {
    "path": "/3d-scanning-florida",
    "kind": "service",
    "brief": "page-brief.md",
@@ -3977,15 +4141,6 @@
    "pos90": 45
   },
   {
-   "path": "/consulting/ndt-consulting-huntsville",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1109,
-   "impr90": 150,
-   "usImpr90": 126,
-   "pos90": 52.3
-  },
-  {
    "path": "/blog/ndt-pipeline-integrity-inspection-guide",
    "kind": "guide",
    "brief": "page-brief.md",
@@ -4004,15 +4159,6 @@
    "pos90": 30.9
   },
   {
-   "path": "/erp/apps",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 273,
-   "impr90": 276,
-   "usImpr90": 121,
-   "pos90": 61.4
-  },
-  {
    "path": "/services/paut-inspection-atlanta",
    "kind": "service",
    "brief": "page-brief.md",
@@ -4020,15 +4166,6 @@
    "impr90": 137,
    "usImpr90": 120,
    "pos90": 37.5
-  },
-  {
-   "path": "/consulting/ndt-consulting-houston",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 932,
-   "impr90": 150,
-   "usImpr90": 118,
-   "pos90": 63.9
   },
   {
    "path": "/visual-testing-nigeria",
@@ -4130,24 +4267,6 @@
    "pos90": 51.4
   },
   {
-   "path": "/ultrasonic-testing-training",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1562,
-   "impr90": 143,
-   "usImpr90": 94,
-   "pos90": 56.4
-  },
-  {
-   "path": "/visual-testing",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1273,
-   "impr90": 206,
-   "usImpr90": 89,
-   "pos90": 35.5
-  },
-  {
    "path": "/ndt-consulting-south-carolina",
    "kind": "service",
    "brief": "page-brief.md",
@@ -4193,15 +4312,6 @@
    "pos90": 40.4
   },
   {
-   "path": "/consulting/ndt-consulting-san-antonio",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 1141,
-   "impr90": 106,
-   "usImpr90": 78,
-   "pos90": 68.1
-  },
-  {
    "path": "/ndt-complete-guide",
    "kind": "service",
    "brief": "page-brief.md",
@@ -4209,15 +4319,6 @@
    "impr90": 435,
    "usImpr90": 74,
    "pos90": 47.2
-  },
-  {
-   "path": "/consulting/ndt-consulting-los-angeles",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 351,
-   "impr90": 101,
-   "usImpr90": 73,
-   "pos90": 59.1
   },
   {
    "path": "/marine-offshore-ndt-services",
@@ -4236,24 +4337,6 @@
    "impr90": 112,
    "usImpr90": 71,
    "pos90": 46.5
-  },
-  {
-   "path": "/consulting/ndt-consulting-oklahoma-city",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 835,
-   "impr90": 117,
-   "usImpr90": 70,
-   "pos90": 40.3
-  },
-  {
-   "path": "/consulting/ndt-consulting-dallas",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 829,
-   "impr90": 119,
-   "usImpr90": 66,
-   "pos90": 35.7
   },
   {
    "path": "/ndt-erp-vs-field-service-software",
@@ -4310,15 +4393,6 @@
    "pos90": 37.9
   },
   {
-   "path": "/eddy-current-testing-aviation",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 21,
-   "impr90": 164,
-   "usImpr90": 29,
-   "pos90": 37.9
-  },
-  {
    "path": "/eddy-current-testing-germany",
    "kind": "service",
    "brief": "page-brief.md",
@@ -4326,15 +4400,6 @@
    "impr90": 106,
    "usImpr90": 24,
    "pos90": 31.4
-  },
-  {
-   "path": "/eddy-current-testing-level-2-course",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 107,
-   "impr90": 102,
-   "usImpr90": 11,
-   "pos90": 30.2
   },
   {
    "path": "/blog/iso-9712-vs-en-iso-9712-2028",
@@ -4454,15 +4519,6 @@
    "pos90": 40.2
   },
   {
-   "path": "/ultrasonic-testing-melbourne",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 55,
-   "impr90": 141,
-   "usImpr90": 0,
-   "pos90": 36.2
-  },
-  {
    "path": "/3d-scanning-edmonton",
    "kind": "service",
    "brief": "page-brief.md",
@@ -4497,24 +4553,6 @@
    "impr90": 114,
    "usImpr90": 0,
    "pos90": 69.1
-  },
-  {
-   "path": "/ultrasonic-testing-sydney",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 10,
-   "impr90": 112,
-   "usImpr90": 0,
-   "pos90": 46.4
-  },
-  {
-   "path": "/consulting/ndt-consulting-melbourne",
-   "kind": "service",
-   "brief": "page-brief.md",
-   "own": 23,
-   "impr90": 100,
-   "usImpr90": 0,
-   "pos90": 64.7
   }
  ]
 }
