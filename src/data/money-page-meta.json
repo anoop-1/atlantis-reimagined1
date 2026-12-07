@@ -32,7 +32,7 @@
     "description": "Immersive 3D NDT simulator for training centers and employers: practice UT, PAUT, TOFD, RT, MT, PT, VT and ET without specimens. Try the A-scan demo."
   },
   "/api-653-certification": {
-    "title": "API 653 Certification: Eligibility, Exam & Study Guide",
-    "description": "Whether your education and experience meet API 653 eligibility, the publications you are examined on, and how the open- and closed-book halves differ."
+    "title": "API 653 Certification: Requirements, Exam & Recertification",
+    "description": "API 653 certification explained: the eligibility table, the 170-question exam format, publications tested, how to apply and how recertification works."
   }
 }
