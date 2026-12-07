@@ -79,7 +79,7 @@ const METHODS = {
   },
   'radiographic-testing': {
     term: 'radiographic testing', short: 'RT', money: '/radiographic-testing',
-    glossary: '/glossary/radiographic-testing',
+    glossary: null, // 2026-12-07: retired, 301 to the RT complete guide (CLAUDE.md §94)
     guide: '/blog/radiographic-testing-complete-guide',
     buy: 'film and digital radiography with the source logistics, exclusion zones and permanent image records a contract requires',
   },
@@ -103,7 +103,7 @@ const METHODS = {
   },
   'eddy-current-testing': {
     term: 'eddy current testing', short: 'ET', money: '/eddy-current-testing',
-    glossary: '/glossary/eddy-current-testing',
+    glossary: null, // 2026-12-07: retired, 301 to the ET complete guide (CLAUDE.md §94)
     guide: '/blog/eddy-current-testing-complete-guide',
     buy: 'bobbin, array and rotating-probe tube inspection plus surface examination on non-ferrous and coated components',
   },
@@ -269,7 +269,6 @@ const ENGINE_LINKS = [
     label: 'RT guide',
     sources: [
       ['/radiographic-testing', 'radiography explained in full', 'The service page covers scope; the guide covers the method.'],
-      ['/glossary/radiographic-testing', 'the complete radiographic testing guide', 'A definition is a starting point, not a working knowledge.'],
     ],
   },
   {
