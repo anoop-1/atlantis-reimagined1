@@ -68,7 +68,8 @@ const internalHrefs = (html) => [...String(html).matchAll(/href="([^"]+)"/g)]
 
 const PRICE = /[$£€₹]\s?\d|\b(?:USD|AED|SAR|INR|CAD|GBP|EUR)\s?\d|\b(?:price|prices|pricing|fees?|tuition|discount)\b|\bper (?:day|hour|shift)\b|\bday[- ]rate\b/i;
 const FOUNDER_BAD = /(?:founder|Anoop)[^.]{0,120}\b(?:NAS 410 Level|PCN|CWI|API 5\d\d (?:inspector|certified)|ET\b|eddy current)/i;
-const TRAINING_OFFER = /\b(?:CSWIP|PCN|API 5\d\d|AMPP|NACE|BGAS|AWS CWI)\b[^.]{0,60}\b(?:training|course|courses|exam prep|preparation)\b/i;
+// AWS CWI exam prep (§80/§81) and API 510/570/580/653 exam prep (§90) are Atlantis courses, so they are no longer flagged here.
+const TRAINING_OFFER = /\b(?:CSWIP|PCN|AMPP|NACE|BGAS)\b[^.]{0,60}\b(?:training|course|courses|exam prep|preparation)\b/i;
 const PROMISES = /\b24[- ]hour turnaround\b|\bteam of Level IIIs\b|\bguarantee/i;
 
 /** Build guard: every page built, links resolve, no prices/claims/training offers, minimum depth. */
