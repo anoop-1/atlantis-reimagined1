@@ -1,2 +1,136 @@
-// Draft placeholder: the writer replaces this with the depth record (see index.mjs).
-export default null;
+// /inspection/asset-integrity-services: rewritten 2026-12-07 (753 words, position ~62; the old page offered
+// fitness-for-service and remaining-life work, which Atlantis does not do).
+export default {
+  path: '/inspection/asset-integrity-services',
+  kind: 'service',
+  title: 'Asset Integrity and Mechanical Integrity Services',
+  description: 'Asset and mechanical integrity services for vessels, piping and tanks: damage mechanism reviews, remote RBI, CML plans and on-site UT, MT, PT and VT.',
+  h1: 'Asset integrity and mechanical integrity services for fixed equipment',
+  intro: 'Asset integrity services keep pressure vessels, piping, storage tanks and heat exchangers inside known limits for their whole service life. Atlantis supports owner-operators with the parts of a mechanical integrity programme that rest on inspection: damage mechanism reviews, remote risk-based inspection studies, CML planning, cleanup of thickness data, corrosion rates from your own readings, Level III NDT programme work and on-site UT, MT, PT and VT in the United States. Fitness-for-service and remaining-life decisions stay with your engineer, and your inspector of record sets the intervals.',
+  sections: [
+    { id: 'what-it-is', h: 'What an asset integrity programme covers', p: [
+      'Asset integrity management is the system an owner uses to keep fixed equipment able to hold its contents for as long as it stays in service. It answers four questions for every pressure vessel, piping circuit, storage tank and heat exchanger: what can damage it, how fast, inside which operating limits, and how inspection will find the damage before it threatens containment. Mechanical integrity is the name OSHA and EPA use for the same work inside a process safety programme, so in most US plants the two terms describe one programme seen from two angles.',
+      'A working programme has a short list of parts, and each one depends on the others. When any one of them is weak, the rest of the programme ends up resting on guesses.',
+    ], list: [
+      'Equipment register: every vessel, circuit, tank, exchanger and relief device, with design data and the code it was built to.',
+      'Damage mechanisms: assigned by corrosion loop to API 571, from material, temperature and process chemistry.',
+      'Inspection plans: method, coverage and due date for each item, under API 510, API 570 or API 653 and the matching inspection practice.',
+      'Operating limits: integrity operating windows to API 584 that hold damage at the rates the plan assumed.',
+      'Records and deficiencies: readings, reports and open recommendations kept together and tracked to closure.',
+      'Review: management of change, RBI revalidation and periodic audits that keep the programme current.',
+    ] },
+    { id: 'psm', h: 'What OSHA 29 CFR 1910.119(j) asks for', p: [
+      'For facilities covered by the OSHA process safety management standard, paragraph (j) is the mechanical integrity element. It applies to pressure vessels and storage tanks, piping systems, relief and vent systems, emergency shutdown systems, controls and pumps. The employer must keep written procedures for maintaining that equipment, train the people who maintain it, inspect and test it, document each inspection and test, and correct deficiencies that fall outside acceptable limits. A further paragraph covers quality assurance for new equipment and for the spare parts and materials that go into it.',
+      'Inspection and testing must follow recognized and generally accepted good engineering practice, known as RAGAGEP, at a frequency consistent with manufacturers’ recommendations and good practice, and more often when operating experience shows the need. Each record must carry the date, the person who did the work, the identifier of the equipment, a description of the inspection or test, and its results. OSHA’s 2016 RAGAGEP memorandum explains that the employer selects the practices it applies, that departing from a "shall" in an adopted practice is presumed to be a violation unless the employer can justify it, and that internal standards are acceptable when they reflect good engineering practice. For fixed equipment in most refineries and chemical plants, the adopted practices are API 510, API 570 and API 653.',
+      'Facilities in the EPA Risk Management Program at Program 3 carry a matching mechanical integrity requirement in 40 CFR 68.73, so one programme usually has to satisfy both rules. The table shows where reviews most often find the programme thin.',
+    ], table: { head: ['Paragraph', 'What it requires', 'Common gap'], rows: [
+      ['(j)(1) Application', 'Covered equipment identified', 'An equipment list that no longer matches the field or the P&IDs'],
+      ['(j)(2) Written procedures', 'Procedures to maintain ongoing integrity', 'Procedures that describe a programme the site stopped running years ago'],
+      ['(j)(3) Training', 'Maintenance staff trained in the process, its hazards and their tasks', 'NDT technicians whose certification does not cover the method they used'],
+      ['(j)(4) Inspection and testing', 'Methods and frequencies from RAGAGEP, with documented results', 'Overdue items, missing record elements and frequencies with no stated basis'],
+      ['(j)(5) Equipment deficiencies', 'Correction before further use, or safe and timely correction with safeguards in place', 'Open recommendations with no owner, due date or interim measure'],
+      ['(j)(6) Quality assurance', 'New equipment, spare parts and materials suitable for the process', 'No material verification for alloy spares and replacements'],
+    ] } },
+    { id: 'damage', h: 'Damage mechanisms and integrity operating windows', p: [
+      'A damage mechanism review groups equipment into corrosion loops that share material, temperature and process chemistry, then assigns the mechanisms that can act on each loop using API 571. Typical results in a refinery include sulfidation in hot hydrocarbon service, wet H2S damage and amine stress corrosion cracking in gas treating, chloride stress corrosion cracking of austenitic stainless steel, corrosion under insulation on carbon steel that cycles through the wet temperature range, and erosion at injection and mix points. Each mechanism tells the inspection plan where to look, which method can find it and how often to look.',
+      'Integrity operating windows, described in API 584, are the process limits that keep those mechanisms at the rates the inspection plan assumed. API 584 sorts them into critical limits that need immediate operator action, standard limits where an excursion that lasts too long raises damage rates and needs a timed response, and informational limits that feed long-term review, RBI assumptions and turnaround planning. The damage mechanism review identifies which variables matter for each loop, such as temperature, pH, chloride or water content, and proposes candidate limits. Your process, operations and integrity people set the limits and own the response to an excursion.',
+    ], links: [['/inspection/risk-based-inspection/damage-mechanism-review', 'Damage mechanism review and corrosion loops']] },
+    { id: 'deliver', h: 'What Atlantis delivers for an integrity programme', p: [
+      'Atlantis works on the inspection side of asset integrity. The engineering work runs remotely from your documents and data, through a shared data room and video workshops, and the field work is done on site by Atlantis technicians in the United States.',
+    ], list: [
+      'Remote risk-based inspection studies to API RP 580 and API RP 581, or to your own RBI standard, with an inspection plan for every item.',
+      'Damage mechanism reviews by corrosion loop, with candidate integrity operating windows for the variables that drive each mechanism.',
+      'Inspection data review and cleanup: duplicate and renamed CMLs, readings that grow, wrong nominal thickness, missing minimum required thickness and readings with no instrument record.',
+      'CML planning support for piping and vessels under API 570, API 574 and API 510: locations to keep, add, move or retire, with the reason for each change.',
+      'Corrosion rates from your own thickness history, long-term and short-term, by CML and by circuit, for your inspector to use when setting intervals.',
+      'Level III NDT programme work: a written practice to ASNT SNT-TC-1A, procedures and technique sheets, and independent review of contractor NDE reports.',
+      'On-site UT thickness surveys, shear-wave UT of welds, MT, PT and VT in the United States, performed to procedures reviewed by an ASNT NDT Level III.',
+    ], links: [['/inspection/risk-based-inspection', 'Risk-based inspection, delivered remotely'], ['/consulting/ndt-consulting-level-iii', 'ASNT Level III consulting'], ['/report-validation', 'Independent NDE report review']] },
+    { id: 'boundary', h: 'Who decides what in an integrity programme', p: [
+      'An integrity programme fails when nobody is sure who owns a decision. The split below is the one Atlantis works to. It keeps engineering judgement and code authority with the people who hold them, and it keeps our work to what an NDE and integrity contractor can stand behind.',
+      'Where inspection finds damage outside the construction code, such as wall loss below the minimum required thickness or a crack-like flaw, the next step is a fitness-for-service assessment by your engineer. Atlantis does not perform that assessment and does not set remaining life; our part is to make sure the NDE behind it is complete, traceable and reviewed by a Level III.',
+    ], table: { head: ['Decision', 'Who makes it', 'What Atlantis contributes'], rows: [
+      ['Inspection interval and next due date', 'Your API 510, 570 or 653 inspector, or other inspector of record', 'Corrosion rates, RBI recommendations and the NDE data behind them'],
+      ['Fitness-for-service to API 579-1/ASME FFS-1', 'Your engineer, or an engineering firm you appoint', 'Not offered; thickness, flaw and examination data the assessment needs'],
+      ['Remaining life of an item', 'Your inspector of record and engineer', 'Not determined by Atlantis; readings and rates supplied as inputs'],
+      ['Repair or alteration of pressure equipment', 'Your inspector authorizes repairs, and an engineer approves alterations', 'NDE of excavations and repair welds'],
+      ['Integrity operating window limits', 'Your process, operations and integrity teams', 'Candidate variables and limits from the damage mechanism review'],
+      ['Practices the site adopts as RAGAGEP', 'The employer', 'A gap review of the programme against those practices'],
+    ] } },
+    { id: 'gap-review', h: 'How a mechanical integrity gap review runs', p: [
+      'A gap review compares the programme you actually run with what your procedures, your adopted practices and the PSM standard say it should be. It is usually the right first piece of work, because it shows where the programme is thin before anyone spends money on more inspection. It can cover one unit, one equipment class or a whole site, and the steps are the same.',
+    ], list: [
+      'Scope: the units, equipment classes and sites in the review, and the codes and internal standards that apply to them.',
+      'Document request: the equipment list, MI procedures, the RAGAGEP list, inspection plans and reports, thickness data, the deficiency log, PHA recommendations and past audit findings.',
+      'Record sampling: a sample of inspection records checked for the elements paragraph (j)(4) requires, and for traceability to a procedure, an instrument and a certified technician.',
+      'Interviews by video with inspection, maintenance, operations and process safety staff, so the review tests practice as well as paper.',
+      'Field verification of selected items, by Atlantis technicians on site in the United States, or by your inspectors against a written list elsewhere.',
+      'Report: findings ranked by consequence, each tied to the requirement it misses, with a proposed owner and a practical fix.',
+    ], links: [['/consulting/osha-psm-mechanical-integrity-ndt', 'OSHA PSM mechanical integrity NDT']] },
+    { id: 'data', h: 'Thickness data you can calculate from', p: [
+      'Most integrity programmes run on thickness data, and most thickness histories carry errors that quietly distort corrosion rates. Common ones are CMLs renamed during a software migration so that two histories exist for one point, readings recorded against the wrong nominal thickness or pipe schedule, readings that grow because the probe position moved, coated readings mixed with bare-metal readings, and hot readings with no temperature correction. None of these shows up in a summary report, and each one changes the rate that the next interval rests on.',
+      'API 510 and API 570 define a long-term corrosion rate as the change from the initial reading to the latest one, divided by the years between them, and a short-term rate over the most recent interval. We rebuild those rates CML by CML, flag the points where the history cannot support a rate, and explain each correction so your inspector can accept or reject it. The cleaned data can go back into your inspection data management system, a spreadsheet structure you choose, or Atlantis inspection software.',
+    ], links: [['/inspection-data-management-system', 'Inspection data management']] },
+    { id: 'field', h: 'On-site NDE that feeds the programme', p: [
+      'In the United States, Atlantis technicians perform the conventional examinations an integrity programme leans on. UT thickness surveys at CMLs give the readings behind every corrosion rate. Shear-wave UT examines welds for planar flaws. Wet fluorescent MT finds surface cracking on carbon steel in amine, caustic or wet H2S service, and PT covers austenitic stainless steel and nonferrous alloys. VT records external condition, damaged insulation jacketing and the areas most likely to hide corrosion under insulation.',
+      'Technicians are qualified and certified by their employer under a written practice to ASNT SNT-TC-1A, and procedures are reviewed by an ASNT NDT Level III. Inspection is done on site at your facility, and there is no parts laboratory. Radiography is not performed by Atlantis in the United States: your licensed radiography contractor shoots it, and the Level III can review the images. Phased array UT, corrosion mapping scanners, eddy current, guided wave and other advanced methods are not part of this service; they are scoped and quoted separately when the plan needs them.',
+    ], links: [['/ultrasonic-pipe-thickness-testing', 'Ultrasonic pipe thickness testing'], ['/inspection/ndt-inspection-services/conventional-ndt', 'Conventional NDT services'], ['/inspection-services-texas', 'Inspection services in Texas'], ['/inspection-services-louisiana', 'Inspection services in Louisiana']] },
+    { id: 'choose', h: 'Asset integrity management companies: which kind of firm for which job', p: [
+      'Searches for asset integrity management companies return firms that do very different work. Matching the firm to the task avoids paying an engineering firm for routine readings, or asking an NDT contractor for a decision it cannot sign.',
+      'Atlantis fits the middle rows: remote RBI and damage mechanism work, data cleanup and Level III programme support, and conventional NDE on site in the United States. It is not an engineering firm for fitness-for-service, it is not an inspector of record, and it does not run radiography.',
+    ], table: { head: ['What you need', 'Kind of firm', 'What to check before you hire'], rows: [
+      ['Interval decisions and code acceptance', 'Your own API-certified inspectors, or a third-party inspection firm acting for you', 'Current API 510, 570 or 653 certification held by the named inspector'],
+      ['Fitness-for-service assessment', 'An engineering firm with an API 579-1 practice', 'The assessment levels offered and who signs the report'],
+      ['RBI study and damage mechanism review', 'An integrity consultancy, on site or remote', 'The method, the data request and how inspection effectiveness is credited'],
+      ['Thickness surveys and surface NDE', 'An NDT contractor with SNT-TC-1A certified technicians', 'Written practice, procedures, Level III oversight and sample reports'],
+      ['Radiography', 'A contractor licensed by the NRC or your Agreement State', 'Radioactive materials license and radiographer certification'],
+      ['Inspection data and software', 'An inspection data management or ERP vendor', 'Data export, transparent calculations and support'],
+    ] } },
+  ],
+  codes: [
+    'OSHA 29 CFR 1910.119(j) (mechanical integrity)',
+    'EPA 40 CFR 68.73 (Risk Management Program mechanical integrity)',
+    'API 571 (damage mechanisms)',
+    'API 584 (integrity operating windows)',
+    'API RP 580 and API RP 581 (risk-based inspection)',
+    'API 510, API 570 and API 653 (in-service inspection)',
+    'API 572, API 574 and API 575 (inspection practices)',
+    'ASNT SNT-TC-1A (NDT personnel qualification)',
+  ],
+  deliverables: [
+    'Mechanical integrity gap review with a ranked action list',
+    'Damage mechanism review by corrosion loop',
+    'Cleaned thickness history with long-term and short-term rates by CML',
+    'CML plan: locations to keep, add, move or retire',
+    'Remote RBI register and inspection plans',
+    'On-site UT, MT, PT and VT reports with Level III review',
+  ],
+  industries: ['Refining and petrochemical', 'Chemical and specialty chemical plants', 'Gas processing and LNG', 'Storage terminals and tank farms', 'Power generation', 'Pulp and paper'],
+  faqs: [
+    { q: 'What are asset integrity services?', a: 'They are the services that keep fixed equipment such as pressure vessels, piping, storage tanks and heat exchangers able to contain their contents safely: damage mechanism reviews, risk-based inspection, inspection planning, data management and the NDE that measures actual condition. Atlantis covers the inspection side of that work.' },
+    { q: 'What is the difference between asset integrity and mechanical integrity?', a: 'Asset integrity is the broader industry term for keeping equipment fit to operate across its life. Mechanical integrity is the element of OSHA 29 CFR 1910.119 and EPA 40 CFR 68.73 that covers inspection, testing, procedures, training and deficiency correction for process equipment. In a US plant under PSM, the integrity programme is how the site meets that element.' },
+    { q: 'Is a fitness-for-service assessment part of Atlantis’s work?', a: 'No. Fitness-for-service assessments to API 579-1/ASME FFS-1 and remaining-life determinations belong to your engineer or an engineering firm you appoint. Atlantis supplies the thickness, flaw and examination data such an assessment needs, reviewed by an ASNT NDT Level III, and updates the RBI plan with the outcome when it runs your RBI study.' },
+    { q: 'Can you calculate corrosion rates from our thickness history?', a: 'Yes. We rebuild long-term and short-term corrosion rates for each CML from your readings, after cleaning the history of duplicates, wrong nominal values and readings that cannot be trusted. Your inspector of record uses those rates to set intervals and next inspection dates; Atlantis does not set intervals or determine remaining life.' },
+    { q: 'Which equipment does a mechanical integrity programme cover?', a: 'Under OSHA 29 CFR 1910.119(j): pressure vessels and storage tanks, piping systems including valves, relief and vent systems and devices, emergency shutdown systems, controls such as monitoring devices, sensors, alarms and interlocks, and pumps. Atlantis supports the fixed-equipment part: vessels, piping, tanks and heat exchangers.' },
+    { q: 'Can an integrity review be done remotely?', a: 'Most of it can. Document review, data cleanup, damage mechanism workshops and RBI calculations run from a shared data room and video sessions. What needs eyes on the equipment goes on a verification list; in the United States Atlantis technicians can check it on site, and elsewhere your own inspectors work through the list.' },
+    { q: 'Do you perform radiography for integrity programmes?', a: 'Not in the United States. Radiography there is done by the owner’s licensed radiography contractor. Atlantis performs UT, MT, PT and VT on site, can use ultrasonic methods where the code and your engineer accept them, and offers Level III review of radiographs as a separate service.' },
+    { q: 'What should we send to start?', a: 'An equipment list for the units in scope, P&IDs, design data, your inspection plans and recent reports, the thickness history export, the deficiency or recommendation log, and the procedures your programme runs on. Tell us whether you need a gap review, an RBI study, data cleanup or field NDE, and we reply within one business day.' },
+  ],
+  related: [
+    ['/inspection/risk-based-inspection', 'Risk-based inspection, delivered remotely'],
+    ['/consulting/osha-psm-mechanical-integrity-ndt', 'OSHA PSM mechanical integrity NDT'],
+    ['/inspection/risk-based-inspection/damage-mechanism-review', 'Damage mechanism review'],
+    ['/ultrasonic-pipe-thickness-testing', 'Ultrasonic pipe thickness testing'],
+    ['/consulting/ndt-consulting-level-iii', 'ASNT Level III consulting'],
+    ['/inspection-data-management-system', 'Inspection data management'],
+    ['/inspection-services-texas', 'Inspection services in Texas'],
+  ],
+  sources: [
+    'https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119',
+    'https://www.osha.gov/laws-regs/standardinterpretations/2016-05-11',
+    'https://www.chemengonline.com/implementing-integrity-operating-window-program/',
+    'https://open-exam-prep.com/study-guides/api-570/calculations-remaining-life/corrosion-rates-calculations',
+  ],
+  queries: ['asset integrity services', 'mechanical integrity services', 'inspection and integrity services', 'asset integrity management companies', 'asset integrity management services', 'osha psm mechanical integrity'],
+  reviewed: '',
+};

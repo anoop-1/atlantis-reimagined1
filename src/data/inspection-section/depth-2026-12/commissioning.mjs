@@ -1,2 +1,115 @@
-// Draft placeholder: the writer replaces this with the depth record (see index.mjs).
-export default null;
+// /inspection/commissioning: rewritten 2026-12-07 (724 words, position ~19 for "nde inspection services").
+// Construction and commissioning NDE: conventional methods only; no US radiography; no CWI supply; the owner's
+// Inspector or the Authorized Inspector witnesses pressure tests.
+export default {
+  path: '/inspection/commissioning',
+  kind: 'service',
+  title: 'NDE Inspection Services for Construction and Commissioning',
+  description: 'NDE inspection services for new construction: VT, MT, PT and UT of welds to B31.3, ASME VIII, AWS D1.1 and API 650, baseline thickness and turnover records.',
+  h1: 'NDE inspection services for construction and commissioning',
+  intro: 'NDE inspection services during construction confirm that new welds, materials and equipment meet the code before the plant starts up. In the United States, Atlantis technicians perform visual, magnetic particle, liquid penetrant and ultrasonic examination of shop and field welds, to the extent ASME B31.3, ASME Section VIII, AWS D1.1 or API 650 and your specification require. We also take baseline thickness readings for your future corrosion monitoring and build the NDE records into turnover dossiers. Your inspector witnesses the pressure tests and accepts the work.',
+  sections: [
+    { id: 'roles', h: 'Examination, inspection and who accepts the work', p: [
+      'Construction codes separate the people who examine welds from the people who accept them. ASME B31.3 makes the owner responsible for inspection, exercised through the owner’s Inspector, who must be given access to any place where work on the piping is being performed. Examination, meaning the visual and NDE checks themselves, is a quality control function of the manufacturer, fabricator or erector, carried out by qualified examiners. ASME Section VIII Division 1 works the same way in the shop: the manufacturer examines, and an Authorized Inspector from an authorized inspection agency inspects and witnesses the final pressure test of a stamped vessel.',
+      'For structural steel, AWS D1.1 requires visual inspection of all welds and leaves further NDT to the contract documents, and AISC 360 Chapter N divides the work into quality control by the fabricator and erector and quality assurance for the owner. Atlantis can perform NDE as the examiner for a fabricator or erector, or as independent NDE working for the owner. Atlantis is not the Authorized Inspector, is not the B31.3 owner’s Inspector and does not accept or reject work on your behalf; we examine, evaluate indications against the acceptance criteria in the procedure, and report.',
+      'Weld inspection by Atlantis means NDT technicians performing VT, MT, PT and UT to the code the contract names. Atlantis does not supply Certified Welding Inspectors; where your specification calls for a CWI, that role comes from your own team or another firm. Atlantis runs a six-day AWS CWI exam-prep course for people preparing for the AWS examination.',
+    ], links: [['/weld-inspection', 'Weld inspection services'], ['/aws-cwi-training', 'AWS CWI exam prep (6 days)']] },
+    { id: 'extent', h: 'How much NDE the code asks for', p: [
+      'The percentage of welds examined is set by the construction code, by the fluid service or joint category the designer assigned, and by any extra examination the owner’s specification adds. The weld map and NDE log have to show that each required percentage was met for each welder and each line class, not just overall. The table summarizes the base requirements most often met on US process and structural projects; your specification governs wherever it asks for more.',
+    ], table: { head: ['Code and service', 'Base examination', 'Notes'], rows: [
+      ['ASME B31.3, normal fluid service', 'Visual examination of at least 5 percent of fabrication with each welder represented, and random radiography or ultrasonic examination of not less than 5 percent of circumferential butt and miter groove welds', 'A rejected random weld triggers additional samples from the same welder’s work'],
+      ['ASME B31.3, Category D fluid service', 'Visual examination to satisfy the examiner that materials and workmanship conform', 'No random volumetric examination in the base code'],
+      ['ASME B31.3, severe cyclic conditions', '100 percent radiographic or ultrasonic examination of circumferential butt and miter groove welds', 'Assigned by the designer where cyclic stress is high'],
+      ['ASME Section VIII Division 1', 'Full, spot or no radiography of butt joints, chosen in design', 'The choice sets the joint efficiency used in the thickness calculation; ultrasonic examination may replace radiography where the code permits'],
+      ['AWS D1.1 with AISC 360', 'Visual inspection of all welds', 'UT, MT or other NDT as the contract documents and AISC 360 Chapter N require'],
+      ['API 650 new storage tanks', 'Spot radiography of shell butt welds under the standard’s rules, testing of bottom welds and a hydrostatic test of the shell', 'Vacuum-box testing is the usual check on bottom welds'],
+    ] } },
+    { id: 'weld-nde', h: 'Weld NDE during fabrication and field erection', p: [
+      'NDE on a construction job follows the weld from fit-up to completion. Before welding, VT checks joint preparation, fit-up, alignment and cleanliness, because many rejectable welds start as poor fit-up. During welding, VT confirms preheat, interpass practice and the WPS in use, and on critical joints MT or PT of the root pass or back-gouged surface catches cracks before they are buried. After welding, VT examines every completed weld, MT covers ferritic fillet, socket and attachment welds, PT covers stainless steel and nonferrous welds, and shear-wave UT examines butt welds where UT is the volumetric method.',
+      'Random selection has to be honest to mean anything. The selection should be made or approved by the owner’s representative, spread across welders, sizes and locations, and recorded on the weld map before results are known. When a random weld is rejected, B31.3 requires further samples from the same welder’s work, and the sampling grows if those also fail, so the NDE crew has to respond quickly while the welder is still on the job.',
+      'Where the required extent calls for radiography, Atlantis does not perform it in the United States. Your licensed radiography contractor shoots those welds, and the Atlantis Level III can review the films or digital images. Where the code and your engineer accept ultrasonic examination instead, Atlantis technicians can perform shear-wave UT to a qualified procedure; phased array and other advanced UT techniques are scoped and quoted separately.',
+    ], links: [['/ultrasonic-weld-inspection', 'Ultrasonic weld inspection'], ['/magnetic-particle-weld-inspection', 'Magnetic particle weld inspection'], ['/penetrant-testing-welds', 'Penetrant testing of welds'], ['/inspection/ndt-inspection-services/conventional-ndt', 'Conventional NDT services']] },
+    { id: 'weld-map', h: 'Weld maps and the NDE log', p: [
+      'The weld map is the backbone of construction NDE records. Each weld gets a number on the isometric or vessel drawing, and the log records the welder, the WPS, the date, the NDE method and result, any repair and re-examination, and post-weld heat treatment where it applies. A good log answers three questions at a glance: has every required percentage been met for each welder and line class, which welds are still open, and which repairs have been re-examined.',
+      'Atlantis builds the NDE side of the log as the work happens, so the turnover package is compiled from records that were checked when they were made rather than reconstructed at the end. A typical entry carries the following.',
+    ], list: [
+      'Weld number, line or equipment number, size and material.',
+      'Welder identification and the WPS used.',
+      'Method, procedure, technician and date for each examination, with the report number.',
+      'Result, with repair cycles marked and re-examination recorded against the same weld number.',
+      'Selection status for random examination, and any progressive samples added.',
+      'PWHT, hardness and PMI references where the specification requires them.',
+    ] },
+    { id: 'materials', h: 'Material traceability checks', p: [
+      'Construction quality assurance includes confirming that the material installed is the material specified. Typical checks are review of mill test reports against the specification and grade, transfer of heat numbers when pipe and plate are cut, marking on fittings, flanges and bolting, and segregation of alloy and carbon steel in the laydown yard. For alloy piping, API RP 578 describes a material verification programme that sets which components to verify and how.',
+      'Positive material identification by XRF or OES, portable hardness testing, and holiday testing of tank linings and buried coatings can be added to the scope where the specification calls for them, and are confirmed at quotation. At PSM-covered sites, OSHA 29 CFR 1910.119(j)(6) asks the employer to assure that new equipment is fabricated and installed to suit the process, and these checks are part of the evidence for it.',
+    ], links: [['/inspection/ndt-inspection-services/conventional-ndt/positive-material-identification', 'Positive material identification'], ['/inspection/ndt-inspection-services/conventional-ndt/holiday-testing', 'Coating holiday testing']] },
+    { id: 'baseline', h: 'Baseline thickness surveys for future corrosion monitoring', p: [
+      'Commissioning is the only time a plant can measure its starting thickness at every point it will monitor. API 510 and API 570 calculate a long-term corrosion rate from the change between the initial reading and the latest one. When no initial reading exists, the first in-service survey can only compare with nominal thickness, and nominal is a poor starting point: seamless pipe made to ASTM A106 may be supplied as much as 12.5 percent under nominal wall. A baseline removes that guess and lets real corrosion show from the first survey.',
+      'A baseline survey is taken at the CMLs the in-service programme will use, marked on the equipment and on the isometrics, and loaded into the inspection data management system with the instrument, probe, calibration and surface temperature recorded for each reading. Readings on coated surfaces use a technique that excludes the coating thickness, or are taken on bare metal where the coating system allows it. For new services or changed conditions with no corrosion history, API 570 expects the estimated rate to be confirmed by early thickness measurements after start-up, so the baseline is also the reference for that first check.',
+    ], links: [['/ultrasonic-pipe-thickness-testing', 'Ultrasonic pipe thickness testing'], ['/inspection/asset-integrity-services', 'Asset integrity services']] },
+    { id: 'pressure-test', h: 'Pressure tests: NDE before the test and who witnesses it', p: [
+      'A pressure test should never be the first place a weld problem shows up. Before a test pack is released, every weld in it should have completed its required examination, repairs should be re-examined, PWHT finished and recorded, and the NDE status signed off in the pack. Atlantis can check NDE completeness for each test pack against the weld map and log, and list what is missing before the test is scheduled.',
+      'ASME B31.3 sets a hydrostatic test pressure of not less than one and a half times the design pressure, adjusted for temperature, and allows a pneumatic test in its place only in limited cases and with added precautions. ASME Section VIII Division 1 sets its own hydrostatic and pneumatic test rules for vessels. The test is witnessed by your owner’s Inspector for B31.3 piping, or by the Authorized Inspector for a stamped vessel; Atlantis does not act as either. Sensitive leak testing to ASME Section V Article 10, such as bubble testing, can be added where the specification calls for it. A test pack ready for release usually holds the items below.',
+    ], list: [
+      'Test boundary marked on P&IDs and isometrics, with the test pressure and medium stated.',
+      'Weld map and NDE log showing every required examination complete and accepted.',
+      'Repairs re-examined and PWHT records attached.',
+      'Calibrated gauges, overpressure protection, and vents and drains identified.',
+      'Items to be removed or isolated for the test, and the reinstatement list for afterwards.',
+    ], links: [['/inspection/ndt-inspection-services/conventional-ndt/leak-testing', 'Leak testing']] },
+    { id: 'turnover', h: 'Turnover dossiers and punch lists', p: [
+      'At mechanical completion, operations inherits the records along with the plant. A turnover dossier organized by system or test pack lets the owner trace any weld years later. The NDE section usually carries the weld maps and logs, NDE reports, repair history, procedures and technique sheets, instrument calibration records, and the certifications of the technicians who did the work, issued by their employer under ASNT SNT-TC-1A.',
+      'Open NDE items belong on the punch list, split the way most projects split it: items that must close before the pressure test or start-up, and items that can close afterwards. Before highly hazardous chemicals are introduced, PSM-covered sites run a pre-startup safety review under OSHA 29 CFR 1910.119(i) that confirms construction and equipment match the design specifications, and a complete NDE record is part of the evidence behind that confirmation.',
+    ], links: [['/consulting/ndt-consulting-level-iii', 'ASNT Level III consulting'], ['/inspection-services-texas', 'Inspection services in Texas']] },
+  ],
+  codes: [
+    'ASME B31.3 (process piping)',
+    'ASME Section VIII Division 1 (pressure vessels)',
+    'ASME Section V (NDE methods)',
+    'AWS D1.1 (structural welding)',
+    'AISC 360 Chapter N (quality control and quality assurance)',
+    'API 650 (new welded storage tanks)',
+    'API RP 578 (material verification)',
+    'OSHA 29 CFR 1910.119(i) and (j)(6) (pre-startup review and quality assurance)',
+    'ASNT SNT-TC-1A (NDT personnel qualification)',
+  ],
+  deliverables: [
+    'NDE reports traceable to each weld',
+    'Weld map NDE log by welder and line class',
+    'Repair and progressive examination records',
+    'NDE completeness check for each test pack',
+    'Baseline thickness data by CML',
+    'NDE section of the turnover dossier',
+  ],
+  industries: ['Refinery and petrochemical projects', 'LNG and gas processing', 'Chemical plants', 'Power plants', 'Pipe and vessel fabrication shops', 'Storage terminals'],
+  faqs: [
+    { q: 'What are NDE inspection services?', a: 'NDE inspection services are the nondestructive examinations used to confirm that welds, materials and equipment meet a code or specification. For Atlantis in the United States that means visual, magnetic particle, liquid penetrant and ultrasonic examination. On a construction project they verify new fabrication before pressure testing and start-up.' },
+    { q: 'What percentage of welds need NDE under ASME B31.3?', a: 'For normal fluid service the base code asks for visual examination of at least 5 percent of fabrication and random radiography or ultrasonic examination of not less than 5 percent of circumferential butt and miter groove welds. Severe cyclic conditions need 100 percent, Category D needs visual examination only, and the owner’s specification can add more.' },
+    { q: 'Is radiography included in construction NDE?', a: 'Not from Atlantis in the United States. Your licensed radiography contractor performs it, and Atlantis can review the films or digital images as a Level III service. Where the code and your engineer accept ultrasonic examination in place of radiography, Atlantis technicians can perform shear-wave UT to a qualified procedure.' },
+    { q: 'Can ultrasonic testing replace radiography for new welds?', a: 'Often, where the governing code permits it and the owner or engineer agrees. B31.3 allows random ultrasonic examination in place of random radiography, and ASME Section VIII permits ultrasonic examination instead of radiography under its own conditions. The procedure must be qualified for the thickness and joint type, and phased array or other advanced techniques are quoted separately.' },
+    { q: 'Can we get Certified Welding Inspectors through Atlantis?', a: 'No. Atlantis provides NDT technicians who perform VT, MT, PT and UT to the code the contract names, not Certified Welding Inspectors. If your specification requires a CWI, that role comes from your own team or another firm. Atlantis does run a six-day AWS CWI exam-prep course for people working toward the credential.' },
+    { q: 'Who witnesses the hydrostatic test on new piping?', a: 'Under ASME B31.3 the owner is responsible for inspection through the owner’s Inspector, who verifies the test. For a stamped Section VIII vessel, the Authorized Inspector witnesses the shop test. Atlantis does not act as either inspector, but can confirm before the test that the NDE in each test pack is complete.' },
+    { q: 'Why take baseline thickness readings before start-up?', a: 'Because corrosion rates are calculated from the change in thickness over time. Without a measured starting value, the first in-service survey can only compare with nominal wall, which can differ from the actual wall by more than the corrosion you are trying to find. A baseline at each CML gives a true starting point.' },
+    { q: 'What goes into the NDE section of a turnover dossier?', a: 'Weld maps and NDE logs, examination reports traceable to each weld, repair and re-examination records, procedures and technique sheets, instrument calibration records and the technicians’ certifications issued by their employer under ASNT SNT-TC-1A, organized by system or test pack so the owner can trace any weld later.' },
+    { q: 'What should we send for a construction NDE quote?', a: 'The project location, the codes and specification, the weld count or an isometric set, NDE percentages by line class, materials and thicknesses, the schedule and shift pattern, and whether the work is for the fabricator, the erector or the owner. Say whether radiography is already contracted so ultrasonic and surface methods can be planned around it.' },
+  ],
+  related: [
+    ['/inspection/ndt-inspection-services/conventional-ndt', 'Conventional NDT services'],
+    ['/weld-inspection', 'Weld inspection services'],
+    ['/ultrasonic-weld-inspection', 'Ultrasonic weld inspection'],
+    ['/ultrasonic-pipe-thickness-testing', 'Ultrasonic pipe thickness testing'],
+    ['/inspection/turnarounds-shutdowns', 'Turnaround and shutdown inspection'],
+    ['/inspection-services-texas', 'Inspection services in Texas'],
+    ['/consulting/ndt-consulting-level-iii', 'ASNT Level III consulting'],
+  ],
+  sources: [
+    'https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119',
+    'https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/docs/standards-rulemaking/pipeline/interpretations/75986/ch-iv-pi-21-0009-10-07-2021-part193-2303.pdf',
+    'https://engstandards.lanl.gov/esm/welding/vol1/GWS 1-02-Att-4R0.pdf',
+    'https://aisc.org/steel-solutions-center/engineering-faqs/9.1.-nde-methods',
+    'https://www.aws.org/certification-and-education/professional-certification/asme-b31-piping-owners-inspector/',
+  ],
+  queries: ['nde inspection services', 'construction nde inspection', 'commissioning inspection', 'weld nde services', 'b31.3 nde requirements', 'baseline thickness survey'],
+  reviewed: '',
+};

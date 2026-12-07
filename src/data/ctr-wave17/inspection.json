@@ -24,10 +24,6 @@
     "title": "MFL Corrosion Inspection for Pipelines: ILI and Dig Checks",
     "description": "How MFL corrosion inspection finds metal loss in pipelines, what in-line tools miss, and how UT and PAUT at the dig confirm each call. We do not run ILI."
   },
-  "/inspection/ndt-inspection-services": {
-    "title": "Nondestructive Testing Services: Advanced and Conventional",
-    "description": "Nondestructive testing services by the names buyers use: magnetic particle inspection, dye penetrant, industrial X-ray, PAUT, MFL and heat exchanger ECT."
-  },
   "/magnetic-particle-testing": {
     "title": "Magnetic Particle Inspection (MPI) and MT Testing Services",
     "description": "Magnetic particle inspection on site across the USA: yoke, prod and coil MT, visible or wet fluorescent, to ASTM E709 and ASME V Article 7, Level III-led."
@@ -39,10 +35,6 @@
   "/radiographic-testing": {
     "title": "Radiographic Testing Services: Industrial X-Ray and Gamma",
     "description": "Industrial X-ray and gamma radiographic testing to ASME Section V Article 2 and ISO 17636: technique set for your wall thickness, IQI-proven sensitivity."
-  },
-  "/inspection/turnarounds-shutdowns": {
-    "title": "Turnaround Inspection Services: Shutdown NDT and Planning",
-    "description": "Turnaround inspection services: NDE scope planned from your API 510 and 570 work lists, vessel, exchanger and piping NDT, repair NDE and daily reporting."
   },
   "/inspection/aboveground-storage-tank-inspection": {
     "title": "Aboveground Storage Tank (AST) Inspection Services: API 653",

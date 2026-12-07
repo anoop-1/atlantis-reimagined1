@@ -6,7 +6,7 @@ export default {
   title: 'Conventional NDT Services: UT, MT, PT and VT Inspection',
   description: 'On-site conventional NDT services in the US: ultrasonic thickness and weld UT, magnetic particle, penetrant and visual testing to ASME, AWS and API codes.',
   h1: 'Conventional NDT services: UT, MT, PT and VT inspection on site in the United States',
-  intro: "Conventional NDT services are the methods most codes call for first: visual testing (VT), liquid penetrant testing (PT), magnetic particle testing (MT) and ultrasonic testing (UT), both thickness gauging and shear-wave weld examination. In the United States, Atlantis NDT technicians perform all four on site at your plant, terminal, yard or fabrication shop, to a written procedure that names the governing code and its acceptance criteria. Radiography is the one conventional method we do not perform in the US: your licensed radiography contractor shoots it, and our Level III can review the results.",
+  intro: "Conventional NDT services are the methods most codes call for first: visual testing (VT), liquid penetrant testing (PT), magnetic particle testing (MT) and ultrasonic testing (UT), both thickness gauging and shear-wave weld examination. In the United States, Atlantis NDT technicians perform all four on site at your site, to a written procedure that names the governing code and its acceptance criteria. Radiography is the one conventional method we do not perform in the US: your licensed radiography contractor shoots it, and our Level III can review the results.",
   sections: [
     {
       id: 'visual-testing',
@@ -34,7 +34,7 @@ export default {
       h: 'Magnetic particle testing (MT): surface and near-surface cracks in ferromagnetic steel',
       p: [
         'Magnetic particle testing magnetizes the part and applies iron particles, dry or in a wet suspension, which gather where a crack disturbs the field. It finds surface cracks and some flaws just below the surface, and on carbon steel welds it is faster than penetrant because it needs less cleaning and has no dwell time.',
-        'Field work is usually done with an electromagnetic yoke. AC is most sensitive to surface cracks; DC or half-wave current reaches a little deeper. Each area is examined twice with the field in roughly perpendicular directions, because a crack parallel to the field will not show, and field direction is confirmed with a pie gauge or shims. Wet fluorescent particles under UV-A light are the most sensitive option. ASME Section V Article 7 governs the technique and ASTM E709 is the usual reference practice.',
+        'Field work is usually done with an electromagnetic yoke. AC is most sensitive to surface cracks; DC or half-wave current reaches a little deeper. Each area is examined twice with the field in roughly perpendicular directions, because a crack parallel to the field will not show, and field direction is confirmed with a pie gauge or shims. ASME Section V Article 7 governs the technique and ASTM E709 is the usual reference practice.',
         'What MT misses: it cannot be used on austenitic stainless steel, aluminum, copper or titanium, it is unreliable on duplex stainless, and it will not find flaws more than a short distance below the surface. Weld toes and magnetic writing can hold particles with no crack beneath, so a doubtful indication is cleaned and examined again.',
       ],
       links: [['/magnetic-particle-testing', 'Magnetic particle testing services'], ['/magnetic-particle-weld-inspection', 'MT of welds'], ['/magnetic-particle-inspection-structural-steel', 'MT of structural steel'], ['/blog/mt-vs-pt-comparison', 'MT and PT compared']],
@@ -63,7 +63,7 @@ export default {
       id: 'method-selection',
       h: 'Choosing a conventional method by asset, flaw and material',
       p: [
-        'Start from the question the result must answer, then the material, then the access. The table covers the common combinations on US plant and fabrication work. The last column says where the acceptance criteria come from, which is a different document from the technique standard.',
+        'Start from the question the result must answer, then the material, then the access. The table covers common US plant and fabrication cases, and its last column names where acceptance comes from.',
         'PMI, hardness, ferrite, holiday and leak tests in the methods table above are supporting checks; whether one can be added to a US scope is confirmed in the quote.',
       ],
       table: {
@@ -77,7 +77,6 @@ export default {
           ['Buried lack of fusion or cracks in carbon steel butt welds', 'Shear-wave UT, or RT by a licensed contractor', 'The construction code: AWS D1.1 ultrasonic tables, Section VIII Appendix 12 where Division 1 calls for UT, or B31.3 ultrasonic acceptance'],
           ['Weld profile, undercut and reinforcement', 'VT with weld gauges', 'The visual rules of Section VIII, B31.3 Table 341.3.2 or the AWS D1.1 visual table'],
           ['Fatigue cracks at crane girders, lifting lugs and padeyes', 'MT, or PT on non-magnetic parts', 'Owner or engineer specification; AWS D1.1 cyclically loaded criteria where it applies'],
-          ['Boiler tube thinning', 'UT thickness', 'The owner’s program; ASME Section I for construction and the NBIC for repairs'],
         ],
       },
     },
@@ -97,7 +96,6 @@ export default {
           ['Power piping', 'ASME B31.1', 'Its own acceptance paragraph, method by method'],
           ['Structural steel building', 'AWS D1.1', 'A visual table and ultrasonic tables for static and cyclic loading'],
           ['New storage tank', 'API 650', 'Its examination section, including vacuum-box testing of bottom welds'],
-          ['Equipment in service', 'API 510, API 570, API 653 or the NBIC', 'The owner’s inspector and engineer, against required thickness and the repair code'],
         ],
       },
       links: [['/standards/ndt-acceptance-criteria-by-code', 'NDT acceptance criteria by code'], ['/standards/asme-pt-mt-acceptance-criteria', 'ASME PT and MT acceptance'], ['/standards/ut-acceptance-criteria-by-code', 'UT acceptance criteria by code'], ['/standards/asme-b31-3-acceptance-criteria', 'B31.3 weld acceptance']],
@@ -108,7 +106,7 @@ export default {
       p: [
         'Most unreliable NDT results start with the surface. PT and MT need bare, dry metal free of scale, spatter, paint, oil and rust over the area examined plus a margin of about 1 in. (25 mm) around it. Thin paint can stay on for MT only if the procedure has shown that the technique still finds a reference flaw through it.',
         'UT needs a smooth contact surface, because loose scale and pitting on the scanning side scatter sound. Insulation has to come off at each CML unless inspection plugs are fitted.',
-        'Coverage belongs in the scope, not in an afterthought. The procedure and the quote should state the extent: every weld in full, a random percentage such as the 5 percent of circumferential butt welds B31.3 calls for in Normal Fluid Service, spot checks, or a CML grid. Where access stops the technician reaching part of an item, the report records that limitation instead of calling the item fully examined.',
+        'The procedure and the quote should state the extent: every weld in full, a random percentage such as the 5 percent of circumferential butt welds B31.3 calls for in Normal Fluid Service, spot checks, or a CML grid. Where access stops the technician reaching part of an item, the report records that limitation instead of calling the item fully examined.',
         'Agree before mobilization who provides scaffolding, insulation removal, grinding, lighting and permits.',
       ],
       links: [['/inspection/turnarounds-shutdowns', 'Turnaround and shutdown inspection'], ['/inspection/commissioning', 'Commissioning inspection']],
@@ -170,7 +168,6 @@ export default {
     'Power generation and utility boilers',
     'Structural steel and bridge fabrication',
     'Pressure vessel and piping fabrication shops',
-    'Chemical, food and pharmaceutical process plants',
   ],
   faqs: [
     { q: 'What are conventional NDT services?', a: 'They are visual, penetrant, magnetic particle, ultrasonic and radiographic testing done with manual equipment to a written procedure, and together they answer most construction and routine in-service inspection questions. In the US, Atlantis performs VT, PT, MT and UT on site; radiography is not done by Atlantis, so your licensed contractor performs it.' },

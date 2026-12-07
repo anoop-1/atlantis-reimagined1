@@ -40,9 +40,10 @@ const BLOCK_RE = /<section data-na-keywords="2026-10"[\s\S]*?<\/section>/g;
 export const naKeywordStats = { blocks: 0, h1: 0 };
 
 /** H1s that add the US/Canadian synonym the owning page lacked. Applied by the last body writer. */
+// 2026-12-07 (§93): /inspection/ndt-inspection-services and /inspection/turnarounds-shutdowns take their H1 from the
+// inspection-section depth modules (src/data/inspection-section/depth-2026-12/), so React and crawler HTML match.
 export const NA_KEYWORD_H1 = {
   '/eddy-current-tube-inspection': 'Heat Exchanger Tube Inspection Services: Eddy Current, RFT and IRIS',
-  '/inspection/ndt-inspection-services': 'NDT Inspection Services: Nondestructive Testing Chosen by Damage Mechanism',
   '/magnetic-particle-testing': 'Magnetic Particle Testing and Magnetic Particle Inspection (MT / MPI)',
   '/penetrant-testing': 'Liquid Penetrant Testing and Dye Penetrant Inspection (PT and FPI)',
   '/radiographic-testing': 'Radiographic Testing (RT): Industrial X-Ray, Gamma and Digital Radiography',
@@ -51,7 +52,6 @@ export const NA_KEYWORD_H1 = {
   '/pipeline-inspection-services': 'Pipeline Integrity Inspection and Piping NDT: ILI Verification, UT, PAUT and CUI',
   '/inspection/phased-array-inspection-services': 'Phased Array Ultrasonic Testing Services (PAUT Inspection Services)',
   '/inspection/third-party-inspection-houston': 'Vendor Inspection, Source Inspection and Third Party Inspection at Houston Supplier Works',
-  '/inspection/turnarounds-shutdowns': 'Turnaround Inspection Services and Shutdown NDT',
   '/inspection/ndt-inspection-services/advanced-ndt/mfl-tank-floor-inspection': 'MFL Tank Floor Inspection and Scanning for API 653',
   '/ndt-erp-solution': 'NDT Management Software (NDT ERP): Certificates, Calibration, Dispatch, Reports and Invoices',
 };

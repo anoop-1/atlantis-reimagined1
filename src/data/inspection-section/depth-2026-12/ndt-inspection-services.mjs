@@ -1,2 +1,193 @@
-// Draft placeholder: the writer replaces this with the depth record (see index.mjs).
-export default null;
+// /inspection/ndt-inspection-services: rewritten 2026-12-07 (1,286 words, US position ~73) as the hub guide for
+// "ndt inspection services", "nondestructive testing services", "external nde inspections" and "ndt service provider".
+export default {
+  path: '/inspection/ndt-inspection-services',
+  kind: 'guide',
+  title: 'NDT Inspection Services: Methods, Codes and Providers',
+  description: 'How NDT inspection services work in the US: conventional or advanced methods, scoping a program, the codes, who does what and how to compare providers.',
+  h1: 'NDT inspection services: choosing methods, codes and an NDT service provider',
+  intro: "NDT inspection services examine welds, equipment and structures for flaws and wall loss without damaging them, so the owner can decide whether an item can be built, started up or kept running. A sound service starts from the damage the equipment is likely to suffer, chooses methods able to find it, and reports against the code that governs the item. This guide covers how to choose between conventional and advanced methods, how a nondestructive testing program is scoped, which codes and regulators set the requirements, who is responsible for what, and how to compare NDT companies.",
+  sections: [
+    {
+      id: 'what-ndt-covers',
+      h: 'What NDT inspection services include: NDT, NDE and external inspection',
+      p: [
+        'Nondestructive testing (NDT), nondestructive examination (NDE) and nondestructive inspection mean the same family of methods. ASME codes prefer the word examination for the technician’s work and keep inspection for the owner’s inspector, who confirms that the required examinations were done and decides what the results mean. Purchase orders use all three words, so it helps to state in the scope which role you are buying.',
+        'External NDE inspections are examinations made from the outside of equipment, often while it runs: visual inspection of the shell, supports, insulation and coating, ultrasonic thickness readings at condition monitoring locations, and surface examination of accessible welds and attachments. API 510, API 570 and API 653 all build external inspection into the in-service program alongside internal inspection, and API 510 allows on-stream examination to replace an internal inspection where the conditions it sets are met. Whether those conditions apply is a decision for the owner’s inspector, not the NDT company.',
+        'Internal inspection needs the equipment emptied, cleaned, isolated and made safe for entry, so it is usually held for a turnaround. That is why a good program moves as much as it reliably can into on-stream external work and saves shutdown time for what can only be seen from inside.',
+      ],
+      links: [['/consulting/api-510-pressure-vessel-inspector-services', 'API 510 pressure vessel inspection'], ['/consulting/api-570-piping-inspector-services', 'API 570 piping inspection'], ['/consulting/api-653-tank-inspector-services', 'API 653 tank inspection'], ['/ultrasonic-pipe-thickness-testing', 'Ultrasonic pipe thickness testing']],
+    },
+    {
+      id: 'conventional-or-advanced',
+      h: 'Conventional or advanced NDT: decide by the question',
+      p: [
+        'Conventional methods (visual, penetrant, magnetic particle, manual ultrasonic and radiographic testing) are quick to mobilize, understood by every code and enough for most construction and routine in-service work. Advanced methods record data, image an area or work through coatings and insulation. They cost more set-up time and need a qualified procedure, so they belong where they change the decision, not as a default.',
+        'In the United States, Atlantis technicians perform the conventional methods on site: ultrasonic thickness and shear-wave weld examination, magnetic particle, penetrant and visual testing. Advanced methods are scoped and quoted separately for each job, and radiography is the work of the owner’s licensed contractor.',
+      ],
+      table: {
+        head: ['The question', 'Conventional answer', 'Advanced answer', 'When advanced earns its place'],
+        rows: [
+          ['Is there a surface crack at this weld?', 'MT on ferritic steel, PT on non-magnetic metals', 'ACFM or eddy current array through coatings', 'Stripping paint is impractical or the area is large'],
+          ['How thick is the wall here?', 'UT thickness reading at a CML', 'Encoded corrosion mapping (C-scan)', 'Pitting falls between grid points, or an area must be trended'],
+          ['Is this butt weld sound inside?', 'Shear-wave UT, or RT by a licensed contractor', 'PAUT, TOFD or AUT with recorded data', 'Radiography would halt nearby work, or the code needs recorded data'],
+          ['How deep is this crack?', 'Manual UT gives an estimate only', 'TOFD or PAUT sizing', 'An engineer needs flaw height for an assessment'],
+          ['What is happening under the insulation?', 'Strip insulation and take UT readings at chosen spots', 'Pulsed eddy current, guided wave or profile radiography screening', 'Long insulated runs where stripping everything is not possible'],
+          ['Are exchanger tubes thinning?', 'Not practical by conventional means', 'Eddy current, RFT, NFT or IRIS', 'Any tube bundle'],
+          ['Is the tank floor corroding underneath?', 'Spot UT and vacuum-box testing of welds', 'MFL floor scanning with UT prove-up', 'Out-of-service API 653 internal inspection'],
+        ],
+      },
+      links: [['/inspection/ndt-inspection-services/conventional-ndt', 'Conventional NDT services'], ['/inspection/ndt-inspection-services/advanced-ndt', 'Advanced NDT services'], ['/inspection/phased-array-inspection-services', 'Phased array inspection'], ['/tools/ndt-method-selector', 'NDT method selector']],
+    },
+    {
+      id: 'damage-mechanism',
+      h: 'Start from the damage mechanism, not the method',
+      p: [
+        'API 571 describes the damage mechanisms that affect fixed equipment in the refining industry, and petrochemical plants use it the same way: for each mechanism it gives the conditions that cause it and the methods that find it. Choosing NDT from that list, circuit by circuit, avoids the common error of measuring thickness on equipment whose real threat is cracking, or checking surfaces for cracks where the steel is quietly thinning from the inside.',
+        'Every method has a blind spot. A thickness gauge will not find a crack; magnetic particle testing will not find wall loss on the far side; a radiograph can miss a tight planar flaw lying across the beam. The table pairs common mechanisms with what to look for and what is easy to miss.',
+      ],
+      table: {
+        head: ['Damage mechanism', 'Methods that find it', 'Easy to miss'],
+        rows: [
+          ['General and localized corrosion, erosion', 'UT thickness, with area mapping where loss is patchy', 'Isolated pits between reading points'],
+          ['Corrosion under insulation', 'Targeted insulation removal with VT and UT; screening methods to choose where', 'Wet insulation far from the inspection ports'],
+          ['Mechanical and thermal fatigue', 'MT or PT at weld toes and attachments, shear-wave UT', 'Cracks starting on the inside surface'],
+          ['Chloride stress corrosion cracking in austenitic stainless steel', 'PT after thorough cleaning', 'Branched cracks under deposits; MT cannot be used'],
+          ['Wet H2S damage in carbon steel', 'Wet fluorescent MT for surface cracks, straight-beam UT for blistering and laminar damage', 'Stepwise cracking that needs advanced UT to size'],
+          ['Fabrication flaws in new welds', 'VT, MT or PT, and UT or RT for the weld volume', 'Lack of sidewall fusion on radiographs'],
+          ['Tube wall loss in exchangers and boilers', 'Electromagnetic tube methods; UT on accessible boiler tubes', 'Damage at tube supports and baffles'],
+          ['Soil-side corrosion of tank floors', 'MFL floor scanning with UT prove-up', 'Areas near the shell and under patch plates'],
+        ],
+      },
+      links: [['/blog/conventional-ndt-myths', 'Conventional NDT myths'], ['/blog/mt-vs-pt-comparison', 'MT or PT?']],
+    },
+    {
+      id: 'scoping-a-program',
+      h: 'How an NDT inspection program is scoped',
+      p: [
+        'Whether the job is a fabrication shop’s weld list or a refinery unit’s inspection plan, scoping follows the same logic. Skipping a step usually shows up later as a report nobody can use.',
+      ],
+      list: [
+        'Collect the design basis: data reports, drawings, materials, design pressure and temperature, and the code and edition each item was built to.',
+        'Review damage mechanisms by circuit or corrosion loop against API 571 and the actual process conditions.',
+        'Choose the locations: CMLs on piping and vessels, weld lists for new construction, shell courses and floor areas for tanks.',
+        'Match a method and an extent to each location, and write the procedures and acceptance criteria into the inspection and test plan.',
+        'Decide timing: what can be examined on-stream and what waits for a turnaround or commissioning.',
+        'Qualify people and equipment: written practice, certifications, calibrations and any procedure demonstration the owner asks for.',
+        'Collect results in a form that supports trending, and pass corrosion rates to the owner’s inspector, who sets the next dates.',
+        'Revisit the plan after every inspection, because new findings and process changes move locations and intervals.',
+      ],
+      links: [['/inspection/risk-based-inspection', 'Risk-based inspection (remote study)'], ['/inspection/asset-integrity-services', 'Asset integrity services'], ['/tools/api-inspection-interval-calculator', 'Inspection interval calculator']],
+    },
+    {
+      id: 'codes-and-regulators',
+      h: 'Codes and regulators that set the requirements',
+      p: [
+        'Three kinds of documents meet on every NDT job. Construction codes say how much of a new item is examined and what is acceptable: ASME Section VIII and Section I for vessels and boilers, B31.3 and B31.1 for piping, API 650 for tanks, AWS D1.1 for structural steel and API 1104 for pipeline girth welds. In-service codes take over once the item operates: API 510, API 570, API 653 and the National Board Inspection Code. Method documents, ASME Section V and the ASTM practices, say how each examination is performed but contain no accept or reject limits.',
+        'Regulators decide which of those documents are mandatory. OSHA’s process safety management standard, 29 CFR 1910.119, requires inspection and testing of process equipment that follows recognized and generally accepted good engineering practices, at frequencies consistent with manufacturers’ recommendations and good engineering practice. Most states have boiler and pressure vessel laws, many of which adopt the NBIC for repairs. PHMSA regulates pipelines under 49 CFR 192 and 195, and EPA’s SPCC rule in 40 CFR 112 requires aboveground bulk storage containers to be integrity tested on a regular schedule according to industry standards such as API 653 or STI SP001.',
+        'Radiography carries its own licensing. Work with radioactive sources needs an NRC licence under 10 CFR Part 34 or an Agreement State licence, which is one reason many owners keep radiography with a dedicated licensed contractor.',
+      ],
+      links: [['/standards/ndt-acceptance-criteria-by-code', 'NDT acceptance criteria by code'], ['/blog/us-pressure-equipment-jurisdiction-who-inspects-what', 'US pressure equipment jurisdiction'], ['/pipeline-inspection-services', 'Pipeline inspection services']],
+    },
+    {
+      id: 'who-does-what',
+      h: 'Who does what: owner, inspector of record, engineer and NDT company',
+      p: [
+        'Most disputes on inspection jobs come from roles nobody wrote down. The table sets out the usual split on US plant work. When Atlantis is the NDT company, it performs the examinations and reviews the data, and it is not the inspector of record. That role stays with the owner’s API-certified inspector or Authorized Inspector, who also sets the intervals. Atlantis does not make fitness-for-service or remaining-life decisions; those belong to the owner’s engineer.',
+      ],
+      table: {
+        head: ['Role', 'Responsible for', 'Usually held by'],
+        rows: [
+          ['Owner or user', 'The inspection program, scope, records and repair decisions', 'The operating company, under its PSM and in-service code duties'],
+          ['Inspector of record', 'Evaluating results against the code and setting inspection dates', 'An API 510, 570 or 653 certified inspector, or an Authorized Inspector where the jurisdiction requires one'],
+          ['Engineer', 'Minimum thickness, fitness-for-service, remaining life and repair design', 'The owner’s engineer or a consultant the owner appoints'],
+          ['NDT company', 'Performing examinations to approved procedures and reporting results and limitations', 'Technicians certified under an SNT-TC-1A written practice'],
+          ['NDT Level III', 'Procedures, the written practice and report review', 'An ASNT NDT Level III in the relevant method'],
+          ['Radiography contractor', 'Radiographic exposures and radiation safety', 'A company licensed by the NRC or an Agreement State'],
+        ],
+      },
+      links: [['/consulting/ndt-consulting-level-iii', 'ASNT Level III consulting'], ['/report-validation', 'Independent NDT report review'], ['/blog/ndt-liability-chain-who-is-exposed', 'Who carries liability in NDT']],
+    },
+    {
+      id: 'compare-providers',
+      h: 'How to compare NDT service providers',
+      p: [
+        'Two quotes for the same job can describe different work. Before choosing an NDT service provider, ask each one for the same evidence and compare it line by line.',
+      ],
+      list: [
+        'The written practice, approved by the company’s Level III, plus the certifications and current vision examinations of the people who will actually be on your site.',
+        'Procedures written for your code and edition that name the acceptance criteria, rather than a general method procedure.',
+        'A sample report with client details removed, to see whether it records technique, coverage, limitations and every relevant indication.',
+        'Calibration certificates for gauges, flaw detectors, yokes and light meters, and the reference blocks that will be used.',
+        'The name of the Level III, the methods that person holds, and whether every report is reviewed before release.',
+        'How rejectable findings are reported in the field, and to whom on your side.',
+        'Which methods the company performs with its own technicians and which it subcontracts, and who holds the radiography licence if RT is in scope.',
+        'The safety program and prequalification records your site requires.',
+      ],
+      links: [['/blog/how-to-vet-an-ndt-contractor-us-checklist', 'NDT contractor vetting checklist'], ['/blog/build-in-house-ndt-team-vs-contracting-us', 'In-house NDT team or contractor?'], ['/ndt-written-practice-development', 'Written practice development']],
+    },
+    {
+      id: 'atlantis-us-delivery',
+      h: 'How Atlantis delivers NDT inspection in the United States',
+      p: [
+        'Atlantis Engineering Consultants has offices in Houston, Texas and Hyderabad, India, and nowhere else. US inspection is done on site only: technicians are mobilized to your plant, terminal, yard or fabrication shop, and there is no Atlantis laboratory for parts.',
+        'Our US technicians perform ultrasonic thickness testing, shear-wave weld UT, magnetic particle, penetrant and visual testing to the procedure and code your contract names, and an ASNT NDT Level III reviews each report. Advanced methods are not part of that standard scope; they are scoped and quoted separately. We do not perform radiography in the US, and we do not supply Certified Welding Inspectors, although we run a six-day AWS CWI exam-prep course. Risk-based inspection is offered as a remote study, with the intervals approved by the owner’s inspector.',
+        'State hub pages describe local industries, state rules and site access arrangements.',
+      ],
+      links: [['/inspection-services-texas', 'NDT inspection in Texas'], ['/inspection-services-louisiana', 'NDT inspection in Louisiana'], ['/inspection-services-california', 'NDT inspection in California'], ['/inspection-services-illinois', 'NDT inspection in Illinois'], ['/inspection-services-ohio', 'NDT inspection in Ohio'], ['/aws-cwi-training', 'AWS CWI exam prep (6 days)']],
+    },
+    {
+      id: 'planning-and-reports',
+      h: 'Planning around operations, and what a usable report contains',
+      p: [
+        'On-stream work needs a permit system that allows contractors near live equipment, and hot surfaces limit both methods and time: UT above ordinary temperatures needs high-temperature couplant and correction, and penetrant has a temperature window. Turnaround work needs scaffolding, insulation removal and cleaning finished before the NDT crew arrives, or the crew stands idle. Commissioning is the moment to take baseline thickness readings, because every later corrosion rate is measured from them.',
+        'A report is only useful if someone who was not there can rely on it years later. It should identify each item and location, name the procedure, code and edition, describe the technique and equipment, state the coverage achieved and every limitation, and record each relevant indication or thickness reading with its position. Thickness data should carry CML identifiers and come in a format that loads into the owner’s inspection database, so corrosion rates can be calculated without retyping.',
+      ],
+      links: [['/inspection/turnarounds-shutdowns', 'Turnaround and shutdown inspection'], ['/inspection/commissioning', 'Commissioning inspection'], ['/ndt-report-templates', 'Free NDT report templates']],
+    },
+  ],
+  codes: [
+    'ASME Section V (examination methods)',
+    'ASME Section VIII, Section I, B31.1 and B31.3',
+    'AWS D1.1 and API 1104',
+    'API 510, API 570, API 650 and API 653',
+    'API 571 damage mechanisms',
+    'National Board Inspection Code (NBIC)',
+    'OSHA 29 CFR 1910.119 and EPA 40 CFR 112',
+    'ASNT SNT-TC-1A (personnel)',
+  ],
+  industries: [
+    'Refining and petrochemical',
+    'Pipelines, terminals and tank storage',
+    'Power generation',
+    'Chemical and process manufacturing',
+    'Pressure vessel, piping and structural fabrication',
+  ],
+  faqs: [
+    { q: 'What are NDT inspection services?', a: 'They are examinations of welds, equipment and structures that find flaws and measure wall thickness without damaging the item. Common methods are visual, penetrant, magnetic particle, ultrasonic and radiographic testing, with advanced techniques such as phased array and eddy current for harder questions.' },
+    { q: 'What is the difference between NDT and NDE?', a: 'In practice none: both describe the same methods. ASME codes use examination for the technician’s work and inspection for the owner’s inspector who reviews it, so NDE is common in code language and NDT in everyday purchasing.' },
+    { q: 'What are external NDE inspections?', a: 'Examinations made from outside the equipment, usually while it operates: visual checks of the shell, coating and insulation, ultrasonic thickness readings at CMLs, and surface examination of reachable welds. The in-service codes require them between internal inspections, and the owner’s inspector sets their frequency.' },
+    { q: 'How do I choose an NDT service provider?', a: 'Ask for the written practice, technician certifications and vision records, procedures written for your code, a sample report, calibration records and the name and methods of the Level III. Compare quotes on the same scope, including surface preparation and report review.' },
+    { q: 'When is advanced NDT worth the extra set-up?', a: 'When the answer changes the decision: flaw height for an engineering assessment, a map of patchy wall loss, screening under insulation, a tube bundle, or recorded data that a code or owner requires. For routine construction and in-service checks, conventional methods usually give the answer.' },
+    { q: 'Who is the inspector of record when an NDT company does the work?', a: 'The owner’s API-certified inspector, or an Authorized Inspector where the jurisdiction requires one. The NDT company performs the examinations and reports the results; the inspector evaluates them against the code and sets the inspection intervals.' },
+    { q: 'Who handles radiography and certified welding inspectors on a US job?', a: 'Not Atlantis. Radiography on US jobs is done by the owner’s licensed contractor, and our Level III can review the images. Atlantis does not supply Certified Welding Inspectors but runs a six-day AWS CWI exam-prep course.' },
+    { q: 'Does Atlantis test parts in a laboratory?', a: 'No. Atlantis inspects on site only and has no laboratory; technicians are mobilized to your plant, yard or shop. If you need small parts tested in a lab, look for a laboratory whose scope covers your method and specification.' },
+  ],
+  related: [
+    ['/inspection', 'All inspection services'],
+    ['/inspection-services', 'API 510, 570 and 653 inspection'],
+    ['/weld-inspection', 'Weld inspection'],
+    ['/ultrasonic-testing', 'Ultrasonic testing'],
+    ['/magnetic-particle-testing', 'Magnetic particle testing'],
+    ['/penetrant-testing', 'Penetrant testing'],
+    ['/visual-testing', 'Visual testing'],
+  ],
+  sources: [
+    'https://www.osha.gov/laws-regs/standardinterpretations/2016-05-11',
+    'https://www.epa.gov/sites/default/files/2014-05/documents/bulk_storage_container_integrity-testing-factsheet.pdf',
+    'https://www.nrc.gov/reading-rm/doc-collections/cfr/part034',
+    'https://www.asnt.org/standards-publications/blog/10-key-shalls-of-snt-tc-1a',
+  ],
+  queries: ['ndt inspection services', 'nondestructive testing services', 'external nde inspections', 'ndt service provider', 'non destructive testing inspection services', 'ndt companies'],
+  reviewed: '',
+};

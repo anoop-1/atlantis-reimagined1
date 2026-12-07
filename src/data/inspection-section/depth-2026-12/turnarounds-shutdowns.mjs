@@ -1,2 +1,141 @@
-// Draft placeholder: the writer replaces this with the depth record (see index.mjs).
-export default null;
+// /inspection/turnarounds-shutdowns: rewritten 2026-12-07 (1,166 words, position ~29; "shutdown inspection services"
+// at p15). Conventional on-site NDE only; advanced methods quoted separately; no FFS; no US radiography.
+export default {
+  path: '/inspection/turnarounds-shutdowns',
+  kind: 'service',
+  title: 'Shutdown and Turnaround Inspection Services',
+  description: 'Shutdown and turnaround inspection: scope from your RBI and inspection plans, work packs, crews by shift, on-site UT, MT, PT and VT, and daily findings.',
+  h1: 'Shutdown and turnaround inspection services for refineries and process plants',
+  intro: 'Shutdown inspection services cover the NDE that can only happen while a unit is down: entering vessels and columns, examining exchanger channels and nozzles, surveying piping that is due, and checking every repair before start-up. Atlantis plans that inspection with your turnaround team months ahead, mobilizes UT, MT, PT and VT technicians for the window, and reports findings daily so repair planners can act on them while there is still time. Your inspector of record makes the inspection decisions; Atlantis supplies the examination data behind them.',
+  sections: [
+    { id: 'scope', h: 'Building the inspection scope months ahead', p: [
+      'Turnaround inspection is planned long before the unit comes down. Large refinery outages are often planned a year or more ahead, and the inspection scope should be frozen early enough for procedures, crews, scaffolding and cleaning to be planned around it. The scope comes from your inspection plans and RBI study: items due under API 510, API 570 and API 653, exchanger bundles that will be pulled, open recommendations from the last outage, deferred work, and anything flagged by integrity operating window excursions since then.',
+      'The useful question at this stage is what can come out of the outage altogether. External UT thickness surveys of piping and vessel shells, and VT of supports and insulation, can often be done with the unit running in the weeks before it comes down. Every item moved out shortens the critical path and warns the planners about likely repairs while materials can still be ordered.',
+    ], table: { head: ['Stage', 'Inspection work', 'Output'], rows: [
+      ['Scope development', 'Collect due items, open recommendations, deferred work and RBI plan actions', 'Draft inspection work list by item'],
+      ['Scope freeze', 'Agree method, coverage and acceptance basis for each item with your inspector', 'Frozen inspection scope'],
+      ['Work pack preparation', 'Write a pack per item with drawings, previous data and access needs', 'Inspection work packs'],
+      ['Before shutdown', 'On-stream UT and VT that can be done with the unit running', 'Early findings and a shorter outage list'],
+      ['Mobilization', 'Crew, equipment, calibration records and site orientation', 'Crew plan by shift and equipment list'],
+      ['Outage window', 'Inspection, daily reporting and repair NDE', 'Daily reports and a live finding log'],
+      ['After start-up', 'Item reports and data handover', 'Updated records for your inspector'],
+    ] } },
+    { id: 'workpacks', h: 'What goes into an inspection work pack', p: [
+      'A work pack is the instruction the crew opens at the item. It should let a technician who has never seen the equipment do the right inspection without asking anyone, and it should let your inspector see afterwards exactly what was done and where.',
+    ], list: [
+      'Item identity, location, drawings and the last inspection report, with the previous thickness readings printed against each CML.',
+      'The damage mechanisms expected for the item and where on it they are most likely to show.',
+      'Methods, coverage and technique for each area: which CMLs, which welds, which nozzles, and the surface condition each method needs.',
+      'Access requirements: scaffold, insulation removal, cleaning or blasting, blinding and entry permits, with the craft responsible for each one.',
+      'The acceptance basis and who applies it, plus hold points where your inspector must see the item before it is closed.',
+      'Contingencies agreed in advance for the findings most likely on that item, so a repair decision does not start from zero.',
+      'The report form, with the photographs and sketches it needs.',
+    ] },
+    { id: 'access', h: 'Permits, entry and access', p: [
+      'Inspection depends on other crafts more than almost any other turnaround activity. A vessel cannot be entered until it is isolated, cleaned, gas-tested and covered by a confined space permit under OSHA 29 CFR 1910.146 and the site’s own entry rules. Welds cannot be examined until scaffold is up and insulation and coatings are off where the method needs bare metal. MT and PT need surfaces free of scale and process residue, and UT needs a surface the probe can couple to.',
+      'At PSM-covered sites, OSHA 29 CFR 1910.119(h) puts duties on both the site and its contractors: the site informs contractors of the process hazards and the emergency plan, and the contractor trains its people in safe work practices and documents that training. Atlantis crews arrive with that documentation and attend the site orientation before work starts. When inspection falls behind in an outage, the usual cause is an access step nobody scheduled, so each work pack lists its access dependencies and we review them with the turnaround planners before mobilization.',
+    ] },
+    { id: 'crew', h: 'Crew sizing and shift patterns', p: [
+      'Crew size follows the work list. The planner counts items by method, estimates technician hours for each, and spreads them across the window. Demand is uneven: the first days after equipment is opened carry the internal inspections, and the last days carry repair NDE and re-inspection, often on night shift while welding runs on days. A crew sized for the average day will be short at both ends of the outage.',
+      'Turnarounds commonly run day and night shifts of around twelve hours. Many refineries and petrochemical plants apply API RP 755, the fatigue risk management practice, to contractors doing process safety sensitive work. Its second edition, published in 2019, sets outage limits of 14 hours per shift and 182 hours per work-set, with a work-set complete after 34 hours off. We plan rotations inside the site’s fatigue rules rather than relying on overtime to absorb scope growth.',
+    ], table: { head: ['Role', 'What they do'], rows: [
+      ['Level II technicians by method', 'Perform and evaluate UT, MT, PT and VT to the procedure'],
+      ['Level I technicians and trainees', 'Surface preparation, layout and readings under Level II supervision'],
+      ['Inspection coordinator', 'Matches the crew to released items and tracks access and holds'],
+      ['Data and report coordinator', 'Checks reports, keeps the finding log and builds the daily report'],
+      ['ASNT NDT Level III', 'Procedure questions, technique changes and review of disputed indications'],
+    ] } },
+    { id: 'onsite', h: 'On-site NDE during the outage', p: [
+      'In the United States, Atlantis technicians perform the conventional methods that make up most of a turnaround inspection list. Internal and external VT of vessels, columns, drums and exchanger channels follows the practices in API 572. UT thickness readings are taken at CMLs, with manual grid scanning around known thinning. Shear-wave UT examines welds and nozzles where the plan calls for it. Wet fluorescent MT checks welds in services prone to cracking, such as amine, caustic and wet H2S, and PT covers stainless steel and nonferrous alloys.',
+      'Fired heater work under API 573 includes visual examination of tubes, supports and refractory, tube diameter checks for creep growth with gauges, and external UT of tube walls where access allows. Hot surfaces need high-temperature couplant and temperature-corrected readings, and the procedure must state both in advance.',
+      'Heat exchanger tube inspection by eddy current or IRIS, phased array and TOFD weld examination, and other advanced methods are not part of this conventional service; they are scoped and quoted separately. Radiography is not performed by Atlantis in the United States. Your licensed radiography contractor shoots it, usually on night shift because of the exclusion zone, and the Atlantis Level III can review the images.',
+    ], links: [['/inspection/ndt-inspection-services/conventional-ndt', 'Conventional NDT services'], ['/ultrasonic-weld-inspection', 'Ultrasonic weld inspection'], ['/magnetic-particle-weld-inspection', 'Magnetic particle weld inspection'], ['/ultrasonic-pipe-thickness-testing', 'Ultrasonic pipe thickness testing']] },
+    { id: 'daily', h: 'Daily reporting that reaches the repair planner', p: [
+      'A finding is only useful in a turnaround if it reaches the person who plans the repair while there is time to act. Significant findings are raised with your inspector as soon as they are confirmed, not held for the end of the shift. The daily report then puts the whole picture in one place, so the turnaround team can re-sequence work before the next shift starts.',
+      'Reports are prepared on site and checked by the data coordinator before release. Where you run turnaround planning or inspection software, the finding log can be exported in the structure it imports. Each daily report covers the following.',
+    ], list: [
+      'Items completed, by method, against the planned work list.',
+      'Findings with location, size or depth, photographs and a sketch, each with a finding number that stays with it to closure.',
+      'Items blocked, and what is blocking them: access, cleaning, permits or another craft.',
+      'Items your inspector needs to see, and items waiting for a decision.',
+      'Repair NDE completed, and repair NDE expected on the next shift.',
+      'A look-ahead for the next shift, so scaffold and insulation crews can work ahead of inspection.',
+    ] },
+    { id: 'findings', h: 'How findings flow to your inspector', p: [
+      'Atlantis reports what the examination found; your inspector of record decides what it means. Keeping those roles separate stops a finding from being argued twice and keeps the decision with the person who signs for it.',
+    ], list: [
+      'The technician records the indication or reading to the procedure, with location and evidence.',
+      'A Level II confirms the result, and a Level III reviews it where the indication is unusual or disputed.',
+      'The finding goes to your API 510, 570 or 653 inspector, who evaluates it against the code and your standards.',
+      'Your inspector decides to accept, monitor, repair or refer to your engineer, who handles any fitness-for-service assessment; Atlantis does not.',
+      'Repairs are authorized by your inspector before work starts, and alterations also need an engineer’s approval.',
+      'Repair NDE is performed and reported, and the finding is closed in the log with the evidence attached.',
+    ], links: [['/consulting/api-510-pressure-vessel-inspector-services', 'API 510 pressure vessel NDE support'], ['/consulting/api-570-piping-inspector-services', 'API 570 piping NDE support']] },
+    { id: 'repairs', h: 'Post-repair NDE before start-up', p: [
+      'Repairs found in the window need their own examination before the item goes back into service. Typical repair NDE includes MT or PT of excavations to confirm the defect is gone before welding, MT or PT of root and final passes, UT thickness checks of ground areas, and shear-wave UT of repair welds where the code calls for volumetric examination and ultrasonic examination is accepted. Where post-weld heat treatment is required, portable hardness testing can be added to the scope.',
+      'Repairs to pressure equipment follow the inspection code and the repair standard your site uses: API 510 or API 570 with ASME PCC-2, and the National Board Inspection Code (NBIC Part 3) where the jurisdiction requires an R-stamp repair organization. Whether a repaired item is pressure tested, or an alternative examination is accepted, is decided by your inspector and engineer under those documents. Retaining part of the inspection crew to the end of the window means repair welds are examined by people who already know the items, and the records stay in one set.',
+    ] },
+    { id: 'delays', h: 'What delays turnaround inspection, and how to avoid it', p: [
+      'The same problems repeat from one outage to the next. Most are planning failures rather than inspection failures, and most are easy to prevent if they are dealt with months ahead.',
+    ], list: [
+      'Access assumed rather than scheduled: scaffold, insulation removal and cleaning missing from the plan for inspection items.',
+      'Surfaces not clean enough for MT or PT, so the crew waits for a second round of cleaning.',
+      'Previous readings and drawings missing from the work pack, so CMLs are measured in the wrong place or not at all.',
+      'Acceptance criteria not agreed before the outage, so findings wait for a decision while the clock runs.',
+      'Procedures and technique sheets not reviewed in advance for unusual materials, thicknesses or temperatures.',
+      'Emergent work with no crew allowance, so new items displace planned inspection.',
+      'Reports piling up unchecked until the end, so findings reach the planners too late to use.',
+      'Radiography exclusion zones planned at the last minute, closing areas where other crafts and inspection were due to work.',
+    ] },
+    { id: 'after', h: 'After start-up: closing the record', p: [
+      'The outage ends with a report for each item: what was inspected, by which method and procedure, the coverage achieved and any limitations, readings against previous values, the findings and how each was closed. Updated thickness data are loaded into your inspection data management system or handed over in the structure it imports, and long-term and short-term corrosion rates are recalculated so your inspector can set the next inspection dates. Open recommendations are listed with their owners, and items that need a follow-up on-stream check are flagged.',
+    ], links: [['/inspection/risk-based-inspection', 'Risk-based inspection'], ['/inspection/technical-staffing-services', 'Technical staffing services']] },
+  ],
+  codes: [
+    'API 510 (pressure vessel inspection)',
+    'API 570 (piping inspection)',
+    'API 653 (storage tank inspection)',
+    'API 572 and API 573 (vessel and fired heater inspection practices)',
+    'API RP 580 and API RP 581 (risk-based inspection scope)',
+    'ASME PCC-2 and NBIC Part 3 (repairs)',
+    'API RP 755 (fatigue risk management)',
+    'OSHA 29 CFR 1910.146 (permit-required confined spaces)',
+    'OSHA 29 CFR 1910.119(h) (contractors at PSM facilities)',
+    'ASNT SNT-TC-1A (NDT personnel qualification)',
+  ],
+  deliverables: [
+    'Inspection scope and work packs by item',
+    'Crew and equipment plan by shift',
+    'Daily findings and progress reports',
+    'Finding log for your inspector',
+    'Repair NDE records',
+    'Item reports and updated thickness data after start-up',
+  ],
+  industries: ['Refining', 'Petrochemical and chemical plants', 'Gas processing and LNG', 'Fertilizer and ammonia plants', 'Power generation', 'Pulp and paper mills'],
+  faqs: [
+    { q: 'What is turnaround inspection?', a: 'Turnaround inspection is the inspection carried out while a process unit is shut down for planned maintenance: internal examination of vessels and columns, exchanger and heater checks, piping that is due under API 570, and NDE of every repair before start-up. It is planned from the site’s inspection plans and RBI study.' },
+    { q: 'How early should shutdown inspection planning start?', a: 'As soon as the outage date is set. Large refinery turnarounds are often planned a year or more ahead, and the inspection scope should be frozen early enough for work packs, procedures, crews, scaffold and cleaning to be planned around it. Late scope changes are the main source of inspection delay.' },
+    { q: 'Can some inspection be done before the unit shuts down?', a: 'Often, yes. External UT thickness surveys of piping and vessel shells, and visual checks of supports, insulation and coatings, can usually be done on stream. Moving that work ahead of the outage shortens the inspection list in the window and gives the planners early notice of likely repairs.' },
+    { q: 'How many technicians does a turnaround inspection need?', a: 'It depends on the item count, the methods and the length of the window. We size the crew from technician hours per item and method, then add capacity for the opening days and for repair NDE at the end, when demand peaks. The crew plan goes with the quote so you can see its basis.' },
+    { q: 'Is radiography part of the turnaround inspection service?', a: 'Not in the United States. Radiography there is done by your licensed radiography contractor. Atlantis performs UT, MT, PT and VT, can examine repair welds by shear-wave UT where the code and your engineer accept it, and can review radiographs as a separate Level III service.' },
+    { q: 'Who decides whether a turnaround finding needs repair?', a: 'Your inspector of record, such as your API 510 or API 570 inspector, evaluates each finding against the code and your standards and decides whether to accept, monitor or repair it. If a fitness-for-service assessment is needed, your engineer performs it. Atlantis reports the examination results and does not make those decisions.' },
+    { q: 'Are phased array, TOFD or tube inspection included, or quoted separately?', a: 'They are not part of the conventional turnaround service described here. Where your plan needs phased array or TOFD weld examination, or eddy current or IRIS tube inspection, those methods are scoped and quoted separately, with procedures agreed before the outage starts.' },
+    { q: 'What hours do turnaround inspection crews work?', a: 'Most turnarounds run day and night shifts of around twelve hours. Where the site applies API RP 755, its outage limits of 14 hours per shift and 182 hours per work-set apply, and we plan rotations so the crew stays inside them without relying on overtime.' },
+    { q: 'What should we send for a turnaround inspection quote?', a: 'The inspection work list or the items due, the outage dates and expected window, P&IDs or drawings for the main items, recent inspection reports, the codes and site standards that apply, and any methods you already know you need. Atlantis replies within one business day, usually with a few questions first and then a proposed inspection scope.' },
+  ],
+  related: [
+    ['/inspection/risk-based-inspection', 'Risk-based inspection, delivered remotely'],
+    ['/inspection/technical-staffing-services', 'Technical staffing services'],
+    ['/inspection/asset-integrity-services', 'Asset integrity services'],
+    ['/consulting/ndt-consulting-level-iii', 'ASNT Level III consulting'],
+    ['/inspection-services-louisiana', 'Inspection services in Louisiana'],
+    ['/inspection-services-texas', 'Inspection services in Texas'],
+  ],
+  sources: [
+    'https://API.org/-/media/Files/Oil-and-Natural-Gas/Refining/Process Safety/RP-755-Fact-Sheet.pdf',
+    'https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119',
+    'https://open-exam-prep.com/study-guides/api-510/repairs-alterations-rerating-testing/repairs-alterations-authorization-methods',
+  ],
+  queries: ['shutdown inspection services', 'turnaround inspection', 'shutdown and turnaround services', 'turnaround inspection services', 'plant outage inspection services', 'refinery shutdown inspection'],
+  reviewed: '',
+};
