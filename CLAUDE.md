@@ -4660,6 +4660,8 @@ Owner, 2026-12-07: "we need a perfect balance of CTR & position, position always
 
 - Build guard fix: the inspection-section guard still flagged any AWS CWI or API exam-prep mention as a non-ASNT training offer (stale since §80/§90) — now flags only CSWIP, PCN, AMPP, NACE and BGAS. Its price pattern matches "per shift": the API RP 755 limit is written "no more than 14 hours in any one shift".
 
+- **Deployed 2026-12-07:** main 6d1e41ba0b (Deploy to VPS run 47736836016, success). Live-checked all ten pages (200, new titles) and the ASME V Article 4 fix. IndexNow 11 accepted; sitemap index resubmitted (HTTP 204). Build: 9,391 pages, 6,913 sitemap URLs, 0 failures; preflight 17/17; pricing, FFS and claims gates PASS (--dist); headless check of 8 pages at 1366/390 px clean.
+
 ### 93.5 Rules this adds
 - Position/CTR targets apply to the money-keyword list, not site averages. Local-intent head terms count the best Atlantis page.
 - Weak product/service pages come before other weak pages in the daily upgrade run.
