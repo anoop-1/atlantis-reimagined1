@@ -69,9 +69,7 @@ const CLUSTERS: Record<ClusterKey, ClusterDef> = {
         links: [
             { href: "/api-653-certification", label: "API 653 Certification Overview" },
             { href: "/api-653-tank-inspection-guide", label: "API 653 Tank Inspection Guide" },
-            { href: "/blog/api-653-certification-complete-guide", label: "API 653 Certification: Complete Guide" },
             { href: "/blog/api-653-practice-questions", label: "API 653 Practice Questions" },
-            { href: "/blog/api-653-storage-tank-inspector-certification", label: "API 653 Storage Tank Inspector Certification" },
             { href: "/blog/api-653-tank-inspection-guide", label: "API 653 Tank Inspection Guide (Blog)" },
         ],
     },

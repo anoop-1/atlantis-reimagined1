@@ -3589,6 +3589,46 @@
       "source": "/blog/penetrant-testing",
       "destination": "/blog/penetrant-testing-complete-guide",
       "statusCode": 301
+    },
+    {
+      "source": "/blog/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossary/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossary/eddy-current-testing",
+      "destination": "/blog/eddy-current-testing-complete-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossary/corrosion-under-insulation-cui",
+      "destination": "/blog/corrosion-under-insulation-cui-detection-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossary/api-653",
+      "destination": "/blog/api-653-tank-inspection-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/api-653-storage-tank-inspector-certification",
+      "destination": "/api-653-certification",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/asme-b31-4-liquid-pipeline-code-2026-decoded",
+      "destination": "/standards/asme-b31-4",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossary/asme-b31-4",
+      "destination": "/standards/asme-b31-4",
+      "statusCode": 301
     }
   ],
   "rewrites": []

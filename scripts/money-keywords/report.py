@@ -11,6 +11,10 @@ worldwide and US (the US rows are anonymisation-limited: use them for shape, not
   python3 scripts/money-keywords/report.py            # writes reports/money-keywords/<date>.json and .md
   python3 scripts/money-keywords/report.py --print    # also prints the table
 
+2026-12-07 (CTR plan, workstream 1): the report also carries a "clean CTR" block for the whole site, the numbers the
+CTR plan is judged on instead of the raw site average: site CTR, page-one CTR (pages whose average position is 10 or
+better), and named non-brand CTR with AI-agent prompt queries removed (12+ words, or starting "draft/write/map/…").
+
 Needs scripts/gsc-service-account.json (gitignored; never commit or print it).
 """
 import datetime as dt, importlib.util, json, os, sys
@@ -45,6 +49,38 @@ def summary(rows, target):
         'target_impressions': t[0]['impressions'] if t else 0, 'target_clicks': t[0]['clicks'] if t else 0,
         'top_page': top['page'] if top else None, 'best_page': best['page'] if best else None,
         'best_position': round(best['position'], 1) if best else None, 'pages': len(rows),
+    }
+
+
+BRAND = ('atlantis', 'ndt connect', 'ndtconnect', 'ndt-connect')
+PROMPT_START = ('draft ', 'write ', 'map ', 'create ', 'generate ', 'compare ', 'list ', 'summarize ', 'summarise ',
+                'explain ', 'outline ', 'build ', 'prepare ', 'give me ', 'help me ')
+
+
+def is_prompt(q):
+    q = q.strip().lower()
+    return len(q.split()) >= 12 or q.startswith(PROMPT_START)
+
+
+def clean_ctr(tok, start, end):
+    """Site-wide CTR figures the CTR plan is judged on (CLAUDE.md §92/§94)."""
+    dates = T.gsc(tok, start, end, ['date'])
+    site = T.tot(dates)
+    pages = T.sum_pages(T.gsc(tok, start, end, ['page']))
+    p1 = [v for v in pages.values() if v['pos'] is not None and v['pos'] <= 10]
+    c1, i1 = sum(v['c'] for v in p1), sum(v['i'] for v in p1)
+    queries = T.gsc(tok, start, end, ['query'])
+    named = [r for r in queries if not any(b in r['query'].lower() for b in BRAND)]
+    prompts = [r for r in named if is_prompt(r['query'])]
+    nb = [r for r in named if not is_prompt(r['query'])]
+    cn, inb = sum(r['clicks'] for r in nb), sum(r['impressions'] for r in nb)
+    return {
+        'site': site,
+        'page_one': {'pages': len(p1), 'clicks': c1, 'impressions': i1, 'ctr': round(100 * c1 / i1, 2) if i1 else None,
+                     'share_of_impressions': round(100 * i1 / site['impressions'], 1) if site['impressions'] else None},
+        'non_brand_named': {'queries': len(nb), 'clicks': cn, 'impressions': inb, 'ctr': round(100 * cn / inb, 2) if inb else None},
+        'ai_prompt_queries': {'queries': len(prompts), 'impressions': sum(r['impressions'] for r in prompts),
+                              'clicks': sum(r['clicks'] for r in prompts)},
     }
 
 
@@ -83,6 +119,7 @@ def main():
             row[f'{lab}_usa'] = summary(query_rows(tok, s, e, k['kw'], 'usa'), k['target'])
         row['status'] = status(row['A'], goal, k.get('any'))
         out['rows'].append(row)
+    out['clean_ctr'] = {lab: clean_ctr(tok, *W[lab]) for lab in ('A', 'B')}
     d = out['generated']
     os.makedirs(os.path.join(ROOT, 'reports', 'money-keywords'), exist_ok=True)
     json.dump(out, open(os.path.join(ROOT, 'reports', 'money-keywords', f'{d}.json'), 'w'), indent=1)
@@ -107,6 +144,14 @@ def render(out):
              f"Window: {out['windowA'][0]} to {out['windowA'][1]} (previous: {out['windowB'][0]} to {out['windowB'][1]}). "
              f"Goal: position {g['position']} or better and CTR {g['ctr']}%+ on the target page.", '',
              'Status: ' + ', '.join(f'{k} {v}' for k, v in sorted(counts.items(), key=lambda kv: -kv[1])), '']
+    cc = out.get('clean_ctr')
+    if cc:
+        a, b = cc['A'], cc['B']
+        lines += ['## Clean CTR (whole site)', '', '| Measure | This window | Previous | Plan target |', '|---|---|---|---|',
+                  f"| Site CTR | {a['site']['ctr']}% ({a['site']['clicks']} clicks) | {b['site']['ctr']}% ({b['site']['clicks']} clicks) | 1.5% |",
+                  f"| Page-one CTR (pages at position 10 or better) | {fmt(a['page_one']['ctr'], '%')} on {a['page_one']['share_of_impressions']}% of impressions | {fmt(b['page_one']['ctr'], '%')} on {b['page_one']['share_of_impressions']}% | 2.0% |",
+                  f"| Named non-brand CTR (AI prompts removed) | {fmt(a['non_brand_named']['ctr'], '%')} | {fmt(b['non_brand_named']['ctr'], '%')} | – |",
+                  f"| AI-agent prompt queries (excluded) | {a['ai_prompt_queries']['queries']} queries, {a['ai_prompt_queries']['impressions']} impr, {a['ai_prompt_queries']['clicks']} clicks | {b['ai_prompt_queries']['queries']} queries | – |", '']
     groups = []
     for r in rows:
         if r['group'] not in groups:

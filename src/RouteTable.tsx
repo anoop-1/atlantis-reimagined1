@@ -3416,10 +3416,6 @@ export default function RouteTable() { return (
                   />
                   <Route path="/blog/visual-testing" element={<VisualTesting />} />
                   <Route
-                     path="/blog/radiographic-testing"
-                     element={<RadiographicTesting />}
-                  />
-                  <Route
                      path="/blog/eddy-current-testing"
                      element={<EddyCurrentTesting />}
                   />

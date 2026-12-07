@@ -25,7 +25,7 @@ const CERTS = {
 
 const METHODS = {
   ut: '/blog/ultrasonic-testing',
-  rt: '/blog/radiographic-testing',
+  rt: '/blog/radiographic-testing-complete-guide',
   mt: '/blog/magnetic-particle-testing',
   pt: '/blog/penetrant-testing-complete-guide',
   et: '/blog/eddy-current-testing',

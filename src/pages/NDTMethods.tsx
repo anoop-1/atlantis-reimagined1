@@ -31,7 +31,7 @@ const ndtMethods = [
         shortName: "RT",
         description: "Uses X-rays or gamma rays to create images of internal structures, revealing defects like porosity, cracks, and inclusions invisible to the naked eye.",
         applications: ["Pipeline welds", "Castings", "Pressure vessels", "Aerospace components"],
-        link: "/blog/radiographic-testing",
+        link: "/blog/radiographic-testing-complete-guide",
         color: "from-purple-500 to-purple-700"
     },
     {

@@ -255,7 +255,7 @@ export default function RadiographicTestingHub() {
             ))}
           </div>
           <div className="mt-8 text-center">
-            <Link to="/blog/radiographic-testing" className="text-[#004aad] hover:underline font-medium">Read the full RT blog deep dive →</Link>
+            <Link to="/blog/radiographic-testing-complete-guide" className="text-[#004aad] hover:underline font-medium">Read the full RT blog deep dive →</Link>
             <span className="mx-2 text-slate-400">|</span>
             <Link to="/blog/rt-vs-ut-complete-comparison" className="text-[#004aad] hover:underline font-medium">RT vs UT comparison →</Link>
           </div>

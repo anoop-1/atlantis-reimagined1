@@ -286,7 +286,7 @@ export default function UTvsRTComparison() {
                                 <h3 className="font-bold group-hover:text-violet-600 transition">Ultrasonic Testing Guide</h3>
                                 <p className="text-slate-600 text-sm mt-2">Complete guide to UT methods</p>
                             </Link>
-                            <Link to="/blog/radiographic-testing" className="block bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group">
+                            <Link to="/blog/radiographic-testing-complete-guide" className="block bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group">
                                 <h3 className="font-bold group-hover:text-violet-600 transition">Radiographic Testing Guide</h3>
                                 <p className="text-slate-600 text-sm mt-2">Complete guide to RT methods</p>
                             </Link>
