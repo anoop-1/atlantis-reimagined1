@@ -73,7 +73,7 @@ const CITY_OVERRIDE = {
   // Pennsylvania and New York
   erie: 'buffalo', allentown: 'philadelphia', albany: 'new-york',
   // Missouri, Tennessee, Kentucky, Illinois, Indiana
-  springfield: 'peoria', peoria: 'chicago', whiting: 'chicago', knoxville: 'nashville', chattanooga: 'atlanta', 'oak-ridge': 'knoxville', lexington: 'louisville',
+  springfield: 'peoria', peoria: 'chicago', whiting: 'chicago', 'south-bend': 'fort-wayne', knoxville: 'nashville', chattanooga: 'atlanta', 'oak-ridge': 'knoxville', lexington: 'louisville',
   // Carolinas, Virginia, Georgia
   'greenville-south-carolina': 'charlotte', 'wilmington-north-carolina': 'north-charleston', raleigh: 'charlotte', fayetteville: 'charlotte', aiken: 'atlanta',
   richmond: 'norfolk', lynchburg: 'norfolk', 'newport-news': 'norfolk', savannah: 'jacksonville',

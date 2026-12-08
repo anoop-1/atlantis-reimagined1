@@ -1,0 +1,15 @@
+{
+  "slug": "south-bend",
+  "lat": 41.68,
+  "lng": -86.25,
+  "localContext": "South Bend and Mishawaka anchor a manufacturing corridor along the St. Joseph River. AM General builds military vehicles here, including the JLTV A2, Honeywell Aerospace employs engineers and machinists in South Bend on aircraft wheels and brakes, and Elkhart County's recreational vehicle and component plants sit just east. Foundries, forge and machine shops, structural fabricators, utilities and the steel and refining belt of Lake and Porter counties to the west add inspection work. Defense and aerospace parts follow customer specifications, welds AWS D1.1, so VT, MT and PT come first, then UT.",
+  "certPathwayNote": "South Bend employers certify technicians under their own written practice based on ASNT SNT-TC-1A; a course gives training, not certification. Defense and aerospace customers often flow down extra personnel requirements, which the employer's Level III writes into the program. ASNT central certification (ASNT 9712 or the ASNT NDT Level III exams) is the portable alternative, and Atlantis prepares candidates for it.",
+  "salaryFrom": "indianapolis",
+  "siblings": [
+    "fort-wayne",
+    "chicago",
+    "grand-rapids",
+    "joliet",
+    "indianapolis"
+  ]
+}

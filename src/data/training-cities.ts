@@ -7605,6 +7605,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "columbus-ohio", label: "columbus-ohio" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "south-bend",
+    city: "South Bend",
+    country: "USA",
+    lat: 41.68, lng: -86.25,
+    localContext:
+      "South Bend and Mishawaka anchor a manufacturing corridor along the St. Joseph River. AM General builds military vehicles here, including the JLTV A2, Honeywell Aerospace employs engineers and machinists in South Bend on aircraft wheels and brakes, and Elkhart County's recreational vehicle and component plants sit just east. Foundries, forge and machine shops, structural fabricators, utilities and the steel and refining belt of Lake and Porter counties to the west add inspection work. Defense and aerospace parts follow customer specifications, welds AWS D1.1, so VT, MT and PT come first, then UT.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "South Bend employers certify technicians under their own written practice based on ASNT SNT-TC-1A; a course gives training, not certification. Defense and aerospace customers often flow down extra personnel requirements, which the employer's Level III writes into the program. ASNT central certification (ASNT 9712 or the ASNT NDT Level III exams) is the portable alternative, and Atlantis prepares candidates for it.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 100,000–142,000/year",
+      usdReference: "USD 60,000–84,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "fort-wayne", label: "Fort Wayne" },
+      { slug: "chicago", label: "Chicago" },
+      { slug: "grand-rapids", label: "Grand Rapids" },
+      { slug: "joliet", label: "Joliet" },
+      { slug: "indianapolis", label: "Indianapolis" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
