@@ -630,5 +630,19 @@
   "https://www.greatbay.edu/program/nondestructive-testing-certificate/",
   "https://www.navsea.navy.mil/serve-from-netstorage/Home/Shipyards/Portsmouth/Careers/Skilled-Trades/index.html",
   "https://www.usajobs.gov/job/852344200"
+ ],
+ "/ndt-training-colorado": [
+  "https://www.cdphe.colorado.gov/",
+  "https://www.nrc.gov/agreement-states.html"
+ ],
+ "/ndt-training-fayetteville": [
+  "https://tradecolleges.org/colleges/fayetteville-technical-community-college/programs/welding-technology-welder",
+  "https://nccommunitycolleges.edu/students/what-we-offer/programs/welding-technology",
+  "https://cpcc.edu/programs/nondestructive-examination-technology"
+ ],
+ "/ndt-training-pacific-northwest": [
+  "https://www.cptc.edu/ndt",
+  "https://linnbenton.smartcatalogiq.com/en/current/catalog/degrees-and-certificates/non-destructive-test-and-evaluation",
+  "https://iq3.smartcatalogiq.com/catalogs/bates-technical-college/current/course-catalog/course-descriptions/weld-welding/200/weld-245-non-destructive-and-destructive-testing"
  ]
 }

@@ -87,6 +87,7 @@ const CITY_OVERRIDE = {
   pensacola: 'mobile', evansville: 'louisville', 'rochester-new-york': 'buffalo', syracuse: 'buffalo', amarillo: 'oklahoma-city',
   'cedar-rapids': 'des-moines', 'columbia-south-carolina': 'charlotte',
   'charleston-west-virginia': 'columbus-ohio',
+  kalamazoo: 'grand-rapids',
 };
 /** Region pages: the CWI page that best represents the region, or the national page. */
 const REGION_TARGET = {

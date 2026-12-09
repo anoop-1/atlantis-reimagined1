@@ -1,0 +1,15 @@
+{
+  "slug": "kalamazoo",
+  "lat": 42.29,
+  "lng": -85.59,
+  "localContext": "Kalamazoo and neighboring Portage combine life sciences with precision engineering. Pfizer runs a large manufacturing and sterile injectables operation in Portage, Zoetis manufactures in Kalamazoo, Stryker is headquartered in the area, Parker Aerospace's Hydraulic Systems Division builds aircraft hydraulic systems in the city, and Graphic Packaging operates a recycled paperboard mill. Stainless process piping, pressure vessels and boilers follow ASME codes, structural welds follow AWS, and aerospace parts follow customer specifications, so PT, VT and UT see heavy local use.",
+  "certPathwayNote": "Kalamazoo employers usually certify technicians under their own written practice based on ASNT SNT-TC-1A, with the employer setting hours, giving exams and signing certifications. Pharmaceutical plant owners and nuclear licensees add quality program requirements, and aerospace customers can flow down their own personnel rules. ASNT central certification suits technicians who move between employers.",
+  "salaryFrom": "grand-rapids",
+  "siblings": [
+    "grand-rapids",
+    "detroit",
+    "south-bend",
+    "fort-wayne",
+    "chicago"
+  ]
+}

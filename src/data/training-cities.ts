@@ -7636,6 +7636,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "indianapolis", label: "Indianapolis" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "kalamazoo",
+    city: "Kalamazoo",
+    country: "USA",
+    lat: 42.29, lng: -85.59,
+    localContext:
+      "Kalamazoo and neighboring Portage combine life sciences with precision engineering. Pfizer runs a large manufacturing and sterile injectables operation in Portage, Zoetis manufactures in Kalamazoo, Stryker is headquartered in the area, Parker Aerospace's Hydraulic Systems Division builds aircraft hydraulic systems in the city, and Graphic Packaging operates a recycled paperboard mill. Stainless process piping, pressure vessels and boilers follow ASME codes, structural welds follow AWS, and aerospace parts follow customer specifications, so PT, VT and UT see heavy local use.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Kalamazoo employers usually certify technicians under their own written practice based on ASNT SNT-TC-1A, with the employer setting hours, giving exams and signing certifications. Pharmaceutical plant owners and nuclear licensees add quality program requirements, and aerospace customers can flow down their own personnel rules. ASNT central certification suits technicians who move between employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 102,000–142,000/year",
+      usdReference: "USD 60,000–84,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "grand-rapids", label: "Grand Rapids" },
+      { slug: "detroit", label: "Detroit" },
+      { slug: "south-bend", label: "South Bend" },
+      { slug: "fort-wayne", label: "Fort Wayne" },
+      { slug: "chicago", label: "Chicago" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
