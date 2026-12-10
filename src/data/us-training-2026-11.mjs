@@ -236,5 +236,6 @@ export const US_TRAINING_PAGES = {
   "/ndt-training-youngstown": "Youngstown, OH", // 2026-11-11
   "/ndt-training-south-bend": "South Bend, IN", // 2026-11-11
   "/ndt-training-kalamazoo": "Kalamazoo, MI", // 2026-11-11
+  "/ndt-training-springfield-missouri": "Springfield, MO", // 2026-11-11
 };
 export const US_TRAINING_PATHS = Object.keys(US_TRAINING_PAGES);

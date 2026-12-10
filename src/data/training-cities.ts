@@ -7667,6 +7667,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "chicago", label: "Chicago" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "springfield-missouri",
+    city: "Springfield",
+    country: "USA",
+    lat: 37.21, lng: -93.29,
+    localContext:
+      "Springfield is the manufacturing center of the Missouri Ozarks. Paul Mueller Company builds stainless steel processing vessels and equipment at its West Phelps Street headquarters, John Deere Reman remanufactures engines and drivetrain components on its Springfield campus, and City Utilities runs the John Twitty Energy Center. Food processing plants, freight rail and steel fabricators add more inspection work. Stainless vessels follow ASME code rules and structural welds follow AWS D1.1, so VT, PT and UT are the methods local employers ask for most.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Springfield employers certify NDT technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the exams and signs the certification. Pressure equipment makers working to ASME code add their quality manual on top. Technicians who move between Ozarks employers often choose ASNT central certification so the credential travels with them.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 100,000–142,000/year",
+      usdReference: "USD 60,000–84,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "kansas-city", label: "Kansas City" },
+      { slug: "st-louis", label: "St. Louis" },
+      { slug: "tulsa", label: "Tulsa" },
+      { slug: "wichita", label: "Wichita" },
+      { slug: "memphis", label: "Memphis" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────

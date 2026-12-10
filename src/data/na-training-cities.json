@@ -200,6 +200,7 @@
     "wilmington-delaware": ["Wilmington","DE","USA","city"],
     "youngstown": ["Youngstown","OH","USA","city"],
     "south-bend": ["South Bend","IN","USA","city"],
-    "kalamazoo": ["Kalamazoo","MI","USA","city"]
+    "kalamazoo": ["Kalamazoo","MI","USA","city"],
+    "springfield-missouri": ["Springfield","MO","USA","city"]
   }
 }

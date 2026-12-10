@@ -1,0 +1,15 @@
+{
+  "slug": "springfield-missouri",
+  "lat": 37.21,
+  "lng": -93.29,
+  "localContext": "Springfield is the manufacturing center of the Missouri Ozarks. Paul Mueller Company builds stainless steel processing vessels and equipment at its West Phelps Street headquarters, John Deere Reman remanufactures engines and drivetrain components on its Springfield campus, and City Utilities runs the John Twitty Energy Center. Food processing plants, freight rail and steel fabricators add more inspection work. Stainless vessels follow ASME code rules and structural welds follow AWS D1.1, so VT, PT and UT are the methods local employers ask for most.",
+  "certPathwayNote": "Springfield employers certify NDT technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the exams and signs the certification. Pressure equipment makers working to ASME code add their quality manual on top. Technicians who move between Ozarks employers often choose ASNT central certification so the credential travels with them.",
+  "salaryFrom": "kansas-city",
+  "siblings": [
+    "kansas-city",
+    "st-louis",
+    "tulsa",
+    "wichita",
+    "memphis"
+  ]
+}

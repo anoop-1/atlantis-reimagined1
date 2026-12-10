@@ -88,6 +88,7 @@ const CITY_OVERRIDE = {
   'cedar-rapids': 'des-moines', 'columbia-south-carolina': 'charlotte',
   'charleston-west-virginia': 'columbus-ohio',
   kalamazoo: 'grand-rapids',
+  'springfield-missouri': 'kansas-city',
 };
 /** Region pages: the CWI page that best represents the region, or the national page. */
 const REGION_TARGET = {
