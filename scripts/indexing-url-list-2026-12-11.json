@@ -1,0 +1,693 @@
+{
+  "generated": "2026-12-11",
+  "note": "§95 release: new pages, rewritten API service pages, first-screen pages, state consulting pages",
+  "urls": [
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-long-beach"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-long-beach"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-long-beach"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-martinez"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-martinez"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-martinez"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-sacramento"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-sacramento"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-sacramento"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-palmdale"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-palmdale"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-palmdale"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-everett"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-everett"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-everett"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-bremerton"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-bremerton"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-bremerton"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-richland"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-richland"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-richland"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-deer-park"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-deer-park"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-deer-park"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-galveston"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-galveston"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-galveston"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-amarillo"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-amarillo"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-amarillo"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-longview-texas"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-longview-texas"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-longview-texas"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-brownsville"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-brownsville"
+    },
+    {
+      "url": "https://atlantisndt.com/penetrant-testing-brownsville"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/ndt-consulting-st-louis"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/ndt-consulting-memphis"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/ndt-consulting-birmingham"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/ndt-consulting-louisville"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/ndt-consulting-newark"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/ndt-consulting-milwaukee"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/ndt-consulting-wichita"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/ndt-consulting-indianapolis"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-training-elko"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-training-fresno"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-training-laredo"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-training-roanoke"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-training-new-haven"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-training-worcester"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-training-east-hartford"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-training-groton"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/api-510-pressure-vessel-inspector-services"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/api-570-piping-inspector-services"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/api-653-tank-inspector-services"
+    },
+    {
+      "url": "https://atlantisndt.com/ultrasonic-testing-castings-forgings"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/asnt-level-iii-consulting-houston"
+    },
+    {
+      "url": "https://atlantisndt.com/api-653-training"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-portland"
+    },
+    {
+      "url": "https://atlantisndt.com/magnetic-particle-testing-cleveland"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection/risk-based-inspection/ahmadi"
+    },
+    {
+      "url": "https://atlantisndt.com/tools/ultrasonic-a-scan-simulator"
+    },
+    {
+      "url": "https://atlantisndt.com/tools/ut-angle-beam-calculator"
+    },
+    {
+      "url": "https://atlantisndt.com/resources/calibration-certificate-template"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-report-templates"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-report-templates/vt-visual-inspection-report"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-report-templates/paut-phased-array-report"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-report-templates/rt-radiography-report"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-report-templates/ut-weld-inspection-report"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-report-templates/pt-liquid-penetrant-report"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/ut-level-2-practice-questions"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/mt-level-2-practice-questions-2026-free-mock-exam"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/pt-level-2-practice-questions-2026-free-mock-exam"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/rt-level-2-practice-questions-2026-free-mock-exam"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/vt-level-2-practice-questions-2026-free-mock-exam"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/et-level-2-practice-questions-2026-free-mock-exam"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/paut-level-2-practice-questions-2026-free-mock-exam"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-practice-tests"
+    },
+    {
+      "url": "https://atlantisndt.com/resources/asnt-level-iii-study-guide"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asnt-level-3-basic-exam-prep"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/pcn-level-2-exam-guide"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/paut-technician-salary-2026-region-cert-industry"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asnt-snt-tc-1a-certification-requirements"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/api-510-570-653-exam-schedule-2026"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/api-510-exam-prep-study-guide-tips"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/iso-9712-vs-asnt-snt-tc-1a-certification-comparison"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/iso-9712-certification-process-step-by-step-guide"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/cwi-certification-requirements-cost-career-impact"
+    },
+    {
+      "url": "https://atlantisndt.com/api-510-certification"
+    },
+    {
+      "url": "https://atlantisndt.com/api-570-certification"
+    },
+    {
+      "url": "https://atlantisndt.com/api-653-certification"
+    },
+    {
+      "url": "https://atlantisndt.com/consulting/written-practice-for-aerospace"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/magnetic-particle-testing-complete-guide"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/magnetic-particle-inspection-procedure-interpretation"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/penetrant-testing-complete-guide"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/ultrasonic-testing-ultimate-guide"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-b31-3-process-piping-code-explained"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-b31-3-process-piping-requirements"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/asme-b31-3-minimum-distance-between-welds"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/asme-b31-3-acceptance-criteria"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-b31-1-power-piping-code-explained"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-b31-8-gas-pipeline-code-2026-decoded"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/asme-b31-8"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-b31-9-building-services-piping-code-2026-decoded"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-b31-5-refrigeration-piping-code-2026-decoded"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/aws-d1-1-weld-acceptance-criteria-comprehensive-guide"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/aws-d1-1-ut-acceptance-criteria-explained"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/api-1104-weld-acceptance-criteria-pipeline"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-section-v-article-4-ut-requirements-explained"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-section-v-article-5-ultrasonic-thickness-measurement-requirements"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/reference-standards-and-block-calibration-in-ut"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-section-v-article-6-liquid-penetrant-pt-requirements-explained"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/asme-section-v-article-6"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-section-v-article-7-magnetic-particle-mt-requirements-explained"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/astm-e709"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/asme-pt-mt-acceptance-criteria"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/asme-section-v-article-9"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/asme-section-v-article-10"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-section-viii-division-1-pressure-vessel-ndt"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/asme-section-viii-div-1"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-pcc-2-repair-of-pressure-equipment-2026-decoded"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/api-570-piping-inspection-code-requirements"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/api-581"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-section-v-article-2-radiographic-testing-rt-requirements-explained"
+    },
+    {
+      "url": "https://atlantisndt.com/blog/asme-section-v-article-2-radiography-requirements"
+    },
+    {
+      "url": "https://atlantisndt.com/standards/rt-acceptance-criteria-by-code"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-baton-rouge"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-baytown"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-beaumont"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-corpus-christi"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-houston"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-oklahoma-city"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-pasadena-texas"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-port-arthur"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-texas-city"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-tulsa"
+    },
+    {
+      "url": "https://atlantisndt.com/training/ultrasonic-testing-level-i-wichita"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-alabama"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-alaska"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-arizona"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-california"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-florida"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-houston"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-huntsville"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-illinois"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-indiana"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-louisiana"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-massachusetts"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-michigan"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-mississippi"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-new-jersey"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-new-york"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-ohio"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-oklahoma"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-pennsylvania"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-phoenix"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-texas"
+    },
+    {
+      "url": "https://atlantisndt.com/inspection-services-washington"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-alabama"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-alaska"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-alberta"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-arizona"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-arkansas"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-british-columbia"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-california"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-colorado"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-connecticut"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-delaware"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-denmark"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-florida"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-georgia"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-hawaii"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-idaho"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-illinois"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-indiana"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-iowa"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-ireland"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-kansas"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-kentucky"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-louisiana"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-maine"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-manitoba"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-maryland"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-massachusetts"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-michigan"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-minnesota"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-mississippi"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-missouri"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-montana"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-nebraska"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-nevada"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-new-brunswick"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-new-hampshire"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-new-jersey"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-new-mexico"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-new-south-wales"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-new-york"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-newfoundland-and-labrador"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-north-carolina"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-north-dakota"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-northern-territory"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-nova-scotia"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-ohio"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-oklahoma"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-ontario"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-oregon"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-pennsylvania"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-poland"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-quebec"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-queensland"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-rhode-island"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-saskatchewan"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-south-australia"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-south-carolina"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-south-dakota"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-sweden"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-tasmania"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-tennessee"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-texas"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-uae"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-utah"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-vermont"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-victoria-australia"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-virginia"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-washington"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-west-virginia"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-western-australia"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-wisconsin"
+    },
+    {
+      "url": "https://atlantisndt.com/ndt-consulting-wyoming"
+    }
+  ]
+}
