@@ -1,0 +1,16 @@
+{
+  "slug": "laredo",
+  "lat": 27.53,
+  "lng": -99.49,
+  "localContext": "Laredo is one of the busiest trade crossings on the US-Mexico border and the service town for Webb County, one of the top gas-producing counties in Texas. Producers such as EOG drill Eagle Ford and Austin Chalk gas there, and the gathering lines, compressor stations, tank batteries and pipelines that carry gas into Mexico at Laredo all need inspection. CPKC's international rail bridge, rail yards, truck and trailer shops, warehouses and steel fabricators add structural and lifting-equipment work. Pipelines follow API 1104 and federal rules, plant piping follows ASME B31.3, and structural steel follows AWS D1.1.",
+  "certPathwayNote": "Laredo-area inspection companies, pipeline contractors and fabricators certify their own technicians under written practices based on ASNT SNT-TC-1A; the employer's Level III sets the hours, gives the examinations and signs the certification. Pipeline operators add operator qualification and contractor prequalification, and radiographers also need Texas radiographer certification. ASNT central certification is the portable alternative, and Atlantis prepares candidates for it.",
+  "salaryFrom": "san-antonio",
+  "siblings": [
+    "san-antonio",
+    "corpus-christi",
+    "brownsville",
+    "victoria-texas",
+    "austin"
+  ],
+  "reviewed": "2026-12-11"
+}

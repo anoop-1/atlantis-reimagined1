@@ -193,6 +193,13 @@ export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
     if (!/inspection-services-[a-z-]+/.test([...internal].join(' '))) errs.push(`${w}: link the state or city inspection hub (/inspection-services-…)`);
     const method = [...internal].filter((p) => /^\/(ultrasonic|magnetic-particle|penetrant)-testing-[a-z-]+$/.test(p));
     if (method.length < 2) errs.push(`${w}: link 2+ US UT/MT/PT city or industry pages (found ${method.length})`);
+  } else if (rec.kind === 'service' && rec.create) {
+    if (!rec.service || !rec.service.area) errs.push(`${w}: new service pages need service: { name, area }`);
+    if (!Array.isArray(rec.breadcrumb) || !rec.breadcrumb.length) errs.push(`${w}: new service pages need a breadcrumb, e.g. [["Consulting", "/consulting"]]`);
+    if (!/\bremote(ly)?\b/i.test(all)) errs.push(`${w}: say the consulting work is remote, with a site visit only where needed`);
+    if (!internal.has('/consulting/ndt-consulting-level-iii')) errs.push(`${w}: link the Level III consulting owner page /consulting/ndt-consulting-level-iii`);
+    const product = [...internal].filter((p) => /^\/(consulting|ndt-written-practice-development|report-validation|inspection|ultrasonic-testing|magnetic-particle-testing|penetrant-testing|[a-z-]+-training|ndt-training-[a-z-]+)/.test(p));
+    if (product.length < 6) errs.push(`${w}: link 6+ Atlantis consulting, inspection or training pages (found ${product.length})`);
   } else if (rec.kind === 'course') {
     if (!rec.course || !rec.course.name || !rec.course.hours) errs.push(`${w}: course pages need course: { name, hours }`);
     if (rec.topic === 'radiation-safety') {
@@ -246,6 +253,11 @@ export function upgradeMain(rec) {
     const subject = encodeURIComponent(`Course enquiry - ${rec.course?.name || rec.h1}`.slice(0, 120));
     cta = `<section data-page-upgrade-cta="2026-12"><h2>Enrol or ask about the course</h2><p>Tell us who the training is for (an individual or a crew), where they will work and which licence or state program applies. We reply within one business day with access details and fees for your region.</p><p><a href="/contact?service=training&amp;subject=${subject}">Ask about the course</a> or email info@atlantisndt.com.</p></section>`;
   }
+  // New consulting city pages (create: true, kind service; 2026-12-11).
+  if (rec.kind === 'service' && rec.create) {
+    const subject = encodeURIComponent(`Level III consulting - ${rec.service?.area || rec.h1}`.slice(0, 120));
+    cta = `<section data-page-upgrade-cta="2026-12"><h2>Talk to a Level III about your program</h2><p>Send your written practice, the procedures in use, the codes and customer specifications you work to, and what prompted the review (an audit, a new contract, a finding). The work is remote, with a site visit only where it is needed; we reply within one business day with a scope and the next step.</p><p><a href="/contact?service=consulting&amp;subject=${subject}">Ask for a Level III consulting quote</a> or email info@atlantisndt.com.</p></section>`;
+  }
   return `<h1>${esc(rec.h1)}</h1><div data-page-upgrade="2026-12">${rec.html}</div><h2>Frequently asked questions</h2>${faq}${cta}`;
 }
 
@@ -266,6 +278,10 @@ function schemaFor(rec) {
     description: rec.description, url, inLanguage: 'en', provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
     offers: { '@type': 'Offer', category: 'Paid', availability: 'https://schema.org/InStock' },
     hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'Online', courseWorkload: `PT${rec.course.hours}H` } });
+  if (rec.kind === 'service' && rec.create && rec.service) out.push({ '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
+    name: rec.service.name || rec.h1, serviceType: 'NDT Level III consulting', description: rec.description, url,
+    provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
+    ...(rec.service.area ? { areaServed: { '@type': 'City', name: rec.service.area } } : {}) });
   const crumbs = Array.isArray(rec.breadcrumb) && rec.breadcrumb.length ? rec.breadcrumb : [['Training', '/training']];
   out.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },

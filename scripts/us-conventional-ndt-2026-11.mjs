@@ -23,6 +23,7 @@
 //   applyUsConventionalHubRoute(route)  "MT, PT and UT by city" blocks on state hubs and the UT/MT
 //                                        service pages, and the US radiography note on /radiographic-testing.
 //   assertUsConventionalClean(built)    build guard.
+import { readFileSync } from 'node:fs';
 import { CITIES, METHOD_SLUGS, loadRecords, validateUsConventional } from './us-conventional-validate.mjs';
 import { US_NO_RT_PATHS } from '../src/data/us-conventional-ndt-2026-11/rt-paths.mjs';
 import { usIndustryLinksForCity } from './us-industry-ndt-2026-11.mjs'; // 2026-11-17: city pages link the US industry and job pages
@@ -180,6 +181,11 @@ export function assertUsConventionalClean(builtPaths) {
   for (const path of usConventionalPaths().keys()) if (built.size && !built.has(path)) errors.push(`${path}: not built`);
   // 2026-12-07 (§93): cities added by the Monday run go live only once an independent reviewer has signed them off.
   { const recs = loadRecords(null); for (const c of CITIES) if (c.weekly && !recs[c.slug]?.reviewed) errors.push(`${c.slug}: weekly city without a reviewed record (run scripts/us-conventional-refine/next.mjs --prune)`); }
+  // 2026-12-11 (§95): an old 301 in vercel.json silently kept /magnetic-particle-testing-deer-park out of the sitemap.
+  try {
+    const redirectSources = new Set((JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url), 'utf8')).redirects || []).map((r) => r.source));
+    for (const path of usConventionalPaths().keys()) if (redirectSources.has(path)) errors.push(`${path}: still a redirect source in vercel.json (remove the 301 before publishing the page)`);
+  } catch (e) { errors.push(`vercel.json could not be read for the redirect check: ${e.message}`); }
   const rtWant = CITIES.filter((c) => c.rt).map((c) => `/radiographic-testing-${c.slug}`).sort().join(',');
   if ([...US_NO_RT_PATHS].sort().join(',') !== rtWant) errors.push('src/data/us-conventional-ndt-2026-11/rt-paths.mjs is out of date with _cities.json (regenerate it)');
   if (errors.length) throw new Error(`us-conventional-ndt: ${errors.length} problem(s):\n  ${errors.slice(0, 40).join('\n  ')}`);

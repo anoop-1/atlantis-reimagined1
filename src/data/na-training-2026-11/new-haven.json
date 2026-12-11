@@ -1,0 +1,16 @@
+{
+  "slug": "new-haven",
+  "reviewed": "2026-12-11",
+  "lat": 41.31,
+  "lng": -72.92,
+  "localContext": "New Haven sits on Long Island Sound with petroleum terminals on its harbor, including those of Gulf Oil and Global Partners, with the kind of aboveground storage tanks API 653 covers. Sikorsky builds helicopters in nearby Stratford, Pratt & Whitney assembles F135 and Geared Turbofan engines in Middletown, General Dynamics Electric Boat builds submarines in Groton, and Dominion Energy's Millstone station operates in Waterford. Machine shops, heat treaters and fabricators across New Haven County supply them. Bridge and rail work follows AWS D1.5 and D1.1, vessels and piping follow ASME codes, and aerospace parts follow customer specifications, so PT, MT, UT and VT are all in steady demand.",
+  "certPathwayNote": "New Haven County employers certify NDT technicians under their own written practices, normally based on ASNT SNT-TC-1A. Aerospace suppliers align those programs with their customers' flow-down requirements, submarine suppliers reconcile them with the Navy requirements the shipyard passes down, and nuclear outage work adds the utility's quality program and performance demonstration. A course supplies hours and knowledge; ASNT central certification is the portable alternative.",
+  "salaryFrom": "east-hartford",
+  "siblings": [
+    "east-hartford",
+    "groton",
+    "providence",
+    "new-york",
+    "boston"
+  ]
+}

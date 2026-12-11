@@ -1,0 +1,16 @@
+{
+  "slug": "roanoke",
+  "lat": 37.27,
+  "lng": -79.94,
+  "localContext": "Roanoke grew up as a railroad town, and Norfolk Southern main lines still run through it, although the railroad closed its Roanoke locomotive shop in 2020. Steel Dynamics runs its Roanoke Bar Division steel mill in the valley, Metalsa makes structural components for commercial vehicles in Botetourt County, and Volvo's New River Valley truck plant is about an hour southwest at Dublin. The Mountain Valley Pipeline, in service since 2024, and Appalachian Power's Smith Mountain hydro project add energy work. Most local inspection runs to AWS D1.1, ASME and API piping codes, federal pipeline rules and customer specifications.",
+  "certPathwayNote": "Roanoke Valley manufacturers, steel fabricators and inspection contractors usually certify technicians under their own written practice based on ASNT SNT-TC-1A, with the employer's Level III giving examinations and signing certifications. Rail, automotive and pipeline customers add supplier and contractor requirements that the employer folds into its program. ASNT central certification is the alternative for technicians who want a credential that moves with them.",
+  "salaryFrom": "richmond",
+  "siblings": [
+    "lynchburg",
+    "richmond",
+    "charleston-west-virginia",
+    "greensboro",
+    "norfolk"
+  ],
+  "reviewed": "2026-12-11"
+}

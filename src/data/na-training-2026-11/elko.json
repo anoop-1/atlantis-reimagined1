@@ -1,0 +1,16 @@
+{
+  "slug": "elko",
+  "reviewed": "2026-12-11",
+  "lat": 40.83,
+  "lng": -115.76,
+  "localContext": "Elko is the service town for northern Nevada's gold belt. Nevada Gold Mines, the Barrick and Newmont joint venture, runs open pits, underground mines, heap leach pads, roasters and autoclaves across the region, and Barrick Goldstrike Mines and Newmont Mining both rank among Elko County's top employers. Haul trucks, shovels, crushers, mills, slurry and solution piping, process tanks and pressure vessels all need inspection, alongside gas pipeline, rail and fabrication work along Interstate 80. Mine work follows MSHA rules, structural and equipment welds follow AWS D1.1 and D14.3, and vessels and piping follow ASME and API codes, so MT, UT, VT and PT lead.",
+  "certPathwayNote": "Mines and their maintenance contractors certify NDT technicians under a written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the general, specific and practical examinations and a vision test, then certifies. Contractors on mine property also need the MSHA safety training the mine requires. ASNT central certification is the alternative for technicians who move between employers.",
+  "salaryFrom": "reno",
+  "siblings": [
+    "reno",
+    "salt-lake-city",
+    "ogden",
+    "boise",
+    "nevada"
+  ]
+}

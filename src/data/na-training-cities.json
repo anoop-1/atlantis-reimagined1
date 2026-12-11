@@ -201,6 +201,12 @@
     "youngstown": ["Youngstown","OH","USA","city"],
     "south-bend": ["South Bend","IN","USA","city"],
     "kalamazoo": ["Kalamazoo","MI","USA","city"],
-    "springfield-missouri": ["Springfield","MO","USA","city"]
+    "springfield-missouri": ["Springfield","MO","USA","city"],
+    "elko": ["Elko","NV","USA","city"],
+    "fresno": ["Fresno","CA","USA","city"],
+    "laredo": ["Laredo","TX","USA","city"],
+    "roanoke": ["Roanoke","VA","USA","city"],
+    "new-haven": ["New Haven","CT","USA","city"],
+    "worcester": ["Worcester","MA","USA","city"]
   }
 }

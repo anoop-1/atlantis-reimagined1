@@ -81,6 +81,12 @@
     "victoria-texas": ["Victoria", "TX", "USA", "texas"],
     "linden-new-jersey": ["Linden", "NJ", "USA", "new-jersey"],
     "wilmington-delaware": ["Wilmington", "DE", "USA", "delaware"],
-    "youngstown": ["Youngstown", "OH", "USA", "ohio"]
+    "youngstown": ["Youngstown", "OH", "USA", "ohio"],
+    "elko": ["Elko", "NV", "USA", "nevada"],
+    "fresno": ["Fresno", "CA", "USA", "california"],
+    "laredo": ["Laredo", "TX", "USA", "texas"],
+    "roanoke": ["Roanoke", "VA", "USA", "virginia"],
+    "new-haven": ["New Haven", "CT", "USA", "connecticut"],
+    "worcester": ["Worcester", "MA", "USA", "massachusetts"]
   }
 }

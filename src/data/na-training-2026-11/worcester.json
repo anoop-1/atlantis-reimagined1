@@ -1,0 +1,16 @@
+{
+  "slug": "worcester",
+  "reviewed": "2026-12-11",
+  "lat": 42.26,
+  "lng": -71.8,
+  "localContext": "Worcester, in central Massachusetts, is still a precision-manufacturing city. Wyman-Gordon's Grafton plant forges titanium, steel and nickel alloys for aircraft, gas turbines and submarine components, Saint-Gobain makes Norton grinding wheels in the city, and Kinefac builds precision machinery used to make aerospace fasteners and medical parts. Contract machine shops, fabricators and heat treaters across Worcester County supply aerospace, defense and medical customers. Turnpike and interstate bridge steel follows AWS D1.5, gas piping follows 49 CFR Part 192, and forgings and machined parts follow customer specifications, so UT, PT and MT lead local demand.",
+  "certPathwayNote": "Worcester County manufacturers and inspection companies certify technicians under written practices of their own, usually based on ASNT SNT-TC-1A. Forges and aerospace machine shops align those programs with customer flow-down requirements, and nuclear outage work in neighboring states adds utility quality rules and performance demonstration. Training never certifies anyone by itself; ASNT central certification gives a technician a credential that travels between employers.",
+  "salaryFrom": "boston",
+  "siblings": [
+    "boston",
+    "providence",
+    "east-hartford",
+    "albany",
+    "portsmouth-new-hampshire"
+  ]
+}

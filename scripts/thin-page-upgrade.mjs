@@ -369,13 +369,13 @@ const CONSULTING_BODY = (place, ctx) => `
 
       <h2>Service lines</h2>
       ${ul([
-        'Written practice authoring and revision to ASNT SNT-TC-1A, ANSI/ASNT CP-189 or ISO 9712, including the annual review most quality systems require and few actually perform',
-        'Procedure development and approval across UT, PAUT, TOFD, RT, MT, PT, ET and VT, written against the governing construction or in-service code and qualified on representative specimens',
-        'Personnel qualification and certification — general, specific and practical examinations, vision examination administration, and the experience-hour records that support them',
+        'Written practice authoring and revision to ASNT SNT-TC-1A, and to ANSI/ASNT CP-189 where a customer specifies it, including the periodic review the written practice itself calls for',
+        'Procedure development and review in UT, RT, MT, PT and VT, the methods our Level III holds, written against the governing construction or in-service code and demonstrated on representative specimens',
+        'Personnel qualification support: general, specific and practical examinations administered under your written practice, vision examination records and the experience-hour records behind them (your company certifies its technicians)',
         'Inspection-data review and NDT method selection that give your RBI engineers measured corrosion rates rather than default rates',
-        'Flaw characterisation and sizing procedures (PAUT, TOFD) that meet the data requirements of your fitness-for-service engineers',
-        'ISO 17020 and ISO 17025 accreditation support, internal audit and pre-assessment against the standard the assessor will actually apply',
-        'Failure investigation, root-cause analysis and independent technical review where a finding becomes contentious',
+        'Independent review of NDT reports and inspection data before they go to the owner, the client or an auditor',
+        'Support with ISO 17020 and ISO 17025 requirements for your NDT program, including internal audits and pre-assessment (Atlantis itself holds ISO 9001 and ISO 14001, not 17020 or 17025)',
+        'Independent technical review of NDT procedures and findings when a result is disputed',
       ])}
 
       <h2>Codes and client regimes covered</h2>

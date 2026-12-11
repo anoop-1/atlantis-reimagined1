@@ -2191,11 +2191,6 @@
       "statusCode": 301
     },
     {
-      "source": "/magnetic-particle-testing-deer-park",
-      "destination": "/magnetic-particle-testing",
-      "statusCode": 301
-    },
-    {
       "source": "/magnetic-particle-testing-duqm",
       "destination": "/magnetic-particle-testing",
       "statusCode": 301

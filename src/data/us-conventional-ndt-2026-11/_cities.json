@@ -1036,6 +1036,138 @@
    "hub": "/inspection-services-pennsylvania",
    "rt": false,
    "weekly": true
+  },
+  {
+   "slug": "long-beach",
+   "city": "Long Beach",
+   "st": "CA",
+   "state": "California",
+   "isNew": true,
+   "training": "/ndt-training-long-beach",
+   "hub": "/inspection-services-california",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "martinez",
+   "city": "Martinez",
+   "st": "CA",
+   "state": "California",
+   "isNew": true,
+   "training": "/ndt-training-martinez",
+   "hub": "/inspection-services-california",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "sacramento",
+   "city": "Sacramento",
+   "st": "CA",
+   "state": "California",
+   "isNew": true,
+   "training": "/ndt-training-sacramento",
+   "hub": "/inspection-services-california",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "palmdale",
+   "city": "Palmdale",
+   "st": "CA",
+   "state": "California",
+   "isNew": true,
+   "training": "/ndt-training-palmdale",
+   "hub": "/inspection-services-california",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "everett",
+   "city": "Everett",
+   "st": "WA",
+   "state": "Washington",
+   "isNew": true,
+   "training": "/ndt-training-everett",
+   "hub": "/inspection-services-washington",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "bremerton",
+   "city": "Bremerton",
+   "st": "WA",
+   "state": "Washington",
+   "isNew": true,
+   "training": "/ndt-training-bremerton",
+   "hub": "/inspection-services-washington",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "richland",
+   "city": "Richland",
+   "st": "WA",
+   "state": "Washington",
+   "isNew": true,
+   "training": "/ndt-training-richland",
+   "hub": "/inspection-services-washington",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "deer-park",
+   "city": "Deer Park",
+   "st": "TX",
+   "state": "Texas",
+   "isNew": true,
+   "training": "/ndt-training-deer-park",
+   "hub": "/inspection-services-houston",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "galveston",
+   "city": "Galveston",
+   "st": "TX",
+   "state": "Texas",
+   "isNew": true,
+   "training": "/ndt-training-galveston",
+   "hub": "/inspection-services-texas",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "amarillo",
+   "city": "Amarillo",
+   "st": "TX",
+   "state": "Texas",
+   "isNew": true,
+   "training": "/ndt-training-amarillo",
+   "hub": "/inspection-services-texas",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "longview-texas",
+   "city": "Longview",
+   "st": "TX",
+   "state": "Texas",
+   "isNew": true,
+   "training": "/ndt-training-longview-texas",
+   "hub": "/inspection-services-texas",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "brownsville",
+   "city": "Brownsville",
+   "st": "TX",
+   "state": "Texas",
+   "isNew": true,
+   "training": "/ndt-training-brownsville",
+   "hub": "/inspection-services-texas",
+   "rt": false,
+   "weekly": true
   }
  ]
 }

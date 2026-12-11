@@ -23,7 +23,8 @@ const ConsultingTopicLinks = lazy(() => import("./components/ConsultingSectionBl
 const ProductVideoBlock = lazy(() => import("./components/ProductVideoBlock")); // §52
 const ProductScreenshotsBlock = lazy(() => import("./components/ProductScreenshotsBlock")); // §53
 const TrainingUpgradeBlock = lazy(() => import("./components/TrainingUpgradeBlock")); // 2026-10-16 training upgrade
-const TrainingCtaBar = lazy(() => import("./components/TrainingCtaBar")); // 2026-10-18 eligibility · FAQs · Register & Buy Now on training city/regional pages
+const TrainingCtaBar = lazy(() => import("./components/TrainingCtaBar"));
+const FirstScreenLine = lazy(() => import("./components/FirstScreenLine")); // 2026-12-11 §95 first-screen offer line // 2026-10-18 eligibility · FAQs · Register & Buy Now on training city/regional pages
 import SoftwareCompareLinks from "./components/SoftwareCompareLinks";
 import CustomAppNotice from "./components/CustomAppNotice";
 import { lazy, Suspense } from "react";
@@ -77,6 +78,7 @@ const App = () => (
                   <TrainingAvailabilityBlock />
                   <TrainingUpgradeBlock />
                   <TrainingCtaBar />
+                  <FirstScreenLine />
                   <GlobalTrainingFees />
                </Suspense>
                <GlobalEnquireCTA />

@@ -63,7 +63,7 @@ export default function Api510PressureVesselInspectorServices() {
             <li>Damage-mechanism review per API 571 + 572</li>
             <li>External / on-stream / internal inspection planning</li>
             <li>Field inspection (UT, RT, PT, MT, PAUT, TOFD, WFMT)</li>
-            <li>Findings analysis + corrosion-rate and remaining-life calculation</li>
+            <li>Findings and thickness data for your API inspector, who calculates corrosion rates and remaining life</li>
             <li>Repair / alteration / rerating scope per ASME PCC-2</li>
             <li>Findings hand-off to your Authorized Inspector + audit defence</li>
           </ol>

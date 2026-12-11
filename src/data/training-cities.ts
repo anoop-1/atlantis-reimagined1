@@ -7698,6 +7698,187 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "memphis", label: "Memphis" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "elko",
+    city: "Elko",
+    country: "USA",
+    lat: 40.83, lng: -115.76,
+    localContext:
+      "Elko is the service town for northern Nevada's gold belt. Nevada Gold Mines, the Barrick and Newmont joint venture, runs open pits, underground mines, heap leach pads, roasters and autoclaves across the region, and Barrick Goldstrike Mines and Newmont Mining both rank among Elko County's top employers. Haul trucks, shovels, crushers, mills, slurry and solution piping, process tanks and pressure vessels all need inspection, alongside gas pipeline, rail and fabrication work along Interstate 80. Mine work follows MSHA rules, structural and equipment welds follow AWS D1.1 and D14.3, and vessels and piping follow ASME and API codes, so MT, UT, VT and PT lead.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Mines and their maintenance contractors certify NDT technicians under a written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the general, specific and practical examinations and a vision test, then certifies. Contractors on mine property also need the MSHA safety training the mine requires. ASNT central certification is the alternative for technicians who move between employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 48,000–63,000/year",
+      levelII: "USD 66,000–94,000/year",
+      levelIII: "USD 105,000–150,000/year",
+      usdReference: "USD 66,000–94,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "reno", label: "Reno" },
+      { slug: "salt-lake-city", label: "Salt Lake City" },
+      { slug: "ogden", label: "Ogden" },
+      { slug: "boise", label: "Boise" },
+      { slug: "nevada", label: "Nevada" },
+    ],
+  },
+  {
+    slug: "fresno",
+    city: "Fresno",
+    country: "USA",
+    lat: 36.74, lng: -119.79,
+    localContext:
+      "Fresno is the commercial center of the San Joaquin Valley and of Fresno County, one of the country's leading farm counties. Meat and poultry, nut, produce, canning, wine and dairy plants run ammonia refrigeration, boilers, pressure vessels and stainless sanitary piping. PG&E's Helms Pumped Storage Project and other Sierra hydro plants, gas transmission lines along the valley, canals and pumping plants, oil fields around Coalinga, high-speed rail construction and Navy aviation at Lemoore add more. Work runs to ASME, IIAR, API 1104 and AWS codes, so VT, PT, UT and MT lead.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Processors, utilities, contractors and fabricators around Fresno certify technicians under written practices based on ASNT SNT-TC-1A: the employer sets training and experience hours, examines and certifies. Pipeline operators add operator qualification, utilities and rail owners add contractor rules, and military aviation maintainers qualify under their own service programs. California certifies radiographers separately through the Department of Public Health.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 50,000–64,000/year",
+      levelII: "USD 66,000–92,000/year",
+      levelIII: "USD 108,000–155,000/year",
+      usdReference: "USD 66,000–92,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "bakersfield", label: "Bakersfield" },
+      { slug: "sacramento", label: "Sacramento" },
+      { slug: "san-jose", label: "san-jose" },
+      { slug: "san-francisco", label: "san-francisco" },
+      { slug: "los-angeles", label: "Los Angeles" },
+    ],
+  },
+  {
+    slug: "laredo",
+    city: "Laredo",
+    country: "USA",
+    lat: 27.53, lng: -99.49,
+    localContext:
+      "Laredo is one of the busiest trade crossings on the US-Mexico border and the service town for Webb County, one of the top gas-producing counties in Texas. Producers such as EOG drill Eagle Ford and Austin Chalk gas there, and the gathering lines, compressor stations, tank batteries and pipelines that carry gas into Mexico at Laredo all need inspection. CPKC's international rail bridge, rail yards, truck and trailer shops, warehouses and steel fabricators add structural and lifting-equipment work. Pipelines follow API 1104 and federal rules, plant piping follows ASME B31.3, and structural steel follows AWS D1.1.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Laredo-area inspection companies, pipeline contractors and fabricators certify their own technicians under written practices based on ASNT SNT-TC-1A; the employer's Level III sets the hours, gives the examinations and signs the certification. Pipeline operators add operator qualification and contractor prequalification, and radiographers also need Texas radiographer certification. ASNT central certification is the portable alternative, and Atlantis prepares candidates for it.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 45,000–60,000/year",
+      levelII: "USD 64,000–90,000/year",
+      levelIII: "USD 108,000–152,000/year",
+      usdReference: "USD 64,000–90,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "san-antonio", label: "San Antonio" },
+      { slug: "corpus-christi", label: "Corpus Christi" },
+      { slug: "brownsville", label: "Brownsville" },
+      { slug: "victoria-texas", label: "Victoria" },
+      { slug: "austin", label: "Austin" },
+    ],
+  },
+  {
+    slug: "roanoke",
+    city: "Roanoke",
+    country: "USA",
+    lat: 37.27, lng: -79.94,
+    localContext:
+      "Roanoke grew up as a railroad town, and Norfolk Southern main lines still run through it, although the railroad closed its Roanoke locomotive shop in 2020. Steel Dynamics runs its Roanoke Bar Division steel mill in the valley, Metalsa makes structural components for commercial vehicles in Botetourt County, and Volvo's New River Valley truck plant is about an hour southwest at Dublin. The Mountain Valley Pipeline, in service since 2024, and Appalachian Power's Smith Mountain hydro project add energy work. Most local inspection runs to AWS D1.1, ASME and API piping codes, federal pipeline rules and customer specifications.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Roanoke Valley manufacturers, steel fabricators and inspection contractors usually certify technicians under their own written practice based on ASNT SNT-TC-1A, with the employer's Level III giving examinations and signing certifications. Rail, automotive and pipeline customers add supplier and contractor requirements that the employer folds into its program. ASNT central certification is the alternative for technicians who want a credential that moves with them.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 48,000–62,000/year (security clearance premium)",
+      levelII: "USD 66,000–94,000/year",
+      levelIII: "USD 112,000–160,000/year",
+      usdReference: "USD 66,000–94,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "lynchburg", label: "Lynchburg" },
+      { slug: "richmond", label: "Richmond" },
+      { slug: "charleston-west-virginia", label: "Charleston" },
+      { slug: "greensboro", label: "Greensboro" },
+      { slug: "norfolk", label: "Norfolk" },
+    ],
+  },
+  {
+    slug: "new-haven",
+    city: "New Haven",
+    country: "USA",
+    lat: 41.31, lng: -72.92,
+    localContext:
+      "New Haven sits on Long Island Sound with petroleum terminals on its harbor, including those of Gulf Oil and Global Partners, with the kind of aboveground storage tanks API 653 covers. Sikorsky builds helicopters in nearby Stratford, Pratt & Whitney assembles F135 and Geared Turbofan engines in Middletown, General Dynamics Electric Boat builds submarines in Groton, and Dominion Energy's Millstone station operates in Waterford. Machine shops, heat treaters and fabricators across New Haven County supply them. Bridge and rail work follows AWS D1.5 and D1.1, vessels and piping follow ASME codes, and aerospace parts follow customer specifications, so PT, MT, UT and VT are all in steady demand.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "New Haven County employers certify NDT technicians under their own written practices, normally based on ASNT SNT-TC-1A. Aerospace suppliers align those programs with their customers' flow-down requirements, submarine suppliers reconcile them with the Navy requirements the shipyard passes down, and nuclear outage work adds the utility's quality program and performance demonstration. A course supplies hours and knowledge; ASNT central certification is the portable alternative.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 52,000–68,000/year",
+      levelII: "USD 70,000–98,000/year",
+      levelIII: "USD 115,000–165,000/year",
+      usdReference: "USD 70,000–98,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "east-hartford", label: "East Hartford" },
+      { slug: "groton", label: "Groton" },
+      { slug: "providence", label: "Providence" },
+      { slug: "new-york", label: "New York" },
+      { slug: "boston", label: "Boston" },
+    ],
+  },
+  {
+    slug: "worcester",
+    city: "Worcester",
+    country: "USA",
+    lat: 42.26, lng: -71.8,
+    localContext:
+      "Worcester, in central Massachusetts, is still a precision-manufacturing city. Wyman-Gordon's Grafton plant forges titanium, steel and nickel alloys for aircraft, gas turbines and submarine components, Saint-Gobain makes Norton grinding wheels in the city, and Kinefac builds precision machinery used to make aerospace fasteners and medical parts. Contract machine shops, fabricators and heat treaters across Worcester County supply aerospace, defense and medical customers. Turnpike and interstate bridge steel follows AWS D1.5, gas piping follows 49 CFR Part 192, and forgings and machined parts follow customer specifications, so UT, PT and MT lead local demand.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Worcester County manufacturers and inspection companies certify technicians under written practices of their own, usually based on ASNT SNT-TC-1A. Forges and aerospace machine shops align those programs with customer flow-down requirements, and nuclear outage work in neighboring states adds utility quality rules and performance demonstration. Training never certifies anyone by itself; ASNT central certification gives a technician a credential that travels between employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 50,000–64,000/year",
+      levelII: "USD 66,000–92,000/year",
+      levelIII: "USD 108,000–155,000/year",
+      usdReference: "USD 66,000–92,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "boston", label: "Boston" },
+      { slug: "providence", label: "Providence" },
+      { slug: "east-hartford", label: "East Hartford" },
+      { slug: "albany", label: "Albany" },
+      { slug: "portsmouth-new-hampshire", label: "Portsmouth" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────

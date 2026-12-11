@@ -62,7 +62,7 @@ export default function Api570PipingInspectorServices() {
             <li>Scope intake + damage-mechanism review per API 571</li>
             <li>Susceptibility ranking + CML map</li>
             <li>Field inspection (UT, RT, PT, VT, PEC for CUI)</li>
-            <li>Findings analysis + corrosion-rate and remaining-life calculation</li>
+            <li>Findings and thickness data for your API inspector, who calculates corrosion rates and remaining life</li>
             <li>Inspection report, recommendations, repair scope</li>
             <li>Findings hand-off to your Authorized Inspector + audit defence</li>
           </ol>

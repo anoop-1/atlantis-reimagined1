@@ -124,12 +124,14 @@ export function contextBlockHtml(b) {
 
 // ── City consulting scope anchor (exact anchor to the owner page) ────────
 const OWNER = DATA.level3.path;
+const PLACE_NAMES = { uae: 'the UAE', 'victoria-australia': 'Victoria, Australia', 'washington-dc': 'Washington, DC', 'st-louis': 'St. Louis' };
 function cityName(slug) {
+  if (PLACE_NAMES[slug]) return PLACE_NAMES[slug];
   return slug.split('-').map((w) => (w.length <= 2 && w !== 'st' ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1))).join(' ');
 }
 export function cityScopeHtml(slug) {
   const c = cityName(slug);
-  return `<section class="city-scope" aria-label="Scope of this page"><h2>Level III support in ${esc(c)}</h2><p>This page covers NDT consulting for work in ${esc(c)}. For the national engagement &mdash; a named Level III of record, written-practice ownership, procedure approval, audit support and retainer cover delivered wherever your sites are &mdash; see <a href="${OWNER}">ASNT Level III consulting</a>.</p></section>`;
+  return `<section class="city-scope" data-keep-on-rewrite="city-scope" aria-label="Scope of this page"><h2>Level III support in ${esc(c)}</h2><p>This page covers NDT consulting for work in ${esc(c)}. For the national engagement &mdash; a named Level III of record, written-practice ownership, procedure approval, audit support and retainer cover delivered wherever your sites are &mdash; see <a href="${OWNER}">ASNT Level III consulting</a>.</p></section>`;
 }
 const ROUTER_EXTRA = {
   '/consulting-usa': 'Looking for a named Level III for your company rather than a project? See <a href="' + OWNER + '">ASNT Level III consulting</a> for outsourced Level III, written practices, procedure approval, audit support and retainer cover.',
@@ -139,6 +141,16 @@ const ROUTER_EXTRA = {
 function insertBeforeMainEnd(body, block) {
   const i = body.lastIndexOf('</main>');
   return i >= 0 ? body.slice(0, i) + '\n' + block + '\n' + body.slice(i) : body + '\n' + block;
+}
+// After the first paragraph that follows the H1 (first screen); falls back to the end of <main>.
+function insertAfterIntro(body, block) {
+  const h = body.indexOf('</h1>');
+  const mainEnd = body.lastIndexOf('</main>');
+  if (h >= 0) {
+    const p = body.indexOf('</p>', h);
+    if (p >= 0 && (mainEnd < 0 || p < mainEnd)) return body.slice(0, p + 4) + '\n' + block + '\n' + body.slice(p + 4);
+  }
+  return insertBeforeMainEnd(body, block);
 }
 function insertBeforeFaqHeading(body, block) {
   const re = /<h2[^>]*>\s*(Frequently Asked Questions|FAQs?\b|Frequently asked)[^<]*<\/h2>/i;
@@ -224,12 +236,17 @@ export function applyInspectionL3(routes) {
     out.context++;
   }
 
+  // 2026-12-11 (CLAUDE.md §95): the scope line moves to the first screen (after the intro paragraph) and also covers
+  // the Houston Level III page and the state consulting pages. GSC: "asnt level iii consulting" went to the Houston
+  // Level III page (p15) while the owner page sat at p77; city and state pages split "ndt level 3 consultant".
+  const SCOPE_RE = /^\/(consulting\/ndt-consulting-|consulting\/asnt-level-iii-consulting-|ndt-consulting-)([a-z0-9-]+)$/;
   for (const r of byPath.values()) {
-    if (!r.path.startsWith('/consulting/ndt-consulting-') || r.path === OWNER) continue;
+    const m = r.path.match(SCOPE_RE);
+    if (!m || r.path === OWNER || m[2] === 'level-iii') continue;
     if (r.noindex || /<meta name="robots" content="noindex/.test(r.bodyContent)) continue;
     if (r.bodyContent.includes(`href="${OWNER}"`) && /This page covers [^<]*not the national service/.test(r.bodyContent)) continue;
     if (r.bodyContent.includes('class="city-scope"')) continue;
-    r.bodyContent = insertBeforeMainEnd(r.bodyContent, cityScopeHtml(r.path.replace('/consulting/ndt-consulting-', '')));
+    r.bodyContent = insertAfterIntro(r.bodyContent, cityScopeHtml(m[2]));
     out.cityScope++;
   }
 

@@ -26,19 +26,18 @@ import { InspectionServiceModule } from "@/components/InspectionL3Content";
 
 export default function Api653TankInspectorServices() {
     const deliverables = [
-        { title: "API 653 External In-Service Inspection", description: "Routine and formal external inspections per API 653 2018 (5th Ed. + Addenda) — shell, roof, bottom course, foundation, settlement (cosine-curve + plane tilt), coating, ladders, gauges, valves. Output: signed external inspection report + recommended internal interval." },
-        { title: "API 653 Internal Out-of-Service Inspection", description: "Bottom plate MFL scanning, shell course UT thickness grids, internal floating-roof seal inspections, sump &amp; nozzle examinations, settlement re-survey, NDE re-test of repaired welds. Full out-of-service inspection report with remaining-life calculations." },
-        { title: "Repair, Alteration &amp; Reconstruction Scope Development", description: "Code-defensible repair scope per API 653 Part 9 — bottom plate replacement, shell plate replacement, shell-to-bottom weld repair, lap-patch versus butt-weld scope, anchor chair rebuild, settlement correction. Includes WPS / PQR review and qualified NDE techniques." },
-        { title: "Settlement Analysis &amp; Plane Tilt Survey", description: "Survey-grade settlement measurement (cosine curve + plane tilt + edge settlement) per API 653 Annex B — analysed against acceptance criteria with predictions for the next inspection interval. Survey crew + Level III interpretation." },
-        { title: "Bottom Plate MFL / UT Mapping &amp; Reporting", description: "Calibrated MFL scanning (top-side + bottom-side discrimination) and follow-up UT confirmation on critical-zone plate, lap welds and sketch plates. Plate-by-plate corrosion map with remaining-thickness statistics and re-inspection recommendation." },
+        { title: "API 653 External In-Service Inspection", description: "NDE support for routine and formal external inspections under API 653 (5th edition, 2014, with addenda): UT thickness on the shell and roof, MT/PT on critical welds, and visual records of the foundation, coating and appurtenances. Findings go to your API 653 inspector, who sets the internal interval." },
+        { title: "API 653 Internal Out-of-Service Inspection", description: "Shell course UT thickness grids, sump and nozzle examinations, MT/PT on shell-to-bottom and repaired welds; bottom-plate MFL scanning is scoped and quoted separately. Thickness data and findings go to your API 653 inspector, who calculates corrosion rates and remaining life." },
+        { title: "Repair and Alteration NDE", description: "NDE plans and examinations for the bottom plate, shell plate, shell-to-bottom weld and nozzle repairs your API 653 inspector approves under API 653 Part 9, with WPS / PQR review by our Level III." },
+        { title: "Bottom Plate MFL / UT Mapping &amp; Reporting", description: "Calibrated MFL scanning (top-side + bottom-side discrimination) and follow-up UT confirmation on critical-zone plate, lap welds and sketch plates. Plate-by-plate thickness map for your API 653 inspector, who decides repairs and the next interval." },
     ];
 
     const methodology = [
-        { step: "1", title: "Scope &amp; Tank Population Definition", text: "Equipment register review, prior inspection history, product service (crude, refined, ethanol, sour water, chemicals), customer code basis (API 653 2018, NFPA 30, OSHA 1910.106, EPA SPCC, PHMSA 195) and shutdown calendar." },
-        { step: "2", title: "External Inspection Mobilisation", text: "NDE crew on-site for shell, roof, bottom course, foundation, settlement, coating, appurtenances — UT thickness grids and MT/PT on critical welds, findings handed to your API 653 Authorized Inspector." },
+        { step: "1", title: "Scope &amp; Tank Population Definition", text: "Equipment register review, prior inspection history, product service (crude, refined, ethanol, sour water, chemicals), customer code basis (API 653, NFPA 30, OSHA 1910.106, EPA SPCC, PHMSA 195) and shutdown calendar." },
+        { step: "2", title: "External Inspection Mobilisation", text: "NDE crew on site for shell, roof, bottom course, coating and appurtenances — UT thickness grids and MT/PT on critical welds, findings handed to your API 653 Authorized Inspector." },
         { step: "3", title: "Internal Inspection (Out-of-Service)", text: "Confined-space entry, bottom plate MFL scanning, shell course UT grids, nozzle inspections, NDE on previous repair welds, floating roof seal and pontoon inspection (where applicable)." },
-        { step: "4", title: "Corrosion Rate &amp; Remaining-Life Calculation", text: "Shell and bottom-plate thickness data reduced to corrosion rate &amp; remaining life per API 653 6.4, with settlement results evaluated against API 653 Annex B." },
-        { step: "5", title: "Inspection Report &amp; Repair Scope", text: "Signed inspection report per API 653 Part 12 plus prioritised repair scope per API 653 Part 9 — bottom plate replacement, shell course replacement, settlement correction, anchor &amp; nozzle work." },
+        { step: "4", title: "Thickness Data for Your Inspector", text: "Shell and bottom-plate thickness data are tabulated by location so your API 653 inspector can calculate corrosion rates and remaining life under API 653." },
+        { step: "5", title: "NDE Report and Repair NDE", text: "An NDE report for your API 653 inspector's record and NDE of repair welds. Your inspector approves the repair scope under API 653 and signs the inspection record." },
     ];
 
     // 2026-10-11 (owner): the earlier "Sample client outcome" was not evidenced and was
@@ -100,8 +99,8 @@ export default function Api653TankInspectorServices() {
             <PillarHubNav active="consulting" />
             <SEOHead
                 title="API 653 Tank Inspection Consulting — MFL/UT, Settlement, Repair Scope"
-                description="ASNT Level III technical authority for API 653-governed storage tanks: MFL/UT data, settlement surveys, remaining-life calculations, repair scope. Not the Authorized Inspector."
-                keywords="api 653 inspector, api 653 certified inspector, api 653 tank inspector services, storage tank inspection, atmospheric tank inspection, API 653 repair, bottom plate MFL, tank settlement survey, tank remaining life calculation"
+                description="On-site NDE for API 653 storage tank inspections in the US: UT thickness, MT and PT on welds and an NDE report for your API 653 inspector, who stays the inspector of record."
+                keywords="api 653 inspector, api 653 certified inspector, api 653 tank inspector services, storage tank inspection, atmospheric tank inspection, API 653 repair, bottom plate MFL"
                 canonical="https://atlantisndt.com/consulting/api-653-tank-inspector-services"
                 structuredData={structuredData}
             />
@@ -117,7 +116,7 @@ export default function Api653TankInspectorServices() {
                         </div>
                         <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">API 653 Tank Inspection Consulting</h1>
                         <p className="text-xl md:text-2xl text-slate-200 mb-8 leading-relaxed">
-                            ASNT Level III NDE authority for API 653-governed storage tanks. MFL and UT data, settlement surveys, remaining-life calculations, and code-defensible repair scope per API 653 Part 9 — supporting your own API 653 Authorized Inspector, for refineries, terminals and chemical plants worldwide. Affordable, accessible, fully customizable engagements.
+                            On-site NDE for API 653 storage tank inspections: UT thickness, MT and PT on welds and repair NDE, reported to your own API 653 inspector, who stays the inspector of record. For refineries, terminals and chemical plants in the US.
                         </p>
                         <div className="flex flex-wrap gap-4">
                             <Link to="/contact">
@@ -193,7 +192,7 @@ export default function Api653TankInspectorServices() {
             {/* Credentials */}
             <section className="py-16 bg-slate-50">
                 <div className="container mx-auto px-6 max-w-5xl">
-                    <h2 className="text-3xl font-bold mb-6 text-slate-900 text-center">Credentials backing every signed report</h2>
+                    <h2 className="text-3xl font-bold mb-6 text-slate-900 text-center">Credentials behind every NDE report</h2>
                     <div className="grid md:grid-cols-3 gap-6 mt-10">
                         <Card>
                             <CardHeader>
@@ -270,11 +269,11 @@ export default function Api653TankInspectorServices() {
                     <h2 className="text-3xl font-bold mb-6 text-slate-900 text-center">Engagement model</h2>
                     <Card className="border-2 border-amber-500">
                         <CardContent className="pt-6">
-                            <p className="text-slate-700 mb-4"><strong>Affordable. Accessible. Fully Customizable.</strong> Engagement scope is tailored to tank population, regulatory framework and shutdown window. Pricing varies by region and scope — quote on request.</p>
+                            <p className="text-slate-700 mb-4">Engagement scope is tailored to tank population, regulatory framework and shutdown window. Pricing varies by region and scope — quote on request.</p>
                             <ul className="space-y-3 text-slate-700">
-                                <li className="flex items-start gap-3"><Wrench className="text-amber-600 h-5 w-5 mt-1 flex-shrink-0" /><span><strong>External in-service inspection campaign:</strong> mobilised inspector + NDE crew, fixed-fee per-tank. Quote on request.</span></li>
-                                <li className="flex items-start gap-3"><Database className="text-amber-600 h-5 w-5 mt-1 flex-shrink-0" /><span><strong>Internal out-of-service inspection:</strong> bottom MFL + UT + shell + nozzles + settlement, signed report per API 653 Part 12. Quote on request.</span></li>
-                                <li className="flex items-start gap-3"><AlertTriangle className="text-amber-600 h-5 w-5 mt-1 flex-shrink-0" /><span><strong>Repair scope (API 653 Part 9):</strong> remaining-life calculation + repair scope. Quote on request.</span></li>
+                                <li className="flex items-start gap-3"><Wrench className="text-amber-600 h-5 w-5 mt-1 flex-shrink-0" /><span><strong>External in-service inspection campaign:</strong> mobilised NDE crew supporting your API 653 inspector. Quote on request.</span></li>
+                                <li className="flex items-start gap-3"><Database className="text-amber-600 h-5 w-5 mt-1 flex-shrink-0" /><span><strong>Internal out-of-service inspection:</strong> shell and nozzle UT, MT/PT on welds, NDE report for your inspector (bottom MFL quoted separately). Quote on request.</span></li>
+                                <li className="flex items-start gap-3"><AlertTriangle className="text-amber-600 h-5 w-5 mt-1 flex-shrink-0" /><span><strong>Repair NDE (API 653 Part 9):</strong> examination of repair welds for the repair your inspector approves. Quote on request.</span></li>
                             </ul>
                         </CardContent>
                     </Card>
@@ -333,7 +332,7 @@ export default function Api653TankInspectorServices() {
                 <div className="container mx-auto px-6 max-w-4xl text-center">
                     <h2 className="text-3xl font-bold mb-6">Ready to plan an API 653 campaign?</h2>
                     <p className="text-lg text-slate-200 mb-8">
-                        Start with a 30-minute scoping call. We will tell you the inspection sequence, the NDE method stack, and the settlement-survey approach for your tank farm. Affordable, accessible, fully customizable engagements — quote on request.
+                        Start with a 30-minute scoping call. We will tell you the inspection sequence, the NDE methods, and the report format your API 653 inspector needs. Affordable, accessible, fully customizable engagements — quote on request.
                     </p>
                     <Link to="/contact">
                         <Button size="lg" className="bg-amber-500 hover:bg-amber-600 text-slate-900 font-semibold">

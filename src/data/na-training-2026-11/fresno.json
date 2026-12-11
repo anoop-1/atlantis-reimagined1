@@ -1,0 +1,16 @@
+{
+  "slug": "fresno",
+  "reviewed": "2026-12-11",
+  "lat": 36.74,
+  "lng": -119.79,
+  "localContext": "Fresno is the commercial center of the San Joaquin Valley and of Fresno County, one of the country's leading farm counties. Meat and poultry, nut, produce, canning, wine and dairy plants run ammonia refrigeration, boilers, pressure vessels and stainless sanitary piping. PG&E's Helms Pumped Storage Project and other Sierra hydro plants, gas transmission lines along the valley, canals and pumping plants, oil fields around Coalinga, high-speed rail construction and Navy aviation at Lemoore add more. Work runs to ASME, IIAR, API 1104 and AWS codes, so VT, PT, UT and MT lead.",
+  "certPathwayNote": "Processors, utilities, contractors and fabricators around Fresno certify technicians under written practices based on ASNT SNT-TC-1A: the employer sets training and experience hours, examines and certifies. Pipeline operators add operator qualification, utilities and rail owners add contractor rules, and military aviation maintainers qualify under their own service programs. California certifies radiographers separately through the Department of Public Health.",
+  "salaryFrom": "bakersfield",
+  "siblings": [
+    "bakersfield",
+    "sacramento",
+    "san-jose",
+    "san-francisco",
+    "los-angeles"
+  ]
+}
