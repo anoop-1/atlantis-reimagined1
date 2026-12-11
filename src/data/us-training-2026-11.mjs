@@ -243,5 +243,6 @@ export const US_TRAINING_PAGES = {
   "/ndt-training-roanoke": "Roanoke, VA", // 2026-11-11
   "/ndt-training-new-haven": "New Haven, CT", // 2026-11-11
   "/ndt-training-worcester": "Worcester, MA", // 2026-11-11
+  "/ndt-training-gulfport-mississippi": "Gulfport, MS", // 2026-11-11
 };
 export const US_TRAINING_PATHS = Object.keys(US_TRAINING_PAGES);

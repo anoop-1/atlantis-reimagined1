@@ -7879,6 +7879,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "portsmouth-new-hampshire", label: "Portsmouth" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "gulfport-mississippi",
+    city: "Gulfport",
+    country: "USA",
+    lat: 30.37, lng: -89.09,
+    localContext:
+      "Gulfport is the Harrison County hub of the Mississippi Gulf Coast. Gulf Ship, an Edison Chouest Offshore company, builds and fabricates commercial and government vessels in Gulfport and is modernizing its yard; the Navy's Seabee base sits inside the city; the state port handles cargo and heavy lifts. Ingalls Shipbuilding and the Chevron refinery in Pascagoula lie a short drive east. Hull, structural and piping welds follow AWS, ABS and Navy rules, so VT, MT, UT and RT are in steady demand.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Gulfport employers certify NDT technicians under their own written practice built on ASNT SNT-TC-1A: the employer sets hours, gives the exams and signs the certification. Shipyard and Navy contract work adds the customer's specifications on top, and refinery contractors follow owner rules. Technicians who move between coast employers often add ASNT central certification so the credential travels with them.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 62,000–86,000/year",
+      levelIII: "USD 100,000–142,000/year",
+      usdReference: "USD 62,000–86,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "pascagoula", label: "Pascagoula" },
+      { slug: "mobile", label: "Mobile" },
+      { slug: "new-orleans", label: "New Orleans" },
+      { slug: "pensacola", label: "Pensacola" },
+      { slug: "baton-rouge", label: "Baton Rouge" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
