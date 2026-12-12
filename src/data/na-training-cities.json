@@ -208,6 +208,7 @@
     "roanoke": ["Roanoke","VA","USA","city"],
     "new-haven": ["New Haven","CT","USA","city"],
     "worcester": ["Worcester","MA","USA","city"],
-    "gulfport-mississippi": ["Gulfport","MS","USA","city"]
+    "gulfport-mississippi": ["Gulfport","MS","USA","city"],
+    "cheyenne": ["Cheyenne","WY","USA","city"]
   }
 }

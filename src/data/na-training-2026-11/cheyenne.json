@@ -1,0 +1,15 @@
+{
+  "slug": "cheyenne",
+  "lat": 41.14,
+  "lng": -104.82,
+  "localContext": "Cheyenne's inspection work comes from a mixed base. HF Sinclair converted its Cheyenne refinery into a renewable diesel unit, so process piping, vessels and tanks still run on inspection plans. Microsoft runs datacenters in the city and has announced a large expansion, and Meta is developing a campus, which keeps structural steel, piping and electrical construction moving. F.E. Warren Air Force Base hosts the Sentinel ICBM task force, and Union Pacific's main line crosses town. ASME, API and AWS D1.1 govern most of the work, so VT, MT, UT and PT lead.",
+  "certPathwayNote": "Cheyenne employers certify NDT technicians under a written practice based on ASNT SNT-TC-1A: the employer sets classroom and experience hours, gives the general, specific and practical examinations and a vision test, then signs the certification. Defense and plant owners can add contractor qualification and quality requirements of their own. ASNT central certification is the alternative for technicians who move between employers.",
+  "salaryFrom": "casper",
+  "siblings": [
+    "denver",
+    "casper",
+    "colorado-springs",
+    "pueblo",
+    "salt-lake-city"
+  ]
+}

@@ -7910,6 +7910,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "baton-rouge", label: "Baton Rouge" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "cheyenne",
+    city: "Cheyenne",
+    country: "USA",
+    lat: 41.14, lng: -104.82,
+    localContext:
+      "Cheyenne's inspection work comes from a mixed base. HF Sinclair converted its Cheyenne refinery into a renewable diesel unit, so process piping, vessels and tanks still run on inspection plans. Microsoft runs datacenters in the city and has announced a large expansion, and Meta is developing a campus, which keeps structural steel, piping and electrical construction moving. F.E. Warren Air Force Base hosts the Sentinel ICBM task force, and Union Pacific's main line crosses town. ASME, API and AWS D1.1 govern most of the work, so VT, MT, UT and PT lead.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Cheyenne employers certify NDT technicians under a written practice based on ASNT SNT-TC-1A: the employer sets classroom and experience hours, gives the general, specific and practical examinations and a vision test, then signs the certification. Defense and plant owners can add contractor qualification and quality requirements of their own. ASNT central certification is the alternative for technicians who move between employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 62,000–88,000/year",
+      levelIII: "USD 105,000–148,000/year",
+      usdReference: "USD 62,000–88,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "denver", label: "Denver" },
+      { slug: "casper", label: "Casper" },
+      { slug: "colorado-springs", label: "Colorado Springs" },
+      { slug: "pueblo", label: "Pueblo" },
+      { slug: "salt-lake-city", label: "Salt Lake City" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
