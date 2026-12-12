@@ -26,6 +26,7 @@ const hubs = R('../src/data/geo-hubs.json'); for (const h of (Array.isArray(hubs
 // keep only built pages when dist exists
 const dist = new URL('../dist/', import.meta.url);
 let kept = out;
-if (existsSync(dist)) kept = Object.fromEntries(Object.entries(out).filter(([p]) => existsSync(new URL(`.${p}/index.html`, dist))));
+// UT/MT/PT city pages come straight from _cities.json (new cities are not in dist until the next build).
+if (existsSync(dist)) kept = Object.fromEntries(Object.entries(out).filter(([p, e]) => ['ut', 'mt', 'pt'].includes(e[1]) || existsSync(new URL(`.${p}/index.html`, dist))));
 writeFileSync(new URL('../src/data/search-terms-places-2026-12.json', import.meta.url), JSON.stringify(kept, null, 0).replace(/\],"/g, '],\n"') + '\n');
 const n = {}; for (const [, k] of Object.values(kept)) n[k] = (n[k] || 0) + 1; console.log(Object.keys(kept).length, n, 'dropped (not built)', Object.keys(out).length - Object.keys(kept).length);
