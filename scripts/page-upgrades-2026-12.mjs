@@ -87,7 +87,7 @@ const NEGATED_ONLY = [
 // Advanced methods: asset-city and service pages are conventional (UT, MT, PT, VT); a mention must be negated or
 // say the work is quoted separately. Guides may explain them.
 const ADVANCED = /\b(PAUT|phased[- ]array|TOFD|time[- ]of[- ]flight|guided[- ]wave|LRUT|automated ultrasonic|AUT|MFL|magnetic flux leakage|eddy[- ]current|ACFM|acoustic emission|pulsed eddy|PEC|IRIS|digital radiography|computed radiography|thermograph\w*|TFM|full matrix)\b/i;
-const CODE_RE = /ASME Section (I|III|V|VIII|IX)\b|ASME (B31\.\d+|BPVC)|Article \d+|ASTM [AE]\s?\d{2,4}|AWS D\d\.\d+|API (RP |Std |Spec )?\d{1,4}[A-Z]?|B31\.\d+|NBIC|NB-\d+|\d{1,2} CFR (Part )?\d+(\.\d+)?|STI SP\d+|SNT-TC-1A|CP-189|PHMSA|OSHA|EPA|NRC|CNSC|IRRSP|Agreement State|\d+ TAC|Adm\. Code|NUREG-\d+|SOR\/\d+-\d+/g;
+const CODE_RE = /ISO 9712|EN 4179|NAS 410|ASNT 9712|ASME Section (I|III|V|VIII|IX)\b|ASME (B31\.\d+|BPVC)|Article \d+|ASTM [AE]\s?\d{2,4}|AWS D\d\.\d+|API (RP |Std |Spec )?\d{1,4}[A-Z]?|B31\.\d+|NBIC|NB-\d+|\d{1,2} CFR (Part )?\d+(\.\d+)?|STI SP\d+|SNT-TC-1A|CP-189|PHMSA|OSHA|EPA|NRC|CNSC|IRRSP|Agreement State|\d+ TAC|Adm\. Code|NUREG-\d+|SOR\/\d+-\d+/g;
 
 let _nas = null;
 async function nasAllowed() { if (_nas) return _nas; const m = await import('../src/data/nas-410-clarification-2026-11.mjs'); _nas = m.isNas410Allowed; return _nas; }
@@ -185,6 +185,19 @@ export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
     if (built && !built.has(p) && !(createdPaths && createdPaths.has(p))) errs.push(`${w}: link target not built: ${href}`);
   }
   if (internal.size < 6) errs.push(`${w}: ${internal.size} internal link targets (6+)`);
+  // Training guides (2026-12-12, CLAUDE.md §96): new reference pages at /training-guides/{slug}.
+  if (rec.topic === 'training-guide') {
+    if (!/^\/training-guides\/[a-z0-9-]+$/.test(rec.path || '')) errs.push(`${w}: training guides live at /training-guides/{slug}`);
+    if (rec.kind !== 'guide' || !rec.create) errs.push(`${w}: training guides are kind "guide" with "create": true`);
+    if (!rec.cluster) errs.push(`${w}: training guides need a "cluster" (practical-exams, simulators, programs, certification, methods)`);
+    if (!Array.isArray(rec.queries) || rec.queries.length < 3) errs.push(`${w}: list 3+ target search queries in "queries"`);
+    if (!Array.isArray(rec.sources) || rec.sources.length < 3) errs.push(`${w}: training guides list 3+ sources`);
+    const trainingLinks = [...internal].filter((p) => /^\/(training|ndt-level-[123]-training|asnt-level-iii-training|[a-z]+-testing-training|ultrasonic-testing-training|[a-z]{2}-level-[123]-training|ndt-training-online|ndt-training-usa|snt-tc-1a-eligibility|ndt-practice-tests|practical-ndt)(\/|$)/.test(p));
+    if (trainingLinks.length < 3) errs.push(`${w}: link 3+ Atlantis training pages (found ${trainingLinks.length})`);
+    const consultingLinks = [...internal].filter((p) => /^\/(consulting\/|ndt-written-practice-development)/.test(p));
+    if (consultingLinks.length < 1) errs.push(`${w}: link at least one consulting page (written practice, Level III, programme set-up)`);
+    if (/written practice/i.test(all) && !internal.has('/ndt-written-practice-development')) errs.push(`${w}: a guide that discusses the written practice links /ndt-written-practice-development`);
+  }
   if (rec.kind === 'asset-city') {
     if (!/mobili[sz]|travel(s|ling)? to (your|the) (site|plant|facility|yard|shop|mill|terminal|refinery|unit)/i.test(all)) errs.push(`${w}: state the delivery model (technicians mobilized / travel to your site)`);
     if (!/\bon[- ]site\b|\bat your (site|plant|facility)\b/i.test(all)) errs.push(`${w}: say the inspection is done on site`);
@@ -258,13 +271,43 @@ export function upgradeMain(rec) {
     const subject = encodeURIComponent(`Level III consulting - ${rec.service?.area || rec.h1}`.slice(0, 120));
     cta = `<section data-page-upgrade-cta="2026-12"><h2>Talk to a Level III about your program</h2><p>Send your written practice, the procedures in use, the codes and customer specifications you work to, and what prompted the review (an audit, a new contract, a finding). The work is remote, with a site visit only where it is needed; we reply within one business day with a scope and the next step.</p><p><a href="/contact?service=consulting&amp;subject=${subject}">Ask for a Level III consulting quote</a> or email info@atlantisndt.com.</p></section>`;
   }
+  if (rec.topic === 'training-guide') {
+    const subject = encodeURIComponent(`Training enquiry - ${rec.h1}`.slice(0, 120));
+    cta = `<section data-page-upgrade-cta="2026-12"><h2>Train with an ASNT Level III</h2><p>Atlantis NDT theory is self-paced online with ASNT NDT Level III question-and-answer support, and practicals run in the Practical NDT simulator and in person at the employer's facility under a written practice built on ASNT SNT-TC-1A. Tell us who the training is for and which methods and levels you need; we reply within one business day.</p><p><a href="/contact?service=training&amp;subject=${subject}">Ask about NDT training</a> or email info@atlantisndt.com.</p></section>${relatedGuidesHtml(rec)}`;
+  }
   return `<h1>${esc(rec.h1)}</h1><div data-page-upgrade="2026-12">${rec.html}</div><h2>Frequently asked questions</h2>${faq}${cta}`;
 }
+
+// ── Training guides hub (2026-12-12, §96) ───────────────────────────────────
+export const TRAINING_GUIDES_HUB = '/training-guides';
+const CLUSTER_NAMES = { 'practical-exams': 'Practical and written examinations', simulators: 'Simulators, VR and practice', programs: 'Running a training program', certification: 'Certification rules and records', methods: 'Method training guides', aerospace: 'Aerospace schemes explained' };
+const { isNas410Allowed: _isNasAllowedSync } = await import('../src/data/nas-410-clarification-2026-11.mjs');
+function trainingGuideRecords() { return [...loadUpgradeRecords().values()].filter((r) => r.topic === 'training-guide').sort((a, b) => a.path.localeCompare(b.path)); }
+function namesNas(r) { return /NAS\s?410/i.test(`${r.title} ${r.h1} ${r.description}`); }
+function relatedGuidesHtml(rec) {
+  const allowNas = _isNasAllowedSync ? _isNasAllowedSync(rec.path) : false;
+  const others = trainingGuideRecords().filter((r) => r.path !== rec.path && (allowNas || !namesNas(r)));
+  const same = others.filter((r) => r.cluster === rec.cluster);
+  const pick = [...same, ...others.filter((r) => r.cluster !== rec.cluster)].slice(0, 6);
+  const items = pick.map((r) => `<li><a href="${r.path}">${esc(r.h1)}</a></li>`).join('');
+  return `<section data-training-guides="2026-12"><h2>More NDT training guides</h2>${items ? `<ul>${items}</ul>` : ''}<p><a href="${TRAINING_GUIDES_HUB}">All NDT training guides</a> · <a href="/training">NDT training courses</a></p></section>`;
+}
+export function trainingGuidesHubHtml() {
+  const recs = trainingGuideRecords();
+  const groups = {};
+  for (const r of recs) (groups[r.cluster] ||= []).push(r);
+  const sections = Object.keys(CLUSTER_NAMES).filter((k) => groups[k]).concat(Object.keys(groups).filter((k) => !CLUSTER_NAMES[k]))
+    .map((k) => `<h2>${esc(CLUSTER_NAMES[k] || k)}</h2><ul>${groups[k].map((r) => `<li><a href="${r.path}"><strong>${esc(r.h1)}</strong></a>: ${esc(r.description)}</li>`).join('')}</ul>`).join('');
+  return `<h1>NDT Training Guides: Practical Exams, Simulators and Training Programs</h1><div data-training-guides-hub="2026-12"><p>These guides explain how nondestructive testing training and certification work in practice: how practical examinations are run and graded under ASNT SNT-TC-1A, what simulator and virtual reality practice can and cannot count toward, how employers set up an internal training program and the written practice behind it, and how the aerospace schemes differ. Each guide is written for technicians, trainers, Level IIIs and quality managers, and each points to the code or standard it relies on.</p><p>Under ASNT SNT-TC-1A the employer certifies its own personnel through a written practice; a course or a guide certifies nobody. Where a guide touches your own program documents, the <a href="/ndt-written-practice-development">written practice development</a> and <a href="/consulting/ndt-consulting-level-iii">ASNT NDT Level III consulting</a> pages describe the help Atlantis offers. For courses, see <a href="/training">NDT training</a>, <a href="/ndt-level-1-training">Level 1</a>, <a href="/ndt-level-2-training">Level 2</a> and <a href="/asnt-level-iii-training">Level III preparation</a>.</p>${sections}</div>`;
+}
+const hubTitle = 'NDT Training Guides: Practical Exams and Programs';
+const hubDescription = 'Guides to NDT training and certification: practical exams under SNT-TC-1A, simulator and VR practice, written practices and internal training programs.';
 
 /** Editorial upgrades for every reviewed record. */
 export function pageUpgrades() {
   const out = {};
   for (const [path, rec] of loadUpgradeRecords()) out[path] = { title: rec.title, description: rec.description, html: upgradeMain(rec), replace: true, faqSchema: true };
+  if (trainingGuideRecords().length) out[TRAINING_GUIDES_HUB] = { title: hubTitle, description: hubDescription, html: trainingGuidesHubHtml(), replace: true };
   return out;
 }
 
@@ -282,6 +325,10 @@ function schemaFor(rec) {
     name: rec.service.name || rec.h1, serviceType: 'NDT Level III consulting', description: rec.description, url,
     provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
     ...(rec.service.area ? { areaServed: { '@type': 'City', name: rec.service.area } } : {}) });
+  if (rec.topic === 'training-guide') out.push({ '@context': 'https://schema.org', '@type': 'Article', '@id': `${url}#article`, headline: rec.title,
+    description: rec.description, url, inLanguage: 'en', datePublished: rec.reviewed, dateModified: rec.reviewed,
+    author: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
+    publisher: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' }, mainEntityOfPage: url });
   const crumbs = Array.isArray(rec.breadcrumb) && rec.breadcrumb.length ? rec.breadcrumb : [['Training', '/training']];
   out.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
@@ -306,6 +353,13 @@ export function applyPageUpgradeRoutes(routes) {
     routes.push({ path: rec.path, title: rec.title, description: rec.description, canonical: SITE + rec.path,
       bodyContent: `  ${HEADER}\n  <main>${upgradeMain(rec)}</main>`, structuredData: schemaFor(rec), publishedAt: rec.reviewed || '2026-11-30' });
     pageUpgradeStats.applied++; pageUpgradeStats.created = (pageUpgradeStats.created || 0) + 1;
+  }
+  if (trainingGuideRecords().length && !routes.some((r) => r && r.path === TRAINING_GUIDES_HUB)) {
+    routes.push({ path: TRAINING_GUIDES_HUB, title: hubTitle, description: hubDescription, canonical: SITE + TRAINING_GUIDES_HUB,
+      bodyContent: `  ${HEADER}\n  <main>${trainingGuidesHubHtml()}</main>`, publishedAt: '2026-12-12',
+      structuredData: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': `${SITE}${TRAINING_GUIDES_HUB}#page`, name: hubTitle, description: hubDescription, url: SITE + TRAINING_GUIDES_HUB },
+        { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: 'Training', item: `${SITE}/training` }, { '@type': 'ListItem', position: 3, name: 'NDT training guides', item: SITE + TRAINING_GUIDES_HUB }] }] });
+    pageUpgradeStats.hub = true;
   }
   return pageUpgradeStats;
 }

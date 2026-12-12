@@ -69,8 +69,20 @@ export const NAS410_CITY_PAGES = [
   'rockford', 'st-louis', 'colorado-springs', 'denver',
 ].map((c) => `/ndt-training-${c}`);
 
+/**
+ * 2026-12-12 (owner, CLAUDE.md §96): training guides that EXPLAIN how NAS 410 handles training and practical
+ * examinations (/training-guides/…), plus the guides hub that lists them. EXPLANATION ONLY, same rules as above:
+ * Atlantis provides no NAS 410 training, certification, examinations or Responsible Level 3, and the founder is not
+ * NAS 410 Level 3. Add a guide here before its record names NAS 410 (the page-upgrade checker fails otherwise).
+ */
+export const NAS410_TRAINING_GUIDE_PAGES = [
+  '/training-guides',
+  '/training-guides/aerospace-ndt-practical-examination',
+  '/training-guides/aerospace-ndt-training-program-en-4179',
+];
+
 const norm = (p) => String(p || '').replace(/\/+$/, '') || '/';
-const ALLOWED = new Set([...NAS410_PAGES, ...NAS410_LINK_PAGES, ...NAS410_DOC_PAGES, ...NAS410_CITY_PAGES]);
+const ALLOWED = new Set([...NAS410_PAGES, ...NAS410_LINK_PAGES, ...NAS410_DOC_PAGES, ...NAS410_CITY_PAGES, ...NAS410_TRAINING_GUIDE_PAGES]);
 export const isNas410Page = (p) => NAS410_PAGES.includes(norm(p));
 export const isNas410Allowed = (p) => ALLOWED.has(norm(p));
 

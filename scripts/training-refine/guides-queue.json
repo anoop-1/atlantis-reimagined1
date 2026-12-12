@@ -1,0 +1,629 @@
+{
+ "_note": "Training guide topics (CLAUDE.md §96). Each becomes /training-guides/{slug} via a page-upgrade record (kind guide, topic training-guide, create true). 'owners' = existing pages that own nearby intents: link them, do not compete for their head terms. A topic is done when its record is reviewed. Add new topics only after the dedupe check in scripts/training-refine/RUNBOOK.md step 2b.",
+ "guides": [
+  {
+   "slug": "snt-tc-1a-practical-examination",
+   "cluster": "practical-exams",
+   "working_title": "SNT-TC-1A practical examination: how NDT practical exams are set up, run and graded",
+   "queries": [
+    "ndt practical exam",
+    "snt-tc-1a practical examination",
+    "ndt level 2 practical exam"
+   ],
+   "angle": "Pilot guide (2026-12-12): the hub of the practical-exams cluster.",
+   "owners": [
+    "/blog/asnt-snt-tc-1a-certification-requirements"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-level-2-practical-exam",
+   "cluster": "practical-exams",
+   "working_title": "UT Level 2 practical exam: calibration, scanning, sizing and the report",
+   "queries": [
+    "ut level 2 practical exam",
+    "ultrasonic testing practical exam",
+    "ut practical test"
+   ],
+   "angle": "Step-by-step what a UT Level II practical tests and where candidates lose points (DAC/TCG, angle verification, sizing, reporting); method-specific companion to the SNT-TC-1A practical guide.",
+   "owners": [
+    "/ut-level-2-training",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "mt-practical-exam",
+   "cluster": "practical-exams",
+   "working_title": "Magnetic particle (MT) practical exam: field direction, coverage and interpretation",
+   "queries": [
+    "mt practical exam",
+    "magnetic particle practical test",
+    "mt level 2 practical"
+   ],
+   "angle": "Yoke/prod/bench technique choice, field indicators per ASTM E709/E1444 and the procedure, relevant vs non-relevant indications, demagnetisation.",
+   "owners": [
+    "/magnetic-particle-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "pt-practical-exam",
+   "cluster": "practical-exams",
+   "working_title": "Penetrant (PT) practical exam: cleaning, dwell, development and evaluation",
+   "queries": [
+    "pt practical exam",
+    "penetrant testing practical test",
+    "liquid penetrant level 2 practical"
+   ],
+   "angle": "Process control steps graded in a PT practical, ASTM E165/E1417 type process steps as the procedure requires, false indications.",
+   "owners": [
+    "/penetrant-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "vt-practical-exam",
+   "cluster": "practical-exams",
+   "working_title": "Visual testing (VT) practical exam: gauges, weld profile and acceptance",
+   "queries": [
+    "vt practical exam",
+    "visual weld inspection practical",
+    "vt level 2 practical"
+   ],
+   "angle": "Measurement tasks with weld gauges, lighting and viewing, AWS D1.1 visual criteria as example, recording.",
+   "owners": [
+    "/visual-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "rt-film-interpretation-practical-exam",
+   "cluster": "practical-exams",
+   "working_title": "RT practical exam: radiographic film and digital image interpretation",
+   "queries": [
+    "rt film interpretation practical",
+    "radiographic interpretation exam",
+    "rt level 2 practical exam"
+   ],
+   "angle": "Image quality (IQI, density/SNR), indication identification, ASME V Art. 2 references; source handling never part of exam unless authorised; links radiation safety training.",
+   "owners": [
+    "/rt-level-2-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "et-practical-exam",
+   "cluster": "practical-exams",
+   "working_title": "Eddy current (ET) practical exam: probes, reference standards and signal analysis",
+   "queries": [
+    "eddy current practical exam",
+    "et level 2 practical",
+    "eddy current test practical"
+   ],
+   "angle": "Impedance-plane setup, reference standards, lift-off, crack detection; note ET is outside the founder's Level III methods so ET exams need an ET Level III the employer names.",
+   "owners": [
+    "/eddy-current-testing-training",
+    "/et-level-2-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-specific-examination",
+   "cluster": "practical-exams",
+   "working_title": "The NDT specific exam: how employers write it from their own procedures",
+   "queries": [
+    "ndt specific exam",
+    "snt-tc-1a specific examination",
+    "specific exam questions ndt"
+   ],
+   "angle": "How a specific exam is built from procedures, codes, equipment; closed vs open book; links question-bank consulting page.",
+   "owners": [
+    "/consulting/ndt-examination-question-bank-development"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-general-examination",
+   "cluster": "practical-exams",
+   "working_title": "The NDT general exam: what it covers and how to study for it",
+   "queries": [
+    "ndt general exam",
+    "snt-tc-1a general examination",
+    "asnt general exam questions"
+   ],
+   "angle": "Body of knowledge (CP-105 topical outlines), study approach, practice tests; differs from ASNT central exams.",
+   "owners": [
+    "/ndt-practice-tests"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-practical-exam-specimen-design",
+   "cluster": "practical-exams",
+   "working_title": "Designing NDT practical exam specimens: flaws, records and security",
+   "queries": [
+    "ndt practice specimens",
+    "flawed specimens for ndt training",
+    "ndt test specimens"
+   ],
+   "angle": "Manufactured vs natural flaws, specimen records, rotation, matching product forms; for Level IIIs.",
+   "owners": [],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-re-examination-after-failing",
+   "cluster": "practical-exams",
+   "working_title": "Failed an NDT exam? Re-examination rules under SNT-TC-1A",
+   "queries": [
+    "failed ndt exam",
+    "ndt re-examination",
+    "retake ndt level 2 exam"
+   ],
+   "angle": "What the written practice must state about retraining and retests; different exam version; employer view.",
+   "owners": [],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-simulator-training-hours",
+   "cluster": "simulators",
+   "working_title": "Do NDT simulator hours count? Training vs experience under SNT-TC-1A",
+   "queries": [
+    "ndt simulator training hours",
+    "virtual ndt training hours",
+    "does simulator count for ndt experience"
+   ],
+   "angle": "Clear rule: simulator = training (written practice decides), never experience; how to document simulator sessions.",
+   "owners": [
+    "/practical-ndt"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "browser-pc-vr-ndt-simulators-compared",
+   "cluster": "simulators",
+   "working_title": "Browser, PC or VR: choosing an NDT simulator setup for training",
+   "queries": [
+    "ndt simulator",
+    "vr ndt simulator",
+    "ndt training simulator software"
+   ],
+   "angle": "Hardware, deployment and learning trade-offs of browser/PC/standalone-VR; do not duplicate the VR employer business case blog (link it).",
+   "owners": [
+    "/blog/vr-ndt-training-employer-business-case",
+    "/practical-ndt",
+    "/blog/virtual-reality-vr-ndt-training-simulations",
+    "/blog/vr-ar-mixed-reality-ndt-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-simulator-practice-for-calibration",
+   "cluster": "simulators",
+   "working_title": "Practising UT calibration in a simulator before your practical",
+   "queries": [
+    "ut calibration practice",
+    "ultrasonic simulator practice",
+    "ut simulator training"
+   ],
+   "angle": "Practice drills: range, sensitivity, DAC, angle; how to structure sessions; then real blocks.",
+   "owners": [
+    "/practical-ndt"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "simulator-assessment-for-ndt-trainers",
+   "cluster": "simulators",
+   "working_title": "Using simulator records to coach NDT trainees: a guide for trainers",
+   "queries": [
+    "ndt trainer guide",
+    "ndt training assessment",
+    "ndt instructor tips"
+   ],
+   "angle": "How trainers read evaluator output (step credit, assistance levels), set targets, avoid teaching to the simulator.",
+   "owners": [
+    "/practical-ndt"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "vr-ndt-training-session-design",
+   "cluster": "simulators",
+   "working_title": "Designing VR NDT training sessions: safety, length and learning goals",
+   "queries": [
+    "vr ndt training",
+    "virtual reality ndt course",
+    "vr training for inspectors"
+   ],
+   "angle": "Session planning, motion sickness, supervision, debrief; not a business-case page (link blog).",
+   "owners": [
+    "/blog/vr-ndt-training-employer-business-case",
+    "/blog/virtual-reality-vr-ndt-training-simulations",
+    "/blog/vr-ar-mixed-reality-ndt-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-training-curriculum-design",
+   "cluster": "programs",
+   "working_title": "Building an NDT training curriculum: outlines, lesson plans and hours",
+   "queries": [
+    "ndt training curriculum",
+    "ndt course outline",
+    "ndt training program outline"
+   ],
+   "angle": "CP-105 topical outlines, mapping hours by method, lesson plans, assessments; links programme setup consulting.",
+   "owners": [
+    "/consulting/snt-tc-1a-training-program-setup"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-instructor-qualifications",
+   "cluster": "programs",
+   "working_title": "Who can teach NDT? Instructor qualifications under SNT-TC-1A",
+   "queries": [
+    "ndt instructor qualifications",
+    "who can teach ndt",
+    "ndt trainer requirements"
+   ],
+   "angle": "What SNT-TC-1A says about training being given by qualified persons, Level III oversight, outside agencies.",
+   "owners": [],
+   "nas410": false
+  },
+  {
+   "slug": "outside-agency-ndt-training-and-exams",
+   "cluster": "programs",
+   "working_title": "Using an outside agency for NDT training and examinations",
+   "queries": [
+    "outside agency ndt",
+    "outsourced ndt training",
+    "third party ndt examination"
+   ],
+   "angle": "Definition, what stays with employer, contracts, records; links outside Level III consulting.",
+   "owners": [
+    "/consulting/ndt-consulting-level-iii"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "written-practice-training-section",
+   "cluster": "programs",
+   "working_title": "What the training section of an NDT written practice must say",
+   "queries": [
+    "written practice training requirements",
+    "ndt written practice training",
+    "snt-tc-1a written practice"
+   ],
+   "angle": "Required content for training/experience/exam sections; links written practice development heavily.",
+   "owners": [
+    "/ndt-written-practice-development"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-trainee-supervision",
+   "cluster": "programs",
+   "working_title": "Supervising NDT trainees: who can sign experience and what trainees may do",
+   "queries": [
+    "ndt trainee",
+    "ndt trainee supervision",
+    "what can an ndt trainee do"
+   ],
+   "angle": "Trainee status, supervision by certified Level II/III, signatures; links experience logs consulting.",
+   "owners": [
+    "/consulting/ndt-experience-logs"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "on-site-ndt-practical-training",
+   "cluster": "programs",
+   "working_title": "On-site NDT practical training at your facility: how it is organised",
+   "queries": [
+    "on site ndt training",
+    "ndt training at your facility",
+    "corporate ndt practical training"
+   ],
+   "angle": "Atlantis model: theory online, practical at employer's facility; specimens, equipment, safety, records.",
+   "owners": [
+    "/corporate-ndt-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-training-records-lms",
+   "cluster": "programs",
+   "working_title": "Keeping NDT training records in an LMS: what auditors expect",
+   "queries": [
+    "ndt training records",
+    "ndt lms",
+    "training records snt-tc-1a"
+   ],
+   "angle": "Records content, retention, signatures; LMS features; link ERP eLearning app; no security claims.",
+   "owners": [
+    "/erp/apps/elearning",
+    "/consulting/ndt-training-records-and-certificates"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-training-needs-analysis",
+   "cluster": "programs",
+   "working_title": "NDT training needs analysis for inspection companies",
+   "queries": [
+    "ndt training needs",
+    "ndt competency matrix",
+    "ndt skills gap"
+   ],
+   "angle": "Mapping contracts/codes to methods/levels, competency matrix, prioritisation; link training matrix resource.",
+   "owners": [
+    "/resources/training-requirements-matrix"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-competency-beyond-certification",
+   "cluster": "programs",
+   "working_title": "Certified but competent? Ongoing NDT competency checks between certifications",
+   "queries": [
+    "ndt competency assessment",
+    "ndt performance evaluation",
+    "ndt technician competency"
+   ],
+   "angle": "Periodic performance demonstrations, audits, blind specimens; not recertification page.",
+   "owners": [],
+   "nas410": false
+  },
+  {
+   "slug": "starting-an-ndt-department",
+   "cluster": "programs",
+   "working_title": "Starting an NDT department: training, Level III and documents in order",
+   "queries": [
+    "starting ndt department",
+    "set up ndt program",
+    "in-house ndt inspection"
+   ],
+   "angle": "Sequence: Level III, written practice, procedures, equipment, training; distinct from build-vs-contract blog (link it).",
+   "owners": [
+    "/blog/build-in-house-ndt-team-vs-contracting-us"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "limited-ndt-certification",
+   "cluster": "certification",
+   "working_title": "Limited NDT certification: thickness gauging and other narrow scopes",
+   "queries": [
+    "limited certification ndt",
+    "ut thickness limited certification",
+    "limited level ii"
+   ],
+   "angle": "What SNT-TC-1A allows for limited certification, documenting the limit, typical uses.",
+   "owners": [
+    "/ut-level-1-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-certification-interrupted-service",
+   "cluster": "certification",
+   "working_title": "Interrupted service and lapsed NDT certification: what happens",
+   "queries": [
+    "lapsed ndt certification",
+    "ndt certification expired",
+    "interrupted service ndt"
+   ],
+   "angle": "Written practice rules for interrupted service, re-examination, records.",
+   "owners": [],
+   "nas410": false
+  },
+  {
+   "slug": "transferring-ndt-certification-to-new-employer",
+   "cluster": "certification",
+   "working_title": "Changing employers: does your NDT certification transfer?",
+   "queries": [
+    "transfer ndt certification",
+    "ndt certification new employer",
+    "is ndt certification transferable"
+   ],
+   "angle": "Employer certification doesn't travel; records the new employer needs; ASNT central option.",
+   "owners": [
+    "/asnt-certification"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-vision-exam-for-technicians",
+   "cluster": "certification",
+   "working_title": "NDT eye exam: near-vision and color tests technicians must pass",
+   "queries": [
+    "ndt eye exam",
+    "ndt vision test requirements",
+    "jaeger j2 ndt"
+   ],
+   "angle": "Candidate-facing; Jaeger J-2 at not less than 12 in. (SNT-TC-1A), color contrast; link vision records consulting & glossary.",
+   "owners": [
+    "/consulting/ndt-vision-examination-records"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-level-ii-to-level-iii-path",
+   "cluster": "certification",
+   "working_title": "From Level II to Level III: experience, exams and the program role",
+   "queries": [
+    "how to become ndt level 3",
+    "level 2 to level 3 ndt",
+    "ndt level 3 requirements"
+   ],
+   "angle": "Experience routes, Basic/Method exams, what a Level III actually does; link Level III training page (do not compete with level-3 requirements blog: different angle - career transition plan).",
+   "owners": [
+    "/asnt-level-iii-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "snt-tc-1a-vs-iso-9712-practical-exams",
+   "cluster": "certification",
+   "working_title": "SNT-TC-1A vs ISO 9712: how practical exams differ",
+   "queries": [
+    "snt-tc-1a vs iso 9712 practical",
+    "iso 9712 practical exam",
+    "iso 9712 vs snt-tc-1a"
+   ],
+   "angle": "Only practical exam angle; Atlantis does not offer ISO 9712 training; link existing comparison post.",
+   "owners": [],
+   "nas410": false
+  },
+  {
+   "slug": "cp-189-practical-examination",
+   "cluster": "certification",
+   "working_title": "CP-189 practical exams: where they differ from SNT-TC-1A habits",
+   "queries": [
+    "cp-189 practical exam",
+    "ansi asnt cp-189 requirements",
+    "cp 189 examination"
+   ],
+   "angle": "Mandatory language, examination requirements; do not duplicate the SNT vs CP-189 comparison blog.",
+   "owners": [
+    "/blog/asnt-snt-tc-1a-vs-cp-189-comparison"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-certification-file-checklist",
+   "cluster": "certification",
+   "working_title": "What belongs in an NDT certification file: a checklist",
+   "queries": [
+    "ndt certification records",
+    "ndt personnel file",
+    "snt-tc-1a certification record"
+   ],
+   "angle": "File contents: training, experience, vision, exams, signatures; link training records consulting.",
+   "owners": [
+    "/consulting/ndt-training-records-and-certificates"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "paut-training-path",
+   "cluster": "methods",
+   "working_title": "PAUT training path: from conventional UT to phased array certification",
+   "queries": [
+    "paut training",
+    "phased array training path",
+    "paut level 2 requirements"
+   ],
+   "angle": "Prerequisites, hours as written practice sets, practical skills; link PAUT training page.",
+   "owners": [
+    "/paut-level-2-training-course"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "tofd-training-path",
+   "cluster": "methods",
+   "working_title": "TOFD training: prerequisites, practical skills and the exam",
+   "queries": [
+    "tofd training",
+    "tofd course",
+    "tofd level 2"
+   ],
+   "angle": "Skills, setup, PCS, dead zones; link TOFD pages.",
+   "owners": [],
+   "nas410": false
+  },
+  {
+   "slug": "which-ndt-method-to-learn-by-industry",
+   "cluster": "methods",
+   "working_title": "Which NDT method should you learn for your industry?",
+   "queries": [
+    "which ndt method to learn",
+    "best ndt method to learn",
+    "ndt methods by industry"
+   ],
+   "angle": "Avoid superlatives in copy; map industries→methods; distinct from existing 'which method first' blog (check & link).",
+   "owners": [],
+   "nas410": false
+  },
+  {
+   "slug": "mt-vs-pt-training",
+   "cluster": "methods",
+   "working_title": "MT vs PT training: which surface method to train in and why",
+   "queries": [
+    "mt vs pt training",
+    "magnetic particle vs penetrant course",
+    "mt pt level 2"
+   ],
+   "angle": "Training-angle only; existing mt-vs-pt comparison blog owns technique comparison - link it.",
+   "owners": [
+    "/blog/mt-vs-pt-comparison"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-thickness-gauging-training",
+   "cluster": "methods",
+   "working_title": "UT thickness gauging training: what a technician needs to learn",
+   "queries": [
+    "ut thickness gauging training",
+    "thickness testing course",
+    "ultrasonic thickness training"
+   ],
+   "angle": "Dual-element probes, calibration on step wedge, coatings, ASTM E797; careful not to cannibalise ut-level-1-training (link it).",
+   "owners": [
+    "/ut-level-1-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "weld-inspection-ndt-training-for-welders",
+   "cluster": "methods",
+   "working_title": "From welder to NDT technician: the training route explained",
+   "queries": [
+    "welder to ndt",
+    "ndt training for welders",
+    "welding inspector to ndt"
+   ],
+   "angle": "Credit for welding knowledge, VT/MT/PT start, CWI vs NDT (link /aws-cwi-training).",
+   "owners": [
+    "/aws-cwi-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "aerospace-ndt-practical-examination",
+   "cluster": "aerospace",
+   "working_title": "NAS 410 practical examination explained: what aerospace employers test",
+   "queries": [
+    "nas 410 practical exam",
+    "aerospace ndt practical exam",
+    "nas 410 examination"
+   ],
+   "angle": "EXPLANATION ONLY. Atlantis provides no NAS 410 training/certification/exams/RL3; founder not NAS 410 Level 3; no NAS 410 numbers; no NANDTB; employer's RL3 decides. Link /blog/nas-410-vs-snt-tc-1a and aerospace training.",
+   "owners": [
+    "/blog/nas-410-vs-snt-tc-1a",
+    "/aerospace-ndt-training"
+   ],
+   "nas410": true
+  },
+  {
+   "slug": "aerospace-ndt-training-program-en-4179",
+   "cluster": "aerospace",
+   "working_title": "EN 4179 and NAS 410 training programs: an employer's guide",
+   "queries": [
+    "en 4179 training",
+    "nas 410 training program",
+    "aerospace ndt training program"
+   ],
+   "angle": "EXPLANATION ONLY, same rules; how aerospace employers structure training under these schemes, where SNT-TC-1A-based courses fit as the employer's RL3 decides.",
+   "owners": [
+    "/blog/nas-410-aerospace-ndt-certification-explained",
+    "/aerospace-ndt-training"
+   ],
+   "nas410": true
+  }
+ ]
+}
