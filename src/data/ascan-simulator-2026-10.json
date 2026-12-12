@@ -96,7 +96,7 @@
         { "ul": [
           "UT trainees: see how echo position relates to depth, and why gain and range change what you see, before the first session on a flaw detector.",
           "Level II candidates: rehearse reading and gating echoes before the employer's practical examination, which is still taken on real specimens with real equipment.",
-          "Training managers and instructors: show the principle on a shared screen in a classroom or a live online session, then hand over to calibrated equipment."
+          "Training managers and instructors: show the principle on a shared screen in a classroom or a virtual meeting, then hand over to calibrated equipment."
         ] }
       ]
     },
@@ -105,7 +105,7 @@
       "h2": "How it fits with Practical NDT and UT training",
       "body": [
         { "p": "This page is one simplified screen. [Practical NDT](/practical-ndt) is the full simulator: twelve method families, including contact UT, PAUT and TOFD, in twelve 3D workplaces, with step-by-step procedure feedback and an instructor review of the interpretation. It runs standalone or inside the Atlantis LMS and the Atlantis ERP eLearning portal." },
-        { "p": "Under ASNT SNT-TC-1A, certification is issued by the employer under its written practice, which sets the training hours, experience hours and examinations. Time on this demo, or on any simulator, is practice: do not count it toward experience hours unless your written practice and your Level III say it counts." },
+        { "p": "Under ASNT SNT-TC-1A, certification is issued by the employer under its written practice, which sets the training hours, experience hours and examinations. Time on this demo, or on any simulator, is practice: do not count it toward experience hours. Your written practice decides whether it counts toward training hours." },
         { "p": "For structured UT training led by an ASNT Level III, see [ultrasonic testing training](/ultrasonic-testing-training), the [UT Level 1](/ut-level-1-training) and [UT Level 2](/ut-level-2-training) courses, and [how training, exams and certification fit together](/training#training-pathway). To plan the hours, use the [SNT-TC-1A hours planner](/tools/snt-tc-1a-hours-planner)." },
         { "p": "Want to see the full simulator on your own methods? [Request a Practical NDT demo](/contact?service=practical-ndt&subject=Practical%20NDT%20simulator%20demo%20from%20the%20A-scan%20tool), standalone or inside the Atlantis ERP eLearning portal." }
       ]
@@ -115,7 +115,7 @@
     { "q": "Is this ultrasonic testing simulator free?", "a": "Yes. It runs in your browser with no sign-up, and the settings you choose are not sent anywhere." },
     { "q": "Is it the same as the Practical NDT simulator?", "a": "No. It is one simplified A-scan for one straight-beam set-up. Practical NDT is the full 3D simulator, with twelve method families, twelve workplaces and step-by-step procedure feedback; request a demo to see it." },
     { "q": "Can I practise angle-beam weld inspection here?", "a": "No. The model is straight-beam only. The UT angle beam calculator covers skip distance and indication location, and the Practical NDT simulator covers weld scanning." },
-    { "q": "Does practice on a simulator count toward SNT-TC-1A experience hours?", "a": "Do not assume so. The employer's written practice defines experience hours, and they normally mean supervised work with real equipment. Ask your Level III before counting any simulated practice." },
+    { "q": "Does practice on a simulator count toward SNT-TC-1A experience hours?", "a": "No. Experience means work in the work environment with real equipment, as defined in the employer's written practice. Simulated practice is training; the written practice decides whether it counts toward training hours." },
     { "q": "Why does the echo height not change with depth?", "a": "Because the simulator leaves out beam spread and attenuation. On a real part, a reflector of the same size returns a smaller echo the deeper it is, which is why procedures use distance-amplitude correction." },
     { "q": "Which sound velocities does it use?", "a": "Longitudinal velocities of 5,920 m/s for carbon steel, 5,790 m/s for 304 stainless steel and 6,320 m/s for aluminium. Real velocities vary with alloy and temperature, which is why instruments are calibrated on a reference block." }
   ],

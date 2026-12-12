@@ -82,9 +82,10 @@ export const CTR_WAVE9_OVERRIDES = {
       'NDT training across the USA, on-site from Houston by ASNT Level III instructors: Level I/II/III courses and exams under your SNT-TC-1A written practice.',
   },
   '/corporate-ndt-training': {
-    title: 'Corporate NDT Training — On-Site Cohorts, SNT-TC-1A',
+    // 2026-12-12 (§97): "cohorts" and team sizes removed (owner rule §57.4: no cohorts).
+    title: 'Corporate NDT Training: On-Site SNT-TC-1A Courses for Crews',
     description:
-      'Corporate NDT training for inspection companies and asset owners: cohorts of 4-25 technicians trained and examined on-site under your SNT-TC-1A programme.',
+      'Corporate NDT training for inspection firms and asset owners: online theory, simulator practice, and practicals at your site under your SNT-TC-1A practice.',
   },
   // 2026-10-17: the Canada hub's title/meta live in src/data/canada-certification-2026-10.json
   // (one source with the React page and finalizeNaTrainingRoute, which renders it); the old
