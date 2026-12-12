@@ -215,8 +215,8 @@
     "country": "US",
     "genericTail": "^(?:ASNT Level III.*|.*Written Practices.*|.*Code Consulting.*|.*Level III.*|.*on SLA.*|Free Consultation)$",
     "titleMax": 60,
-    "descriptionTemplate": "NDT consulting for {sectors} work in {place}: written practices, procedure approval, examinations and audit support, on site or remote.",
-    "descriptionFallback": "NDT consulting for work in {place}: written practices, procedure approval, examinations and audit support, on site or remote. Quote on request.",
+    "descriptionTemplate": "NDT Level 3 consultant for {sectors} work in {place}: written practice, procedure approval, technician exams and audit support, remote or on site.",
+    "descriptionFallback": "NDT Level 3 consultant for work in {place}: written practice, procedure approval, technician exams and audit support, remote or on site. Quote on request.",
     "scopeLine": "This page covers NDT consulting for work in {place}. For the national service, a named Level III with written practice, procedure and audit support wherever your sites are, see [ASNT Level III consulting](/consulting/ndt-consulting-level-iii)."
   }
 }

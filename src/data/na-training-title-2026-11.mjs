@@ -24,5 +24,9 @@ export function naCityH1(label) {
 }
 
 export function naCityDescription(label) {
-  return `ASNT SNT-TC-1A Level I, II & III NDT training courses for ${label} employers and technicians — online or onsite at your facility. We reply within one business day.`;
+  // 2026-12-12 (§98): spelled-out "non-destructive testing", "classes" and numeral levels, the words the near-me
+  // searches use ("non destructive testing training near me" 1,350 US impressions/90d; the pages said only "NDT").
+  const a = `Non-destructive testing (NDT) classes and certification courses for ${label}: ASNT SNT-TC-1A Level 1, 2 and 3, online with practicals at your facility.`;
+  if (a.length <= 158) return a;
+  return `Non-destructive testing (NDT) classes and courses for ${label}: ASNT SNT-TC-1A Level 1, 2 and 3, online with practicals at your site.`;
 }

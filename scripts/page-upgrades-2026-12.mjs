@@ -185,6 +185,23 @@ export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
     if (built && !built.has(p) && !(createdPaths && createdPaths.has(p))) errs.push(`${w}: link target not built: ${href}`);
   }
   if (internal.size < 6) errs.push(`${w}: ${internal.size} internal link targets (6+)`);
+  // ERP guides (2026-12-12, CLAUDE.md §98): buyer guides around the ERP product pages at /erp/guides/{slug}.
+  // US ERP demand is national and on software terms; no city pages. ERP copy carries no numerals except in
+  // standards designations (§20.10), and states only features the product pages state.
+  if (rec.topic === 'erp-guide') {
+    if (!/^\/erp\/guides\/[a-z0-9-]+$/.test(rec.path || '')) errs.push(`${w}: ERP guides live at /erp/guides/{slug}`);
+    if (rec.kind !== 'guide' || !rec.create) errs.push(`${w}: ERP guides are kind "guide" with "create": true`);
+    if (!Array.isArray(rec.queries) || rec.queries.length < 3) errs.push(`${w}: list 3+ target search queries in "queries"`);
+    const ERP_STD = /\b(?:API|ASNT|ASME|ASTM|AWS|ISO(?:\/IEC)?|IEC|EN|SNT-TC-|CP-|B31\.|NACE|AMPP|CFR|NBIC|QW-|Section|Article|Part|Clause|Form|AS)\s?[-A-Z0-9./]*\d[-A-Z0-9./:]*/g;
+    const plain = `${rec.title} ${rec.description} ${rec.h1} ${all}`.replace(/&[a-z#0-9]+;/g, ' ').replace(ERP_STD, ' ');
+    const dm = plain.match(/.{0,40}\d.{0,30}/);
+    if (dm) errs.push(`${w}: numeral in ERP copy (only standards designations may carry digits): "${dm[0].trim()}"`);
+    const erpLinks = [...internal].filter((p) => /^\/(erp(\/|$)|ndt-inspection-software|inspection-management-software|best-ndt-reporting-software-2026|asset-integrity-management-software|ndt-erp-solution|resources\/)/.test(p));
+    if (erpLinks.length < 5) errs.push(`${w}: link 5+ ERP product, app, problem-guide or resource pages (found ${erpLinks.length})`);
+    if (![...internal].some((p) => /^\/erp\/apps\//.test(p))) errs.push(`${w}: link at least one /erp/apps/ page`);
+    if (/\b(SOC ?2|27001|AES-256|uptime|99\.\d|encrypt\w*|offline|Odoo|iOS|Android|native app|AI[- ]powered|blocks? (the )?(dispatch|assignment))\b/i.test(all)) errs.push(`${w}: unverified product claim (security, offline/mobile app, AI, dispatch blocking)`);
+    for (const s of sents(all)) if (/\b(Atlantis|the platform|the software|the system|the ERP)\b/i.test(s) && /\b(calculat\w+|comput\w+)\b[^.]{0,60}\b(corrosion rate|remaining life|risk|RBI|interval|fitness)/i.test(s) && !NEG.test(s)) errs.push(`${w}: calculation claim: "${s.slice(0, 120)}"`);
+  }
   // Training guides (2026-12-12, CLAUDE.md §96): new reference pages at /training-guides/{slug}.
   if (rec.topic === 'training-guide') {
     if (!/^\/training-guides\/[a-z0-9-]+$/.test(rec.path || '')) errs.push(`${w}: training guides live at /training-guides/{slug}`);
@@ -271,6 +288,12 @@ export function upgradeMain(rec) {
     const subject = encodeURIComponent(`Level III consulting - ${rec.service?.area || rec.h1}`.slice(0, 120));
     cta = `<section data-page-upgrade-cta="2026-12"><h2>Talk to a Level III about your program</h2><p>Send your written practice, the procedures in use, the codes and customer specifications you work to, and what prompted the review (an audit, a new contract, a finding). The work is remote, with a site visit only where it is needed; we reply within one business day with a scope and the next step.</p><p><a href="/contact?service=consulting&amp;subject=${subject}">Ask for a Level III consulting quote</a> or email info@atlantisndt.com.</p></section>`;
   }
+  if (rec.topic === 'erp-guide') {
+    const subject = encodeURIComponent(`ERP demo - ${rec.h1}`.slice(0, 120));
+    const others = [...loadUpgradeRecords().values()].filter((r) => r.topic === 'erp-guide' && r.path !== rec.path).sort((x, y) => x.path.localeCompare(y.path));
+    const more = others.length ? `<section data-erp-guides="2026-12"><h2>More guides for inspection and testing companies</h2><ul>${others.map((r) => `<li><a href="${r.path}">${esc(r.h1)}</a></li>`).join('')}<li><a href="/erp/solutions">Problems the Atlantis ERP solves</a></li></ul></section>` : '';
+    cta = `<section data-page-upgrade-cta="2026-12"><h2>See it with your own records</h2><p>Atlantis ERP is business software for inspection, testing and field service companies, configured to the way your company already works. Tell us how you track this today and what goes wrong; we reply within one business day and show the workflow on a demo. Demo and quote on request.</p><p><a href="/contact?service=erp&amp;subject=${subject}">Request an ERP demo</a> or email info@atlantisndt.com.</p></section>${more}`;
+  }
   if (rec.topic === 'training-guide') {
     const subject = encodeURIComponent(`Training enquiry - ${rec.h1}`.slice(0, 120));
     cta = `<section data-page-upgrade-cta="2026-12"><h2>Train with an ASNT Level III</h2><p>Atlantis NDT theory is self-paced online with ASNT NDT Level III question-and-answer support, and practicals run in the Practical NDT simulator and in person at the employer's facility under a written practice built on ASNT SNT-TC-1A. Tell us who the training is for and which methods and levels you need; we reply within one business day.</p><p><a href="/contact?service=training&amp;subject=${subject}">Ask about NDT training</a> or email info@atlantisndt.com.</p></section>${relatedGuidesHtml(rec)}`;
@@ -325,7 +348,7 @@ function schemaFor(rec) {
     name: rec.service.name || rec.h1, serviceType: 'NDT Level III consulting', description: rec.description, url,
     provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
     ...(rec.service.area ? { areaServed: { '@type': 'City', name: rec.service.area } } : {}) });
-  if (rec.topic === 'training-guide') out.push({ '@context': 'https://schema.org', '@type': 'Article', '@id': `${url}#article`, headline: rec.title,
+  if (rec.topic === 'training-guide' || rec.topic === 'erp-guide') out.push({ '@context': 'https://schema.org', '@type': 'Article', '@id': `${url}#article`, headline: rec.title,
     description: rec.description, url, inLanguage: 'en', datePublished: rec.reviewed, dateModified: rec.reviewed,
     author: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
     publisher: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' }, mainEntityOfPage: url });

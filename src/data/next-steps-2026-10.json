@@ -352,6 +352,18 @@
         [
           "/resources/ndt-software-buyer-checklist",
           "NDT software buyer checklist"
+        ],
+        [
+          "/erp/guides/ndt-certification-tracking-spreadsheet-vs-software",
+          "NDT certification tracking: spreadsheet or software?"
+        ],
+        [
+          "/erp/guides/ndt-equipment-calibration-records-log-vs-software",
+          "NDT equipment calibration records: log or software?"
+        ],
+        [
+          "/erp/guides/ndt-quote-to-cash-time-expense-billing",
+          "NDT quote to cash: time, expense and billing rates"
         ]
       ]
     },
@@ -388,6 +400,18 @@
         [
           "/contact?service=erp&subject=ERP%20demo%20request",
           "Request an ERP demo on a workflow like yours"
+        ],
+        [
+          "/erp/guides/ndt-certification-tracking-spreadsheet-vs-software",
+          "NDT certification tracking: spreadsheet or software?"
+        ],
+        [
+          "/erp/guides/ndt-equipment-calibration-records-log-vs-software",
+          "NDT equipment calibration records: log or software?"
+        ],
+        [
+          "/erp/guides/ndt-quote-to-cash-time-expense-billing",
+          "NDT quote to cash: time, expense and billing rates"
         ]
       ]
     },
@@ -2774,6 +2798,246 @@
         [
           "/radiation-safety-training-usa",
           "Radiation safety training requirements in the US: 10 CFR 34.43, IRRSP and state rules"
+        ]
+      ]
+    },
+    "/erp/apps/certificates": {
+      "h": "Buyer guides for this part of the business",
+      "p": "Deciding whether the certification tracker should stay in a spreadsheet? These guides compare the options and show the move step by step.",
+      "links": [
+        [
+          "/erp/guides/ndt-certification-tracking-spreadsheet-vs-software",
+          "NDT certification tracking: spreadsheet or software?"
+        ],
+        [
+          "/erp/guides/ndt-software-for-in-house-ndt-departments",
+          "NDT software for in-house NDT departments"
+        ],
+        [
+          "/erp/guides/ndt-equipment-calibration-records-log-vs-software",
+          "NDT equipment calibration records: log or software?"
+        ]
+      ]
+    },
+    "/erp/apps/asset-management": {
+      "h": "Buyer guides for this part of the business",
+      "p": "Guides on what a calibration record has to show, when a log is enough and what the plant owner expects from a contractor's records.",
+      "links": [
+        [
+          "/erp/guides/ndt-equipment-calibration-records-log-vs-software",
+          "NDT equipment calibration records: log or software?"
+        ],
+        [
+          "/erp/guides/inspection-contractor-software-vs-owner-idms",
+          "Contractor software and the owner's IDMS: who holds what"
+        ],
+        [
+          "/erp/guides/ndt-software-for-in-house-ndt-departments",
+          "NDT software for in-house NDT departments"
+        ]
+      ]
+    },
+    "/erp/apps/maintenance": {
+      "h": "Buyer guides for this part of the business",
+      "p": "Guides on calibration records and checkout for inspection equipment.",
+      "links": [
+        [
+          "/erp/guides/ndt-equipment-calibration-records-log-vs-software",
+          "NDT equipment calibration records: log or software?"
+        ],
+        [
+          "/erp/guides/ndt-software-for-in-house-ndt-departments",
+          "NDT software for in-house NDT departments"
+        ]
+      ]
+    },
+    "/erp/apps/timesheets": {
+      "h": "Buyer guides for this part of the business",
+      "p": "How timecards, expenses and billing rates connect from the quotation to the paid invoice.",
+      "links": [
+        [
+          "/erp/guides/ndt-quote-to-cash-time-expense-billing",
+          "NDT quote to cash: time, expense and billing rates"
+        ],
+        [
+          "/erp/guides/ndt-certification-tracking-spreadsheet-vs-software",
+          "NDT certification tracking: spreadsheet or software?"
+        ]
+      ]
+    },
+    "/erp/apps/expenses": {
+      "h": "Buyer guides for this part of the business",
+      "p": "How per diem, mileage and equipment charges travel from the field to the invoice.",
+      "links": [
+        [
+          "/erp/guides/ndt-quote-to-cash-time-expense-billing",
+          "NDT quote to cash: time, expense and billing rates"
+        ]
+      ]
+    },
+    "/erp/apps/invoicing": {
+      "h": "Buyer guides for this part of the business",
+      "p": "Where money leaks between the field ticket and the invoice, and how to close each gap.",
+      "links": [
+        [
+          "/erp/guides/ndt-quote-to-cash-time-expense-billing",
+          "NDT quote to cash: time, expense and billing rates"
+        ]
+      ]
+    },
+    "/erp/apps/quotations": {
+      "h": "Buyer guides for this part of the business",
+      "p": "How the rate schedule in a quotation becomes the timecard, the expense claim and the invoice.",
+      "links": [
+        [
+          "/erp/guides/ndt-quote-to-cash-time-expense-billing",
+          "NDT quote to cash: time, expense and billing rates"
+        ]
+      ]
+    },
+    "/erp/apps/ndt-reports": {
+      "h": "Buyer guides for this part of the business",
+      "p": "What a contractor hands to the plant owner after a job, and how in-house departments tie reports to parts and work orders.",
+      "links": [
+        [
+          "/erp/guides/inspection-contractor-software-vs-owner-idms",
+          "Contractor software and the owner's IDMS: who holds what"
+        ],
+        [
+          "/erp/guides/ndt-software-for-in-house-ndt-departments",
+          "NDT software for in-house NDT departments"
+        ]
+      ]
+    },
+    "/erp/apps/procedures": {
+      "h": "Buyer guides for this part of the business",
+      "p": "How an in-house NDT department keeps procedures, certifications and calibration in one place.",
+      "links": [
+        [
+          "/erp/guides/ndt-software-for-in-house-ndt-departments",
+          "NDT software for in-house NDT departments"
+        ],
+        [
+          "/erp/guides/ndt-certification-tracking-spreadsheet-vs-software",
+          "NDT certification tracking: spreadsheet or software?"
+        ]
+      ]
+    },
+    "/erp/solutions": {
+      "h": "Buyer guides for this part of the business",
+      "p": "Longer guides that compare the spreadsheet with a system, topic by topic.",
+      "links": [
+        [
+          "/erp/guides/ndt-certification-tracking-spreadsheet-vs-software",
+          "NDT certification tracking: spreadsheet or software?"
+        ],
+        [
+          "/erp/guides/ndt-equipment-calibration-records-log-vs-software",
+          "NDT equipment calibration records: log or software?"
+        ],
+        [
+          "/erp/guides/ndt-quote-to-cash-time-expense-billing",
+          "NDT quote to cash: time, expense and billing rates"
+        ],
+        [
+          "/erp/guides/inspection-contractor-software-vs-owner-idms",
+          "Contractor software and the owner's IDMS: who holds what"
+        ],
+        [
+          "/erp/guides/ndt-software-for-in-house-ndt-departments",
+          "NDT software for in-house NDT departments"
+        ]
+      ]
+    },
+    "/asset-integrity-management-software": {
+      "h": "Buyer guides for this part of the business",
+      "p": "How the contractor's business system and the owner's inspection data management system fit together.",
+      "links": [
+        [
+          "/erp/guides/inspection-contractor-software-vs-owner-idms",
+          "Contractor software and the owner's IDMS: who holds what"
+        ],
+        [
+          "/erp/guides/ndt-equipment-calibration-records-log-vs-software",
+          "NDT equipment calibration records: log or software?"
+        ]
+      ]
+    },
+    "/ndt-inspection-software": {
+      "h": "Buyer guides for this part of the business",
+      "p": "Topic guides for the records buyers ask about most.",
+      "links": [
+        [
+          "/erp/guides/ndt-certification-tracking-spreadsheet-vs-software",
+          "NDT certification tracking: spreadsheet or software?"
+        ],
+        [
+          "/erp/guides/ndt-equipment-calibration-records-log-vs-software",
+          "NDT equipment calibration records: log or software?"
+        ],
+        [
+          "/erp/guides/ndt-quote-to-cash-time-expense-billing",
+          "NDT quote to cash: time, expense and billing rates"
+        ],
+        [
+          "/erp/guides/ndt-software-for-in-house-ndt-departments",
+          "NDT software for in-house NDT departments"
+        ],
+        [
+          "/erp/guides/inspection-contractor-software-vs-owner-idms",
+          "Contractor software and the owner's IDMS: who holds what"
+        ]
+      ]
+    },
+    "/inspection-management-software": {
+      "h": "Buyer guides for this part of the business",
+      "p": "Topic guides for the records buyers ask about most.",
+      "links": [
+        [
+          "/erp/guides/ndt-quote-to-cash-time-expense-billing",
+          "NDT quote to cash: time, expense and billing rates"
+        ],
+        [
+          "/erp/guides/ndt-certification-tracking-spreadsheet-vs-software",
+          "NDT certification tracking: spreadsheet or software?"
+        ],
+        [
+          "/erp/guides/ndt-equipment-calibration-records-log-vs-software",
+          "NDT equipment calibration records: log or software?"
+        ],
+        [
+          "/erp/guides/inspection-contractor-software-vs-owner-idms",
+          "Contractor software and the owner's IDMS: who holds what"
+        ]
+      ]
+    },
+    "/erp/solutions/expired-technician-certifications": {
+      "h": "Buyer guides for this part of the business",
+      "p": "The comparison and the migration plan in full.",
+      "links": [
+        [
+          "/erp/guides/ndt-certification-tracking-spreadsheet-vs-software",
+          "NDT certification tracking: spreadsheet or software?"
+        ]
+      ]
+    },
+    "/erp/solutions/equipment-past-calibration": {
+      "h": "Buyer guides for this part of the business",
+      "p": "What the record must show and what to do when an instrument fails its check.",
+      "links": [
+        [
+          "/erp/guides/ndt-equipment-calibration-records-log-vs-software",
+          "NDT equipment calibration records: log or software?"
+        ]
+      ]
+    },
+    "/erp/solutions/work-done-not-invoiced": {
+      "h": "Buyer guides for this part of the business",
+      "p": "The whole chain from quotation to invoice, with the rate structure.",
+      "links": [
+        [
+          "/erp/guides/ndt-quote-to-cash-time-expense-billing",
+          "NDT quote to cash: time, expense and billing rates"
         ]
       ]
     }

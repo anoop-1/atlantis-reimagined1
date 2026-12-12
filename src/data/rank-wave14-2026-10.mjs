@@ -106,8 +106,12 @@ export function sectorTail(data, tail) {
 }
 
 export function consultingCityTitle(data, place, tail) {
+  // 2026-12-12 (§98): the title names the "Level 3 consultant" people search for ("ndt level 3 consultant" 1,032 US
+  // impressions/90d, "ndt level 3 consulting services" 851; "Level 3" was in 19% of these titles). Sectors stay in
+  // the H1 and the description.
   const base = `NDT Consulting in ${place.place}`;
   const max = data.consultingCity.titleMax;
+  for (const t of [`${base} | ASNT Level 3 Consultant`, `${base} | Level 3 Consultant`, `${base} | NDT Level 3`]) if (t.length <= max) return t;
   if (tail) {
     const parts = tail.split(',').map((x) => x.trim()).filter(Boolean);
     for (let n = parts.length; n >= 1; n--) {
@@ -141,7 +145,7 @@ export function consultingCityDescription(data, place, tail) {
   if (sectors) candidates.push(c.descriptionTemplate.replace('{place}', place.place).replace('{sectors}', sectors));
   if (first && first !== sectors) candidates.push(c.descriptionTemplate.replace('{place}', place.place).replace('{sectors}', first));
   candidates.push(c.descriptionFallback.replace('{place}', place.place));
-  candidates.push(`NDT consulting for work in ${place.place}: written practices, procedure approval, examinations and audit support. Quote on request.`);
+  candidates.push(`NDT Level 3 consultant for work in ${place.place}: written practice, procedure approval, technician exams and audit support. Quote on request.`);
   return candidates.find((d) => d.length <= 155) || candidates[candidates.length - 1];
 }
 

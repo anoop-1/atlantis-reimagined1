@@ -33,7 +33,7 @@ export default function ProductVideoBlock() {
         ) : (
           <button type="button" className="group absolute inset-0 h-full w-full" aria-label={`Play video: ${v.name}`}
             onClick={() => { setPlaying(true); trackEngagement("product_video_play", { video: v.youtubeId, page_path: path }); }}>
-            <img src={`https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg`} alt="" loading="lazy" className="h-full w-full object-cover opacity-90 group-hover:opacity-100" />
+            <img src={`https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg`} alt={v.name} loading="lazy" className="h-full w-full object-cover opacity-90 group-hover:opacity-100" />
             <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary px-6 py-4 text-lg font-semibold text-primary-foreground shadow-lg">▶ Play</span>
           </button>
         )}
