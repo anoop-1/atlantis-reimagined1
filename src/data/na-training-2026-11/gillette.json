@@ -1,0 +1,15 @@
+{
+  "slug": "gillette",
+  "lat": 44.29,
+  "lng": -105.5,
+  "localContext": "Gillette is the hub of the Powder River Basin's surface coal mines, including Peabody's North Antelope Rochelle Mine to the south and the Black Thunder Mine near Wright, run for Core Natural Resources. Draglines, shovels, haul trucks and conveyors need constant weld repair and crack checks. Basin Electric's Dry Fork Station and the PacifiCorp-operated Wyodak plant add boiler and piping outages, and basin oilfield work adds more. AWS D1.1 and owner specifications drive most of it, so VT, MT and UT lead.",
+  "certPathwayNote": "Gillette employers certify NDT technicians under their own written practice based on ASNT SNT-TC-1A: they set training and experience hours, give the general, specific and practical examinations and the vision tests, and sign the certification. Mine operators and utilities often audit contractor records against their own specifications. ASNT central certification suits technicians who move between employers across the region.",
+  "salaryFrom": "casper",
+  "siblings": [
+    "casper",
+    "cheyenne",
+    "billings",
+    "williston",
+    "denver"
+  ]
+}

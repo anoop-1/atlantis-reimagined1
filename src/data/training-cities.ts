@@ -7941,6 +7941,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "salt-lake-city", label: "Salt Lake City" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "gillette",
+    city: "Gillette",
+    country: "USA",
+    lat: 44.29, lng: -105.5,
+    localContext:
+      "Gillette is the hub of the Powder River Basin's surface coal mines, including Peabody's North Antelope Rochelle Mine to the south and the Black Thunder Mine near Wright, run for Core Natural Resources. Draglines, shovels, haul trucks and conveyors need constant weld repair and crack checks. Basin Electric's Dry Fork Station and the PacifiCorp-operated Wyodak plant add boiler and piping outages, and basin oilfield work adds more. AWS D1.1 and owner specifications drive most of it, so VT, MT and UT lead.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Gillette employers certify NDT technicians under their own written practice based on ASNT SNT-TC-1A: they set training and experience hours, give the general, specific and practical examinations and the vision tests, and sign the certification. Mine operators and utilities often audit contractor records against their own specifications. ASNT central certification suits technicians who move between employers across the region.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 62,000–88,000/year",
+      levelIII: "USD 105,000–148,000/year",
+      usdReference: "USD 62,000–88,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "casper", label: "Casper" },
+      { slug: "cheyenne", label: "Cheyenne" },
+      { slug: "billings", label: "Billings" },
+      { slug: "williston", label: "Williston" },
+      { slug: "denver", label: "Denver" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────

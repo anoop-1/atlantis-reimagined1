@@ -78,7 +78,7 @@ const CITY_OVERRIDE = {
   'greenville-south-carolina': 'charlotte', 'wilmington-north-carolina': 'north-charleston', raleigh: 'charlotte', fayetteville: 'charlotte', aiken: 'atlanta',
   richmond: 'norfolk', lynchburg: 'norfolk', 'newport-news': 'norfolk', savannah: 'jacksonville',
   // West and Mountain
-  tucson: 'phoenix', reno: 'san-francisco', 'colorado-springs': 'denver', ogden: 'salt-lake-city', farmington: 'denver', hobbs: 'fort-worth', casper: 'denver',
+  tucson: 'phoenix', reno: 'san-francisco', 'colorado-springs': 'denver', ogden: 'salt-lake-city', farmington: 'denver', hobbs: 'fort-worth', casper: 'denver', gillette: 'billings',
   spokane: 'seattle', tacoma: 'seattle', richland: 'spokane', billings: 'denver', williston: 'billings', 'idaho-falls': 'salt-lake-city', fairbanks: 'anchorage',
   // New England, Great Lakes
   'east-hartford': 'boston', groton: 'boston', providence: 'boston', 'portsmouth-new-hampshire': 'boston', 'bath-maine': 'boston', duluth: 'minneapolis',

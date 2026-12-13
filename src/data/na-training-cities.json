@@ -209,6 +209,7 @@
     "new-haven": ["New Haven","CT","USA","city"],
     "worcester": ["Worcester","MA","USA","city"],
     "gulfport-mississippi": ["Gulfport","MS","USA","city"],
-    "cheyenne": ["Cheyenne","WY","USA","city"]
+    "cheyenne": ["Cheyenne","WY","USA","city"],
+    "gillette": ["Gillette","WY","USA","city"]
   }
 }

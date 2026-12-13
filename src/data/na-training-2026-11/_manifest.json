@@ -89,6 +89,7 @@
     "roanoke": ["Roanoke", "VA", "USA", "virginia"],
     "new-haven": ["New Haven", "CT", "USA", "connecticut"],
     "worcester": ["Worcester", "MA", "USA", "massachusetts"],
-    "cheyenne": ["Cheyenne", "WY", "USA", "wyoming"]
+    "cheyenne": ["Cheyenne", "WY", "USA", "wyoming"],
+    "gillette": ["Gillette", "WY", "USA", "wyoming"]
   }
 }
