@@ -66,7 +66,7 @@ const INTENT_FIELDS: Record<string, IntentField[]> = {
    // Inspection RFQ: method, asset, code, scope, location, timeline. No uploads:
    // the site has no secure file store, so drawings follow by email reply.
    inspection: [
-      { name: "method", label: "Method(s)", options: ["UT thickness / corrosion mapping", "PAUT / TOFD", "API 653 tank NDE (MFL / UT)", "MT / PT / VT", "RT", "Not sure yet"] },
+      { name: "method", label: "Method(s)", options: ["UT thickness / corrosion mapping", "PAUT / TOFD", "API 653 tank NDE (MFL / UT)", "MT / PT / VT", "Not sure yet"] },
       { name: "assetType", label: "Asset or component", placeholder: "e.g. pressure vessels, piping circuits, AST floor" },
       { name: "standard", label: "Code or standard", placeholder: "e.g. API 510, API 570, API 653, ASME VIII, AWS D1.1" },
       { name: "scope", label: "Scope / quantity", placeholder: "e.g. 3 tanks, 40 welds, 120 CMLs" },

@@ -46,7 +46,6 @@ export const NA_KEYWORD_H1 = {
   '/eddy-current-tube-inspection': 'Heat Exchanger Tube Inspection Services: Eddy Current, RFT and IRIS',
   '/magnetic-particle-testing': 'Magnetic Particle Testing and Magnetic Particle Inspection (MT / MPI)',
   '/penetrant-testing': 'Liquid Penetrant Testing and Dye Penetrant Inspection (PT and FPI)',
-  '/radiographic-testing': 'Radiographic Testing (RT): Industrial X-Ray, Gamma and Digital Radiography',
   '/magnetic-flux-leakage-testing': 'MFL Inspection: Magnetic Flux Leakage Testing for Tank Floors and Pipelines',
   '/services/mfl-pipeline-inspection': 'MFL Corrosion Inspection for Pipelines: In-Line Tools and Dig Verification',
   '/pipeline-inspection-services': 'Pipeline Integrity Inspection and Piping NDT: ILI Verification, UT, PAUT and CUI',

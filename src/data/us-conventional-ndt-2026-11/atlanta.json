@@ -138,34 +138,6 @@
           "a": "Yes. Atlantis offers PT Level 1 and Level 2 courses with simulator practice and practice questions. Under SNT-TC-1A the employer certifies its technicians, so the course supports your written practice and does not replace it."
         }
       ]
-    },
-    "rt": {
-      "title": "Radiographic Testing (RT) Alternatives in Atlanta, GA",
-      "description": "Atlantis does not perform radiography in the US. See UT as an alternative, Level III radiograph review and RT training for Atlanta, Georgia. Get a quote.",
-      "h1": "Radiographic Testing (RT) Options in Atlanta, Georgia",
-      "html": "<p>If you searched for radiographic testing in Atlanta, one point comes first. Atlantis does not perform radiographic testing on any Atlanta project, or anywhere else in the United States. Industrial radiography here is a licensed activity, controlled under the Nuclear Regulatory Commission's rules in 10 CFR Part 34 or the equivalent rules of an Agreement State, and it is not a service we offer. This page explains what we can do for an Atlanta project that calls for radiographic examination, and where each option fits.</p>\n\n<h2>Ultrasonic testing as the volumetric alternative</h2>\n<p>For many welds, ultrasonic examination finds the same internal flaws that radiography finds, with no radiation and no exclusion zone, which suits busy Atlanta plants, airport facilities and building sites. <a href=\"/ultrasonic-testing-atlanta\">Ultrasonic testing in Atlanta</a> covers angle-beam weld examination and thickness work. The substitution is not automatic. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 has its own acceptance criteria for ultrasonic examination of groove welds, and ASME Section VIII allows ultrasonic examination in place of radiography only under specific conditions.</p>\n<p>That is why the change is agreed with the owner, the engineer and, for code work, the authorized inspector before the job begins. We can help prepare the technical basis, which lists the weld geometry, material, thickness and the code clause relied on, so the decision is documented and not improvised in the field.</p>\n\n<h2>ASNT Level III radiograph review without a radiation licence</h2>\n<p>Reviewing a radiograph needs no source, so it needs no radiation licence. An ASNT Level III from Atlantis reviews film or digital images and technique sheets against ASME Section V Article 2 and the construction code, gives a second read on disputed indications, and checks that density, sensitivity and image quality indicators meet the requirement. We can also review an RT contractor's procedure and written practice. The Level III is Anoop Rayavarapu, ASNT NDT Level III in UT, RT, MT, PT and VT. The work is done from the records, so travel is rarely needed, and the report sets out what was reviewed and what was found.</p>\n<p>This service suits owners who receive radiographs from a contractor and want an independent opinion before accepting a weld, and contractors who want their own procedure checked against the code before a bid. Our <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting page</a> describes how a review engagement is set up.</p>\n\n<h2>Surface methods that complement UT and review</h2>\n<p>Radiography and ultrasonic testing both look through the volume of a weld. Surface cracks and toe flaws are better found by <a href=\"/magnetic-particle-testing-atlanta\">magnetic particle testing in Atlanta</a> for steel and <a href=\"/penetrant-testing-atlanta\">penetrant testing in Atlanta</a> for stainless steel and aluminum. A weld package that pairs UT for the volume with MT or PT for the surface often covers the same ground that radiography plus visual examination would.</p>\n\n<h2>RT training and written practice</h2>\n<p>Technicians who need to understand radiography theory can study it with our <a href=\"/radiographic-testing-level-2-course\">RT Level 2 course</a>, which covers the physics, film and image quality, and interpretation against code. Practical exposure work and any radiation safety qualification are arranged by the employer under its licence, and certification is awarded by the employer under its written practice. The <a href=\"/ndt-training-atlanta\">NDT training page for Atlanta</a> explains how the pieces fit together, and our <a href=\"/ndt-written-practice-development\">written practice development</a> service helps employers set the program up.</p>\n\n<h2>How to ask for what you need</h2>\n<p>Tell us the weld type, material, thickness, the code and edition, and whether the contract requires radiography or only a volumetric method. We will say plainly whether UT is a credible route, whether a radiograph review is what you need, or whether you should go to a licensed radiography contractor. <a href=\"/contact?service=inspection&amp;subject=RT%20alternatives%20-%20Atlanta%2C%20GA\">Request a quote for Atlanta</a> and we reply within one business day. Technicians for any field work are mobilized to your site, since Atlantis has no office in Atlanta.</p>",
-      "faq": [
-        {
-          "q": "Is radiographic testing available through Atlantis in Atlanta?",
-          "a": "No. Atlantis does not perform radiography at any US site, Atlanta included. It is a licensed activity under 10 CFR Part 34 or the rules of an Agreement State, and we do not offer it. Instead, the available services are UT, radiograph review and RT training."
-        },
-        {
-          "q": "Can ultrasonic testing be used instead of RT on my weld?",
-          "a": "It can be, where the construction code and the owner permit it. Provisions exist in ASME B31.3, API 1104, AWS D1.1 and, under conditions, ASME Section VIII. The change is agreed in advance with the owner, engineer and authorized inspector."
-        },
-        {
-          "q": "Can a Level III review radiographs made by another contractor?",
-          "a": "Yes. An ASNT Level III can review film or digital images and technique sheets against ASME Section V Article 2 and the construction code, give a second read on disputed indications, and review the contractor's procedure and written practice."
-        },
-        {
-          "q": "Where can my technicians learn radiographic testing theory?",
-          "a": "An RT Level 2 course from Atlantis covers theory and interpretation. Practical exposure work and radiation safety qualification are arranged by the employer under its licence, and the employer certifies its own personnel under its written practice."
-        },
-        {
-          "q": "Will you recommend a radiography contractor in Atlanta?",
-          "a": "No. We do not name or recommend radiography contractors. If your contract requires radiography, choose a contractor that holds the proper licence for your state and verify their credentials and procedure before work starts."
-        }
-      ]
     }
   }
 }

@@ -57,7 +57,7 @@ export default {
         'Radiographic testing is a conventional method, and many construction codes still name it for butt welds. Atlantis does not perform radiography in the United States. Industrial radiography with radioactive sources is licensed by the NRC under 10 CFR Part 34 or by an Agreement State under equivalent rules, and X-ray equipment is registered with the state radiation program, so the exposures are made by the owner’s licensed radiography contractor.',
         'What we add is review. An ASNT NDT Level III in RT can check the contractor’s technique, image quality indicators and interpretation against the acceptance criteria before a weld is accepted or cut out. Where the code allows it, shear-wave UT can replace some radiography and keep other crafts working, because it needs no exclusion zone; B31.3 lets the random examination of circumferential butt welds be ultrasonic or radiographic.',
       ],
-      links: [['/report-validation', 'Independent radiograph and report review'], ['/radiographic-testing', 'Radiographic testing explained']],
+      links: [['/report-validation', 'Independent radiograph and report review'], ['/blog/radiographic-testing-complete-guide', 'Radiographic testing explained']],
     },
     {
       id: 'method-selection',

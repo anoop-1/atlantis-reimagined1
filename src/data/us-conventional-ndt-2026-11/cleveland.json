@@ -147,34 +147,6 @@
      "a": "Send the component list, the code or specification, the materials involved and your dates through the quote link on this page. We reply within one business day and confirm scope, materials and travel."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing Alternatives in Cleveland, OH | RT",
-   "description": "Atlantis does not perform radiography in the US. For Cleveland, UT, ASNT Level III review of radiographs and RT training are available. Ask for a quote.",
-   "h1": "Radiographic Testing (RT) in Cleveland, Ohio: What Atlantis Offers",
-   "html": "<p>Atlantis NDT does not perform radiographic testing in the United States, including in Cleveland. Industrial radiography is a licensed activity governed by Nuclear Regulatory Commission rules (10 CFR Part 34) or the equivalent rules of an Agreement State, and Atlantis does not provide it. If you came here looking for radiography in northeast Ohio, this page explains the related work Atlantis can do and how to scope it.</p>\n<h2>UT as the volumetric alternative on Cleveland welds</h2>\n<p>Many of the questions people try to answer with radiography, such as whether a weld has lack of fusion, slag or cracking, can also be addressed by ultrasonic examination where the construction code and the owner permit. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 sets its own acceptance criteria for ultrasonic examination of groove welds, and ASME Section VIII allows UT in place of RT only under specific conditions. The substitution is agreed with the owner, the engineer and, for code work, the authorized inspector before the job, and it is written into the procedure. Atlantis technicians travel to Cleveland sites for <a href=\"/ultrasonic-testing-cleveland\">ultrasonic testing in Cleveland</a>, covering weld examination and thickness surveys.</p>\n<p>On a working mill or terminal, UT has a practical benefit: it needs no exclusion zone, so neighboring crews keep working. The same visit can add <a href=\"/magnetic-particle-testing-cleveland\">magnetic particle inspection in Cleveland</a> or <a href=\"/penetrant-testing-cleveland\">liquid penetrant testing in Cleveland</a> to cover the weld surface.</p>\n<h2>ASNT Level III radiography services without a radiation license</h2>\n<p>Some radiography work involves no radiation at all. Atlantis reviews radiographs, whether film or digital images, and their technique sheets against ASME Section V Article 2 and the construction code. An ASNT Level III can give a second read on disputed indications, check image quality and coverage, and review an RT contractor's procedure and written practice. Reviews are done by Anoop Rayavarapu, who is ASNT NDT Level III in UT, RT, MT, PT and VT.</p>\n<p>Owners in the Cleveland area who receive radiographs from a contractor, or who are preparing for a customer or regulatory audit, often want an independent opinion before accepting welds or filing records. Arrange it through <a href=\"/consulting/ndt-consulting-level-iii\">outsourced Level III consulting</a>, or through <a href=\"/ndt-written-practice-development\">written practice development</a> if the question is the contractor's qualification program. The <a href=\"/inspection-services-ohio\">Ohio inspection services page</a> shows the wider scope.</p>\n<h2>Radiography theory training</h2>\n<p>Technicians who want to understand radiographic testing, from image quality to interpretation, can study the theory in the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a>. Exposure work is a separate matter that depends on licensing and radiation safety training through the employer, so Atlantis training here covers the subject itself. The <a href=\"/ndt-training-cleveland\">Cleveland NDT training page</a> explains the course path, and employers certify their own technicians under SNT-TC-1A.</p>\n<h2>Scoping your Cleveland job</h2>\n<p>Send the weld list, the code and the reason radiography was asked for through the <a href=\"/contact?service=inspection&subject=RT%20alternatives%20-%20Cleveland%2C%20OH\">Cleveland inspection quote request</a>. We answer within one business day and say plainly which parts we can do, which depend on a licensed radiography contractor, and where UT or Level III review closes the gap. Atlantis has no office in Cleveland, so crews are mobilized to your site for the agreed scope.</p>",
-   "faq": [
-    {
-     "q": "Is radiography part of what Atlantis does in Cleveland?",
-     "a": "No. Atlantis does not perform radiography in the United States. Industrial radiography is licensed under NRC rules (10 CFR Part 34) or Agreement State equivalents, and it is not a service we offer in Cleveland."
-    },
-    {
-     "q": "Can ultrasonic testing stand in for radiography on my welds?",
-     "a": "Sometimes. ASME B31.3, API 1104 and AWS D1.1 provide for ultrasonic examination, but substitution is agreed in advance with the owner, the engineer and, for code work, the authorized inspector, then written into the procedure."
-    },
-    {
-     "q": "What radiography-related review can an ASNT Level III do without a source?",
-     "a": "A Level III can review radiographs and technique sheets against ASME Section V Article 2 and the construction code, give a second read on disputed indications and review an RT contractor's procedure and written practice."
-    },
-    {
-     "q": "Can Atlantis name a radiography contractor in Ohio?",
-     "a": "No. We do not recommend radiography contractors. If your work needs radiography, verify the contractor's license with the state radiation control program and ask to see their written practice and procedures."
-    },
-    {
-     "q": "Can my technicians study radiography theory with Atlantis?",
-     "a": "Yes. The radiographic testing Level 2 course covers theory online. Hands-on exposure depends on licensing and radiation safety training through your employer, which certifies its technicians under SNT-TC-1A."
-    }
-   ]
   }
  }
 }

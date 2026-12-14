@@ -136,36 +136,6 @@ export const METHOD_PAGES = [
     ],
   },
   {
-    path: `${ADV}/digital-radiography`,
-    group: 'advanced',
-    navLabel: 'Digital and computed radiography',
-    title: 'Digital and Computed Radiography (DR and CR) Services',
-    description: 'Filmless radiography: computed radiography (CR) and digital detector arrays (DR) for welds and corrosion, to ASME Section V and ASTM E2698/E2033.',
-    h1: 'Digital and computed radiography (DR and CR)',
-    eyebrow: 'Advanced NDT',
-    intro: 'Digital radiography keeps everything radiography is good at, a permanent image of volumetric flaws and wall loss, and removes the film, the darkroom and the chemicals. Computed radiography uses reusable phosphor plates read by a scanner; digital detector arrays produce the image directly. Both give images that can be measured on screen, enhanced, archived and shared with the client the same day.',
-    sections: [
-      { id: 'which', h: 'CR or DR?', p: [
-        'Computed radiography (CR) plates are flexible and can be wrapped around pipe like film, which makes CR a straightforward replacement for film in weld radiography and profile radiography of small-bore pipe.',
-        'Digital detector arrays (DDA, often called DR) give the image in seconds and usually need less exposure. They suit corrosion and erosion profiling on insulated or uninsulated lines, valve and fitting checks, and production work where throughput matters.',
-      ] },
-      { id: 'quality', h: 'Image quality is demonstrated, not assumed', p: 'Every digital technique has to show it meets the image quality the code requires: image quality indicators, basic spatial resolution and normalised signal-to-noise ratio are recorded on each exposure. The procedure states the detector, the qualification of the system and the image-quality values achieved.' },
-      { id: 'uses', h: 'Typical applications', list: [
-        'Weld radiography on piping and pressure equipment to the construction code.',
-        'Profile radiography for corrosion under insulation without stripping the insulation.',
-        'Erosion checks at bends, tees and reducers.',
-        'Castings and valve bodies.',
-      ] },
-    ],
-    codes: ['ASME Section V, Article 2 (radiographic examination), including the computed and digital radiography appendices', 'ASTM E2033 and ASTM E2445/E2446 (computed radiography practice and system qualification)', 'ASTM E2698 (radiographic examination using digital detector arrays)', 'ISO 17636-2 (radiographic testing of welds with digital detectors)'],
-    deliverables: ['Digital images in a viewable archive format with the interpretation', 'Image-quality records for every exposure', 'Wall-thickness or flaw report against the client acceptance criteria'],
-    industries: ['Refining and petrochemical', 'Oil and gas production and pipelines', 'Power generation', 'Fabrication shops'],
-    related: [['/radiographic-testing', 'Radiographic testing services'], ['/inspection/corrosion-under-insulation-inspection', 'Corrosion under insulation inspection'], ['/inspection/piping-circuit-inspection-cml', 'Piping circuit inspection and CMLs']],
-    faqs: [
-      { q: 'Is digital radiography accepted by ASME?', a: 'Yes. ASME Section V, Article 2 includes requirements for computed radiography and digital detector radiography, provided the procedure and image quality meet the article’s requirements.' },
-    ],
-  },
-  {
     path: `${ADV}/pulsed-eddy-current`,
     group: 'advanced',
     navLabel: 'Pulsed eddy current (PEC)',
@@ -192,9 +162,9 @@ export const METHOD_PAGES = [
       ] },
     ],
     codes: ['API RP 583 (corrosion under insulation and fireproofing)', 'API 570 and API 510 (inspection programmes the results feed)', 'Written procedure with readings verified on known thicknesses of the same material'],
-    deliverables: ['Grid or line readings with percentage wall loss against reference', 'Map of areas recommended for insulation removal and follow-up UT/RT', 'Data set for trending at the next inspection'],
+    deliverables: ['Grid or line readings with percentage wall loss against reference', 'Map of areas recommended for insulation removal and follow-up UT', 'Data set for trending at the next inspection'],
     industries: ['Refining and petrochemical', 'Gas processing and LNG', 'Power generation', 'Offshore production'],
-    related: [['/inspection/corrosion-under-insulation-inspection', 'Corrosion under insulation inspection'], ['/inspection/ndt-inspection-services/advanced-ndt/digital-radiography', 'Digital radiography'], ['/inspection/asset-integrity-services', 'Asset integrity services']],
+    related: [['/inspection/corrosion-under-insulation-inspection', 'Corrosion under insulation inspection'], ['/inspection/asset-integrity-services', 'Asset integrity services']],
     faqs: [
       { q: 'Can pulsed eddy current find pitting?', a: 'PEC averages wall thickness over its footprint, so it is reliable for general wall loss but understates isolated pits. Areas it flags are opened and measured with UT or radiography.' },
     ],

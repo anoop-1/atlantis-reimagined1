@@ -1,0 +1,4010 @@
+{
+ "note": "UT thickness / corrosion mapping city pages. Record: src/data/page-upgrades-2026-12/ultrasonic-thickness-testing-{slug}.json. A page is done when its record has \"reviewed\".",
+ "cities": [
+  {
+   "slug": "houston",
+   "city": "Houston",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "petrochemical",
+    "ship channel terminals",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-houston",
+   "cityPages": [
+    "/ultrasonic-testing-houston",
+    "/magnetic-particle-testing-houston",
+    "/penetrant-testing-houston"
+   ],
+   "hub": "/inspection-services-houston",
+   "training": "/ndt-training-houston"
+  },
+  {
+   "slug": "pasadena-texas",
+   "city": "Pasadena",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "petrochemical",
+    "bulk liquid terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-pasadena-texas",
+   "cityPages": [
+    "/ultrasonic-testing-pasadena-texas",
+    "/magnetic-particle-testing-pasadena-texas",
+    "/penetrant-testing-pasadena-texas"
+   ],
+   "hub": "/inspection-services-houston",
+   "training": "/ndt-training-pasadena-texas"
+  },
+  {
+   "slug": "baytown",
+   "city": "Baytown",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "olefins and polymers",
+    "barge docks"
+   ],
+   "path": "/ultrasonic-thickness-testing-baytown",
+   "cityPages": [
+    "/ultrasonic-testing-baytown",
+    "/magnetic-particle-testing-baytown",
+    "/penetrant-testing-baytown"
+   ],
+   "hub": "/inspection-services-houston",
+   "training": "/ndt-training-baytown"
+  },
+  {
+   "slug": "deer-park",
+   "city": "Deer Park",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "chemical plants",
+    "tank terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-deer-park",
+   "cityPages": [
+    "/ultrasonic-testing-deer-park",
+    "/magnetic-particle-testing-deer-park",
+    "/penetrant-testing-deer-park"
+   ],
+   "hub": "/inspection-services-houston",
+   "training": "/ndt-training-deer-park"
+  },
+  {
+   "slug": "texas-city",
+   "city": "Texas City",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "chemical plants",
+    "port terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-texas-city",
+   "cityPages": [
+    "/ultrasonic-testing-texas-city",
+    "/magnetic-particle-testing-texas-city",
+    "/penetrant-testing-texas-city"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-texas-city"
+  },
+  {
+   "slug": "freeport",
+   "city": "Freeport",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "chemical complex",
+    "LNG export",
+    "port"
+   ],
+   "path": "/ultrasonic-thickness-testing-freeport",
+   "cityPages": [
+    "/ultrasonic-testing-freeport",
+    "/magnetic-particle-testing-freeport",
+    "/penetrant-testing-freeport"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-freeport"
+  },
+  {
+   "slug": "port-arthur",
+   "city": "Port Arthur",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "LNG export",
+    "petrochemical"
+   ],
+   "path": "/ultrasonic-thickness-testing-port-arthur",
+   "cityPages": [
+    "/ultrasonic-testing-port-arthur",
+    "/magnetic-particle-testing-port-arthur",
+    "/penetrant-testing-port-arthur"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-port-arthur"
+  },
+  {
+   "slug": "beaumont",
+   "city": "Beaumont",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "chemical plants",
+    "port and pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-beaumont",
+   "cityPages": [
+    "/ultrasonic-testing-beaumont",
+    "/magnetic-particle-testing-beaumont",
+    "/penetrant-testing-beaumont"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-beaumont"
+  },
+  {
+   "slug": "corpus-christi",
+   "city": "Corpus Christi",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "crude export terminals",
+    "LNG",
+    "port"
+   ],
+   "path": "/ultrasonic-thickness-testing-corpus-christi",
+   "cityPages": [
+    "/ultrasonic-testing-corpus-christi",
+    "/magnetic-particle-testing-corpus-christi",
+    "/penetrant-testing-corpus-christi"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-corpus-christi"
+  },
+  {
+   "slug": "galveston",
+   "city": "Galveston",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "ship repair",
+    "port",
+    "offshore support"
+   ],
+   "path": "/ultrasonic-thickness-testing-galveston",
+   "cityPages": [
+    "/ultrasonic-testing-galveston",
+    "/magnetic-particle-testing-galveston",
+    "/penetrant-testing-galveston"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-galveston"
+  },
+  {
+   "slug": "la-porte",
+   "city": "La Porte",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "chemical plants",
+    "tank terminals",
+    "Bayport and Barbours Cut"
+   ],
+   "path": "/ultrasonic-thickness-testing-la-porte",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "channelview",
+   "city": "Channelview",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "petrochemical",
+    "barge and marine terminals",
+    "fabrication yards"
+   ],
+   "path": "/ultrasonic-thickness-testing-channelview",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "mont-belvieu",
+   "city": "Mont Belvieu",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "NGL fractionation",
+    "salt-dome storage",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-mont-belvieu",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "orange-texas",
+   "city": "Orange",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "petrochemical",
+    "shipbuilding and barge repair"
+   ],
+   "path": "/ultrasonic-thickness-testing-orange-texas",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "victoria-texas",
+   "city": "Victoria",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "petrochemical",
+    "barge canal",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-victoria-texas",
+   "cityPages": [
+    "/ultrasonic-testing-victoria-texas",
+    "/magnetic-particle-testing-victoria-texas",
+    "/penetrant-testing-victoria-texas"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-victoria-texas"
+  },
+  {
+   "slug": "point-comfort",
+   "city": "Point Comfort",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "plastics and petrochemical complex",
+    "port",
+    "alumina legacy"
+   ],
+   "path": "/ultrasonic-thickness-testing-point-comfort",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "brownsville",
+   "city": "Brownsville",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "port",
+    "ship recycling",
+    "LNG construction",
+    "rig fabrication"
+   ],
+   "path": "/ultrasonic-thickness-testing-brownsville",
+   "cityPages": [
+    "/ultrasonic-testing-brownsville",
+    "/magnetic-particle-testing-brownsville",
+    "/penetrant-testing-brownsville"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-brownsville"
+  },
+  {
+   "slug": "lake-jackson",
+   "city": "Lake Jackson",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "chemical complex",
+    "polymers"
+   ],
+   "path": "/ultrasonic-thickness-testing-lake-jackson",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "sweeny",
+   "city": "Sweeny",
+   "st": "TX",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "NGL fractionation",
+    "petrochemical"
+   ],
+   "path": "/ultrasonic-thickness-testing-sweeny",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "baton-rouge",
+   "city": "Baton Rouge",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "chemical corridor",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-baton-rouge",
+   "cityPages": [
+    "/ultrasonic-testing-baton-rouge",
+    "/magnetic-particle-testing-baton-rouge",
+    "/penetrant-testing-baton-rouge"
+   ],
+   "hub": "/inspection-services-louisiana",
+   "training": "/ndt-training-baton-rouge"
+  },
+  {
+   "slug": "lake-charles",
+   "city": "Lake Charles",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "LNG export",
+    "petrochemical"
+   ],
+   "path": "/ultrasonic-thickness-testing-lake-charles",
+   "cityPages": [
+    "/ultrasonic-testing-lake-charles",
+    "/magnetic-particle-testing-lake-charles",
+    "/penetrant-testing-lake-charles"
+   ],
+   "hub": "/inspection-services-louisiana",
+   "training": "/ndt-training-lake-charles"
+  },
+  {
+   "slug": "new-orleans",
+   "city": "New Orleans",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "port",
+    "river terminals",
+    "ship repair",
+    "refining nearby"
+   ],
+   "path": "/ultrasonic-thickness-testing-new-orleans",
+   "cityPages": [
+    "/ultrasonic-testing-new-orleans",
+    "/magnetic-particle-testing-new-orleans",
+    "/penetrant-testing-new-orleans"
+   ],
+   "hub": "/inspection-services-louisiana",
+   "training": "/ndt-training-new-orleans"
+  },
+  {
+   "slug": "norco",
+   "city": "Norco",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "chemical plants",
+    "river docks"
+   ],
+   "path": "/ultrasonic-thickness-testing-norco",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "garyville",
+   "city": "Garyville",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "grain and bulk terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-garyville",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "geismar",
+   "city": "Geismar",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "chemical plants",
+    "methanol",
+    "renewable diesel"
+   ],
+   "path": "/ultrasonic-thickness-testing-geismar",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "plaquemine",
+   "city": "Plaquemine",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "chemical complex",
+    "power",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-plaquemine",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "chalmette",
+   "city": "Chalmette",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "sugar and bulk terminals",
+    "river docks"
+   ],
+   "path": "/ultrasonic-thickness-testing-chalmette",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "houma",
+   "city": "Houma",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "offshore fabrication",
+    "shipyards",
+    "marine vessels"
+   ],
+   "path": "/ultrasonic-thickness-testing-houma",
+   "cityPages": [
+    "/ultrasonic-testing-houma",
+    "/magnetic-particle-testing-houma",
+    "/penetrant-testing-houma"
+   ],
+   "hub": "/inspection-services-louisiana",
+   "training": "/ndt-training-houma"
+  },
+  {
+   "slug": "morgan-city",
+   "city": "Morgan City",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "offshore fabrication",
+    "shipyards",
+    "port"
+   ],
+   "path": "/ultrasonic-thickness-testing-morgan-city",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "lafayette",
+   "city": "Lafayette",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "oilfield services",
+    "offshore support",
+    "pressure equipment"
+   ],
+   "path": "/ultrasonic-thickness-testing-lafayette",
+   "cityPages": [
+    "/ultrasonic-testing-lafayette",
+    "/magnetic-particle-testing-lafayette",
+    "/penetrant-testing-lafayette"
+   ],
+   "hub": "/inspection-services-louisiana",
+   "training": "/ndt-training-lafayette"
+  },
+  {
+   "slug": "sulphur-louisiana",
+   "city": "Sulphur",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "LNG",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-sulphur-louisiana",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "donaldsonville",
+   "city": "Donaldsonville",
+   "st": "LA",
+   "tranche": 1,
+   "industries": [
+    "ammonia and fertilizer",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-donaldsonville",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "pascagoula",
+   "city": "Pascagoula",
+   "st": "MS",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "shipbuilding",
+    "LNG terminal"
+   ],
+   "path": "/ultrasonic-thickness-testing-pascagoula",
+   "cityPages": [
+    "/ultrasonic-testing-pascagoula",
+    "/magnetic-particle-testing-pascagoula",
+    "/penetrant-testing-pascagoula"
+   ],
+   "hub": "/inspection-services-mississippi",
+   "training": "/ndt-training-pascagoula"
+  },
+  {
+   "slug": "gulfport",
+   "city": "Gulfport",
+   "st": "MS",
+   "tranche": 1,
+   "industries": [
+    "port",
+    "shipbuilding and repair",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-gulfport",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "mobile-alabama",
+   "city": "Mobile",
+   "st": "AL",
+   "tranche": 1,
+   "industries": [
+    "shipbuilding",
+    "port",
+    "chemical plants",
+    "steel"
+   ],
+   "path": "/ultrasonic-thickness-testing-mobile-alabama",
+   "cityPages": [
+    "/ultrasonic-testing-mobile-alabama",
+    "/magnetic-particle-testing-mobile-alabama",
+    "/penetrant-testing-mobile-alabama"
+   ],
+   "hub": "/inspection-services-alabama",
+   "training": "/ndt-training-mobile"
+  },
+  {
+   "slug": "los-angeles",
+   "city": "Los Angeles",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "port terminals",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-los-angeles",
+   "cityPages": [
+    "/ultrasonic-testing-los-angeles",
+    "/magnetic-particle-testing-los-angeles",
+    "/penetrant-testing-los-angeles"
+   ],
+   "hub": "/inspection-services-california",
+   "training": "/ndt-training-los-angeles"
+  },
+  {
+   "slug": "long-beach",
+   "city": "Long Beach",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "port",
+    "oil production",
+    "marine terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-long-beach",
+   "cityPages": [
+    "/ultrasonic-testing-long-beach",
+    "/magnetic-particle-testing-long-beach",
+    "/penetrant-testing-long-beach"
+   ],
+   "hub": "/inspection-services-california",
+   "training": "/ndt-training-long-beach"
+  },
+  {
+   "slug": "carson",
+   "city": "Carson",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "tank farms",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-carson",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "torrance",
+   "city": "Torrance",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "aerospace suppliers"
+   ],
+   "path": "/ultrasonic-thickness-testing-torrance",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "el-segundo",
+   "city": "El Segundo",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "marine terminal",
+    "aerospace"
+   ],
+   "path": "/ultrasonic-thickness-testing-el-segundo",
+   "cityPages": [
+    "/ultrasonic-testing-el-segundo",
+    "/magnetic-particle-testing-el-segundo",
+    "/penetrant-testing-el-segundo"
+   ],
+   "hub": "/inspection-services-california",
+   "training": "/ndt-training-el-segundo"
+  },
+  {
+   "slug": "wilmington-california",
+   "city": "Wilmington",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "port terminals",
+    "oil field"
+   ],
+   "path": "/ultrasonic-thickness-testing-wilmington-california",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "martinez",
+   "city": "Martinez",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "renewable fuels conversion"
+   ],
+   "path": "/ultrasonic-thickness-testing-martinez",
+   "cityPages": [
+    "/ultrasonic-testing-martinez",
+    "/magnetic-particle-testing-martinez",
+    "/penetrant-testing-martinez"
+   ],
+   "hub": "/inspection-services-california",
+   "training": "/ndt-training-martinez"
+  },
+  {
+   "slug": "richmond-california",
+   "city": "Richmond",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "port terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-richmond-california",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "benicia",
+   "city": "Benicia",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "port",
+    "tank storage"
+   ],
+   "path": "/ultrasonic-thickness-testing-benicia",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "bakersfield",
+   "city": "Bakersfield",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "oil production",
+    "steam systems",
+    "renewable fuels"
+   ],
+   "path": "/ultrasonic-thickness-testing-bakersfield",
+   "cityPages": [
+    "/ultrasonic-testing-bakersfield",
+    "/magnetic-particle-testing-bakersfield",
+    "/penetrant-testing-bakersfield"
+   ],
+   "hub": "/inspection-services-california",
+   "training": "/ndt-training-bakersfield"
+  },
+  {
+   "slug": "san-francisco",
+   "city": "San Francisco",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "port",
+    "ship repair",
+    "utilities"
+   ],
+   "path": "/ultrasonic-thickness-testing-san-francisco",
+   "cityPages": [
+    "/ultrasonic-testing-san-francisco",
+    "/magnetic-particle-testing-san-francisco",
+    "/penetrant-testing-san-francisco"
+   ],
+   "hub": "/inspection-services-california",
+   "training": "/ndt-training-san-francisco"
+  },
+  {
+   "slug": "oakland",
+   "city": "Oakland",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "port",
+    "marine terminals",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-oakland",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "san-diego",
+   "city": "San Diego",
+   "st": "CA",
+   "tranche": 1,
+   "industries": [
+    "shipbuilding and repair",
+    "Navy support contractors",
+    "utilities"
+   ],
+   "path": "/ultrasonic-thickness-testing-san-diego",
+   "cityPages": [
+    "/ultrasonic-testing-san-diego",
+    "/magnetic-particle-testing-san-diego",
+    "/penetrant-testing-san-diego"
+   ],
+   "hub": "/inspection-services-california",
+   "training": "/ndt-training-san-diego"
+  },
+  {
+   "slug": "seattle",
+   "city": "Seattle",
+   "st": "WA",
+   "tranche": 1,
+   "industries": [
+    "shipyards",
+    "port",
+    "ferries",
+    "fuel terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-seattle",
+   "cityPages": [
+    "/ultrasonic-testing-seattle",
+    "/magnetic-particle-testing-seattle",
+    "/penetrant-testing-seattle"
+   ],
+   "hub": "/inspection-services-washington",
+   "training": "/ndt-training-seattle"
+  },
+  {
+   "slug": "tacoma",
+   "city": "Tacoma",
+   "st": "WA",
+   "tranche": 1,
+   "industries": [
+    "port",
+    "refining",
+    "pulp and paper",
+    "shipyards"
+   ],
+   "path": "/ultrasonic-thickness-testing-tacoma",
+   "cityPages": [
+    "/ultrasonic-testing-tacoma",
+    "/magnetic-particle-testing-tacoma",
+    "/penetrant-testing-tacoma"
+   ],
+   "hub": "/inspection-services-washington",
+   "training": "/ndt-training-tacoma"
+  },
+  {
+   "slug": "anacortes",
+   "city": "Anacortes",
+   "st": "WA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "shipyards",
+    "marine terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-anacortes",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "ferndale",
+   "city": "Ferndale",
+   "st": "WA",
+   "tranche": 1,
+   "industries": [
+    "refining",
+    "aluminum legacy",
+    "marine terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-ferndale",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "everett",
+   "city": "Everett",
+   "st": "WA",
+   "tranche": 1,
+   "industries": [
+    "aerospace",
+    "shipyard",
+    "port"
+   ],
+   "path": "/ultrasonic-thickness-testing-everett",
+   "cityPages": [
+    "/ultrasonic-testing-everett",
+    "/magnetic-particle-testing-everett",
+    "/penetrant-testing-everett"
+   ],
+   "hub": "/inspection-services-washington",
+   "training": "/ndt-training-everett"
+  },
+  {
+   "slug": "bremerton",
+   "city": "Bremerton",
+   "st": "WA",
+   "tranche": 1,
+   "industries": [
+    "ship repair contractors",
+    "marine structures"
+   ],
+   "path": "/ultrasonic-thickness-testing-bremerton",
+   "cityPages": [
+    "/ultrasonic-testing-bremerton",
+    "/magnetic-particle-testing-bremerton",
+    "/penetrant-testing-bremerton"
+   ],
+   "hub": "/inspection-services-washington",
+   "training": "/ndt-training-bremerton"
+  },
+  {
+   "slug": "chicago",
+   "city": "Chicago",
+   "st": "IL",
+   "tranche": 2,
+   "industries": [
+    "refining nearby",
+    "steel",
+    "terminals",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-chicago",
+   "cityPages": [
+    "/ultrasonic-testing-chicago",
+    "/magnetic-particle-testing-chicago",
+    "/penetrant-testing-chicago"
+   ],
+   "hub": "/inspection-services-illinois",
+   "training": "/ndt-training-chicago"
+  },
+  {
+   "slug": "joliet",
+   "city": "Joliet",
+   "st": "IL",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "chemical plants",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-joliet",
+   "cityPages": [
+    "/ultrasonic-testing-joliet",
+    "/magnetic-particle-testing-joliet",
+    "/penetrant-testing-joliet"
+   ],
+   "hub": "/inspection-services-illinois",
+   "training": "/ndt-training-chicago"
+  },
+  {
+   "slug": "whiting",
+   "city": "Whiting",
+   "st": "IN",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "tank farms",
+    "lake terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-whiting",
+   "cityPages": [
+    "/ultrasonic-testing-whiting",
+    "/magnetic-particle-testing-whiting",
+    "/penetrant-testing-whiting"
+   ],
+   "hub": "/inspection-services-indiana",
+   "training": "/ndt-training-whiting"
+  },
+  {
+   "slug": "gary",
+   "city": "Gary",
+   "st": "IN",
+   "tranche": 2,
+   "industries": [
+    "steel mills",
+    "lake port"
+   ],
+   "path": "/ultrasonic-thickness-testing-gary",
+   "cityPages": [
+    "/ultrasonic-testing-gary",
+    "/magnetic-particle-testing-gary",
+    "/penetrant-testing-gary"
+   ],
+   "hub": "/inspection-services-indiana",
+   "training": "/ndt-training-whiting"
+  },
+  {
+   "slug": "east-chicago",
+   "city": "East Chicago",
+   "st": "IN",
+   "tranche": 2,
+   "industries": [
+    "steel",
+    "refining terminals",
+    "lake port"
+   ],
+   "path": "/ultrasonic-thickness-testing-east-chicago",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "robinson-illinois",
+   "city": "Robinson",
+   "st": "IL",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-robinson-illinois",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "wood-river",
+   "city": "Wood River",
+   "st": "IL",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "river terminals",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-wood-river",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "decatur-illinois",
+   "city": "Decatur",
+   "st": "IL",
+   "tranche": 2,
+   "industries": [
+    "agricultural processing",
+    "ethanol",
+    "carbon storage"
+   ],
+   "path": "/ultrasonic-thickness-testing-decatur-illinois",
+   "cityPages": [
+    "/ultrasonic-testing-decatur-illinois",
+    "/magnetic-particle-testing-decatur-illinois",
+    "/penetrant-testing-decatur-illinois"
+   ],
+   "hub": "/inspection-services-illinois",
+   "training": null
+  },
+  {
+   "slug": "peoria",
+   "city": "Peoria",
+   "st": "IL",
+   "tranche": 2,
+   "industries": [
+    "heavy equipment",
+    "ethanol",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-peoria",
+   "cityPages": [
+    "/ultrasonic-testing-peoria",
+    "/magnetic-particle-testing-peoria",
+    "/penetrant-testing-peoria"
+   ],
+   "hub": "/inspection-services-illinois",
+   "training": "/ndt-training-peoria"
+  },
+  {
+   "slug": "st-louis",
+   "city": "St. Louis",
+   "st": "MO",
+   "tranche": 2,
+   "industries": [
+    "river terminals",
+    "chemical plants",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-st-louis",
+   "cityPages": [
+    "/ultrasonic-testing-st-louis",
+    "/magnetic-particle-testing-st-louis",
+    "/penetrant-testing-st-louis"
+   ],
+   "hub": null,
+   "training": "/ndt-training-st-louis"
+  },
+  {
+   "slug": "detroit",
+   "city": "Detroit",
+   "st": "MI",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "steel",
+    "automotive plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-detroit",
+   "cityPages": [
+    "/ultrasonic-testing-detroit",
+    "/magnetic-particle-testing-detroit",
+    "/penetrant-testing-detroit"
+   ],
+   "hub": "/inspection-services-michigan",
+   "training": "/ndt-training-detroit"
+  },
+  {
+   "slug": "toledo",
+   "city": "Toledo",
+   "st": "OH",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "glass",
+    "lake port"
+   ],
+   "path": "/ultrasonic-thickness-testing-toledo",
+   "cityPages": [
+    "/ultrasonic-testing-toledo",
+    "/magnetic-particle-testing-toledo",
+    "/penetrant-testing-toledo"
+   ],
+   "hub": "/inspection-services-ohio",
+   "training": "/ndt-training-toledo"
+  },
+  {
+   "slug": "lima-ohio",
+   "city": "Lima",
+   "st": "OH",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-lima-ohio",
+   "cityPages": [
+    "/ultrasonic-testing-lima-ohio",
+    "/magnetic-particle-testing-lima-ohio",
+    "/penetrant-testing-lima-ohio"
+   ],
+   "hub": "/inspection-services-ohio",
+   "training": "/ndt-training-lima-ohio"
+  },
+  {
+   "slug": "canton",
+   "city": "Canton",
+   "st": "OH",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "steel",
+    "bearings"
+   ],
+   "path": "/ultrasonic-thickness-testing-canton",
+   "cityPages": [
+    "/ultrasonic-testing-canton",
+    "/magnetic-particle-testing-canton",
+    "/penetrant-testing-canton"
+   ],
+   "hub": "/inspection-services-ohio",
+   "training": null
+  },
+  {
+   "slug": "cleveland",
+   "city": "Cleveland",
+   "st": "OH",
+   "tranche": 2,
+   "industries": [
+    "steel",
+    "lake port",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-cleveland",
+   "cityPages": [
+    "/ultrasonic-testing-cleveland",
+    "/magnetic-particle-testing-cleveland",
+    "/penetrant-testing-cleveland"
+   ],
+   "hub": "/inspection-services-ohio",
+   "training": "/ndt-training-cleveland"
+  },
+  {
+   "slug": "cincinnati",
+   "city": "Cincinnati",
+   "st": "OH",
+   "tranche": 2,
+   "industries": [
+    "chemical plants",
+    "river terminals",
+    "aerospace engines"
+   ],
+   "path": "/ultrasonic-thickness-testing-cincinnati",
+   "cityPages": [
+    "/ultrasonic-testing-cincinnati",
+    "/magnetic-particle-testing-cincinnati",
+    "/penetrant-testing-cincinnati"
+   ],
+   "hub": "/inspection-services-ohio",
+   "training": "/ndt-training-cincinnati"
+  },
+  {
+   "slug": "columbus-ohio",
+   "city": "Columbus",
+   "st": "OH",
+   "tranche": 2,
+   "industries": [
+    "power",
+    "manufacturing",
+    "pipelines and terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-columbus-ohio",
+   "cityPages": [
+    "/ultrasonic-testing-columbus-ohio",
+    "/magnetic-particle-testing-columbus-ohio",
+    "/penetrant-testing-columbus-ohio"
+   ],
+   "hub": "/inspection-services-ohio",
+   "training": "/ndt-training-columbus-ohio"
+  },
+  {
+   "slug": "youngstown",
+   "city": "Youngstown",
+   "st": "OH",
+   "tranche": 2,
+   "industries": [
+    "steel tube mills",
+    "gas processing"
+   ],
+   "path": "/ultrasonic-thickness-testing-youngstown",
+   "cityPages": [
+    "/ultrasonic-testing-youngstown",
+    "/magnetic-particle-testing-youngstown",
+    "/penetrant-testing-youngstown"
+   ],
+   "hub": "/inspection-services-ohio",
+   "training": null
+  },
+  {
+   "slug": "akron",
+   "city": "Akron",
+   "st": "OH",
+   "tranche": 2,
+   "industries": [
+    "polymers",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-akron",
+   "cityPages": [
+    "/ultrasonic-testing-akron",
+    "/magnetic-particle-testing-akron",
+    "/penetrant-testing-akron"
+   ],
+   "hub": "/inspection-services-ohio",
+   "training": "/ndt-training-akron"
+  },
+  {
+   "slug": "dayton",
+   "city": "Dayton",
+   "st": "OH",
+   "tranche": 2,
+   "industries": [
+    "aerospace suppliers",
+    "manufacturing",
+    "utilities"
+   ],
+   "path": "/ultrasonic-thickness-testing-dayton",
+   "cityPages": [
+    "/ultrasonic-testing-dayton",
+    "/magnetic-particle-testing-dayton",
+    "/penetrant-testing-dayton"
+   ],
+   "hub": "/inspection-services-ohio",
+   "training": "/ndt-training-dayton"
+  },
+  {
+   "slug": "ashland-kentucky",
+   "city": "Ashland",
+   "st": "KY",
+   "tranche": 2,
+   "industries": [
+    "refining at Catlettsburg",
+    "steel",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-ashland-kentucky",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "louisville",
+   "city": "Louisville",
+   "st": "KY",
+   "tranche": 2,
+   "industries": [
+    "chemical plants",
+    "river terminals",
+    "distilleries"
+   ],
+   "path": "/ultrasonic-thickness-testing-louisville",
+   "cityPages": [
+    "/ultrasonic-testing-louisville",
+    "/magnetic-particle-testing-louisville",
+    "/penetrant-testing-louisville"
+   ],
+   "hub": null,
+   "training": "/ndt-training-louisville"
+  },
+  {
+   "slug": "paducah",
+   "city": "Paducah",
+   "st": "KY",
+   "tranche": 2,
+   "industries": [
+    "river marine industry",
+    "chemical plants",
+    "barge repair"
+   ],
+   "path": "/ultrasonic-thickness-testing-paducah",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "minneapolis",
+   "city": "Minneapolis",
+   "st": "MN",
+   "tranche": 2,
+   "industries": [
+    "refining nearby",
+    "power",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-minneapolis",
+   "cityPages": [
+    "/ultrasonic-testing-minneapolis",
+    "/magnetic-particle-testing-minneapolis",
+    "/penetrant-testing-minneapolis"
+   ],
+   "hub": null,
+   "training": "/ndt-training-minneapolis"
+  },
+  {
+   "slug": "st-paul",
+   "city": "St. Paul",
+   "st": "MN",
+   "tranche": 2,
+   "industries": [
+    "refining at St. Paul Park",
+    "river terminals",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-st-paul",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "duluth",
+   "city": "Duluth",
+   "st": "MN",
+   "tranche": 2,
+   "industries": [
+    "lake port",
+    "refining at Superior",
+    "taconite and shipping"
+   ],
+   "path": "/ultrasonic-thickness-testing-duluth",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "omaha",
+   "city": "Omaha",
+   "st": "NE",
+   "tranche": 2,
+   "industries": [
+    "ethanol",
+    "power",
+    "rail and terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-omaha",
+   "cityPages": [
+    "/ultrasonic-testing-omaha",
+    "/magnetic-particle-testing-omaha",
+    "/penetrant-testing-omaha"
+   ],
+   "hub": null,
+   "training": "/ndt-training-omaha"
+  },
+  {
+   "slug": "kansas-city",
+   "city": "Kansas City",
+   "st": "MO",
+   "tranche": 2,
+   "industries": [
+    "terminals",
+    "power",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-kansas-city",
+   "cityPages": [
+    "/ultrasonic-testing-kansas-city",
+    "/magnetic-particle-testing-kansas-city",
+    "/penetrant-testing-kansas-city"
+   ],
+   "hub": null,
+   "training": "/ndt-training-kansas-city"
+  },
+  {
+   "slug": "el-dorado-kansas",
+   "city": "El Dorado",
+   "st": "KS",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-el-dorado-kansas",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "mcpherson",
+   "city": "McPherson",
+   "st": "KS",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "pipelines",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-mcpherson",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "coffeyville",
+   "city": "Coffeyville",
+   "st": "KS",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "nitrogen fertilizer"
+   ],
+   "path": "/ultrasonic-thickness-testing-coffeyville",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "wichita",
+   "city": "Wichita",
+   "st": "KS",
+   "tranche": 2,
+   "industries": [
+    "aerospace",
+    "oil and gas equipment"
+   ],
+   "path": "/ultrasonic-thickness-testing-wichita",
+   "cityPages": [
+    "/ultrasonic-testing-wichita",
+    "/magnetic-particle-testing-wichita",
+    "/penetrant-testing-wichita"
+   ],
+   "hub": null,
+   "training": "/ndt-training-wichita"
+  },
+  {
+   "slug": "tulsa",
+   "city": "Tulsa",
+   "st": "OK",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "pressure vessel and heat exchanger fabrication",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-tulsa",
+   "cityPages": [
+    "/ultrasonic-testing-tulsa",
+    "/magnetic-particle-testing-tulsa",
+    "/penetrant-testing-tulsa"
+   ],
+   "hub": "/inspection-services-oklahoma",
+   "training": "/ndt-training-tulsa"
+  },
+  {
+   "slug": "cushing",
+   "city": "Cushing",
+   "st": "OK",
+   "tranche": 2,
+   "industries": [
+    "crude oil tank farms",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-cushing",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "ponca-city",
+   "city": "Ponca City",
+   "st": "OK",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-ponca-city",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "oklahoma-city",
+   "city": "Oklahoma City",
+   "st": "OK",
+   "tranche": 2,
+   "industries": [
+    "oil and gas",
+    "pipelines",
+    "aircraft depot contractors"
+   ],
+   "path": "/ultrasonic-thickness-testing-oklahoma-city",
+   "cityPages": [
+    "/ultrasonic-testing-oklahoma-city",
+    "/magnetic-particle-testing-oklahoma-city",
+    "/penetrant-testing-oklahoma-city"
+   ],
+   "hub": "/inspection-services-oklahoma",
+   "training": "/ndt-training-oklahoma-city"
+  },
+  {
+   "slug": "ardmore",
+   "city": "Ardmore",
+   "st": "OK",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-ardmore",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "indianapolis",
+   "city": "Indianapolis",
+   "st": "IN",
+   "tranche": 2,
+   "industries": [
+    "pharmaceutical",
+    "terminals",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-indianapolis",
+   "cityPages": [
+    "/ultrasonic-testing-indianapolis",
+    "/magnetic-particle-testing-indianapolis",
+    "/penetrant-testing-indianapolis"
+   ],
+   "hub": "/inspection-services-indiana",
+   "training": "/ndt-training-indianapolis"
+  },
+  {
+   "slug": "mount-vernon-indiana",
+   "city": "Mount Vernon",
+   "st": "IN",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "plastics",
+    "river port"
+   ],
+   "path": "/ultrasonic-thickness-testing-mount-vernon-indiana",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "evansville",
+   "city": "Evansville",
+   "st": "IN",
+   "tranche": 2,
+   "industries": [
+    "plastics",
+    "power",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-evansville",
+   "cityPages": [
+    "/ultrasonic-testing-evansville",
+    "/magnetic-particle-testing-evansville",
+    "/penetrant-testing-evansville"
+   ],
+   "hub": "/inspection-services-indiana",
+   "training": "/ndt-training-evansville"
+  },
+  {
+   "slug": "fort-wayne",
+   "city": "Fort Wayne",
+   "st": "IN",
+   "tranche": 2,
+   "industries": [
+    "manufacturing",
+    "steel processing"
+   ],
+   "path": "/ultrasonic-thickness-testing-fort-wayne",
+   "cityPages": [
+    "/ultrasonic-testing-fort-wayne",
+    "/magnetic-particle-testing-fort-wayne",
+    "/penetrant-testing-fort-wayne"
+   ],
+   "hub": "/inspection-services-indiana",
+   "training": null
+  },
+  {
+   "slug": "south-bend",
+   "city": "South Bend",
+   "st": "IN",
+   "tranche": 2,
+   "industries": [
+    "manufacturing",
+    "ethanol",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-south-bend",
+   "cityPages": [
+    "/ultrasonic-testing-south-bend",
+    "/magnetic-particle-testing-south-bend",
+    "/penetrant-testing-south-bend"
+   ],
+   "hub": "/inspection-services-indiana",
+   "training": null
+  },
+  {
+   "slug": "milwaukee",
+   "city": "Milwaukee",
+   "st": "WI",
+   "tranche": 2,
+   "industries": [
+    "lake port",
+    "heavy manufacturing",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-milwaukee",
+   "cityPages": [
+    "/ultrasonic-testing-milwaukee",
+    "/magnetic-particle-testing-milwaukee",
+    "/penetrant-testing-milwaukee"
+   ],
+   "hub": null,
+   "training": "/ndt-training-milwaukee"
+  },
+  {
+   "slug": "green-bay",
+   "city": "Green Bay",
+   "st": "WI",
+   "tranche": 2,
+   "industries": [
+    "pulp and paper",
+    "lake port",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-green-bay",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "des-moines",
+   "city": "Des Moines",
+   "st": "IA",
+   "tranche": 2,
+   "industries": [
+    "ethanol",
+    "terminals",
+    "agricultural equipment"
+   ],
+   "path": "/ultrasonic-thickness-testing-des-moines",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "cedar-rapids",
+   "city": "Cedar Rapids",
+   "st": "IA",
+   "tranche": 2,
+   "industries": [
+    "grain processing",
+    "ethanol",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-cedar-rapids",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "philadelphia",
+   "city": "Philadelphia",
+   "st": "PA",
+   "tranche": 2,
+   "industries": [
+    "terminals",
+    "port",
+    "shipyard",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-philadelphia",
+   "cityPages": [
+    "/ultrasonic-testing-philadelphia",
+    "/magnetic-particle-testing-philadelphia",
+    "/penetrant-testing-philadelphia"
+   ],
+   "hub": "/inspection-services-pennsylvania",
+   "training": "/ndt-training-philadelphia"
+  },
+  {
+   "slug": "marcus-hook",
+   "city": "Marcus Hook",
+   "st": "PA",
+   "tranche": 2,
+   "industries": [
+    "NGL export terminal",
+    "refining at Trainer",
+    "river docks"
+   ],
+   "path": "/ultrasonic-thickness-testing-marcus-hook",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "delaware-city",
+   "city": "Delaware City",
+   "st": "DE",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "chemical plants",
+    "river terminal"
+   ],
+   "path": "/ultrasonic-thickness-testing-delaware-city",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "wilmington-delaware",
+   "city": "Wilmington",
+   "st": "DE",
+   "tranche": 2,
+   "industries": [
+    "chemical plants",
+    "port",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-wilmington-delaware",
+   "cityPages": [
+    "/ultrasonic-testing-wilmington-delaware",
+    "/magnetic-particle-testing-wilmington-delaware",
+    "/penetrant-testing-wilmington-delaware"
+   ],
+   "hub": null,
+   "training": "/ndt-training-wilmington-delaware"
+  },
+  {
+   "slug": "paulsboro",
+   "city": "Paulsboro",
+   "st": "NJ",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "marine terminals",
+    "port"
+   ],
+   "path": "/ultrasonic-thickness-testing-paulsboro",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "linden",
+   "city": "Linden",
+   "st": "NJ",
+   "tranche": 2,
+   "industries": [
+    "refining",
+    "tank terminals",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-linden",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "bayonne",
+   "city": "Bayonne",
+   "st": "NJ",
+   "tranche": 2,
+   "industries": [
+    "bulk liquid terminals",
+    "ship repair",
+    "port"
+   ],
+   "path": "/ultrasonic-thickness-testing-bayonne",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "newark",
+   "city": "Newark",
+   "st": "NJ",
+   "tranche": 2,
+   "industries": [
+    "port",
+    "terminals",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-newark",
+   "cityPages": [
+    "/ultrasonic-testing-newark",
+    "/magnetic-particle-testing-newark",
+    "/penetrant-testing-newark"
+   ],
+   "hub": "/inspection-services-new-jersey",
+   "training": "/ndt-training-newark"
+  },
+  {
+   "slug": "perth-amboy",
+   "city": "Perth Amboy",
+   "st": "NJ",
+   "tranche": 2,
+   "industries": [
+    "terminals",
+    "asphalt and fuel storage"
+   ],
+   "path": "/ultrasonic-thickness-testing-perth-amboy",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "new-york",
+   "city": "New York",
+   "st": "NY",
+   "tranche": 2,
+   "industries": [
+    "harbor terminals",
+    "utilities",
+    "steam systems"
+   ],
+   "path": "/ultrasonic-thickness-testing-new-york",
+   "cityPages": [
+    "/ultrasonic-testing-new-york",
+    "/magnetic-particle-testing-new-york",
+    "/penetrant-testing-new-york"
+   ],
+   "hub": "/inspection-services-new-york",
+   "training": "/ndt-training-new-york"
+  },
+  {
+   "slug": "albany",
+   "city": "Albany",
+   "st": "NY",
+   "tranche": 2,
+   "industries": [
+    "port",
+    "terminals",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-albany",
+   "cityPages": [
+    "/ultrasonic-testing-albany",
+    "/magnetic-particle-testing-albany",
+    "/penetrant-testing-albany"
+   ],
+   "hub": "/inspection-services-new-york",
+   "training": "/ndt-training-albany"
+  },
+  {
+   "slug": "buffalo",
+   "city": "Buffalo",
+   "st": "NY",
+   "tranche": 2,
+   "industries": [
+    "lake port",
+    "chemical plants",
+    "steel"
+   ],
+   "path": "/ultrasonic-thickness-testing-buffalo",
+   "cityPages": [
+    "/ultrasonic-testing-buffalo",
+    "/magnetic-particle-testing-buffalo",
+    "/penetrant-testing-buffalo"
+   ],
+   "hub": "/inspection-services-new-york",
+   "training": "/ndt-training-buffalo"
+  },
+  {
+   "slug": "pittsburgh",
+   "city": "Pittsburgh",
+   "st": "PA",
+   "tranche": 2,
+   "industries": [
+    "steel",
+    "chemical plants",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-pittsburgh",
+   "cityPages": [
+    "/ultrasonic-testing-pittsburgh",
+    "/magnetic-particle-testing-pittsburgh",
+    "/penetrant-testing-pittsburgh"
+   ],
+   "hub": "/inspection-services-pennsylvania",
+   "training": "/ndt-training-pittsburgh"
+  },
+  {
+   "slug": "beaver-pennsylvania",
+   "city": "Beaver",
+   "st": "PA",
+   "tranche": 2,
+   "industries": [
+    "petrochemical complex at Monaca",
+    "power",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-beaver-pennsylvania",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "erie",
+   "city": "Erie",
+   "st": "PA",
+   "tranche": 2,
+   "industries": [
+    "locomotive and manufacturing",
+    "lake port",
+    "shipyard"
+   ],
+   "path": "/ultrasonic-thickness-testing-erie",
+   "cityPages": [
+    "/ultrasonic-testing-erie",
+    "/magnetic-particle-testing-erie",
+    "/penetrant-testing-erie"
+   ],
+   "hub": "/inspection-services-pennsylvania",
+   "training": "/ndt-training-erie"
+  },
+  {
+   "slug": "harrisburg",
+   "city": "Harrisburg",
+   "st": "PA",
+   "tranche": 2,
+   "industries": [
+    "power",
+    "terminals",
+    "steel"
+   ],
+   "path": "/ultrasonic-thickness-testing-harrisburg",
+   "cityPages": [
+    "/ultrasonic-testing-harrisburg",
+    "/magnetic-particle-testing-harrisburg",
+    "/penetrant-testing-harrisburg"
+   ],
+   "hub": "/inspection-services-pennsylvania",
+   "training": "/ndt-training-harrisburg"
+  },
+  {
+   "slug": "allentown",
+   "city": "Allentown",
+   "st": "PA",
+   "tranche": 2,
+   "industries": [
+    "industrial gases",
+    "cement",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-allentown",
+   "cityPages": [
+    "/ultrasonic-testing-allentown",
+    "/magnetic-particle-testing-allentown",
+    "/penetrant-testing-allentown"
+   ],
+   "hub": "/inspection-services-pennsylvania",
+   "training": "/ndt-training-allentown"
+  },
+  {
+   "slug": "baltimore",
+   "city": "Baltimore",
+   "st": "MD",
+   "tranche": 2,
+   "industries": [
+    "port",
+    "terminals",
+    "shipyard",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-baltimore",
+   "cityPages": [
+    "/ultrasonic-testing-baltimore",
+    "/magnetic-particle-testing-baltimore",
+    "/penetrant-testing-baltimore"
+   ],
+   "hub": null,
+   "training": "/ndt-training-baltimore"
+  },
+  {
+   "slug": "norfolk",
+   "city": "Norfolk",
+   "st": "VA",
+   "tranche": 2,
+   "industries": [
+    "ship repair yards",
+    "port",
+    "fuel terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-norfolk",
+   "cityPages": [
+    "/ultrasonic-testing-norfolk",
+    "/magnetic-particle-testing-norfolk",
+    "/penetrant-testing-norfolk"
+   ],
+   "hub": null,
+   "training": "/ndt-training-norfolk"
+  },
+  {
+   "slug": "newport-news",
+   "city": "Newport News",
+   "st": "VA",
+   "tranche": 2,
+   "industries": [
+    "shipbuilding suppliers",
+    "port",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-newport-news",
+   "cityPages": [
+    "/ultrasonic-testing-newport-news",
+    "/magnetic-particle-testing-newport-news",
+    "/penetrant-testing-newport-news"
+   ],
+   "hub": null,
+   "training": "/ndt-training-newport-news"
+  },
+  {
+   "slug": "portsmouth-virginia",
+   "city": "Portsmouth",
+   "st": "VA",
+   "tranche": 2,
+   "industries": [
+    "ship repair",
+    "port terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-portsmouth-virginia",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "richmond-virginia",
+   "city": "Richmond",
+   "st": "VA",
+   "tranche": 2,
+   "industries": [
+    "chemical plants",
+    "terminals",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-richmond-virginia",
+   "cityPages": [
+    "/ultrasonic-testing-richmond-virginia",
+    "/magnetic-particle-testing-richmond-virginia",
+    "/penetrant-testing-richmond-virginia"
+   ],
+   "hub": null,
+   "training": "/ndt-training-richmond"
+  },
+  {
+   "slug": "hopewell-virginia",
+   "city": "Hopewell",
+   "st": "VA",
+   "tranche": 2,
+   "industries": [
+    "chemical plants",
+    "pulp and paper",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-hopewell-virginia",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "charleston-west-virginia",
+   "city": "Charleston",
+   "st": "WV",
+   "tranche": 2,
+   "industries": [
+    "chemical valley",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-charleston-west-virginia",
+   "cityPages": [
+    "/ultrasonic-testing-charleston-west-virginia",
+    "/magnetic-particle-testing-charleston-west-virginia",
+    "/penetrant-testing-charleston-west-virginia"
+   ],
+   "hub": null,
+   "training": "/ndt-training-charleston-west-virginia"
+  },
+  {
+   "slug": "parkersburg",
+   "city": "Parkersburg",
+   "st": "WV",
+   "tranche": 2,
+   "industries": [
+    "chemical and polymer plants",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-parkersburg",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "huntington-west-virginia",
+   "city": "Huntington",
+   "st": "WV",
+   "tranche": 2,
+   "industries": [
+    "river port",
+    "steel",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-huntington-west-virginia",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "charleston-south-carolina",
+   "city": "Charleston",
+   "st": "SC",
+   "tranche": 3,
+   "industries": [
+    "port",
+    "shipyards",
+    "chemical plants",
+    "aerospace"
+   ],
+   "path": "/ultrasonic-thickness-testing-charleston-south-carolina",
+   "cityPages": [
+    "/ultrasonic-testing-charleston-south-carolina",
+    "/magnetic-particle-testing-charleston-south-carolina",
+    "/penetrant-testing-charleston-south-carolina"
+   ],
+   "hub": null,
+   "training": "/ndt-training-north-charleston"
+  },
+  {
+   "slug": "greenville-south-carolina",
+   "city": "Greenville",
+   "st": "SC",
+   "tranche": 3,
+   "industries": [
+    "manufacturing",
+    "power turbines",
+    "automotive"
+   ],
+   "path": "/ultrasonic-thickness-testing-greenville-south-carolina",
+   "cityPages": [
+    "/ultrasonic-testing-greenville-south-carolina",
+    "/magnetic-particle-testing-greenville-south-carolina",
+    "/penetrant-testing-greenville-south-carolina"
+   ],
+   "hub": null,
+   "training": "/ndt-training-greenville-south-carolina"
+  },
+  {
+   "slug": "columbia-south-carolina",
+   "city": "Columbia",
+   "st": "SC",
+   "tranche": 3,
+   "industries": [
+    "power",
+    "manufacturing",
+    "nuclear fuel supply chain"
+   ],
+   "path": "/ultrasonic-thickness-testing-columbia-south-carolina",
+   "cityPages": [
+    "/ultrasonic-testing-columbia-south-carolina",
+    "/magnetic-particle-testing-columbia-south-carolina",
+    "/penetrant-testing-columbia-south-carolina"
+   ],
+   "hub": null,
+   "training": "/ndt-training-columbia-south-carolina"
+  },
+  {
+   "slug": "savannah",
+   "city": "Savannah",
+   "st": "GA",
+   "tranche": 3,
+   "industries": [
+    "port",
+    "pulp and paper",
+    "sugar",
+    "aerospace"
+   ],
+   "path": "/ultrasonic-thickness-testing-savannah",
+   "cityPages": [
+    "/ultrasonic-testing-savannah",
+    "/magnetic-particle-testing-savannah",
+    "/penetrant-testing-savannah"
+   ],
+   "hub": null,
+   "training": "/ndt-training-savannah"
+  },
+  {
+   "slug": "brunswick-georgia",
+   "city": "Brunswick",
+   "st": "GA",
+   "tranche": 3,
+   "industries": [
+    "port",
+    "pulp and paper",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-brunswick-georgia",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "augusta",
+   "city": "Augusta",
+   "st": "GA",
+   "tranche": 3,
+   "industries": [
+    "chemical plants",
+    "pulp and paper",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-augusta",
+   "cityPages": [
+    "/ultrasonic-testing-augusta",
+    "/magnetic-particle-testing-augusta",
+    "/penetrant-testing-augusta"
+   ],
+   "hub": null,
+   "training": "/ndt-training-augusta"
+  },
+  {
+   "slug": "atlanta",
+   "city": "Atlanta",
+   "st": "GA",
+   "tranche": 3,
+   "industries": [
+    "terminals",
+    "power",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-atlanta",
+   "cityPages": [
+    "/ultrasonic-testing-atlanta",
+    "/magnetic-particle-testing-atlanta",
+    "/penetrant-testing-atlanta"
+   ],
+   "hub": null,
+   "training": "/ndt-training-atlanta"
+  },
+  {
+   "slug": "macon",
+   "city": "Macon",
+   "st": "GA",
+   "tranche": 3,
+   "industries": [
+    "pulp and paper",
+    "manufacturing",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-macon",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "jacksonville",
+   "city": "Jacksonville",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "port",
+    "ship repair",
+    "terminals",
+    "pulp and paper"
+   ],
+   "path": "/ultrasonic-thickness-testing-jacksonville",
+   "cityPages": [
+    "/ultrasonic-testing-jacksonville",
+    "/magnetic-particle-testing-jacksonville",
+    "/penetrant-testing-jacksonville"
+   ],
+   "hub": "/inspection-services-florida",
+   "training": "/ndt-training-jacksonville"
+  },
+  {
+   "slug": "tampa",
+   "city": "Tampa",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "port",
+    "phosphate and fertilizer",
+    "fuel terminals",
+    "ship repair"
+   ],
+   "path": "/ultrasonic-thickness-testing-tampa",
+   "cityPages": [
+    "/ultrasonic-testing-tampa",
+    "/magnetic-particle-testing-tampa",
+    "/penetrant-testing-tampa"
+   ],
+   "hub": "/inspection-services-florida",
+   "training": "/ndt-training-tampa"
+  },
+  {
+   "slug": "fort-lauderdale",
+   "city": "Fort Lauderdale",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "Port Everglades fuel terminals",
+    "marine vessels",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-fort-lauderdale",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "miami",
+   "city": "Miami",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "port",
+    "marine vessels",
+    "power",
+    "aviation fuel"
+   ],
+   "path": "/ultrasonic-thickness-testing-miami",
+   "cityPages": [
+    "/ultrasonic-testing-miami",
+    "/magnetic-particle-testing-miami",
+    "/penetrant-testing-miami"
+   ],
+   "hub": "/inspection-services-florida",
+   "training": "/ndt-training-miami"
+  },
+  {
+   "slug": "cape-canaveral",
+   "city": "Cape Canaveral",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "port",
+    "launch-site ground systems",
+    "fuel terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-cape-canaveral",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "pensacola",
+   "city": "Pensacola",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "chemical plants",
+    "port",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-pensacola",
+   "cityPages": [
+    "/ultrasonic-testing-pensacola",
+    "/magnetic-particle-testing-pensacola",
+    "/penetrant-testing-pensacola"
+   ],
+   "hub": "/inspection-services-florida",
+   "training": "/ndt-training-pensacola"
+  },
+  {
+   "slug": "panama-city",
+   "city": "Panama City",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "shipbuilding",
+    "port",
+    "pulp and paper"
+   ],
+   "path": "/ultrasonic-thickness-testing-panama-city",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "melbourne-florida",
+   "city": "Melbourne",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "aerospace",
+    "power",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-melbourne-florida",
+   "cityPages": [
+    "/ultrasonic-testing-melbourne-florida",
+    "/magnetic-particle-testing-melbourne-florida",
+    "/penetrant-testing-melbourne-florida"
+   ],
+   "hub": "/inspection-services-florida",
+   "training": "/ndt-training-melbourne-florida"
+  },
+  {
+   "slug": "birmingham",
+   "city": "Birmingham",
+   "st": "AL",
+   "tranche": 3,
+   "industries": [
+    "steel",
+    "pipe mills",
+    "foundries"
+   ],
+   "path": "/ultrasonic-thickness-testing-birmingham",
+   "cityPages": [
+    "/ultrasonic-testing-birmingham",
+    "/magnetic-particle-testing-birmingham",
+    "/penetrant-testing-birmingham"
+   ],
+   "hub": "/inspection-services-alabama",
+   "training": "/ndt-training-birmingham"
+  },
+  {
+   "slug": "decatur-alabama",
+   "city": "Decatur",
+   "st": "AL",
+   "tranche": 3,
+   "industries": [
+    "chemical plants",
+    "river port",
+    "steel",
+    "rocket manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-decatur-alabama",
+   "cityPages": [
+    "/ultrasonic-testing-decatur-alabama",
+    "/magnetic-particle-testing-decatur-alabama",
+    "/penetrant-testing-decatur-alabama"
+   ],
+   "hub": "/inspection-services-alabama",
+   "training": "/ndt-training-decatur-alabama"
+  },
+  {
+   "slug": "huntsville",
+   "city": "Huntsville",
+   "st": "AL",
+   "tranche": 3,
+   "industries": [
+    "aerospace ground systems",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-huntsville",
+   "cityPages": [
+    "/ultrasonic-testing-huntsville",
+    "/magnetic-particle-testing-huntsville",
+    "/penetrant-testing-huntsville"
+   ],
+   "hub": "/inspection-services-huntsville",
+   "training": "/ndt-training-huntsville"
+  },
+  {
+   "slug": "montgomery",
+   "city": "Montgomery",
+   "st": "AL",
+   "tranche": 3,
+   "industries": [
+    "automotive",
+    "power",
+    "pulp and paper nearby"
+   ],
+   "path": "/ultrasonic-thickness-testing-montgomery",
+   "cityPages": [
+    "/ultrasonic-testing-montgomery",
+    "/magnetic-particle-testing-montgomery",
+    "/penetrant-testing-montgomery"
+   ],
+   "hub": "/inspection-services-alabama",
+   "training": "/ndt-training-montgomery"
+  },
+  {
+   "slug": "tuscaloosa",
+   "city": "Tuscaloosa",
+   "st": "AL",
+   "tranche": 3,
+   "industries": [
+    "refining",
+    "steel",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-tuscaloosa",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "memphis",
+   "city": "Memphis",
+   "st": "TN",
+   "tranche": 3,
+   "industries": [
+    "refining",
+    "river terminals",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-memphis",
+   "cityPages": [
+    "/ultrasonic-testing-memphis",
+    "/magnetic-particle-testing-memphis",
+    "/penetrant-testing-memphis"
+   ],
+   "hub": null,
+   "training": "/ndt-training-memphis"
+  },
+  {
+   "slug": "nashville",
+   "city": "Nashville",
+   "st": "TN",
+   "tranche": 3,
+   "industries": [
+    "terminals",
+    "power",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-nashville",
+   "cityPages": [
+    "/ultrasonic-testing-nashville",
+    "/magnetic-particle-testing-nashville",
+    "/penetrant-testing-nashville"
+   ],
+   "hub": null,
+   "training": "/ndt-training-nashville"
+  },
+  {
+   "slug": "knoxville",
+   "city": "Knoxville",
+   "st": "TN",
+   "tranche": 3,
+   "industries": [
+    "power",
+    "manufacturing",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-knoxville",
+   "cityPages": [
+    "/ultrasonic-testing-knoxville",
+    "/magnetic-particle-testing-knoxville",
+    "/penetrant-testing-knoxville"
+   ],
+   "hub": null,
+   "training": "/ndt-training-knoxville"
+  },
+  {
+   "slug": "chattanooga",
+   "city": "Chattanooga",
+   "st": "TN",
+   "tranche": 3,
+   "industries": [
+    "chemical plants",
+    "power equipment",
+    "river terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-chattanooga",
+   "cityPages": [
+    "/ultrasonic-testing-chattanooga",
+    "/magnetic-particle-testing-chattanooga",
+    "/penetrant-testing-chattanooga"
+   ],
+   "hub": null,
+   "training": "/ndt-training-chattanooga"
+  },
+  {
+   "slug": "kingsport",
+   "city": "Kingsport",
+   "st": "TN",
+   "tranche": 3,
+   "industries": [
+    "chemical complex",
+    "pulp and paper"
+   ],
+   "path": "/ultrasonic-thickness-testing-kingsport",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "oak-ridge",
+   "city": "Oak Ridge",
+   "st": "TN",
+   "tranche": 3,
+   "industries": [
+    "DOE site contractors",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-oak-ridge",
+   "cityPages": [
+    "/ultrasonic-testing-oak-ridge",
+    "/magnetic-particle-testing-oak-ridge",
+    "/penetrant-testing-oak-ridge"
+   ],
+   "hub": null,
+   "training": "/ndt-training-oak-ridge"
+  },
+  {
+   "slug": "jackson",
+   "city": "Jackson",
+   "st": "MS",
+   "tranche": 3,
+   "industries": [
+    "terminals",
+    "power",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-jackson",
+   "cityPages": [
+    "/ultrasonic-testing-jackson",
+    "/magnetic-particle-testing-jackson",
+    "/penetrant-testing-jackson"
+   ],
+   "hub": "/inspection-services-mississippi",
+   "training": "/ndt-training-jackson"
+  },
+  {
+   "slug": "vicksburg",
+   "city": "Vicksburg",
+   "st": "MS",
+   "tranche": 3,
+   "industries": [
+    "refining",
+    "river port",
+    "pulp and paper"
+   ],
+   "path": "/ultrasonic-thickness-testing-vicksburg",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "little-rock",
+   "city": "Little Rock",
+   "st": "AR",
+   "tranche": 3,
+   "industries": [
+    "river port",
+    "power",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-little-rock",
+   "cityPages": [
+    "/ultrasonic-testing-little-rock",
+    "/magnetic-particle-testing-little-rock",
+    "/penetrant-testing-little-rock"
+   ],
+   "hub": null,
+   "training": "/ndt-training-little-rock"
+  },
+  {
+   "slug": "el-dorado-arkansas",
+   "city": "El Dorado",
+   "st": "AR",
+   "tranche": 3,
+   "industries": [
+    "refining",
+    "chemical plants",
+    "bromine nearby"
+   ],
+   "path": "/ultrasonic-thickness-testing-el-dorado-arkansas",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "boston",
+   "city": "Boston",
+   "st": "MA",
+   "tranche": 3,
+   "industries": [
+    "harbor terminals",
+    "power",
+    "district steam"
+   ],
+   "path": "/ultrasonic-thickness-testing-boston",
+   "cityPages": [
+    "/ultrasonic-testing-boston",
+    "/magnetic-particle-testing-boston",
+    "/penetrant-testing-boston"
+   ],
+   "hub": "/inspection-services-massachusetts",
+   "training": "/ndt-training-boston"
+  },
+  {
+   "slug": "providence",
+   "city": "Providence",
+   "st": "RI",
+   "tranche": 3,
+   "industries": [
+    "port",
+    "fuel terminals",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-providence",
+   "cityPages": [
+    "/ultrasonic-testing-providence",
+    "/magnetic-particle-testing-providence",
+    "/penetrant-testing-providence"
+   ],
+   "hub": null,
+   "training": "/ndt-training-providence"
+  },
+  {
+   "slug": "hartford",
+   "city": "Hartford",
+   "st": "CT",
+   "tranche": 3,
+   "industries": [
+    "aerospace suppliers",
+    "power",
+    "utilities"
+   ],
+   "path": "/ultrasonic-thickness-testing-hartford",
+   "cityPages": [
+    "/ultrasonic-testing-hartford",
+    "/magnetic-particle-testing-hartford",
+    "/penetrant-testing-hartford"
+   ],
+   "hub": null,
+   "training": "/ndt-training-east-hartford"
+  },
+  {
+   "slug": "groton",
+   "city": "Groton",
+   "st": "CT",
+   "tranche": 3,
+   "industries": [
+    "shipbuilding suppliers",
+    "pharmaceutical",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-groton",
+   "cityPages": [
+    "/ultrasonic-testing-groton",
+    "/magnetic-particle-testing-groton",
+    "/penetrant-testing-groton"
+   ],
+   "hub": null,
+   "training": "/ndt-training-groton"
+  },
+  {
+   "slug": "new-haven",
+   "city": "New Haven",
+   "st": "CT",
+   "tranche": 3,
+   "industries": [
+    "port",
+    "fuel terminals",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-new-haven",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "portland-maine",
+   "city": "Portland",
+   "st": "ME",
+   "tranche": 3,
+   "industries": [
+    "oil terminals",
+    "port",
+    "pipeline"
+   ],
+   "path": "/ultrasonic-thickness-testing-portland-maine",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "bath-maine",
+   "city": "Bath",
+   "st": "ME",
+   "tranche": 3,
+   "industries": [
+    "shipbuilding suppliers",
+    "marine structures"
+   ],
+   "path": "/ultrasonic-thickness-testing-bath-maine",
+   "cityPages": [
+    "/ultrasonic-testing-bath-maine",
+    "/magnetic-particle-testing-bath-maine",
+    "/penetrant-testing-bath-maine"
+   ],
+   "hub": null,
+   "training": "/ndt-training-bath-maine"
+  },
+  {
+   "slug": "portsmouth-new-hampshire",
+   "city": "Portsmouth",
+   "st": "NH",
+   "tranche": 3,
+   "industries": [
+    "port",
+    "fuel terminals",
+    "power",
+    "ship repair contractors"
+   ],
+   "path": "/ultrasonic-thickness-testing-portsmouth-new-hampshire",
+   "cityPages": [
+    "/ultrasonic-testing-portsmouth-new-hampshire",
+    "/magnetic-particle-testing-portsmouth-new-hampshire",
+    "/penetrant-testing-portsmouth-new-hampshire"
+   ],
+   "hub": null,
+   "training": "/ndt-training-portsmouth-new-hampshire"
+  },
+  {
+   "slug": "syracuse",
+   "city": "Syracuse",
+   "st": "NY",
+   "tranche": 3,
+   "industries": [
+    "chemical plants",
+    "power",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-syracuse",
+   "cityPages": [
+    "/ultrasonic-testing-syracuse",
+    "/magnetic-particle-testing-syracuse",
+    "/penetrant-testing-syracuse"
+   ],
+   "hub": "/inspection-services-new-york",
+   "training": "/ndt-training-syracuse"
+  },
+  {
+   "slug": "rochester-new-york",
+   "city": "Rochester",
+   "st": "NY",
+   "tranche": 3,
+   "industries": [
+    "manufacturing",
+    "power",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-rochester-new-york",
+   "cityPages": [
+    "/ultrasonic-testing-rochester-new-york",
+    "/magnetic-particle-testing-rochester-new-york",
+    "/penetrant-testing-rochester-new-york"
+   ],
+   "hub": "/inspection-services-new-york",
+   "training": "/ndt-training-rochester-new-york"
+  },
+  {
+   "slug": "lexington",
+   "city": "Lexington",
+   "st": "KY",
+   "tranche": 3,
+   "industries": [
+    "manufacturing",
+    "distilleries",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-lexington",
+   "cityPages": [
+    "/ultrasonic-testing-lexington",
+    "/magnetic-particle-testing-lexington",
+    "/penetrant-testing-lexington"
+   ],
+   "hub": null,
+   "training": "/ndt-training-lexington"
+  },
+  {
+   "slug": "lynchburg",
+   "city": "Lynchburg",
+   "st": "VA",
+   "tranche": 3,
+   "industries": [
+    "nuclear component manufacturing",
+    "foundries"
+   ],
+   "path": "/ultrasonic-thickness-testing-lynchburg",
+   "cityPages": [
+    "/ultrasonic-testing-lynchburg",
+    "/magnetic-particle-testing-lynchburg",
+    "/penetrant-testing-lynchburg"
+   ],
+   "hub": null,
+   "training": "/ndt-training-lynchburg"
+  },
+  {
+   "slug": "roanoke",
+   "city": "Roanoke",
+   "st": "VA",
+   "tranche": 3,
+   "industries": [
+    "rail",
+    "steel",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-roanoke",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "shreveport",
+   "city": "Shreveport",
+   "st": "LA",
+   "tranche": 3,
+   "industries": [
+    "refining",
+    "gas processing",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-shreveport",
+   "cityPages": [
+    "/ultrasonic-testing-shreveport",
+    "/magnetic-particle-testing-shreveport",
+    "/penetrant-testing-shreveport"
+   ],
+   "hub": "/inspection-services-louisiana",
+   "training": "/ndt-training-shreveport"
+  },
+  {
+   "slug": "texarkana",
+   "city": "Texarkana",
+   "st": "TX",
+   "tranche": 3,
+   "industries": [
+    "pulp and paper",
+    "tank car and rail",
+    "defense manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-texarkana",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "denver",
+   "city": "Denver",
+   "st": "CO",
+   "tranche": 4,
+   "industries": [
+    "refining at Commerce City",
+    "pipelines",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-denver",
+   "cityPages": [
+    "/ultrasonic-testing-denver",
+    "/magnetic-particle-testing-denver",
+    "/penetrant-testing-denver"
+   ],
+   "hub": null,
+   "training": "/ndt-training-denver"
+  },
+  {
+   "slug": "commerce-city",
+   "city": "Commerce City",
+   "st": "CO",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "terminals",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-commerce-city",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "pueblo",
+   "city": "Pueblo",
+   "st": "CO",
+   "tranche": 4,
+   "industries": [
+    "steel",
+    "power",
+    "wind tower manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-pueblo",
+   "cityPages": [
+    "/ultrasonic-testing-pueblo",
+    "/magnetic-particle-testing-pueblo",
+    "/penetrant-testing-pueblo"
+   ],
+   "hub": null,
+   "training": "/ndt-training-pueblo"
+  },
+  {
+   "slug": "colorado-springs",
+   "city": "Colorado Springs",
+   "st": "CO",
+   "tranche": 4,
+   "industries": [
+    "utilities",
+    "aerospace",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-colorado-springs",
+   "cityPages": [
+    "/ultrasonic-testing-colorado-springs",
+    "/magnetic-particle-testing-colorado-springs",
+    "/penetrant-testing-colorado-springs"
+   ],
+   "hub": null,
+   "training": "/ndt-training-colorado-springs"
+  },
+  {
+   "slug": "salt-lake-city",
+   "city": "Salt Lake City",
+   "st": "UT",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "mining",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-salt-lake-city",
+   "cityPages": [
+    "/ultrasonic-testing-salt-lake-city",
+    "/magnetic-particle-testing-salt-lake-city",
+    "/penetrant-testing-salt-lake-city"
+   ],
+   "hub": null,
+   "training": "/ndt-training-salt-lake-city"
+  },
+  {
+   "slug": "north-salt-lake",
+   "city": "North Salt Lake",
+   "st": "UT",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "terminals",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-north-salt-lake",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "ogden",
+   "city": "Ogden",
+   "st": "UT",
+   "tranche": 4,
+   "industries": [
+    "aerospace",
+    "manufacturing",
+    "rail"
+   ],
+   "path": "/ultrasonic-thickness-testing-ogden",
+   "cityPages": [
+    "/ultrasonic-testing-ogden",
+    "/magnetic-particle-testing-ogden",
+    "/penetrant-testing-ogden"
+   ],
+   "hub": null,
+   "training": "/ndt-training-ogden"
+  },
+  {
+   "slug": "billings",
+   "city": "Billings",
+   "st": "MT",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "pipelines",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-billings",
+   "cityPages": [
+    "/ultrasonic-testing-billings",
+    "/magnetic-particle-testing-billings",
+    "/penetrant-testing-billings"
+   ],
+   "hub": null,
+   "training": "/ndt-training-billings"
+  },
+  {
+   "slug": "laurel-montana",
+   "city": "Laurel",
+   "st": "MT",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "rail",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-laurel-montana",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "great-falls",
+   "city": "Great Falls",
+   "st": "MT",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "hydropower",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-great-falls",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "cheyenne",
+   "city": "Cheyenne",
+   "st": "WY",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "renewable diesel",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-cheyenne",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "casper",
+   "city": "Casper",
+   "st": "WY",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "oilfield",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-casper",
+   "cityPages": [
+    "/ultrasonic-testing-casper",
+    "/magnetic-particle-testing-casper",
+    "/penetrant-testing-casper"
+   ],
+   "hub": null,
+   "training": "/ndt-training-casper"
+  },
+  {
+   "slug": "rock-springs",
+   "city": "Rock Springs",
+   "st": "WY",
+   "tranche": 4,
+   "industries": [
+    "trona and soda ash",
+    "gas processing",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-rock-springs",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "gillette",
+   "city": "Gillette",
+   "st": "WY",
+   "tranche": 4,
+   "industries": [
+    "coal mining",
+    "power",
+    "oil and gas"
+   ],
+   "path": "/ultrasonic-thickness-testing-gillette",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "farmington",
+   "city": "Farmington",
+   "st": "NM",
+   "tranche": 4,
+   "industries": [
+    "gas production and processing",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-farmington",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "artesia",
+   "city": "Artesia",
+   "st": "NM",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "oil and gas production"
+   ],
+   "path": "/ultrasonic-thickness-testing-artesia",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "hobbs",
+   "city": "Hobbs",
+   "st": "NM",
+   "tranche": 4,
+   "industries": [
+    "oil and gas production",
+    "gas processing"
+   ],
+   "path": "/ultrasonic-thickness-testing-hobbs",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "carlsbad-new-mexico",
+   "city": "Carlsbad",
+   "st": "NM",
+   "tranche": 4,
+   "industries": [
+    "oil and gas",
+    "potash",
+    "produced-water systems"
+   ],
+   "path": "/ultrasonic-thickness-testing-carlsbad-new-mexico",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "albuquerque",
+   "city": "Albuquerque",
+   "st": "NM",
+   "tranche": 4,
+   "industries": [
+    "utilities",
+    "manufacturing",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-albuquerque",
+   "cityPages": [
+    "/ultrasonic-testing-albuquerque",
+    "/magnetic-particle-testing-albuquerque",
+    "/penetrant-testing-albuquerque"
+   ],
+   "hub": null,
+   "training": "/ndt-training-albuquerque"
+  },
+  {
+   "slug": "phoenix",
+   "city": "Phoenix",
+   "st": "AZ",
+   "tranche": 4,
+   "industries": [
+    "semiconductor utilities",
+    "power",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-phoenix",
+   "cityPages": [
+    "/ultrasonic-testing-phoenix",
+    "/magnetic-particle-testing-phoenix",
+    "/penetrant-testing-phoenix"
+   ],
+   "hub": "/inspection-services-phoenix",
+   "training": "/ndt-training-phoenix"
+  },
+  {
+   "slug": "tucson",
+   "city": "Tucson",
+   "st": "AZ",
+   "tranche": 4,
+   "industries": [
+    "mining",
+    "aerospace",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-tucson",
+   "cityPages": [
+    "/ultrasonic-testing-tucson",
+    "/magnetic-particle-testing-tucson",
+    "/penetrant-testing-tucson"
+   ],
+   "hub": "/inspection-services-arizona",
+   "training": "/ndt-training-tucson"
+  },
+  {
+   "slug": "las-vegas",
+   "city": "Las Vegas",
+   "st": "NV",
+   "tranche": 4,
+   "industries": [
+    "power",
+    "district energy",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-las-vegas",
+   "cityPages": [
+    "/ultrasonic-testing-las-vegas",
+    "/magnetic-particle-testing-las-vegas",
+    "/penetrant-testing-las-vegas"
+   ],
+   "hub": null,
+   "training": "/ndt-training-las-vegas"
+  },
+  {
+   "slug": "reno",
+   "city": "Reno",
+   "st": "NV",
+   "tranche": 4,
+   "industries": [
+    "mining support",
+    "manufacturing",
+    "geothermal"
+   ],
+   "path": "/ultrasonic-thickness-testing-reno",
+   "cityPages": [
+    "/ultrasonic-testing-reno",
+    "/magnetic-particle-testing-reno",
+    "/penetrant-testing-reno"
+   ],
+   "hub": null,
+   "training": "/ndt-training-reno"
+  },
+  {
+   "slug": "boise",
+   "city": "Boise",
+   "st": "ID",
+   "tranche": 4,
+   "industries": [
+    "food processing",
+    "terminals",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-boise",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "idaho-falls",
+   "city": "Idaho Falls",
+   "st": "ID",
+   "tranche": 4,
+   "industries": [
+    "DOE site contractors",
+    "food processing",
+    "hydropower"
+   ],
+   "path": "/ultrasonic-thickness-testing-idaho-falls",
+   "cityPages": [
+    "/ultrasonic-testing-idaho-falls",
+    "/magnetic-particle-testing-idaho-falls",
+    "/penetrant-testing-idaho-falls"
+   ],
+   "hub": null,
+   "training": "/ndt-training-idaho-falls"
+  },
+  {
+   "slug": "spokane",
+   "city": "Spokane",
+   "st": "WA",
+   "tranche": 4,
+   "industries": [
+    "aluminum and manufacturing",
+    "terminals",
+    "hydropower"
+   ],
+   "path": "/ultrasonic-thickness-testing-spokane",
+   "cityPages": [
+    "/ultrasonic-testing-spokane",
+    "/magnetic-particle-testing-spokane",
+    "/penetrant-testing-spokane"
+   ],
+   "hub": "/inspection-services-washington",
+   "training": "/ndt-training-spokane"
+  },
+  {
+   "slug": "richland",
+   "city": "Richland",
+   "st": "WA",
+   "tranche": 4,
+   "industries": [
+    "DOE site contractors",
+    "nuclear fuel",
+    "food processing"
+   ],
+   "path": "/ultrasonic-thickness-testing-richland",
+   "cityPages": [
+    "/ultrasonic-testing-richland",
+    "/magnetic-particle-testing-richland",
+    "/penetrant-testing-richland"
+   ],
+   "hub": "/inspection-services-washington",
+   "training": "/ndt-training-richland"
+  },
+  {
+   "slug": "portland",
+   "city": "Portland",
+   "st": "OR",
+   "tranche": 4,
+   "industries": [
+    "port",
+    "fuel terminals",
+    "shipyard",
+    "steel"
+   ],
+   "path": "/ultrasonic-thickness-testing-portland",
+   "cityPages": [
+    "/ultrasonic-testing-portland",
+    "/magnetic-particle-testing-portland",
+    "/penetrant-testing-portland"
+   ],
+   "hub": null,
+   "training": "/ndt-training-portland"
+  },
+  {
+   "slug": "vancouver-washington",
+   "city": "Vancouver",
+   "st": "WA",
+   "tranche": 4,
+   "industries": [
+    "port",
+    "shipyard",
+    "pulp and paper nearby"
+   ],
+   "path": "/ultrasonic-thickness-testing-vancouver-washington",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "longview-washington",
+   "city": "Longview",
+   "st": "WA",
+   "tranche": 4,
+   "industries": [
+    "pulp and paper",
+    "port",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-longview-washington",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "anchorage",
+   "city": "Anchorage",
+   "st": "AK",
+   "tranche": 4,
+   "industries": [
+    "port",
+    "fuel terminals",
+    "pipelines",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-anchorage",
+   "cityPages": [
+    "/ultrasonic-testing-anchorage",
+    "/magnetic-particle-testing-anchorage",
+    "/penetrant-testing-anchorage"
+   ],
+   "hub": "/inspection-services-alaska",
+   "training": "/ndt-training-anchorage"
+  },
+  {
+   "slug": "kenai",
+   "city": "Kenai",
+   "st": "AK",
+   "tranche": 4,
+   "industries": [
+    "refining at Nikiski",
+    "LNG",
+    "oil and gas production"
+   ],
+   "path": "/ultrasonic-thickness-testing-kenai",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "valdez",
+   "city": "Valdez",
+   "st": "AK",
+   "tranche": 4,
+   "industries": [
+    "marine terminal",
+    "pipeline",
+    "tankers"
+   ],
+   "path": "/ultrasonic-thickness-testing-valdez",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "fairbanks",
+   "city": "Fairbanks",
+   "st": "AK",
+   "tranche": 4,
+   "industries": [
+    "refining at North Pole",
+    "pipeline",
+    "power",
+    "mining"
+   ],
+   "path": "/ultrasonic-thickness-testing-fairbanks",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "honolulu",
+   "city": "Honolulu",
+   "st": "HI",
+   "tranche": 4,
+   "industries": [
+    "harbor fuel terminals",
+    "ship repair",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-honolulu",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "kapolei",
+   "city": "Kapolei",
+   "st": "HI",
+   "tranche": 4,
+   "industries": [
+    "refining and fuel import terminal",
+    "power",
+    "harbor"
+   ],
+   "path": "/ultrasonic-thickness-testing-kapolei",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "mandan",
+   "city": "Mandan",
+   "st": "ND",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "pipelines",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-mandan",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "bismarck",
+   "city": "Bismarck",
+   "st": "ND",
+   "tranche": 4,
+   "industries": [
+    "power",
+    "pipelines",
+    "coal gasification nearby"
+   ],
+   "path": "/ultrasonic-thickness-testing-bismarck",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "williston",
+   "city": "Williston",
+   "st": "ND",
+   "tranche": 4,
+   "industries": [
+    "Bakken production",
+    "gas processing",
+    "tanks and pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-williston",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "sioux-falls",
+   "city": "Sioux Falls",
+   "st": "SD",
+   "tranche": 4,
+   "industries": [
+    "ethanol",
+    "food processing",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-sioux-falls",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "midland",
+   "city": "Midland",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "Permian production",
+    "tank batteries",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-midland",
+   "cityPages": [
+    "/ultrasonic-testing-midland",
+    "/magnetic-particle-testing-midland",
+    "/penetrant-testing-midland"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-midland"
+  },
+  {
+   "slug": "odessa",
+   "city": "Odessa",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "Permian production",
+    "gas processing",
+    "petrochemical"
+   ],
+   "path": "/ultrasonic-thickness-testing-odessa",
+   "cityPages": [
+    "/ultrasonic-testing-odessa",
+    "/magnetic-particle-testing-odessa",
+    "/penetrant-testing-odessa"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-odessa"
+  },
+  {
+   "slug": "big-spring",
+   "city": "Big Spring",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-big-spring",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "borger",
+   "city": "Borger",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "carbon black",
+    "chemical plants"
+   ],
+   "path": "/ultrasonic-thickness-testing-borger",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "amarillo",
+   "city": "Amarillo",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "helium and gas processing",
+    "nuclear weapons plant contractors",
+    "meat packing"
+   ],
+   "path": "/ultrasonic-thickness-testing-amarillo",
+   "cityPages": [
+    "/ultrasonic-testing-amarillo",
+    "/magnetic-particle-testing-amarillo",
+    "/penetrant-testing-amarillo"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-amarillo"
+  },
+  {
+   "slug": "lubbock",
+   "city": "Lubbock",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "power",
+    "cotton processing",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-lubbock",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "el-paso",
+   "city": "El Paso",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "pipelines",
+    "copper"
+   ],
+   "path": "/ultrasonic-thickness-testing-el-paso",
+   "cityPages": [
+    "/ultrasonic-testing-el-paso",
+    "/magnetic-particle-testing-el-paso",
+    "/penetrant-testing-el-paso"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-el-paso"
+  },
+  {
+   "slug": "san-antonio",
+   "city": "San Antonio",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "refining nearby",
+    "power",
+    "aircraft maintenance"
+   ],
+   "path": "/ultrasonic-thickness-testing-san-antonio",
+   "cityPages": [
+    "/ultrasonic-testing-san-antonio",
+    "/magnetic-particle-testing-san-antonio",
+    "/penetrant-testing-san-antonio"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-san-antonio"
+  },
+  {
+   "slug": "three-rivers-texas",
+   "city": "Three Rivers",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "Eagle Ford pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-three-rivers-texas",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "fort-worth",
+   "city": "Fort Worth",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "aerospace",
+    "rail",
+    "gas production"
+   ],
+   "path": "/ultrasonic-thickness-testing-fort-worth",
+   "cityPages": [
+    "/ultrasonic-testing-fort-worth",
+    "/magnetic-particle-testing-fort-worth",
+    "/penetrant-testing-fort-worth"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-fort-worth"
+  },
+  {
+   "slug": "dallas",
+   "city": "Dallas",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "terminals",
+    "manufacturing",
+    "pipelines"
+   ],
+   "path": "/ultrasonic-thickness-testing-dallas",
+   "cityPages": [
+    "/ultrasonic-testing-dallas",
+    "/magnetic-particle-testing-dallas",
+    "/penetrant-testing-dallas"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-dallas"
+  },
+  {
+   "slug": "austin",
+   "city": "Austin",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "semiconductor utilities",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-austin",
+   "cityPages": [
+    "/ultrasonic-testing-austin",
+    "/magnetic-particle-testing-austin",
+    "/penetrant-testing-austin"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-austin"
+  },
+  {
+   "slug": "waco",
+   "city": "Waco",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "manufacturing",
+    "aerospace",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-waco",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "tyler",
+   "city": "Tyler",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "refining",
+    "manufacturing"
+   ],
+   "path": "/ultrasonic-thickness-testing-tyler",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "longview-texas",
+   "city": "Longview",
+   "st": "TX",
+   "tranche": 4,
+   "industries": [
+    "chemical complex",
+    "pressure vessel fabrication"
+   ],
+   "path": "/ultrasonic-thickness-testing-longview-texas",
+   "cityPages": [
+    "/ultrasonic-testing-longview-texas",
+    "/magnetic-particle-testing-longview-texas",
+    "/penetrant-testing-longview-texas"
+   ],
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-longview-texas"
+  },
+  {
+   "slug": "sacramento",
+   "city": "Sacramento",
+   "st": "CA",
+   "tranche": 4,
+   "industries": [
+    "rocket and aerospace",
+    "power",
+    "terminals"
+   ],
+   "path": "/ultrasonic-thickness-testing-sacramento",
+   "cityPages": [
+    "/ultrasonic-testing-sacramento",
+    "/magnetic-particle-testing-sacramento",
+    "/penetrant-testing-sacramento"
+   ],
+   "hub": "/inspection-services-california",
+   "training": "/ndt-training-sacramento"
+  },
+  {
+   "slug": "stockton",
+   "city": "Stockton",
+   "st": "CA",
+   "tranche": 4,
+   "industries": [
+    "inland port",
+    "terminals",
+    "food processing"
+   ],
+   "path": "/ultrasonic-thickness-testing-stockton",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "fresno",
+   "city": "Fresno",
+   "st": "CA",
+   "tranche": 4,
+   "industries": [
+    "food processing",
+    "ammonia refrigeration",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-fresno",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "san-jose",
+   "city": "San Jose",
+   "st": "CA",
+   "tranche": 4,
+   "industries": [
+    "semiconductor utilities",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-san-jose",
+   "cityPages": [
+    "/ultrasonic-testing-san-jose",
+    "/magnetic-particle-testing-san-jose",
+    "/penetrant-testing-san-jose"
+   ],
+   "hub": "/inspection-services-california",
+   "training": "/ndt-training-san-jose"
+  },
+  {
+   "slug": "palmdale",
+   "city": "Palmdale",
+   "st": "CA",
+   "tranche": 4,
+   "industries": [
+    "aerospace",
+    "utilities"
+   ],
+   "path": "/ultrasonic-thickness-testing-palmdale",
+   "cityPages": [
+    "/ultrasonic-testing-palmdale",
+    "/magnetic-particle-testing-palmdale",
+    "/penetrant-testing-palmdale"
+   ],
+   "hub": "/inspection-services-california",
+   "training": "/ndt-training-palmdale"
+  }
+ ]
+}

@@ -139,34 +139,6 @@
           "a": "Yes. Atlantis offers PT Level 1 and Level 2 training aligned to SNT-TC-1A and a penetrant simulator. Your employer certifies personnel under its own written practice."
         }
       ]
-    },
-    "rt": {
-      "title": "Radiographic Testing Philadelphia, PA: What Atlantis Offers",
-      "description": "Atlantis does not perform radiography in the United States. Philadelphia, PA buyers can get UT as a volumetric alternative and Level III radiograph review.",
-      "h1": "Radiographic Testing (RT) Support in Philadelphia, Pennsylvania",
-      "html": "<p>Atlantis NDT does not perform radiographic testing in the United States, including Philadelphia. Industrial radiography is a licensed activity: the Nuclear Regulatory Commission sets the federal rules in 10 CFR Part 34, and Pennsylvania, an Agreement State, administers equivalent radiation protection rules through its own state program. Atlantis holds no source license and does not offer to expose or interpret film as a radiography contractor. This page explains what we can do for a Philadelphia owner who searched for RT.</p>\n\n<h2>Why radiography is not part of our Philadelphia services</h2>\n<p>Radiography requires sealed gamma sources or X-ray equipment, trained and licensed radiographers, security for the source, controlled exclusion areas and a radiation safety program. Those obligations sit with the licensee. A company without that license cannot lawfully provide the service, and Atlantis chooses not to claim it. If your contract requires radiography, the owner or engineer should select a licensed contractor against the specification and verify the license before mobilization.</p>\n\n<h2>Ultrasonic testing as a volumetric alternative in Philadelphia</h2>\n<p>Where the construction code and the owner permit, ultrasonic examination can stand in for radiography when the question is weld volume. ASME B31.3 and API 1104 provide for ultrasonic examination of production welds, AWS D1.1 sets ultrasonic acceptance criteria for groove welds, and ASME Section VIII allows it in place of radiography only under specific conditions. The substitution is agreed with the owner, the engineer and, on code work, the authorized inspector, before the job starts.</p>\n<p>When that agreement is in place, Level II technicians travel to your site and perform shear wave examination to a procedure approved by an ASNT Level III. Read about <a href=\"/ultrasonic-testing-philadelphia\">ultrasonic testing in Philadelphia</a> and our <a href=\"/ultrasonic-testing\">national UT service</a>. Surface checks on the same weld are available through <a href=\"/magnetic-particle-testing-philadelphia\">magnetic particle inspection</a> and <a href=\"/penetrant-testing-philadelphia\">liquid penetrant testing</a>, and the state hub, <a href=\"/inspection-services-pennsylvania\">NDT inspection services in Pennsylvania</a>, lists wider coverage.</p>\n\n<h2>Level III review of radiographs and RT documents</h2>\n<p>Review work uses no radioactive source and needs no radiation license. Atlantis founder Anoop Rayavarapu is ASNT NDT Level III in UT, RT, MT, PT and VT, and can support Philadelphia owners with:</p>\n<ul>\n<li>Independent review of radiographs, in film or image form, and technique sheets against ASME Section V Article 2 and the construction code.</li>\n<li>A second opinion on any indication the owner and the contractor read differently, before a weld is cut out or accepted.</li>\n<li>Review of a radiography contractor's procedure and written practice before the work begins.</li>\n</ul>\n<p>Send the images and the governing code through this <a href=\"/contact?service=inspection&amp;subject=Level%20III%20radiograph%20review%20-%20Philadelphia%2C%20PA\">radiograph review request</a> and we reply within one business day. For program help, see <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting</a> and <a href=\"/ndt-written-practice-development\">written practice development</a>.</p>\n\n<h2>Radiography theory training</h2>\n<p>Teams who need to understand radiography can study the principles, image quality and interpretation in our <a href=\"/radiographic-testing-level-2-course\">RT Level 2 course</a>. The course does not license anyone to operate sources, and certification remains with the employer under its written practice built on ASNT SNT-TC-1A.</p>\n\n<h2>Planning with Atlantis in Philadelphia</h2>\n<p>Atlantis keeps no office in Philadelphia. Technicians are mobilized from outside the city for inspection scopes, and radiograph review is done remotely from the images you send. Share the metal, wall thickness, governing code and the radiography clause in your contract, and the reply will state plainly which parts fall inside our scope.</p>",
-      "faq": [
-        {
-          "q": "Why does Atlantis not perform radiographic testing in Philadelphia?",
-          "a": "No. Atlantis does not perform radiographic testing in the United States, because it is licensed under NRC rules in 10 CFR Part 34 or equivalent Agreement State rules, and we do not offer it."
-        },
-        {
-          "q": "Can ultrasonic testing replace radiography on my Philadelphia weld?",
-          "a": "In some cases. Pipeline, process piping and structural codes each set their own ultrasonic provisions, and pressure vessel rules allow the swap only under defined conditions, so agree it with the owner, engineer and authorized inspector first."
-        },
-        {
-          "q": "Can an ASNT Level III review radiographs made by someone else?",
-          "a": "Yes. A Level III can review radiographs and technique sheets against ASME Section V Article 2 and the construction code, and provide a second read on disputed indications. No radiation license is needed for review."
-        },
-        {
-          "q": "Do you teach radiography?",
-          "a": "The RT Level 2 course covers theory only: image quality, exposure principles and interpretation. Completing it does not authorize anyone to run sources, and qualification still comes from the employer."
-        },
-        {
-          "q": "How do I ask for a radiograph review in Philadelphia?",
-          "a": "Use the review request link on this page, attach images or describe the code and weld, and we reply within one business day with whether the review fits our scope."
-        }
-      ]
     }
   }
 }

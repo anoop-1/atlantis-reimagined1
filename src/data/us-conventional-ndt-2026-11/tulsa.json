@@ -139,34 +139,6 @@
      "a": "The employer does, as SNT-TC-1A is an employer-based system run through the company's own written practice. PT Level 1 and Level 2 training from Atlantis supports that, and the employer decides when its people qualify."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing (RT) Alternatives in Tulsa, OK",
-   "description": "Atlantis does not perform radiography in the US. Tulsa options: UT, ASNT Level III review of radiographs, and RT theory training. Request a quote.",
-   "h1": "Radiographic Testing (RT) Alternatives in Tulsa, Oklahoma",
-   "html": "<p>Atlantis does not perform radiographic testing in the United States, and that includes Tulsa. Industrial radiography is a licensed activity: the sources and X-ray equipment are regulated under Nuclear Regulatory Commission rules in 10 CFR Part 34, or the equivalent rules of the state where the work happens. It is not a service Atlantis offers here. This page sets out what a Tulsa owner can get from Atlantis if a specification or a search pointed to radiography.</p>\n\n<h2>Why Tulsa owners ask for radiography</h2>\n<p>Pipeline girth welds, refinery piping, pressure vessels and steel castings are often specified with radiographic examination, because an image gives a permanent record of volumetric flaws. Foundry buyers also grade castings against ASTM reference radiographs, and operators of gas and liquids lines call for RT on new construction. When the contract demands RT, the owner engages a licensed radiography contractor, and the licence holder, exposure plan and safety zone are that contractor's responsibility. Atlantis does not name or recommend one.</p>\n\n<h2>Ultrasonic testing as the volumetric alternative</h2>\n<p>Where the construction code and the owner allow, UT examines the full thickness of a weld without a radiation source. Paragraphs of ASME B31.3 and of API 1104 allow ultrasonic examination of production welds, and AWS D1.1 sets separate acceptance rules for ultrasonic work on groove welds. ASME Section VIII lets ultrasonic stand in for radiography under certain conditions only. Whoever proposes the substitution has to agree it with the owner, the engineer and, on code work, the authorized inspector before the work begins. <a href=\"/ultrasonic-testing-tulsa\">Ultrasonic testing in Tulsa</a> describes how that examination is performed.</p>\n\n<h2>ASNT Level III radiography review without a radiation licence</h2>\n<p>Reviewing radiography needs no source. An ASNT Level III can check radiographs, whether film or digital images, and technique sheets against ASME Section V Article 2 and the construction code. Typical engagements are a second read on disputed indications, an independent look at image quality, coverage and identification, and a review of an RT contractor's procedure and written practice before the work starts. The reviewer is the founder, Anoop Rayavarapu, who is ASNT NDT Level III in UT, RT, MT, PT and VT. See <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting</a> and <a href=\"/ndt-written-practice-development\">written practice development</a>.</p>\n\n<h2>Radiographic testing theory for your team</h2>\n<p>Employers building a radiography group can train technicians in theory through the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a>. Hands-on exposure work happens under the licence of the employer or contractor and is separate from this training. The <a href=\"/ndt-training-tulsa\">NDT training in Tulsa</a> page lists local options, and the <a href=\"/magnetic-particle-testing-tulsa\">MT</a> and <a href=\"/penetrant-testing-tulsa\">PT</a> pages describe the surface methods that Atlantis does carry out around Tulsa. The <a href=\"/inspection-services-oklahoma\">Oklahoma inspection services</a> page gives the statewide picture.</p>\n\n<p>Send a Tulsa review request with the radiographs or image files, the technique sheet, the code and edition the work was built to, and the acceptance criteria in the contract. With those in hand, the Level III can usually judge whether the images support the stated result and whether coverage and image quality meet Article 2. The outcome is a written review for your engineer or inspector to file with the project records.</p>\n\n<h2>How to start</h2>\n<p>If you need UT, MT or PT in Tulsa, or a Level III review of another contractor's radiographs, send the specification and the examination you need through the <a href=\"/contact?service=inspection&amp;subject=RT%20review%20-%20Tulsa%2C%20OK\">quote form</a>. Atlantis has no office in Tulsa, so technicians are mobilized to your site for any on-site scope, and review work can often be done from the records. We reply within one business day.</p>",
-   "faq": [
-    {
-     "q": "Can Atlantis do radiography in Tulsa?",
-     "a": "No. Atlantis does not perform radiographic testing in the United States because the work is licensed under NRC or state rules. Ultrasonic, magnetic particle and penetrant inspection are available, along with Level III review of radiographs."
-    },
-    {
-     "q": "Can ultrasonic testing replace RT on a pipeline weld near Tulsa?",
-     "a": "Only where the operator's specification and the code allow it. API 1104 and ASME B31.3 contain ultrasonic provisions, and the substitution has to be agreed with the owner, the engineer and the authorized inspector first."
-    },
-    {
-     "q": "Can a Level III review radiographs from another contractor?",
-     "a": "Yes. An ASNT Level III can review film or digital images and technique sheets against ASME Section V Article 2 and the construction code, and can give a second read on disputed indications."
-    },
-    {
-     "q": "Does Atlantis train people in radiographic testing?",
-     "a": "Radiographic testing Level 2 theory can be taken through Atlantis. Hands-on exposure work is done under the licence of the employer or contractor, and certification comes from the employer under its written practice."
-    },
-    {
-     "q": "Who handles radiography licensing in Oklahoma?",
-     "a": "The licence holder, normally the radiography contractor, confirms whether the NRC or the state agency regulates the work. Atlantis does not name contractors, and this page does not replace advice from the licensing authority."
-    }
-   ]
   }
  }
 }

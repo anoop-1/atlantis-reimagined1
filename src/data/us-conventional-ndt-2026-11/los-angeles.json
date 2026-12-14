@@ -139,34 +139,6 @@
      "a": "The form on our contact page and the quote link in the first paragraph both reach us. Send the material, component list, surface condition, acceptance code and site access rules, and we reply within one business day."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiography Alternatives in Los Angeles, CA | UT & Review",
-   "description": "Atlantis does not perform radiography in the US. For Los Angeles weld questions, UT is offered where codes allow it, along with Level III radiograph review.",
-   "h1": "Radiographic Testing (RT) Alternatives in Los Angeles, California",
-   "html": "\n<p>In Los Angeles, as in the rest of the country, Atlantis does not perform radiographic testing. Industrial radiography is a licensed activity: it falls under the Nuclear Regulatory Commission's rules in 10 CFR Part 34, or the equivalent rules of an Agreement State, and California is an Agreement State, so its own radiation control program licenses the work. The United States is simply outside what we offer for this method. If you searched for RT in Los Angeles, this page explains what we can do for the same weld-quality question.</p>\n\n<h2>Ultrasonic testing as a volumetric alternative</h2>\n<p>For many welds, the question radiography answers is whether there is a planar or volumetric flaw inside the joint. Ultrasonic examination with angle beams can answer the same question on thicker sections, and it needs no radiation exclusion zone, which is a practical advantage on busy harbor sites, refinery units and multi-trade construction floors. Our <a href=\"/ultrasonic-testing-los-angeles\">ultrasonic testing page for Los Angeles</a> describes the technique, the equipment and the report.</p>\n<p>Whether UT may replace RT on a particular joint is a code and contract question, not ours to settle. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 has its own ultrasonic acceptance criteria for groove welds, and ASME Section VIII permits UT in place of radiography only under specific conditions. The substitution is agreed with the owner, the engineer of record and, for code work, the authorized inspector before the job is planned. Where the answer is no, the radiography has to be done by a licensed contractor, and we do not recommend or name one.</p>\n<p>Where it is yes, a UT procedure is written to the code, the technician is qualified under the company's written practice following ASNT SNT-TC-1A, and the report records every indication and its disposition. Technicians are mobilized to your site, since Atlantis has no office in Los Angeles.</p>\n\n<h2>ASNT Level III radiograph review that needs no radiation licence</h2>\n<p>Reading a radiograph is separate from making one, and the review work needs no source and no licence. Atlantis can arrange an independent ASNT Level III review of film or digital images and the technique sheets that go with them, measured against ASME Section V Article 2 and the construction code. Typical requests are a second read on a disputed indication, a check that image quality indicators, density and coverage meet the technique, and a review of an RT contractor's procedure and written practice.</p>\n<p>The founder, Anoop Rayavarapu, is ASNT NDT Level III in UT, RT, MT, PT and VT, and Level III review is how that qualification is used on radiography work. The review concerns the images and documents you supply; it is not a substitute for the contractor's own qualified interpretation, and it does not make Atlantis the radiographer of record.</p>\n<p>Los Angeles owners often have a mix of fabrication shop radiographs, field welds on piping tie-ins, and records inherited with equipment. A Level III review can sort those into images that meet the technique, images that need re-shooting and images that are fine but mis-documented.</p>\n\n<h2>Radiography theory and training</h2>\n<p>If your team needs to understand radiography, Atlantis offers training in the theory and technique side. The <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a> covers principles, exposure technique, image quality and interpretation, delivered under an employer's written practice. Practical exposure with sources has to be done under the licence of the employer or a licensed training provider, and we do not hold or arrange one. Our <a href=\"/ndt-training-los-angeles\">Los Angeles training page</a> explains how the courses and the employer's written practice fit together, and the <a href=\"/ndt-practice-tests\">practice tests</a> are a useful check before a certification exam.</p>\n\n<h2>Other conventional methods for Los Angeles</h2>\n<p>Atlantis also performs <a href=\"/magnetic-particle-testing-los-angeles\">magnetic particle inspection</a> and <a href=\"/penetrant-testing-los-angeles\">liquid penetrant testing</a> in Los Angeles for surface-breaking flaws. Statewide scope is on the <a href=\"/inspection-services-california\">California inspection services page</a>. To discuss a weld-examination question and how it can be answered without radiography, <a href=\"/contact?service=inspection&subject=UT%20inspection%20-%20Los%20Angeles%2C%20CA\">request a quote</a> or ask for a Level III conversation through the <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting page</a>.</p>\n",
-   "faq": [
-    {
-     "q": "Is radiographic testing available from Atlantis in Los Angeles?",
-     "a": "No. Industrial radiography requires a radiation licence, and Atlantis does not perform it in the United States, in Los Angeles or anywhere else in the country."
-    },
-    {
-     "q": "Can ultrasonic testing replace radiography on my weld?",
-     "a": "Sometimes. ASME B31.3, API 1104 and AWS D1.1 contain ultrasonic provisions, and Section VIII allows it under conditions. The owner, engineer and authorized inspector must agree to the substitution before the job."
-    },
-    {
-     "q": "Can Atlantis review radiographs taken by another contractor?",
-     "a": "Yes. An ASNT Level III can review film or digital images and technique sheets against ASME Section V Article 2 and the construction code, including a second read on disputed indications. No radiation licence is needed for review."
-    },
-    {
-     "q": "Does Atlantis recommend a radiography contractor in Los Angeles?",
-     "a": "No. We do not recommend or name radiography contractors. If your code or contract requires radiography, choose a contractor licensed by the state radiation control program and qualified under your own requirements."
-    },
-    {
-     "q": "Where can my team learn radiography theory?",
-     "a": "The radiographic testing Level 2 course covers principles, technique and interpretation under an employer written practice. Practical work with radiation sources must be done under a licence held by the employer or a licensed provider."
-    }
-   ]
   }
  }
 }

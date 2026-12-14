@@ -139,34 +139,6 @@
      "a": "Use the <a href=\"/contact?service=inspection&subject=PT%20inspection%20-%20Kansas%20City%2C%20MO\">quote form</a> to send the component list, material, surface condition, code and preferred dates. We reply within one business day with scope, procedure and quotation."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing Kansas City, MO | UT Alternatives",
-   "description": "Atlantis does not perform radiography in the US. In Kansas City, MO we offer UT as a volumetric alternative, Level III image review and RT theory training.",
-   "h1": "Radiographic Testing (RT) in Kansas City, Missouri",
-   "html": "<p>To be direct, Atlantis does not perform radiographic testing anywhere in the United States. Industrial radiography is a licensed activity: sources and X-ray equipment are regulated by the Nuclear Regulatory Commission under 10 CFR Part 34, or by the equivalent rules of an Agreement State, and it is not a service Atlantis offers in Kansas City or anywhere else in the country. If you searched for RT in Kansas City, this page explains what Atlantis does offer instead.</p>\n\n<h2>Ultrasonic testing as the volumetric alternative in Kansas City</h2>\n<p>Where the construction code and the owner allow it, ultrasonic examination can take the place of radiography for weld volume. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 has its own ultrasonic acceptance criteria for groove welds, and ASME Section VIII permits it in place of radiography only under specific conditions. None of these is automatic. The substitution is agreed with the owner, the engineer and, on code work, the authorized inspector before the job.</p>\n<p>Atlantis performs ultrasonic weld and thickness examination for Kansas City owners, with technicians mobilized to your site. See <a href=\"/ultrasonic-testing-kansas-city\">ultrasonic testing in Kansas City</a> for scope and technique, and <a href=\"/contact?service=inspection&subject=UT%20inspection%20-%20Kansas%20City%2C%20MO\">request a UT quote</a> if you want to discuss whether it fits your weld.</p>\n\n<h2>Level III review of radiographs and RT procedures</h2>\n<p>Some of the most valuable radiography work needs no radiation licence at all, because it is done on the images. An ASNT Level III can review radiographs, on film or as digital images, and the technique sheets that go with them against ASME Section V Article 2 and the construction code. Typical requests include a second read on a disputed indication, a check that image quality indicators and density or exposure criteria were met, and a review of a radiography contractor's procedure and written practice before work begins.</p>\n<p>Atlantis's Level III is Anoop Rayavarapu, ASNT NDT Level III in UT, RT, MT, PT and VT. These reviews are done as independent opinions for the owner; we do not name or recommend a radiography contractor. Details of the wider offer are on the <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting page</a>, and procedure and practice support is covered by <a href=\"/ndt-written-practice-development\">written practice development</a>.</p>\n\n<h2>Radiographic testing theory and training</h2>\n<p>For employers that want to build their own radiography capability, the classroom and exam-preparation part can be done separately from the licensed field work. Atlantis offers theory instruction on the method under SNT-TC-1A: see the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a> and the <a href=\"/ndt-training-kansas-city\">Kansas City training page</a>. Your employer certifies its own technicians, and radiation safety training and licensing remain with the licensee and the regulator.</p>\n\n<h2>Other Atlantis services in Kansas City</h2>\n<p>If the underlying need is surface-crack detection or wall measurement, other methods may answer it more directly: <a href=\"/magnetic-particle-testing-kansas-city\">magnetic particle inspection in Kansas City</a> for carbon steel and <a href=\"/penetrant-testing-kansas-city\">liquid penetrant testing in Kansas City</a> for non-magnetic metal. Atlantis has no office in Kansas City, so technicians travel to your site for any of these services. Send the component list, material, code and access conditions through the quote form, and we will tell you plainly which method fits the question you need answered, including when the honest answer is that a licensed radiography contractor is the right choice.</p>",
-   "faq": [
-    {
-     "q": "Is radiography available from Atlantis in Kansas City?",
-     "a": "No. Atlantis does not perform radiographic testing in this country, because industrial radiography is licensed under NRC rules, 10 CFR Part 34, or the equivalent rules of an Agreement State. It is not a service we offer here."
-    },
-    {
-     "q": "Can ultrasonic testing replace radiography on my welds?",
-     "a": "Sometimes. ASME B31.3, API 1104 and AWS D1.1 contain ultrasonic provisions, and ASME Section VIII allows it under specific conditions. The owner, engineer and authorized inspector must agree to the substitution before the work starts."
-    },
-    {
-     "q": "Can Atlantis review radiographs from another contractor?",
-     "a": "Yes. Our Level III reads the film or digital images and technique sheets against the Article 2 rules in ASME Section V and the construction code, gives a second opinion on disputed indications and examines the contractor's procedure and written practice."
-    },
-    {
-     "q": "Does Atlantis recommend radiography contractors in Kansas City?",
-     "a": "No. We do not name or recommend radiography contractors. If you need radiography, choose a licensed contractor of your own; we can then review the procedure or images independently for you."
-    },
-    {
-     "q": "Is there a radiographic testing course I can take?",
-     "a": "Yes. Theory instruction for radiographic testing is available through the radiographic testing Level 2 course. Your employer certifies technicians under its written practice, and radiation safety and licensing are separate and handled by the licensee."
-    }
-   ]
   }
  }
 }

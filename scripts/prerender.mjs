@@ -106,7 +106,7 @@ import { applyNaKeywordDepth, assertNaKeywordDepthClean, naKeywordStats } from '
 import { applyUsConventionalRoutes, applyUsConventionalHubRoute, assertUsConventionalClean } from './us-conventional-ndt-2026-11.mjs'; // 2026-11-14 owner: 2,000+ word MT/PT/UT city pages across the US + reworded US RT pages (no RT performed in the US)
 import { applyUsIndustryRoutes, applyUsIndustryHubRoute, applyUsIndustryStateHubRoute, assertUsIndustryClean } from './us-industry-ndt-2026-11.mjs'; // 2026-11-17 owner: US MT/PT/UT pages by industry and by job (39 rewritten, 17 new industry, 11 job)
 import { applyApiTrainingRoutes, assertApiTrainingClean } from './api-training-2026-11.mjs'; // 2026-11-28 owner: API 510/570/580/653 self-paced exam-prep course pages (national, USA hub, regions, cities)
-import { applyPageUpgradeRoutes, assertPageUpgradesClean } from './page-upgrades-2026-12.mjs'; // 2026-11-30 §91: weak-page + US asset x city rewrites (reviewed records only)
+import { applyPageUpgradeRoutes, assertPageUpgradesClean, applyThicknessLinksRoute, thicknessLinkStats } from './page-upgrades-2026-12.mjs'; // 2026-11-30 §91: weak-page + US asset x city rewrites (reviewed records only)
 import { applyAuditCwiRoutes, assertAuditCwiClean } from './audit-cwi-2026-11.mjs'; // 2026-11-18 owner: Level III audit-support pages (ASME, NBIC R, maritime class approval, NAS 410 documentation) + 6-day AWS CWI exam-prep pages
 import { applyGeoDepth, assertGeoDepthClean } from './geo-depth-2026-10.mjs'; // 2026-10-24: researched local blocks on earning geo pages
 import { applyNas410City, assertNas410CityClean } from './nas410-city-2026-11.mjs'; // 2026-11-23 §85: SNT-TC-1A vs NAS 410 sections on US aerospace training city pages
@@ -3007,7 +3007,7 @@ const corePages = [
     title: 'NDT Methods Guide | UT MT PT RT ET VT Explained | Atlantis NDT',
     description: 'Complete guide to all major NDT methods: Ultrasonic Testing (UT), Magnetic Particle Testing (MT), Penetrant Testing (PT), Radiographic Testing (RT), Eddy Current (ET), Visual Testing (VT).',
     bodyH1: 'NDT Methods',
-    bodyText: 'Comprehensive guide to all major Non-Destructive Testing methods — ultrasonic testing (UT and PAUT), radiographic testing (RT), magnetic particle testing (MT), liquid penetrant testing (PT), eddy current testing (ET) and visual testing (VT) — with applications, techniques, codes and standards. Learn how each method detects surface and volumetric flaws and when to use it, then explore method-specific training and inspection services. See <a href="/ultrasonic-testing">ultrasonic testing</a>, <a href="/radiographic-testing">radiographic testing</a> and <a href="/training">NDT training</a>.',
+    bodyText: 'Comprehensive guide to all major Non-Destructive Testing methods — ultrasonic testing (UT and PAUT), radiographic testing (RT), magnetic particle testing (MT), liquid penetrant testing (PT), eddy current testing (ET) and visual testing (VT) — with applications, techniques, codes and standards. Learn how each method detects surface and volumetric flaws and when to use it, then explore method-specific training and inspection services. See <a href="/ultrasonic-testing">ultrasonic testing</a>, <a href="/blog/radiographic-testing-complete-guide">radiographic testing</a> and <a href="/training">NDT training</a>.',
   },
   {
     path: '/faq',
@@ -9914,7 +9914,7 @@ routes.push({
   title: 'Radiographic Testing (RT) | X-Ray, Gamma & Digital Radiography | ASME V Art 2 | Atlantis NDT',
   description: 'Complete guide to radiographic testing: film RT, digital radiography, gamma (Ir-192, Co-60), computed radiography. ASME V Article 2, API 1104, AWS D1.1. Level I-III RT training and consulting.',
   canonical: `${SITE_URL}/radiographic-testing`,
-  bodyContent: `  <header><nav aria-label="Main Navigation"><a href="/">Home</a><a href="/radiographic-testing">RT</a><a href="/training">Training</a><a href="/consulting">Consulting</a><a href="/contact">Free Consultation</a></nav></header>
+  bodyContent: `  <header><nav aria-label="Main Navigation"><a href="/">Home</a><a href="/blog/radiographic-testing-complete-guide">RT</a><a href="/training">Training</a><a href="/consulting">Consulting</a><a href="/contact">Free Consultation</a></nav></header>
   <main>
     <h1>Radiographic Testing (RT) — X-Ray, Gamma + Digital Radiography 2026</h1>
     <p><strong>Atlantis NDT</strong> delivers the complete radiographic testing curriculum + consulting stack — film radiography, digital radiography (DR), computed radiography (CR), and gamma radiography with Ir-192, Co-60, Se-75, Yb-169 isotopes. Real-time radioscopy (RTR) + digital detector array (DDA) per ASME V Articles 22 + 27. ASME Section V Article 2, API 1104 pipeline radiography, ISO 17636-1/2, AWS D1.1, AWS D17.1 aerospace welding compliant. ASNT NDT Level I/II/III RT training + radiation safety officer consulting + outsourced Level III RT consulting.</p>
@@ -14528,6 +14528,7 @@ routes.forEach(route => {
       if (!route.bodyContent.includes('data-guide-library="2026-10"')) route = applyApiGuideLibrary(route);
     }
     route = applyUsConventionalHubRoute(route); // 2026-11-14: MT/PT/UT city directory on state hubs + UT/MT service pages; US radiography note on /radiographic-testing
+    route = applyThicknessLinksRoute(route); // 2026-12-14 §98: UT thickness / corrosion mapping city pages get links from the owner pages, the city's UT/MT/PT pages and the state hub
     route = applyUsIndustryHubRoute(route); // 2026-11-17: UT/MT by industry and job on /ultrasonic-testing and /magnetic-particle-testing
     route = applyUsIndustryStateHubRoute(route); // 2026-11-17 §78: MT/PT/UT by industry and job on the US state/city inspection hubs
     route = applyNaKeywordDepth(route); // 2026-10-26 §64: last body writer for its owner pages (H1 synonym + competitor-keyword section, idempotent)

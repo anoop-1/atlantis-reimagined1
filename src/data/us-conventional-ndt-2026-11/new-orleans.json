@@ -152,30 +152,6 @@
      "a": "Yes. PT Level 1 and Level 2 training and a simulator are available. Your company's written practice sets qualification and the supervised experience hours required."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing in New Orleans, LA | UT Alternative",
-   "description": "Atlantis does not perform radiography in the US. For New Orleans welds we can discuss UT, Level III review of existing radiographs, and RT theory training.",
-   "h1": "Radiographic Testing (RT) in New Orleans, Louisiana",
-   "html": "<p>A plain statement first, for anyone who searched for radiographic testing in New Orleans: Atlantis NDT does not perform radiographic testing in the United States. Industrial radiography uses radiation sources that are licensed under U.S. Nuclear Regulatory Commission rules, 10 CFR Part 34, or the equivalent rules of an Agreement State, and Louisiana is one of those states. Running radiography is not a service Atlantis provides here, and this page explains what we can do for New Orleans owners and contractors instead.</p><h2>Ultrasonic testing where the code and the owner allow it</h2><p>Radiography is often written into a specification because the weld needs volumetric coverage, not just a surface check. Ultrasonic testing can supply that on many joints, and Atlantis sends technicians to New Orleans area sites for it: see <a href=\"/ultrasonic-testing-new-orleans\">ultrasonic testing in New Orleans</a>. The decision to swap methods does not belong to us. ASME B31.3 has provisions for ultrasonic examination of production welds, API 1104 provides for ultrasonic examination of pipeline girth welds under stated conditions, AWS D1.1 sets acceptance criteria for ultrasonic testing of groove welds, and ASME Section VIII Division 1 allows ultrasonic examination in place of radiography only in specific circumstances.</p><p>For that reason the substitution has to be settled before work starts, with the owner, the design engineer and, on code work, the authorized inspector. Send us the code, joint design, thickness range and the acceptance criteria in the contract, and we will say honestly whether ultrasonic examination fits, what it can and cannot show, and what a procedure demonstration would involve. The two methods give different evidence, and some flaw shapes and joint geometries suit one better than the other.</p><h2>ASNT Level III review that needs no radiation license</h2><p>Much of radiographic quality control happens away from the source, at a desk, with images and records in hand. Atlantis founder Anoop Rayavarapu holds ASNT NDT Level III in UT, RT, MT, PT and VT, and for New Orleans owners and contractors the following review work is possible without handling any source:</p><ul><li>Independent review of existing radiographs, film or digital images, with their technique sheets, against ASME Section V Article 2 and the construction code.</li><li>A second opinion on disputed or marginal indications before a repair or rejection is ordered.</li><li>Review of a radiography contractor's procedure and written practice against the contract and code.</li><li>Audit of radiographic records, including image quality indicators, exposure or density records and reader qualification files.</li></ul><p>This is consulting from the records. It does not involve exposing a component, and it supports, but does not replace, a licensed radiography contractor. Choosing that contractor remains part of your own procurement.</p><h2>Radiographic testing theory training</h2><p>Anyone who wants to understand the method can start with the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a>, which is theory training. Radiation safety instruction and the licensing needed to handle sources are separate and sit with the regulator and licensed providers. Qualification under SNT-TC-1A stays the employer's duty. For classes near you, see the <a href=\"/ndt-training-new-orleans\">New Orleans NDT training page</a>.</p><h2>Where to go from here</h2><p>Tell us what you need to learn about a weld or component: whether volumetric coverage is mandatory, which code governs, and what your inspector will accept. Depending on the answer we will point to <a href=\"/ultrasonic-testing-new-orleans\">ultrasonic testing</a>, <a href=\"/magnetic-particle-testing-new-orleans\">magnetic particle inspection</a> or <a href=\"/penetrant-testing-new-orleans\">dye penetrant inspection</a>, or to a Level III review if radiographs already exist. Atlantis has no office in New Orleans, technicians travel to the work site for the scope you agree, and we reply within one business day. <a href=\"/contact?service=inspection&amp;subject=Level%20III%20RT%20review%20-%20New%20Orleans%2C%20LA\">Ask about UT or a Level III radiograph review in New Orleans</a>.</p>",
-   "faq": [
-    {
-     "q": "Is radiographic testing available from Atlantis in New Orleans?",
-     "a": "No. Atlantis does not perform radiographic testing anywhere in the United States, because industrial radiography needs a radiation license under NRC or Agreement State rules. Ultrasonic testing and Level III review are what we can offer."
-    },
-    {
-     "q": "Can ultrasonic testing take the place of RT on my pipe welds?",
-     "a": "Only where the construction code and the owner permit it. ASME B31.3 and API 1104 contain ultrasonic provisions, but the swap must be settled with the owner, engineer and authorized inspector first."
-    },
-    {
-     "q": "Can a Level III review radiographs that a contractor has already shot?",
-     "a": "Yes. An ASNT Level III can review the images and technique sheets against ASME Section V Article 2 and the code, give a second opinion on disputed indications and check the contractor's procedure and records."
-    },
-    {
-     "q": "Where can I study radiographic testing theory?",
-     "a": "A radiographic testing Level 2 course covers the theory. It does not replace radiation safety training or any license needed to handle sources, and your employer's written practice governs qualification."
-    }
-   ]
   }
  }
 }

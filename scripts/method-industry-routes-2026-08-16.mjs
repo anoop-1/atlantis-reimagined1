@@ -56,7 +56,7 @@ function body(methodKey, industryKey) {
   const links = INDUSTRY_LINKS[industryKey] || {};
   const siblings = INDUSTRY_ORDER.filter((i) => i !== industryKey).slice(0, 6)
     .map((i) => L(`/${methodKey}-${i}`, INDUSTRIES[i].name)).join(' · ');
-  const otherMethods = Object.keys(METHODS).filter((k) => k !== methodKey)
+  const otherMethods = Object.keys(METHODS).filter((k) => k !== methodKey && k !== 'radiographic-testing')
     .map((k) => L(`/${k}-${industryKey}`, METHODS[k].short)).join(' · ');
 
   return `${NAV}<main>
@@ -103,6 +103,7 @@ function body(methodKey, industryKey) {
 export function methodIndustryRoutes() {
   const routes = [];
   for (const methodKey of Object.keys(METHODS)) {
+    if (methodKey === 'radiographic-testing') continue; // 2026-12-14 §98: Atlantis does not offer radiography; the RT pages are retired (301)
     for (const industryKey of INDUSTRY_ORDER) {
       if (!METHOD_IN_INDUSTRY[industryKey] || !METHOD_IN_INDUSTRY[industryKey][methodKey]) continue;
       const m = METHODS[methodKey];
@@ -136,6 +137,7 @@ export function applyMethodIndustryInbound(routes, append) {
 
   // Each method service page → its sector pages
   for (const [methodKey, m] of Object.entries(METHODS)) {
+    if (methodKey === 'radiographic-testing') continue;
     const list = INDUSTRY_ORDER.map((i) => L(`/${methodKey}-${i}`, INDUSTRIES[i].name)).join(' · ');
     put(`/${methodKey}`, `${m.short} by sector`,
       `What ${esc(m.short)} is used for differs sharply by industry — the assets, the damage mechanisms and the acceptance regime all change. Sector detail: ${list}.`);
@@ -150,7 +152,7 @@ export function applyMethodIndustryInbound(routes, append) {
     '/manufacturing-ndt-training': 'fabrication',
   };
   for (const [path, industryKey] of Object.entries(NAT)) {
-    const list = Object.keys(METHODS).map((k) => L(`/${k}-${industryKey}`, METHODS[k].short)).join(' · ');
+    const list = Object.keys(METHODS).filter((k) => k !== 'radiographic-testing').map((k) => L(`/${k}-${industryKey}`, METHODS[k].short)).join(' · ');
     put(path, `What each method does in this sector`,
       `Method-by-method detail for ${esc(INDUSTRIES[industryKey].name.toLowerCase())} — what each finds, what it misses, and the governing codes: ${list}.`);
   }

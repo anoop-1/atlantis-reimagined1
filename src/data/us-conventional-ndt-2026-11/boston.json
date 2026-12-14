@@ -127,34 +127,6 @@
      "a": "Yes. We teach Level 1 and Level 2 penetrant theory and offer a simulator for practice. Your employer certifies technicians under its written practice, so experience hours, vision checks and practical examinations remain with the employer."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing in Boston, MA: Alternatives to RT",
-   "description": "Atlantis does not perform radiography in the US. For Boston, MA we can discuss UT as a volumetric option, Level III review of images and RT theory courses.",
-   "h1": "Radiographic Testing (RT) in Boston, Massachusetts",
-   "html": "<p>Anyone searching for radiographic testing in Boston deserves a direct answer first: <strong>Atlantis NDT does not perform radiographic testing in the United States.</strong> Industrial radiography is a licensed activity governed by Nuclear Regulatory Commission rules, 10 CFR Part 34, or by the equivalent rules of an Agreement State. Massachusetts is one of those states. Because we hold no radiography service here, we say so rather than leave the question open.</p>\n<p>Three related things are available to Boston owners and contractors, and they cover most of what an RT search is really after: ultrasonic examination as a volumetric option where the code allows it, independent Level III review of radiographs produced by a licensed contractor, and classroom theory for radiography.</p>\n\n<h2>Ultrasonic examination where the code accepts it</h2>\n<p>Radiography and ultrasonic testing both examine the inside of a weld. UT uses shear-wave probes and a calibrated reference, has no exclusion zone, and does not interrupt neighboring trades. On a crowded Boston site, such as a hospital plant room, a laboratory fit-out or a harbor-side pipe rack, that can simplify scheduling considerably.</p>\n<p>Whether UT may replace RT is a code decision and a contract decision. Process piping under ASME B31.3 and pipeline welds under API 1104 each have ultrasonic provisions, structural groove welds under AWS D1.1 have their own UT acceptance rules, and ASME Section VIII permits UT in lieu of RT only when particular conditions are satisfied. The substitution must be agreed with the owner, the engineer and, for code work, the authorized inspector before the job. Details of our service are on <a href=\"/ultrasonic-testing-boston\">ultrasonic testing in Boston</a>, and you can describe your welds through the <a href=\"/contact?service=inspection&subject=UT%20in%20place%20of%20RT%20-%20Boston%2C%20MA\">quote form</a>.</p>\n\n<h2>Reviewing radiographs and radiography procedures</h2>\n<p>Pressure piping, vessels and structural work in Massachusetts frequently arrive with radiographs from a licensed contractor, and the owner or general contractor then wants an independent opinion. Our Level III goes through film or digital images, the technique sheet and exposure records, checking them against ASME Section V, Article 2 and the construction code. Because the reviewer works with images and paperwork, no source is handled and no radiation licence is involved.</p>\n<p>Review can also mean a second read on a disputed indication or an audit of an RT contractor's procedure and written practice before work starts. That work is done by <strong>Anoop Rayavarapu, ASNT NDT Level III in UT, RT, MT, PT and VT</strong>, who can read the images without ever handling a source. Explore the format on our <a href=\"/consulting/ndt-consulting-level-iii\">NDT Level III consulting</a> page, or use <a href=\"/ndt-written-practice-development\">written practice development</a> if your company needs its own documents.</p>\n\n<h2>Training and surface methods</h2>\n<p>Companies that want to build radiography knowledge in-house can use our <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a> for theory. Radiation safety licensing is a separate matter handled by the state and the licensed employer, and the course does not replace it. For Massachusetts employers, our <a href=\"/ndt-training-boston\">NDT training in Boston</a> page lists the options.</p>\n<p>For surface cracking in steel, <a href=\"/magnetic-particle-testing-boston\">magnetic particle testing in Boston</a> covers ferromagnetic metals, and <a href=\"/penetrant-testing-boston\">liquid penetrant testing in Boston</a> covers stainless steel, aluminum and nickel alloys. Atlantis has no office in Boston, so technicians are mobilized to your site for these methods. See our <a href=\"/inspection-services-massachusetts\">inspection services in Massachusetts</a> page for the full list of conventional services.</p>\n\n<h2>What to send to scope a Boston alternative</h2>\n<p>To scope a UT alternative or an image review quickly, gather the weld list with material grade and thickness, the drawing or isometric, the code and edition named in the contract, the acceptance criteria and any wording that mandates radiography. If radiographs already exist, a few sample images and the technique sheet tell the reviewer how big the review is. Tell us also about site constraints, such as occupied areas or restricted hours, which often decide which method is practical.</p>",
-   "faq": [
-    {
-     "q": "Can Atlantis NDT do radiography in Boston?",
-     "a": "No. Atlantis does not perform radiographic testing in the United States, because industrial radiography is licensed under NRC or Agreement State rules and is not a service we offer. We provide ultrasonic testing, image review and theory training."
-    },
-    {
-     "q": "Can UT stand in for radiography on Massachusetts pressure piping?",
-     "a": "Only when the construction code, the owner, the engineer and the authorized inspector agree before the work. Some codes include ultrasonic provisions for production welds, others do not, so the code position is checked first."
-    },
-    {
-     "q": "Can your Level III review radiographs from another company?",
-     "a": "Yes. The Level III can read film or digital images alongside the technique sheets, measuring them against ASME Section V Article 2 and the construction code, offer a second opinion on contested indications, and review the contractor's procedure."
-    },
-    {
-     "q": "Does reviewing radiographs require a radiation licence?",
-     "a": "No. Review involves images and records, not a radiation source. The licensed contractor who exposed the film or captured the images stays responsible for the radiography itself and for radiation safety."
-    },
-    {
-     "q": "Can I take a radiography theory course from Atlantis?",
-     "a": "Yes. We teach radiographic testing theory in a Level 2 course. It does not cover radiation safety licensing, which stays with the state and the licensed employer, and your employer certifies technicians under its written practice."
-    }
-   ]
   }
  }
 }

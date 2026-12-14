@@ -1,8 +1,10 @@
-import { useLocation } from "react-router-dom";
+import { Navigate, useLocation } from "react-router-dom";
 import { lazy, Suspense } from "react";
 // 2026-10-18: the seven 3D-scanning industry pages (/3d-scanning-tank etc.) are not cities;
 // they fall through to NotFound, which shows their prerendered page (PrerenderedFallback).
 import SCAN_INDUSTRY_SLUGS from "@/data/scan-industry-slugs.json";
+// 2026-12-14 §98: radiography service pages are retired (301 on the server); client-side navigation follows the same map.
+import RETIRED_RT from "@/data/retired-radiography-2026-12-14.json";
 
 const MethodLocationPage = lazy(() => import("@/components/MethodLocationPage"));
 const DynamicTrainingPage = lazy(() => import("@/components/DynamicTrainingPage"));
@@ -12,7 +14,6 @@ const ThreeDScanningLocationPage = lazy(() => import("@/components/ThreeDScannin
 // NDT methods that map to MethodLocationPage
 const METHOD_SLUGS = [
   "ultrasonic-testing",
-  "radiographic-testing",
   "magnetic-particle-testing",
   "penetrant-testing",
   "eddy-current-testing",
@@ -38,6 +39,8 @@ const Loader = () => (
 export default function DynamicCityRoute() {
   const { pathname } = useLocation();
   const path = pathname.replace(/^\//, "").replace(/\/$/, "");
+  const retired = (RETIRED_RT as Record<string, string>)["/" + path];
+  if (retired) return <Navigate to={retired} replace />;
 
   // Match {method-slug}-{city-slug}
   for (const method of METHOD_SLUGS) {

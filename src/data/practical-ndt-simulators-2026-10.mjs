@@ -317,7 +317,7 @@ const RT = {
   next: [
     ['/radiographic-testing-training', 'Radiographic testing training'],
     ['/blog/rt-level-2-practice-questions-2026-free-mock-exam', 'RT Level II practice questions'],
-    ['/radiographic-testing', 'Radiographic testing services'],
+    ['/blog/radiographic-testing-complete-guide', 'Radiographic testing services'],
     ['/blog/rt-vs-ut-complete-comparison', 'RT vs UT: when each method is used'],
     ['/practical-ndt/ultrasonic-testing-simulator', 'UT practical simulator'],
     ['/practical-ndt/welding-workshop', 'Welding workshop workplace'],

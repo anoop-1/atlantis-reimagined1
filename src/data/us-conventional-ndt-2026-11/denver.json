@@ -138,38 +138,6 @@
      "a": "Yes. An ASNT NDT Level III can prepare or review a procedure to ASME Section V Article 6 covering dwell control, temperature limits, alloy material controls and cleaning for your site conditions."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing Alternatives | Denver, CO",
-   "description": "Atlantis does not perform radiography in the US. See UT alternatives, Level III radiograph review and RT theory training for Denver owners. Ask for a quote.",
-   "h1": "Radiographic Testing in Denver, Colorado: What Atlantis Offers",
-   "html": "<p>If you are looking for radiographic testing in Denver, here is the plain answer: Atlantis does not carry out radiographic examination anywhere in the United States. Industrial radiography here is a licensed activity under NRC rules in 10 CFR Part 34 or the equivalent rules of Agreement States, and Colorado is an Agreement State. It is not a service Atlantis offers here, and we do not name or recommend radiography contractors. There are still useful things we do for a Denver owner who started with that search: ultrasonic examination where the code allows it, Level III review of radiographic records, and theory training. <a href=\"/contact?service=inspection&subject=RT%20alternatives%20-%20Denver%2C%20CO\">Describe your Denver scope</a> and we reply within one business day.</p>\n\n<h2>Ultrasonic testing as the volumetric option</h2>\n<p>Both radiography and ultrasonic testing look inside a weld. Several codes make room for UT: ASME B31.3 and API 1104 contain ultrasonic examination provisions for production welds, AWS D1.1 sets ultrasonic acceptance criteria for groove welds, and ASME Section VIII Division 1 allows UT in place of radiography only under specific conditions. Substitution is never automatic. It must be agreed with the owner, the engineer and, for code work, the authorized inspector before the job begins, and the contract must state the acceptance criteria.</p>\n<p>When that agreement is in place, Atlantis technicians are mobilized to your Denver-area site and examine welds with shear-wave technique to a written procedure based on ASME Section V Article 4. The practical benefit is that no exclusion zone is needed, so other trades can keep working on a crowded pipe rack or in a fabrication shop. UT does not leave a film or image record, and it responds differently to flaw orientation, so the decision should be made with the engineer. Details are on the <a href=\"/ultrasonic-testing-denver\">ultrasonic testing service in Denver</a> page.</p>\n\n<h2>Level III review of radiographs and procedures</h2>\n<p>Reviewing existing radiographs does not involve handling a source, so no radiation licence is needed. An ASNT NDT Level III can read film or digital images supplied by your radiography contractor, examine technique sheets, image quality indicators and density against ASME Section V Article 2 and the construction code, and give a second read where an indication is disputed. The same Level III can review a radiography contractor's procedure and written practice, and the way records are kept. Owners use this on pipeline tie-ins, refinery repairs and fabricated pressure equipment when they want an independent view before accepting a weld. Anoop Rayavarapu, Atlantis's founder, is ASNT NDT Level III in UT, RT, MT, PT and VT. See <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting</a>.</p>\n\n<h2>Other conventional methods offered in Denver</h2>\n<p>For surface cracks, Atlantis performs <a href=\"/magnetic-particle-testing-denver\">magnetic particle inspection</a> on ferromagnetic steel and <a href=\"/penetrant-testing-denver\">liquid penetrant testing</a> on non-magnetic alloys and other materials.</p>\n\n<h2>Radiography theory training</h2>\n<p>People who want to understand the method can take the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a>, which teaches the theory. Radiation safety and source handling are regulated separately, and a course does not replace licensing or the employer's qualification under its written practice. Enrollment for the metro is on the <a href=\"/ndt-training-denver\">Denver NDT training page</a>.</p>",
-   "faq": [
-    {
-     "q": "Is radiographic testing available from Atlantis in Denver?",
-     "a": "No. Atlantis does not provide radiography in the United States. The work is licensed under NRC rules in 10 CFR Part 34 or the equivalent rules of Agreement States such as Colorado, and we do not offer it."
-    },
-    {
-     "q": "Is ultrasonic testing accepted instead of radiography?",
-     "a": "Only when code and owner both permit it. ASME B31.3, API 1104 and AWS D1.1 contain UT provisions, and Section VIII Division 1 permits it under conditions, but all parties must agree beforehand."
-    },
-    {
-     "q": "Can you review radiographs from my radiography contractor?",
-     "a": "Yes. An ASNT NDT Level III can review film or digital images and technique sheets against ASME Section V Article 2 and the construction code, and provide a second read on disputed indications."
-    },
-    {
-     "q": "Can a Level III review a radiography procedure?",
-     "a": "Yes. The review compares the procedure with the code and contract, checks the written practice and qualification records, and reports gaps. It is a document review and involves no radioactive source."
-    },
-    {
-     "q": "Will you recommend a radiography contractor in Denver?",
-     "a": "No. We do not name or recommend radiography contractors. Owners select a licensed provider, and we can support the quality side with independent review or with ultrasonic examination where the code allows."
-    },
-    {
-     "q": "Does Atlantis teach radiography?",
-     "a": "A Level 2 radiographic testing course from Atlantis covers theory only. Radiation safety certification and source handling are separate regulated requirements, and each employer qualifies its own personnel."
-    }
-   ]
   }
  }
 }

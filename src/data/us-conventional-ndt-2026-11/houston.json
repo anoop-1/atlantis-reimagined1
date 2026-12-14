@@ -151,34 +151,6 @@
      "a": "Send materials, component types, number of welds or parts, surface finish, temperature conditions, applicable code and any restrictions on chemicals, along with the schedule or outage that sets the timing."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing in Houston, TX: UT Alternative & Review",
-   "description": "Atlantis does not perform radiography in the US. For Houston welds we offer ultrasonic examination where code allows, plus Level III review of radiographs.",
-   "h1": "Radiographic Testing in Houston, Texas: What Atlantis Does and Does Not Offer",
-   "html": "<p>Atlantis NDT does not perform radiographic testing in the United States. Industrial radiography uses sealed gamma sources or X-ray equipment and is a licensed activity, regulated by the Nuclear Regulatory Commission under 10 CFR Part 34 or by the equivalent rules of an Agreement State such as Texas. It is not a service we sell in Houston or anywhere else in the country. If you searched for radiography here, the sections below explain what we do offer for the same weld-quality questions.</p>\n\n<h2>Ultrasonic examination as the volumetric alternative in Houston</h2>\n<p>For many welds in Houston plants and fabrication shops, shear-wave ultrasonic examination answers the question a film would answer: is there lack of fusion, a crack or slag inside the weld? Our technicians are mobilized to your site for this work. Whether ultrasonic examination may stand in for radiography depends on the document that governs the weld. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 has its own acceptance criteria for groove welds, and ASME Section VIII allows ultrasonic examination in place of radiography only under specific conditions. The owner, the engineer and, for code work, the authorized inspector must agree to the substitution before the job begins. Details of the method are on the <a href=\"/ultrasonic-testing-houston\">Houston ultrasonic testing page</a>, and you can request a scope through the <a href=\"/contact?service=inspection&subject=UT%20inspection%20-%20Houston%2C%20TX\">Houston quote form</a>.</p>\n\n<h2>Level III review of radiographs, with no radiation licence needed</h2>\n<p>Reading an image carries no radiation hazard, so an ASNT Level III can review work that another party has produced, which makes it a useful service for owners who must defend an acceptance decision to an auditor. Anoop Rayavarapu, ASNT NDT Level III in UT, RT, MT, PT and VT, can check film or digital images and technique sheets against ASME Section V Article 2 and the construction code. Typical requests from Houston owners and contractors include:</p>\n<ul>\n<li>A second read on disputed or borderline indications before a weld is cut out.</li>\n<li>Review of image quality, penetrameter or wire sensitivity, density and coverage on a completed package.</li>\n<li>Review of a radiography contractor's written procedure and technique sheets against the code.</li>\n<li>Review of the contractor's written practice and the qualification records behind it.</li>\n</ul>\n<p>We review submitted records only. We do not recommend or name a radiography contractor, and exposure planning stays with the licensed provider and your site safety group.</p>\n\n<p>If your project specification requires radiography, the licensed provider you select will normally issue film or images with a technique sheet, and the review described above can be arranged separately from that contract.</p>\n\n<h2>Surface methods that complement the volumetric examination</h2>\n<p>Many Houston repair packages combine a volumetric method with surface examination. <a href=\"/magnetic-particle-testing-houston\">Magnetic particle inspection in Houston</a> covers carbon and low-alloy steel, and <a href=\"/penetrant-testing-houston\">liquid penetrant testing in Houston</a> covers stainless steel, nickel alloys and aluminum. Both are performed to ASME Section V procedures approved by a Level III. The <a href=\"/inspection-services-houston\">Houston inspection services hub</a> lists the full set of conventional examinations available.</p>\n\n<h2>Radiographic testing training and written practice support</h2>\n<p>Studying radiography theory carries no licence requirement, though handling sources does. Our <a href=\"/radiographic-testing-level-2-course\">RT Level 2 course</a> covers the principles, image interpretation and code criteria, and the hands-on and source-handling portions belong to the licensed employer. Companies that qualify their own personnel can use our <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting</a> and <a href=\"/ndt-written-practice-development\">written practice development</a> to build a program around ASNT SNT-TC-1A. For a general explanation of weld examination options, the <a href=\"/ndt-training-houston\">Houston NDT training page</a> lists the programs available.</p>",
-   "faq": [
-    {
-     "q": "Is radiography available from Atlantis in Houston?",
-     "a": "No. Atlantis does not perform radiographic testing in the United States, because industrial radiography requires a radioactive materials or X-ray licence under NRC rules or Texas rules. We offer ultrasonic examination and Level III review instead."
-    },
-    {
-     "q": "Can ultrasonic testing replace radiography on my Houston piping welds?",
-     "a": "Sometimes. ASME B31.3 and API 1104 have provisions for ultrasonic examination, and AWS D1.1 has criteria for groove welds. The owner, engineer and authorized inspector must agree to the substitution before work starts."
-    },
-    {
-     "q": "Can you review radiographs produced by another contractor?",
-     "a": "Yes. A Level III can review film or digital images and technique sheets against ASME Section V Article 2 and the construction code, which gives a documented second opinion without any radiation work."
-    },
-    {
-     "q": "Do you recommend a radiography contractor in Houston?",
-     "a": "No. We do not name or recommend radiography contractors. Choose a licensed provider through your own approved vendor process, and we can review the procedure and the results if you ask."
-    },
-    {
-     "q": "Can my staff learn radiographic theory with Atlantis?",
-     "a": "Yes. The RT Level 2 course covers theory and interpretation. Source handling and exposure work require a radioactive materials or X-ray licence held by the employer, so those parts are outside our scope."
-    }
-   ]
   }
  }
 }

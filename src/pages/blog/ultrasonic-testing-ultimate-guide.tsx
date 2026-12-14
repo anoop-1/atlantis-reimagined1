@@ -561,7 +561,7 @@ export default function UltrasonicTestingUltimateGuide() {
                     <section className="mt-12">
                         <h2 className="text-2xl font-bold mb-6">Related NDT Methods</h2>
                         <div className="grid md:grid-cols-3 gap-6">
-                            <Link to="/radiographic-testing" className="block bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group">
+                            <Link to="/blog/radiographic-testing-complete-guide" className="block bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group">
                                 <h3 className="font-bold group-hover:text-purple-600 transition">Radiographic Testing (RT)</h3>
                                 <p className="text-slate-600 text-sm mt-2">Internal defect detection with permanent radiographic records</p>
                             </Link>

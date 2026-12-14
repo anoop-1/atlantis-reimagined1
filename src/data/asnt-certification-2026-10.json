@@ -59,7 +59,7 @@
     "head": ["NDT method", "Classroom training hours (Level I / Level II)", "Experience hours in the method (Level I / Level II)"],
     "methods": [
       ["UT", "/ultrasonic-testing"],
-      ["RT", "/radiographic-testing"],
+      ["RT", "/radiographic-testing-training"],
       ["MT", "/magnetic-particle-testing"],
       ["PT", "/penetrant-testing"],
       ["ET", "/eddy-current-testing"],

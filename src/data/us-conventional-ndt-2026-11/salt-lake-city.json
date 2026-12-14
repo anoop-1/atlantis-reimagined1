@@ -139,34 +139,6 @@
           "a": "Yes. Atlantis offers PT Level 1 and Level 2 training aligned to SNT-TC-1A and a penetrant testing simulator, and your employer certifies people under its own written practice."
         }
       ]
-    },
-    "rt": {
-      "title": "Radiographic Testing in Salt Lake City, UT: What We Offer",
-      "description": "Atlantis does not perform radiography in the United States. Salt Lake City, UT buyers can get UT as a volumetric alternative and Level III radiograph review.",
-      "h1": "Radiographic Testing (RT) Support in Salt Lake City, Utah",
-      "html": "<p>Atlantis NDT does not perform radiographic testing in the United States, in Salt Lake City or anywhere else. Industrial radiography is a licensed activity: the Nuclear Regulatory Commission sets the rules in 10 CFR Part 34, and Utah, as an Agreement State, administers its own radiation control rules for the same work. We do not hold a source license and we do not offer to shoot film or images here. If you searched for RT in Salt Lake City, this page explains what Atlantis can do for you instead.</p>\n\n<h2>Why Atlantis does not offer radiography in Salt Lake City</h2>\n<p>Radiography uses sealed gamma sources or X-ray tubes, and the people who operate them must be licensed, trained as radiographers, and covered by a radiation safety program. Exclusion zones, source security and records are all regulated. A company that does not hold that license cannot lawfully offer the service, so Atlantis does not. If your specification requires radiography on a weld or casting, you will need a licensed radiography contractor, and the owner or the engineer should choose one against the contract requirements.</p>\n\n<h2>Ultrasonic testing as a volumetric alternative in Salt Lake City</h2>\n<p>Where the construction code and the owner allow it, ultrasonic examination can replace radiography for the volumetric check of a weld. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 gives ultrasonic acceptance criteria for groove welds, and ASME Section VIII permits ultrasonic examination in place of radiography only under specific conditions. None of these substitutions is automatic. The owner, the engineer and, for code work, the authorized inspector agree before the job that ultrasonic examination is acceptable for the specific weld.</p>\n<p>When that agreement exists, our Level II technicians travel to your site and perform shear wave examination to a procedure approved by an ASNT Level III. See <a href=\"/ultrasonic-testing-salt-lake-city\">ultrasonic testing in Salt Lake City</a> for what the examination covers, and <a href=\"/ultrasonic-testing\">our national UT service</a> for scope. Surface checks at the same weld are available as <a href=\"/magnetic-particle-testing-salt-lake-city\">magnetic particle inspection</a> and <a href=\"/penetrant-testing-salt-lake-city\">liquid penetrant testing</a>.</p>\n\n<h2>Level III review of radiographs and RT procedures</h2>\n<p>Review work does not need a radiation license because no source is used. Our founder, Anoop Rayavarapu, is ASNT NDT Level III in UT, RT, MT, PT and VT, and Atlantis can support Salt Lake City owners with:</p>\n<ul>\n<li>Independent review of radiographs, in film or image form, and technique sheets against ASME Section V Article 2 and the construction code.</li>\n<li>A second read on disputed or borderline indications before a weld is cut out.</li>\n<li>Review of a radiography contractor's procedure and written practice before they begin work.</li>\n</ul>\n<p>Send the images and the code through this <a href=\"/contact?service=inspection&amp;subject=Level%20III%20radiograph%20review%20-%20Salt%20Lake%20City%2C%20UT\">radiograph review request</a> and we reply within one business day. For program-level help, see <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting</a> and <a href=\"/ndt-written-practice-development\">written practice development</a>.</p>\n\n<h2>Radiography theory training</h2>\n<p>If your team wants to understand radiography, we teach the theory behind it, including image quality, exposure principles and interpretation, in <a href=\"/radiographic-testing-level-2-course\">RT Level 2 training</a>. Theory instruction is not a substitute for a radiographer license or for employer-based certification, which remains with the employer under its written practice built on ASNT SNT-TC-1A.</p>\n\n<h2>Planning with Atlantis in Salt Lake City</h2>\n<p>Atlantis keeps no office in Salt Lake City. Technicians are mobilized from outside the city to your refinery, plant or shop for the agreed scope, and Level III review is done remotely from the images you send. Tell us the material, thickness, code and what the radiography contract requires, and we will say plainly which part we can help with.</p>",
-      "faq": [
-        {
-          "q": "Why does Atlantis not perform radiographic testing in Salt Lake City?",
-          "a": "No. Atlantis does not perform radiographic testing in the United States because it is a licensed activity under NRC rules in 10 CFR Part 34 or the equivalent Agreement State rules, and we do not offer it."
-        },
-        {
-          "q": "Can ultrasonic testing replace radiography on my weld?",
-          "a": "Only when the construction code permits it and the owner accepts it. Get the engineer and authorized inspector to sign off on ultrasonic examination for that specific weld before the job, and have the procedure cite the governing code."
-        },
-        {
-          "q": "Can Atlantis review radiographs from another contractor?",
-          "a": "Yes. An ASNT Level III can review radiographs and technique sheets against ASME Section V Article 2 and the construction code, and give a second read on disputed indications. No radiation license is needed for review work."
-        },
-        {
-          "q": "Does Atlantis teach radiography?",
-          "a": "Atlantis teaches radiographic testing theory in its RT Level 2 course. The course does not license anyone to operate sources, and employer certification remains under the employer's written practice."
-        },
-        {
-          "q": "How do I request a Level III radiograph review?",
-          "a": "Use the review request link on this page and attach images or describe the code and weld. We reply within one business day and say whether the review fits our scope."
-        }
-      ]
     }
   }
 }

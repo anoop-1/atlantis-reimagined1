@@ -831,24 +831,6 @@
         ]
       ]
     },
-    "/radiographic-testing": {
-      "h": "Practise radiography without a source",
-      "p": "Choose the technique, place the IQI, make the exposure and review the image in the browser.",
-      "links": [
-        [
-          "/practical-ndt/radiography-simulator",
-          "Radiography simulator"
-        ],
-        [
-          "/practical-ndt/welding-workshop",
-          "Weld inspection simulator: the welding workshop"
-        ],
-        [
-          "/radiation-safety-training",
-          "40-hour online radiation safety course for radiographers and assistants"
-        ]
-      ]
-    },
     "/magnetic-particle-testing": {
       "h": "Practise magnetic particle testing",
       "p": "Magnetise in two directions, read the indications and demagnetise in the browser, and see how MT compares with PT.",

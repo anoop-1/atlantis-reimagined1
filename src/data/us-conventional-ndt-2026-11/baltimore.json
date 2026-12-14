@@ -139,34 +139,6 @@
      "a": "Yes. PT Level 1 and Level 2 courses are available with simulator practice. Your company supplies hands-on work and the practical exam, and certifies its own technicians under its written practice."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing (RT) Alternatives | Baltimore, MD",
-   "description": "Radiography is not offered by Atlantis in the United States. For Baltimore, MD we provide UT as a volumetric alternative and Level III review of RT work.",
-   "h1": "Radiographic Testing (RT) in Baltimore, Maryland: What Atlantis Offers",
-   "html": "\n<p>Radiography is not something Atlantis does in the United States. To be exact, Atlantis does not offer radiographic testing in Baltimore or anywhere else in the country, because industrial radiography is a licensed activity under Nuclear Regulatory Commission rules, 10 CFR Part 34, or the equivalent rules of an Agreement State. If you came here searching for radiographic testing in Baltimore, this page sets out the related work we can do.</p>\n\n<h2>Ultrasonic examination as the volumetric option</h2>\n<p>Many Baltimore welds on piping, vessels and structural steel can be examined by ultrasonic methods when the code allows it. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 has ultrasonic acceptance criteria for groove welds, and ASME Section VIII permits ultrasonic examination in place of radiography only under specific conditions. Substitution is never assumed. The owner, the engineer and, on code work, the authorized inspector have to agree on it before the job begins.</p>\n<p>Technicians travel to the site for the agreed scope, and Atlantis has no office in Baltimore. Read about <a href=\"/ultrasonic-testing-baltimore\">ultrasonic testing in Baltimore</a> for the technique, the <a href=\"/ultrasonic-testing\">national ultrasonic testing page</a> for the service, and the <a href=\"/blog/ultrasonic-testing-ultimate-guide\">ultrasonic testing guide</a> for background.</p>\n\n<h2>ASNT Level III review that needs no radiation licence</h2>\n<p>Owners in the Baltimore area often receive film or digital images from a licensed contractor and want an independent opinion. An ASNT Level III can review the images and technique sheets against ASME Section V Article 2 and the construction code, give a second read on a disputed indication, check that image quality indicators and technique match the requirement, and review a contractor's procedure and written practice. Because it is a review of records and images, no radiation licence is involved. Anoop Rayavarapu, ASNT NDT Level III in UT, RT, MT, PT and VT, leads this review. Atlantis does not name or recommend radiography contractors, and choosing one stays with the owner.</p>\n<p>Programs can also be strengthened through our <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting service</a> and <a href=\"/ndt-written-practice-development\">written practice development</a>.</p>\n\n<h2>Radiographic theory courses</h2>\n<p>Personnel who need to understand radiographic technique can study theory in the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a>, which covers principles, exposure geometry, image quality and code interpretation. Practical exposure work, including source handling and radiation safety, needs a licensed employer with an established radiation safety program, so that part is the employer's responsibility, and the employer certifies its own personnel under its written practice built on ASNT SNT-TC-1A. See the <a href=\"/ndt-training-baltimore\">Baltimore NDT training page</a> for the wider training route.</p>\n\n<h2>What to send with an enquiry</h2>\n<p>A short package speeds the conversation. Send the drawing or isometric, the weld numbers, the governing code and edition, the material and thickness, and the contract clause that calls for volumetric examination. Say whether the owner has already agreed to ultrasonic examination in place of film or image work, and name the authorized inspector or engineer who will accept the results. With that information the scope, the procedure and the Level III review can be defined quickly and without guesswork.</p>\n\n<h2>Other conventional methods in Baltimore</h2>\n<p>Surface examinations can be done during the same visit. <a href=\"/magnetic-particle-testing-baltimore\">Magnetic particle inspection in Baltimore</a> covers carbon steel welds and <a href=\"/penetrant-testing-baltimore\">liquid penetrant testing in Baltimore</a> covers stainless steel, aluminum, bronze and nickel alloys. To discuss a Baltimore scope, send a <a href=\"/contact?service=inspection&subject=UT%20inspection%20-%20Baltimore%2C%20MD\">quote request</a> and we reply within one business day.</p>",
-   "faq": [
-    {
-     "q": "Is radiography on a Baltimore job something Atlantis handles?",
-     "a": "No. Atlantis does not offer radiographic testing in the United States because industrial radiography is licensed under NRC rules or Agreement State rules. We offer ultrasonic examination and Level III review instead."
-    },
-    {
-     "q": "Is ultrasonic testing accepted in place of radiography?",
-     "a": "Only where the code permits it and the owner, engineer and authorized inspector agree beforehand. ASME B31.3, API 1104, AWS D1.1 and ASME Section VIII each treat ultrasonic examination differently, so check the specific rule."
-    },
-    {
-     "q": "What does a Level III review of radiographic images cover?",
-     "a": "It covers images and technique sheets checked against ASME Section V Article 2 and the construction code, a second read of disputed indications, and review of a contractor's procedure and written practice, all without a radiation licence."
-    },
-    {
-     "q": "Will Atlantis recommend a radiography company in Baltimore?",
-     "a": "No. Atlantis does not name or recommend radiography contractors. Once you have chosen one, we can review its procedure, written practice and images and give you an independent technical opinion."
-    },
-    {
-     "q": "Can technicians study radiography theory with Atlantis?",
-     "a": "Yes, through a radiographic testing Level 2 theory course. Hands-on exposure work must be arranged by a licensed employer, and the employer certifies its own personnel under its written practice."
-    }
-   ]
   }
  }
 }

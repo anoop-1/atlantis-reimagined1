@@ -32,7 +32,7 @@ const M = {
   paut: ["/inspection/phased-array-inspection-services", "/phased-array-training", "/practical-ndt/phased-array-ut-simulator", "phased array (PAUT)"],
   tofd: ["/tofd-testing", "/tofd-training-certification-course", "/practical-ndt/tofd-simulator", "TOFD"],
   ut: ["/ultrasonic-testing", "/ultrasonic-testing-training", "/practical-ndt/ultrasonic-testing-simulator", "ultrasonic testing (UT)"],
-  rt: ["/radiographic-testing", "/radiographic-testing-training", "/practical-ndt/radiography-simulator", "radiographic testing (RT)"],
+  rt: ["/report-validation/radiographic-film-and-digital-interpretation-review", "/radiographic-testing-training", "/practical-ndt/radiography-simulator", "radiographic testing (RT)"],
   mt: ["/magnetic-particle-testing", "/magnetic-particle-testing-training", "/practical-ndt/magnetic-particle-simulator", "magnetic particle testing (MT)"],
   pt: ["/penetrant-testing", "/penetrant-testing-training", "/practical-ndt/penetrant-testing-simulator", "liquid penetrant testing (PT)"],
   et: ["/eddy-current-testing", "/eddy-current-testing-training", "/practical-ndt/eddy-current-simulator", "eddy current testing (ET)"],
@@ -99,6 +99,8 @@ const L = {
 };
 const meth = (k, kind) => {
   const m = M[k];
+  // 2026-12-14 §98: Atlantis does not perform radiography anywhere; RT readers get the independent review of radiographs instead.
+  if (kind === "service" && m === M.rt) return [m[0], "Independent Level III review of radiographs and RT reports"];
   if (kind === "service") return [m[0], `${cap(m[3])} services, quoted on request`];
   if (kind === "training") return [m[1], `${cap(m[3])} Level II training`];
   return [m[2], `Practise ${m[3]} on the Practical NDT simulator`];
@@ -120,7 +122,7 @@ const SERVICES = [
   [/pulsed-eddy|(^|[-/])pec([-/]|$)/, ["/inspection/ndt-inspection-services/advanced-ndt/pulsed-eddy-current", "Pulsed eddy current (PEC) inspection"]],
   [/thermograph|infrared/, ["/inspection/ndt-inspection-services/advanced-ndt/infrared-thermography", "Infrared thermography services"]],
   [/shearograph/, ["/inspection/ndt-inspection-services/advanced-ndt/laser-shearography", "Laser shearography services"]],
-  [/digital-radiograph|computed-radiograph/, ["/inspection/ndt-inspection-services/advanced-ndt/digital-radiography", "Digital radiography services"]],
+  [/digital-radiograph|computed-radiograph/, ["/report-validation/digital-radiography-report-review", "Independent review of digital radiography reports"]],
   [/automated-ultrasonic|(^|[-/])aut([-/]|$)|corrosion-mapping/, ["/inspection/ndt-inspection-services/advanced-ndt/automated-ultrasonic-testing", "Automated ultrasonic testing (AUT)"]],
 ];
 const serviceFor = (p) => SERVICES.find(([re]) => re.test(p))?.[1] || null;
