@@ -1,0 +1,15 @@
+{
+  "slug": "manchester-new-hampshire",
+  "lat": 42.99,
+  "lng": -71.46,
+  "localContext": "Manchester sits at the centre of New Hampshire's Merrimack Valley manufacturing corridor. BAE Systems designs and builds electronic warfare systems at its Manchester, Nashua, Merrimack and Hudson sites, and Hitchiner Manufacturing in Milford produces investment-cast turbine blades, vanes and combustor panels for aerospace engines. Precision machine shops, fabricators and heat treaters supply those customers, NextEra's Seabrook Station runs on the coast, and Portsmouth Naval Shipyard maintains submarines across the river in Kittery. Castings and machined parts follow customer specifications, bridges follow AWS D1.5, so PT, UT and RT lead demand.",
+  "certPathwayNote": "Merrimack Valley manufacturers and inspection companies certify technicians under their own written practices, usually based on ASNT SNT-TC-1A, and aerospace suppliers align them with what their customers flow down. Seabrook outage work adds utility quality rules and ASME Section XI requirements, and shipyard work adds Navy requirements the employer must meet. A course never certifies anyone by itself; ASNT central certification gives a portable credential.",
+  "salaryFrom": "new-hampshire",
+  "siblings": [
+    "portsmouth-new-hampshire",
+    "boston",
+    "worcester",
+    "east-hartford",
+    "providence"
+  ]
+}

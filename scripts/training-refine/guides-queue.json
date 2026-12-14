@@ -624,6 +624,184 @@
     "/aerospace-ndt-training"
    ],
    "nas410": true
+  },
+  {
+   "slug": "digital-radiography-cr-dr-training",
+   "cluster": "methods",
+   "working_title": "Digital radiography training: what CR and DR interpreters need beyond film",
+   "queries": [
+    "computed radiography training",
+    "digital radiography training",
+    "cr dr training ndt"
+   ],
+   "angle": "Data: 'computed radiography' 25i p68, 'digital radiography training' p50, no owner page. SERP = vendor class calendars (Fujifilm, Carestream) and a Quality Magazine film-to-digital article; nobody explains what an employer adds to RT training for CR/DR (image display, SNR/IQI, artefacts, monitor review) and how the written practice records it. No US radiography by Atlantis; image interpretation only.",
+   "owners": [
+    "/report-validation/computed-radiography-report-review",
+    "/report-validation/digital-radiography-report-review",
+    "/rt-level-2-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "cp-105-topical-outline-explained",
+   "cluster": "programs",
+   "working_title": "ANSI/ASNT CP-105 topical outlines: how to use them to build NDT courses",
+   "queries": [
+    "cp-105",
+    "cp-105 topical outline",
+    "asnt topical outline"
+   ],
+   "angle": "No page carries CP-105 in title/H1; SERP = ASNT store, GlobalSpec, scribd copies and one study guide. Gap: how a Level III maps CP-105 outlines to lessons, hours (from snt-tc-1a-hours.json only) and exam questions, with records. No quotes of the outline text.",
+   "owners": [
+    "/ndt-written-practice-development",
+    "/consulting/snt-tc-1a-training-program-setup"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "does-online-ndt-training-count",
+   "cluster": "programs",
+   "working_title": "Does online NDT training count toward SNT-TC-1A hours?",
+   "queries": [
+    "does online ndt training count",
+    "online ndt training hours snt-tc-1a",
+    "self paced ndt training accepted"
+   ],
+   "angle": "No page answers the acceptance question (0 owners in title/H1). SERP: AWS self-paced NDT course pages and Quality Magazine training articles; none explain that the employer's written practice decides what formal training is accepted and how online hours are documented. Must not compete with /ndt-training-online (course page).",
+   "owners": [
+    "/ndt-training-online"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "asnt-level-iii-refresher-study-plan",
+   "cluster": "certification",
+   "working_title": "ASNT NDT Level III refresher: a study plan for the Basic and method exams",
+   "queries": [
+    "asnt ndt level 3 refresher course",
+    "level 3 basic study plan",
+    "asnt level iii exam preparation"
+   ],
+   "angle": "Data: 'asnt ndt level 3 refresher course' 38i p46.6, 'asnt level 3 basic study guide pdf' 24i p6.2 (resource owns study guide). Angle: how working Level IIs plan refresher study by exam part; no question counts or pass marks unless ASNT states them.",
+   "owners": [
+    "/asnt-level-iii-training",
+    "/resources/asnt-level-iii-study-guide"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-reference-blocks-for-trainees",
+   "cluster": "methods",
+   "working_title": "UT reference blocks for trainees: IIW, DSC, step wedge and basic calibration blocks",
+   "queries": [
+    "calibration block",
+    "ut calibration blocks",
+    "iiw block training"
+   ],
+   "angle": "Data: 'calibration block' 127i p12.3, 'calibration blocks' 50i p15.4; owners are a glossary entry and a UT blog on reference standards. Angle: which blocks a trainee practises on and what each teaches, linking the glossary/blog for definitions.",
+   "owners": [
+    "/glossary/calibration-block",
+    "/blog/reference-standards-and-block-calibration-in-ut",
+    "/ut-level-1-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-on-the-job-training-task-lists",
+   "cluster": "programs",
+   "working_title": "NDT on-the-job training task lists by method",
+   "queries": [
+    "on the job training for ndt inspector",
+    "ndt ojt checklist",
+    "ndt experience tasks"
+   ],
+   "angle": "Data: 'on the job training for ndt inspector' p33; owners are two apprenticeship blogs (career routes). Angle: the task list a Level III writes so experience hours are real work, by method; distinct from trainee-supervision guide (who signs).",
+   "owners": [
+    "/blog/ndt-apprenticeship-on-the-job-training-paths-us",
+    "/consulting/ndt-experience-logs",
+    "/training-guides/ndt-trainee-supervision"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-color-perception-test",
+   "cluster": "certification",
+   "working_title": "NDT color perception test: what it checks and what a failed result means",
+   "queries": [
+    "ndt color perception test",
+    "color contrast test ndt",
+    "ishihara ndt"
+   ],
+   "angle": "Split from the queued vision-exam topic (near vision) so each page owns one test. No owner page. Angle: SNT-TC-1A colour contrast differentiation requirement as the written practice defines it, method relevance, records.",
+   "owners": [
+    "/consulting/ndt-vision-examination-records",
+    "/snt-tc-1a-eligibility"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-angle-beam-skills-training",
+   "cluster": "methods",
+   "working_title": "Angle beam UT skills trainees must master before a weld practical",
+   "queries": [
+    "angle beam ultrasonic training",
+    "shear wave ut training",
+    "ut weld scanning practice"
+   ],
+   "angle": "No owner in title/H1. Angle: probe index/angle check, beam path and skip, DAC/TCG practice, scanning patterns; links the angle beam calculator tool and UT practical exam guide.",
+   "owners": [
+    "/tools/ut-angle-beam-calculator",
+    "/training-guides/ut-level-2-practical-exam"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-awareness-training-for-quality-managers",
+   "cluster": "programs",
+   "working_title": "NDT awareness training for QA/QC managers and inspection buyers",
+   "queries": [
+    "ndt training for quality managers",
+    "ndt awareness course",
+    "ndt for inspectors and engineers"
+   ],
+   "angle": "No owner page. Angle: what non-technicians need to read reports and audit an NDT supplier; not a certification route.",
+   "owners": [
+    "/report-validation",
+    "/consulting/ndt-audit-consulting"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-training-hours-calculation",
+   "cluster": "certification",
+   "working_title": "Counting NDT training and experience hours across methods",
+   "queries": [
+    "ndt training hours calculation",
+    "snt-tc-1a hours multiple methods",
+    "ndt experience hours"
+   ],
+   "angle": "No owner in title/H1 except the hours planner tool (link it, do not compete). Angle: worked examples of documenting hours when a technician trains in several methods, education credit per the written practice, records.",
+   "owners": [
+    "/tools/snt-tc-1a-hours-planner",
+    "/resources/training-requirements-matrix"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "level-iii-method-examination",
+   "cluster": "certification",
+   "working_title": "The NDT Level III method examination: what it tests and how to prepare",
+   "queries": [
+    "level iii method examination",
+    "asnt level 3 method exam",
+    "level iii specific exam"
+   ],
+   "angle": "No page with this in title/H1. Angle: method exam vs Basic vs specific; employer-administered Level III exams under the written practice vs ASNT central; no question counts unless ASNT states them.",
+   "owners": [
+    "/asnt-level-iii-training",
+    "/consulting/ndt-level-3-exam-oversight"
+   ],
+   "nas410": false
   }
  ]
 }

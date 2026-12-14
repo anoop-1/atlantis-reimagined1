@@ -90,6 +90,7 @@
     "new-haven": ["New Haven", "CT", "USA", "connecticut"],
     "worcester": ["Worcester", "MA", "USA", "massachusetts"],
     "cheyenne": ["Cheyenne", "WY", "USA", "wyoming"],
-    "gillette": ["Gillette", "WY", "USA", "wyoming"]
+    "gillette": ["Gillette", "WY", "USA", "wyoming"],
+    "manchester-new-hampshire": ["Manchester", "NH", "USA", "new-hampshire"]
   }
 }

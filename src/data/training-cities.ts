@@ -7972,6 +7972,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "denver", label: "Denver" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "manchester-new-hampshire",
+    city: "Manchester",
+    country: "USA",
+    lat: 42.99, lng: -71.46,
+    localContext:
+      "Manchester sits at the centre of New Hampshire's Merrimack Valley manufacturing corridor. BAE Systems designs and builds electronic warfare systems at its Manchester, Nashua, Merrimack and Hudson sites, and Hitchiner Manufacturing in Milford produces investment-cast turbine blades, vanes and combustor panels for aerospace engines. Precision machine shops, fabricators and heat treaters supply those customers, NextEra's Seabrook Station runs on the coast, and Portsmouth Naval Shipyard maintains submarines across the river in Kittery. Castings and machined parts follow customer specifications, bridges follow AWS D1.5, so PT, UT and RT lead demand.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Merrimack Valley manufacturers and inspection companies certify technicians under their own written practices, usually based on ASNT SNT-TC-1A, and aerospace suppliers align them with what their customers flow down. Seabrook outage work adds utility quality rules and ASME Section XI requirements, and shipyard work adds Navy requirements the employer must meet. A course never certifies anyone by itself; ASNT central certification gives a portable credential.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 50,000–65,000/year (clearance premium at BAE)",
+      levelII: "USD 68,000–96,000/year",
+      levelIII: "USD 110,000–158,000/year",
+      usdReference: "USD 68,000–96,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "portsmouth-new-hampshire", label: "Portsmouth" },
+      { slug: "boston", label: "Boston" },
+      { slug: "worcester", label: "Worcester" },
+      { slug: "east-hartford", label: "East Hartford" },
+      { slug: "providence", label: "Providence" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
