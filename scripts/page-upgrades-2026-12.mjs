@@ -235,6 +235,27 @@ export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
     if (/radiograph|\bRT\b/i.test(all.replace(/Level III in UT, RT, MT, PT and VT/g, ''))) errs.push(`${w}: do not mention radiography on thickness pages (Atlantis does not offer it anywhere)`);
     if (/North Carolina/.test(all)) errs.push(`${w}: no North Carolina pages or mentions`);
   }
+  // Florida inspection service pages (2026-12-14, CLAUDE.md §99): state-level pages for API 510/570/653 inspection support,
+  // visual inspection, UT thickness / corrosion scanning and shipyard NDT. Navy, military and NASA sites are context only.
+  if (rec.topic === 'fl-inspection') {
+    const FL_PATHS = ['/ultrasonic-thickness-testing-florida', '/visual-inspection-florida', '/inspection/api-653-tank-inspection-florida', '/inspection/api-510-pressure-vessel-inspection-florida', '/inspection/api-570-piping-inspection-florida', '/inspection/shipyard-ndt-florida'];
+    if (!FL_PATHS.includes(rec.path)) errs.push(`${w}: Florida inspection pages are ${FL_PATHS.join(', ')}`);
+    if (rec.kind !== 'asset-city' || !rec.create) errs.push(`${w}: Florida inspection pages are kind "asset-city" with "create": true`);
+    if (!rec.service || !rec.service.name || rec.service.area !== 'Florida') errs.push(`${w}: needs service: { name, area: "Florida", state: "FL" }`);
+    if (!Array.isArray(rec.breadcrumb) || !rec.breadcrumb.length) errs.push(`${w}: needs a breadcrumb, e.g. [["Inspection", "/inspection"], ["Florida", "/inspection-services-florida"]]`);
+    if (!Array.isArray(rec.sources) || rec.sources.length < 4) errs.push(`${w}: needs sources: 4+ URLs read for the local and code facts`);
+    if (!Array.isArray(rec.queries) || rec.queries.length < 4) errs.push(`${w}: needs queries: 4+ search phrases the page answers`);
+    if (!/Florida/.test(rec.title) || !/Florida/.test(rec.h1)) errs.push(`${w}: title and h1 name Florida`);
+    const flCities = [...internal].filter((p) => /-(jacksonville|tampa|miami|orlando|pensacola|melbourne-florida|panama-city|fort-myers|fort-lauderdale|cape-canaveral|lakeland|daytona-beach|fort-walton-beach|west-palm-beach|fernandina-beach|bradenton|crystal-river)$/.test(p));
+    if (flCities.length < 6) errs.push(`${w}: link 6+ Florida city pages (found ${flCities.length})`);
+    if (/^\/inspection\/api-/.test(rec.path)) {
+      if (!/authori[sz]ed inspector/i.test(all)) errs.push(`${w}: API pages name the owner's authorized inspector`);
+      if (!/inspector of record/i.test(all)) errs.push(`${w}: API pages say the owner's authorized inspector stays inspector of record (Atlantis does the NDE)`);
+    }
+    if (rec.path === '/inspection/shipyard-ndt-florida' && !/\bdoes not\b[^.]{0,120}\bNavy\b/i.test(all)) errs.push(`${w}: say plainly that Atlantis does no Navy work and offers no Navy personnel qualifications or Navy-approved procedures`);
+    for (const s of sents(all)) if (/radiograph|\bRT\b/.test(s) && !/Level III in UT, RT, MT, PT and VT/.test(s) && !NEG.test(s)) errs.push(`${w}: radiography only as something Atlantis does not perform: "${s.slice(0, 120)}"`);
+    if (/North Carolina/.test(all)) errs.push(`${w}: no North Carolina mentions`);
+  }
   if (rec.kind === 'asset-city') {
     if (!/mobili[sz]|travel(s|ling)? to (your|the) (site|plant|facility|yard|shop|mill|terminal|refinery|unit)/i.test(all)) errs.push(`${w}: state the delivery model (technicians mobilized / travel to your site)`);
     if (!/\bon[- ]site\b|\bat your (site|plant|facility)\b/i.test(all)) errs.push(`${w}: say the inspection is done on site`);
@@ -368,6 +389,10 @@ function schemaFor(rec) {
     name: rec.h1, serviceType: 'Ultrasonic thickness testing and corrosion mapping', description: rec.description, url,
     provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
     areaServed: { '@type': 'City', name: `${rec.service.area}, ${rec.service.state}` } });
+  if (rec.topic === 'fl-inspection' && rec.service) out.push({ '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
+    name: rec.service.name, serviceType: rec.service.name, description: rec.description, url,
+    provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
+    areaServed: { '@type': 'State', name: 'Florida' } });
   if (rec.kind === 'service' && rec.create && rec.service) out.push({ '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
     name: rec.service.name || rec.h1, serviceType: 'NDT Level III consulting', description: rec.description, url,
     provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
@@ -491,4 +516,20 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   for (const rec of focus) console.log(`${rec.path}: ${wordCount(rec.html) + wordCount(faqHtml(rec.faq))} words, ${(rec.faq || []).length} FAQ, reviewed=${rec.reviewed || 'no'}`);
   if (errs.length) { console.error(errs.join('\n')); console.error(`\n✗ ${errs.length} problem(s)`); process.exit(1); }
   console.log(`✓ ${focus.length} record(s) pass · max 8-word similarity ${maxSim.toFixed(3)}`);
+}
+
+// ── Florida link block (2026-12-14, CLAUDE.md §99) ─────────────────────────
+// Every Florida page and the Florida hubs list each other (src/data/florida-2026-12.mjs); unbuilt paths are skipped.
+const { floridaPaths, floridaBlockHtml } = await import('../src/data/florida-2026-12.mjs');
+export const floridaLinkStats = { pages: 0 };
+let flCache = null;
+export function applyFloridaLinksRoute(route, built) {
+  if (!route || !route.path || typeof route.bodyContent !== 'string' || !route.bodyContent.includes('</main>') || route.bodyContent.includes('data-florida-links=')) return route;
+  if (!flCache) { const thk = thicknessPages().byState.get('Florida') || []; flCache = { thk, paths: floridaPaths(thk) }; }
+  if (!flCache.paths.has(route.path)) return route;
+  const block = floridaBlockHtml(route.path, built, flCache.thk, esc);
+  if (!block) return route;
+  route.bodyContent = route.bodyContent.replace('</main>', `${block}</main>`);
+  floridaLinkStats.pages++;
+  return route;
 }

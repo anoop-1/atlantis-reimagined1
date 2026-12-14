@@ -2370,8 +2370,12 @@
     "power"
    ],
    "path": "/ultrasonic-thickness-testing-fort-lauderdale",
-   "cityPages": [],
-   "hub": null,
+   "cityPages": [
+    "/ultrasonic-testing-fort-lauderdale",
+    "/magnetic-particle-testing-fort-lauderdale",
+    "/penetrant-testing-fort-lauderdale"
+   ],
+   "hub": "/inspection-services-florida",
    "training": null
   },
   {
@@ -2405,8 +2409,12 @@
     "fuel terminals"
    ],
    "path": "/ultrasonic-thickness-testing-cape-canaveral",
-   "cityPages": [],
-   "hub": null,
+   "cityPages": [
+    "/ultrasonic-testing-cape-canaveral",
+    "/magnetic-particle-testing-cape-canaveral",
+    "/penetrant-testing-cape-canaveral"
+   ],
+   "hub": "/inspection-services-florida",
    "training": null
   },
   {
@@ -2439,8 +2447,12 @@
     "pulp and paper"
    ],
    "path": "/ultrasonic-thickness-testing-panama-city",
-   "cityPages": [],
-   "hub": null,
+   "cityPages": [
+    "/ultrasonic-testing-panama-city",
+    "/magnetic-particle-testing-panama-city",
+    "/penetrant-testing-panama-city"
+   ],
+   "hub": "/inspection-services-florida",
    "training": null
   },
   {
@@ -2461,6 +2473,108 @@
    ],
    "hub": "/inspection-services-florida",
    "training": "/ndt-training-melbourne-florida"
+  },
+  {
+   "slug": "fernandina-beach",
+   "city": "Fernandina Beach",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "pulp and paper mills",
+    "port",
+    "marine"
+   ],
+   "path": "/ultrasonic-thickness-testing-fernandina-beach",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "bradenton",
+   "city": "Bradenton",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "Port Manatee fuel and bulk terminals",
+    "phosphate",
+    "power"
+   ],
+   "path": "/ultrasonic-thickness-testing-bradenton",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "west-palm-beach",
+   "city": "West Palm Beach",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "Port of Palm Beach",
+    "aerospace engine work",
+    "power generation"
+   ],
+   "path": "/ultrasonic-thickness-testing-west-palm-beach",
+   "cityPages": [
+    "/ultrasonic-testing-west-palm-beach",
+    "/magnetic-particle-testing-west-palm-beach",
+    "/penetrant-testing-west-palm-beach"
+   ],
+   "hub": "/inspection-services-florida",
+   "training": "/ndt-training-west-palm-beach"
+  },
+  {
+   "slug": "crystal-river",
+   "city": "Crystal River",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "power generation",
+    "cement",
+    "coastal marine"
+   ],
+   "path": "/ultrasonic-thickness-testing-crystal-river",
+   "cityPages": [],
+   "hub": null,
+   "training": null
+  },
+  {
+   "slug": "lakeland",
+   "city": "Lakeland",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "phosphate and fertilizer plants",
+    "power generation",
+    "cold storage"
+   ],
+   "path": "/ultrasonic-thickness-testing-lakeland",
+   "cityPages": [
+    "/ultrasonic-testing-lakeland",
+    "/magnetic-particle-testing-lakeland",
+    "/penetrant-testing-lakeland"
+   ],
+   "hub": "/inspection-services-florida",
+   "training": null
+  },
+  {
+   "slug": "fort-myers",
+   "city": "Fort Myers",
+   "st": "FL",
+   "tranche": 3,
+   "industries": [
+    "power generation",
+    "water treatment",
+    "marine"
+   ],
+   "path": "/ultrasonic-thickness-testing-fort-myers",
+   "cityPages": [
+    "/ultrasonic-testing-fort-myers",
+    "/magnetic-particle-testing-fort-myers",
+    "/penetrant-testing-fort-myers"
+   ],
+   "hub": "/inspection-services-florida",
+   "training": null
   },
   {
    "slug": "birmingham",

@@ -244,5 +244,11 @@ export const US_TRAINING_PAGES = {
   "/ndt-training-new-haven": "New Haven, CT", // 2026-11-11
   "/ndt-training-worcester": "Worcester, MA", // 2026-11-11
   "/ndt-training-gulfport-mississippi": "Gulfport, MS", // 2026-11-11
+  "/ndt-training-panama-city": "Panama City, FL", // 2026-11-11
+  "/ndt-training-fort-walton-beach": "Fort Walton Beach, FL", // 2026-11-11
+  "/ndt-training-tallahassee": "Tallahassee, FL", // 2026-11-11
+  "/ndt-training-fort-lauderdale": "Fort Lauderdale, FL", // 2026-11-11
+  "/ndt-training-fort-myers": "Fort Myers, FL", // 2026-11-11
+  "/ndt-training-lakeland": "Lakeland, FL", // 2026-11-11
 };
 export const US_TRAINING_PATHS = Object.keys(US_TRAINING_PAGES);

@@ -1,6 +1,78 @@
 {
- "note": "Queue for the Monday US UT/MT/PT city run (CLAUDE.md §93; owner 2026-12-07: \"add 75 pages on weekly run schedule to add it every monday\"). 25 cities a week, top first. A city leaves the queue when it is in _cities.json with a reviewed record. Hints are leads for the writer to verify, never facts to copy. When fewer than 30 remain, research and append more US cities with real industrial NDT demand (refining, chemicals, shipyards, steel, aerospace, power, pipelines, fabrication), checking first that the slug is not already in _cities.json.",
+ "note": "Queue for the Monday US UT/MT/PT city run (CLAUDE.md \u00a793; owner 2026-12-07: \"add 75 pages on weekly run schedule to add it every monday\"). 25 cities a week, top first. A city leaves the queue when it is in _cities.json with a reviewed record. Hints are leads for the writer to verify, never facts to copy. When fewer than 30 remain, research and append more US cities with real industrial NDT demand (refining, chemicals, shipyards, steel, aerospace, power, pipelines, fabrication), checking first that the slug is not already in _cities.json.",
  "cities": [
+  {
+   "slug": "panama-city",
+   "city": "Panama City",
+   "st": "FL",
+   "state": "Florida",
+   "hub": "/inspection-services-florida",
+   "training": null,
+   "hint": "Shipbuilding (Eastern Shipbuilding), Port Panama City, paper mill, Naval Support Activity Panama City (context only). Verify."
+  },
+  {
+   "slug": "fort-myers",
+   "city": "Fort Myers",
+   "st": "FL",
+   "state": "Florida",
+   "hub": "/inspection-services-florida",
+   "training": null,
+   "hint": "Construction, utilities, marine. Verify."
+  },
+  {
+   "slug": "fort-lauderdale",
+   "city": "Fort Lauderdale",
+   "st": "FL",
+   "state": "Florida",
+   "hub": "/inspection-services-florida",
+   "training": null,
+   "hint": "Port Everglades fuel terminals, marine/yacht repair, power. Verify."
+  },
+  {
+   "slug": "cape-canaveral",
+   "city": "Cape Canaveral",
+   "st": "FL",
+   "state": "Florida",
+   "hub": "/inspection-services-florida",
+   "training": null,
+   "hint": "Port Canaveral, launch-site ground systems, fuel terminals; Navy/Space Force sites context only. Verify."
+  },
+  {
+   "slug": "lakeland",
+   "city": "Lakeland",
+   "st": "FL",
+   "state": "Florida",
+   "hub": "/inspection-services-florida",
+   "training": null,
+   "hint": "Phosphate and fertilizer (Polk County), power, distribution, aviation MRO. Verify."
+  },
+  {
+   "slug": "daytona-beach",
+   "city": "Daytona Beach",
+   "st": "FL",
+   "state": "Florida",
+   "hub": "/inspection-services-florida",
+   "training": "/ndt-training-daytona-beach",
+   "hint": "Aviation maintenance and education, manufacturing. Verify."
+  },
+  {
+   "slug": "fort-walton-beach",
+   "city": "Fort Walton Beach",
+   "st": "FL",
+   "state": "Florida",
+   "hub": "/inspection-services-florida",
+   "training": null,
+   "hint": "Defense contractors around Eglin AFB/Hurlburt (context only), aerospace, marine. Verify."
+  },
+  {
+   "slug": "west-palm-beach",
+   "city": "West Palm Beach",
+   "st": "FL",
+   "state": "Florida",
+   "hub": "/inspection-services-florida",
+   "training": "/ndt-training-west-palm-beach",
+   "hint": "Jupiter/Palm Beach aerospace engines, utility generation, Port of Palm Beach. Verify."
+  },
   {
    "slug": "raleigh",
    "city": "Raleigh",
@@ -119,15 +191,6 @@
    "hint": "Utilities, manufacturing. Verify."
   },
   {
-   "slug": "panama-city",
-   "city": "Panama City",
-   "st": "FL",
-   "state": "Florida",
-   "hub": "/inspection-services-florida",
-   "training": null,
-   "hint": "Shipbuilding. Verify."
-  },
-  {
    "slug": "beaver-pennsylvania",
    "city": "Beaver",
    "st": "PA",
@@ -153,15 +216,6 @@
    "hub": "/inspection-services-michigan",
    "training": null,
    "hint": "Foundries, port. Verify."
-  },
-  {
-   "slug": "fort-myers",
-   "city": "Fort Myers",
-   "st": "FL",
-   "state": "Florida",
-   "hub": "/inspection-services-florida",
-   "training": null,
-   "hint": "Construction, utilities. Verify."
   },
   {
    "slug": "tyler",

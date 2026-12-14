@@ -7910,6 +7910,187 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "baton-rouge", label: "Baton Rouge" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "panama-city",
+    city: "Panama City",
+    country: "USA",
+    lat: 30.16, lng: -85.66,
+    localContext:
+      "Bay County inspection work is built on welding. Eastern Shipbuilding Group builds and repairs vessels in Panama City and has contracts for structural units of Navy destroyers assembled at another yard. Port Panama City, marine contractors on St. Andrew Bay, utilities and coastal construction add more. The planned Birdon module shipyard at the Port of Pensacola could bring further structural and pipe welding to the Panhandle. Commercial work runs to AWS D1.1, ASME and the customer's specification, which makes visual, magnetic particle and ultrasonic weld skills the core of local training.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Panama City employers certify their technicians under written practices built on ASNT SNT-TC-1A, with shipyard customers often adding their own specifications. Navy work brings separate NAVSEA personnel requirements, which Atlantis does not offer. Candidates without a sponsor can pursue ASNT central certification, which Atlantis prepares candidates for.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 43,000–56,000/year",
+      levelII: "USD 58,000–82,000/year",
+      levelIII: "USD 98,000–140,000/year",
+      usdReference: "USD 58,000–82,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "pensacola", label: "Pensacola" },
+      { slug: "fort-walton-beach", label: "Fort Walton Beach" },
+      { slug: "tallahassee", label: "Tallahassee" },
+      { slug: "mobile", label: "Mobile" },
+      { slug: "montgomery", label: "Montgomery" },
+    ],
+  },
+  {
+    slug: "fort-walton-beach",
+    city: "Fort Walton Beach",
+    country: "USA",
+    lat: 30.42, lng: -86.62,
+    localContext:
+      "Okaloosa County inspection work centers on aerospace and defense manufacturing that grew up around Eglin Air Force Base and Hurlburt Field. Lockheed Martin Missiles and Fire Control has a Fort Walton Beach site, and Williams International broke ground on a large gas turbine engine plant in the county. Machine shops, finishing houses, aircraft component maintenance, utilities and coastal construction also use penetrant, magnetic particle, visual and ultrasonic testing, with the shipyards in Panama City and the planned Pensacola module yard within commuting reach.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Fort Walton Beach manufacturers certify technicians under written practices built on ASNT SNT-TC-1A, aligned with whatever NDT personnel requirements their customers flow down. Military and NAVSEA qualifications are outside what Atlantis offers. Technicians without a sponsoring employer can pursue ASNT central certification, which Atlantis prepares candidates for.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 43,000–56,000/year",
+      levelII: "USD 58,000–82,000/year",
+      levelIII: "USD 98,000–140,000/year",
+      usdReference: "USD 58,000–82,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "pensacola", label: "Pensacola" },
+      { slug: "panama-city", label: "Panama City" },
+      { slug: "tallahassee", label: "Tallahassee" },
+      { slug: "mobile", label: "Mobile" },
+      { slug: "montgomery", label: "Montgomery" },
+    ],
+  },
+  {
+    slug: "tallahassee",
+    city: "Tallahassee",
+    country: "USA",
+    lat: 30.44, lng: -84.28,
+    localContext:
+      "Tallahassee's NDT work is spread across utilities, construction and fabrication rather than heavy industry. City of Tallahassee Utilities runs its own generating plants, Hopkins west of the city and Purdom in St. Marks, which are inspected during outages. Bridge, road and public building contractors, steel fabricators and mechanical contractors use visual, magnetic particle and ultrasonic weld inspection, and research facilities such as the National High Magnetic Field Laboratory add context. Many local technicians also travel to Panhandle shipyards and plants.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Tallahassee employers certify technicians under written practices built on ASNT SNT-TC-1A; utility owners and project specifications add contractor qualification and code requirements on top. Candidates without a sponsoring employer can pursue ASNT central certification, which Atlantis prepares candidates for.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 43,000–56,000/year",
+      levelII: "USD 58,000–82,000/year",
+      levelIII: "USD 98,000–140,000/year",
+      usdReference: "USD 58,000–82,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "panama-city", label: "Panama City" },
+      { slug: "fort-walton-beach", label: "Fort Walton Beach" },
+      { slug: "pensacola", label: "Pensacola" },
+      { slug: "jacksonville", label: "Jacksonville" },
+      { slug: "savannah", label: "Savannah" },
+    ],
+  },
+  {
+    slug: "fort-lauderdale",
+    city: "Fort Lauderdale",
+    country: "USA",
+    lat: 26.12, lng: -80.14,
+    localContext:
+      "Fort Lauderdale's NDT work centers on Port Everglades, where fuel terminals store much of South Florida's petroleum and FPL runs the gas-fired Port Everglades Clean Energy Center. Broward also has a large yacht refit and marine repair trade along the New River and Dania Beach waterfront, aircraft component repair shops around Miramar and the county's airports, and steady structural steel construction. Tanks and piping follow API standards, structural welds AWS D1.1, and aircraft parts the manufacturer's maintenance data, so VT, MT, PT and UT thickness gauging dominate.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Broward employers certify technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets hours, runs the examinations and signs the certification. Terminal operators and power plants add contractor qualification rules, and aircraft component shops work to the customer's and manufacturer's requirements. ASNT central certification is an option for technicians who move between employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–82,000/year",
+      levelIII: "USD 98,000–140,000/year",
+      usdReference: "USD 60,000–82,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "miami", label: "Miami" },
+      { slug: "west-palm-beach", label: "West Palm Beach" },
+      { slug: "orlando", label: "Orlando" },
+      { slug: "tampa", label: "Tampa" },
+      { slug: "florida", label: "florida" },
+    ],
+  },
+  {
+    slug: "fort-myers",
+    city: "Fort Myers",
+    country: "USA",
+    lat: 26.64, lng: -81.87,
+    localContext:
+      "Fort Myers and Lee County inspection work comes from power generation, including FPL's natural-gas combined-cycle Fort Myers Power Plant, from city and county water and wastewater plants, and from the bridges, causeways and steel-framed buildings of a fast-growing region. Marine services along the Caloosahatchee and aviation maintenance at Southwest Florida International Airport and Page Field add more. Structural welds follow AWS codes, plant piping ASME and owner specifications, and aircraft parts the manufacturer's data, so VT, MT, PT and UT thickness gauging see the most use.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Lee County employers certify technicians under a written practice based on ASNT SNT-TC-1A, with the employer setting hours, examining candidates and signing certifications. Many construction and utility contractors here have no in-house Level III and use an outside agency Level III for procedures and examinations. ASNT central certification is an alternative for technicians who change employers often.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 42,000–56,000/year",
+      levelII: "USD 58,000–80,000/year",
+      levelIII: "USD 96,000–138,000/year",
+      usdReference: "USD 58,000–80,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "tampa", label: "Tampa" },
+      { slug: "miami", label: "Miami" },
+      { slug: "orlando", label: "Orlando" },
+      { slug: "west-palm-beach", label: "West Palm Beach" },
+      { slug: "florida", label: "florida" },
+    ],
+  },
+  {
+    slug: "lakeland",
+    city: "Lakeland",
+    country: "USA",
+    lat: 28.04, lng: -81.95,
+    localContext:
+      "Lakeland sits in Polk County's phosphate district on the I-4 corridor. Mosaic's phosphate mining and fertilizer processing, with acid service, slurry piping and large tanks, drives much of the local inspection work. Lakeland Electric's C.D. McIntosh Power Plant and Tampa Electric's Polk Power Station add outage work, Lakeland Linder International Airport hosts the NOAA Aircraft Operations Center and maintenance providers, and food processing and cold-storage distribution bring pressure vessels and refrigeration systems. UT thickness gauging, VT, MT and PT are the core methods.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Polk County employers certify technicians under their own written practice based on ASNT SNT-TC-1A: the employer defines hours, examines and certifies. Plant owners add contractor qualification and safety requirements, and aircraft maintenance providers work to the manufacturer's and operator's requirements. Many operators rely on an outside agency Level III, and ASNT central certification suits technicians who move between employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 42,000–56,000/year",
+      levelII: "USD 58,000–80,000/year",
+      levelIII: "USD 96,000–138,000/year",
+      usdReference: "USD 58,000–80,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "tampa", label: "Tampa" },
+      { slug: "orlando", label: "Orlando" },
+      { slug: "daytona-beach", label: "Daytona Beach" },
+      { slug: "melbourne-florida", label: "Melbourne" },
+      { slug: "florida", label: "florida" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────

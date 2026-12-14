@@ -1,0 +1,9 @@
+{
+  "slug": "lakeland",
+  "lat": 28.04,
+  "lng": -81.95,
+  "localContext": "Lakeland sits in Polk County's phosphate district on the I-4 corridor. Mosaic's phosphate mining and fertilizer processing, with acid service, slurry piping and large tanks, drives much of the local inspection work. Lakeland Electric's C.D. McIntosh Power Plant and Tampa Electric's Polk Power Station add outage work, Lakeland Linder International Airport hosts the NOAA Aircraft Operations Center and maintenance providers, and food processing and cold-storage distribution bring pressure vessels and refrigeration systems. UT thickness gauging, VT, MT and PT are the core methods.",
+  "certPathwayNote": "Polk County employers certify technicians under their own written practice based on ASNT SNT-TC-1A: the employer defines hours, examines and certifies. Plant owners add contractor qualification and safety requirements, and aircraft maintenance providers work to the manufacturer's and operator's requirements. Many operators rely on an outside agency Level III, and ASNT central certification suits technicians who move between employers.",
+  "salaryFrom": "tampa",
+  "siblings": ["tampa", "orlando", "daytona-beach", "melbourne-florida", "florida"]
+}

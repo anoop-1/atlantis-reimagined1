@@ -14,7 +14,7 @@ export const CWI_PAGE = (slug) => `/training/cwi-training-${slug}`;
 
 /** CWI city pages: citySlug -> [city, state]. Keep in step with _pages.json (family "cwi", kind "city"). */
 export const CWI_CITIES = {
-  atlanta: ['Atlanta', 'GA'], baltimore: ['Baltimore', 'MD'], 'baton-rouge': ['Baton Rouge', 'LA'], boston: ['Boston', 'MA'],
+  atlanta: ['Atlanta', 'GA'], pensacola: ['Pensacola', 'FL'], orlando: ['Orlando', 'FL'], baltimore: ['Baltimore', 'MD'], 'baton-rouge': ['Baton Rouge', 'LA'], boston: ['Boston', 'MA'],
   charlotte: ['Charlotte', 'NC'], chicago: ['Chicago', 'IL'], cincinnati: ['Cincinnati', 'OH'], cleveland: ['Cleveland', 'OH'],
   dallas: ['Dallas', 'TX'], denver: ['Denver', 'CO'], detroit: ['Detroit', 'MI'], houston: ['Houston', 'TX'],
   indianapolis: ['Indianapolis', 'IN'], jacksonville: ['Jacksonville', 'FL'], 'kansas-city': ['Kansas City', 'MO'], 'los-angeles': ['Los Angeles', 'CA'],
@@ -63,7 +63,7 @@ const CITY_OVERRIDE = {
   // California
   'san-jose': 'san-francisco', martinez: 'san-francisco', sacramento: 'san-francisco', 'el-segundo': 'los-angeles', 'long-beach': 'los-angeles', bakersfield: 'los-angeles',
   // Florida
-  orlando: 'tampa', 'west-palm-beach': 'miami', 'daytona-beach': 'jacksonville',
+  'west-palm-beach': 'miami', 'fort-lauderdale': 'miami', 'panama-city': 'pensacola', 'fort-walton-beach': 'pensacola', tallahassee: 'pensacola', 'melbourne-florida': 'orlando', 'daytona-beach': 'jacksonville',
   // Louisiana and Mississippi
   lafayette: 'lake-charles', houma: 'new-orleans', shreveport: 'baton-rouge', pascagoula: 'mobile', jackson: 'new-orleans',
   // Alabama
@@ -84,7 +84,7 @@ const CITY_OVERRIDE = {
   'east-hartford': 'boston', groton: 'boston', providence: 'boston', 'portsmouth-new-hampshire': 'boston', 'bath-maine': 'boston', duluth: 'minneapolis',
   'grand-rapids': 'detroit', 'des-moines': 'omaha', 'little-rock': 'memphis',
   // US training cities added 2026-11-23 (state default is not the nearest CWI page)
-  pensacola: 'mobile', evansville: 'louisville', 'rochester-new-york': 'buffalo', syracuse: 'buffalo', amarillo: 'oklahoma-city',
+  evansville: 'louisville', 'rochester-new-york': 'buffalo', syracuse: 'buffalo', amarillo: 'oklahoma-city',
   'cedar-rapids': 'des-moines', 'columbia-south-carolina': 'charlotte',
   'charleston-west-virginia': 'columbus-ohio',
   kalamazoo: 'grand-rapids',

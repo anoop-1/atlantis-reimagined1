@@ -88,6 +88,12 @@
     "laredo": ["Laredo", "TX", "USA", "texas"],
     "roanoke": ["Roanoke", "VA", "USA", "virginia"],
     "new-haven": ["New Haven", "CT", "USA", "connecticut"],
-    "worcester": ["Worcester", "MA", "USA", "massachusetts"]
+    "worcester": ["Worcester", "MA", "USA", "massachusetts"],
+    "panama-city": ["Panama City", "FL", "USA", "florida"],
+    "fort-walton-beach": ["Fort Walton Beach", "FL", "USA", "florida"],
+    "tallahassee": ["Tallahassee", "FL", "USA", "florida"],
+    "fort-lauderdale": ["Fort Lauderdale", "FL", "USA", "florida"],
+    "fort-myers": ["Fort Myers", "FL", "USA", "florida"],
+    "lakeland": ["Lakeland", "FL", "USA", "florida"]
   }
 }

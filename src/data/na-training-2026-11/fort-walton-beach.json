@@ -1,0 +1,15 @@
+{
+  "slug": "fort-walton-beach",
+  "lat": 30.42,
+  "lng": -86.62,
+  "localContext": "Okaloosa County inspection work centers on aerospace and defense manufacturing that grew up around Eglin Air Force Base and Hurlburt Field. Lockheed Martin Missiles and Fire Control has a Fort Walton Beach site, and Williams International broke ground on a large gas turbine engine plant in the county. Machine shops, finishing houses, aircraft component maintenance, utilities and coastal construction also use penetrant, magnetic particle, visual and ultrasonic testing, with the shipyards in Panama City and the planned Pensacola module yard within commuting reach.",
+  "certPathwayNote": "Fort Walton Beach manufacturers certify technicians under written practices built on ASNT SNT-TC-1A, aligned with whatever NDT personnel requirements their customers flow down. Military and NAVSEA qualifications are outside what Atlantis offers. Technicians without a sponsoring employer can pursue ASNT central certification, which Atlantis prepares candidates for.",
+  "salaryFrom": "mobile",
+  "siblings": [
+    "pensacola",
+    "panama-city",
+    "tallahassee",
+    "mobile",
+    "montgomery"
+  ]
+}

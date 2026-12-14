@@ -1,0 +1,15 @@
+{
+  "slug": "tallahassee",
+  "lat": 30.44,
+  "lng": -84.28,
+  "localContext": "Tallahassee's NDT work is spread across utilities, construction and fabrication rather than heavy industry. City of Tallahassee Utilities runs its own generating plants, Hopkins west of the city and Purdom in St. Marks, which are inspected during outages. Bridge, road and public building contractors, steel fabricators and mechanical contractors use visual, magnetic particle and ultrasonic weld inspection, and research facilities such as the National High Magnetic Field Laboratory add context. Many local technicians also travel to Panhandle shipyards and plants.",
+  "certPathwayNote": "Tallahassee employers certify technicians under written practices built on ASNT SNT-TC-1A; utility owners and project specifications add contractor qualification and code requirements on top. Candidates without a sponsoring employer can pursue ASNT central certification, which Atlantis prepares candidates for.",
+  "salaryFrom": "jacksonville",
+  "siblings": [
+    "panama-city",
+    "fort-walton-beach",
+    "pensacola",
+    "jacksonville",
+    "savannah"
+  ]
+}

@@ -1509,6 +1509,94 @@
    "hub": null,
    "rt": false,
    "weekly": true
+  },
+  {
+   "slug": "panama-city",
+   "city": "Panama City",
+   "st": "FL",
+   "state": "Florida",
+   "isNew": true,
+   "training": "/ndt-training-panama-city",
+   "hub": "/inspection-services-florida",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "fort-myers",
+   "city": "Fort Myers",
+   "st": "FL",
+   "state": "Florida",
+   "isNew": true,
+   "training": "/ndt-training-fort-myers",
+   "hub": "/inspection-services-florida",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "fort-lauderdale",
+   "city": "Fort Lauderdale",
+   "st": "FL",
+   "state": "Florida",
+   "isNew": true,
+   "training": "/ndt-training-fort-lauderdale",
+   "hub": "/inspection-services-florida",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "cape-canaveral",
+   "city": "Cape Canaveral",
+   "st": "FL",
+   "state": "Florida",
+   "isNew": true,
+   "training": null,
+   "hub": "/inspection-services-florida",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "lakeland",
+   "city": "Lakeland",
+   "st": "FL",
+   "state": "Florida",
+   "isNew": true,
+   "training": "/ndt-training-lakeland",
+   "hub": "/inspection-services-florida",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "daytona-beach",
+   "city": "Daytona Beach",
+   "st": "FL",
+   "state": "Florida",
+   "isNew": true,
+   "training": "/ndt-training-daytona-beach",
+   "hub": "/inspection-services-florida",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "fort-walton-beach",
+   "city": "Fort Walton Beach",
+   "st": "FL",
+   "state": "Florida",
+   "isNew": true,
+   "training": "/ndt-training-fort-walton-beach",
+   "hub": "/inspection-services-florida",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "west-palm-beach",
+   "city": "West Palm Beach",
+   "st": "FL",
+   "state": "Florida",
+   "isNew": true,
+   "training": "/ndt-training-west-palm-beach",
+   "hub": "/inspection-services-florida",
+   "rt": false,
+   "weekly": true
   }
  ]
 }

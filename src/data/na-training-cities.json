@@ -208,6 +208,12 @@
     "roanoke": ["Roanoke","VA","USA","city"],
     "new-haven": ["New Haven","CT","USA","city"],
     "worcester": ["Worcester","MA","USA","city"],
-    "gulfport-mississippi": ["Gulfport","MS","USA","city"]
+    "gulfport-mississippi": ["Gulfport","MS","USA","city"],
+    "panama-city": ["Panama City","FL","USA","city"],
+    "fort-walton-beach": ["Fort Walton Beach","FL","USA","city"],
+    "tallahassee": ["Tallahassee","FL","USA","city"],
+    "fort-lauderdale": ["Fort Lauderdale","FL","USA","city"],
+    "fort-myers": ["Fort Myers","FL","USA","city"],
+    "lakeland": ["Lakeland","FL","USA","city"]
   }
 }

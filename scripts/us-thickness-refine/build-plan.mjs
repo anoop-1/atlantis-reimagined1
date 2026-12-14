@@ -148,6 +148,12 @@ cape-canaveral|Cape Canaveral|FL|port, launch-site ground systems, fuel terminal
 pensacola|Pensacola|FL|chemical plants, port, power
 panama-city|Panama City|FL|shipbuilding, port, pulp and paper
 melbourne-florida|Melbourne|FL|aerospace, power, manufacturing
+fernandina-beach|Fernandina Beach|FL|pulp and paper mills, port, marine
+bradenton|Bradenton|FL|Port Manatee fuel and bulk terminals, phosphate, power
+west-palm-beach|West Palm Beach|FL|Port of Palm Beach, aerospace engine work, power generation
+crystal-river|Crystal River|FL|power generation, cement, coastal marine
+lakeland|Lakeland|FL|phosphate and fertilizer plants, power generation, cold storage
+fort-myers|Fort Myers|FL|power generation, water treatment, marine
 birmingham|Birmingham|AL|steel, pipe mills, foundries
 decatur-alabama|Decatur|AL|chemical plants, river port, steel, rocket manufacturing
 huntsville|Huntsville|AL|aerospace ground systems, manufacturing
