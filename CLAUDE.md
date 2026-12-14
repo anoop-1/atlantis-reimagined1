@@ -4871,3 +4871,33 @@ Push the branch to main · North Carolina cities · whether radiograph review an
 
 ### 98.5 Checkpoints
 After go-live: IndexNow for the retired URLs' destinations and new pages; 2 weeks: the 301s dropped from the index (GSC Pages), "ultrasonic thickness testing {city}" / "corrosion mapping {city}" impressions on the first tranche; 4 weeks: `inspection_rfq_submit` from `/ultrasonic-thickness-testing-*`.
+
+---
+
+## 99. Florida: 54 new pages around the planned Pensacola Navy-module shipyard — 2026-12-14
+
+Owner, 2026-12-14: "Work on SEO in and around the cities that have the new naval shipyard in Florida … UT thickness gauging, UTM … UT line scanning, UT corrosion scanning, magnetic particle testing, dye penetrant testing, visual inspection, API 653 inspection, API 510 and 570 inspection in Florida … all the industries … about 2,000 words in each new page, and at least 50 more new pages … NDT inspection, NDT training, NDT consulting as a Level 3, hands-on, on-field, practical training, audit and compliance requirements, ERP solution for NDT companies, and reporting software."
+
+### 99.1 The shipyard
+Birdon's "Project Maeve": a planned Tier 2 shipyard (~400,000 sq ft, ~$275M in two phases, Navy ship modules for submarines and surface ships, possibly vessels to ~400 ft) at the Port of Pensacola; state $9M grant (August 2026); the $76M Triumph Gulf Coast grant had only a term sheet approved (June 2026); no completion date published. Pages describe it as planned and say Atlantis has no role in it.
+
+### 99.2 What shipped (every page written by one agent, fact-reviewed by another, 2,000+ words; built pages 2,741+ words in `<main>`)
+- **UT/MT/PT city pages (24):** panama-city, fort-walton-beach, fort-myers, fort-lauderdale, cape-canaveral, lakeland, daytona-beach, west-palm-beach (us-conventional records, weekly cities, training links set).
+- **UT thickness / corrosion mapping cities (6):** fernandina-beach, bradenton, west-palm-beach, crystal-river, lakeland, fort-myers (build-plan rows added; plan 238 cities).
+- **Florida inspection pages (6), new page-upgrade topic `fl-inspection`** (kind asset-city, create): `/inspection/api-653-tank-inspection-florida`, `/inspection/api-510-pressure-vessel-inspection-florida`, `/inspection/api-570-piping-inspection-florida`, `/visual-inspection-florida`, `/ultrasonic-thickness-testing-florida` (statewide hub incl. UT line scanning and corrosion scanning), `/inspection/shipyard-ndt-florida`. Checker: Florida in title/h1, 6+ Florida city links, authorized inspector = inspector of record on API pages, plain no-Navy-work sentence on the shipyard page, radiography only negated; Service schema areaServed State Florida.
+- **Consulting (5):** `/consulting/ndt-consulting-{miami,fort-lauderdale,melbourne-florida,fort-walton-beach}` + `/consulting/ndt-audit-compliance-florida`.
+- **Training cities (6):** panama-city, fort-walton-beach, tallahassee, fort-lauderdale, fort-myers, lakeland (hands-on practical emphasis); CWI nearest-page overrides updated.
+- **AWS CWI (2):** pensacola, orlando (CWI_CITIES; old orlando→tampa, pensacola→mobile overrides removed).
+- **Practical NDT (3):** fort-lauderdale, panama-city, melbourne-florida.
+- **ERP guides (2):** `/erp/guides/ndt-erp-for-florida-inspection-companies`, `/erp/guides/ndt-reporting-software-florida`.
+- **Florida link block** (`src/data/florida-2026-12.mjs` → `applyFloridaLinksRoute` in page-upgrades, called in the prerender write loop): "Atlantis NDT across Florida" on every listed Florida page and the Florida hubs; unbuilt paths skipped.
+
+### 99.3 Rules this adds
+- Navy, Air Force, Space Force, NASA and nuclear sites are context only; every page naming one says plainly that Atlantis does no Navy or military work and offers no NAVSEA personnel qualifications or Navy-approved procedures. No airworthiness or flight-hardware sign-off.
+- Florida facts verified in review: FDEP 62-762.702 ties field-erected tank evaluation/repair to API 653 (PE or API 653 inspector); Chapter 554 boiler inspection applies to boilers in public assembly locations, program under the State Fire Marshal (do not call it "Bureau of Boiler Safety"); Florida has no refineries (product arrives by water); Gulf Power merged into FPL (2022); Mosaic South Fort Meade idled from October 2026 (not named on pages).
+
+### 99.4 Verified (build 2026-12-14)
+9,793 pages, 7,869 sitemap URLs, 0 failures; drift guard PASS; preflight 17/17; pricing, RBI/FFS and claims gates PASS; 54/54 new pages built, one H1, self-canonical, indexable, in a sitemap, carrying the Florida block. On branch `release-2026-12-12-product-plan`, not on main.
+
+### 99.5 Checkpoint
+4–6 weeks after go-live: impressions for "ndt inspection {Florida city}", "api 653 inspection florida", "ultrasonic thickness testing florida", "cwi training pensacola", "ndt training panama city"; GA4 inspection_rfq_submit and training_enquiry from Florida pages.
