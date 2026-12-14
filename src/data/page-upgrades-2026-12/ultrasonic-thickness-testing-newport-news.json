@@ -57,12 +57,13 @@
   ],
   "sources": [
     "https://portofvirginia.com/wp-content/uploads/2025/03/POV_2025-NNMT.pdf",
-    "https://virginiaplaces.org/transportation/private.html",
     "https://hii.com/nns-fact-sheet",
     "https://www.liebherr.com/en-us/group/location/newport-profile-3782790",
     "https://doli.virginia.gov/boiler-pressure-vessel-safety/",
     "https://store.astm.org/e0797_e0797m-21.html",
-    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119",
+    "https://www.KinderMorgan.com/WWWKM/media/Terminals-Bulk/Mid-Atlantic-Pier-IX-X.pdf",
+    "https://issuu.com/vamaritime/docs/port_facilities_guide"
   ],
   "queries": [
     "ultrasonic thickness testing newport news",
@@ -70,5 +71,6 @@
     "corrosion mapping newport news",
     "hull thickness gauging hampton roads",
     "coal terminal steel thickness survey virginia"
-  ]
+  ],
+  "reviewed": "2026-12-14"
 }

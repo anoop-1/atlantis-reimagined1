@@ -69,5 +69,6 @@
       "q": "What information should we send to get a quote?",
       "a": "Send the asset list, drawings or isometrics, any existing CML schedule, the material, operating temperature, coating condition, access arrangements and the purpose of the readings. A photo of the area helps when no drawing exists."
     }
-  ]
+  ],
+  "reviewed": "2026-12-14"
 }
