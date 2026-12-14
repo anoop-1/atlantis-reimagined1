@@ -36,7 +36,7 @@
     },
     {
       "q": "Who works out remaining life from the readings?",
-      "a": "No. Corrosion rates, remaining life, retirement thickness and inspection intervals are set by the owner's authorized inspector or engineer. We supply accurate readings, locations and records for those calculations."
+      "a": "The owner’s program does. Corrosion rates, remaining life, retirement thickness and inspection intervals are set by the owner's authorized inspector or engineer. We supply accurate readings, locations and records for those calculations."
     },
     {
       "q": "What drives the cost of a Houston thickness survey?",
@@ -67,5 +67,6 @@
     "corrosion mapping houston",
     "thickness gauging houston ship channel",
     "cml thickness monitoring houston"
-  ]
+  ],
+  "reviewed": "2026-12-14"
 }
