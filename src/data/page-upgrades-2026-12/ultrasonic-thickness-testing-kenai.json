@@ -68,7 +68,8 @@
     "https://dol.alaska.gov/lss/boilers.htm",
     "https://www.law.cornell.edu/regulations/alaska/8-AAC-80.010",
     "https://www.law.cornell.edu/regulations/alaska/18-AAC-75.065",
-    "https://www.law.cornell.edu/cfr/text/49/195.432"
+    "https://www.law.cornell.edu/cfr/text/49/195.432",
+    "https://www.marathonpetroleum.com/Operations/Refining/Kenai-Refinery/Kenai-Refinery-Status/"
   ],
   "queries": [
     "ultrasonic thickness testing kenai",
@@ -76,5 +77,6 @@
     "thickness gauging kenai peninsula",
     "refinery thickness monitoring alaska",
     "ut thickness survey kenai ak"
-  ]
+  ],
+  "reviewed": "2026-12-14"
 }

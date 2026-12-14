@@ -39,7 +39,7 @@
     },
     {
       "q": "Who turns the readings into corrosion rates and remaining life?",
-      "a": "No. We provide the readings, the marked locations and the calibration records. The owner&#39;s authorized inspector or engineer works out the rates and remaining life and sets the next interval."
+      "a": "The owner&#39;s authorized inspector or engineer. We provide the readings, the marked locations and the calibration records. The owner&#39;s authorized inspector or engineer works out the rates and remaining life and sets the next interval."
     },
     {
       "q": "Can readings be taken on insulated lines?",
@@ -64,5 +64,6 @@
     "thickness gauging mandan north dakota",
     "refinery piping thickness measurement north dakota",
     "api 653 tank shell thickness mandan"
-  ]
+  ],
+  "reviewed": "2026-12-14"
 }

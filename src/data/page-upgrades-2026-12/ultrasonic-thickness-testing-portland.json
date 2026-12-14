@@ -28,7 +28,7 @@
     },
     {
       "q": "Are your hull readings accepted for a class survey?",
-      "a": "Not at present. Atlantis is working toward UR Z17 approval with DNV, Lloyd&#39;s Register and ABS; until a certificate is issued our hull readings support the owner&#39;s own decisions and are not used for class credit."
+      "a": "Not at present. Atlantis is in the process of obtaining UR Z17 approval from DNV, Lloyd&#39;s Register and ABS, and until a certificate is issued our hull readings support the owner&#39;s own decisions and are not used for class credit."
     },
     {
       "q": "Can terminal tanks be checked without taking them out of service?",
@@ -72,5 +72,6 @@
     "corrosion mapping portland or",
     "tank shell thickness portland terminal",
     "ut thickness survey portland"
-  ]
+  ],
+  "reviewed": "2026-12-14"
 }
