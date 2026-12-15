@@ -8091,6 +8091,187 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "florida", label: "florida" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "cheyenne",
+    city: "Cheyenne",
+    country: "USA",
+    lat: 41.14, lng: -104.82,
+    localContext:
+      "Cheyenne's inspection work comes from a mix few Wyoming towns share. HF Sinclair runs a petroleum refinery in the city, Dyno Nobel has made ammonia and ammonium nitrate here for decades, and Microsoft and Meta operate data center campuses while much larger campuses are planned on the city's edges. Natural gas pipelines meet at the Cheyenne Hub, Union Pacific runs rail operations through the city, and Black Hills Energy runs a gas-fired generating station. Piping, vessels and tanks follow ASME and API codes; structural and tower steel follows AWS D1.1.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Cheyenne employers certify technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the examinations and signs the certification. Refinery, chemical and pipeline operators add contractor qualification rules, and construction owners pass down code and customer requirements. ASNT central certification suits technicians who move between Front Range employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 62,000–88,000/year",
+      levelIII: "USD 105,000–148,000/year",
+      usdReference: "USD 62,000–88,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "casper", label: "Casper" },
+      { slug: "denver", label: "Denver" },
+      { slug: "colorado-springs", label: "Colorado Springs" },
+      { slug: "pueblo", label: "Pueblo" },
+      { slug: "wyoming", label: "wyoming" },
+    ],
+  },
+  {
+    slug: "gillette",
+    city: "Gillette",
+    country: "USA",
+    lat: 44.29, lng: -105.5,
+    localContext:
+      "Gillette sits in the middle of the Powder River Basin, where large surface coal mines such as North Antelope Rochelle, Black Thunder, Eagle Butte and Belle Ayr run fleets of haul trucks, shovels, draglines, crushers and conveyors. Mine-mouth coal-fired generating stations, oil and gas production and the shops that rebuild heavy equipment add more inspection work. Most of it is visual, magnetic particle and ultrasonic testing on welded frames, booms, shafts, pressure parts and boiler tubes, done under owner specifications and AWS, ASME and API codes.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Mine operators, power producers and repair shops around Gillette normally certify NDT technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets the training and experience hours, gives the examinations and signs the certification. Contractors may also have to meet the qualification rules a mine or utility writes into its contracts. ASNT central certification is the portable option for technicians who change employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 62,000–88,000/year",
+      levelIII: "USD 105,000–148,000/year",
+      usdReference: "USD 62,000–88,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "casper", label: "Casper" },
+      { slug: "billings", label: "Billings" },
+      { slug: "cheyenne", label: "Cheyenne" },
+      { slug: "williston", label: "Williston" },
+      { slug: "idaho-falls", label: "Idaho Falls" },
+    ],
+  },
+  {
+    slug: "manchester-new-hampshire",
+    city: "Manchester",
+    country: "USA",
+    lat: 42.99, lng: -71.46,
+    localContext:
+      "Manchester anchors the manufacturing corridor along the Merrimack River in southern New Hampshire. Precision machine shops, investment and sand foundries, sheet-metal and welding fabricators, and suppliers to aerospace, defense, medical and industrial customers make up much of the base, with companies such as Hitchiner Manufacturing in nearby Milford producing investment castings for aerospace. Their inspection work is mostly fluorescent penetrant, magnetic particle, visual and ultrasonic testing on castings, forgings, machined parts and welds, done to customer specifications and ASTM, AWS and ASME documents.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Manufacturers around Manchester certify their own NDT personnel under a written practice built on ASNT SNT-TC-1A, and aerospace or defense customers often add their own requirements through purchase-order flow-down. The employer's Level III decides what outside training counts. Technicians who want a credential that travels between employers can also pursue ASNT central certification.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 50,000–64,000/year",
+      levelII: "USD 66,000–92,000/year",
+      levelIII: "USD 108,000–155,000/year",
+      usdReference: "USD 66,000–92,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "portsmouth-new-hampshire", label: "Portsmouth" },
+      { slug: "boston", label: "Boston" },
+      { slug: "worcester", label: "Worcester" },
+      { slug: "providence", label: "Providence" },
+      { slug: "albany", label: "Albany" },
+    ],
+  },
+  {
+    slug: "topeka",
+    city: "Topeka",
+    country: "USA",
+    lat: 39.05, lng: -95.68,
+    localContext:
+      "Topeka's inspection work comes from rail, manufacturing and energy. BNSF has long run a locomotive maintenance shop in the city, Goodyear operates a large tire plant there, and food and consumer-goods factories, metal fabricators and equipment builders add steady maintenance and quality work. Generating stations, pipelines and grain and fertilizer facilities across northeast Kansas bring pressure equipment, tanks and welded structures. Visual, magnetic particle, penetrant and ultrasonic testing do most of the job, under AWS, ASME, API and railroad or owner specifications.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Most Topeka employers certify NDT technicians under their own written practice based on ASNT SNT-TC-1A, setting hours, giving examinations and signing certifications. Railroads and utilities also apply internal qualification rules and contractor requirements. A technician who wants a certification recognized beyond one employer can pursue ASNT central certification.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 100,000–142,000/year",
+      usdReference: "USD 60,000–84,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "kansas-city", label: "Kansas City" },
+      { slug: "wichita", label: "Wichita" },
+      { slug: "lincoln-nebraska", label: "Lincoln" },
+      { slug: "omaha", label: "Omaha" },
+      { slug: "springfield-missouri", label: "Springfield" },
+    ],
+  },
+  {
+    slug: "fargo",
+    city: "Fargo",
+    country: "USA",
+    lat: 46.88, lng: -96.79,
+    localContext:
+      "Fargo-Moorhead is the manufacturing center of the Red River Valley. CNH Industrial builds Case IH Steiger four-wheel-drive tractors in Fargo, and the region has other agricultural equipment makers, metal fabricators, sugar beet and food processors, grain and ethanol plants, and contractors serving pipelines and power across North Dakota and Minnesota. Inspection there is mostly visual, magnetic particle, ultrasonic and penetrant testing on welded frames, castings, axles, pressure equipment and tanks, done to AWS, ASME and API codes and customer specifications.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Fargo manufacturers and contractors usually certify NDT personnel under a written practice based on ASNT SNT-TC-1A: the employer sets training and experience requirements, examines technicians and issues the certification. Customers in energy or heavy equipment may add their own qualification conditions. ASNT central certification gives technicians a credential that does not depend on one employer.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 102,000–144,000/year",
+      usdReference: "USD 60,000–84,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "minneapolis", label: "Minneapolis" },
+      { slug: "williston", label: "Williston" },
+      { slug: "duluth", label: "Duluth" },
+      { slug: "sioux-falls", label: "Sioux Falls" },
+      { slug: "billings", label: "Billings" },
+    ],
+  },
+  {
+    slug: "sioux-falls",
+    city: "Sioux Falls",
+    country: "USA",
+    lat: 43.54, lng: -96.73,
+    localContext:
+      "Sioux Falls combines food processing with a growing manufacturing base. Smithfield Foods runs a large pork plant in the city, and meat, dairy and other food producers operate boilers, refrigeration systems, pressure vessels and stainless process piping. Raven Industries, now part of CNH, is based here, alongside agricultural and trailer equipment builders, steel fabricators, precast and construction firms, and contractors serving utilities and pipelines across the Dakotas, Minnesota and Iowa. Visual, penetrant, magnetic particle and ultrasonic testing cover most of their inspection needs.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Employers around Sioux Falls certify NDT technicians under their own written practice, usually based on ASNT SNT-TC-1A, which sets training and experience hours, examinations and vision checks. Utilities, pipeline operators and some manufacturing customers add contractor qualification rules. ASNT central certification is available to technicians who want a credential that moves with them.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 102,000–144,000/year",
+      usdReference: "USD 60,000–84,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "minneapolis", label: "Minneapolis" },
+      { slug: "omaha", label: "Omaha" },
+      { slug: "lincoln-nebraska", label: "Lincoln" },
+      { slug: "des-moines", label: "Des Moines" },
+      { slug: "fargo", label: "Fargo" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────

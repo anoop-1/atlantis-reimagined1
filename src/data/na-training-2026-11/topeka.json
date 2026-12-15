@@ -1,0 +1,15 @@
+{
+  "slug": "topeka",
+  "lat": 39.05,
+  "lng": -95.68,
+  "localContext": "Topeka's inspection work comes from rail, manufacturing and energy. BNSF has long run a locomotive maintenance shop in the city, Goodyear operates a large tire plant there, and food and consumer-goods factories, metal fabricators and equipment builders add steady maintenance and quality work. Generating stations, pipelines and grain and fertilizer facilities across northeast Kansas bring pressure equipment, tanks and welded structures. Visual, magnetic particle, penetrant and ultrasonic testing do most of the job, under AWS, ASME, API and railroad or owner specifications.",
+  "certPathwayNote": "Most Topeka employers certify NDT technicians under their own written practice based on ASNT SNT-TC-1A, setting hours, giving examinations and signing certifications. Railroads and utilities also apply internal qualification rules and contractor requirements. A technician who wants a certification recognized beyond one employer can pursue ASNT central certification.",
+  "salaryFrom": "kansas-city",
+  "siblings": [
+    "kansas-city",
+    "wichita",
+    "lincoln-nebraska",
+    "omaha",
+    "springfield-missouri"
+  ]
+}

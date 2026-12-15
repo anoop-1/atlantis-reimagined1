@@ -1,0 +1,15 @@
+{
+  "slug": "fargo",
+  "lat": 46.88,
+  "lng": -96.79,
+  "localContext": "Fargo-Moorhead is the manufacturing center of the Red River Valley. CNH Industrial builds Case IH Steiger four-wheel-drive tractors in Fargo, and the region has other agricultural equipment makers, metal fabricators, sugar beet and food processors, grain and ethanol plants, and contractors serving pipelines and power across North Dakota and Minnesota. Inspection there is mostly visual, magnetic particle, ultrasonic and penetrant testing on welded frames, castings, axles, pressure equipment and tanks, done to AWS, ASME and API codes and customer specifications.",
+  "certPathwayNote": "Fargo manufacturers and contractors usually certify NDT personnel under a written practice based on ASNT SNT-TC-1A: the employer sets training and experience requirements, examines technicians and issues the certification. Customers in energy or heavy equipment may add their own qualification conditions. ASNT central certification gives technicians a credential that does not depend on one employer.",
+  "salaryFrom": "minneapolis",
+  "siblings": [
+    "minneapolis",
+    "williston",
+    "duluth",
+    "sioux-falls",
+    "billings"
+  ]
+}

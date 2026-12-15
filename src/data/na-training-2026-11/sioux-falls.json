@@ -1,0 +1,15 @@
+{
+  "slug": "sioux-falls",
+  "lat": 43.54,
+  "lng": -96.73,
+  "localContext": "Sioux Falls combines food processing with a growing manufacturing base. Smithfield Foods runs a large pork plant in the city, and meat, dairy and other food producers operate boilers, refrigeration systems, pressure vessels and stainless process piping. Raven Industries, now part of CNH, is based here, alongside agricultural and trailer equipment builders, steel fabricators, precast and construction firms, and contractors serving utilities and pipelines across the Dakotas, Minnesota and Iowa. Visual, penetrant, magnetic particle and ultrasonic testing cover most of their inspection needs.",
+  "certPathwayNote": "Employers around Sioux Falls certify NDT technicians under their own written practice, usually based on ASNT SNT-TC-1A, which sets training and experience hours, examinations and vision checks. Utilities, pipeline operators and some manufacturing customers add contractor qualification rules. ASNT central certification is available to technicians who want a credential that moves with them.",
+  "salaryFrom": "minneapolis",
+  "siblings": [
+    "minneapolis",
+    "omaha",
+    "lincoln-nebraska",
+    "des-moines",
+    "fargo"
+  ]
+}

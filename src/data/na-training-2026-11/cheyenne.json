@@ -1,0 +1,9 @@
+{
+  "slug": "cheyenne",
+  "lat": 41.14,
+  "lng": -104.82,
+  "localContext": "Cheyenne's inspection work comes from a mix few Wyoming towns share. HF Sinclair runs a petroleum refinery in the city, Dyno Nobel has made ammonia and ammonium nitrate here for decades, and Microsoft and Meta operate data center campuses while much larger campuses are planned on the city's edges. Natural gas pipelines meet at the Cheyenne Hub, Union Pacific runs rail operations through the city, and Black Hills Energy runs a gas-fired generating station. Piping, vessels and tanks follow ASME and API codes; structural and tower steel follows AWS D1.1.",
+  "certPathwayNote": "Cheyenne employers certify technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the examinations and signs the certification. Refinery, chemical and pipeline operators add contractor qualification rules, and construction owners pass down code and customer requirements. ASNT central certification suits technicians who move between Front Range employers.",
+  "salaryFrom": "casper",
+  "siblings": ["casper", "denver", "colorado-springs", "pueblo", "wyoming"]
+}

@@ -250,5 +250,11 @@ export const US_TRAINING_PAGES = {
   "/ndt-training-fort-lauderdale": "Fort Lauderdale, FL", // 2026-11-11
   "/ndt-training-fort-myers": "Fort Myers, FL", // 2026-11-11
   "/ndt-training-lakeland": "Lakeland, FL", // 2026-11-11
+  "/ndt-training-cheyenne": "Cheyenne, WY", // 2026-11-11
+  "/ndt-training-gillette": "Gillette, WY", // 2026-11-11
+  "/ndt-training-manchester-new-hampshire": "Manchester, NH", // 2026-11-11
+  "/ndt-training-topeka": "Topeka, KS", // 2026-11-11
+  "/ndt-training-fargo": "Fargo, ND", // 2026-11-11
+  "/ndt-training-sioux-falls": "Sioux Falls, SD", // 2026-11-11
 };
 export const US_TRAINING_PATHS = Object.keys(US_TRAINING_PAGES);

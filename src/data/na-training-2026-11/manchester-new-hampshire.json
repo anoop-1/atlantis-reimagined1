@@ -1,0 +1,15 @@
+{
+  "slug": "manchester-new-hampshire",
+  "lat": 42.99,
+  "lng": -71.46,
+  "localContext": "Manchester anchors the manufacturing corridor along the Merrimack River in southern New Hampshire. Precision machine shops, investment and sand foundries, sheet-metal and welding fabricators, and suppliers to aerospace, defense, medical and industrial customers make up much of the base, with companies such as Hitchiner Manufacturing in nearby Milford producing investment castings for aerospace. Their inspection work is mostly fluorescent penetrant, magnetic particle, visual and ultrasonic testing on castings, forgings, machined parts and welds, done to customer specifications and ASTM, AWS and ASME documents.",
+  "certPathwayNote": "Manufacturers around Manchester certify their own NDT personnel under a written practice built on ASNT SNT-TC-1A, and aerospace or defense customers often add their own requirements through purchase-order flow-down. The employer's Level III decides what outside training counts. Technicians who want a credential that travels between employers can also pursue ASNT central certification.",
+  "salaryFrom": "portsmouth-new-hampshire",
+  "siblings": [
+    "portsmouth-new-hampshire",
+    "boston",
+    "worcester",
+    "providence",
+    "albany"
+  ]
+}

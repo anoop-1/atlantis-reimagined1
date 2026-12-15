@@ -214,6 +214,12 @@
     "tallahassee": ["Tallahassee","FL","USA","city"],
     "fort-lauderdale": ["Fort Lauderdale","FL","USA","city"],
     "fort-myers": ["Fort Myers","FL","USA","city"],
-    "lakeland": ["Lakeland","FL","USA","city"]
+    "lakeland": ["Lakeland","FL","USA","city"],
+    "cheyenne": ["Cheyenne","WY","USA","city"],
+    "gillette": ["Gillette","WY","USA","city"],
+    "manchester-new-hampshire": ["Manchester","NH","USA","city"],
+    "topeka": ["Topeka","KS","USA","city"],
+    "fargo": ["Fargo","ND","USA","city"],
+    "sioux-falls": ["Sioux Falls","SD","USA","city"]
   }
 }

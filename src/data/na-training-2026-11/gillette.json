@@ -1,0 +1,15 @@
+{
+  "slug": "gillette",
+  "lat": 44.29,
+  "lng": -105.5,
+  "localContext": "Gillette sits in the middle of the Powder River Basin, where large surface coal mines such as North Antelope Rochelle, Black Thunder, Eagle Butte and Belle Ayr run fleets of haul trucks, shovels, draglines, crushers and conveyors. Mine-mouth coal-fired generating stations, oil and gas production and the shops that rebuild heavy equipment add more inspection work. Most of it is visual, magnetic particle and ultrasonic testing on welded frames, booms, shafts, pressure parts and boiler tubes, done under owner specifications and AWS, ASME and API codes.",
+  "certPathwayNote": "Mine operators, power producers and repair shops around Gillette normally certify NDT technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets the training and experience hours, gives the examinations and signs the certification. Contractors may also have to meet the qualification rules a mine or utility writes into its contracts. ASNT central certification is the portable option for technicians who change employers.",
+  "salaryFrom": "casper",
+  "siblings": [
+    "casper",
+    "billings",
+    "cheyenne",
+    "williston",
+    "idaho-falls"
+  ]
+}

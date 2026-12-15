@@ -4901,3 +4901,34 @@ Birdon's "Project Maeve": a planned Tier 2 shipyard (~400,000 sq ft, ~$275M in t
 
 ### 99.5 Checkpoint
 4–6 weeks after go-live: impressions for "ndt inspection {Florida city}", "api 653 inspection florida", "ultrasonic thickness testing florida", "cwi training pensacola", "ndt training panama city"; GA4 inspection_rfq_submit and training_enquiry from Florida pages.
+
+---
+
+## 100. US training push: 14 training guides, 12 weak training pages, 10 industry training pages, 6 cities — 2026-12-15
+
+Owner, 2026-12-15: "continue building more NDT training content, high quality pages, 2000+ words, of technical, city & regional pages, accross USA x various industries to make it more attractive for all levels, include competitor analysis, CTR, position, ranking etc, refine all of them, analyse weak pages and upgrade those". Branch `release-2026-12-12-product-plan` (NOT on main).
+
+### 100.1 Evidence (GSC, US shape, 90 days to 2026-12-12; `reports/training-queries/2026-12-15.md`)
+- Head terms land on city pages at p50–70, each split over 70–140 of our pages: "ndt training" 2,738 impr p68.7, "ndt training near me" 2,602 p52.8, "ndt certification near me" 1,879, "asnt training near me" 1,722, "ndt courses near me" 1,696. Authority problem (§63); no new head-term page built.
+- Unowned intents: "ndt training program" 873 p69.4, "on-site ndt training" 287 p20.7 (split over 80 pages), "ultrasonic testing level 1 training" 653 p62.3 landing on a Tulsa cell.
+- Competitor read (24 searches, titles only; `scratchpad/tr/competitors.md`, not committed): head terms led by catalogues (TWI, AWS), schools/colleges (UTI, NAIT, BCIT) and directories; "ndt practical exam" results mostly Canadian (NRCan, CWB) or UK (PCN) — no US explanation of how an SNT-TC-1A practical is set up, graded and documented. Industry terms (rail, wind, bridge, pipeline) return research and code documents, not courses. Nuclear: EPRI PDI cannot be claimed.
+
+### 100.2 What shipped (every page writer + independent fact reviewer, 2,000+ words, `reviewed: 2026-12-15`)
+- **14 training guides** at `/training-guides/{slug}` (page-upgrade records, topic `training-guide`): ut-level-2-practical-exam, mt-practical-exam, pt-practical-exam, vt-practical-exam, ndt-specific-examination, ndt-general-examination, ndt-simulator-training-hours, browser-pc-vr-ndt-simulators-compared, vr-ndt-training-session-design, ndt-training-curriculum-design (owns "ndt training program"), on-site-ndt-practical-training (owns "on-site ndt training"), starting-an-ndt-department, ndt-level-ii-to-level-iii-path (retitled toward a transition plan; /blog/ndt-level-2-to-level-3-pathway and the career-path post own the bare terms), ndt-instructor-qualifications. Hub lists 15.
+- **12 weak training pages upgraded** (records): /snt-tc-1a-certification (definition angle; the requirements post keeps "snt-tc-1a"), /asnt-ndt-level-ii-exam-prep, /ut-level-1-training (course 40 h), /ut-level-2-training (40 h), /penetrant-testing-training (12 h), /radiographic-testing-training (80 h, training only), /rt-level-2-training (40 h), /training/asnt-level-iii-training-cincinnati (guide), /asnt-level-iii-{ut,rt,mt,vt}-exam-prep (titles keep "135 Questions, 4 Hours" / "90 Questions, 2 Hours" — verified 2026-10-16, §57.2; ≤60-char cap drops "Study Plan").
+- **10 industry training pages**: 7 upgraded (/oil-gas, /pipeline, /power-generation, /manufacturing, /nuclear, /maritime, /aviation `-ndt-training`, course 80 h) + 3 new (`create: true`): /rail-ndt-training, /structural-steel-ndt-training, /wind-energy-ndt-training.
+- **6 new city pages**: cheyenne, gillette, manchester-new-hampshire, topeka, fargo, sioux-falls (wired with `add-na-training-cities-2026-11.mjs`; CWI overrides gillette→billings, topeka→kansas-city). The training city queue (`scripts/training-refine/queue.json`) is now **empty**: the daily run needs new research-backed candidates or ships guides only.
+- Old claims removed: UT Level 1 named instructor, "80% composite", "~400 total NDT hours", 2020 edition; Level II prep "ASNT 9712 stopped taking applications" (meant ACCP), ACCP end Sept 2028 → 2029; PT/RT old pages' instructor name, ISO 9712 framing and pass mark.
+
+### 100.3 Rules / facts this adds
+- **/ndt-training-canada was NOT upgraded**: its main is built by the Canada module (`data-canada-snt` / `data-canada-certification`), and `assertCanadaPagesBuilt` runs before seo-release swaps `<main>`, so a page-upgrade record would silently remove the gated sections. Canada pages stay with the Canada module.
+- City training writers: do not name the instructor (owner rule "founder never named" beats the older city-brief wording).
+- Claims gate negation: write "Atlantis does not offer ISO 9712 training"; "offers no"/"provides no" fail NON-ASNT-SCHEME-OFFER.
+- Facts corrected in review: 14 CFR 145.163 training program must be FAA-**approved**; ABS "Guide for Nondestructive Inspection" (current title); D1.1 visual table 6.1 (2015) → 8.1 (later editions); CP-105 = ASNT's companion topical outlines many written practices adopt (SNT-TC-1A wording on it unconfirmed); Wyoming radiography licensing — say "confirm whether the NRC or Wyoming DEQ licenses you" (2026 NRC notices on amending Wyoming's agreement); x-ray equipment = state rules, sources = 10 CFR 34 / Agreement State.
+- Simulator copy: headset controls (WebXR, hand tracking, snap turning) are stated only for /practical-ndt/storage-tank — elsewhere "where the scenario supports it".
+
+### 100.4 Verified (build 2026-12-15)
+Build EXIT 0 · 9,816 pages · 7,892 canonical sitemap URLs, 0 failures · drift guard PASS · preflight --strict 17/17 · pricing PASS (--dist) · RBI/FFS PASS · page-upgrades ✓ 350 records, max similarity 0.033 · claims gate PASS on src after rewording 2 ISO 9712 sentences (dist rebuilt by CI) · 42/42 pages built, one H1, self-canonical, indexable, in sitemap, 2,000+ words · headless 1366/390: upgraded content survives hydration on exam-prep, industry, created and Cincinnati pages; no overflow, no page errors.
+
+### 100.5 Checkpoints
+2026-12-29 (holiday window: positions only): indexing of the 23 new URLs; "ndt training program", "on-site ndt training", "ultrasonic testing level 1 training" landing page and position; "ndt practical exam", "snt-tc-1a practical", "ndt simulator training hours". 2027-01-26: training_enquiry from /training-guides/* and industry pages; US positions of the 12 upgraded pages vs §100.1.
