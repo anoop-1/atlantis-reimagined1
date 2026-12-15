@@ -89,6 +89,7 @@ const CITY_OVERRIDE = {
   'charleston-west-virginia': 'columbus-ohio',
   kalamazoo: 'grand-rapids',
   'springfield-missouri': 'kansas-city',
+  topeka: 'kansas-city',
   // US training cities added 2026-12-11 (Worcester keeps the Massachusetts default, Boston)
   elko: 'salt-lake-city', fresno: 'bakersfield', laredo: 'san-antonio', roanoke: 'charlotte', 'new-haven': 'new-york',
 };

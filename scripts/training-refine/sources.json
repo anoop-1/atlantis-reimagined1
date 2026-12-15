@@ -759,5 +759,20 @@
  "/ndt-training-sacramento": [
   "https://arc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs/welding-technology",
   "https://crc.losrios.edu/academics/programs-majors/welding"
+ ],
+ "/ndt-training-texas-city": [
+  "https://publications.sanjac.edu/areas-study/construction-industry-manufacturing-transportation/ndt-nondestructive-testing-technology-aas/",
+  "https://www.com.edu/academics/welding",
+  "https://coursecatalog.com.edu/catalog/areas-of-study/industry/welding-technologies-aas/"
+ ],
+ "/ndt-training-whiting": [
+  "https://boilermakers.org/node/474",
+  "https://www.monroeccc.edu/aset/non-destructive.htm",
+  "https://www.ivytech.edu/classes/skills-training-classes/manufacturing-industrial-technology-mfit/boiler-pressure-vessel-inspector-nbbi/"
+ ],
+ "/ndt-training-lynchburg": [
+  "https://courses.vccs.edu/colleges/cvcc/courses/IND105-NondestructiveInspectionNDIandTesting",
+  "https://www.careerbuilder.com/job-details/non-destructive-testing-evening-adjunct-lynchburg-va--eea1d838-9243-49e4-aa35-ef357400a0b9",
+  "https://courses.vccs.edu/colleges/cvcc/courses/WEL141-WelderQualificationTestsI"
  ]
 }

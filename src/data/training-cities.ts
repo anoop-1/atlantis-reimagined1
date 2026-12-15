@@ -8003,6 +8003,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "providence", label: "Providence" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "topeka",
+    city: "Topeka",
+    country: "USA",
+    lat: 39.05, lng: -95.68,
+    localContext:
+      "Topeka's inspection work comes from a mixed industrial base rather than one dominant sector. BNSF Railway is among Shawnee County's largest employers, Goodyear runs a tire plant in the city, and food and pet-food producers such as Hill's Pet Nutrition, Mars Wrigley, Frito-Lay and Reser's operate processing lines with welded stainless piping, tanks and conveyors. Foundry and metals firms, Evergy's power generation in the region and Forbes Field add castings, boiler and pressure work. That mix calls for VT, MT, PT and UT first.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Topeka employers certify their own NDT technicians under a written practice based on ASNT SNT-TC-1A: the company sets training and experience hours, gives the general, specific and practical examinations and signs the certification. Rail, power and food-plant owners add their own contractor rules. Kansas licenses industrial radiography separately through KDHE. ASNT central certification remains an option for technicians who change employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 46,000–60,000/year",
+      levelII: "USD 64,000–88,000/year",
+      levelIII: "USD 104,000–148,000/year",
+      usdReference: "USD 64,000–88,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "kansas-city", label: "Kansas City" },
+      { slug: "wichita", label: "Wichita" },
+      { slug: "omaha", label: "Omaha" },
+      { slug: "lincoln-nebraska", label: "Lincoln" },
+      { slug: "tulsa", label: "Tulsa" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
