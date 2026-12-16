@@ -212,6 +212,7 @@
     "cheyenne": ["Cheyenne","WY","USA","city"],
     "gillette": ["Gillette","WY","USA","city"],
     "manchester-new-hampshire": ["Manchester","NH","USA","city"],
-    "topeka": ["Topeka","KS","USA","city"]
+    "topeka": ["Topeka","KS","USA","city"],
+    "fargo": ["Fargo","ND","USA","city"]
   }
 }

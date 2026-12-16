@@ -409,6 +409,7 @@ export const REPORTING_CITY_PAGE_SLUGS: Set<string> = new Set([
 
 /** Cities that have a /ndt-training-{slug} page (individual TSX + DynamicTrainingPage fallback). */
 export const TRAINING_CITY_PAGE_SLUGS: Set<string> = new Set([
+  'fargo', // NA training expansion 2026-11-11
   'topeka', // NA training expansion 2026-11-11
   'manchester-new-hampshire', // NA training expansion 2026-11-11
   'gillette', // NA training expansion 2026-11-11

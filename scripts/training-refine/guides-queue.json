@@ -802,6 +802,198 @@
     "/consulting/ndt-level-3-exam-oversight"
    ],
    "nas410": false
+  },
+  {
+   "slug": "cwi-vs-ndt-level-ii-for-welders",
+   "cluster": "certification",
+   "working_title": "AWS CWI or ASNT NDT Level II: which inspection route a welder should train for first",
+   "queries": [
+    "cwi vs ndt level 2",
+    "aws cwi vs asnt level ii",
+    "welder to ndt technician",
+    "cwi or ndt certification"
+   ],
+   "angle": "Data (_audit-all-queries): 'aws cwi versus asnt ndt level ii for a journeyman welder…' 26 impr p18.8; 'between an api 510 … and an aws cwi, which carries more weight' 19 impr p32.9; 'aws cwi vs a code welding inspector cert…' 79 impr p33.2; no page with CWI vs NDT Level II in title/H1. SERP: AWS forum threads, ASNT CWI-Level II listing, one thin comparison page — none sets out the decision for a welder (what each lets you sign, experience each needs, who certifies — AWS vs the employer under SNT-TC-1A, which jobs ask for which, doing both in sequence). Explanation and decision table; link both Atlantis courses; no pass rates, no salaries beyond linking the salary pages.",
+   "owners": [
+    "/aws-cwi-training",
+    "/blog/cwi-certification-requirements-cost-career-impact",
+    "/blog/code-inspector-vs-cwi-salary-gulf-coast",
+    "/ndt-level-2-training",
+    "/training-guides/weld-inspection-ndt-training-for-welders"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "inspector-competency-ladder",
+   "cluster": "programs",
+   "working_title": "Building an inspector competency ladder: NDT levels, API and CWI certifications in one career framework",
+   "queries": [
+    "inspector competency framework",
+    "ndt career ladder",
+    "inspection career progression",
+    "inspector competency matrix"
+   ],
+   "angle": "Data: 'how do api icp inspector certifications map to a typical enterprise inspector competency framework (entry, journeyman, senior, sme)…' 35 impr p11.3; 'should our internal qa inspectors hold both a pressure vessel and a piping inspector certification…' 34 impr p57; 'should we mandate api 510, 570 and 653 as the minimum…' 174+68 impr p23–25. check-topic: no page. SERP: Rigzone career-path articles aimed at individuals; nothing for the employer designing one ladder. Angle: grade-by-grade table (trainee, Level I, Level II, senior Level II/specialist, Level III/API inspector), what each grade may do under the written practice, evidence per grade, how API ICP and CWI sit beside (not inside) NDT levels, avoiding two parallel systems. Different from ndt-competency-beyond-certification (skills beyond the cert) — this is structure and progression.",
+   "owners": [
+    "/training-guides/ndt-competency-beyond-certification",
+    "/blog/asnt-level-ii-vs-code-inspector-certification",
+    "/api-inspector-training-usa",
+    "/consulting/snt-tc-1a-training-program-setup"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-performance-demonstration-preparation",
+   "cluster": "certification",
+   "working_title": "Preparing UT technicians for performance demonstrations: API QUTE, QUPA, QUSE and ASME Section XI Appendix VIII",
+   "queries": [
+    "ut performance demonstration",
+    "api qute preparation",
+    "performance demonstration qualification ndt",
+    "pdi ultrasonic qualification"
+   ],
+   "angle": "Data: 'do we accept asnt ndt level iii in lieu of api qute for ut-related scopes…' 107 impr p36.4; 'api quse sizing exam scope…' 7 impr p31.9; 'api qute' 4 impr p14.3. The owner blog explains what QUTE is vs Level III; no page covers how an employer prepares a technician for a blind performance demonstration. SERP: api.org program pages and candidate orientation PDFs, EPRI/NRC PDI reports — specification text, no training plan. Angle: how a demonstration differs from an SNT-TC-1A practical (blind flawed specimens, detection and sizing scored by the body), a pre-demonstration practice plan on flawed specimens and simulator, records, retest planning. Explanation only: Atlantis offers no QUTE/QUPA/QUSE or PDI training or testing; API and EPRI-administered programs set the rules; no pass criteria unless read from api.org for the named program.",
+   "owners": [
+    "/blog/asnt-level-iii-vs-api-qute-ultrasonic-scopes",
+    "/ut-level-2-training",
+    "/training-guides/ut-level-2-practical-exam",
+    "/phased-array-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "remote-proctored-ndt-exams",
+   "cluster": "practical-exams",
+   "working_title": "Remote-proctored NDT written exams: how employers run general and specific exams online under SNT-TC-1A",
+   "queries": [
+    "online ndt exam proctoring",
+    "remote proctored ndt exam",
+    "snt-tc-1a online examination",
+    "api icp remote proctoring"
+   ],
+   "angle": "Data: 'are remote-proctored api icp exams still available … or did api discontinue proproctor…' 70 impr p17.3; 'what actually changed with api icp exam delivery after september 2024…' 64 impr p15.1; check-topic 'remote proctored ndt exam' and 'proctoring ndt' → no page. SERP: ASNT employer-based certification blog, examination-service pages, NRCan exam centres — none explains how an employer keeps an online written exam valid (identity check, question-bank security, who may proctor, the record of the sitting) or that practical exams stay hands-on. Angle: employer exams online under the written practice; API ICP delivery stated only as on api.org (510/570/653 at Prometric centres); ASNT central exam delivery only as ASNT states it.",
+   "owners": [
+    "/consulting/ndt-examination-question-bank-development",
+    "/training-guides/ndt-general-examination",
+    "/training-guides/ndt-specific-examination",
+    "/blog/api-510-570-653-exam-schedule-2026"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "pre-employment-ndt-skills-assessment",
+   "cluster": "programs",
+   "working_title": "Pre-employment NDT skills assessment: testing a certified technician before you hire or mobilise",
+   "queries": [
+    "ndt technician skills test",
+    "pre-employment ndt test",
+    "how to hire an ndt technician",
+    "ndt technician interview questions"
+   ],
+   "angle": "check-topic 'ndt skills test' / 'pre-employment ndt' → no page; demand inferred from the employer-intent conversational queries in _audit-all-queries ('can a welder with no college degree…' 44 impr p52, 'what certifications do inspectors need … in refineries' 24 impr p57) and the transfer/nationwide-contract pages. SERP: ZipRecruiter/Zippia generic hiring guides and LANL qualification specs — no practical screening method. Angle: why a certificate from a previous employer is not proof of skill (SNT-TC-1A certification ends with employment), a short bench test per method (UT set-up and sizing, MT/PT technique, VT checklist), document checks (cert file, vision, experience logs), and how the test feeds the new employer's certification under its written practice. No pass marks.",
+   "owners": [
+    "/training-guides/transferring-ndt-certification-to-new-employer",
+    "/training-guides/ndt-certification-file-checklist",
+    "/blog/ndt-certification-nationwide-us-contracts-multi-site",
+    "/consulting/ndt-experience-logs"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "composite-ndt-training",
+   "cluster": "methods",
+   "working_title": "Composite NDT training: UT, tap testing and thermography skills for wind blades, aerospace and marine laminates",
+   "queries": [
+    "composite ndt training",
+    "wind turbine blade inspection training",
+    "composite ultrasonic inspection course",
+    "aircraft composite ndt training"
+   ],
+   "angle": "Data: 'wind turbine blade inspection' 212 impr p14.6 (seo-trends striking distance), 'blade inspection' 211 p16, 'aerospace composite inspection' 100 p39.2, 'aircraft composite ndt' 15 p41.9; inspection-intent pages rank, no training page (check-topic 'composite ndt training', 'wind turbine blade training' → none). SERP: BINDT news items and vendor seminars, a blade-repair course — no structured path. Angle: what composite inspection adds to metals training (attenuation, ply drops, disbond vs delamination, reference standards made from the same layup), method by method, how an employer documents composite-specific training in its written practice and what rope-access or drone work adds. Aerospace mentioned without NAS 410; no airworthiness sign-off.",
+   "owners": [
+    "/blog/aerospace-composite-inspection-ndt-methods-guide",
+    "/ultrasonic-testing-wind",
+    "/ultrasonic-testing-training",
+    "/aerospace-ndt-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "acoustic-emission-training-path",
+   "cluster": "methods",
+   "working_title": "Acoustic emission testing training: the AE Level I, II and III path and what the practical covers",
+   "queries": [
+    "acoustic emission training",
+    "acoustic emission level 2 course",
+    "ae testing certification",
+    "acoustic emission testing training"
+   ],
+   "angle": "Data: 'acoustic emission testing' 43 impr p54.4, 'acoustic emissions testing' 19 p47.4 land on explainer pages; check-topic 'acoustic emission training' → no page. SERP: course catalogue pages (OneStopNDT, TÜV Nord, Apave) with topic lists only. Angle: AE as an SNT-TC-1A method (hours only from snt-tc-1a-hours.json if AE is in it, else 'the written practice sets'), what AE technicians must learn that UT/MT people do not (sensor coupling checks, pencil-lead break verification per ASTM E976, loading schedules, noise discrimination), ASME V Articles 11/12, what the practical should test. Atlantis offers no AE training and AE is outside its Level III methods — say so plainly.",
+   "owners": [
+    "/acoustic-emission-testing",
+    "/blog/acoustic-emission-ae-complete-guide-2028",
+    "/training-guides/which-ndt-method-to-learn-by-industry"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "heat-exchanger-tube-inspection-training",
+   "cluster": "methods",
+   "working_title": "Heat exchanger tube inspection training: ECT, RFT, NFT and IRIS skills and how technicians qualify",
+   "queries": [
+    "heat exchanger tube inspection training",
+    "iris training",
+    "tube inspection eddy current training",
+    "remote field testing training"
+   ],
+   "angle": "Data: 'heat exchanger inspection' 245 impr p12.6 (striking distance, inspection intent), 'eddy current training' 28 p50.7, 'eddy current testing training' 24 p63.3; check-topic 'heat exchanger tube inspection training' → no page. SERP: Eddyfi/Zetec product academies (instrument-specific) and inspection guides — nothing on which technique a tube technician learns when, data analysis vs acquisition roles, calibration tubes, or how IRIS (a UT technique) and ECT/RFT (ET) sit in one written practice. Owners keep the method-training head term. ET is outside the founder's Level III methods; Atlantis offers no ET tube inspection in the US unless scoped separately — keep to training explanation.",
+   "owners": [
+    "/eddy-current-testing-training",
+    "/eddy-current-tube-inspection",
+    "/blog/heat-exchanger-tube-inspection-methods-procedures",
+    "/training-guides/et-practical-exam"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-knowledge-for-api-inspector-exams",
+   "cluster": "certification",
+   "working_title": "NDT knowledge for API 510, 570 and 653 exams: the ASME Section V articles candidates must study",
+   "queries": [
+    "asme section v api 510 exam",
+    "api 510 nde questions",
+    "api 570 section v articles",
+    "ndt for api inspector exam"
+   ],
+   "angle": "Data: 'api 510 body of knowledge 2026' 370 impr p3.8, 'api 570 body of knowledge 2026' 307 p6.4, 'asme section v' 594 p9.6 (striking distance); BOK posts own the BOK head terms (link them). check-topic 'asme section v api exam' → no page. SERP: api.org BOK PDFs and Scribd/SlideShare study notes — no plain guide to the NDE part for candidates without an NDT background. Angle: which Section V articles each BOK lists (read the current BOK PDFs on api.org before stating), what the questions test (procedure requirements, not technique skill), study plan, how an NDT Level II's experience helps. Atlantis offers API 510/570/580/653 exam prep; API administers and certifies.",
+   "owners": [
+    "/blog/api-510-body-of-knowledge-2026-changes-explained",
+    "/blog/api-570-body-of-knowledge-2026-changes-explained",
+    "/blog/api-653-body-of-knowledge-2026-changes-explained",
+    "/api-510-training",
+    "/api-570-training",
+    "/api-653-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "certifying-contract-ndt-technicians",
+   "cluster": "certification",
+   "working_title": "Certifying contract and agency NDT technicians: whose written practice applies on the job",
+   "queries": [
+    "contract ndt technician certification",
+    "staffing agency ndt certification",
+    "snt-tc-1a contract employees",
+    "who certifies contract ndt technicians"
+   ],
+   "angle": "Data: 'asnt certification nationwide contracts' 95 impr p17, 'ndt certification nationwide contracts' 29 p23.3 (owner: nationwide post, which covers multi-site employers, not agency labour); check-topic 'contract technicians certification' / 'agency technicians' → no page. SERP: ASNT employer-based certification blog and the ASNT advisory on SNT-TC-1A practices and ASNT credentials, AWS forum threads — scattered. Angle: SNT-TC-1A ties certification to the employer; the agency-supplied, freelance and 1099 cases, when the client's written practice must accept or recertify the technician, what a client audit asks for, and the paperwork chain. No legal advice line; quote ASNT only where read.",
+   "owners": [
+    "/blog/ndt-certification-nationwide-us-contracts-multi-site",
+    "/training-guides/transferring-ndt-certification-to-new-employer",
+    "/training-guides/outside-agency-ndt-training-and-exams",
+    "/ndt-written-practice-development"
+   ],
+   "nas410": false
   }
  ]
 }

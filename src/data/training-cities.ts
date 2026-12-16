@@ -8034,6 +8034,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "tulsa", label: "Tulsa" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "fargo",
+    city: "Fargo",
+    country: "USA",
+    lat: 46.88, lng: -96.79,
+    localContext:
+      "Fargo's NDT work centres on heavy equipment. CNH Industrial builds large tractors at its Fargo plant, Bobcat runs its North American headquarters in West Fargo with factories at Gwinner, Bismarck and Wahpeton, and John Deere Electronic Solutions builds machine controls in the city. Structural steel fabricators, Red River Valley food and sugar processors, utilities and pipelines add more. Welds and castings follow AWS D1.1, customer specifications and ASME codes, so VT, MT and PT lead, with UT for plate and thick welds.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Fargo employers generally certify NDT technicians under a written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the general, specific and practical examinations and a vision check, then signs the certification. Equipment customers audit those records. ASNT central certification is the alternative for technicians who move between employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 50,000–68,000/year",
+      levelII: "USD 72,000–105,000/year",
+      levelIII: "USD 115,000–160,000/year",
+      usdReference: "USD 72,000–105,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "minneapolis", label: "Minneapolis" },
+      { slug: "williston", label: "Williston" },
+      { slug: "billings", label: "Billings" },
+      { slug: "cedar-rapids", label: "Cedar Rapids" },
+      { slug: "green-bay", label: "Green Bay" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
