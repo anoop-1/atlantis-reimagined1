@@ -213,6 +213,7 @@
     "gillette": ["Gillette","WY","USA","city"],
     "manchester-new-hampshire": ["Manchester","NH","USA","city"],
     "topeka": ["Topeka","KS","USA","city"],
-    "fargo": ["Fargo","ND","USA","city"]
+    "fargo": ["Fargo","ND","USA","city"],
+    "sioux-falls": ["Sioux Falls","SD","USA","city"]
   }
 }

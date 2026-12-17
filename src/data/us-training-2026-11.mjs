@@ -249,5 +249,6 @@ export const US_TRAINING_PAGES = {
   "/ndt-training-manchester-new-hampshire": "Manchester, NH", // 2026-11-11
   "/ndt-training-topeka": "Topeka, KS", // 2026-11-11
   "/ndt-training-fargo": "Fargo, ND", // 2026-11-11
+  "/ndt-training-sioux-falls": "Sioux Falls, SD", // 2026-11-11
 };
 export const US_TRAINING_PATHS = Object.keys(US_TRAINING_PAGES);

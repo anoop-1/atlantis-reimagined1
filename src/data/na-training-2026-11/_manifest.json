@@ -93,6 +93,7 @@
     "gillette": ["Gillette", "WY", "USA", "wyoming"],
     "manchester-new-hampshire": ["Manchester", "NH", "USA", "new-hampshire"],
     "topeka": ["Topeka", "KS", "USA", "kansas"],
-    "fargo": ["Fargo", "ND", "USA", "north-dakota"]
+    "fargo": ["Fargo", "ND", "USA", "north-dakota"],
+    "sioux-falls": ["Sioux Falls", "SD", "USA", "south-dakota"]
   }
 }

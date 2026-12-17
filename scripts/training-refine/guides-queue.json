@@ -994,6 +994,220 @@
     "/ndt-written-practice-development"
    ],
    "nas410": false
+  },
+  {
+   "slug": "rt-iqi-selection-for-trainees",
+   "cluster": "methods",
+   "working_title": "Radiography IQI training: selecting, placing and reading hole and wire IQIs",
+   "queries": [
+    "iqi selection radiography",
+    "hole type iqi",
+    "wire iqi",
+    "iqi placement training"
+   ],
+   "angle": "Data (_audit-all-queries): 'hole type iqi' 4i p9, 'wire iqi' 3i p10, IQI family 11i at p4-11. check-topic 'iqi' → only glossary entries and two ASTM E1025/E747 blogs (standard explainers). Angle: the trainee skill — choosing the IQI the code table calls for, source-side vs film-side placement, shims, reading the essential hole/wire, and what a film interpreter is asked in the practical; links the glossary/blogs for definitions and the RT interpretation practical guide. No US radiography services by Atlantis; radiation safety page linked.",
+   "owners": [
+    "/glossary/image-quality-indicator-iqi",
+    "/blog/astm-e1025-iqi-hole-type-2028",
+    "/training-guides/rt-film-interpretation-practical-exam",
+    "/radiation-safety-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "mt-equipment-checks-for-trainees",
+   "cluster": "methods",
+   "working_title": "Magnetic particle equipment checks every trainee should master: yoke lift test, field indicators and lighting",
+   "queries": [
+    "yoke lift test",
+    "magnetic particle field indicator",
+    "mt equipment checks",
+    "yoke ndt"
+   ],
+   "angle": "Data: 'yoke ndt' 3i p11, yoke family 7i; check-topic 'magnetic particle yoke' → only the MT simulator page. Owner mandate: unique technical training content. Angle: the daily and periodic checks a Level I/II performs before MT (yoke lift, pie gauge / shims, UV-A and visible light checks, bath concentration) — what each proves, where trainees go wrong, how the written practice and procedure set the values (no numbers unless a read edition states them).",
+   "owners": [
+    "/training-guides/mt-practical-exam",
+    "/practical-ndt/magnetic-particle-simulator",
+    "/magnetic-particle-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "pt-process-control-checks-for-trainees",
+   "cluster": "methods",
+   "working_title": "Penetrant process control checks for trainees: system performance, temperature, dwell and lighting",
+   "queries": [
+    "penetrant process control",
+    "pt system performance check",
+    "penetrant dwell time training",
+    "tam panel"
+   ],
+   "angle": "check-topic 'penetrant process control' → no page. Owner mandate (unique technical content). Angle: the controls that make a PT result valid — known-defect panel checks, surface temperature range, dwell, removal and developer control, lighting — as a trainee practises them; ASME V Article 6 / ASTM E165 / E1417 named only where read; pt-practical-exam guide linked for the exam itself.",
+   "owners": [
+    "/training-guides/pt-practical-exam",
+    "/penetrant-testing-training",
+    "/practical-ndt/penetrant-testing-simulator"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "guided-wave-training-path",
+   "cluster": "methods",
+   "working_title": "Guided wave testing training path: from UT Level II to long-range screening",
+   "queries": [
+    "guided wave training",
+    "guided wave testing certification",
+    "lrut training"
+   ],
+   "angle": "check-topic 'guided wave training' → no page; 'guided wave ut' 1i p5, family 4i. Same pattern as paut-training-path / tofd-training-path guides (both shipped). Angle: prerequisites, why GW is a screening method and what follow-up NDT it needs, equipment-vendor training vs employer certification under SNT-TC-1A, practical exam content. Atlantis teaches no GW course: say so; route to UT training.",
+   "owners": [
+    "/guided-wave-testing",
+    "/blog/guided-wave-testing-for-pipeline-inspection",
+    "/training-guides/paut-training-path",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "vt-weld-gauges-training",
+   "cluster": "methods",
+   "working_title": "Visual testing weld gauges: the tools VT trainees learn and how each is read",
+   "queries": [
+    "weld inspection gauges",
+    "fillet weld gauge how to use",
+    "visual testing tools",
+    "vt weld gauge training"
+   ],
+   "angle": "check-topic 'visual testing weld gauges' → no page. Owner mandate (unique technical). Angle: fillet gauges, bridge cam, Hi-Lo, undercut and reinforcement gauges, magnifiers and lighting — what each measures against AWS D1.1 / ASME acceptance tables (named only where read), common reading errors, and how the VT practical checks them; link vt-practical-exam and VT training.",
+   "owners": [
+    "/training-guides/vt-practical-exam",
+    "/visual-testing-training",
+    "/weld-inspection",
+    "/practical-ndt/visual-testing-simulator"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-trainee-first-year",
+   "cluster": "programs",
+   "working_title": "Your first year as an NDT trainee: what you will do, sign and learn",
+   "queries": [
+    "ndt trainee",
+    "ndt trainee job",
+    "what does an ndt trainee do",
+    "ndt helper"
+   ],
+   "angle": "Data: 'ndt trainee salary' 37i p9 (owner: salary pages), 'ndt trainee' 2i p2, 'ndt helper jobs' 1i p3. check-topic 'ndt trainee first year' → none; ndt-trainee-supervision is the employer's view. Angle: the trainee's own view — tasks by month, what a trainee may and may not sign, logging experience hours, first certification exam; links the hours planner and Level 1 course.",
+   "owners": [
+    "/training-guides/ndt-trainee-supervision",
+    "/blog/how-to-become-ndt-technician",
+    "/ndt-level-1-training",
+    "/tools/snt-tc-1a-hours-planner"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "reading-ndt-procedures-and-technique-sheets",
+   "cluster": "programs",
+   "working_title": "Reading an NDT procedure and technique sheet: what trainees must understand before the practical",
+   "queries": [
+    "ndt technique sheet",
+    "how to read ndt procedure",
+    "ndt procedure training"
+   ],
+   "angle": "check-topic 'ndt technique sheet' → a template blog and the procedure-development consulting page (both writer/buyer side). Angle: the technician's side — procedure vs technique sheet vs instruction, essential variables, what the practical exam asks you to follow, how Level I works from written instructions; link procedure consulting and template.",
+   "owners": [
+    "/blog/nde-technique-sheet-template-2028",
+    "/consulting/ndt-technical-procedure-development",
+    "/training-guides/snt-tc-1a-practical-examination"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "mfl-tank-floor-training-path",
+   "cluster": "methods",
+   "working_title": "MFL tank floor scanning training path: skills, prove-up and certification",
+   "queries": [
+    "mfl tank floor training",
+    "magnetic flux leakage training",
+    "tank floor scanning certification"
+   ],
+   "angle": "Data: MFL family 949i at p46-82 (service pages); check-topic 'mfl training' → only /training; 'tank floor training' → none. Angle: how technicians learn MFL floor scanning (equipment vendor training, employer certification under SNT-TC-1A as an additional technique), why UT prove-up skills come first, what an employer practical covers; API 653 context named only where read; Atlantis teaches no MFL course — route to UT/MT training.",
+   "owners": [
+    "/magnetic-flux-leakage-testing",
+    "/api-653-training",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-flaw-sizing-training",
+   "cluster": "methods",
+   "working_title": "UT flaw sizing techniques trainees learn: dB drop, maximum amplitude and tip diffraction",
+   "queries": [
+    "ut flaw sizing",
+    "6 db drop method",
+    "ultrasonic flaw sizing techniques"
+   ],
+   "angle": "check-topic 'ut flaw sizing' → no page; no query data (new owner-mandate technical topic). Angle: length and height sizing methods taught at Level II, when each is valid, typical trainee errors, what the specific/practical exam checks; ASME V Article 4 / AWS D1.1 named only where read; link the UT practical exam and angle beam guides.",
+   "owners": [
+    "/training-guides/ut-level-2-practical-exam",
+    "/ut-level-2-training",
+    "/practical-ndt/ultrasonic-testing-simulator"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "leak-testing-training-path",
+   "cluster": "methods",
+   "working_title": "Leak testing (LT) training path: bubble, pressure change and tracer gas methods",
+   "queries": [
+    "leak testing training",
+    "leak testing certification",
+    "asnt lt level 2"
+   ],
+   "angle": "Data: 'leak test' 105i p74 (lands on a blog explainer). check-topic 'leak testing training' → no page. Angle: LT as an SNT-TC-1A method with its techniques, who needs it (vessel, tank-floor vacuum box, piping), how employers qualify LT technicians, practical exam content. Atlantis teaches no LT course: say so plainly.",
+   "owners": [
+    "/blog/leak-testing-lt-bubble-pressure-decay-2028",
+    "/training",
+    "/ndt-written-practice-development"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "infrared-thermography-training-path",
+   "cluster": "methods",
+   "working_title": "Infrared thermography (IR) training path for NDT technicians",
+   "queries": [
+    "infrared thermography training",
+    "thermography certification",
+    "ndt ir level 2"
+   ],
+   "angle": "check-topic 'infrared thermography training' → no page; site's IR pages are blog explainers. Angle: IR as an SNT-TC-1A method vs vendor/thermographer schemes, what an employer's written practice covers, practical exam ideas, typical NDT applications (CUI screening, composites); Atlantis teaches no IR course: say so plainly. Avoid maritime pages (paused).",
+   "owners": [
+    "/blog/infrared-thermography-irt-ndt-2028",
+    "/blog/thermography-and-infrared-inspection-techniques",
+    "/training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-safety-for-trainees",
+   "cluster": "programs",
+   "working_title": "NDT safety for trainees beyond radiation: chemicals, UV, electrical and confined spaces",
+   "queries": [
+    "ndt safety training",
+    "penetrant safety",
+    "magnetic particle safety",
+    "ndt hazards"
+   ],
+   "angle": "check-topic 'ndt safety training' → 18 radiation-safety pages (owner of radiation). Angle: the non-radiation hazards a trainee meets (PT/MT chemicals and SDS, UV-A exposure, yoke and bench electrical, couplants, working at height, confined space) and how the employer's training covers them; links the radiation course and blog. OSHA cited only where read.",
+   "owners": [
+    "/radiation-safety-training",
+    "/blog/ndt-safety-requirements-radiation-safety-guide",
+    "/ndt-level-1-training"
+   ],
+   "nas410": false
   }
  ]
 }

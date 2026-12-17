@@ -1,0 +1,15 @@
+{
+  "slug": "sioux-falls",
+  "lat": 43.55,
+  "lng": -96.73,
+  "localContext": "Sioux Falls has a broad manufacturing base rather than one dominant plant. Marmen Energy rolls and welds wind towers in Brandon, Raven Industries builds precision agriculture equipment, Daktronics, Graco, Rosenbauer and Spartan ERV produce electronics, pumps and emergency vehicles, and Smithfield runs a large pork plant with boilers, ammonia refrigeration and pressure vessels. POET, headquartered in the city, operates ethanol plants across the state. Structural welds follow AWS D1.1, while vessels and piping follow ASME and API codes, so VT, MT, PT and UT see steady use.",
+  "certPathwayNote": "Sioux Falls employers usually certify NDT technicians under their own written practice based on ASNT SNT-TC-1A. The employer sets the training and experience hours, gives the general, specific and practical examinations and the vision check, and signs the certification. Wind tower and equipment customers audit those records, and ASNT central certification remains the option for technicians who change employers often.",
+  "salaryFrom": "south-dakota",
+  "siblings": [
+    "omaha",
+    "fargo",
+    "minneapolis",
+    "des-moines",
+    "lincoln-nebraska"
+  ]
+}

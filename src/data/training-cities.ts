@@ -8065,6 +8065,37 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "green-bay", label: "Green Bay" },
     ],
   },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
+    slug: "sioux-falls",
+    city: "Sioux Falls",
+    country: "USA",
+    lat: 43.55, lng: -96.73,
+    localContext:
+      "Sioux Falls has a broad manufacturing base rather than one dominant plant. Marmen Energy rolls and welds wind towers in Brandon, Raven Industries builds precision agriculture equipment, Daktronics, Graco, Rosenbauer and Spartan ERV produce electronics, pumps and emergency vehicles, and Smithfield runs a large pork plant with boilers, ammonia refrigeration and pressure vessels. POET, headquartered in the city, operates ethanol plants across the state. Structural welds follow AWS D1.1, while vessels and piping follow ASME and API codes, so VT, MT, PT and UT see steady use.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Sioux Falls employers usually certify NDT technicians under their own written practice based on ASNT SNT-TC-1A. The employer sets the training and experience hours, gives the general, specific and practical examinations and the vision check, and signs the certification. Wind tower and equipment customers audit those records, and ASNT central certification remains the option for technicians who change employers often.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 43,000–57,000/year",
+      levelII: "USD 58,000–82,000/year",
+      levelIII: "USD 96,000–138,000/year",
+      usdReference: "USD 58,000–82,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "omaha", label: "Omaha" },
+      { slug: "fargo", label: "Fargo" },
+      { slug: "minneapolis", label: "Minneapolis" },
+      { slug: "des-moines", label: "Des Moines" },
+      { slug: "lincoln-nebraska", label: "Lincoln" },
+    ],
+  },
 ];
 
 // ─── Lookup helpers ───────────────────────────────────────────────────────
