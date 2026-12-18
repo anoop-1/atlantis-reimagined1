@@ -1208,6 +1208,186 @@
     "/ndt-level-1-training"
    ],
    "nas410": false
+  },
+  {
+   "slug": "ut-dac-tcg-construction-training",
+   "cluster": "methods",
+   "working_title": "DAC and TCG for UT trainees: building, checking and using a distance amplitude correction curve",
+   "queries": [
+    "dac curve",
+    "how to make dac curve",
+    "tcg ultrasonic",
+    "dac vs tcg"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-19 (no reports/training-queries file yet). 'dac curve' 2i p11.5; check-topic 'dac tcg' → no page in title/H1 (glossary entry defines DAC only). Angle: the trainee skill — reflector choice from the reference block, point-by-point construction, transfer correction, TCG set-up, the checks a Level II makes before scanning and the common construction errors; reference levels and recording levels from the procedure/code, no dB numbers unless read for a named edition.",
+   "owners": [
+    "/glossary/distance-amplitude-correction-dac",
+    "/training-guides/ut-angle-beam-skills-training",
+    "/training-guides/ut-reference-blocks-for-trainees",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "weld-discontinuity-recognition-training",
+   "cluster": "methods",
+   "working_title": "Weld discontinuity recognition training: how each NDT method shows porosity, slag, lack of fusion and cracks",
+   "queries": [
+    "weld discontinuities ndt",
+    "weld defect identification training",
+    "how ndt methods detect weld defects"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-19 (no reports/training-queries file yet). check-topic 'weld discontinuities' and 'weld discontinuity identification training' → no page. Angle: one discontinuity at a time, what it looks like in VT, MT, PT, UT and RT, which methods miss it and why, how trainees learn the patterns (sectioned specimens, simulator, film libraries); acceptance stays with the code; no acceptance values unless read.",
+   "owners": [
+    "/training-guides/weld-inspection-ndt-training-for-welders",
+    "/training-guides/rt-film-interpretation-practical-exam",
+    "/weld-inspection",
+    "/visual-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-report-writing-for-technicians",
+   "cluster": "programs",
+   "working_title": "Writing an NDT report as a Level I or II: what each field proves and the mistakes reviewers reject",
+   "queries": [
+    "ndt report format",
+    "how to write an ndt report",
+    "ndt inspection report writing"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-19 (no reports/training-queries file yet). 'ndt report format' 11i p11.6; check-topic 'ndt inspection report writing' → no page (report pages are software/templates). Angle: the technician's skill — procedure and technique reference, equipment and calibration traceability, indication description vs evaluation, what a Level I may sign, how reviewers reject reports; links the templates and the ASME V reporting post; no software pitch.",
+   "owners": [
+    "/ndt-report-templates",
+    "/blog/asme-section-v-compliant-reporting-what-your-software-template-must-include",
+    "/ndt-level-2-training",
+    "/training-guides/ndt-on-the-job-training-task-lists"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-level-i-duties-and-limits",
+   "cluster": "certification",
+   "working_title": "What an NDT Level I can and cannot do under SNT-TC-1A",
+   "queries": [
+    "ndt level 1 duties",
+    "what can a level 1 ndt technician do",
+    "level 1 vs level 2 ndt"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-19 (no reports/training-queries file yet). check-topic 'level 1 ndt duties' → no page (glossary/level-ii defines Level II). Angle: SNT-TC-1A level definitions as ASNT summarises them (calibrations, specific tests and evaluations under written instructions, supervision), how the written practice narrows them, what Level I may record and sign, common audit findings when Level I work is not supervised; the Level 1 training page keeps the course term.",
+   "owners": [
+    "/ndt-level-1-training",
+    "/glossary/level-ii",
+    "/training-guides/ndt-trainee-supervision",
+    "/training-guides/ndt-on-the-job-training-task-lists"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "remote-visual-inspection-training",
+   "cluster": "methods",
+   "working_title": "Remote visual inspection training: borescope and videoscope skills for VT technicians",
+   "queries": [
+    "remote visual inspection training",
+    "borescope training",
+    "videoscope inspection training",
+    "rvi training"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-19 (no reports/training-queries file yet). 'remote visual testing rvt' 21i p24.2, 'remote visual inspection system' 7i p50; check-topic 'remote visual inspection training' / 'borescope training' → no page. Angle: what RVI adds to direct VT (articulation, lighting, measurement modes, image recording), where it sits in the VT method under the written practice, practice on the VT simulator, what a practical should test; no claim that Atlantis supplies RVI equipment.",
+   "owners": [
+    "/blog/visual-testing-complete-guide",
+    "/practical-ndt/visual-testing-simulator",
+    "/training-guides/vt-practical-exam",
+    "/visual-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-velocity-and-material-calibration",
+   "cluster": "methods",
+   "working_title": "Sound velocity in UT training: measuring velocity and calibrating on the actual material",
+   "queries": [
+    "ultrasonic velocity measurement",
+    "shear wave velocity in steel",
+    "ut velocity calibration"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-19 (no reports/training-queries file yet). 'shear wave velocity in steel' 4i p10, 'carbon steel velocity' 1i p3; check-topic 'ultrasonic velocity measurement' → no page. Angle: why velocity drives every UT reading, two-point calibration, velocity on cast, stainless and coated material, temperature effects, the checks trainees skip; links the thickness-gauging guide for gauging and keeps to the skill; no velocity table values unless read from a cited source.",
+   "owners": [
+    "/training-guides/ut-thickness-gauging-training",
+    "/training-guides/ut-reference-blocks-for-trainees",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "rt-exposure-calculation-training",
+   "cluster": "methods",
+   "working_title": "Radiographic exposure calculation for trainees: exposure charts, source decay and technique sheets",
+   "queries": [
+    "rt exposure time calculation",
+    "radiography exposure chart",
+    "how to calculate radiographic exposure"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-19 (no reports/training-queries file yet). 'rt exposure time calculation formula' 1i p10; check-topic 'rt exposure calculation' → only the glossary exposure-chart entry. Angle: the trainee skill — reading an exposure chart, adjusting for distance (inverse square), material thickness and film/detector speed, isotope decay, writing a technique sheet; radiation safety linked; no US radiography services by Atlantis; no exposure values beyond worked principles.",
+   "owners": [
+    "/glossary/exposure-chart",
+    "/training-guides/rt-film-interpretation-practical-exam",
+    "/radiation-safety-training",
+    "/training-guides/digital-radiography-cr-dr-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-technician-interview-preparation",
+   "cluster": "programs",
+   "working_title": "NDT technician interview preparation: technical questions by method and what to bring",
+   "queries": [
+    "ndt interview questions",
+    "ut interview questions",
+    "ndt technician interview"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-19 (no reports/training-queries file yet). 'ut interview questions' 1i p28; check-topic 'ndt interview' → no page. Angle: the candidate side of today's pre-employment skills assessment — the technical questions asked per method, the bench test, documents (cert file, vision, logs), how to explain experience honestly; links practice tests; no job-placement claims.",
+   "owners": [
+    "/training-guides/pre-employment-ndt-skills-assessment",
+    "/ndt-practice-tests",
+    "/blog/ndt-technician-career-path-from-level-i-to-running-your-own-crew",
+    "/blog/how-to-become-ndt-technician"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-couplant-and-surface-preparation",
+   "cluster": "methods",
+   "working_title": "Couplant and surface preparation for UT trainees: choosing couplant and getting a usable surface",
+   "queries": [
+    "ut couplant selection",
+    "surface preparation for ultrasonic testing",
+    "couplant for high temperature ut"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-19 (no reports/training-queries file yet). 'couplant meaning' 20i p3.0, 'couplant' 13i p11.5 (glossary owns the definition); check-topic 'ut couplant' → no page. Angle: the trainee skill — couplant choice by temperature, surface and material compatibility, surface condition and its effect on sensitivity, transfer correction, cleanup and contamination limits set by the procedure; links glossary for the definition.",
+   "owners": [
+    "/glossary/couplant",
+    "/training-guides/ut-angle-beam-skills-training",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "mt-technique-selection-training",
+   "cluster": "methods",
+   "working_title": "Magnetic particle technique selection for trainees: wet vs dry, continuous vs residual, AC vs DC",
+   "queries": [
+    "wet magnetic particle testing",
+    "continuous vs residual magnetization",
+    "ac vs dc magnetic particle"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-19 (no reports/training-queries file yet). 'residual magnetism' 17i p21.4, 'wet magnetic particle testing' 5i p22.6; glossary owns 'residual magnetism'. Angle: how a Level II chooses technique for the part and discontinuity (surface vs near-surface, field direction, particle type), what the procedure must fix, what trainees get wrong; links today's MT equipment-checks guide; no current or field values unless read for a named edition.",
+   "owners": [
+    "/glossary/residual-magnetism",
+    "/training-guides/mt-practical-exam",
+    "/training-guides/mt-equipment-checks-for-trainees",
+    "/magnetic-particle-testing-training"
+   ],
+   "nas410": false
   }
  ]
 }
