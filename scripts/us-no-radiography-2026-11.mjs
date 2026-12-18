@@ -13,7 +13,7 @@
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { setUsPlaces, isInspectionSellingPath, isStrictRtPath, FORCE_RT_PATHS, stripUsRtOffer, US_RT_NOTE_HTML, US_RT_DEPTH_PATHS } from '../src/data/us-no-radiography-2026-11.mjs';
+import { setUsPlaces, isInspectionSellingPath, isStrictRtPath, isForceRtPath, FORCE_RT_PATHS, stripUsRtOffer, US_RT_NOTE_HTML, US_RT_DEPTH_PATHS } from '../src/data/us-no-radiography-2026-11.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -66,7 +66,7 @@ function walkStrings(o, fn) {
 /** @param {import('cheerio').CheerioAPI} $ */
 export function applyUsNoRadiography($, path) {
   if (!isInspectionSellingPath(path)) return 0; // 2026-12-14 §98: every country, not only the US
-  const force = /^\/inspection\/third-party-inspection-/.test(path) || FORCE_RT_PATHS.has(path);
+  const force = isForceRtPath(path); // 2026-12-18 §101: API state pages too
   const strict = !force && isStrictRtPath(path);
   let n = 0;
   let first = null;
@@ -99,7 +99,7 @@ export function applyUsNoRadiography($, path) {
       if (changed) { $(el).text(JSON.stringify(j).replace(/</g, '\\u003c')); n += changed; }
     } catch { /* leave unparseable JSON-LD to the release graph check */ }
   });
-  const wantsNote = force ? (US_RT_DEPTH_PATHS.includes(path) || (FORCE_RT_PATHS.has(path) && n > 0)) : n > 0;
+  const wantsNote = force ? (US_RT_DEPTH_PATHS.includes(path) || (isForceRtPath(path) && n > 0)) : n > 0;
   if (wantsNote && !$('[data-us-rt-note]').length) {
     const answer = $('main section[data-citation-block="answer"]').first();
     const anchor = answer.length ? answer : (first ? (first.closest('table,ul,ol').length ? first.closest('table,ul,ol') : first) : $('main h1').first());

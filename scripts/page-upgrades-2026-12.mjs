@@ -256,6 +256,26 @@ export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
     for (const s of sents(all)) if (/radiograph|\bRT\b/.test(s) && !/Level III in UT, RT, MT, PT and VT/.test(s) && !NEG.test(s)) errs.push(`${w}: radiography only as something Atlantis does not perform: "${s.slice(0, 120)}"`);
     if (/North Carolina/.test(all)) errs.push(`${w}: no North Carolina mentions`);
   }
+  // National US inspection owner pages (2026-12-18): one owner per national head term that had none
+  // (GSC 28d to 2026-12-15: "pressure vessel inspection services/companies" 285 impr best on state pages,
+  // "tank floor inspection" 214 + equipment 215, "external nde inspections" 337, no national page existed).
+  if (rec.topic === 'us-inspection-national') {
+    const NAT = { '/pressure-vessel-inspection-services': /^\/api-510-pressure-vessel-inspection-/, '/piping-inspection-services': /^\/api-570-piping-inspection-/,
+      '/storage-tank-inspection-services': /^\/api-653-tank-inspection-/, '/tank-floor-inspection-services': /^\/api-653-tank-inspection-/, '/external-nde-inspection-services': /^\/api-(510-pressure-vessel|570-piping|653-tank)-inspection-/ };
+    if (!NAT[rec.path]) errs.push(`${w}: national inspection pages are ${Object.keys(NAT).join(', ')}`);
+    if (rec.kind !== 'asset-city' || !rec.create) errs.push(`${w}: national inspection pages are kind "asset-city" with "create": true`);
+    if (!rec.service || !rec.service.name || rec.service.area !== 'United States') errs.push(`${w}: needs service: { name, area: "United States" }`);
+    if (!Array.isArray(rec.breadcrumb) || !rec.breadcrumb.length) errs.push(`${w}: needs a breadcrumb, e.g. [["Inspection", "/inspection"]]`);
+    if (!Array.isArray(rec.sources) || rec.sources.length < 4) errs.push(`${w}: needs sources: 4+ URLs read for the code and regulatory facts`);
+    if (!Array.isArray(rec.queries) || rec.queries.length < 4) errs.push(`${w}: needs queries: 4+ search phrases the page answers`);
+    if (NAT[rec.path]) { const st = [...internal].filter((x) => NAT[rec.path].test(x)); if (st.length < 6) errs.push(`${w}: link 6+ state pages of this family (found ${st.length})`); }
+    if (!/authori[sz]ed inspector/i.test(all)) errs.push(`${w}: name the owner's authorized inspector`);
+    if (!/inspector of record/i.test(all)) errs.push(`${w}: say the owner's authorized inspector stays inspector of record (Atlantis does the NDE)`);
+    for (const s of sents(all)) if (/radiograph|\bRT\b/.test(s) && !/Level III in UT, RT, MT, PT and VT/.test(s) && !NEG.test(s)) errs.push(`${w}: radiography only as something Atlantis does not perform: "${s.slice(0, 120)}"`);
+    if (/North Carolina/.test(all)) errs.push(`${w}: no North Carolina mentions`);
+  }
+  // Guide on ASME Authorized Inspection Agencies (2026-12-18): "asme authorized inspection agency" 132 impr p23, no owner.
+  if (rec.path === '/asme-authorized-inspection-agency-vs-ndt-contractor' && !/Atlantis (is not|isn['’]t) an? (ASME )?(Authorized Inspection Agency|AIA)/i.test(all)) errs.push(`${w}: say plainly that Atlantis is not an Authorized Inspection Agency`);
   if (rec.kind === 'asset-city') {
     if (!/mobili[sz]|travel(s|ling)? to (your|the) (site|plant|facility|yard|shop|mill|terminal|refinery|unit)/i.test(all)) errs.push(`${w}: state the delivery model (technicians mobilized / travel to your site)`);
     if (!/\bon[- ]site\b|\bat your (site|plant|facility)\b/i.test(all)) errs.push(`${w}: say the inspection is done on site`);
@@ -393,6 +413,10 @@ function schemaFor(rec) {
     name: rec.service.name, serviceType: rec.service.name, description: rec.description, url,
     provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
     areaServed: { '@type': 'State', name: 'Florida' } });
+  if (rec.topic === 'us-inspection-national' && rec.service) out.push({ '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
+    name: rec.service.name, serviceType: rec.service.name, description: rec.description, url,
+    provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
+    areaServed: { '@type': 'Country', name: 'United States' } });
   if (rec.kind === 'service' && rec.create && rec.service) out.push({ '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
     name: rec.service.name || rec.h1, serviceType: 'NDT Level III consulting', description: rec.description, url,
     provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
@@ -531,5 +555,28 @@ export function applyFloridaLinksRoute(route, built) {
   if (!block) return route;
   route.bodyContent = route.bodyContent.replace('</main>', `${block}</main>`);
   floridaLinkStats.pages++;
+  return route;
+}
+
+// ── National US inspection owner pages: up-links from the state pages (2026-12-18) ─────────────────
+// The 61 API 510/570/653 state pages had no national parent; Google was serving state pages for national
+// head terms ("pressure vessel inspection companies" best p1 on /api-510-pressure-vessel-inspection-texas).
+// Each state page now names its national owner with an exact anchor, so the national page can take the head term.
+export const nationalInspectionLinkStats = { pages: 0 };
+const NATIONAL_UPLINKS = [
+  [/^\/api-510-pressure-vessel-inspection-/, [['/pressure-vessel-inspection-services', 'Pressure vessel inspection services across the United States'], ['/external-nde-inspection-services', 'External and on-stream NDE inspection']]],
+  [/^\/api-570-piping-inspection-/, [['/piping-inspection-services', 'Piping inspection services across the United States'], ['/external-nde-inspection-services', 'External and on-stream NDE inspection']]],
+  [/^\/api-653-tank-inspection-/, [['/storage-tank-inspection-services', 'Storage tank inspection services across the United States'], ['/tank-floor-inspection-services', 'Tank floor inspection services']]],
+  [/^\/inspection-services-[a-z-]+$/, [['/pressure-vessel-inspection-services', 'Pressure vessel inspection services'], ['/piping-inspection-services', 'Piping inspection services'], ['/storage-tank-inspection-services', 'Storage tank inspection services'], ['/tank-floor-inspection-services', 'Tank floor inspection services']]],
+];
+export function applyNationalInspectionLinksRoute(route, built) {
+  if (!route || !route.path || typeof route.bodyContent !== 'string' || !route.bodyContent.includes('</main>') || route.bodyContent.includes('data-national-inspection-links=')) return route;
+  const hit = NATIONAL_UPLINKS.find(([re]) => re.test(route.path));
+  if (!hit) return route;
+  const links = hit[1].filter(([p]) => p !== route.path && (!built || built.has(p) || loadUpgradeRecords().has(p)));
+  if (!links.length) return route;
+  const block = `<section data-national-inspection-links="2026-12" data-keep-on-rewrite="national-inspection"><h2>National inspection services</h2><ul>${links.map(([p, t]) => `<li><a href="${p}">${esc(t)}</a></li>`).join('')}</ul></section>`;
+  route.bodyContent = route.bodyContent.replace('</main>', `${block}</main>`);
+  nationalInspectionLinkStats.pages++;
   return route;
 }

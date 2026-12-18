@@ -4932,3 +4932,38 @@ Build EXIT 0 · 9,816 pages · 7,892 canonical sitemap URLs, 0 failures · drift
 
 ### 100.5 Checkpoints
 2026-12-29 (holiday window: positions only): indexing of the 23 new URLs; "ndt training program", "on-site ndt training", "ultrasonic testing level 1 training" landing page and position; "ndt practical exam", "snt-tc-1a practical", "ndt simulator training hours". 2027-01-26: training_enquiry from /training-guides/* and industry pages; US positions of the 12 upgraded pages vs §100.1.
+
+---
+
+## 101. Lagging-product analysis + national inspection owner pages + radiography tightened — 2026-12-18
+
+Owner, 2026-12-18: "analyse traffic patterns of this entire week, month, year and figure out which products & services have lagged … strong thorough competitor analysis … add more keywords & high quality content pages 2000+ words … prioritise the weak traffic products … remove radiography testing from inspection services (across the world)". Branch `release-2026-12-12-product-plan` (NOT on main). Plan doc in the claude.ai project: `claude/lagging-products-plan-2026-12-18.md`.
+
+### 101.1 Measured (GSC/GA4 API; week = 7d to 2026-12-15, month = 28d, year = 365d)
+- Clicks/month: Jun 1,278 · Sep 3,237 · Oct 4,671 · Nov 6,467 · Dec 4,054 in 15 days (~8,400 pace). 28d 7,218 (+31%), week +4%. US 28d 1,652 (+21%) p16.8 CTR 0.73%; Canada 417 (+30%) p9.6.
+- Clicks per page per year: tools/templates 32.5 · blog 11.9 · training 4.1 · inspection services/hubs 1.2 · inspection city/industry 0.76 · DT 0.74 · consulting 0.63 · maritime 0.40 · RBI 0.39 · **ERP 0.28 (1,591 pages)** · report validation 0.20. US 28d clicks ≈ 0 for consulting, inspection hubs, ERP, RBI.
+- Cause is position, not page count: head terms split over 36–50 of our pages ("ndt consulting" 46, "liquid penetrant testing services" 50); city pages rank p1–8 for LOCAL searches, owner pages p40–90 nationally. Several national terms had no owner page at all.
+- Conversion is fine where visited (organic key events/100 sessions: inspection city 4.3, consulting 3.4, Practical NDT 3.2, training 2.1, blog 0.2).
+- ⚠️ Query→page analysis trap: picking the shortest URL as "the" landing page misattributed "tank inspection software" to /ndt-erp-kenova; the real owner /erp/software-for-tank-inspection-companies-us holds it at p18.7. Always take the page with the most impressions.
+
+### 101.2 Competitors (live searches 2026-12-18)
+Level III consulting: ATS, MISTRAS, TÜV, BINDT consultant directory. MT/PT services: TÜV (~300-word pages, 20+ country copies), Element. NDT software: SourceForge/Slashdot directories, InspectionWorks, DRIVE NDT, Zertify, Agile NDT, InspectionBank. Asset integrity software: TWI, DNV Synergi, ROSEN NIMA, GE Vernova, Cenosco, listicles. RBI: DNV, BV, ATS. All win on authority with shorter pages than ours.
+
+### 101.3 Shipped (built and verified; not live)
+- **Five national owner pages** (page-upgrade records, written + independently fact-reviewed, 2,470–3,126 words in main): `/pressure-vessel-inspection-services`, `/storage-tank-inspection-services`, `/tank-floor-inspection-services`, `/external-nde-inspection-services` (topic `us-inspection-national`, kind asset-city, create, Service schema areaServed Country United States) and `/asme-authorized-inspection-agency-vs-ndt-contractor` (guide; "Atlantis is not an Authorized Inspection Agency" enforced).
+- Validator: topic `us-inspection-national` (path list, 6+ state pages of the family, authorized inspector + inspector of record, radiography only negated, no NC) and the AIA-statement rule.
+- `applyNationalInspectionLinksRoute` (page-upgrades, called in the prerender write loop): every API 510/570/653 state page and `/inspection-services-*` hub links its national owner (86 pages; `data-keep-on-rewrite`).
+- Dropped: a national piping page (0 impressions for "piping inspection services") and a tank-inspection-software ERP guide (would have competed with the existing owner).
+- **Radiography tightened:** `isForceRtPath` — API 510/570/653 state pages now drop RT from every method list (passive lists like "PAUT, TOFD, WFMT, RT, MT … are added" escaped the first-person rule); licensing/regulator sentences exempted in `NOT_OFFER` (an earlier preview mangled "including industrial radiography, is administered…"). Fixed at source: Calgary and Manitoba hub titles ("UT, PAUT, MT, PT, RT" → "… VT"), `/ndt-methods-comparison` "delivers UT, RT, MT, PT and VT inspection services", `/inspection-services` weld line, Jubail "RT sources" equipment line. Build: radiography pass 709 pages / 1,418 sentences.
+- Build 2026-12-18: 7,897 sitemap URLs, 0 failures; drift PASS; preflight 17/17; pricing, RBI/FFS and claims PASS (dist).
+
+### 101.4 Rules this adds
+- For a weak product, build only where a national term has **no owner**; otherwise strengthen the owner (links, authority). Never add pages to a family earning <1 click/page/year without a measured unowned query.
+- Reviewers: radiography hints count too ("shooting" welds, "film quality").
+- Settlement surveys and cathodic protection testing: owner has not said whether Atlantis offers them — write "separate specialties, not part of this NDE scope".
+
+### 101.5 Owner actions (the real lever for the lagging products)
+Software directory listings (SourceForge, Capterra, G2, Slashdot) + three reviews; Level III directory listings (ASNT, BINDT consultant directory, Inspectioneering, OneStopNDT); one permissioned case study; push the release branch live.
+
+### 101.6 Checkpoints
+2027-01-04 (positions only): indexing of the five pages; "pressure vessel inspection services", "tank floor inspection", "external nde inspections", "asme authorized inspection agency". 2027-01-25: US clicks on inspection hubs/consulting vs 1/0; inspection_rfq_submit vs 28 (28d).

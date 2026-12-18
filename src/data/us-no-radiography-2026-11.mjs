@@ -58,6 +58,11 @@ const SELLING_EXTRA = new Set(['/aerospace-ndt-services', '/construction-ndt-ser
   '/consulting/api-510-pressure-vessel-inspector-services', '/consulting/api-570-piping-inspector-services', '/consulting/api-653-tank-inspector-services',
   '/inspection-services']);
 /** Guides and owner pages: only first-person sentences are offers there ("follow-up with UT or RT" is a code fact). */
+/** 2026-12-18 (§101): API 510/570/653 state pages sell the work on every line, so every RT method list goes there
+ *  too (passive lists such as "PAUT, TOFD, WFMT, RT, MT … are added" slipped past the first-person rule). */
+export function isForceRtPath(path) {
+  return FORCE_RT_PATHS.has(path) || /^\/inspection\/third-party-inspection-/.test(path || '') || /^\/api-(?:510|570|653)-[a-z-]*inspection-[a-z-]+$/.test(path || '');
+}
 export function isStrictRtPath(path) {
   return /^\/(?:api-inspection\/|inspection-services)/.test(path || '') || SELLING_EXTRA.has(path);
 }
@@ -70,7 +75,7 @@ const METHOD = '(?:UT|PAUT|TOFD|MT|WFMT|PT|VT|ET|ECT|MFL|ACFM|PMI|AUT|phased arr
 const CRED = /(?:Level III[^.]{0,60}?|qualif[a-z]+ (?:in|covers)|holds? [^.]{0,40}?)\(?UT, RT, MT, PT(?:,| and) VT\)?/g;
 const OFFER = /\b(?:Atlantis|we|our|us)\b|Methods?:|\bperform(?:s|ed|ing)?\b|\bexecut(?:e|es|ing)\b|\bsuppl(?:y|ies)\b|\bmobili[sz](?:e|es|ed)\b|\bdeliver(?:s)?\b|\bcrews?\b|\btechnicians?\b|\boperators?\b|\bprovid(?:e|es)\b|\brun\b/i;
 const FIRST_PERSON = /\b(?:Atlantis|[Ww]e|[Oo]ur)\b|Methods?:/;
-const NOT_OFFER = /does not perform radiograph|not perform (?:RT|radiograph)|licensed radiography contractor|Article 2|Section V|review(?:s|ed)? (?:of )?(?:the )?radiograph|training|course|Level III review|other companies|by others/i;
+const NOT_OFFER = /\blicens\w*\b|Agreement State|Radiation Control|Nuclear Regulatory|\bCNSC\b|Department of (?:Public )?Health|does not perform radiograph|not perform (?:RT|radiograph)|licensed radiography contractor|Article 2|Section V|review(?:s|ed)? (?:of )?(?:the )?radiograph|training|course|Level III review|other companies|by others/i;
 
 function stripRtFromList(s) {
   let t = s;
