@@ -1388,6 +1388,193 @@
     "/magnetic-particle-testing-training"
    ],
    "nas410": false
+  },
+  {
+   "slug": "pt-indication-interpretation-training",
+   "cluster": "methods",
+   "working_title": "Penetrant indication interpretation for trainees: relevant, nonrelevant and false indications",
+   "queries": [
+    "penetrant indication interpretation",
+    "relevant vs nonrelevant indications",
+    "false indications penetrant"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). check-topic → no page. Angle: how a Level II decides what a PT indication is (linear vs rounded, bleed-out, false indications from poor removal, nonrelevant geometry), re-examination after removal, recording; no acceptance values unless read for a named edition; links pt-practical-exam and today’s pt process-control guide.",
+   "owners": [
+    "/training-guides/pt-practical-exam",
+    "/training-guides/pt-process-control-checks-for-trainees",
+    "/penetrant-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "mt-indication-interpretation-training",
+   "cluster": "methods",
+   "working_title": "Magnetic particle indication interpretation: relevant, nonrelevant and false indications",
+   "queries": [
+    "magnetic particle indication interpretation",
+    "nonrelevant indications mt",
+    "mt false indications"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). check-topic → no page; \"wet fluorescent magnetic particle testing\" 10i p35. Angle: leakage-field indications vs magnetic writing, geometry and permeability changes, over-magnetization background, demagnetization and re-test; how the practical checks the call; links mt-practical-exam, mt-technique-selection guide (queued).",
+   "owners": [
+    "/training-guides/mt-practical-exam",
+    "/training-guides/mt-equipment-checks-for-trainees",
+    "/magnetic-particle-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "rt-film-processing-training",
+   "cluster": "methods",
+   "working_title": "Radiographic film processing and handling for RT trainees: darkroom, artifacts and density",
+   "queries": [
+    "radiographic film processing",
+    "rt darkroom training",
+    "film artifacts radiography"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). check-topic → no page. Angle: what an RT trainee learns about film storage, loading, manual/automatic processing controls, processing artifacts vs discontinuities, density measurement; training content only — Atlantis performs no US radiography; links RT film interpretation exam guide, digital radiography training guide, radiation safety course.",
+   "owners": [
+    "/training-guides/rt-film-interpretation-practical-exam",
+    "/training-guides/digital-radiography-cr-dr-training",
+    "/radiation-safety-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-weld-scanning-patterns-training",
+   "cluster": "methods",
+   "working_title": "UT weld scanning patterns trainees practise: coverage, skip distance and transverse scans",
+   "queries": [
+    "ut weld scanning pattern",
+    "ultrasonic weld scan coverage",
+    "transverse scan ut"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). check-topic → no page. Angle: raster/longitudinal/transverse scanning, skip-distance coverage plots, overlap and scan speed set by the procedure, root and cap coverage, documenting coverage; links angle beam skills and flaw sizing guides; no code values unless read.",
+   "owners": [
+    "/training-guides/ut-angle-beam-skills-training",
+    "/training-guides/ut-flaw-sizing-training",
+    "/ut-level-2-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-level-ii-duties-and-signoff",
+   "cluster": "programs",
+   "working_title": "NDT Level II duties: what a Level II sets up, interprets, signs and supervises",
+   "queries": [
+    "ndt level ii responsibilities",
+    "ndt level 2 duties",
+    "what can a level 2 ndt technician do"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). check-topic → no page; ndt-level-i-duties-and-limits queued as the sibling. Angle: the Level II’s scope under a written practice built on SNT-TC-1A (set-up and calibration, interpretation and evaluation to codes, reports, guiding Level I and trainees, written instructions), what still needs a Level III; links Level 2 training and the written practice.",
+   "owners": [
+    "/ndt-level-2-training",
+    "/training-guides/inspector-competency-ladder",
+    "/ndt-written-practice-development"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-level-2-exam-study-plan",
+   "cluster": "practical-exams",
+   "working_title": "NDT Level II exam study plan: general, specific and practical preparation",
+   "queries": [
+    "ndt level 2 study plan",
+    "how to study for ndt level 2 exam",
+    "ndt level 2 exam preparation"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). \"ndt level 2 exam questions and answers\" 18i p6 (practice tests own it); check-topic shows only Level III exam-prep pages. Angle: a study sequence for employer and ASNT 9712 Level II exams — body of knowledge, code reading, worked calculations, practical drills in the simulator; no pass marks; links practice tests and Level 2 training.",
+   "owners": [
+    "/ndt-practice-tests",
+    "/blog/ut-level-2-practice-questions",
+    "/ndt-level-2-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-immersion-testing-training",
+   "cluster": "methods",
+   "working_title": "Ultrasonic immersion testing training: tank set-up, water path and focused probes",
+   "queries": [
+    "ut immersion testing training",
+    "immersion ultrasonic testing",
+    "water path calculation"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). check-topic → no page. Angle: what changes from contact UT (water path, refraction, focal zone, gating, C-scan), where immersion is used (bar, forgings, composites), how employers qualify technicians; no values unless read; links UT training and composites guide.",
+   "owners": [
+    "/ultrasonic-testing-training",
+    "/training-guides/composite-ndt-training",
+    "/ut-level-2-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "eddy-current-calibration-standards-training",
+   "cluster": "methods",
+   "working_title": "Eddy current reference standards for trainees: what each notch and hole proves",
+   "queries": [
+    "eddy current calibration standards",
+    "eddy current reference standard",
+    "eddy current calibration"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). \"eddy current calibration\" 6i p74, \"…standards\" 6i p43 (report-validation page is buyer side). Angle: surface and tubing reference standards, what a trainee sets on the impedance plane, lift-off and conductivity effects, traceability records; founder holds no ET Level III; links ET training and heat-exchanger tube guide.",
+   "owners": [
+    "/eddy-current-testing-training",
+    "/training-guides/heat-exchanger-tube-inspection-training",
+    "/report-validation/eddy-current-tube-inspection-data-review"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-transducer-selection-training",
+   "cluster": "methods",
+   "working_title": "Choosing a UT transducer: frequency, size and angle decisions trainees learn",
+   "queries": [
+    "ut transducer selection",
+    "ultrasonic probe selection",
+    "how to choose ut transducer frequency"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). check-topic → no page. Angle: the trade-offs (penetration vs resolution, near field, beam spread, dual vs single, angle choice for weld geometry) taught at Level II and fixed by the procedure; links reference blocks, angle beam and thickness gauging guides.",
+   "owners": [
+    "/training-guides/ut-reference-blocks-for-trainees",
+    "/training-guides/ut-thickness-gauging-training",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "snt-tc-1a-recertification-by-examination",
+   "cluster": "certification",
+   "working_title": "SNT-TC-1A recertification: what the employer re-examines and records",
+   "queries": [
+    "snt-tc-1a recertification",
+    "ndt recertification requirements",
+    "level ii recertification"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). check-topic \"snt-tc-1a recertification\" → only an aerospace 2028 post; ASNT Level III points page owns ASNT recert. Angle: employer recertification under a written practice — interval, continuing satisfactory performance, re-examination content, interrupted service link, records; intervals only as the written practice sets them unless read for a named edition.",
+   "owners": [
+    "/blog/asnt-level-3-recertification-points",
+    "/training-guides/ndt-certification-interrupted-service",
+    "/ndt-written-practice-development"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "eddy-current-surface-probe-training",
+   "cluster": "methods",
+   "working_title": "Eddy current surface inspection training: pencil probes, scanning and crack calls",
+   "queries": [
+    "eddy current surface probe",
+    "surface eddy current training",
+    "eddy current crack detection training"
+   ],
+   "angle": "Data: _audit-all-queries + check-topic 2026-12-20 (no reports/training-queries file yet). check-topic → no page; \"eddy current training\" 28i p51 lands on ET training. Angle: surface ET skills (probe types, lift-off, scanning near edges, coated parts, signal recognition) and how employers qualify technicians; founder holds no ET Level III; links ET Level 1/2 pages and the calibration-standards guide.",
+   "owners": [
+    "/et-level-1-training",
+    "/et-level-2-training",
+    "/eddy-current-testing-training"
+   ],
+   "nas410": false
   }
  ]
 }
