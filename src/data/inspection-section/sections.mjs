@@ -56,7 +56,7 @@ export const SECTION_PAGES = [
     ],
     cards: [
       { href: NDT, label: 'NDT inspection services', text: 'Advanced and conventional methods, chosen by damage mechanism rather than by habit.' },
-      { href: ADV, label: 'Advanced NDT', text: 'PAUT, TOFD, AUT, corrosion mapping, ECT, IRIS, guided wave, AE, ACFM, MFL, DR, PEC, thermography, shearography.' },
+      { href: ADV, label: 'Advanced NDT', text: 'PAUT, TOFD, AUT, corrosion mapping, ECT, IRIS, guided wave, AE, ACFM, MFL, PEC, thermography, shearography.' },
       { href: CON, label: 'Conventional NDT', text: 'VT, PT, MT, UT, hardness, PMI, ferrite, holiday and leak testing.' },
       { href: '/inspection/asset-integrity-services', label: 'Asset integrity services', text: 'Damage mechanism reviews, integrity operating windows, CML programmes and fitness-for-service.' },
       { href: '/inspection/risk-based-inspection', label: 'Risk-based inspection (RBI)', text: 'API 580/581 risk assessment that turns into an inspection plan with methods, coverage and dates.' },
@@ -109,7 +109,7 @@ export const SECTION_PAGES = [
         head: ['Damage mechanism (API 571)', 'Typical methods'],
         rows: [
           ['General and localised corrosion, erosion', 'UT thickness, corrosion mapping, PEC screening'],
-          ['Corrosion under insulation (CUI)', 'PEC, guided wave, profile DR, targeted insulation removal with UT'],
+          ['Corrosion under insulation (CUI)', 'PEC, guided wave, targeted insulation removal with UT'],
           ['Fatigue and stress corrosion cracking', 'MT/WFMT, PT, ECA/ACFM, PAUT, TOFD'],
           ['Weld fabrication flaws', 'VT, PAUT, TOFD, AUT'],
           ['Tube wall loss and pitting', 'ECT, RFT, NFT, IRIS'],

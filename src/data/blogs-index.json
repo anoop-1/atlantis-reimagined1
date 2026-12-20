@@ -132,9 +132,9 @@
  },
  {
   "slug": "tofd-inspection-time-of-flight-diffraction-explained",
-  "title": "TOFD Inspection: Time of Flight Diffraction Explained [2026]",
+  "title": "TOFD Inspection: Time-of-Flight Diffraction Explained",
   "category": "NDT Methods",
-  "metaDescription": "Why Time-of-Flight Diffraction is the gold standard for weld inspection: crack-tip diffraction timing delivers reproducible, audit-defensibl"
+  "metaDescription": "How TOFD works: the lateral wave, tip diffraction, phase, a worked depth calculation, dead zones, D-scans and B-scans, sizing accuracy and t"
  },
  {
   "slug": "guided-wave-testing-for-pipeline-inspection",
@@ -144,9 +144,9 @@
  },
  {
   "slug": "acoustic-emission-testing-principles-industrial-applications",
-  "title": "Acoustic Emission Testing: Principles & Industrial Applications [2026]",
+  "title": "Acoustic Emission Testing: Principles and Applications",
   "category": "NDT Methods",
-  "metaDescription": "Acoustic emission testing explained: how passive sensors capture elastic waves released by growing defects under stress, enabling real-time "
+  "metaDescription": "How acoustic emission testing works: emission sources, wave travel, sensors, hit features, Kaiser effect, Felicity ratio, source location, c"
  },
  {
   "slug": "magnetic-particle-inspection-procedure-interpretation",
@@ -174,9 +174,9 @@
  },
  {
   "slug": "thermography-and-infrared-inspection-techniques",
-  "title": "Thermography and Infrared Inspection Techniques [2026]",
+  "title": "Infrared Thermography Inspection: Techniques Explained",
   "category": "NDT Methods",
-  "metaDescription": "Active versus passive infrared thermography explained, including how each detects composite delaminations and failing electrical connections"
+  "metaDescription": "How infrared thermography inspection works: emissivity, passive and active techniques, electrical, refractory and CUI surveys, standards, re"
  },
  {
   "slug": "ultrasonic-thickness-measurement-corrosion-monitoring-guide",
@@ -270,9 +270,9 @@
  },
  {
   "slug": "reference-standards-and-block-calibration-in-ut",
-  "title": "UT Calibration Blocks and Reference Standards Explained",
+  "title": "UT Reference Blocks and Calibration Blocks: Types and Uses",
   "category": "NDT Methods",
-  "metaDescription": "UT calibration and reference blocks: IIW-type, ASME Section V side-drilled-hole and ASTM E127/E428 blocks, DAC, transfer correction and the "
+  "metaDescription": "UT reference and calibration blocks explained: IIW (ISO 2400), V2, ASME side-drilled-hole, FBH and step wedge blocks, what each calibrates, "
  },
  {
   "slug": "probe-selection-and-frequency-optimization",
@@ -432,9 +432,9 @@
  },
  {
   "slug": "forging-defect-detection-and-assessment",
-  "title": "Forging Seam Defects — Detection, Sizing & Assessment Guide",
+  "title": "Forging Lap Defects, Seams and Bursts: Detection Guide",
   "category": "Industry-Specific",
-  "metaDescription": "Lap defects, seams, and segregation in forgings get sized by UT down to fractions of a millimeter — ASME Section V Art. 23 and ASTM A388 set"
+  "metaDescription": "What forging laps, seams, bursts and flakes are, how each forms, which NDT method finds it (UT, MT, PT) and how indications are judged again"
  },
  {
   "slug": "fiber-optic-cable-integrity-testing",
@@ -540,15 +540,15 @@
  },
  {
   "slug": "iso-3452-penetrant-testing-specification",
-  "title": "ISO 3452 Penetrant Testing Specification [2026]",
+  "title": "ISO 3452 Penetrant Testing: Parts 1 to 6 Explained",
   "category": "Standards & Codes",
-  "metaDescription": "ISO 3452 penetrant testing methods and acceptance criteria: surface-defect sensitivity, HAZ-specific rejection rules, and inspector qualific"
+  "metaDescription": "ISO 3452 explained part by part: general principles, penetrant materials, reference blocks, equipment, hot and cold testing, and where accep"
  },
  {
   "slug": "iso-9934-magnetic-particle-testing-standards",
-  "title": "ISO 9934 Magnetic Particle Testing Standards [2026]",
+  "title": "ISO 9934 Magnetic Particle Testing: Parts 1, 2 and 3",
   "category": "Standards & Codes",
-  "metaDescription": "ISO 9934 magnetic particle testing standards: method selection for ferromagnetic materials, evaluation criteria, and where acceptance limits"
+  "metaDescription": "ISO 9934 explained: general principles, detection media and equipment, how ISO 17638 and ISO 23278 apply MT to welds, and how it compares wi"
  },
  {
   "slug": "astm-e1444-radiographic-interpretation-guide",
@@ -930,9 +930,9 @@
  },
  {
   "slug": "total-focusing-method-tfm-in-ut",
-  "title": "Total Focusing Method (TFM) in UT [2026]",
+  "title": "Total Focusing Method (TFM) in UT: How FMC/TFM Works",
   "category": "Technology & Innovation",
-  "metaDescription": "TFM reconstruction let BAE Systems resolve 1.5mm cracks and gave Siemens a 40% detection gain on nuclear steam generator tubes. The physics "
+  "metaDescription": "How the total focusing method works: full matrix capture, delay-and-sum imaging, wave sets, a worked data budget, TFM vs phased array, limit"
  },
  {
   "slug": "mobile-ndt-applications-software-hardware",
@@ -1148,8 +1148,8 @@
  },
  {
   "slug": "pcn-level-2-exam-guide",
-  "title": "PCN Level 2 Exam Guide 2026: Format, 25 Practice MCQs, ISO 9712",
-  "metaDescription": "PCN Level 2 exam guide 2026: ISO 9712 structure, 25 practice MCQs, sectors, training hours, recertification, comparison with ASNT. Atlantis "
+  "title": "PCN Level 2 Exam: General, Specific and Practical Parts",
+  "metaDescription": "How the PCN Level 2 exam works: the general, specific and practical parts, training and experience rules, how to prepare, and how PCN compar"
  },
  {
   "slug": "mt-vs-pt-comparison",
@@ -1249,9 +1249,9 @@
  },
  {
   "slug": "api-653-body-of-knowledge-2026-changes-explained",
-  "title": "API 653 Body of Knowledge 2026 — Topics + Code Mapping + What Changed",
+  "title": "API 653 Body of Knowledge 2026: Topics and Calculations",
   "category": "Standards & Codes",
-  "metaDescription": "API 653 Body of Knowledge for the March, July and November 2026 windows: the exact editions (API 653 5th ed. through Addendum 3, API 650 13t"
+  "metaDescription": "The API 653 body of knowledge and effectivity sheet for 2026 and , mapped onto a tank: topics, calculation types, changes between sets and a"
  },
  {
   "slug": "api-510-body-of-knowledge-2026-changes-explained",
@@ -1261,9 +1261,9 @@
  },
  {
   "slug": "api-570-body-of-knowledge-2026-changes-explained",
-  "title": "API 570 Body of Knowledge 2026 — Topics + Code Mapping + What Changed",
+  "title": "API 570 Body of Knowledge 2026– : How to Read It",
   "category": "Standards & Codes",
-  "metaDescription": "API 570 Body of Knowledge for 2026: the exact reference editions (API 570 5th ed., RP 574 5th ed., B31.3-2024), the 15 RP 571 mechanisms on "
+  "metaDescription": "API 570 body of knowledge and effectivity sheet for 2026 and : what each file covers, the calculations, how to find changes, and a study pla"
  },
  {
   "slug": "api-510-certification-cost-2026-what-affects-your-quote",

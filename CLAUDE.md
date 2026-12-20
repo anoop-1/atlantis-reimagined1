@@ -5016,3 +5016,23 @@ Unverified, worded generally: a possible ASME B31.3-2026 (ANSI listing seen, not
 
 ### 103.4 Checkpoint
 2027-01-10 (positions only) and 2027-01-24: "asme b31.1" (p7.5, 796 impr/28d, 4 clicks), "asme b31.5" (p7.6), "wind turbine blade inspection" (p14.5, 0 clicks), "api 617" (p17.7), "mfl corrosion inspection pipeline" (p30.2), "asme b31.3" on the standards page (p27), "iso 9712" (p28.9), "shear wave ut" (p9.0).
+
+## 104. Weak-page upgrades, batch 3: 15 more reference pages + DR removed from the inspection section — 2026-12-20
+
+Owner, 2026-12-20: "continue upgrading". Next 15 pages from `reports/weak-pages-2026-12-20.json` by 90-day impressions (under 2,000 own words, not owned by another module; skipped: pos ≤5 pages with steady clicks, resources/templates/tools, FFS, maritime, India/Manila/Jubail, fee/salary pages, glossary). Branch `release-2026-12-12-product-plan` (NOT on main).
+
+### 104.1 Shipped (page-upgrade records, kind guide, writer + independent reviewer, reviewed 2026-12-20; 2,136–2,952 words)
+/blog/pcn-level-2-exam-guide (PCN = Personnel Certification in Non-Destructive Testing; Level 1/2 recertify by exam with practical at ten years, credit route is Level 3 only) · /blog/forging-defect-detection-and-assessment · /blog/api-icp-pass-rates-510-vs-570-vs-653-2026 (no pass-rate figures; API lists no remote option for 510/570/653) · /blog/reference-standards-and-block-calibration-in-ut · /standards/api-570 (5th edition February 2024 — live page said December 2022) · /compare/api-510-vs-api-570 (vessel/piping boundary is the ASME VIII construction-code boundary, not an API 510 clause) · /blog/iso-3452-penetrant-testing-specification · /blog/iso-9934-magnetic-particle-testing-standards (ISO 23278:2015) · /standards/iso-17636 (explains the standard; Atlantis only reviews radiographs and trains) · /blog/tofd-inspection-time-of-flight-diffraction-explained (worked example recomputed; buyer terms stay on /tofd-testing) · /blog/total-focusing-method-tfm-in-ut (Atlantis does not offer TFM inspection) · /blog/thermography-and-infrared-inspection-techniques (offer matches the advanced-NDT thermography page) · /blog/api-570-body-of-knowledge-2026-changes-explained · /blog/api-653-body-of-knowledge-2026-changes-explained (both: no invented BOK changes, document lists point to api.org) · /blog/acoustic-emission-testing-principles-industrial-applications (aligned with /acoustic-emission-testing: AE scoped and quoted separately in the US, outside the founder's Level III methods).
+
+### 104.2 Also fixed
+`src/data/inspection-section/sections.mjs`: "DR" removed from the Advanced NDT card and "profile DR" from the CUI method row (§98 no-radiography rule; found by the thermography reviewer).
+
+### 104.3 Verified (build 2026-12-20)
+7,897 sitemap URLs, 0 failures · drift PASS · preflight 17/17 · pricing, RBI/FFS and claims gates PASS (dist) · 15/15 records ✓, max similarity 0.015 · all 15: one H1, indexable, data-page-upgrade marker, new H1 present, in a sitemap.
+Unverified, worded generally: current API BOK document lists, an ASME V Article 4 FMC/TFM appendix, ISO 3452-3 block details, ISO 10675-1 ↔ ISO 5817 mapping ("broadly").
+
+### 104.4 Rule this adds
+A new explainer must match what the reviewed service page for the same method says Atlantis offers (the AE draft said "does not perform"; the service page says scoped and quoted separately). Reviewers read the service page first.
+
+### 104.5 Checkpoint
+2027-01-10 (positions only) and 2027-01-24: "pcn level 2", "api 570" on the standards page, "api 510 vs 570", "iso 3452", "iso 9934", "iso 17636", "tofd", "total focusing method", "forging defects", "api icp pass rate".
