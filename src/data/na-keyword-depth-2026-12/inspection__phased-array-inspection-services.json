@@ -1,0 +1,41 @@
+{
+  "path": "/inspection/phased-array-inspection-services",
+  "h2": "Advanced phased array UT: what goes beyond a basic phased array UT test?",
+  "html": "<p>Phased array UT testing in its basic form is a single linear array on a wedge, run as an S-scan (sectorial scan) along a carbon steel butt weld. That covers a large share of everyday work. The word advanced in advanced phased array UT is used by contractors for setups that solve harder problems. Knowing which one your component needs keeps a quotation honest.</p>\n<h3>Multi-group scans and paired techniques</h3>\n<p>A thick weld often needs more than one beam set: sectorial and linear groups run from the same scanner, sometimes with TOFD probes on the same frame so both data sets are recorded in one pass. The scan plan should show which group covers which part of the weld volume and heat-affected zone. Our <a href=\"/tofd-testing\">TOFD testing</a> page explains what the diffraction channel adds.</p>\n<h3>Austenitic and dissimilar metal welds</h3>\n<p>Stainless steel welds, nickel alloy overlays and dissimilar metal welds have coarse, oriented grain structure that scatters and bends shear waves. Ordinary setups produce noise and missed flaws. The usual answer is a dual matrix array or a dual linear array working in pitch-catch, often with longitudinal waves, demonstrated on a mock-up made from the same materials. Ask any bidder whether it holds those probes and a procedure qualified on a representative block before awarding work on austenitic welds.</p>\n<h3>Small-bore piping, socket welds and nozzle welds</h3>\n<p>Small-bore pipe needs wedges matched to the curvature and scanners that fit between supports. Socket welds have a geometry that gives confusing reflections and a fillet profile that limits access. Nozzle welds need a coverage model built in three dimensions, because a flat-plate scan plan does not describe what the beam reaches on a curved intersection. In each case the deliverable to ask for is the coverage drawing, not just the data file.</p>\n<h3>Full matrix capture and total focusing method</h3>\n<p>Some instruments record full matrix capture data and process it with the total focusing method, which builds an image focused at every point in a region. It is useful for characterising difficult indications. Atlantis does not offer TFM inspection; we will say so at quotation rather than after the job.</p>\n<h3>Standards that describe phased array weld examination</h3>\n<p>ASTM E2700 covers contact ultrasonic examination of welds using phased arrays, ASTM E2491 covers checking the performance characteristics of phased array instruments and systems, and ASME Section V Article 4 governs examinations on code work. The written procedure should name which apply and how the instrument checks are recorded.</p>\n<h3>Where to learn and practise it</h3>\n<p>Phased array is a technique within UT, so certification starts with UT. Our <a href=\"/phased-array-training\">phased array training</a> and <a href=\"/paut-level-2-training-course\">PAUT Level 2 course</a> follow SNT-TC-1A, and trainees can practise scan setup on the <a href=\"/practical-ndt/phased-array-ut-simulator\">phased array UT simulator</a>; the employer certifies under its written practice. Procedures and technique sheets can be written for you through <a href=\"/consulting/ndt-technical-procedure-development\">procedure development</a>. Atlantis quotes each phased array scope separately and states in the quotation which techniques it can cover.</p>",
+  "keywords": [
+    "advanced phased array UT",
+    "phased array UT testing",
+    "S-scan",
+    "multi-group",
+    "dissimilar metal welds",
+    "austenitic",
+    "dual matrix array",
+    "small-bore",
+    "socket welds",
+    "nozzle welds",
+    "full matrix capture",
+    "ASTM E2700",
+    "ASTM E2491"
+  ],
+  "product": "inspection",
+  "competitors": [
+    {
+      "query": "advanced phased array ut",
+      "outranking": [
+        "acuren.com — Phased Array Services (advanced NDE)",
+        "tuv.com — Phased Array (PA), USA and country pages"
+      ]
+    },
+    {
+      "query": "phased array ut testing",
+      "outranking": [
+        "tuv.com — Phased Array (PA)",
+        "atslab.com — Phased array ultrasonic testing",
+        "acuren.com — Phased Array Services",
+        "twi-global.com — Phased array ultrasonic testing",
+        "globalspec.com — NDE Professionals, Ultrasonic Phased Array Inspection"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

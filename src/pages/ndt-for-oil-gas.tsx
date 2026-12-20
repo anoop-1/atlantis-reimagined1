@@ -173,7 +173,7 @@ const atlantisServices = [
         icon: Shield,
         title: "API 510 / 570 / 653 Compliance Consulting",
         description:
-            "Our Level III consultants work alongside plant inspection teams to implement or improve inspection programs aligned to API 510, API 570, and API 653. Services include corrosion monitoring location (CML) setup, thickness data trending, remaining life calculations, and MAWP re-rating.",
+            "Our Level III consultants work alongside plant inspection teams to implement or improve inspection programs aligned to API 510, API 570, and API 653. Services include corrosion monitoring location (CML) setup, thickness data trending and NDE data review; the owner's inspector calculates remaining life and MAWP.",
         link: "/api-510-certification",
     },
     {

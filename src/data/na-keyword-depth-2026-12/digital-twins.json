@@ -1,0 +1,32 @@
+{
+ "path": "/digital-twins",
+ "h2": "Building the business case for an asset integrity digital twin",
+ "html": "<p>Articles on asset integrity digital twins often argue that every industrial facility needs one. A plant manager signing the purchase order needs a narrower answer: which decisions get faster or safer, and who keeps the model current. A business case built on named uses holds up; one built on the word twin does not.</p>\n<h3>Uses that tend to pay for a twin</h3>\n<ul>\n<li><strong>Turnaround scope reviews.</strong> Planners and engineers walk the unit on screen, with past findings in place, before they fix the work list.</li>\n<li><strong>A virtual site visit before mobilisation.</strong> Contractors see access, insulation and scaffold needs without a separate walkdown trip.</li>\n<li><strong>Onboarding.</strong> A new inspector or a new contractor learns where the monitoring locations are and what was found there last time.</li>\n<li><strong>Anomaly management.</strong> A finding is reviewed in context, next to the welds, nozzles and supports around it, rather than as a line in a list.</li>\n<li><strong>Audit and insurer questions.</strong> The evidence for one piece of equipment is found from the model instead of a folder search.</li>\n</ul>\n<h3>Where the case is weak</h3>\n<p>A small unit with few monitoring locations and a well-kept spreadsheet may gain little. So does a project that buys geometry first and adds inspection data later, or one with no named person responsible for updates after each campaign. Offshore and subsea operators often have a stronger case, because every site visit is expensive and access is hard to plan from drawings.</p>\n<h3>Single source of truth, or one more copy?</h3>\n<p>A twin is only a single source of truth if it reads from the systems of record rather than copying them. Agree which system owns each field: tags and work orders in the maintenance system, readings and reports in the inspection record, geometry in the model. A data-centric twin follows those owners. A model-centric twin keeps its own copy, and the copies drift apart within a campaign or two.</p>\n<h3>Testing the case on one asset</h3>\n<p>Start with one asset that has history and a decision coming up, such as a tank before its next out-of-service inspection. Load real readings, show the result to the people who will use it, and measure whether the review took less effort. Atlantis can supply each layer: <a href=\"/3d-scanning-services\">laser scanning and reality capture</a> where no usable geometry exists, field results from <a href=\"/erp/apps/ndt-reports\">NDT reports in Atlantis ERP</a>, and the model itself through <a href=\"/digital-twin-reporting\">digital twin reporting</a>. If you need the inspection done as well, our <a href=\"/inspection/asset-integrity-services\">asset integrity services</a> team works on site, and the wider <a href=\"/erp\">Atlantis ERP</a> keeps the certificates and calibration records behind every reading.</p>",
+ "keywords": [
+  "business case",
+  "virtual site visit",
+  "walkdown",
+  "onboarding",
+  "anomaly management",
+  "subsea",
+  "single source of truth",
+  "data-centric",
+  "model-centric",
+  "systems of record"
+ ],
+ "product": "software",
+ "competitors": [
+  {
+   "query": "asset integrity digital twin",
+   "outranking": [
+    "ashtead-technology.com — Digital twinning in support of asset integrity management",
+    "wipro.com — Digital twins, risk based inspection: an energy asset management gamechanger",
+    "chemicalprocessing.com — What you need to know about digital twin for asset integrity",
+    "cintoo.com — Why every industrial facility needs an asset integrity digital twin",
+    "bakerhughes.com — Cordant Asset Integrity powered by Antea",
+    "inspectioneering.com — Asset integrity in the digital era"
+   ]
+  }
+ ],
+ "reviewed": "2026-12-20"
+}

@@ -1365,7 +1365,7 @@
         "heading": "What Atlantis does on an oil and gas scope",
         "paragraphs": [
           "Atlantis works the Level III end of this: written practice and procedure development against API and ASME requirements, procedure qualification and approval, technique sheets for the specific mechanisms in scope, personnel certification under a compliant SNT-TC-1A or CP-189 written practice, and independent review of contractor data before it becomes the basis for a fitness-for-service decision.",
-          "Where a client already has a competent inspection contractor, the useful role is usually adversarial rather than additive — reading the data package as an auditor would, checking that the technique actually addresses the mechanism claimed, and confirming that remaining life arithmetic uses the right thickness basis. That review has caught circuits where corrosion rate was calculated against nominal wall rather than the code minimum, which understates the rate and overstates the interval.",
+          "Where a client already has a competent inspection contractor, the useful role is usually adversarial rather than additive — reading the data package as an auditor would, checking that the technique actually addresses the mechanism claimed, and checking that the thickness basis behind the corrosion-rate and remaining-life figures is the right one before the owner's inspector relies on them. That review has caught circuits where corrosion rate was calculated against nominal wall rather than the code minimum, which understates the rate and overstates the interval.",
           "Delivery is remote or on-site depending on the scope. Request a consultation to scope the work against your specific circuits and codes."
         ]
       },

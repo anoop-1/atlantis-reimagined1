@@ -1,0 +1,32 @@
+{
+  "path": "/api-inspector-guide",
+  "h2": "API inspector jobs: how to read an API 510/570/653 inspector posting and what it really asks for",
+  "product": "training",
+  "keywords": [
+    "API inspector jobs",
+    "API 510/570/653 inspector",
+    "entry level API 653 inspector",
+    "visual inspector",
+    "QC inspector",
+    "Individual Certification Programs",
+    "API 571",
+    "API 577",
+    "job posting",
+    "resume"
+  ],
+  "html": "<p>Most people who search for API inspector jobs land on job boards, not on code explainers. The postings there use a short list of titles, and each one hides a different set of duties. Reading them closely tells you which certificate to chase next and what to put on your resume before you apply.</p>\n<h3>What the common titles mean</h3>\n<p>An <strong>API 510/570/653 inspector</strong> posting usually comes from an inspection contractor that staffs refinery, chemical and terminal work. The client wants one person who can cover vessels, piping and tanks on the same unit, so the contractor screens for all three cards. A <strong>visual inspector</strong> or <strong>QC inspector</strong> role is a different job: it covers fabrication, construction or turnaround checks against drawings and a weld map, often with a CWI or an NDT Level II in visual testing, and it is a common first step toward API work because it builds field inspection experience; check API's own rules for which experience counts toward the exam.</p>\n<p>An <strong>entry level API 653 inspector</strong> posting rarely means entry level to inspection. API sets an education-and-experience requirement before anyone may sit the exam, so a new 653 holder still brings years in the field. In practice the phrase means \"new to the certificate\": the employer will pair you with a senior inspector for your first tanks.</p>\n<h3>Reading the requirements line by line</h3>\n<p>A typical job posting lists the API card, a driving record, site safety cards and NDT experience. Treat the NDT line seriously. Inspectors who can take their own UT thickness readings or run magnetic particle checks on a repair are easier to schedule, which is why many postings ask for UT or MT Level II as well as the API card. If you lack that, an <a href=\"/ut-level-1-training\">ultrasonic testing Level 1 course</a> followed by <a href=\"/ndt-level-2-training\">NDT Level II training</a> closes the gap; your employer certifies you under its written practice once the hours and exams are done.</p>\n<p>Some postings also mention supplemental credentials. API runs these under its <strong>Individual Certification Programs</strong>, alongside the 510, 570 and 653 cards. <strong>API 571</strong> covers corrosion and materials and <strong>API 577</strong> covers welding inspection and metallurgy. They are useful where a client asks for damage-mechanism or weld-metallurgy depth, but they do not replace the primary inspector certificate for vessel, piping or tank work.</p>\n<h3>Building the resume around the posting</h3>\n<p>Hiring managers skim. Put the certificate number and expiry date at the top, because many will look you up in the API directory before calling. Then list equipment types by name (columns, exchangers, drums, process piping circuits, floating-roof tanks), the codes you have worked to, and the NDT methods you hold, with the employer that certified you. A resume that says \"inspected vessels\" loses to one that says \"external and internal inspection of drums and exchangers to API 510, with UT thickness and MT on nozzle welds\".</p>\n<h3>Where Atlantis fits</h3>\n<p>For candidates, Atlantis offers self-paced online <a href=\"/api-inspector-training-usa\">API exam preparation</a> with instructor Q&amp;A. API administers the exams and issues the certification, and Atlantis is not an API-approved training provider. For owners who need hands on the equipment, Atlantis performs on-site NDE for <a href=\"/consulting/api-510-pressure-vessel-inspector-services\">API 510 pressure vessel programs</a> and <a href=\"/consulting/api-653-tank-inspector-services\">API 653 tank programs</a>, while your own authorized inspector stays the inspector of record. Questions go to <a href=\"/contact?service=training\">our team</a>, and we reply within one business day.</p>",
+  "competitors": [
+    {
+      "query": "api inspectors / api inspector certification",
+      "outranking": [
+        "api.org — Individual Certification Programs",
+        "mynextmove.org — Certification: Pressure Vessels Inspector Certification (API 510)",
+        "ziprecruiter.com — Entry Level API 653 Inspector jobs",
+        "monster.com — API 510/570/653 (Longview, TX)",
+        "careerbuilder.com — API 510/570/653 / Visual Inspector III",
+        "udemy.com — API inspector masterclass 510 570 653 571 577 579"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

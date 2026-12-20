@@ -82,7 +82,7 @@
     },
     "/inspection/phased-array-inspection-services": {
       "q": "What do PAUT inspection services include?",
-      "a": "PAUT inspection services deliver a written scan plan, encoded phased array data and a Level III-reviewed report for weld examination, corrosion mapping and crack sizing. The scan files can be re-examined after the crew leaves, and coverage is shown against the code rather than asserted. Atlantis NDT mobilises PAUT technicians to sites across the USA.",
+      "a": "PAUT inspection services deliver a written scan plan, encoded phased array data and a Level III-reviewed report for weld examination, corrosion mapping and flaw sizing. The scan files can be re-examined later, and coverage is shown against the code. Any fitness-for-service assessment stays with the owner's engineer. Atlantis NDT mobilises PAUT technicians to sites across the USA.",
       "service": {
         "method": "PAUT",
         "receive": [

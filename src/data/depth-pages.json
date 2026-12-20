@@ -31592,10 +31592,10 @@
   {
     "slug": "/inspection/phased-array-inspection-services",
     "title": "Phased Array Inspection Services (PAUT) | Atlantis NDT",
-    "description": "PAUT inspection services for welds, corrosion mapping, crack sizing and HTHA screening. Encoded data, code-compliant procedures, US coverage. Quote on request.",
+    "description": "PAUT inspection services for welds, corrosion mapping, flaw sizing and HTHA screening. Encoded data, code-compliant procedures, US coverage. Quote on request.",
     "h1": "PAUT Inspection Services: Phased Array Ultrasonic Testing",
-    "answer": "Phased array ultrasonic testing is bought to prove weld integrity, map corrosion, size cracks for fitness-for-service, and screen for high-temperature hydrogen attack. A phased array inspection company delivers encoded scan files, not just a pass/fail note. Under ASME Section VIII Division 1 UW-51(a)(4), encoded PAUT replaces radiography above 0.25 in wall thickness, with no radiation exclusion zone.",
-    "expansion": "PAUT steers and focuses an ultrasonic beam electronically across an array of elements, so one probe sweeps a range of angles without being moved. Bought as a service, it delivers four things: full weld volume coverage from a single-sided scan, a recorded data file that can be re-analysed months later, sizing accurate enough to feed a fitness-for-service calculation, and inspection with no radiation exclusion zone shutting down the surrounding work area. The commercial distinction that decides most scopes is encoded versus manual. Manual PAUT gives a technician a live sectorial image and is fast for screening, but it produces no permanent record. Encoded PAUT rides a scanner with a position encoder, so every A-scan is tied to a coordinate and the file is auditable. ASME's route for replacing radiography accepts only the encoded form. Ask for encoded data whenever the result has to survive a challenge.",
+    "answer": "Phased array ultrasonic testing is bought to prove weld integrity, map corrosion, report flaw length and through-wall height, and screen for high-temperature hydrogen attack. A phased array inspection company delivers encoded scan files, not just a pass/fail note. Under ASME Section VIII Division 1 UW-51(a)(4), encoded PAUT replaces radiography above 0.25 in wall thickness, with no radiation exclusion zone.",
+    "expansion": "PAUT steers and focuses an ultrasonic beam electronically across an array of elements, so one probe sweeps a range of angles without being moved. Bought as a service, it delivers four things: full weld volume coverage from a single-sided scan, a recorded data file that can be re-analysed months later, flaw length and through-wall height reported where the procedure is qualified for it, for the owner's engineer to assess, and inspection with no radiation exclusion zone shutting down the surrounding work area. The commercial distinction that decides most scopes is encoded versus manual. Manual PAUT gives a technician a live sectorial image and is fast for screening, but it produces no permanent record. Encoded PAUT rides a scanner with a position encoder, so every A-scan is tied to a coordinate and the file is auditable. ASME's route for replacing radiography accepts only the encoded form. Ask for encoded data whenever the result has to survive a challenge.",
     "source": "ASME BPVC Section VIII Division 1, UW-51 and UW-51(a)(4); ASME BPVC Section VIII Division 2, paragraph 7.5.5; ASME BPVC Section V, Article 4, Mandatory Appendices V and VIII (VIII-431); AWS D1.1/D1.1M:2020, Clause 8, Table 8.2 and Annex H (Table H.2); API RP 941 and API RP 586 for HTHA detection techniques; ASNT SNT-TC-1A for personnel qualification. Checked August 2026.",
     "table": {
       "caption": "What each PAUT scope establishes, and the document that governs it",
@@ -31622,18 +31622,18 @@
           "Corrosion mapping on shells, elbows and piping",
           "Remaining wall as a continuous C-scan rather than sampled points",
           "Encoded",
-          "Company procedure; data feeds API 510 and API 570 remaining life"
+          "Company procedure; thickness data goes to the owner's inspector for API 510 and API 570"
         ],
         [
-          "Crack height sizing for fitness-for-service",
+          "Crack height sizing for the owner's engineering review",
           "Through-wall flaw height to a demonstrated tolerance",
           "Encoded, tip diffraction or focused imaging",
-          "Sizing qualified for input to API 579-1/ASME FFS-1"
+          "Height sizing qualified in the procedure; any API 579-1/ASME FFS-1 assessment is done by the owner's engineer, not Atlantis"
         ],
         [
           "High-temperature hydrogen attack screening",
           "Early internal fissuring in parent metal and HAZ",
-          "Encoded, combined with TOFD and TFM",
+          "Encoded, combined with TOFD",
           "Industry practice for advanced UT; API RP 941 for susceptibility (Nelson curves); API RP 586 on HTHA inspection (check publication status)"
         ],
         [
@@ -31664,7 +31664,7 @@
       },
       {
         "q": "Can PAUT detect high-temperature hydrogen attack?",
-        "a": "Yes, as part of a combination. API Recommended Practice 941 names time-of-flight diffraction, phased array and the total focusing method for HTHA detection. The working sequence is a TOFD screen across parent metal and welds, then PAUT and TFM at flagged locations to separate genuine hydrogen fissuring from laminations, inclusions and geometry. A single technique is not a screening programme."
+        "a": "Yes, as part of a combination. API Recommended Practice 941 names time-of-flight diffraction, phased array and the total focusing method for HTHA detection. The working sequence is a TOFD screen across parent metal and welds, then PAUT at flagged locations to separate genuine hydrogen fissuring from laminations, inclusions and geometry. Atlantis runs the TOFD and PAUT stages; TFM is a specialist service Atlantis does not perform. A single technique is not a screening programme."
       },
       {
         "q": "When does encoded PAUT replace radiography on a pressure vessel?",
@@ -31705,10 +31705,10 @@
         ]
       },
       {
-        "heading": "Crack Sizing for Fitness-for-Service",
+        "heading": "Crack Height Sizing: What the Scan Reports",
         "paragraphs": [
           "When a crack-like flaw is found, the expensive question is not whether it exists. It is how deep it goes. A weld with a 2 mm through-wall flaw and a weld with a 12 mm through-wall flaw can look similar on a screening scan, but one can often be run to the next outage under an engineering assessment and the other cannot. Height sizing is the entire commercial value of the scan, and it is the part most often quoted as though it came free with detection.",
-          "PAUT sizes flaw height by tip diffraction, resolving the echo from the crack tip separately from the corner echo, and by focused imaging that concentrates the beam at the depth of interest. Done properly on a calibrated block with a representative reflector, it delivers height with enough confidence to feed a fitness-for-service assessment under API 579. Done as a quick manual look, it delivers an amplitude that says something is there. If the flaw is going to an assessment, the sizing technique has to be qualified for height and that has to be written into the procedure.",
+          "PAUT sizes flaw height by tip diffraction, resolving the echo from the crack tip separately from the corner echo, and by focused imaging that concentrates the beam at the depth of interest. Done properly on a calibrated block with a representative reflector, it reports the location, length and through-wall extent of the flaw to a demonstrated tolerance. Atlantis does not perform fitness-for-service or remaining-life calculations; the owner's engineer decides whether and how to assess the flaw and does any such calculation. Done as a quick manual look, it delivers an amplitude that says something is there. If the flaw is going to an assessment, the sizing technique has to be qualified for height and that has to be written into the procedure.",
           "Ask the vendor one question: what is your sizing accuracy, and how was it demonstrated? A crew that answers with a qualification record on representative reflectors has thought about it. A crew that answers with a figure from the instrument manufacturer's datasheet has not, and the assessment engineer downstream will send the data back."
         ]
       },
@@ -31716,7 +31716,7 @@
         "heading": "High-Temperature Hydrogen Attack Screening",
         "paragraphs": [
           "HTHA is why many US refiners keep phased array capability on retainer. In hydrogen service above certain temperature and partial-pressure combinations, methane forms at the grain boundaries of carbon and low-alloy steel and the metal fissures internally. There is no surface indication and no wall loss to measure. By the time damage is coarse enough for a conventional angle-beam probe to see it, the component is well down the road. API Recommended Practice 941 is the governing document for the operating limits, and API RP 586 addresses the inspection.",
-          "The techniques API 941 names for detection are time-of-flight diffraction, phased array and the total focusing method. In practice the sequence is a TOFD screen over parent metal and welds to cover area quickly, followed by PAUT and TFM at flagged locations to characterise what was found and separate genuine hydrogen damage from mid-wall inclusions, laminations and geometry. Attempting HTHA detection with a single technique is where most disappointing HTHA campaigns start.",
+          "The techniques API 941 names for detection are time-of-flight diffraction, phased array and the total focusing method. In practice the sequence is a TOFD screen over parent metal and welds to cover area quickly, followed by PAUT at flagged locations to characterise what was found and separate genuine hydrogen damage from mid-wall inclusions, laminations and geometry. Atlantis delivers the TOFD screen and the PAUT follow-up; where an owner wants TFM as well, that is a specialist service Atlantis does not perform. Attempting HTHA detection with a single technique is where most disappointing HTHA campaigns start.",
           "This is the scope where the analyst matters more than the equipment. HTHA data is ambiguous and calling it requires someone who has seen both the damage and the look-alikes. If your organisation does not have that person, buy the review. Our [ASNT Level III consulting services](/consulting/ndt-consulting-level-iii) cover technique qualification, procedure approval and independent data adjudication on exactly this kind of call."
         ]
       },

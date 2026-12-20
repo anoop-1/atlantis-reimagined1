@@ -1,0 +1,31 @@
+{
+  "path": "/consulting/ndt-consulting-level-iii",
+  "h2": "What an NDT Level III consultancy is hired for: procedure review, examination administration and certification audits",
+  "product": "consulting",
+  "keywords": [
+    "NDT Level III consultancy",
+    "nondestructive testing consulting",
+    "procedure review",
+    "examination administration",
+    "certification audit",
+    "NDT program audit",
+    "NDI consultant",
+    "personnel files"
+  ],
+  "html": "<p>Companies that look for nondestructive testing consulting usually arrive with one concrete task, not a general need for \"Level III support\". The tasks below are the ones buyers name most often when they compare an NDT Level III consultancy with hiring their own Level III.</p>\n<h3>Procedure review</h3>\n<p>A procedure review checks an existing document against the code or specification your client named, the edition in your contract and what your crews actually do. Typical findings are a missing essential variable, a calibration step the referencing code requires but the procedure skips, or acceptance criteria copied from the wrong edition. The output is a marked-up procedure and a short list of changes. Reviews cover UT, RT, MT, PT and VT, the methods in which the Atlantis Level III holds ASNT certification, and can lead to <a href=\"/consulting/ndt-technical-procedure-development\">procedure development</a> when a rewrite is cleaner than a patch.</p>\n<h3>Examination administration</h3>\n<p>Under SNT-TC-1A a Level III is responsible for the general, specific and practical examinations, while the employer certifies the person. Examination administration means preparing question banks that match your written practice, keeping them secure, grading, and recording results so an auditor can trace each grade. Written exams can be set up and graded remotely. Practical examinations need specimens and equipment, so they take place at your facility under the procedure the candidate will work to.</p>\n<h3>Certification audit of personnel files</h3>\n<p>A certification audit samples your personnel files and checks each one against your written practice: vision exams in date, training and experience hours logged and signed, exam grades and weighting correct, and the certifying signature in place. The same audit often exposes gaps in the written practice itself. Many companies order one before a customer visit; the <a href=\"/consulting/subcontractor-approval-audits\">client and subcontractor approval audit</a> page explains what those visits look for.</p>\n<h3>NDT program audit</h3>\n<p>A wider NDT program audit looks beyond personnel: procedure control and revisions, equipment calibration records, report review and how nonconformances are closed. It suits companies preparing for a first major contract or rebuilding after a Level III leaves. See <a href=\"/consulting/ndt-audit-consulting\">NDT audit consulting</a> for scope.</p>\n<h3>A note on the term NDI consultant</h3>\n<p>Aerospace buyers often say NDI consultant, for nondestructive inspection, rather than NDT. The work is the same family of tasks, framed against the customer's flow-down requirements and the employer's written practice. Atlantis provides ASNT NDT Level III consulting behind that role; whether the customer accepts an outside Level III is the customer's decision.</p>\n<p>Engagements run remotely on the documents you send, with on-site days where practical exams need them. Records can live in the <a href=\"/erp/apps/certificates\">certificates app</a> so expiry dates stay visible. Send the task through <a href=\"/contact?service=consulting\">our enquiry form</a>; we reply within one business day.</p>",
+  "competitors": [
+    {
+      "query": "non destructive testing level 3 consulting services",
+      "outranking": [
+        "atslab.com — ASNT Level III Consulting; NDI Consultants; NDT Consultants",
+        "intertek.com — NDT Consulting",
+        "tuv.com — NDT Consultancy",
+        "applus.com — Level 3 Consulting Services US",
+        "bvna.com — NDT Training & Level III Consulting",
+        "argyllruane.imeche.org — Level 3 Services",
+        "bindt.org — Independent Consultants"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

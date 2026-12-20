@@ -1,0 +1,40 @@
+{
+  "path": "/ndt-complete-guide",
+  "h2": "NDT, NDE, NDI and destructive testing: what the terms mean and which one applies to you",
+  "html": "<p>Non destructive testing goes by several names, and each one is used by a different group of people. Reference works, standards bodies and training schools treat them as one field. Knowing which word a code or a client uses helps you search for the right course, service or standard.</p><h3>NDT, NDE and NDI</h3><ul><li><strong>Nondestructive testing (NDT)</strong> is the name used by ASNT, by most training programs and by job titles such as NDT technician.</li><li><strong>Nondestructive examination (NDE)</strong> is the term in the ASME Boiler and Pressure Vessel Code. Section V is titled Nondestructive Examination, and construction codes call each method an examination.</li><li><strong>Nondestructive evaluation</strong>, also written NDE, is used in research and engineering to stress measuring and judging a flaw, not only finding it.</li><li><strong>Nondestructive inspection (NDI)</strong> is common in aviation maintenance manuals and military documents.</li></ul><p>The physics is the same under every name. What changes is the rule set: an NDE procedure for a pressure vessel follows ASME Section V and the construction code, while an NDI task on an aircraft follows the manufacturer's manual.</p><h3>Non destructive testing and inspection versus destructive testing</h3><p>Destructive testing cuts, bends, breaks or etches a sample to learn its properties. Tensile and bend tests on weld coupons are examples, with impact or hardness tests added where the code calls for them, and they are how a welding procedure is qualified. NDT checks the actual part without harming it, so every weld or component can be examined and then used. The two work together. Destructive tests prove that a process can make sound material. NDT then checks that each item made by that process is free of flaws the code does not accept.</p><h3>Testing, inspection and evaluation are different jobs</h3><p>On a job site the words also describe roles. The NDT technician runs the test and records the result. The inspector, for example an API 510 or API 570 inspector on plant equipment, decides what the results mean for the equipment and when it is next examined. The engineer handles fitness-for-service and other strength questions. A report that mixes those roles is a warning sign. Atlantis NDT technicians test and report. The owner's authorized inspector and engineer decide.</p><h3>Where to go next</h3><ul><li>To learn the methods and qualify under ASNT SNT-TC-1A, start with <a href=\"/training\">NDT training</a> or practise in the <a href=\"/practical-ndt\">Practical NDT simulator</a>.</li><li>To have welds or equipment examined on site with UT, MT, PT or VT, see <a href=\"/inspection/ndt-inspection-services\">NDT inspection services</a>. Atlantis does not perform radiography; it trains in RT and reviews radiographs.</li><li>To set up a written practice or procedures, see <a href=\"/consulting/ndt-consulting-level-iii\">ASNT NDT Level III consulting</a>.</li><li>To compare methods side by side, see the <a href=\"/ndt-methods-comparison\">NDT methods comparison</a>.</li></ul>",
+  "keywords": [
+    "non destructive testing",
+    "nondestructive examination",
+    "nondestructive evaluation",
+    "nondestructive inspection (NDI)",
+    "non destructive testing and inspection",
+    "weld coupons"
+  ],
+  "product": "training",
+  "competitors": [
+    {
+      "query": "non destructive testing",
+      "outranking": [
+        "en.wikipedia.org — Nondestructive testing",
+        "bakerhughes.com — Non destructive testing",
+        "npl.co.uk — Non destructive testing",
+        "twi-global.com — Non destructive testing",
+        "iaea.org — Non-destructive testing",
+        "ebsco.com — Nondestructive testing (NDT) research starter",
+        "tuvsud.com — Non-Destructive Testing (NDT)"
+      ]
+    },
+    {
+      "query": "ndt",
+      "outranking": [
+        "uti.edu — What Is Non-Destructive Testing (NDT)? A Complete Guide",
+        "asnt.org — What Is Nondestructive Testing?",
+        "bindt.org — What is NDT",
+        "twi-global.com — What is non-destructive testing",
+        "screeningeagle.com — What is NDT",
+        "zetec.com — Nondestructive Testing Overview"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

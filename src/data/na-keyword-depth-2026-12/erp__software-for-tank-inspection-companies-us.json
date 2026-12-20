@@ -1,0 +1,41 @@
+{
+ "path": "/erp/software-for-tank-inspection-companies-us",
+ "h2": "Storage tank inspection software: which tool does which job on an API 653 inspection",
+ "html": "<p>Search for storage tank inspection software and the results mix tools that do very different jobs. Instrument makers sell floor scan software. Survey software makers sell tank plug-ins for point cloud data. Engineering publishers sell calculator toolboxes for inspectors. Form builders sell a tank inspection app for routine checklists. Owner-side vendors sell tank registers and risk tools. A tank inspection contractor usually needs several of these, and the mistake is expecting one to do another's job.</p>\n<h3>The tools on a typical tank job</h3>\n<ul>\n<li><strong>Floor scan software.</strong> Supplied with the MFL scanner to acquire and map the floor, plate by plate. It produces the floor map and supports paperless reporting of the scan itself.</li>\n<li><strong>Laser scan analysis.</strong> Point cloud software with a tank module reports shell shape and settlement from a <a href=\"/3d-scanning-services\">laser scan of the tank</a>.</li>\n<li><strong>Calculator toolbox.</strong> Spreadsheets or packaged tools that do the code arithmetic for the inspector of record.</li>\n<li><strong>Mobile form app.</strong> Checklists for terminal staff doing routine owner inspections, often under a Spill Prevention, Control, and Countermeasure (SPCC) plan.</li>\n<li><strong>Owner tank register and risk tools.</strong> Hold the tank's history and plan the next inspection for the owner.</li>\n<li><strong>Contractor business software.</strong> Runs the job around all of the above.</li>\n</ul>\n<h3>What the contractor's business software has to tie together</h3>\n<p>The floor map, the shell readings and the photos come from different tools. What the client and the auditor ask is who produced each one, with which instrument, under which procedure, and who approved the report. That is the job of tank inspection data management on the contractor side. In Atlantis ERP, <a href=\"/erp/apps/team-assignments\">team assignments</a> block double-booking of crews and scanners and warn when assigned equipment is out of calibration, <a href=\"/erp/apps/ndt-reports\">NDT reports</a> carry the method results with review, approval and signatures, and <a href=\"/erp/apps/invoicing\">invoicing</a> raises the bill from the same job. The floor scan files and survey data stay attached to the job so the next cycle starts from them.</p>\n<h3>What it should not try to do</h3>\n<p>Business software should not repeat the code arithmetic or decide intervals. That belongs to the API 653 inspector of record and the owner's system. Atlantis does not act as the inspector of record. If your team is preparing for the API 653 exam, our <a href=\"/api-653-training\">API 653 exam prep</a> is self-paced online, and API administers the exam and issues the certification.</p>\n<h3>Owners choosing a contractor</h3>\n<p>If you own or operate a terminal, ask any contractor which tools they will use for each item above and how the results reach you. Atlantis performs <a href=\"/tank-floor-inspection-services\">tank floor inspection</a> and <a href=\"/storage-tank-inspection-services\">storage tank inspection services</a> on site, supporting the owner's authorized inspector, and delivers approved reports through the client portal.</p>",
+ "keywords": [
+  "storage tank inspection software",
+  "floor scan software",
+  "paperless reporting",
+  "laser scan",
+  "calculator toolbox",
+  "tank inspection app",
+  "mobile form",
+  "SPCC",
+  "terminal",
+  "tank inspection data management"
+ ],
+ "product": "software",
+ "competitors": [
+  {
+   "query": "tank inspection software",
+   "outranking": [
+    "eddyfi.com — SIMS PRO tank inspection software",
+    "eddyfi.com — Paperless reporting for aboveground storage tank floor inspection",
+    "dnv.com — AST inspection software, RBI AST",
+    "fulcrumapp.com — Tank inspection app",
+    "truecontext.com — Tank inspection workflow",
+    "kiwa.com — Tank inspection (AI-powered intelligent inspections)"
+   ]
+  },
+  {
+   "query": "api 653 software",
+   "outranking": [
+    "technicaltoolboxes.com — API 653 Inspectors Toolbox",
+    "leica-geosystems.com — Cyclone 3DR Tank plugin",
+    "geckorobotics.com — API 653 storage tank inspection",
+    "intertek.com — Above ground storage tanks"
+   ]
+  }
+ ],
+ "reviewed": "2026-12-20"
+}

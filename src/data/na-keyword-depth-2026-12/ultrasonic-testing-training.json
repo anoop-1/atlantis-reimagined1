@@ -1,0 +1,31 @@
+{
+  "path": "/ultrasonic-testing-training",
+  "h2": "UT Level 1 and 2 course, thickness testing course or equipment training: which ultrasonic training fits your job?",
+  "product": "training",
+  "keywords": [
+    "UT Level 1 and 2",
+    "ultrasonic thickness testing",
+    "flaw detection",
+    "certificate of completion",
+    "transducer",
+    "equipment manufacturer",
+    "college programs",
+    "instrument training"
+  ],
+  "html": "<p>Ultrasonic testing training is sold in several shapes: short thickness courses, combined UT Level 1 and 2 courses, college programs and instrument training from an equipment manufacturer. They are not interchangeable. Picking the wrong one is the most common way technicians spend money and still cannot be certified for the work their supervisor wants.</p>\n<h3>Match the course to the work</h3>\n<p><strong>Ultrasonic thickness testing only.</strong> If your job is wall-loss readings on piping, vessels and tanks, a thickness-focused course may be enough, provided your employer's written practice defines a limited certification for that work. The course should still cover velocity, couplant, temperature effects, doubling on thin walls and when a digital reading needs an A-scan check.</p>\n<p><strong>Flaw detection on welds and plate.</strong> Angle-beam weld work, lamination checks and indication sizing need the full ladder. A course labelled UT Level 1 and 2 can be convenient, but check that it really delivers the classroom hours SNT-TC-1A recommends for both levels and that your employer will accept them in sequence; experience between the levels still has to be earned on the job.</p>\n<p><strong>Instrument training.</strong> An equipment manufacturer course teaches menus, setups and data export for one flaw detector or array unit. It is worth taking when you change instruments. It does not teach the theory a qualification exam tests, and it does not count as method training unless your written practice says so.</p>\n<p><strong>College programs.</strong> Community and technical college programs often bundle several methods into a longer course of study. They suit people starting a career from scratch who want broad exposure, and many include lab time. Ask which methods carry full SNT-TC-1A hours and which are introductions.</p>\n<h3>Certificate of completion versus certification</h3>\n<p>Almost every provider issues a certificate of completion. That paper proves you attended or completed a course; it is not certification. Under SNT-TC-1A your employer certifies you after training hours, experience, a vision check and the general, specific and practical exams are all on file. Any course that promises \"UT certification\" on completion is describing something it cannot give.</p>\n<h3>What a good UT course should let you touch</h3>\n<p>Reading about a transducer is not the same as choosing one. Look for practice in selecting frequency and element size, checking probe index and angle, and setting range on a calibration block. Between theory modules, the Atlantis <a href=\"/practical-ndt/ultrasonic-testing-simulator\">UT practical simulator</a> has you calibrate on reference blocks, set gates and scan to full coverage, and the free <a href=\"/tools/ultrasonic-a-scan-simulator\">A-scan tool</a> lets you try a gate and range before you enroll. Hands-on work and the practical exam then happen at the employer's facility.</p>\n<p>To start, see <a href=\"/ut-level-1-training\">UT Level 1 training</a> and <a href=\"/ut-level-2-training\">UT Level 2 training</a>, try the free <a href=\"/ndt-practice-tests\">UT practice questions</a>, or check your hours with the <a href=\"/snt-tc-1a-eligibility\">SNT-TC-1A eligibility checker</a>. For a crew that only gauges walls, ask about <a href=\"/corporate-ndt-training\">corporate training</a> scoped to that work. We reply within one business day.</p>",
+  "competitors": [
+    {
+      "query": "ultrasonic testing training",
+      "outranking": [
+        "aws.org — Ultrasonic Testing 1; Ultrasonic Testing 2; Ultrasonic Thickness Testing (self-paced online learning)",
+        "asnt.org — Courses by subject: ultrasonic testing",
+        "academics.lmu.edu — NDT Academy: Ultrasonic Testing (UT)",
+        "asuforlife.asu.edu — Ultrasonic Testing 1-2 (Certificate of Completion)",
+        "eicc.edu — Ultrasonic Non-Destructive Testing",
+        "applus.com — Ultrasonic Testing (UT) Level 2 course",
+        "olympus-ims.com — Evident training"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

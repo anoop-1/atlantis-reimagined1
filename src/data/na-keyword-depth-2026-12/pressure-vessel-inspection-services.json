@@ -1,0 +1,52 @@
+{
+  "path": "/pressure-vessel-inspection-services",
+  "h2": "Pressure vessel certification, testing or inspection: which one do you actually need?",
+  "html": "<p>Search results for pressure vessel inspection companies mix three different jobs under one name: certification, testing and inspection. They are bought from different people. Naming the one you need in the first email gets a usable answer on the first reply instead of the third.</p>\n<h3>Pressure vessel certification</h3>\n<p>For a new vessel, pressure vessel certification means the manufacturer's code stamp and its data report, such as Form U-1 for a Section VIII Division 1 vessel, which the manufacturer signs and the Authorized Inspector from its inspection agency certifies. For a vessel in service, it usually means the certificate of operation or inspection certificate a state or city issues after its commissioned inspector files a report. An NDE contractor can issue neither. What we provide is the measured data those inspectors rely on. If the job is shop work, our explainer on <a href=\"/asme-authorized-inspection-agency-vs-ndt-contractor\">the AIA and the NDT contractor</a> shows who signs what.</p>\n<h3>Pressure vessel testing</h3>\n<p>Pressure vessel testing normally means a hydrostatic or pneumatic test: the vessel is filled and pressurized to prove it holds. The construction code, or the repair code and the inspector after a repair or alteration, decides whether a test is needed and at what pressure. The organization doing the repair or the owner runs it. Atlantis does not run pressure tests. We examine the welds before and after, with <a href=\"/magnetic-particle-testing\">magnetic particle testing</a>, penetrant or UT, so the test is not the first time a defect shows itself.</p>\n<h3>ASME pressure vessel inspection during fabrication</h3>\n<p>Some buyers mean ASME pressure vessel inspection in the shop: a fabricator needs MT, PT or UT on new welds and wants an outside crew to do it. That works when the fabricator's quality control system accepts the subcontractor, its written practice and its procedures. Send the quality manual requirement with the enquiry and we will tell you plainly whether our procedures fit it.</p>\n<h3>Non-intrusive inspection: avoiding vessel entry</h3>\n<p>Owners increasingly ask whether a vessel can be judged from the outside instead of being opened, cleaned and entered. Under API 510 an on-stream inspection may take the place of an internal one when the conditions the code sets are met and the owner's inspector agrees. A non-intrusive inspection plan only works if the external data covers the damage that matters: <a href=\"/corrosion-mapping\">corrosion mapping</a> over areas prone to local loss, thickness readings at every CML, and, where cracking is the concern, a technique chosen for cracks. Equipment makers sell vessel inspection solutions such as crawlers, scanners and pulsed eddy current tools; an instrument does not decide anything, the inspector's plan does. We cover the conventional UT and mapping work and quote advanced techniques separately where we can offer them.</p>\n<h3>Remote visual inspection when the vessel is open</h3>\n<p>Where entry is restricted, a camera or borescope through a manway or nozzle gives the inspector a first look at internals, linings and deposits. Remote visual inspection is a screening step. It does not replace a full <a href=\"/visual-testing\">visual examination</a> where the code or the inspector calls for one.</p>\n<h3>A short pressure vessel inspection checklist for the buyer</h3>\n<ul><li>Is the vessel registered with the jurisdiction, and when does its certificate run out?</li><li>Where are the data report, the nameplate photo and the last inspection report?</li><li>Does a CML drawing exist, and do readings follow its numbering?</li><li>Which damage mechanisms does the owner's plan list for this service?</li><li>On-stream or opened, and who arranges insulation removal and entry?</li><li>Who is the inspector receiving the data?</li></ul>\n<p>The same list applies to an air receiver tank inspection in a plant utility room as to a column in a refinery. If your inspectors are working toward the credential themselves, our <a href=\"/api-510-training\">API 510 exam preparation course</a> covers the code; API administers the exam and issues the certification.</p>",
+  "keywords": [
+    "pressure vessel certification",
+    "pressure vessel testing",
+    "ASME pressure vessel inspection",
+    "non-intrusive inspection",
+    "vessel inspection solutions",
+    "remote visual inspection",
+    "pressure vessel inspection checklist",
+    "certificate of operation",
+    "pneumatic test",
+    "air receiver tank inspection",
+    "Form U-1"
+  ],
+  "product": "inspection",
+  "competitors": [
+    {
+      "query": "pressure vessel inspection services",
+      "outranking": [
+        "tuvsud.com — Unfired pressure vessels",
+        "tuvsud.com — Jurisdictional boiler pressure vessel inspection",
+        "atslab.com — Pressure vessel inspections (mechanical integrity)",
+        "rosen-group.com — Pressure Vessel Inspection Service",
+        "munichre.com/hsb — ASME non-nuclear inspection services",
+        "bvna.com — Pressure vessel assessment service sheet"
+      ]
+    },
+    {
+      "query": "pressure vessel inspection companies",
+      "outranking": [
+        "atslab.com — Pressure vessel inspection companies",
+        "rosen-group.com — Pressure Vessel Inspection Service",
+        "tuv.com — ASME boiler and pressure vessel inspection",
+        "tuvsud.com — Boiler and Pressure Vessel Inspections",
+        "asme.org — Modern Techniques for Inspecting High-Pressure Vessels"
+      ]
+    },
+    {
+      "query": "vessel inspection solutions",
+      "outranking": [
+        "eddyfi.com — Vessels application / 3 techniques to inspect pressure vessels inside out",
+        "ims.evidentscientific.com — Vessel Inspection Solutions",
+        "bakerhughes.com (Waygate) — Better pressure vessel inspections",
+        "rosen-group.com — Pressure Vessels"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

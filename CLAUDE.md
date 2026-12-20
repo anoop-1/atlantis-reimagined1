@@ -5036,3 +5036,31 @@ A new explainer must match what the reviewed service page for the same method sa
 
 ### 104.5 Checkpoint
 2027-01-10 (positions only) and 2027-01-24: "pcn level 2", "api 570" on the standards page, "api 510 vs 570", "iso 3452", "iso 9934", "iso 17636", "tofd", "total focusing method", "forging defects", "api icp pass rate".
+
+## 105. Competitor keywords, wave 2026-12: 21 owner pages — 2026-12-20
+
+Owner, 2026-12-20: "add more strategic keywords and phrases, do a thourough competitor analysis based on our current position, and all the competitors keywords that have ranked higher than our position and smoothly implement those & integrate those into Atlantis's website." Branch `release-2026-12-12-product-plan` (NOT on main).
+
+### 105.1 Evidence (GSC A window 20 Nov–17 Dec, query×page)
+129 striking-distance queries (≥60 impressions, position 4–40) on product/service pages. Largest: "ndt software" 1,005 impr p35.9 · "ndt inspection software" 779 p33.9 · "api inspectors" 592 p39.1 · "asset integrity management software" 560 p17.7 · "ndt reporting software" 376 p23.4 · "ndt program" 295 p34.6 · "api 580" 246 p30.2 · "inspection data management system" 238 p15.4 · "pressure vessel inspection services" 163 p21.8 · "tank inspection software" 159 p18.9 · "magnetic particle testing services" 123 p35.8 · "ultrasonic testing training" 104 p39.1. Competitor phrases came from the pages that outrank us on those queries (vendors, directories, inspection firms, training providers); every phrase was checked against what Atlantis offers before use.
+
+### 105.2 What shipped
+- `scripts/na-keyword-depth-2026-10.mjs` now reads two waves: `src/data/na-keyword-depth-2026-10/` and `src/data/na-keyword-depth-2026-12/` (December records build only when `reviewed`; section marker `data-na-keywords="2026-12"`; guard labels problems by wave; `--check <path…>`).
+- 21 sections (408–624 words, 6–13 competitor phrases each), every one written by one agent and fact-reviewed by another: software — /best-ndt-reporting-software-2026, /asset-integrity-management-software, /inspection-data-management-system, /erp/software-for-tank-inspection-companies-us, /digital-twins; training/consulting — /api-inspector-guide, /api-580-training, /ultrasonic-testing-training, /ndt-certification-guide, /ndt-training-online, /consulting/ndt-consulting-level-iii; methods — /magnetic-particle-testing, /penetrant-testing, /ultrasonic-testing, /ndt-for-oil-gas, /ndt-complete-guide; inspection — /pressure-vessel-inspection-services, /storage-tank-inspection-services, /magnetic-flux-leakage-testing, /inspection/phased-array-inspection-services, /visual-testing-offshore.
+- Competitor features that Atlantis does not have (floor-scan software, virtual site visits, drones, robotic crawlers, dropped-object surveys, TFM, RBI software training) appear only as things to ask any vendor or as not offered.
+
+### 105.3 Existing-page text corrected (found by the writers and reviewers)
+- /inspection/phased-array-inspection-services (`depth-pages.json` + `depth-pages-routes.mjs`, 11 sentences; `rank-wave14-2026-10.json` direct answer): no TFM offer, no crack sizing "for fitness-for-service" or "input to API 579-1", no remaining-life feed; the scan reports location, length and through-wall extent and the owner's engineer does any FFS/remaining-life work. Direct answer kept within the 40–60 word rule (57).
+- /ndt-for-oil-gas: ISO 17020/17025 named only as something a contract may ask for, with "Atlantis holds ISO 9001 and ISO 14001, not 17020 or 17025" (`faq-content.mjs`); the 3D asset model no longer "updates corrosion rates, remaining life and risk ranking"; the review offer no longer does remaining-life arithmetic (`page-upgrades.json`); the unserved `ndt-for-oil-gas.tsx` card no longer offers remaining-life calculations and MAWP re-rating.
+- Offshore visual: dropped-object surveys and rope access are the operator's arrangements; IRATA technicians only via /inspection/technical-staffing-services. Pressure vessels: Form U-1 is signed by the manufacturer and certified by its Authorized Inspector.
+
+### 105.4 Rules this adds
+- The claims gate's LIVE-CLASS rule matches "live online sessions/classes" even in a heading that describes competitors; write "scheduled webinars" instead.
+- `faq-content.mjs` strings are single-quoted: escape apostrophes (`owner\'s`).
+- Open: the depth-page template byline names the founder on every depth page (`scripts/depth-page-render.mjs` line ~51), against the "founder never named" rule — owner decision.
+
+### 105.5 Verified (build 2026-12-20)
+7,897 sitemap URLs, 0 failures · drift PASS · NA keyword guard PASS (46 sections, 355 phrases) · preflight 17/17 · pricing, RBI/FFS and claims gates PASS (dist) · all 21 pages: one 2026-12 section, one H1, indexable, in a sitemap · PAUT page: 0 TFM offers, 0 "input to API 579".
+
+### 105.6 Checkpoint
+2027-01-10 (positions only) and 2027-01-24: the 12 queries in 105.1 on their owner pages, especially "asset integrity management software" (p17.7), "inspection data management system" (p15.4), "tank inspection software" (p18.9), "pressure vessel inspection services" (p21.8).

@@ -1,0 +1,32 @@
+{
+  "path": "/api-580-training",
+  "h2": "API 580 course or RBI methodology training? Comparing the risk-based inspection training on offer",
+  "product": "training",
+  "keywords": [
+    "API 580 course",
+    "risk-based inspection training",
+    "Risk Based Inspection Professional",
+    "RBI methodology training",
+    "RBI software training",
+    "practice exam",
+    "effective editions",
+    "blended learning",
+    "online RBI training"
+  ],
+  "html": "<p>Search for an API 580 course and the results mix three different products under one name. Knowing which one you are buying saves weeks of study time and keeps your sponsor's budget pointed at the exam you actually need to pass.</p>\n<h3>Three kinds of risk-based inspection training</h3>\n<p><strong>Exam preparation.</strong> This is study aimed at API's certification exam, which O*NET and US career sites list as the Risk Based Inspection Professional certification. It works through the Body of Knowledge, the documents on API's list of effective editions, and timed question practice. The aim is a pass on a closed-book exam, nothing more.</p>\n<p><strong>RBI methodology training.</strong> These are longer courses for engineers who will build or run a program, often covering the RP 581 calculations in depth. They teach how to set up the asset hierarchy, assign damage mechanisms and work through probability and consequence on real data. They are valuable, but much of the detail goes beyond what the exam tests.</p>\n<p><strong>RBI software training.</strong> Vendors teach their own tools: data entry, configuration and report output for one product. Useful if your site runs that tool, but it does not prepare you for an exam written against the API documents rather than any software.</p>\n<h3>Questions to ask before you enroll</h3>\n<ul>\n<li>Is the material written against the current Body of Knowledge and its effective editions, or an older list?</li>\n<li>Does it include a practice exam with explanations, so you learn why an answer is right?</li>\n<li>Is it self-paced, live online at fixed times, or blended learning that mixes both? Shift workers often find fixed sessions hard to keep.</li>\n<li>Who answers questions, and how quickly?</li>\n<li>Does the provider claim API approval? Check that claim against api.org before relying on it.</li>\n</ul>\n<p>Be wary of sites that sell what they call real exam items. Original questions with worked explanations teach the reasoning the exam rewards, and memorized items do not.</p>\n<h3>How the Atlantis course sits among these</h3>\n<p>The Atlantis course is exam preparation only. It is not a methodology workshop, and Atlantis does not offer RBI software training. It is online RBI training in the exam-prep sense: self-paced on the learning portal, with instructor Q&amp;A, no class dates and no stated course length. API administers the exam and issues the certification, and Atlantis is not an API-approved training provider. Candidates who also need inspection credentials can add <a href=\"/api-510-training\">API 510 exam prep</a>, <a href=\"/api-570-training\">API 570 exam prep</a> or <a href=\"/api-653-training\">API 653 exam prep</a>. Owners who need hands on the equipment can use on-site NDE for <a href=\"/consulting/api-510-pressure-vessel-inspector-services\">pressure vessel programs</a> and <a href=\"/consulting/api-570-piping-inspector-services\">piping programs</a>, with their own authorized inspector as inspector of record.</p>\n<p>If your company needs an RBI study rather than a certified person, that is a separate remote service, described on the <a href=\"/inspection/risk-based-inspection\">risk-based inspection page</a>; the owner's inspector and engineer, not Atlantis, approve the resulting intervals. Atlantis does not sell RBI software. For a quick screening of planned intervals, the free <a href=\"/tools/api-inspection-interval-calculator\">inspection interval calculator</a> is a starting point, and <a href=\"/contact?service=training\">our team</a> replies within one business day.</p>",
+  "competitors": [
+    {
+      "query": "api 580",
+      "outranking": [
+        "api.org — API 580 - Risk Based Inspection",
+        "mynextmove.org / onetonline.org — Certification: Risk Based Inspection Professional (API)",
+        "inspectioneering.com — API RBI Certification Information; Risk-Based Inspection training",
+        "dnv.com — SY-13 RBI (Web) training according to API 580/581",
+        "eventbrite.com — API 580 Risk Based Inspection (RBI) Training (online)",
+        "practicetestgeeks.com — API 580 Risk-Based Inspection (RBI) Certification Exam",
+        "intertek.com — API Inspector Examination Preparation Blended Learning Course"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

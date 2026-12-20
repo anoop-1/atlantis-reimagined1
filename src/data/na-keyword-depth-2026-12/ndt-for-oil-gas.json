@@ -1,0 +1,54 @@
+{
+  "path": "/ndt-for-oil-gas",
+  "h2": "Oil and gas NDT inspection services: what we do on site in upstream, midstream and downstream work",
+  "html": "<p>Searches for <strong>oil &amp; gas NDT solutions</strong> mostly return instrument and software makers: flaw detectors, phased array kits, eddy current arrays and pipeline tools. Searches for <strong>oil &amp; gas NDT inspections</strong> and <strong>gas NDT inspection services</strong> return service firms and pipeline operators. This section is for buyers in the second group. It sets out which oil and gas NDT services Atlantis NDT carries out in the field, which it does not, and how to scope a request.</p><h3>Downstream: refineries, gas plants and terminals</h3><p>In refining and gas processing the work follows the owner's inspection plan. Our technicians take UT thickness readings at condition monitoring locations on piping and vessels, examine welds with shear wave UT or phased array, and use MT and PT on nozzle, attachment and repair welds. On tanks we support out-of-service floor and shell work. The owner's authorized inspector stays the inspector of record and uses our data. See <a href=\"/pressure-vessel-inspection-services\">pressure vessel inspection</a>, <a href=\"/consulting/api-570-piping-inspector-services\">API 570 piping NDE support</a> and <a href=\"/storage-tank-inspection-services\">storage tank inspection</a>.</p><h3>Midstream: gas transmission, compressor stations and meter sites</h3><p>Gas NDT inspection services on pipelines are mostly field verification. When an operator's integrity program sends a crew to an excavation, we measure wall loss with UT, check for cracking with MT, and record what the dig found. At compressor stations and meter sites the same methods apply to station piping, headers and small-bore connections, where vibration and erosion drive the damage. Atlantis does not run in-line inspection tools, and remaining strength calculations stay with the operator's engineer. See <a href=\"/pipeline-inspection-services\">pipeline inspection services</a>.</p><h3>Upstream and new construction</h3><p>Production facilities and new projects need NDT before anything enters service. For pre-fabrication and construction work we examine shop and field welds on spools, skids and pipeline tie-ins with UT, MT, PT and visual testing, to the project code and acceptance standard. Atlantis does not perform radiography. Where a project specifies RT, the owner or fabricator hires a licensed radiography firm separately. UT can replace it only where the code and the owner allow. See <a href=\"/ultrasonic-weld-inspection\">UT of welds</a>.</p><h3>Beyond field inspection</h3><p>An oil and gas NDT program also needs procedures, qualified people and records. Atlantis offers <a href=\"/consulting/oil-gas-ndt-consulting\">oil and gas NDT consulting</a> led by an ASNT NDT Level III, <a href=\"/oil-gas-ndt-training\">oil and gas NDT training</a> under ASNT SNT-TC-1A with certification by your company, and a remote risk-based inspection study service where the owner's inspector approves the intervals (see <a href=\"/inspection/risk-based-inspection\">RBI</a>). Fitness-for-service assessments are not an Atlantis service.</p><h3>Scoping a request</h3><p>Tell us the site and state, the asset type, the damage you suspect, the code and acceptance standard, and whether the unit will be running or shut down. We reply within one business day.</p>",
+  "keywords": [
+    "oil & gas NDT solutions",
+    "oil & gas NDT inspections",
+    "gas NDT inspection services",
+    "oil and gas NDT services",
+    "compressor stations",
+    "meter sites",
+    "pre-fabrication",
+    "tie-ins",
+    "integrity program"
+  ],
+  "product": "inspection",
+  "competitors": [
+    {
+      "query": "gas ndt inspections service",
+      "outranking": [
+        "ndt-global.com — Gas Pipeline Inspection",
+        "bakerhughes.com — Waygate NDT Inspection Services and Support",
+        "bakerhughes.com — NDT oil and gas",
+        "twi-global.com — Non destructive testing inspection solutions",
+        "mistrasgroup.com — Traditional NDT",
+        "acuren.com — Inspection",
+        "nationalgas.com — Inspection services"
+      ]
+    },
+    {
+      "query": "oil & gas ndt solutions",
+      "outranking": [
+        "bakerhughes.com — NDT oil and gas",
+        "evidentscientific.com — Oil & Gas Inspection Solutions",
+        "zetec.com — NDT Inspection Solutions for the Oil and Gas Industry",
+        "eddyfi.com — Non-destructive testing in oil and gas industry",
+        "screeningeagle.com — Oil and gas",
+        "mfe-is.com — API compliant inspections"
+      ]
+    },
+    {
+      "query": "oil & gas ndt inspections",
+      "outranking": [
+        "tuv.com — Pre-Fabrication Non-Destructive Inspections for Oil and Gas",
+        "evidentscientific.com — Oil & Gas Inspection Solutions",
+        "rigzone.com — What is NDT in the oil and gas industry",
+        "onestopndt.com — Top NDT inspection companies USA",
+        "marketsandmarkets.com — Oil and Gas NDT and Inspection Market",
+        "zetec.com — Top inspection techniques in the oil and gas industry"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}
