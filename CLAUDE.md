@@ -4967,3 +4967,31 @@ Software directory listings (SourceForge, Capterra, G2, Slashdot) + three review
 
 ### 101.6 Checkpoints
 2027-01-04 (positions only): indexing of the five pages; "pressure vessel inspection services", "tank floor inspection", "external nde inspections", "asme authorized inspection agency". 2027-01-25: US clicks on inspection hubs/consulting vs 1/0; inspection_rfq_submit vs 28 (28d).
+
+---
+
+## 102. Weak-page upgrades: 17 high-impression reference pages rewritten — 2026-12-20
+
+Owner, 2026-12-20: "perform analysis of traffic patterns analyse weaker pages, upgrade them". Branch `release-2026-12-12-product-plan` (NOT on main).
+
+### 102.1 Measured (GSC/GA4 API pull 2026-12-20; A = 20 Nov–17 Dec, B = 23 Oct–19 Nov)
+- Site 5,592 → 7,068 clicks (+26%), impressions 363k → 598k, CTR 1.54% → 1.18%, position 13.0 → 14.3. US 1,419 → 1,670 clicks, position 17.6 → 16.8.
+- Families (clicks B → A): reference 666 → 1,257 (the §86 acceptance-criteria guides earn: /standards/asme-section-viii-acceptance-criteria p3.5, b31-3 weld spacing p3.8, rt-acceptance p5.6); training-geo 560 → 757; training 296 → 479; maritime 44 → 188 (paused, still growing); us-industry-job 6 → 37; ERP/software 76 → 57; consulting flat at 78.
+- GA4: generate_lead 109 → 145 (US 40 → 55), training_enquiry 22 → 42, inspection_rfq_submit 16 → 27, level3_consulting_enquiry 7 → 10, erp_demo_request 9 → 3.
+- Weak-page scan (`reports/weak-pages-2026-12-20.json`): 132 sitemap pages with 1,000+ impressions/90d still under 2,000 own words. The leak is pages at position 4–15 with CTR under 1% (e.g. "mt vs pt" p3.2, 328 impressions/28d, 2 clicks).
+
+### 102.2 Shipped (page-upgrade records, kind guide, writer + independent fact reviewer, reviewed 2026-12-20; built pages 2,240–3,190 words in main)
+/blog/how-long-does-ndt-training-take (editorial-page-upgrades replace entry removed) · /blog/is-ndt-a-good-career · /blog/ndt-level-2-vs-level-3-comparison (salary queries routed to the salary pages) · /blog/ndt-level-iii-career-path-complete-guide (consulting queries routed to the Level III owner) · /blog/what-is-ndt-beginners-guide · /blog/how-to-become-ndt-technician · /blog/mt-vs-pt-comparison · /standards/astm-e709 · /blog/aws-d1-1-structural-welding-code-2026-explained (old page used 2015 clause numbers) · /standards/api-1104 · /blog/weld-inspection-ndt-methods-guide · /blog/surface-breaking-crack-detection-comprehensive-methods · /blog/asme-b31-9-building-services-piping-code-2026-decoded · /standards/asme-section-v-article-5 · /compliance/10-cfr-50-appendix-b (Atlantis is not an Appendix B/NQA-1/NUPIC supplier, stated) · /ndt-standards-comparison (old page called E2700 TOFD; it is phased array of welds, TOFD is E2373) · /standards/asme-section-v-article-23.
+- 🔴 **Article 23 was wrong:** the live page called ASME V Article 23 "Ultrasonic Thickness Measurement" with invented T-23xx clauses. Article 23 (Subsection B) holds the adopted ultrasonic SA/SE standards (SA-388, SA-435, SA-745 confirmed). Rewritten, and the `standards.json` / `build-standards-json.mjs` entry corrected (title, description, scope, requirements).
+- Brief for the batch: `/home/claude/work/up1220/BATCH.md` pattern — kind guide, WebSearch only (WebFetch stalls), owners per page listed so titles do not take a sibling's head term.
+
+### 102.3 Verified (build 2026-12-20)
+7,897 sitemap URLs, 0 failures · drift PASS · preflight 17/17 · pricing, RBI/FFS and claims gates PASS (dist) · page-upgrades 372 records, these 17 max similarity 0.007 · all 17: editorial marker, one H1, indexable, in sitemap.
+
+### 102.4 Notes
+- Writers could not open pages (search titles only); reviewers generalised every unconfirmed number. Facts kept on the strength of earlier reviewed pages: ASNT Level III 252/504/1,008 days and exam formats (§57), O*NET $78,350 (salary source file), API 1104 22nd ed. with CFR on the 21st (§79), B31.9 scope limits labelled "widely quoted, confirm your edition".
+- Interim builds while reviewers are still setting `reviewed` fail `test-editorial-quality` (record reviewed after dist was built). Build only after the last review.
+- Next weak pages by impressions (no record yet): /blog/asme-b31-1-power-piping-code-explained (15,984 impr, p7.3), /blog/asme-section-viii-division-1-pressure-vessel-ndt (11,423, p6.1), /blog/wind-turbine-blade-inspection-and-monitoring (4,486, p16), /standards/asme-b31-3 (2,964, p18), /services/mfl-pipeline-inspection (2,732, p38), /blog/api-579-fitness-for-service-assessment-procedures (FFS not offered — explain only), /blog/visual-testing, /standards/iso-9712 and the ISO/thermography/TOFD/AE blog stubs under 250 own words. Salary guide and API exam schedule are owned by seo-editorial (edit there).
+
+### 102.5 Checkpoint
+2027-01-10 (holiday window: positions only) and 2027-01-24: CTR and position of the 17 pages vs 102.1 (mt vs pt p3.2 / 0.6%; astm e709 p9.6; api 1104 p9.8; 10 cfr 50 appendix b p9.7; asme b31.9 p7.9; ndt standards p11.8).

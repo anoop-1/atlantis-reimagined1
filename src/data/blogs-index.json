@@ -21,8 +21,8 @@
  },
  {
   "slug": "weld-inspection-ndt-methods-guide",
-  "title": "Weld Inspection Guide: NDT Methods, Acceptance Criteria & Common Defects [2026]",
-  "metaDescription": "Weld inspection: NDT method selection, ASME IX vs V criteria, AWS D1.1, defects, and acceptance standards."
+  "title": "Weld Inspection Methods: NDT Compared by Defect Type",
+  "metaDescription": "Weld inspection methods compared: VT, PT, MT, UT, PAUT, TOFD and RT by defect and joint type, which code sets extent and acceptance, and a h"
  },
  {
   "slug": "ndt-level-iii-certification-requirements-guide",
@@ -204,9 +204,9 @@
  },
  {
   "slug": "surface-breaking-crack-detection-comprehensive-methods",
-  "title": "Surface Breaking Crack Detection: Comprehensive Methods [2026]",
+  "title": "Surface Crack Detection: VT, PT, MT, Eddy Current, ACFM",
   "category": "NDT Methods",
-  "metaDescription": "Comparing penetrant, magnetic particle, and eddy current methods for surface-breaking crack detection, and why combining methods raises dete"
+  "metaDescription": "Surface crack detection explained: how VT, PT, MT, eddy current and ACFM find cracks, what limits sensitivity, a selection table and how cra"
  },
  {
   "slug": "subsurface-defect-detection-with-advanced-ut",
@@ -606,9 +606,9 @@
  },
  {
   "slug": "ndt-level-iii-career-path-complete-guide",
-  "title": "NDT Level III Career Path: Complete Guide [2026]",
+  "title": "NDT Level III Career Path: Requirements, Exams, Roles",
   "category": "Certification & Career",
-  "metaDescription": "ASNT Level III: 5-7 years, $90K-enterprise tier+ salary, 10,000+ OJT hours, procedure authority. Career progression, exam costs ($2,500-$5K)"
+  "metaDescription": "How to become an ASNT NDT Level III: eligibility by education and experience, the Basic and Method exams, ASNT 9712, five-year renewal and L"
  },
  {
   "slug": "cwi-certification-requirements-cost-career-impact",
@@ -1153,8 +1153,8 @@
  },
  {
   "slug": "mt-vs-pt-comparison",
-  "title": "MT vs PT: Magnetic Particle vs Penetrant Testing",
-  "metaDescription": "MT vs PT side by side: materials, surface vs near-surface flaws, ASTM and ASME Section V references, prep and dwell, speed, and when a code "
+  "title": "MT vs PT: Magnetic Particle vs Dye Penetrant Testing",
+  "metaDescription": "MT vs PT compared: materials, flaw depth, surface prep, sensitivity, speed and coatings, which codes call for each, a decision flow and comm"
  },
  {
   "slug": "paut-vs-tofd-comparison",
@@ -1178,8 +1178,8 @@
  },
  {
   "slug": "ndt-level-2-vs-level-3-comparison",
-  "title": "NDT Level 2 vs Level 3 2026: Authority, Salary, Career Comparison",
-  "metaDescription": "NDT Level 2 vs Level 3 2026: authority, salary, exam structure, career paths, multi-method strategy. Free Atlantis NDT certification decisio"
+  "title": "NDT Level 2 vs Level 3: Duties, Exams and Authority",
+  "metaDescription": "NDT Level 2 vs Level 3 under SNT-TC-1A: what each may do, how each is examined, experience routes, responsibility, typical jobs and where to"
  },
  {
   "slug": "asme-section-v-article-2-radiographic-testing-rt-requirements-explained",
@@ -1207,9 +1207,9 @@
  },
  {
   "slug": "aws-d1-1-structural-welding-code-2026-explained",
-  "title": "AWS D1.1 Explained: Steel Structural Welding Requirements",
+  "title": "AWS D1.1 Explained: What the Structural Welding Code Covers",
   "category": "Standards & Codes",
-  "metaDescription": "AWS D1.1 explained: joint design, WPS and PQR, welder qualification, visual and NDT acceptance, prequalified joints and cyclic loading for s"
+  "metaDescription": "What AWS D1.1 is, what the 2025 edition covers and leaves to D1.2–D1.8, how its clauses run, WPS and welder rules, inspectors and the D1.1 e"
  },
  {
   "slug": "asme-b31-1-power-piping-code-explained",
@@ -1501,9 +1501,9 @@
  },
  {
   "slug": "asme-b31-9-building-services-piping-code-2026-decoded",
-  "title": "ASME B31.9 Building Services Piping 2026 — Inspection Decoded",
+  "title": "ASME B31.9 Building Services Piping Code Explained",
   "category": "Standards & Codes",
-  "metaDescription": "ASME B31.9 Building Services Piping 2026 — Inspection Decoded — inspection scope, NDE methods, weld acceptance, cross-references. ASNT NDT L"
+  "metaDescription": "ASME B31.9 explained: latest edition, scope limits, exclusions, Section IX welding, visual examination, pressure testing, and B31.1/B31.3 co"
  },
  {
   "slug": "asme-b31-11-slurry-pipeline-code-2026-decoded",
@@ -3701,23 +3701,23 @@
  },
  {
   "slug": "what-is-ndt-beginners-guide",
-  "title": "What Is NDT? A Complete Beginner's Guide to Non-Destructive Testing",
-  "metaDescription": "What is NDT? A beginner's guide to non-destructive testing methods, why it exists, who uses it, and how to start a career in the field."
+  "title": "What Is NDT? Nondestructive Testing for Beginners",
+  "metaDescription": "NDT stands for nondestructive testing. A plain-English guide to what it is, why it is used, the five main methods, a method comparison table"
  },
  {
   "slug": "how-to-become-ndt-technician",
-  "title": "How to Become an NDT Technician: Step-by-Step Career Guide",
-  "metaDescription": "How to become an NDT technician: no degree required, SNT-TC-1A vision test, Level I-III path, timelines, and how to land your first inspecti"
+  "title": "How to Become an NDT Technician: Step-by-Step US Route",
+  "metaDescription": "How to become an NDT technician in the US: pick a method, classroom hours, trainee job, experience log, vision test, Level I and II exams, o"
  },
  {
   "slug": "how-long-does-ndt-training-take",
-  "title": "How Long Does NDT Training Take? Level I, II & III Timelines Explained",
-  "metaDescription": "How long does NDT training take? Real Level I, II, III classroom hours plus SNT-TC-1A on-the-job experience-hour timelines explained honestl"
+  "title": "How Long Does NDT Training Take? Hours by Level & Method",
+  "metaDescription": "NDT course duration explained: SNT-TC-1A classroom and experience hours for Level 1, 2 and 3 in UT, RT, MT, PT and VT, with worked timelines"
  },
  {
   "slug": "is-ndt-a-good-career",
-  "title": "Is NDT a Good Career in 2026? Salary, Outlook & What to Expect",
-  "metaDescription": "Is NDT a good career in 2026? Real salary data, job stability, physical demands, and who thrives as an NDT technician &mdash; an honest brea"
+  "title": "Is NDT a Good Career? Pay, Pros, Cons and Where Jobs Are",
+  "metaDescription": "Is NDT a good career? An honest answer: O*NET pay figures, where NDT jobs are, shifts and travel, radiation safety for RT, and the Level I t"
  },
  {
   "slug": "ndt-technician-vs-welding-inspector",

@@ -1,0 +1,4665 @@
+{
+ "meta": {
+  "pulled": "2026-12-20",
+  "windows": {
+   "A": [
+    "2026-11-20",
+    "2026-12-17"
+   ],
+   "B": [
+    "2026-10-23",
+    "2026-11-19"
+   ],
+   "long": [
+    "2026-08-20",
+    "2026-12-17"
+   ]
+  }
+ },
+ "gsc_site": {
+  "A": {
+   "clicks": 7068,
+   "impressions": 597611,
+   "ctr": 1.18,
+   "position": 14.3
+  },
+  "B": {
+   "clicks": 5592,
+   "impressions": 363422,
+   "ctr": 1.54,
+   "position": 13.0
+  }
+ },
+ "gsc_usa": {
+  "A": {
+   "clicks": 1670,
+   "impressions": 227358,
+   "ctr": 0.73,
+   "position": 16.8
+  },
+  "B": {
+   "clicks": 1419,
+   "impressions": 128026,
+   "ctr": 1.11,
+   "position": 17.6
+  }
+ },
+ "gsc_weekly": [
+  {
+   "week": "2026-08-17",
+   "clicks": 309,
+   "impressions": 19412,
+   "ctr": 1.59,
+   "position": 14.2,
+   "usa": {
+    "clicks": 59,
+    "impressions": 6134,
+    "ctr": 0.96,
+    "position": 17.6
+   }
+  },
+  {
+   "week": "2026-08-24",
+   "clicks": 681,
+   "impressions": 40408,
+   "ctr": 1.69,
+   "position": 13.7,
+   "usa": {
+    "clicks": 175,
+    "impressions": 14213,
+    "ctr": 1.23,
+    "position": 16.2
+   }
+  },
+  {
+   "week": "2026-08-31",
+   "clicks": 744,
+   "impressions": 44484,
+   "ctr": 1.67,
+   "position": 12.1,
+   "usa": {
+    "clicks": 168,
+    "impressions": 15962,
+    "ctr": 1.05,
+    "position": 16.0
+   }
+  },
+  {
+   "week": "2026-09-07",
+   "clicks": 751,
+   "impressions": 43388,
+   "ctr": 1.73,
+   "position": 11.8,
+   "usa": {
+    "clicks": 163,
+    "impressions": 14930,
+    "ctr": 1.09,
+    "position": 14.6
+   }
+  },
+  {
+   "week": "2026-09-14",
+   "clicks": 805,
+   "impressions": 43772,
+   "ctr": 1.84,
+   "position": 10.7,
+   "usa": {
+    "clicks": 160,
+    "impressions": 15196,
+    "ctr": 1.05,
+    "position": 13.9
+   }
+  },
+  {
+   "week": "2026-09-21",
+   "clicks": 684,
+   "impressions": 41359,
+   "ctr": 1.65,
+   "position": 9.9,
+   "usa": {
+    "clicks": 171,
+    "impressions": 13085,
+    "ctr": 1.31,
+    "position": 12.2
+   }
+  },
+  {
+   "week": "2026-09-28",
+   "clicks": 746,
+   "impressions": 45382,
+   "ctr": 1.64,
+   "position": 11.7,
+   "usa": {
+    "clicks": 191,
+    "impressions": 15255,
+    "ctr": 1.25,
+    "position": 15.3
+   }
+  },
+  {
+   "week": "2026-10-05",
+   "clicks": 779,
+   "impressions": 48623,
+   "ctr": 1.6,
+   "position": 12.4,
+   "usa": {
+    "clicks": 192,
+    "impressions": 16017,
+    "ctr": 1.2,
+    "position": 17.8
+   }
+  },
+  {
+   "week": "2026-10-12",
+   "clicks": 1055,
+   "impressions": 66272,
+   "ctr": 1.59,
+   "position": 11.6,
+   "usa": {
+    "clicks": 259,
+    "impressions": 21271,
+    "ctr": 1.22,
+    "position": 15.8
+   }
+  },
+  {
+   "week": "2026-10-19",
+   "clicks": 1248,
+   "impressions": 77856,
+   "ctr": 1.6,
+   "position": 12.2,
+   "usa": {
+    "clicks": 289,
+    "impressions": 25959,
+    "ctr": 1.11,
+    "position": 15.7
+   }
+  },
+  {
+   "week": "2026-10-26",
+   "clicks": 1330,
+   "impressions": 81118,
+   "ctr": 1.64,
+   "position": 12.6,
+   "usa": {
+    "clicks": 364,
+    "impressions": 27531,
+    "ctr": 1.32,
+    "position": 17.0
+   }
+  },
+  {
+   "week": "2026-11-02",
+   "clicks": 1332,
+   "impressions": 81892,
+   "ctr": 1.63,
+   "position": 13.5,
+   "usa": {
+    "clicks": 342,
+    "impressions": 28562,
+    "ctr": 1.2,
+    "position": 19.0
+   }
+  },
+  {
+   "week": "2026-11-09",
+   "clicks": 1345,
+   "impressions": 93648,
+   "ctr": 1.44,
+   "position": 14.0,
+   "usa": {
+    "clicks": 327,
+    "impressions": 32483,
+    "ctr": 1.01,
+    "position": 19.3
+   }
+  },
+  {
+   "week": "2026-11-16",
+   "clicks": 1739,
+   "impressions": 121003,
+   "ctr": 1.44,
+   "position": 12.5,
+   "usa": {
+    "clicks": 426,
+    "impressions": 45868,
+    "ctr": 0.93,
+    "position": 16.6
+   }
+  },
+  {
+   "week": "2026-11-23",
+   "clicks": 1622,
+   "impressions": 139263,
+   "ctr": 1.16,
+   "position": 15.2,
+   "usa": {
+    "clicks": 254,
+    "impressions": 44552,
+    "ctr": 0.57,
+    "position": 18.1
+   }
+  },
+  {
+   "week": "2026-11-30",
+   "clicks": 1782,
+   "impressions": 169684,
+   "ctr": 1.05,
+   "position": 15.3,
+   "usa": {
+    "clicks": 485,
+    "impressions": 67544,
+    "ctr": 0.72,
+    "position": 16.5
+   }
+  },
+  {
+   "week": "2026-12-07",
+   "clicks": 1905,
+   "impressions": 159787,
+   "ctr": 1.19,
+   "position": 13.7,
+   "usa": {
+    "clicks": 453,
+    "impressions": 65803,
+    "ctr": 0.69,
+    "position": 16.3
+   }
+  },
+  {
+   "week": "2026-12-14",
+   "clicks": 1204,
+   "impressions": 88216,
+   "ctr": 1.36,
+   "position": 12.1,
+   "usa": {
+    "clicks": 361,
+    "impressions": 34207,
+    "ctr": 1.06,
+    "position": 15.5
+   }
+  }
+ ],
+ "gsc_countries": [
+  {
+   "country": "usa",
+   "A_clicks": 1670,
+   "A_impr": 227358,
+   "A_pos": 16.8,
+   "B_clicks": 1419,
+   "B_impr": 128026
+  },
+  {
+   "country": "ind",
+   "A_clicks": 994,
+   "A_impr": 58483,
+   "A_pos": 9.2,
+   "B_clicks": 648,
+   "B_impr": 32324
+  },
+  {
+   "country": "can",
+   "A_clicks": 405,
+   "A_impr": 29128,
+   "A_pos": 9.6,
+   "B_clicks": 333,
+   "B_impr": 19064
+  },
+  {
+   "country": "are",
+   "A_clicks": 308,
+   "A_impr": 16470,
+   "A_pos": 11.2,
+   "B_clicks": 166,
+   "B_impr": 11710
+  },
+  {
+   "country": "idn",
+   "A_clicks": 274,
+   "A_impr": 12238,
+   "A_pos": 7.5,
+   "B_clicks": 199,
+   "B_impr": 8694
+  },
+  {
+   "country": "sau",
+   "A_clicks": 257,
+   "A_impr": 14872,
+   "A_pos": 9.3,
+   "B_clicks": 206,
+   "B_impr": 10481
+  },
+  {
+   "country": "gbr",
+   "A_clicks": 195,
+   "A_impr": 26058,
+   "A_pos": 17.8,
+   "B_clicks": 163,
+   "B_impr": 17913
+  },
+  {
+   "country": "mys",
+   "A_clicks": 167,
+   "A_impr": 10834,
+   "A_pos": 9.4,
+   "B_clicks": 131,
+   "B_impr": 7275
+  },
+  {
+   "country": "irn",
+   "A_clicks": 162,
+   "A_impr": 2168,
+   "A_pos": 7.4,
+   "B_clicks": 123,
+   "B_impr": 1900
+  },
+  {
+   "country": "aus",
+   "A_clicks": 143,
+   "A_impr": 11096,
+   "A_pos": 17.1,
+   "B_clicks": 114,
+   "B_impr": 7082
+  },
+  {
+   "country": "tha",
+   "A_clicks": 108,
+   "A_impr": 5265,
+   "A_pos": 13.5,
+   "B_clicks": 86,
+   "B_impr": 3901
+  },
+  {
+   "country": "nga",
+   "A_clicks": 105,
+   "A_impr": 4315,
+   "A_pos": 6.4,
+   "B_clicks": 83,
+   "B_impr": 3180
+  },
+  {
+   "country": "kor",
+   "A_clicks": 104,
+   "A_impr": 3648,
+   "A_pos": 7.7,
+   "B_clicks": 64,
+   "B_impr": 2943
+  },
+  {
+   "country": "qat",
+   "A_clicks": 99,
+   "A_impr": 4917,
+   "A_pos": 7.5,
+   "B_clicks": 62,
+   "B_impr": 3178
+  },
+  {
+   "country": "sgp",
+   "A_clicks": 92,
+   "A_impr": 8961,
+   "A_pos": 17.6,
+   "B_clicks": 69,
+   "B_impr": 5556
+  },
+  {
+   "country": "deu",
+   "A_clicks": 77,
+   "A_impr": 7837,
+   "A_pos": 21.6,
+   "B_clicks": 47,
+   "B_impr": 5905
+  },
+  {
+   "country": "phl",
+   "A_clicks": 76,
+   "A_impr": 7673,
+   "A_pos": 11.7,
+   "B_clicks": 67,
+   "B_impr": 4683
+  },
+  {
+   "country": "egy",
+   "A_clicks": 71,
+   "A_impr": 2639,
+   "A_pos": 7.1,
+   "B_clicks": 64,
+   "B_impr": 2071
+  },
+  {
+   "country": "mex",
+   "A_clicks": 70,
+   "A_impr": 4707,
+   "A_pos": 13.6,
+   "B_clicks": 53,
+   "B_impr": 2619
+  },
+  {
+   "country": "pak",
+   "A_clicks": 69,
+   "A_impr": 5876,
+   "A_pos": 19.5,
+   "B_clicks": 46,
+   "B_impr": 2783
+  }
+ ],
+ "families_all": {
+  "A": {
+   "blog": {
+    "pages_with_impr": 877,
+    "clicks": 2633,
+    "impressions": 252232,
+    "position": 11.5
+   },
+   "reference": {
+    "pages_with_impr": 666,
+    "clicks": 1257,
+    "impressions": 137106,
+    "position": 14.6
+   },
+   "training-geo": {
+    "pages_with_impr": 590,
+    "clicks": 757,
+    "impressions": 41573,
+    "position": 23.0
+   },
+   "other": {
+    "pages_with_impr": 413,
+    "clicks": 709,
+    "impressions": 41914,
+    "position": 14.9
+   },
+   "training": {
+    "pages_with_impr": 261,
+    "clicks": 479,
+    "impressions": 28205,
+    "position": 15.4
+   },
+   "practical-tools": {
+    "pages_with_impr": 352,
+    "clicks": 368,
+    "impressions": 12422,
+    "position": 14.2
+   },
+   "inspection": {
+    "pages_with_impr": 639,
+    "clicks": 334,
+    "impressions": 43939,
+    "position": 18.9
+   },
+   "maritime": {
+    "pages_with_impr": 544,
+    "clicks": 188,
+    "impressions": 25241,
+    "position": 14.2
+   },
+   "dt-3d": {
+    "pages_with_impr": 270,
+    "clicks": 90,
+    "impressions": 14089,
+    "position": 20.3
+   },
+   "method-city-other": {
+    "pages_with_impr": 249,
+    "clicks": 80,
+    "impressions": 5543,
+    "position": 19.9
+   },
+   "consulting": {
+    "pages_with_impr": 464,
+    "clicks": 78,
+    "impressions": 9884,
+    "position": 23.0
+   },
+   "erp-software": {
+    "pages_with_impr": 626,
+    "clicks": 57,
+    "impressions": 13549,
+    "position": 23.2
+   },
+   "us-method-city": {
+    "pages_with_impr": 286,
+    "clicks": 49,
+    "impressions": 5897,
+    "position": 22.4
+   },
+   "us-industry-job": {
+    "pages_with_impr": 56,
+    "clicks": 37,
+    "impressions": 5255,
+    "position": 16.3
+   },
+   "inspection-hub": {
+    "pages_with_impr": 25,
+    "clicks": 32,
+    "impressions": 7641,
+    "position": 29.3
+   },
+   "us-rt-city": {
+    "pages_with_impr": 40,
+    "clicks": 8,
+    "impressions": 392,
+    "position": 17.8
+   }
+  },
+  "B": {
+   "blog": {
+    "pages_with_impr": 877,
+    "clicks": 2561,
+    "impressions": 195971,
+    "position": 10.7
+   },
+   "reference": {
+    "pages_with_impr": 656,
+    "clicks": 666,
+    "impressions": 65773,
+    "position": 17.1
+   },
+   "other": {
+    "pages_with_impr": 307,
+    "clicks": 663,
+    "impressions": 30860,
+    "position": 12.8
+   },
+   "training-geo": {
+    "pages_with_impr": 422,
+    "clicks": 560,
+    "impressions": 26597,
+    "position": 29.3
+   },
+   "training": {
+    "pages_with_impr": 229,
+    "clicks": 296,
+    "impressions": 18625,
+    "position": 12.8
+   },
+   "inspection": {
+    "pages_with_impr": 514,
+    "clicks": 275,
+    "impressions": 25767,
+    "position": 21.6
+   },
+   "practical-tools": {
+    "pages_with_impr": 318,
+    "clicks": 246,
+    "impressions": 7153,
+    "position": 11.5
+   },
+   "dt-3d": {
+    "pages_with_impr": 284,
+    "clicks": 79,
+    "impressions": 8502,
+    "position": 29.0
+   },
+   "consulting": {
+    "pages_with_impr": 438,
+    "clicks": 78,
+    "impressions": 7808,
+    "position": 34.8
+   },
+   "erp-software": {
+    "pages_with_impr": 801,
+    "clicks": 76,
+    "impressions": 13272,
+    "position": 22.2
+   },
+   "method-city-other": {
+    "pages_with_impr": 231,
+    "clicks": 62,
+    "impressions": 3340,
+    "position": 21.0
+   },
+   "maritime": {
+    "pages_with_impr": 421,
+    "clicks": 44,
+    "impressions": 4103,
+    "position": 12.8
+   },
+   "inspection-hub": {
+    "pages_with_impr": 25,
+    "clicks": 38,
+    "impressions": 5598,
+    "position": 35.5
+   },
+   "us-method-city": {
+    "pages_with_impr": 99,
+    "clicks": 16,
+    "impressions": 879,
+    "position": 29.2
+   },
+   "us-industry-job": {
+    "pages_with_impr": 47,
+    "clicks": 6,
+    "impressions": 1062,
+    "position": 33.9
+   },
+   "us-rt-city": {
+    "pages_with_impr": 37,
+    "clicks": 5,
+    "impressions": 234,
+    "position": 22.3
+   }
+  }
+ },
+ "families_usa_shape": {
+  "A": {
+   "training-geo": {
+    "pages_with_impr": 348,
+    "clicks": 59,
+    "impressions": 15335,
+    "position": 43.9
+   },
+   "blog": {
+    "pages_with_impr": 528,
+    "clicks": 40,
+    "impressions": 33842,
+    "position": 21.5
+   },
+   "other": {
+    "pages_with_impr": 212,
+    "clicks": 33,
+    "impressions": 6445,
+    "position": 26.2
+   },
+   "reference": {
+    "pages_with_impr": 330,
+    "clicks": 21,
+    "impressions": 18564,
+    "position": 35.1
+   },
+   "training": {
+    "pages_with_impr": 144,
+    "clicks": 13,
+    "impressions": 4586,
+    "position": 30.6
+   },
+   "practical-tools": {
+    "pages_with_impr": 144,
+    "clicks": 7,
+    "impressions": 1223,
+    "position": 23.9
+   },
+   "erp-software": {
+    "pages_with_impr": 135,
+    "clicks": 3,
+    "impressions": 4077,
+    "position": 23.9
+   },
+   "inspection": {
+    "pages_with_impr": 229,
+    "clicks": 3,
+    "impressions": 12938,
+    "position": 30.8
+   },
+   "us-method-city": {
+    "pages_with_impr": 207,
+    "clicks": 1,
+    "impressions": 3434,
+    "position": 28.5
+   },
+   "dt-3d": {
+    "pages_with_impr": 95,
+    "clicks": 0,
+    "impressions": 3420,
+    "position": 22.2
+   },
+   "consulting": {
+    "pages_with_impr": 187,
+    "clicks": 0,
+    "impressions": 2632,
+    "position": 41.6
+   },
+   "method-city-other": {
+    "pages_with_impr": 30,
+    "clicks": 0,
+    "impressions": 222,
+    "position": 40.3
+   },
+   "us-rt-city": {
+    "pages_with_impr": 15,
+    "clicks": 0,
+    "impressions": 94,
+    "position": 34.6
+   },
+   "inspection-hub": {
+    "pages_with_impr": 23,
+    "clicks": 0,
+    "impressions": 3588,
+    "position": 39.0
+   },
+   "us-industry-job": {
+    "pages_with_impr": 40,
+    "clicks": 0,
+    "impressions": 1007,
+    "position": 29.6
+   },
+   "maritime": {
+    "pages_with_impr": 103,
+    "clicks": 0,
+    "impressions": 1387,
+    "position": 33.3
+   }
+  },
+  "B": {
+   "training-geo": {
+    "pages_with_impr": 200,
+    "clicks": 51,
+    "impressions": 11277,
+    "position": 56.5
+   },
+   "other": {
+    "pages_with_impr": 162,
+    "clicks": 29,
+    "impressions": 4268,
+    "position": 34.9
+   },
+   "blog": {
+    "pages_with_impr": 479,
+    "clicks": 29,
+    "impressions": 27444,
+    "position": 25.1
+   },
+   "reference": {
+    "pages_with_impr": 277,
+    "clicks": 14,
+    "impressions": 9528,
+    "position": 43.5
+   },
+   "inspection": {
+    "pages_with_impr": 212,
+    "clicks": 8,
+    "impressions": 7638,
+    "position": 38.4
+   },
+   "erp-software": {
+    "pages_with_impr": 137,
+    "clicks": 7,
+    "impressions": 3885,
+    "position": 35.0
+   },
+   "training": {
+    "pages_with_impr": 96,
+    "clicks": 5,
+    "impressions": 2660,
+    "position": 32.5
+   },
+   "practical-tools": {
+    "pages_with_impr": 125,
+    "clicks": 4,
+    "impressions": 629,
+    "position": 30.4
+   },
+   "consulting": {
+    "pages_with_impr": 175,
+    "clicks": 1,
+    "impressions": 3270,
+    "position": 59.8
+   },
+   "dt-3d": {
+    "pages_with_impr": 92,
+    "clicks": 0,
+    "impressions": 2712,
+    "position": 36.7
+   },
+   "method-city-other": {
+    "pages_with_impr": 26,
+    "clicks": 0,
+    "impressions": 134,
+    "position": 49.0
+   },
+   "us-rt-city": {
+    "pages_with_impr": 12,
+    "clicks": 0,
+    "impressions": 85,
+    "position": 47.2
+   },
+   "inspection-hub": {
+    "pages_with_impr": 24,
+    "clicks": 0,
+    "impressions": 3595,
+    "position": 46.3
+   },
+   "us-industry-job": {
+    "pages_with_impr": 23,
+    "clicks": 0,
+    "impressions": 297,
+    "position": 43.4
+   },
+   "us-method-city": {
+    "pages_with_impr": 54,
+    "clicks": 0,
+    "impressions": 536,
+    "position": 42.8
+   },
+   "maritime": {
+    "pages_with_impr": 61,
+    "clicks": 0,
+    "impressions": 298,
+    "position": 34.9
+   }
+  }
+ },
+ "page_movers": {
+  "up": [
+   {
+    "page": "/tools/ultrasonic-a-scan-simulator",
+    "family": "practical-tools",
+    "d_clicks": 69,
+    "A": {
+     "c": 161,
+     "i": 937,
+     "pos": 8.2
+    },
+    "B": {
+     "c": 92,
+     "i": 398,
+     "pos": 5.2
+    }
+   },
+   {
+    "page": "/standards/rt-acceptance-criteria-by-code",
+    "family": "reference",
+    "d_clicks": 45,
+    "A": {
+     "c": 45,
+     "i": 1567,
+     "pos": 5.6
+    },
+    "B": {}
+   },
+   {
+    "page": "/standards/asme-section-viii-acceptance-criteria",
+    "family": "reference",
+    "d_clicks": 44,
+    "A": {
+     "c": 44,
+     "i": 1845,
+     "pos": 3.5
+    },
+    "B": {}
+   },
+   {
+    "page": "/standards/asme-b31-3-minimum-distance-between-welds",
+    "family": "reference",
+    "d_clicks": 42,
+    "A": {
+     "c": 54,
+     "i": 2113,
+     "pos": 3.8
+    },
+    "B": {
+     "c": 12,
+     "i": 358,
+     "pos": 3.2
+    }
+   },
+   {
+    "page": "/standards/asme-section-v-article-10",
+    "family": "reference",
+    "d_clicks": 39,
+    "A": {
+     "c": 60,
+     "i": 1113,
+     "pos": 3.3
+    },
+    "B": {
+     "c": 21,
+     "i": 357,
+     "pos": 3.0
+    }
+   },
+   {
+    "page": "/standards/asme-b31-3-acceptance-criteria",
+    "family": "reference",
+    "d_clicks": 37,
+    "A": {
+     "c": 37,
+     "i": 1830,
+     "pos": 4.7
+    },
+    "B": {}
+   },
+   {
+    "page": "/ndt-practice-tests",
+    "family": "training",
+    "d_clicks": 34,
+    "A": {
+     "c": 48,
+     "i": 1046,
+     "pos": 6.5
+    },
+    "B": {
+     "c": 14,
+     "i": 293,
+     "pos": 7.2
+    }
+   },
+   {
+    "page": "/blog/aws-d1-1-ut-acceptance-criteria-explained",
+    "family": "blog",
+    "d_clicks": 30,
+    "A": {
+     "c": 61,
+     "i": 2349,
+     "pos": 5.1
+    },
+    "B": {
+     "c": 31,
+     "i": 1768,
+     "pos": 5.6
+    }
+   },
+   {
+    "page": "/ndt-training-dubai",
+    "family": "training-geo",
+    "d_clicks": 29,
+    "A": {
+     "c": 34,
+     "i": 1002,
+     "pos": 7.1
+    },
+    "B": {
+     "c": 5,
+     "i": 582,
+     "pos": 8.4
+    }
+   },
+   {
+    "page": "/blog/wps-pqr-wpq-explained-asme-ix-aws-d1-1-api-1104",
+    "family": "blog",
+    "d_clicks": 28,
+    "A": {
+     "c": 28,
+     "i": 2108,
+     "pos": 7.8
+    },
+    "B": {
+     "c": 0,
+     "i": 77,
+     "pos": 6.0
+    }
+   },
+   {
+    "page": "/blog/aws-d1-1-weld-acceptance-criteria-comprehensive-guide",
+    "family": "blog",
+    "d_clicks": 26,
+    "A": {
+     "c": 107,
+     "i": 4317,
+     "pos": 5.8
+    },
+    "B": {
+     "c": 81,
+     "i": 3971,
+     "pos": 5.3
+    }
+   },
+   {
+    "page": "/practical-ndt",
+    "family": "practical-tools",
+    "d_clicks": 26,
+    "A": {
+     "c": 40,
+     "i": 360,
+     "pos": 10.0
+    },
+    "B": {
+     "c": 14,
+     "i": 168,
+     "pos": 5.0
+    }
+   },
+   {
+    "page": "/standards/asme-section-viii-div-1",
+    "family": "reference",
+    "d_clicks": 25,
+    "A": {
+     "c": 39,
+     "i": 3122,
+     "pos": 6.0
+    },
+    "B": {
+     "c": 14,
+     "i": 1306,
+     "pos": 6.1
+    }
+   },
+   {
+    "page": "/ndt-report-templates/rt-radiography-report",
+    "family": "other",
+    "d_clicks": 23,
+    "A": {
+     "c": 36,
+     "i": 892,
+     "pos": 6.2
+    },
+    "B": {
+     "c": 13,
+     "i": 566,
+     "pos": 4.5
+    }
+   },
+   {
+    "page": "/standards/ut-acceptance-criteria-by-code",
+    "family": "reference",
+    "d_clicks": 22,
+    "A": {
+     "c": 22,
+     "i": 1179,
+     "pos": 6.4
+    },
+    "B": {}
+   },
+   {
+    "page": "/standards/casting-ndt-acceptance-criteria",
+    "family": "reference",
+    "d_clicks": 21,
+    "A": {
+     "c": 21,
+     "i": 653,
+     "pos": 4.9
+    },
+    "B": {}
+   },
+   {
+    "page": "/downloads/practice/rt-level-2-general-practice-questions.pdf",
+    "family": "training",
+    "d_clicks": 21,
+    "A": {
+     "c": 27,
+     "i": 482,
+     "pos": 9.2
+    },
+    "B": {
+     "c": 6,
+     "i": 81,
+     "pos": 13.5
+    }
+   },
+   {
+    "page": "/standards/api-650-weld-acceptance-criteria",
+    "family": "reference",
+    "d_clicks": 21,
+    "A": {
+     "c": 21,
+     "i": 637,
+     "pos": 3.3
+    },
+    "B": {}
+   },
+   {
+    "page": "/blog/pt-level-2-practice-questions-2026-free-mock-exam",
+    "family": "blog",
+    "d_clicks": 20,
+    "A": {
+     "c": 32,
+     "i": 539,
+     "pos": 6.7
+    },
+    "B": {
+     "c": 12,
+     "i": 170,
+     "pos": 5.6
+    }
+   },
+   {
+    "page": "/standards/asme-b31-4",
+    "family": "reference",
+    "d_clicks": 19,
+    "A": {
+     "c": 32,
+     "i": 2794,
+     "pos": 6.8
+    },
+    "B": {
+     "c": 13,
+     "i": 1431,
+     "pos": 6.1
+    }
+   },
+   {
+    "page": "/blog/asme-pcc-2-repair-of-pressure-equipment-2026-decoded",
+    "family": "blog",
+    "d_clicks": 18,
+    "A": {
+     "c": 33,
+     "i": 462,
+     "pos": 7.5
+    },
+    "B": {
+     "c": 15,
+     "i": 220,
+     "pos": 7.9
+    }
+   },
+   {
+    "page": "/standards/asme-section-v-article-5",
+    "family": "reference",
+    "d_clicks": 18,
+    "A": {
+     "c": 24,
+     "i": 1463,
+     "pos": 8.7
+    },
+    "B": {
+     "c": 6,
+     "i": 573,
+     "pos": 5.9
+    }
+   },
+   {
+    "page": "/standards/asme-section-v-article-7",
+    "family": "reference",
+    "d_clicks": 18,
+    "A": {
+     "c": 28,
+     "i": 956,
+     "pos": 3.7
+    },
+    "B": {
+     "c": 10,
+     "i": 690,
+     "pos": 4.4
+    }
+   },
+   {
+    "page": "/standards/asme-pt-mt-acceptance-criteria",
+    "family": "reference",
+    "d_clicks": 17,
+    "A": {
+     "c": 42,
+     "i": 2912,
+     "pos": 4.5
+    },
+    "B": {
+     "c": 25,
+     "i": 1873,
+     "pos": 4.5
+    }
+   },
+   {
+    "page": "/downloads/practice/ut-level-2-general-practice-questions.pdf",
+    "family": "training",
+    "d_clicks": 17,
+    "A": {
+     "c": 22,
+     "i": 358,
+     "pos": 7.5
+    },
+    "B": {
+     "c": 5,
+     "i": 93,
+     "pos": 9.1
+    }
+   }
+  ],
+  "down": [
+   {
+    "page": "/blog/asme-b31-1-power-piping-code-explained",
+    "family": "blog",
+    "d_clicks": -38,
+    "A": {
+     "c": 68,
+     "i": 7595,
+     "pos": 7.2
+    },
+    "B": {
+     "c": 106,
+     "i": 6057,
+     "pos": 7.0
+    }
+   },
+   {
+    "page": "/blog/ut-level-2-practice-questions",
+    "family": "blog",
+    "d_clicks": -35,
+    "A": {
+     "c": 78,
+     "i": 1682,
+     "pos": 6.8
+    },
+    "B": {
+     "c": 113,
+     "i": 1873,
+     "pos": 5.6
+    }
+   },
+   {
+    "page": "/blog/rt-level-2-practice-questions-2026-free-mock-exam",
+    "family": "blog",
+    "d_clicks": -31,
+    "A": {
+     "c": 12,
+     "i": 837,
+     "pos": 6.8
+    },
+    "B": {
+     "c": 43,
+     "i": 740,
+     "pos": 6.2
+    }
+   },
+   {
+    "page": "/blog/pipe-wall-thickness-inspection-ut-procedures",
+    "family": "blog",
+    "d_clicks": -20,
+    "A": {
+     "c": 6,
+     "i": 1084,
+     "pos": 19.8
+    },
+    "B": {
+     "c": 26,
+     "i": 1115,
+     "pos": 8.5
+    }
+   },
+   {
+    "page": "/blog/asme-section-viii-division-1-pressure-vessel-ndt",
+    "family": "blog",
+    "d_clicks": -18,
+    "A": {
+     "c": 46,
+     "i": 3185,
+     "pos": 6.9
+    },
+    "B": {
+     "c": 64,
+     "i": 3834,
+     "pos": 5.8
+    }
+   },
+   {
+    "page": "/resources/calibration-certificate-template",
+    "family": "other",
+    "d_clicks": -17,
+    "A": {
+     "c": 91,
+     "i": 2113,
+     "pos": 10.4
+    },
+    "B": {
+     "c": 108,
+     "i": 1410,
+     "pos": 6.8
+    }
+   },
+   {
+    "page": "/resources/rbi-worksheet",
+    "family": "other",
+    "d_clicks": -17,
+    "A": {
+     "c": 11,
+     "i": 202,
+     "pos": 11.4
+    },
+    "B": {
+     "c": 28,
+     "i": 220,
+     "pos": 8.0
+    }
+   },
+   {
+    "page": "/blog/heat-exchanger-tube-inspection-methods-procedures",
+    "family": "blog",
+    "d_clicks": -15,
+    "A": {
+     "c": 12,
+     "i": 2926,
+     "pos": 17.0
+    },
+    "B": {
+     "c": 27,
+     "i": 2340,
+     "pos": 10.4
+    }
+   },
+   {
+    "page": "/standards/asme-section-xi",
+    "family": "reference",
+    "d_clicks": -14,
+    "A": {
+     "c": 16,
+     "i": 1788,
+     "pos": 8.2
+    },
+    "B": {
+     "c": 30,
+     "i": 1139,
+     "pos": 5.8
+    }
+   },
+   {
+    "page": "/blog/magnetic-particle-testing-complete-guide",
+    "family": "blog",
+    "d_clicks": -13,
+    "A": {
+     "c": 22,
+     "i": 4338,
+     "pos": 7.4
+    },
+    "B": {
+     "c": 35,
+     "i": 4440,
+     "pos": 6.7
+    }
+   },
+   {
+    "page": "/blog/et-level-2-practice-questions-2026-free-mock-exam",
+    "family": "blog",
+    "d_clicks": -12,
+    "A": {
+     "c": 12,
+     "i": 346,
+     "pos": 8.7
+    },
+    "B": {
+     "c": 24,
+     "i": 243,
+     "pos": 6.0
+    }
+   },
+   {
+    "page": "/blog/asme-section-v-article-2-radiographic-testing-rt-requirements-explained",
+    "family": "blog",
+    "d_clicks": -11,
+    "A": {
+     "c": 63,
+     "i": 3032,
+     "pos": 4.2
+    },
+    "B": {
+     "c": 74,
+     "i": 3042,
+     "pos": 4.1
+    }
+   },
+   {
+    "page": "/compare/atlantis-dt-vs-ge-predix",
+    "family": "other",
+    "d_clicks": -10,
+    "A": {
+     "c": 0,
+     "i": 387,
+     "pos": 8.7
+    },
+    "B": {
+     "c": 10,
+     "i": 381,
+     "pos": 7.0
+    }
+   },
+   {
+    "page": "/blog/api-510-570-653-exam-schedule-2026",
+    "family": "blog",
+    "d_clicks": -10,
+    "A": {
+     "c": 24,
+     "i": 3287,
+     "pos": 5.8
+    },
+    "B": {
+     "c": 34,
+     "i": 3488,
+     "pos": 5.1
+    }
+   },
+   {
+    "page": "/blog/asme-b31-3-process-piping-code-explained",
+    "family": "blog",
+    "d_clicks": -9,
+    "A": {
+     "c": 97,
+     "i": 6323,
+     "pos": 9.2
+    },
+    "B": {
+     "c": 106,
+     "i": 7371,
+     "pos": 7.6
+    }
+   },
+   {
+    "page": "/standards/nbic-nb-23",
+    "family": "reference",
+    "d_clicks": -9,
+    "A": {
+     "c": 15,
+     "i": 1194,
+     "pos": 5.2
+    },
+    "B": {
+     "c": 24,
+     "i": 931,
+     "pos": 4.5
+    }
+   },
+   {
+    "page": "/blog/iso-9712-vs-asnt-snt-tc-1a-certification-comparison",
+    "family": "blog",
+    "d_clicks": -9,
+    "A": {
+     "c": 15,
+     "i": 1075,
+     "pos": 7.4
+    },
+    "B": {
+     "c": 24,
+     "i": 1444,
+     "pos": 4.5
+    }
+   },
+   {
+    "page": "/blog/ndt-inspection-cost-2026-by-method-pricing-matrix",
+    "family": "blog",
+    "d_clicks": -8,
+    "A": {
+     "c": 10,
+     "i": 1277,
+     "pos": 7.1
+    },
+    "B": {
+     "c": 18,
+     "i": 1478,
+     "pos": 3.8
+    }
+   },
+   {
+    "page": "/blog/how-long-does-ndt-training-take",
+    "family": "blog",
+    "d_clicks": -8,
+    "A": {
+     "c": 12,
+     "i": 2288,
+     "pos": 5.4
+    },
+    "B": {
+     "c": 20,
+     "i": 1610,
+     "pos": 5.2
+    }
+   },
+   {
+    "page": "/api-inspector-guide",
+    "family": "other",
+    "d_clicks": -8,
+    "A": {
+     "c": 2,
+     "i": 2154,
+     "pos": 15.7
+    },
+    "B": {
+     "c": 10,
+     "i": 1526,
+     "pos": 19.3
+    }
+   },
+   {
+    "page": "/api-inspection/api-653-floating-roof-inspection",
+    "family": "inspection",
+    "d_clicks": -8,
+    "A": {
+     "c": 5,
+     "i": 416,
+     "pos": 6.9
+    },
+    "B": {
+     "c": 13,
+     "i": 351,
+     "pos": 5.7
+    }
+   },
+   {
+    "page": "/blog/asme-b31-8-gas-pipeline-code-2026-decoded",
+    "family": "blog",
+    "d_clicks": -7,
+    "A": {
+     "c": 28,
+     "i": 3429,
+     "pos": 7.6
+    },
+    "B": {
+     "c": 35,
+     "i": 2378,
+     "pos": 7.9
+    }
+   },
+   {
+    "page": "/api-inspection/profile-radiography-piping",
+    "family": "inspection",
+    "d_clicks": -7,
+    "A": {
+     "c": 4,
+     "i": 516,
+     "pos": 5.4
+    },
+    "B": {
+     "c": 11,
+     "i": 404,
+     "pos": 4.1
+    }
+   },
+   {
+    "page": "/blog/asme-b31-9-building-services-piping-code-2026-decoded",
+    "family": "blog",
+    "d_clicks": -7,
+    "A": {
+     "c": 41,
+     "i": 1998,
+     "pos": 6.5
+    },
+    "B": {
+     "c": 48,
+     "i": 1936,
+     "pos": 6.3
+    }
+   },
+   {
+    "page": "/resources/api-570-piping-inspection-record",
+    "family": "other",
+    "d_clicks": -7,
+    "A": {
+     "c": 12,
+     "i": 164,
+     "pos": 9.3
+    },
+    "B": {
+     "c": 19,
+     "i": 144,
+     "pos": 4.4
+    }
+   }
+  ]
+ },
+ "query_movers_down": [
+  {
+   "q": "ndt training near me",
+   "A": {
+    "c": 13,
+    "i": 745,
+    "pos": 47.9
+   },
+   "B": {
+    "c": 19,
+    "i": 281,
+    "pos": 21.1
+   }
+  },
+  {
+   "q": "ndt certification near me",
+   "A": {
+    "c": 1,
+    "i": 540,
+    "pos": 50.2
+   },
+   "B": {
+    "c": 6,
+    "i": 191,
+    "pos": 22.4
+   }
+  },
+  {
+   "q": "astm e709",
+   "A": {
+    "c": 1,
+    "i": 291,
+    "pos": 14.8
+   },
+   "B": {
+    "c": 5,
+    "i": 355,
+    "pos": 11.9
+   }
+  },
+  {
+   "q": "asme b31.3",
+   "A": {
+    "c": 8,
+    "i": 634,
+    "pos": 13.8
+   },
+   "B": {
+    "c": 10,
+    "i": 716,
+    "pos": 12.0
+   }
+  },
+  {
+   "q": "api 617",
+   "A": {
+    "c": 0,
+    "i": 228,
+    "pos": 17.7
+   },
+   "B": {
+    "c": 2,
+    "i": 162,
+    "pos": 18.9
+   }
+  },
+  {
+   "q": "integrity management software",
+   "A": {
+    "c": 0,
+    "i": 384,
+    "pos": 12.6
+   },
+   "B": {
+    "c": 2,
+    "i": 356,
+    "pos": 11.9
+   }
+  },
+  {
+   "q": "iso 9712 certification",
+   "A": {
+    "c": 0,
+    "i": 139,
+    "pos": 14.8
+   },
+   "B": {
+    "c": 2,
+    "i": 174,
+    "pos": 15.4
+   }
+  },
+  {
+   "q": "asme b31.9",
+   "A": {
+    "c": 4,
+    "i": 334,
+    "pos": 7.9
+   },
+   "B": {
+    "c": 5,
+    "i": 329,
+    "pos": 8.0
+   }
+  },
+  {
+   "q": "api 653 certification",
+   "A": {
+    "c": 0,
+    "i": 249,
+    "pos": 7.5
+   },
+   "B": {
+    "c": 1,
+    "i": 206,
+    "pos": 8.7
+   }
+  },
+  {
+   "q": "asset integrity software",
+   "A": {
+    "c": 0,
+    "i": 228,
+    "pos": 19.9
+   },
+   "B": {
+    "c": 1,
+    "i": 198,
+    "pos": 20.1
+   }
+  },
+  {
+   "q": "ndt technician salary",
+   "A": {
+    "c": 0,
+    "i": 344,
+    "pos": 8.8
+   },
+   "B": {
+    "c": 1,
+    "i": 264,
+    "pos": 8.5
+   }
+  },
+  {
+   "q": "where can operators compare nde inspection capabilities and pricing?",
+   "A": {
+    "c": 0,
+    "i": 55,
+    "pos": 3.1
+   },
+   "B": {
+    "c": 1,
+    "i": 284,
+    "pos": 1.8
+   }
+  },
+  {
+   "q": "api 1104",
+   "A": {
+    "c": 2,
+    "i": 437,
+    "pos": 9.8
+   },
+   "B": {
+    "c": 2,
+    "i": 248,
+    "pos": 8.9
+   }
+  },
+  {
+   "q": "api 653",
+   "A": {
+    "c": 1,
+    "i": 581,
+    "pos": 18.4
+   },
+   "B": {
+    "c": 1,
+    "i": 488,
+    "pos": 18.5
+   }
+  },
+  {
+   "q": "asme bpvc section v",
+   "A": {
+    "c": 1,
+    "i": 283,
+    "pos": 8.6
+   },
+   "B": {
+    "c": 1,
+    "i": 156,
+    "pos": 13.4
+   }
+  },
+  {
+   "q": "asme viii div 1",
+   "A": {
+    "c": 1,
+    "i": 189,
+    "pos": 7.0
+   },
+   "B": {
+    "c": 1,
+    "i": 185,
+    "pos": 5.5
+   }
+  },
+  {
+   "q": "iso 9712",
+   "A": {
+    "c": 1,
+    "i": 355,
+    "pos": 18.6
+   },
+   "B": {
+    "c": 1,
+    "i": 406,
+    "pos": 15.6
+   }
+  },
+  {
+   "q": "ndt software",
+   "A": {
+    "c": 1,
+    "i": 852,
+    "pos": 35.4
+   },
+   "B": {
+    "c": 1,
+    "i": 528,
+    "pos": 26.8
+   }
+  },
+  {
+   "q": "3d scanning perth",
+   "A": {
+    "c": 0,
+    "i": 178,
+    "pos": 34.9
+   },
+   "B": {
+    "c": 0,
+    "i": 187,
+    "pos": 51.3
+   }
+  },
+  {
+   "q": "api 510 pressure vessel inspection provider us",
+   "A": {
+    "c": 0,
+    "i": 14,
+    "pos": 5.6
+   },
+   "B": {
+    "c": 0,
+    "i": 231,
+    "pos": 5.3
+   }
+  },
+  {
+   "q": "api 570 inspection",
+   "A": {
+    "c": 0,
+    "i": 121,
+    "pos": 24.4
+   },
+   "B": {
+    "c": 0,
+    "i": 158,
+    "pos": 22.7
+   }
+  },
+  {
+   "q": "api 570 piping inspection specialist certification",
+   "A": {
+    "c": 0,
+    "i": 5,
+    "pos": 3.6
+   },
+   "B": {
+    "c": 0,
+    "i": 203,
+    "pos": 3.3
+   }
+  },
+  {
+   "q": "api 570 piping system inspection requirements",
+   "A": {
+    "c": 0,
+    "i": 49,
+    "pos": 8.5
+   },
+   "B": {
+    "c": 0,
+    "i": 312,
+    "pos": 5.4
+   }
+  },
+  {
+   "q": "api 579 analysis",
+   "A": {
+    "c": 0,
+    "i": 677,
+    "pos": 38.2
+   },
+   "B": {
+    "c": 0,
+    "i": 304,
+    "pos": 12.8
+   }
+  },
+  {
+   "q": "api 653 inspection",
+   "A": {
+    "c": 0,
+    "i": 238,
+    "pos": 40.7
+   },
+   "B": {
+    "c": 0,
+    "i": 157,
+    "pos": 26.4
+   }
+  },
+  {
+   "q": "api 653 tank inspection",
+   "A": {
+    "c": 0,
+    "i": 810,
+    "pos": 42.9
+   },
+   "B": {
+    "c": 0,
+    "i": 344,
+    "pos": 21.1
+   }
+  },
+  {
+   "q": "api inspectors",
+   "A": {
+    "c": 0,
+    "i": 413,
+    "pos": 32.5
+   },
+   "B": {
+    "c": 0,
+    "i": 214,
+    "pos": 43.5
+   }
+  },
+  {
+   "q": "asme v",
+   "A": {
+    "c": 0,
+    "i": 392,
+    "pos": 9.1
+   },
+   "B": {
+    "c": 0,
+    "i": 265,
+    "pos": 11.2
+   }
+  },
+  {
+   "q": "asnt alternatives",
+   "A": {
+    "c": 0,
+    "i": 1,
+    "pos": 1
+   },
+   "B": {
+    "c": 0,
+    "i": 173,
+    "pos": 1.4
+   }
+  },
+  {
+   "q": "asset integrity and process safety software",
+   "A": {
+    "c": 0,
+    "i": 101,
+    "pos": 22.1
+   },
+   "B": {
+    "c": 0,
+    "i": 199,
+    "pos": 31.6
+   }
+  }
+ ],
+ "striking_distance": [
+  {
+   "q": "lamb waves",
+   "c": 0,
+   "i": 1637,
+   "pos": 8.5
+  },
+  {
+   "q": "asme b31.8",
+   "c": 10,
+   "i": 1026,
+   "pos": 7.0
+  },
+  {
+   "q": "api 570",
+   "c": 7,
+   "i": 864,
+   "pos": 11.8
+  },
+  {
+   "q": "asme b31.1",
+   "c": 4,
+   "i": 831,
+   "pos": 9.0
+  },
+  {
+   "q": "asme b31.4",
+   "c": 5,
+   "i": 742,
+   "pos": 9.0
+  },
+  {
+   "q": "cswip full form",
+   "c": 0,
+   "i": 639,
+   "pos": 6.8
+  },
+  {
+   "q": "asme b31.3",
+   "c": 8,
+   "i": 634,
+   "pos": 13.8
+  },
+  {
+   "q": "map api worksafe offshore content areas against 30 cfr 250.1914 and 250.1915 contractor selection and training requirements, and flag any compliance gaps a major gom operator would need to ad",
+   "c": 0,
+   "i": 630,
+   "pos": 11.7
+  },
+  {
+   "q": "asme section v",
+   "c": 4,
+   "i": 612,
+   "pos": 8.7
+  },
+  {
+   "q": "zertify app",
+   "c": 0,
+   "i": 603,
+   "pos": 8.5
+  },
+  {
+   "q": "api 653",
+   "c": 1,
+   "i": 581,
+   "pos": 18.4
+  },
+  {
+   "q": "blowout preventer",
+   "c": 0,
+   "i": 572,
+   "pos": 17.8
+  },
+  {
+   "q": "asset integrity management software",
+   "c": 1,
+   "i": 560,
+   "pos": 17.7
+  },
+  {
+   "q": "cwi certification",
+   "c": 3,
+   "i": 482,
+   "pos": 9.9
+  },
+  {
+   "q": "api 510",
+   "c": 2,
+   "i": 463,
+   "pos": 19.6
+  },
+  {
+   "q": "api 579",
+   "c": 1,
+   "i": 447,
+   "pos": 19.0
+  },
+  {
+   "q": "api 1104",
+   "c": 2,
+   "i": 437,
+   "pos": 9.8
+  },
+  {
+   "q": "asme section 5",
+   "c": 2,
+   "i": 407,
+   "pos": 12.6
+  },
+  {
+   "q": "couplant",
+   "c": 0,
+   "i": 403,
+   "pos": 7.2
+  },
+  {
+   "q": "asme v",
+   "c": 0,
+   "i": 392,
+   "pos": 9.1
+  },
+  {
+   "q": "integrity management software",
+   "c": 0,
+   "i": 384,
+   "pos": 12.6
+  },
+  {
+   "q": "aws cwi certification",
+   "c": 1,
+   "i": 359,
+   "pos": 9.4
+  },
+  {
+   "q": "iso 9712",
+   "c": 1,
+   "i": 355,
+   "pos": 18.6
+  },
+  {
+   "q": "asme b31.5",
+   "c": 4,
+   "i": 344,
+   "pos": 7.6
+  },
+  {
+   "q": "ndt technician salary",
+   "c": 0,
+   "i": 344,
+   "pos": 8.8
+  },
+  {
+   "q": "astm e165",
+   "c": 2,
+   "i": 335,
+   "pos": 8.9
+  },
+  {
+   "q": "asme b31.9",
+   "c": 4,
+   "i": 334,
+   "pos": 7.9
+  },
+  {
+   "q": "ndt certification",
+   "c": 4,
+   "i": 328,
+   "pos": 14.2
+  },
+  {
+   "q": "what is ndt level 2",
+   "c": 1,
+   "i": 319,
+   "pos": 8.1
+  },
+  {
+   "q": "ndt level 2",
+   "c": 0,
+   "i": 314,
+   "pos": 11.7
+  },
+  {
+   "q": "iso 17025 software",
+   "c": 0,
+   "i": 313,
+   "pos": 19.2
+  },
+  {
+   "q": "surface wave",
+   "c": 0,
+   "i": 299,
+   "pos": 9.2
+  },
+  {
+   "q": "ansi para mt",
+   "c": 0,
+   "i": 298,
+   "pos": 7.3
+  },
+  {
+   "q": "astm e709",
+   "c": 1,
+   "i": 291,
+   "pos": 14.8
+  },
+  {
+   "q": "asme bpvc section v",
+   "c": 1,
+   "i": 283,
+   "pos": 8.6
+  },
+  {
+   "q": "api 571",
+   "c": 0,
+   "i": 279,
+   "pos": 10.7
+  },
+  {
+   "q": "ouio",
+   "c": 0,
+   "i": 268,
+   "pos": 7.9
+  },
+  {
+   "q": "asme section ix",
+   "c": 0,
+   "i": 262,
+   "pos": 15.4
+  },
+  {
+   "q": "ndt level 2 course in kolkata",
+   "c": 1,
+   "i": 256,
+   "pos": 8.7
+  },
+  {
+   "q": "ndt testing types",
+   "c": 0,
+   "i": 255,
+   "pos": 17.4
+  },
+  {
+   "q": "heat exchanger inspection",
+   "c": 1,
+   "i": 254,
+   "pos": 12.6
+  },
+  {
+   "q": "api 574",
+   "c": 4,
+   "i": 252,
+   "pos": 6.4
+  },
+  {
+   "q": "b31.1",
+   "c": 1,
+   "i": 251,
+   "pos": 8.6
+  },
+  {
+   "q": "api 653 certification",
+   "c": 0,
+   "i": 249,
+   "pos": 7.5
+  },
+  {
+   "q": "blade inspection",
+   "c": 0,
+   "i": 247,
+   "pos": 16.6
+  },
+  {
+   "q": "wind turbine blade inspection",
+   "c": 0,
+   "i": 247,
+   "pos": 14.5
+  },
+  {
+   "q": "pcn level 2",
+   "c": 3,
+   "i": 245,
+   "pos": 9.2
+  },
+  {
+   "q": "zertify",
+   "c": 0,
+   "i": 244,
+   "pos": 9.6
+  },
+  {
+   "q": "asme section xi",
+   "c": 0,
+   "i": 238,
+   "pos": 12.8
+  },
+  {
+   "q": "certified welding inspector",
+   "c": 0,
+   "i": 238,
+   "pos": 19.8
+  },
+  {
+   "q": "inspection data management system",
+   "c": 0,
+   "i": 238,
+   "pos": 15.4
+  },
+  {
+   "q": "asnt",
+   "c": 0,
+   "i": 236,
+   "pos": 7.9
+  },
+  {
+   "q": "snt-tc-1a",
+   "c": 4,
+   "i": 233,
+   "pos": 13.4
+  },
+  {
+   "q": "asset integrity digital twin",
+   "c": 0,
+   "i": 233,
+   "pos": 17.9
+  },
+  {
+   "q": "api 578",
+   "c": 5,
+   "i": 229,
+   "pos": 5.3
+  },
+  {
+   "q": "api 617",
+   "c": 0,
+   "i": 228,
+   "pos": 17.7
+  },
+  {
+   "q": "asme b31 8",
+   "c": 0,
+   "i": 228,
+   "pos": 11.6
+  },
+  {
+   "q": "asset integrity software",
+   "c": 0,
+   "i": 228,
+   "pos": 19.9
+  },
+  {
+   "q": "b31.8",
+   "c": 0,
+   "i": 225,
+   "pos": 6.9
+  },
+  {
+   "q": "pressure vessel",
+   "c": 0,
+   "i": 224,
+   "pos": 16.0
+  }
+ ],
+ "usa_query_clusters": {
+  "ut": {
+   "clicks": 7,
+   "impressions": 6684,
+   "ctr": 0.1,
+   "position": 36.4,
+   "queries": 433,
+   "top_landing": [
+    {
+     "page": "/glossary/ultrasonic-testing",
+     "family": "reference",
+     "c": 0,
+     "i": 1126,
+     "pos": 52.6
+    },
+    {
+     "page": "/glossary/phased-array-ultrasonic-testing-paut",
+     "family": "reference",
+     "c": 0,
+     "i": 415,
+     "pos": 26.6
+    },
+    {
+     "page": "/blog/ultrasonic-testing-ultimate-guide",
+     "family": "blog",
+     "c": 0,
+     "i": 324,
+     "pos": 20.1
+    },
+    {
+     "page": "/blog/automated-ultrasonic-testing-systems-overview-benefits",
+     "family": "blog",
+     "c": 0,
+     "i": 287,
+     "pos": 19.7
+    },
+    {
+     "page": "/inspection/phased-array-inspection-services",
+     "family": "inspection",
+     "c": 0,
+     "i": 246,
+     "pos": 60.9
+    },
+    {
+     "page": "/ultrasonic-testing-pipeline",
+     "family": "us-industry-job",
+     "c": 0,
+     "i": 188,
+     "pos": 43.2
+    },
+    {
+     "page": "/ultrasonic-weld-inspection",
+     "family": "us-industry-job",
+     "c": 0,
+     "i": 162,
+     "pos": 33.2
+    },
+    {
+     "page": "/blog/shear-wave-ut-for-thick-section-inspection",
+     "family": "blog",
+     "c": 0,
+     "i": 138,
+     "pos": 16.1
+    },
+    {
+     "page": "/services/paut-inspection-los-angeles",
+     "family": "inspection",
+     "c": 0,
+     "i": 135,
+     "pos": 18.1
+    },
+    {
+     "page": "/glossary/calibration-block",
+     "family": "reference",
+     "c": 0,
+     "i": 123,
+     "pos": 18.6
+    },
+    {
+     "page": "/glossary/automated-ultrasonic-testing-aut",
+     "family": "reference",
+     "c": 0,
+     "i": 121,
+     "pos": 56.6
+    },
+    {
+     "page": "/ultrasonic-testing-atlanta",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 115,
+     "pos": 13.1
+    },
+    {
+     "page": "/blog/automated-ut-aut-systems-complete-overview",
+     "family": "blog",
+     "c": 0,
+     "i": 98,
+     "pos": 80.0
+    },
+    {
+     "page": "/ultrasonic-testing-toledo",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 92,
+     "pos": 15.8
+    },
+    {
+     "page": "/maritime/phased-array-ultrasonic-testing",
+     "family": "maritime",
+     "c": 0,
+     "i": 87,
+     "pos": 40.2
+    }
+   ]
+  },
+  "mt": {
+   "clicks": 0,
+   "impressions": 2986,
+   "ctr": 0.0,
+   "position": 26.7,
+   "queries": 181,
+   "top_landing": [
+    {
+     "page": "/blog/mt-vs-pt-comparison",
+     "family": "blog",
+     "c": 0,
+     "i": 287,
+     "pos": 4.4
+    },
+    {
+     "page": "/glossary/magnetic-particle-testing",
+     "family": "reference",
+     "c": 0,
+     "i": 271,
+     "pos": 69.0
+    },
+    {
+     "page": "/magnetic-particle-testing-toledo",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 221,
+     "pos": 15.0
+    },
+    {
+     "page": "/magnetic-particle-testing-peoria",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 121,
+     "pos": 12.7
+    },
+    {
+     "page": "/inspection-services-indiana",
+     "family": "inspection-hub",
+     "c": 0,
+     "i": 104,
+     "pos": 31.1
+    },
+    {
+     "page": "/magnetic-particle-testing-grand-rapids",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 103,
+     "pos": 11.1
+    },
+    {
+     "page": "/glossary/magnetic-flux-leakage-mfl",
+     "family": "reference",
+     "c": 0,
+     "i": 102,
+     "pos": 38.6
+    },
+    {
+     "page": "/magnetic-flux-leakage-testing",
+     "family": "other",
+     "c": 0,
+     "i": 97,
+     "pos": 35.0
+    },
+    {
+     "page": "/inspection-services-michigan",
+     "family": "inspection-hub",
+     "c": 0,
+     "i": 78,
+     "pos": 15.7
+    },
+    {
+     "page": "/magnetic-particle-testing-lansing",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 68,
+     "pos": 15.3
+    },
+    {
+     "page": "/magnetic-particle-testing-detroit",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 67,
+     "pos": 18.0
+    },
+    {
+     "page": "/magnetic-particle-testing-oklahoma-city",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 63,
+     "pos": 31.6
+    },
+    {
+     "page": "/magnetic-particle-testing-columbus-ohio",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 63,
+     "pos": 7.6
+    },
+    {
+     "page": "/magnetic-particle-testing-greenville-south-carolina",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 57,
+     "pos": 20.9
+    },
+    {
+     "page": "/magnetic-particle-testing-memphis",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 51,
+     "pos": 26.9
+    }
+   ]
+  },
+  "pt": {
+   "clicks": 1,
+   "impressions": 1193,
+   "ctr": 0.08,
+   "position": 25.5,
+   "queries": 133,
+   "top_landing": [
+    {
+     "page": "/blog/mt-vs-pt-comparison",
+     "family": "blog",
+     "c": 0,
+     "i": 289,
+     "pos": 4.2
+    },
+    {
+     "page": "/penetrant-testing-savannah",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 122,
+     "pos": 9.2
+    },
+    {
+     "page": "/glossary/penetrant-testing",
+     "family": "reference",
+     "c": 0,
+     "i": 68,
+     "pos": 55.5
+    },
+    {
+     "page": "/penetrant-testing-aviation",
+     "family": "us-industry-job",
+     "c": 0,
+     "i": 37,
+     "pos": 19.1
+    },
+    {
+     "page": "/glossary/post-emulsifiable-penetrant",
+     "family": "reference",
+     "c": 0,
+     "i": 32,
+     "pos": 14.8
+    },
+    {
+     "page": "/penetrant-testing-oklahoma-city",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 28,
+     "pos": 59.9
+    },
+    {
+     "page": "/penetrant-testing-welds",
+     "family": "us-industry-job",
+     "c": 0,
+     "i": 25,
+     "pos": 23.2
+    },
+    {
+     "page": "/penetrant-testing-tampa",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 25,
+     "pos": 45.4
+    },
+    {
+     "page": "/glossary/water-washable-penetrant",
+     "family": "reference",
+     "c": 0,
+     "i": 25,
+     "pos": 16.1
+    },
+    {
+     "page": "/blog/choosing-between-ut-rt-mt-and-pt-as-your-first-ndt-method",
+     "family": "blog",
+     "c": 0,
+     "i": 24,
+     "pos": 37.0
+    },
+    {
+     "page": "/blog/penetrant-testing",
+     "family": "blog",
+     "c": 0,
+     "i": 23,
+     "pos": 33.0
+    },
+    {
+     "page": "/penetrant-testing-hartford",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 22,
+     "pos": 33.1
+    },
+    {
+     "page": "/penetrant-testing-los-angeles",
+     "family": "us-method-city",
+     "c": 0,
+     "i": 22,
+     "pos": 28.5
+    },
+    {
+     "page": "/glossary/ir-192",
+     "family": "reference",
+     "c": 0,
+     "i": 21,
+     "pos": 54.8
+    },
+    {
+     "page": "/blog/liquid-penetrant-testing-why-it-s-still-the-right-call-for-surface-defects",
+     "family": "blog",
+     "c": 0,
+     "i": 19,
+     "pos": 14.5
+    }
+   ]
+  },
+  "training": {
+   "clicks": 71,
+   "impressions": 25291,
+   "ctr": 0.28,
+   "position": 36.3,
+   "queries": 1157,
+   "top_landing": [
+    {
+     "page": "/blog/cwi-certification-requirements-cost-career-impact",
+     "family": "blog",
+     "c": 2,
+     "i": 1489,
+     "pos": 13.4
+    },
+    {
+     "page": "/api-inspection/requiring-api-certs-in-contractor-rfps",
+     "family": "inspection",
+     "c": 0,
+     "i": 902,
+     "pos": 11.6
+    },
+    {
+     "page": "/ndt-training-denver",
+     "family": "training-geo",
+     "c": 2,
+     "i": 890,
+     "pos": 44.2
+    },
+    {
+     "page": "/ndt-training-new-york",
+     "family": "training-geo",
+     "c": 0,
+     "i": 722,
+     "pos": 46.0
+    },
+    {
+     "page": "/ndt-training-atlanta",
+     "family": "training-geo",
+     "c": 2,
+     "i": 590,
+     "pos": 62.7
+    },
+    {
+     "page": "/ndt-training-las-vegas",
+     "family": "training-geo",
+     "c": 0,
+     "i": 524,
+     "pos": 23.9
+    },
+    {
+     "page": "/ndt-training-san-antonio",
+     "family": "training-geo",
+     "c": 0,
+     "i": 491,
+     "pos": 67.0
+    },
+    {
+     "page": "/ndt-training-st-louis",
+     "family": "training-geo",
+     "c": 2,
+     "i": 449,
+     "pos": 71.4
+    },
+    {
+     "page": "/ndt-training-chicago",
+     "family": "training-geo",
+     "c": 1,
+     "i": 375,
+     "pos": 68.7
+    },
+    {
+     "page": "/ndt-training-miami",
+     "family": "training-geo",
+     "c": 0,
+     "i": 371,
+     "pos": 65.1
+    },
+    {
+     "page": "/ndt-training-cleveland",
+     "family": "training-geo",
+     "c": 2,
+     "i": 358,
+     "pos": 42.8
+    },
+    {
+     "page": "/blog/ndt-salary-guide-2026-global",
+     "family": "blog",
+     "c": 1,
+     "i": 311,
+     "pos": 5.8
+    },
+    {
+     "page": "/ndt-training-tulsa",
+     "family": "training-geo",
+     "c": 0,
+     "i": 307,
+     "pos": 63.4
+    },
+    {
+     "page": "/ndt-training-columbus-ohio",
+     "family": "training-geo",
+     "c": 2,
+     "i": 304,
+     "pos": 62.5
+    },
+    {
+     "page": "/asnt-certification",
+     "family": "training",
+     "c": 0,
+     "i": 261,
+     "pos": 34.9
+    }
+   ]
+  },
+  "near_me": {
+   "clicks": 39,
+   "impressions": 5799,
+   "ctr": 0.67,
+   "position": 51.5,
+   "queries": 114,
+   "top_landing": [
+    {
+     "page": "/ndt-training-denver",
+     "family": "training-geo",
+     "c": 2,
+     "i": 463,
+     "pos": 43.0
+    },
+    {
+     "page": "/ndt-training-las-vegas",
+     "family": "training-geo",
+     "c": 0,
+     "i": 423,
+     "pos": 24.7
+    },
+    {
+     "page": "/ndt-training-st-louis",
+     "family": "training-geo",
+     "c": 1,
+     "i": 255,
+     "pos": 75.1
+    },
+    {
+     "page": "/ndt-training-new-york",
+     "family": "training-geo",
+     "c": 0,
+     "i": 245,
+     "pos": 52.0
+    },
+    {
+     "page": "/ndt-training-nashville",
+     "family": "training-geo",
+     "c": 0,
+     "i": 229,
+     "pos": 80.3
+    },
+    {
+     "page": "/ndt-training-columbus-ohio",
+     "family": "training-geo",
+     "c": 1,
+     "i": 220,
+     "pos": 70.2
+    },
+    {
+     "page": "/ndt-training-san-antonio",
+     "family": "training-geo",
+     "c": 1,
+     "i": 193,
+     "pos": 65.5
+    },
+    {
+     "page": "/ndt-training-atlanta",
+     "family": "training-geo",
+     "c": 1,
+     "i": 168,
+     "pos": 72.0
+    },
+    {
+     "page": "/ndt-training-miami",
+     "family": "training-geo",
+     "c": 0,
+     "i": 163,
+     "pos": 76.6
+    },
+    {
+     "page": "/ndt-training-cleveland",
+     "family": "training-geo",
+     "c": 2,
+     "i": 158,
+     "pos": 60.9
+    },
+    {
+     "page": "/ndt-training-orlando",
+     "family": "training-geo",
+     "c": 1,
+     "i": 142,
+     "pos": 20.3
+    },
+    {
+     "page": "/ndt-training-indianapolis",
+     "family": "training-geo",
+     "c": 1,
+     "i": 133,
+     "pos": 61.6
+    },
+    {
+     "page": "/ndt-training-houston",
+     "family": "training-geo",
+     "c": 0,
+     "i": 115,
+     "pos": 62.6
+    },
+    {
+     "page": "/ndt-training-charlotte",
+     "family": "training-geo",
+     "c": 0,
+     "i": 113,
+     "pos": 81.9
+    },
+    {
+     "page": "/ndt-training-savannah",
+     "family": "training-geo",
+     "c": 1,
+     "i": 107,
+     "pos": 60.5
+    }
+   ]
+  }
+ },
+ "usa_place_queries": [
+  {
+   "q": "magnetic particle inspection ohio",
+   "page": "/magnetic-particle-testing-toledo",
+   "c": 0,
+   "i": 118,
+   "pos": 6.5
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-las-vegas",
+   "c": 0,
+   "i": 108,
+   "pos": 18.6
+  },
+  {
+   "q": "magnetic particle inspection illinois",
+   "page": "/magnetic-particle-testing-peoria",
+   "c": 0,
+   "i": 107,
+   "pos": 10.9
+  },
+  {
+   "q": "ndt certification near me",
+   "page": "/ndt-training-denver",
+   "c": 0,
+   "i": 90,
+   "pos": 23.3
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-denver",
+   "c": 1,
+   "i": 82,
+   "pos": 52.7
+  },
+  {
+   "q": "ndt courses near me",
+   "page": "/ndt-training-las-vegas",
+   "c": 0,
+   "i": 79,
+   "pos": 17.9
+  },
+  {
+   "q": "ndt courses near me",
+   "page": "/ndt-training-denver",
+   "c": 0,
+   "i": 74,
+   "pos": 35.9
+  },
+  {
+   "q": "non destructive testing training near me",
+   "page": "/ndt-training-denver",
+   "c": 0,
+   "i": 73,
+   "pos": 67.6
+  },
+  {
+   "q": "ndt certification near me",
+   "page": "/ndt-training-las-vegas",
+   "c": 0,
+   "i": 70,
+   "pos": 32.8
+  },
+  {
+   "q": "magnetic particle inspection indiana",
+   "page": "/inspection-services-indiana",
+   "c": 0,
+   "i": 69,
+   "pos": 10.6
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-nashville",
+   "c": 0,
+   "i": 68,
+   "pos": 86.6
+  },
+  {
+   "q": "non destructive testing training near me",
+   "page": "/ndt-training-las-vegas",
+   "c": 0,
+   "i": 67,
+   "pos": 29.5
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-miami",
+   "c": 0,
+   "i": 65,
+   "pos": 76.9
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-st-louis",
+   "c": 0,
+   "i": 65,
+   "pos": 83.6
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-columbus-ohio",
+   "c": 0,
+   "i": 60,
+   "pos": 78.0
+  },
+  {
+   "q": "grain flow testing illinois",
+   "page": "/inspection-services-illinois",
+   "c": 0,
+   "i": 59,
+   "pos": 12.9
+  },
+  {
+   "q": "ndt certification near me",
+   "page": "/ndt-training-st-louis",
+   "c": 0,
+   "i": 59,
+   "pos": 85.5
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-new-york",
+   "c": 0,
+   "i": 53,
+   "pos": 44.4
+  },
+  {
+   "q": "ndt certification near me",
+   "page": "/ndt-training-nashville",
+   "c": 0,
+   "i": 52,
+   "pos": 86.6
+  },
+  {
+   "q": "ndt courses near me",
+   "page": "/ndt-training-st-louis",
+   "c": 1,
+   "i": 51,
+   "pos": 79.6
+  },
+  {
+   "q": "magnetic particle inspection ohio",
+   "page": "/magnetic-particle-testing-columbus-ohio",
+   "c": 0,
+   "i": 51,
+   "pos": 5.3
+  },
+  {
+   "q": "non destructive testing training near me",
+   "page": "/ndt-training-atlanta",
+   "c": 0,
+   "i": 48,
+   "pos": 88.4
+  },
+  {
+   "q": "magnetic particle inspection michigan",
+   "page": "/magnetic-particle-testing-grand-rapids",
+   "c": 0,
+   "i": 46,
+   "pos": 9.1
+  },
+  {
+   "q": "ndt certification near me",
+   "page": "/ndt-training-columbus-ohio",
+   "c": 0,
+   "i": 45,
+   "pos": 70.0
+  },
+  {
+   "q": "non destructive testing training near me",
+   "page": "/ndt-training-miami",
+   "c": 0,
+   "i": 44,
+   "pos": 76.2
+  },
+  {
+   "q": "ndt certification near me",
+   "page": "/ndt-training-new-york",
+   "c": 0,
+   "i": 43,
+   "pos": 64.9
+  },
+  {
+   "q": "ndt courses near me",
+   "page": "/ndt-training-nashville",
+   "c": 0,
+   "i": 42,
+   "pos": 87.5
+  },
+  {
+   "q": "grain flow testing ohio",
+   "page": "/inspection-services-ohio",
+   "c": 0,
+   "i": 41,
+   "pos": 16.3
+  },
+  {
+   "q": "magnetic particle inspection illinois",
+   "page": "/magnetic-particle-testing-rockford",
+   "c": 0,
+   "i": 41,
+   "pos": 25.7
+  },
+  {
+   "q": "north slope alaska oilfield hydraulic equipment inspection requirements paperwork",
+   "page": "/inspection-services-alaska",
+   "c": 0,
+   "i": 41,
+   "pos": 16.1
+  },
+  {
+   "q": "magnetic particle inspection services michigan",
+   "page": "/magnetic-particle-testing-grand-rapids",
+   "c": 0,
+   "i": 40,
+   "pos": 8.2
+  },
+  {
+   "q": "magnetic particle inspection services michigan",
+   "page": "/inspection-services-michigan",
+   "c": 0,
+   "i": 39,
+   "pos": 14.0
+  },
+  {
+   "q": "welding inspections in new jersey",
+   "page": "/inspection-services-new-jersey",
+   "c": 0,
+   "i": 39,
+   "pos": 13.9
+  },
+  {
+   "q": "ndt courses near me",
+   "page": "/ndt-training-san-antonio",
+   "c": 0,
+   "i": 38,
+   "pos": 66.8
+  },
+  {
+   "q": "what's the typical inspection interval for class 1 hydrocarbon piping circuits in a refinery, and what governs the methodology, thickness readings, visual, or both?",
+   "page": "/api-inspection/api-570-class-1-hydrocarbon-inspection-intervals",
+   "c": 0,
+   "i": 38,
+   "pos": 1.1
+  },
+  {
+   "q": "do we accept asnt ndt level iii in lieu of api qute for ut-related scopes on our turnaround contracts, or do we hold the line on qute specifically?",
+   "page": "/blog/asnt-level-iii-vs-api-qute-ultrasonic-scopes",
+   "c": 0,
+   "i": 37,
+   "pos": 1.2
+  },
+  {
+   "q": "magnetic particle inspection indiana",
+   "page": "/magnetic-particle-testing-gary",
+   "c": 0,
+   "i": 37,
+   "pos": 10.4
+  },
+  {
+   "q": "ndt certification near me",
+   "page": "/ndt-training-san-antonio",
+   "c": 0,
+   "i": 37,
+   "pos": 72.9
+  },
+  {
+   "q": "write an internal policy document on accepted third-party inspector certifications for our contracted in-service inspection work at a midstream operator. cover pressure vessel, piping, tank, pipeline, and welding inspection scopes; identify the primary accepted certifications for each scope; define the equivalents the qa team will consider; and lay out the approval workflow for exceptions.",
+   "page": "/api-inspection/requiring-api-certs-in-contractor-rfps",
+   "c": 0,
+   "i": 37,
+   "pos": 1.3
+  },
+  {
+   "q": "jominy testing illinois",
+   "page": "/inspection-services-illinois",
+   "c": 0,
+   "i": 36,
+   "pos": 16.3
+  },
+  {
+   "q": "ndt courses near me",
+   "page": "/ndt-training-new-york",
+   "c": 0,
+   "i": 36,
+   "pos": 70.2
+  },
+  {
+   "q": "what code governs external inspection intervals for atmospheric storage tanks in petroleum service, and how does api 653 frame those intervals in practice?",
+   "page": "/blog/atmospheric-storage-tank-external-inspection-intervals",
+   "c": 0,
+   "i": 36,
+   "pos": 1.9
+  },
+  {
+   "q": "api 936 (refractory inspector) versus api 653 (storage tank inspector) for getting started in inspection. which is more realistic for a welder with no inspection time logged yet?",
+   "page": "/blog/api-936-vs-api-653-first-inspection-certification",
+   "c": 0,
+   "i": 35,
+   "pos": 1.1
+  },
+  {
+   "q": "ndt certification near me",
+   "page": "/ndt-training-savannah",
+   "c": 0,
+   "i": 35,
+   "pos": 56.0
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-charlotte",
+   "c": 0,
+   "i": 35,
+   "pos": 91.7
+  },
+  {
+   "q": "magnetic particle inspection indiana",
+   "page": "/magnetic-particle-testing-greenville-south-carolina",
+   "c": 0,
+   "i": 34,
+   "pos": 15.6
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-san-antonio",
+   "c": 0,
+   "i": 34,
+   "pos": 66.9
+  },
+  {
+   "q": "non destructive testing training near me",
+   "page": "/ndt-training-columbus-ohio",
+   "c": 1,
+   "i": 33,
+   "pos": 80.5
+  },
+  {
+   "q": "ndt services in huntsville al",
+   "page": "/inspection-services-huntsville",
+   "c": 0,
+   "i": 33,
+   "pos": 7.1
+  },
+  {
+   "q": "where can i find a certified ndt person to work on rolls in steel mills?",
+   "page": "/ultrasonic-testing-steel",
+   "c": 0,
+   "i": 33,
+   "pos": 3.1
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-orlando",
+   "c": 1,
+   "i": 32,
+   "pos": 15.4
+  },
+  {
+   "q": "for class 2 hydrocarbon piping with tml readings averaging 2 mils per year corrosion, what inspection interval does industry practice support, and what's the methodology for justifying it in an inspection plan?",
+   "page": "/api-inspection/api-570-class-2-interval-corrosion-rate",
+   "c": 0,
+   "i": 32,
+   "pos": 1.9
+  },
+  {
+   "q": "ndt surface preparation new jersey",
+   "page": "/ndt-training-new-jersey",
+   "c": 0,
+   "i": 32,
+   "pos": 8.7
+  },
+  {
+   "q": "magnetic particle inspection services michigan",
+   "page": "/magnetic-particle-testing-detroit",
+   "c": 0,
+   "i": 31,
+   "pos": 17.8
+  },
+  {
+   "q": "ndt courses near me",
+   "page": "/ndt-training-columbus-ohio",
+   "c": 0,
+   "i": 31,
+   "pos": 74.5
+  },
+  {
+   "q": "magnetic particle inspection michigan",
+   "page": "/magnetic-particle-testing-detroit",
+   "c": 0,
+   "i": 30,
+   "pos": 20.6
+  },
+  {
+   "q": "metallurgical jominy testing services michigan",
+   "page": "/inspection-services-michigan",
+   "c": 0,
+   "i": 30,
+   "pos": 22.1
+  },
+  {
+   "q": "non destructive testing in power generation market",
+   "page": "/ndt-for-power-generation",
+   "c": 0,
+   "i": 30,
+   "pos": 57.1
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-cleveland",
+   "c": 2,
+   "i": 28,
+   "pos": 39.2
+  },
+  {
+   "q": "for pressure vessels in wet hydrogen service at a refinery, what inspection intervals does api 510 require, and does the standard treat hydrogen damage as a separate damage mechanism?",
+   "page": "/blog/api-510-pressure-vessel-inspection-code",
+   "c": 0,
+   "i": 28,
+   "pos": 2.4
+  },
+  {
+   "q": "ndt training near me",
+   "page": "/ndt-training-midland",
+   "c": 0,
+   "i": 28,
+   "pos": 50.5
+  },
+  {
+   "q": "non destructive testing training near me",
+   "page": "/ndt-training-new-york",
+   "c": 0,
+   "i": 28,
+   "pos": 64.6
+  },
+  {
+   "q": "what code governs external inspection intervals for atmospheric storage tanks in petroleum service, and how does api 653 frame those intervals in practice?",
+   "page": "/blog/api-653-tank-inspection-intervals-explained",
+   "c": 0,
+   "i": 28,
+   "pos": 2.7
+  },
+  {
+   "q": "what's the minimum acceptable shell thickness calculation methodology for an aboveground welded steel storage tank during an in-service inspection? need to spot-check a contractor's calc without pulling my licensed pdf.",
+   "page": "/standards/api-653-shell-minimum-thickness",
+   "c": 0,
+   "i": 28,
+   "pos": 1.2
+  },
+  {
+   "q": "ndt services in huntsville al",
+   "page": "/consulting/ndt-consulting-huntsville",
+   "c": 0,
+   "i": 27,
+   "pos": 51.5
+  },
+  {
+   "q": "do we accept asnt ndt level iii in lieu of api qute for ut-related scopes on our turnaround contracts, or do we hold the line on qute specifically?",
+   "page": "/blog/accepting-ndt-certification-in-lieu-writing-policy",
+   "c": 0,
+   "i": 26,
+   "pos": 8.3
+  },
+  {
+   "q": "grain flow testing illinois",
+   "page": "/consulting/ndt-consulting-chicago",
+   "c": 0,
+   "i": 26,
+   "pos": 19.4
+  },
+  {
+   "q": "magnetic particle inspection michigan",
+   "page": "/magnetic-particle-testing-lansing",
+   "c": 0,
+   "i": 26,
+   "pos": 14.4
+  },
+  {
+   "q": "what does api 510 say about external and on-stream inspection intervals for pressure vessels in wet h2s service, and does the standard treat sour service as a separate damage mechanism for interval setting?",
+   "page": "/blog/api-510-inspection-intervals-sour-wet-h2s-service",
+   "c": 0,
+   "i": 26,
+   "pos": 1.4
+  },
+  {
+   "q": "i'm a journeyman welder in lake charles thinking about moving into inspection work. where do i actually start if i want to make this a real career change?",
+   "page": "/blog/welder-to-ndt-inspector-us-career-path-2026",
+   "c": 0,
+   "i": 25,
+   "pos": 4.8
+  },
+  {
+   "q": "magnetic particle inspection michigan",
+   "page": "/inspection-services-michigan",
+   "c": 0,
+   "i": 25,
+   "pos": 19.6
+  },
+  {
+   "q": "ndt certification near me",
+   "page": "/ndt-training-cleveland",
+   "c": 0,
+   "i": 25,
+   "pos": 75.2
+  },
+  {
+   "q": "what does api 510 say about external and on-stream inspection intervals for pressure vessels in wet h2s service, and does the standard treat sour service as a separate damage mechanism for interval setting?",
+   "page": "/blog/api-510-pressure-vessel-inspection-code",
+   "c": 0,
+   "i": 25,
+   "pos": 11.8
+  },
+  {
+   "q": "what's the typical inspection interval for class 1 hydrocarbon piping circuits in a refinery, and what governs the methodology, thickness readings, visual, or both?",
+   "page": "/blog/api-570-piping-inspection-code-requirements",
+   "c": 0,
+   "i": 25,
+   "pos": 9.8
+  },
+  {
+   "q": "are there any api inspection certs i could realistically work on while still wrenching as a journeyman welder, or do they all require you to be in an inspection role first?",
+   "page": "/blog/welder-to-ndt-inspector-us-career-path-2026",
+   "c": 0,
+   "i": 24,
+   "pos": 9
+  },
+  {
+   "q": "should we mandate api 510, 570, and 653 as the minimum certifications for all enterprise in-service inspection roles across our global portfolio, or is that too rigid given regional variance?",
+   "page": "/compare/api-510-vs-api-570",
+   "c": 0,
+   "i": 24,
+   "pos": 29.1
+  },
+  {
+   "q": "for class 2 hydrocarbon piping with tml readings averaging 2 mils per year corrosion, what inspection interval does industry practice support, and what's the methodology for justifying it in an inspection plan?",
+   "page": "/api-inspection/api-570-class-1-hydrocarbon-inspection-intervals",
+   "c": 0,
+   "i": 23,
+   "pos": 4.5
+  },
+  {
+   "q": "is getting an api 510 certification still worth the time and cost in 2026, given the salary bump and the way the oil and gas inspection market is heading?",
+   "page": "/blog/api-510-certification-cost-2026-what-affects-your-quote",
+   "c": 0,
+   "i": 23,
+   "pos": 5.4
+  },
+  {
+   "q": "ndt companies near me",
+   "page": "/inspection-services-illinois",
+   "c": 0,
+   "i": 23,
+   "pos": 30.2
+  },
+  {
+   "q": "ndt services in huntsville al",
+   "page": "/inspection-services-alabama",
+   "c": 0,
+   "i": 23,
+   "pos": 84.6
+  }
+ ],
+ "new_pages_earning": {
+  "us-industry-job": [
+   {
+    "page": "/ultrasonic-testing-castings-forgings",
+    "c": 5,
+    "i": 859,
+    "pos": 7.4
+   },
+   {
+    "page": "/ultrasonic-testing-pipeline",
+    "c": 0,
+    "i": 466,
+    "pos": 32.8
+   },
+   {
+    "page": "/magnetic-particle-weld-inspection",
+    "c": 1,
+    "i": 415,
+    "pos": 10.6
+   },
+   {
+    "page": "/ultrasonic-weld-inspection",
+    "c": 0,
+    "i": 408,
+    "pos": 23.5
+   },
+   {
+    "page": "/magnetic-particle-inspection-castings-forgings",
+    "c": 7,
+    "i": 357,
+    "pos": 8.8
+   },
+   {
+    "page": "/penetrant-testing-welds",
+    "c": 1,
+    "i": 249,
+    "pos": 12.7
+   },
+   {
+    "page": "/ultrasonic-pipe-thickness-testing",
+    "c": 2,
+    "i": 223,
+    "pos": 27.7
+   },
+   {
+    "page": "/penetrant-testing-stainless-steel",
+    "c": 3,
+    "i": 182,
+    "pos": 4.5
+   },
+   {
+    "page": "/ultrasonic-boiler-tube-inspection",
+    "c": 3,
+    "i": 162,
+    "pos": 13.3
+   },
+   {
+    "page": "/ultrasonic-testing-marine",
+    "c": 3,
+    "i": 147,
+    "pos": 16.4
+   },
+   {
+    "page": "/ultrasonic-testing-steel",
+    "c": 1,
+    "i": 136,
+    "pos": 13.7
+   },
+   {
+    "page": "/magnetic-particle-inspection-structural-steel",
+    "c": 1,
+    "i": 130,
+    "pos": 11.7
+   },
+   {
+    "page": "/magnetic-particle-testing-oilfield",
+    "c": 1,
+    "i": 113,
+    "pos": 31.6
+   },
+   {
+    "page": "/penetrant-testing-pipeline",
+    "c": 0,
+    "i": 96,
+    "pos": 15.8
+   },
+   {
+    "page": "/magnetic-particle-inspection-lifting-equipment",
+    "c": 1,
+    "i": 94,
+    "pos": 19.2
+   },
+   {
+    "page": "/penetrant-testing-aviation",
+    "c": 0,
+    "i": 93,
+    "pos": 15.7
+   },
+   {
+    "page": "/ultrasonic-testing-oilfield",
+    "c": 1,
+    "i": 89,
+    "pos": 20.6
+   },
+   {
+    "page": "/penetrant-testing-castings",
+    "c": 2,
+    "i": 80,
+    "pos": 12.2
+   },
+   {
+    "page": "/magnetic-particle-testing-aviation",
+    "c": 0,
+    "i": 72,
+    "pos": 6.7
+   },
+   {
+    "page": "/ultrasonic-testing-aviation",
+    "c": 0,
+    "i": 71,
+    "pos": 25.6
+   },
+   {
+    "page": "/magnetic-particle-testing-automotive",
+    "c": 0,
+    "i": 68,
+    "pos": 20.2
+   },
+   {
+    "page": "/ultrasonic-testing-water-utilities",
+    "c": 0,
+    "i": 56,
+    "pos": 12.6
+   },
+   {
+    "page": "/penetrant-testing-refining",
+    "c": 0,
+    "i": 51,
+    "pos": 18.6
+   },
+   {
+    "page": "/ultrasonic-testing-fabrication",
+    "c": 0,
+    "i": 49,
+    "pos": 18.0
+   },
+   {
+    "page": "/magnetic-particle-testing-fabrication",
+    "c": 0,
+    "i": 47,
+    "pos": 23.3
+   }
+  ],
+  "us-method-city": [
+   {
+    "page": "/magnetic-particle-testing-toledo",
+    "c": 0,
+    "i": 290,
+    "pos": 17.7
+   },
+   {
+    "page": "/ultrasonic-testing-toledo",
+    "c": 1,
+    "i": 178,
+    "pos": 17.2
+   },
+   {
+    "page": "/ultrasonic-testing-seattle",
+    "c": 5,
+    "i": 163,
+    "pos": 26.1
+   },
+   {
+    "page": "/magnetic-particle-testing-peoria",
+    "c": 0,
+    "i": 155,
+    "pos": 13.2
+   },
+   {
+    "page": "/ultrasonic-testing-pittsburgh",
+    "c": 0,
+    "i": 148,
+    "pos": 31.4
+   },
+   {
+    "page": "/ultrasonic-testing-atlanta",
+    "c": 0,
+    "i": 142,
+    "pos": 13.0
+   },
+   {
+    "page": "/ultrasonic-testing-louisville",
+    "c": 1,
+    "i": 140,
+    "pos": 39.7
+   },
+   {
+    "page": "/penetrant-testing-savannah",
+    "c": 0,
+    "i": 133,
+    "pos": 9.4
+   },
+   {
+    "page": "/magnetic-particle-testing-grand-rapids",
+    "c": 0,
+    "i": 118,
+    "pos": 12.5
+   },
+   {
+    "page": "/magnetic-particle-testing-oklahoma-city",
+    "c": 0,
+    "i": 110,
+    "pos": 31.8
+   },
+   {
+    "page": "/ultrasonic-testing-chicago",
+    "c": 3,
+    "i": 99,
+    "pos": 30.5
+   },
+   {
+    "page": "/ultrasonic-testing-columbus-ohio",
+    "c": 0,
+    "i": 98,
+    "pos": 35.1
+   },
+   {
+    "page": "/ultrasonic-testing-phoenix",
+    "c": 1,
+    "i": 86,
+    "pos": 23.8
+   },
+   {
+    "page": "/ultrasonic-testing-austin",
+    "c": 0,
+    "i": 82,
+    "pos": 26.9
+   },
+   {
+    "page": "/magnetic-particle-testing-detroit",
+    "c": 2,
+    "i": 78,
+    "pos": 17.8
+   },
+   {
+    "page": "/magnetic-particle-testing-wichita",
+    "c": 0,
+    "i": 78,
+    "pos": 26.2
+   },
+   {
+    "page": "/magnetic-particle-testing-columbus-ohio",
+    "c": 0,
+    "i": 73,
+    "pos": 7.0
+   },
+   {
+    "page": "/magnetic-particle-testing-greenville-south-carolina",
+    "c": 0,
+    "i": 73,
+    "pos": 18.3
+   },
+   {
+    "page": "/magnetic-particle-testing-lansing",
+    "c": 0,
+    "i": 72,
+    "pos": 14.8
+   },
+   {
+    "page": "/ultrasonic-testing-charleston-south-carolina",
+    "c": 0,
+    "i": 69,
+    "pos": 9.2
+   },
+   {
+    "page": "/magnetic-particle-testing-midland",
+    "c": 1,
+    "i": 68,
+    "pos": 14.8
+   },
+   {
+    "page": "/magnetic-particle-testing-mobile-alabama",
+    "c": 0,
+    "i": 68,
+    "pos": 26.9
+   },
+   {
+    "page": "/ultrasonic-testing-detroit",
+    "c": 1,
+    "i": 66,
+    "pos": 35.2
+   },
+   {
+    "page": "/ultrasonic-testing-knoxville",
+    "c": 1,
+    "i": 66,
+    "pos": 16.6
+   },
+   {
+    "page": "/magnetic-particle-testing-memphis",
+    "c": 0,
+    "i": 65,
+    "pos": 23.3
+   }
+  ],
+  "maritime": [
+   {
+    "page": "/maritime/ultrasonic-thickness-measurement",
+    "c": 20,
+    "i": 1243,
+    "pos": 7.6
+   },
+   {
+    "page": "/maritime/inventory-of-hazardous-materials",
+    "c": 6,
+    "i": 1194,
+    "pos": 9.7
+   },
+   {
+    "page": "/maritime/special-survey-by-ship-age",
+    "c": 10,
+    "i": 732,
+    "pos": 5.6
+   },
+   {
+    "page": "/maritime/enhanced-survey-programme",
+    "c": 4,
+    "i": 697,
+    "pos": 6.2
+   },
+   {
+    "page": "/maritime/condition-assessment-scheme",
+    "c": 4,
+    "i": 576,
+    "pos": 8.4
+   },
+   {
+    "page": "/maritime/noise-survey",
+    "c": 4,
+    "i": 523,
+    "pos": 6.5
+   },
+   {
+    "page": "/maritime/magnetic-particle-inspection",
+    "c": 4,
+    "i": 478,
+    "pos": 11.3
+   },
+   {
+    "page": "/maritime/intermediate-survey",
+    "c": 5,
+    "i": 448,
+    "pos": 5.3
+   },
+   {
+    "page": "/maritime/ship-inspection-by-vessel-type",
+    "c": 0,
+    "i": 440,
+    "pos": 29.5
+   },
+   {
+    "page": "/maritime/phased-array-ultrasonic-testing",
+    "c": 2,
+    "i": 425,
+    "pos": 33.7
+   },
+   {
+    "page": "/maritime/hatch-cover-ultrasonic-testing",
+    "c": 2,
+    "i": 403,
+    "pos": 17.6
+   },
+   {
+    "page": "/maritime/ultrasonic-weld-inspection",
+    "c": 2,
+    "i": 381,
+    "pos": 18.6
+   },
+   {
+    "page": "/maritime/scrubber-piping-inspection",
+    "c": 6,
+    "i": 335,
+    "pos": 11.0
+   },
+   {
+    "page": "/maritime/oil-tanker-inspection",
+    "c": 0,
+    "i": 301,
+    "pos": 16.2
+   },
+   {
+    "page": "/maritime/dye-penetrant-inspection",
+    "c": 4,
+    "i": 283,
+    "pos": 11.1
+   },
+   {
+    "page": "/maritime/brest",
+    "c": 0,
+    "i": 259,
+    "pos": 24.4
+   },
+   {
+    "page": "/maritime/gas-carrier-inspection",
+    "c": 2,
+    "i": 258,
+    "pos": 12.8
+   },
+   {
+    "page": "/maritime/marine-ndt-services",
+    "c": 1,
+    "i": 246,
+    "pos": 34.1
+   },
+   {
+    "page": "/maritime",
+    "c": 2,
+    "i": 232,
+    "pos": 19.7
+   },
+   {
+    "page": "/maritime/eddy-current-inspection",
+    "c": 1,
+    "i": 217,
+    "pos": 24.9
+   },
+   {
+    "page": "/maritime/first-special-survey-5-years",
+    "c": 0,
+    "i": 213,
+    "pos": 13.7
+   },
+   {
+    "page": "/maritime/skagen",
+    "c": 1,
+    "i": 189,
+    "pos": 9.4
+   },
+   {
+    "page": "/maritime/condition-assessment-programme",
+    "c": 0,
+    "i": 179,
+    "pos": 16.3
+   },
+   {
+    "page": "/maritime/ghent/magnetic-particle-inspection",
+    "c": 0,
+    "i": 179,
+    "pos": 7.4
+   },
+   {
+    "page": "/maritime-ndt-training-newport-news",
+    "c": 1,
+    "i": 157,
+    "pos": 10.4
+   }
+  ]
+ },
+ "ga4_channels": {
+  "A": {
+   "Direct": {
+    "sessions": 28288.0,
+    "engagedSessions": 986.0,
+    "keyEvents": 19.0
+   },
+   "Organic Search": {
+    "sessions": 10456.0,
+    "engagedSessions": 5811.0,
+    "keyEvents": 87.0
+   },
+   "Referral": {
+    "sessions": 2017.0,
+    "engagedSessions": 126.0,
+    "keyEvents": 0.0
+   },
+   "Unassigned": {
+    "sessions": 2101.0,
+    "engagedSessions": 5.0,
+    "keyEvents": 0.0
+   },
+   "AI Assistant": {
+    "sessions": 307.0,
+    "engagedSessions": 183.0,
+    "keyEvents": 10.0
+   },
+   "Organic Social": {
+    "sessions": 43.0,
+    "engagedSessions": 21.0,
+    "keyEvents": 4.0
+   },
+   "Paid Search": {
+    "sessions": 5.0,
+    "engagedSessions": 0.0,
+    "keyEvents": 0.0
+   },
+   "Organic Video": {
+    "sessions": 1.0,
+    "engagedSessions": 0.0,
+    "keyEvents": 0.0
+   }
+  },
+  "B": {
+   "Direct": {
+    "sessions": 17080.0,
+    "engagedSessions": 669.0,
+    "keyEvents": 10.0
+   },
+   "Organic Search": {
+    "sessions": 9064.0,
+    "engagedSessions": 5204.0,
+    "keyEvents": 56.0
+   },
+   "Unassigned": {
+    "sessions": 288.0,
+    "engagedSessions": 3.0,
+    "keyEvents": 0.0
+   },
+   "AI Assistant": {
+    "sessions": 236.0,
+    "engagedSessions": 145.0,
+    "keyEvents": 8.0
+   },
+   "Referral": {
+    "sessions": 80.0,
+    "engagedSessions": 31.0,
+    "keyEvents": 0.0
+   },
+   "Organic Social": {
+    "sessions": 12.0,
+    "engagedSessions": 5.0,
+    "keyEvents": 0.0
+   },
+   "Paid Search": {
+    "sessions": 1.0,
+    "engagedSessions": 0.0,
+    "keyEvents": 0.0
+   }
+  }
+ },
+ "ga4_countries": [
+  {
+   "country": "Singapore",
+   "A_sessions": 10592.0,
+   "A_engaged": 101.0,
+   "A_avgDur": 3,
+   "A_key": 1.0,
+   "B_sessions": 12563.0,
+   "B_key": 0.0
+  },
+  {
+   "country": "United States",
+   "A_sessions": 6617.0,
+   "A_engaged": 1984.0,
+   "A_avgDur": 123,
+   "A_key": 43.0,
+   "B_sessions": 3763.0,
+   "B_key": 29.0
+  },
+  {
+   "country": "China",
+   "A_sessions": 5854.0,
+   "A_engaged": 194.0,
+   "A_avgDur": 7,
+   "A_key": 2.0,
+   "B_sessions": 1114.0,
+   "B_key": 3.0
+  },
+  {
+   "country": "Hong Kong",
+   "A_sessions": 4321.0,
+   "A_engaged": 113.0,
+   "A_avgDur": 6,
+   "A_key": 0.0,
+   "B_sessions": 995.0,
+   "B_key": 0.0
+  },
+  {
+   "country": "India",
+   "A_sessions": 1948.0,
+   "A_engaged": 879.0,
+   "A_avgDur": 156,
+   "A_key": 17.0,
+   "B_sessions": 1138.0,
+   "B_key": 5.0
+  },
+  {
+   "country": "United Kingdom",
+   "A_sessions": 1526.0,
+   "A_engaged": 202.0,
+   "A_avgDur": 23,
+   "A_key": 1.0,
+   "B_sessions": 321.0,
+   "B_key": 2.0
+  },
+  {
+   "country": "Brazil",
+   "A_sessions": 1045.0,
+   "A_engaged": 128.0,
+   "A_avgDur": 29,
+   "A_key": 8.0,
+   "B_sessions": 451.0,
+   "B_key": 0.0
+  },
+  {
+   "country": "Germany",
+   "A_sessions": 918.0,
+   "A_engaged": 84.0,
+   "A_avgDur": 21,
+   "A_key": 0.0,
+   "B_sessions": 109.0,
+   "B_key": 0.0
+  },
+  {
+   "country": "Canada",
+   "A_sessions": 722.0,
+   "A_engaged": 384.0,
+   "A_avgDur": 169,
+   "A_key": 4.0,
+   "B_sessions": 606.0,
+   "B_key": 3.0
+  },
+  {
+   "country": "Indonesia",
+   "A_sessions": 601.0,
+   "A_engaged": 214.0,
+   "A_avgDur": 93,
+   "A_key": 0.0,
+   "B_sessions": 334.0,
+   "B_key": 0.0
+  },
+  {
+   "country": "Netherlands",
+   "A_sessions": 540.0,
+   "A_engaged": 69.0,
+   "A_avgDur": 31,
+   "A_key": 1.0,
+   "B_sessions": 206.0,
+   "B_key": 0.0
+  },
+  {
+   "country": "United Arab Emirates",
+   "A_sessions": 498.0,
+   "A_engaged": 251.0,
+   "A_avgDur": 160,
+   "A_key": 4.0,
+   "B_sessions": 349.0,
+   "B_key": 3.0
+  },
+  {
+   "country": "Vietnam",
+   "A_sessions": 430.0,
+   "A_engaged": 68.0,
+   "A_avgDur": 34,
+   "A_key": 1.0,
+   "B_sessions": 198.0,
+   "B_key": 1.0
+  },
+  {
+   "country": "Mexico",
+   "A_sessions": 424.0,
+   "A_engaged": 137.0,
+   "A_avgDur": 379,
+   "A_key": 4.0,
+   "B_sessions": 209.0,
+   "B_key": 0.0
+  },
+  {
+   "country": "Saudi Arabia",
+   "A_sessions": 413.0,
+   "A_engaged": 214.0,
+   "A_avgDur": 111,
+   "A_key": 4.0,
+   "B_sessions": 300.0,
+   "B_key": 0.0
+  }
+ ],
+ "ga4_organic_landing_family": {
+  "all": {
+   "A": {
+    "blog": {
+     "sessions": 3638.0,
+     "engagedSessions": 2056.0,
+     "keyEvents": 10.0
+    },
+    "other": {
+     "sessions": 1961.0,
+     "engagedSessions": 706.0,
+     "keyEvents": 10.0
+    },
+    "reference": {
+     "sessions": 1629.0,
+     "engagedSessions": 940.0,
+     "keyEvents": 0.0
+    },
+    "training-geo": {
+     "sessions": 795.0,
+     "engagedSessions": 589.0,
+     "keyEvents": 18.0
+    },
+    "training": {
+     "sessions": 707.0,
+     "engagedSessions": 455.0,
+     "keyEvents": 14.0
+    },
+    "inspection": {
+     "sessions": 500.0,
+     "engagedSessions": 282.0,
+     "keyEvents": 4.0
+    },
+    "practical-tools": {
+     "sessions": 463.0,
+     "engagedSessions": 312.0,
+     "keyEvents": 10.0
+    },
+    "maritime": {
+     "sessions": 185.0,
+     "engagedSessions": 109.0,
+     "keyEvents": 1.0
+    },
+    "dt-3d": {
+     "sessions": 133.0,
+     "engagedSessions": 81.0,
+     "keyEvents": 1.0
+    },
+    "consulting": {
+     "sessions": 112.0,
+     "engagedSessions": 80.0,
+     "keyEvents": 5.0
+    },
+    "method-city-other": {
+     "sessions": 97.0,
+     "engagedSessions": 58.0,
+     "keyEvents": 6.0
+    },
+    "erp-software": {
+     "sessions": 68.0,
+     "engagedSessions": 46.0,
+     "keyEvents": 2.0
+    },
+    "us-method-city": {
+     "sessions": 60.0,
+     "engagedSessions": 43.0,
+     "keyEvents": 2.0
+    },
+    "inspection-hub": {
+     "sessions": 37.0,
+     "engagedSessions": 22.0,
+     "keyEvents": 2.0
+    },
+    "us-industry-job": {
+     "sessions": 36.0,
+     "engagedSessions": 21.0,
+     "keyEvents": 0.0
+    },
+    "us-rt-city": {
+     "sessions": 12.0,
+     "engagedSessions": 9.0,
+     "keyEvents": 2.0
+    }
+   },
+   "B": {
+    "blog": {
+     "sessions": 3837.0,
+     "engagedSessions": 2219.0,
+     "keyEvents": 6.0
+    },
+    "other": {
+     "sessions": 1818.0,
+     "engagedSessions": 690.0,
+     "keyEvents": 10.0
+    },
+    "reference": {
+     "sessions": 902.0,
+     "engagedSessions": 591.0,
+     "keyEvents": 0.0
+    },
+    "training-geo": {
+     "sessions": 677.0,
+     "engagedSessions": 515.0,
+     "keyEvents": 17.0
+    },
+    "training": {
+     "sessions": 507.0,
+     "engagedSessions": 327.0,
+     "keyEvents": 1.0
+    },
+    "inspection": {
+     "sessions": 386.0,
+     "engagedSessions": 238.0,
+     "keyEvents": 2.0
+    },
+    "practical-tools": {
+     "sessions": 381.0,
+     "engagedSessions": 260.0,
+     "keyEvents": 7.0
+    },
+    "dt-3d": {
+     "sessions": 113.0,
+     "engagedSessions": 85.0,
+     "keyEvents": 1.0
+    },
+    "consulting": {
+     "sessions": 103.0,
+     "engagedSessions": 70.0,
+     "keyEvents": 3.0
+    },
+    "erp-software": {
+     "sessions": 96.0,
+     "engagedSessions": 59.0,
+     "keyEvents": 3.0
+    },
+    "method-city-other": {
+     "sessions": 85.0,
+     "engagedSessions": 57.0,
+     "keyEvents": 1.0
+    },
+    "maritime": {
+     "sessions": 50.0,
+     "engagedSessions": 31.0,
+     "keyEvents": 1.0
+    },
+    "inspection-hub": {
+     "sessions": 41.0,
+     "engagedSessions": 32.0,
+     "keyEvents": 3.0
+    },
+    "us-method-city": {
+     "sessions": 21.0,
+     "engagedSessions": 13.0,
+     "keyEvents": 1.0
+    },
+    "us-industry-job": {
+     "sessions": 13.0,
+     "engagedSessions": 5.0,
+     "keyEvents": 0.0
+    },
+    "us-rt-city": {
+     "sessions": 9.0,
+     "engagedSessions": 6.0,
+     "keyEvents": 0.0
+    }
+   }
+  },
+  "usa": {
+   "A": {
+    "blog": {
+     "sessions": 996.0,
+     "engagedSessions": 581.0,
+     "keyEvents": 2.0
+    },
+    "other": {
+     "sessions": 526.0,
+     "engagedSessions": 162.0,
+     "keyEvents": 3.0
+    },
+    "training-geo": {
+     "sessions": 368.0,
+     "engagedSessions": 257.0,
+     "keyEvents": 11.0
+    },
+    "training": {
+     "sessions": 356.0,
+     "engagedSessions": 216.0,
+     "keyEvents": 6.0
+    },
+    "reference": {
+     "sessions": 312.0,
+     "engagedSessions": 184.0,
+     "keyEvents": 0.0
+    },
+    "inspection": {
+     "sessions": 157.0,
+     "engagedSessions": 95.0,
+     "keyEvents": 0.0
+    },
+    "practical-tools": {
+     "sessions": 102.0,
+     "engagedSessions": 61.0,
+     "keyEvents": 0.0
+    },
+    "consulting": {
+     "sessions": 57.0,
+     "engagedSessions": 43.0,
+     "keyEvents": 4.0
+    },
+    "us-method-city": {
+     "sessions": 55.0,
+     "engagedSessions": 40.0,
+     "keyEvents": 2.0
+    },
+    "inspection-hub": {
+     "sessions": 29.0,
+     "engagedSessions": 20.0,
+     "keyEvents": 1.0
+    },
+    "erp-software": {
+     "sessions": 17.0,
+     "engagedSessions": 15.0,
+     "keyEvents": 0.0
+    },
+    "maritime": {
+     "sessions": 16.0,
+     "engagedSessions": 12.0,
+     "keyEvents": 0.0
+    },
+    "us-industry-job": {
+     "sessions": 15.0,
+     "engagedSessions": 9.0,
+     "keyEvents": 0.0
+    },
+    "us-rt-city": {
+     "sessions": 12.0,
+     "engagedSessions": 9.0,
+     "keyEvents": 2.0
+    },
+    "dt-3d": {
+     "sessions": 10.0,
+     "engagedSessions": 5.0,
+     "keyEvents": 0.0
+    },
+    "method-city-other": {
+     "sessions": 9.0,
+     "engagedSessions": 5.0,
+     "keyEvents": 0.0
+    }
+   },
+   "B": {
+    "blog": {
+     "sessions": 1136.0,
+     "engagedSessions": 650.0,
+     "keyEvents": 1.0
+    },
+    "other": {
+     "sessions": 507.0,
+     "engagedSessions": 169.0,
+     "keyEvents": 6.0
+    },
+    "training-geo": {
+     "sessions": 325.0,
+     "engagedSessions": 250.0,
+     "keyEvents": 9.0
+    },
+    "reference": {
+     "sessions": 217.0,
+     "engagedSessions": 139.0,
+     "keyEvents": 0.0
+    },
+    "training": {
+     "sessions": 209.0,
+     "engagedSessions": 125.0,
+     "keyEvents": 0.0
+    },
+    "inspection": {
+     "sessions": 124.0,
+     "engagedSessions": 81.0,
+     "keyEvents": 1.0
+    },
+    "practical-tools": {
+     "sessions": 109.0,
+     "engagedSessions": 78.0,
+     "keyEvents": 1.0
+    },
+    "consulting": {
+     "sessions": 53.0,
+     "engagedSessions": 40.0,
+     "keyEvents": 3.0
+    },
+    "inspection-hub": {
+     "sessions": 28.0,
+     "engagedSessions": 23.0,
+     "keyEvents": 2.0
+    },
+    "dt-3d": {
+     "sessions": 28.0,
+     "engagedSessions": 20.0,
+     "keyEvents": 0.0
+    },
+    "erp-software": {
+     "sessions": 18.0,
+     "engagedSessions": 7.0,
+     "keyEvents": 0.0
+    },
+    "us-method-city": {
+     "sessions": 18.0,
+     "engagedSessions": 12.0,
+     "keyEvents": 1.0
+    },
+    "method-city-other": {
+     "sessions": 9.0,
+     "engagedSessions": 5.0,
+     "keyEvents": 0.0
+    },
+    "us-rt-city": {
+     "sessions": 9.0,
+     "engagedSessions": 6.0,
+     "keyEvents": 0.0
+    },
+    "maritime": {
+     "sessions": 5.0,
+     "engagedSessions": 4.0,
+     "keyEvents": 0.0
+    },
+    "us-industry-job": {
+     "sessions": 2.0,
+     "engagedSessions": 1.0,
+     "keyEvents": 0.0
+    }
+   }
+  }
+ },
+ "ga4_events": {
+  "generate_lead": {
+   "A": 145.0,
+   "B": 109.0,
+   "usa_A": 55.0,
+   "usa_B": 40.0
+  },
+  "training_enquiry": {
+   "A": 42.0,
+   "B": 22.0,
+   "usa_A": 20.0,
+   "usa_B": 12.0
+  },
+  "training_enrolment": {
+   "A": 8.0,
+   "B": 7.0,
+   "usa_A": 3.0,
+   "usa_B": 0
+  },
+  "training_register_buy_click": {
+   "A": 37.0,
+   "B": 46.0,
+   "usa_A": 19.0,
+   "usa_B": 12.0
+  },
+  "level3_consulting_enquiry": {
+   "A": 10.0,
+   "B": 7.0,
+   "usa_A": 7.0,
+   "usa_B": 3.0
+  },
+  "erp_demo_request": {
+   "A": 3.0,
+   "B": 9.0,
+   "usa_A": 1.0,
+   "usa_B": 3.0
+  },
+  "inspection_rfq_submit": {
+   "A": 27.0,
+   "B": 16.0,
+   "usa_A": 9.0,
+   "usa_B": 9.0
+  },
+  "ndt_simulation_demo_request": {
+   "A": 31.0,
+   "B": 16.0,
+   "usa_A": 5.0,
+   "usa_B": 1.0
+  },
+  "contact_cta_click": {
+   "A": 788.0,
+   "B": 637.0,
+   "usa_A": 186.0,
+   "usa_B": 163.0
+  },
+  "form_start": {
+   "A": 255.0,
+   "B": 213.0,
+   "usa_A": 81.0,
+   "usa_B": 73.0
+  },
+  "inline_enquiry_view": {
+   "A": 13129.0,
+   "B": 4114.0,
+   "usa_A": 2630.0,
+   "usa_B": 663.0
+  },
+  "intent_route_click": {
+   "A": 98.0,
+   "B": 107.0,
+   "usa_A": 29.0,
+   "usa_B": 27.0
+  },
+  "ms_form_click": {
+   "A": 62.0,
+   "B": 70.0,
+   "usa_A": 37.0,
+   "usa_B": 25.0
+  },
+  "template_download": {
+   "A": 485.0,
+   "B": 578.0,
+   "usa_A": 75.0,
+   "usa_B": 108.0
+  },
+  "qualified_lead": {
+   "A": 22.0,
+   "B": 15.0,
+   "usa_A": 9.0,
+   "usa_B": 5.0
+  },
+  "tool_use": {
+   "A": 393.0,
+   "B": 232.0,
+   "usa_A": 63.0,
+   "usa_B": 37.0
+  }
+ },
+ "ga4_lead_pages": {
+  "inspection_rfq_submit": [
+   {
+    "page": "/contact",
+    "n": 12.0
+   }
+  ],
+  "training_enquiry": [
+   {
+    "page": "/contact",
+    "n": 23.0
+   },
+   {
+    "page": "/aws-cwi-training",
+    "n": 2.0
+   },
+   {
+    "page": "/blog/ut-level-2-practice-questions",
+    "n": 2.0
+   },
+   {
+    "page": "/training",
+    "n": 2.0
+   }
+  ],
+  "generate_lead": [
+   {
+    "page": "/contact",
+    "n": 79.0
+   },
+   {
+    "page": "/tools/ultrasonic-a-scan-simulator",
+    "n": 8.0
+   },
+   {
+    "page": "/practical-ndt",
+    "n": 7.0
+   },
+   {
+    "page": "/blog/ut-level-2-practice-questions",
+    "n": 4.0
+   },
+   {
+    "page": "/",
+    "n": 2.0
+   },
+   {
+    "page": "/aws-cwi-training",
+    "n": 2.0
+   },
+   {
+    "page": "/blog/mt-level-2-practice-questions-2026-free-mock-exam",
+    "n": 2.0
+   },
+   {
+    "page": "/practical-ndt/ultrasonic-testing-simulator",
+    "n": 2.0
+   },
+   {
+    "page": "/training",
+    "n": 2.0
+   }
+  ],
+  "level3_consulting_enquiry": [
+   {
+    "page": "/contact",
+    "n": 6.0
+   }
+  ],
+  "training_register_buy_click": [
+   {
+    "page": "/training",
+    "n": 10.0
+   },
+   {
+    "page": "/snt-tc-1a-eligibility",
+    "n": 6.0
+   },
+   {
+    "page": "/vt-level-2-training",
+    "n": 3.0
+   },
+   {
+    "page": "/ndt-level-2-training",
+    "n": 2.0
+   },
+   {
+    "page": "/ndt-training-new-york",
+    "n": 2.0
+   },
+   {
+    "page": "/ndt-training-online",
+    "n": 2.0
+   }
+  ]
+ }
+}
