@@ -1575,6 +1575,183 @@
     "/eddy-current-testing-training"
    ],
    "nas410": false
+  },
+  {
+   "slug": "ut-attenuation-measurement-training",
+   "cluster": "methods",
+   "working_title": "Ultrasonic attenuation for UT trainees: why signals weaken, how to measure it and how procedures correct for it",
+   "queries": [
+    "ultrasonic attenuation",
+    "attenuation in ultrasonic testing",
+    "attenuation measurement ut"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-21 (no reports/training-queries file yet). 'attenuation' 102i p70, 'ultrasonic attenuation' 5i p32.8; check-topic → only /glossary/attenuation (definition). Angle: the trainee skill — scattering vs absorption, coarse-grain and cast material, measuring attenuation between back-wall echoes, transfer and attenuation corrections in procedures, effect on DAC and sizing; no dB/mm values unless read for a named edition.",
+   "owners": [
+    "/glossary/attenuation",
+    "/training-guides/ut-dac-tcg-construction-training",
+    "/training-guides/ut-velocity-and-material-calibration",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "pt-dwell-and-development-time-training",
+   "cluster": "methods",
+   "working_title": "Penetrant dwell time and development time: what trainees must control and record",
+   "queries": [
+    "penetrant dwell time",
+    "pt dwell time",
+    "developer dwell time"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-21 (no reports/training-queries file yet). 'dwell time definition' 15i p45.6, 'penetrant dwell time' 3i p1; glossary owns 'dwell time'. Angle: the timing chain in PT (penetrant dwell, emulsifier contact, drying, development, interpretation window), what sets each (procedure, material, temperature, discontinuity type), how trainees time and record it, common failures; no minute values unless read for a named edition.",
+   "owners": [
+    "/glossary/dwell-time",
+    "/training-guides/pt-process-control-checks-for-trainees",
+    "/training-guides/pt-practical-exam",
+    "/penetrant-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "pt-penetrant-and-developer-selection-training",
+   "cluster": "methods",
+   "working_title": "Choosing penetrant type, removal method and developer form: a decision guide for PT trainees",
+   "queries": [
+    "penetrant developer types",
+    "water suspendable developer",
+    "fluorescent vs visible penetrant"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-21 (no reports/training-queries file yet). 'water suspendable developer' 10i p9.6; glossary owns developer forms A–E. Angle: how a Level II picks Type I/II, removal Method A–D, sensitivity level and developer form for the part, surface and contract (ASTM E1417/E165, ASME V Article 6 by reference), compatibility and family rules, what trainees get wrong; no sensitivity claims beyond the standards read.",
+   "owners": [
+    "/glossary/developer",
+    "/training-guides/pt-process-control-checks-for-trainees",
+    "/training-guides/mt-vs-pt-training",
+    "/penetrant-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "pt-excess-penetrant-removal-training",
+   "cluster": "methods",
+   "working_title": "Removing excess penetrant without over-washing: the PT removal skill trainees fail most",
+   "queries": [
+    "penetrant removal methods",
+    "over washing penetrant",
+    "solvent removable penetrant technique"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-21 (no reports/training-queries file yet). check-topic 'penetrant removal' → no page. Angle: the removal step by method (water-washable, lipophilic, solvent-removable, hydrophilic), how over-removal and under-removal show, checks under UV-A or white light, what a practical examiner watches; values (pressure, temperature, concentration) only from the procedure or a named edition read.",
+   "owners": [
+    "/training-guides/pt-process-control-checks-for-trainees",
+    "/training-guides/pt-practical-exam",
+    "/penetrant-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "rt-half-value-layer-and-shielding-math",
+   "cluster": "methods",
+   "working_title": "Half-value layers in radiography training: the shielding and exposure arithmetic trainees need",
+   "queries": [
+    "half value layer",
+    "hvl radiography",
+    "half value layer calculation"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-21 (no reports/training-queries file yet). 'half value layer' 11i p18, HVL quiz queries 18i p8–11; glossary owns the definition. Angle: worked HVL/TVL arithmetic in arbitrary units, how it links to exposure and survey-meter readings, why published HVL figures depend on energy and geometry, where training sits relative to radiation safety rules; no US radiography by Atlantis; no real HVL values unless read from a cited source.",
+   "owners": [
+    "/glossary/half-value-layer-hvl",
+    "/training-guides/rt-exposure-calculation-training",
+    "/radiation-safety-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "rt-geometric-unsharpness-training",
+   "cluster": "methods",
+   "working_title": "Geometric unsharpness in RT training: calculating Ug and choosing source-to-film distance",
+   "queries": [
+    "geometric unsharpness",
+    "geometric unsharpness formula",
+    "ug radiography"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-21 (no reports/training-queries file yet). 'geometric unsharpness' 3i p21.3; glossary owns the definition. Angle: Ug = F·d/D worked for trainees, how focal-spot or source size, object-to-film distance and SFD trade against exposure time, where limits come from (referencing code or contract), common mistakes on double-wall shots; no Ug limits unless read for a named edition.",
+   "owners": [
+    "/glossary/geometric-unsharpness",
+    "/training-guides/rt-exposure-calculation-training",
+    "/training-guides/rt-iqi-selection-for-trainees"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "rt-film-density-measurement-training",
+   "cluster": "methods",
+   "working_title": "Film density in RT training: densitometers, step wedges and reading density across the area of interest",
+   "queries": [
+    "radiographic film density",
+    "densitometer calibration",
+    "film density measurement"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-21 (no reports/training-queries file yet). glossary owns 'density'; check-topic 'film density measurement' → no page. Angle: how trainees verify a densitometer against a step wedge, where to take readings, density variation across the weld, and what to record; ranges and check intervals only from the procedure or a named code edition read; queued rt-film-processing guide covers processing.",
+   "owners": [
+    "/glossary/density",
+    "/training-guides/rt-film-interpretation-practical-exam",
+    "/training-guides/rt-iqi-selection-for-trainees"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "eddy-current-impedance-plane-training",
+   "cluster": "methods",
+   "working_title": "Reading the eddy current impedance plane: a training guide to lift-off, conductivity and crack signals",
+   "queries": [
+    "eddy current impedance plane",
+    "impedance plane diagram",
+    "eddy current phase analysis"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-21 (no reports/training-queries file yet). 'eddy current impedance plane' 3i p17.3; glossary and the ET simulator page own the term. Angle: how a trainee learns to read the display (lift-off direction, conductivity and permeability curves, crack response, phase rotation and gain), practice on reference standards and the simulator; founder holds no ET Level III; ET training approved by the employer's ET Level III.",
+   "owners": [
+    "/glossary/impedance-plane",
+    "/practical-ndt/eddy-current-simulator",
+    "/training-guides/et-practical-exam",
+    "/eddy-current-testing-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-formulas-for-level-ii",
+   "cluster": "methods",
+   "working_title": "UT formulas for Level II candidates: wavelength, near field, beam spread and Snell’s law worked through",
+   "queries": [
+    "ultrasonic testing formulas",
+    "near field formula ultrasonic",
+    "beam spread calculation",
+    "snell law ultrasonic"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-21 (no reports/training-queries file yet). check-topic 'ut formulas' / 'near field beam spread' → no page; glossaries own near-field and beam-spread definitions; 'ultrasonic testing level 2 questions and answers pdf' 7i p5. Angle: each formula with a worked example (arbitrary or cited values), what it means at the scope, typical exam traps; links practice tests; no exam-content claims.",
+   "owners": [
+    "/glossary/near-field",
+    "/glossary/beam-spread",
+    "/ndt-practice-tests",
+    "/ut-level-2-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-a-b-c-scan-presentations-training",
+   "cluster": "methods",
+   "working_title": "A-scan, B-scan and C-scan for trainees: what each display shows and when procedures call for it",
+   "queries": [
+    "a scan b scan c scan",
+    "ultrasonic scan presentations",
+    "c-scan ultrasonic"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic 2026-12-21 (no reports/training-queries file yet). 'c-scan' 7i p6.6; glossary/c-scan and /corrosion-mapping own the head terms. Angle: the trainee skill of moving from A-scan interpretation to encoded B- and C-scan views (thickness and amplitude C-scans, gating, encoder checks), what changes in the procedure and the record; links PAUT/TOFD paths.",
+   "owners": [
+    "/glossary/c-scan",
+    "/corrosion-mapping",
+    "/training-guides/paut-training-path",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false
   }
  ]
 }

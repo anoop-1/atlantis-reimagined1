@@ -840,5 +840,20 @@
   "https://www.fletcher.edu/programs/welding",
   "https://www.solacc.edu/academics/programs-offered/nondestructive-testing-technology",
   "https://www.rpcc.edu/workforce-training/non-destructive-training"
+ ],
+ "/ndt-training-brownsville": [
+  "https://www.tsc.edu/workforce/structural-welding-2/",
+  "https://tsc.smartcatalogiq.com/en/2026-2027/tsc-catalog/beat-business-engineering-architecture-and-technology/welding/welding-certificate-of-proficiency-level-1",
+  "https://tstc.edu/workforce/rgvtti",
+  "https://delmar.edu/degrees/nondestructive-testing/index.html"
+ ],
+ "/ndt-training-long-beach": [
+  "https://sections.aws.org/longbeach-orangecounty/?p=355",
+  "https://lbcc.edu/welding",
+  "https://catalog.valleycollege.edu/degree-certificate-program-index/welding-technology/welding-inspection-technology-certificate-achievement"
+ ],
+ "/ndt-training-anchorage": [
+  "https://www.uaa.alaska.edu/admissions/academic-programs/nondestructive-testing-technology-oec.cshtml",
+  "https://www.nrc.gov/agreement-states/alaska"
  ]
 }
