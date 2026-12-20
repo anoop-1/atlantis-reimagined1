@@ -2,7 +2,7 @@
   "pages": 9822,
   "sitemapUrls": 7897,
   "fixedLinks": 203,
-  "unlinkedMissing": 781,
+  "unlinkedMissing": 780,
   "missingTargets": {
     "/ndt-erp-boston": 17,
     "/ndt-erp-miami": 17,
@@ -58,7 +58,6 @@
     "/fiber-optic-testing": 1,
     "/asnt-level-iii-ndt-consulting-guide": 1,
     "/client-portal-access-for-ndt-reports-why-owners-expect-self-service-now": 1,
-    "/thermography": 1,
     "/hydrogen-inspection": 1,
     "/consulting/ndt-consulting-bangor": 1,
     "/consulting/ndt-consulting-new-haven": 1,

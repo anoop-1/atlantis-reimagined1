@@ -61,8 +61,8 @@
  },
  {
   "slug": "visual-testing",
-  "title": "Visual Testing (VT) — ASNT Level II Guide & VT Procedures",
-  "metaDescription": "Visual testing VT methodology — equipment, lighting, distance/angle, magnification, ASNT Level II prep. Direct & remote VT. Free downloadabl"
+  "title": "Visual Testing (VT) Procedure: Lighting, Distance, Aids",
+  "metaDescription": "How a visual testing (VT) examination is run: direct vs remote VT, Article 9 light, distance and angle, equipment, what VT finds, acceptance"
  },
  {
   "slug": "100-questions-answers-ndt-atlantis-global-guide",
@@ -216,15 +216,15 @@
  },
  {
   "slug": "shear-wave-ut-for-thick-section-inspection",
-  "title": "Shear Wave NDT: Angle Beam UT Explained for Weld Inspection",
+  "title": "Shear Wave UT: Angle Beam Ultrasonic Testing of Welds",
   "category": "NDT Methods",
-  "metaDescription": "Shear wave NDT explained: how angle beam UT turns sound into a transverse wave, angle and skip distance, calibration blocks, and where shear"
+  "metaDescription": "Shear wave UT explained: angle selection by thickness, skip distance and flaw location math, DAC calibration, weld scanning and thick-sectio"
  },
  {
   "slug": "compression-wave-vs-shear-wave-technical-differences",
-  "title": "Compression vs Shear Wave UT: Differences That Matter",
+  "title": "Compression vs Shear Waves in UT: Key Differences",
   "category": "NDT Methods",
-  "metaDescription": "Compression vs shear waves in UT: particle motion, velocity and wavelength in steel, mode conversion, critical angles, and which mode a proc"
+  "metaDescription": "Compression vs shear waves: particle motion, velocity and wavelength tables, mode conversion, critical angles worked out, and which mode sui"
  },
  {
   "slug": "multi-group-phased-array-scanning-techniques",
@@ -288,9 +288,9 @@
  },
  {
   "slug": "defect-sizing-techniques-in-ultrasonic-inspection",
-  "title": "Defect Sizing Techniques in Ultrasonic Inspection [2026]",
+  "title": "UT Defect Sizing: 6 dB Drop, Tip Diffraction and TOFD",
   "category": "NDT Methods",
-  "metaDescription": "Amplitude-based, time-based, and imaging methods for sizing ultrasonic indications, why the right technique and calibration matter as much a"
+  "metaDescription": "Ultrasonic defect sizing explained: 6 dB and 20 dB drop, DAC length, DGS, crack tip diffraction and TOFD, with worked examples and where eac"
  },
  {
   "slug": "three-dimensional-ndt-mapping-techniques",
@@ -384,9 +384,9 @@
  },
  {
   "slug": "wind-turbine-blade-inspection-and-monitoring",
-  "title": "Wind Turbine Blade Inspection and Monitoring [2026]",
+  "title": "Wind Turbine Blade Inspection: Damage, Methods, Intervals",
   "category": "Industry-Specific",
-  "metaDescription": "Wind blades over 100 meters spin their tips at up to 90 m/s, hiding delamination and root fatigue cracks from a visual check. How UT and IEC"
+  "metaDescription": "Wind turbine blade inspection explained: damage types, drone, rope access, UT and thermography methods, monitoring, US requirements and how "
  },
  {
   "slug": "underwater-infrastructure-inspection-techniques",
@@ -474,9 +474,9 @@
  },
  {
   "slug": "asme-section-viii-division-1-pressure-vessel-ndt",
-  "title": "ASME Section VIII Div 1 NDT Requirements — Plain English Guide",
+  "title": "ASME VIII Div 1 NDT: RT, UT, MT and PT Requirements",
   "category": "Standards & Codes",
-  "metaDescription": "Joint efficiency drives radiography scope under ASME Section VIII Division 1 — E=1.0 means 100% RT, E=0.85 gets spot checks, and E=0.7 needs"
+  "metaDescription": "ASME Section VIII Division 1 NDT in plain English: joint categories, full vs spot RT, UT in lieu of RT, MT and PT, pressure tests and the la"
  },
  {
   "slug": "api-579-fitness-for-service-assessment-procedures",
@@ -582,9 +582,9 @@
  },
  {
   "slug": "api-617-centrifugal-compressor-inspection",
-  "title": "API 617 Centrifugal Compressor Inspection [2026]",
+  "title": "API 617: Centrifugal Compressor Standard and Inspection",
   "category": "Standards & Codes",
-  "metaDescription": "API 617 inspection requirements for centrifugal compressors: which NDE methods apply to rotating equipment and how acceptance criteria diffe"
+  "metaDescription": "API 617 explained: scope and parts of the 9th edition, shop tests, impeller overspeed, run test, NDE of impellers, shafts and casings, and o"
  },
  {
   "slug": "asme-nb-5000-in-service-inspection-requirements",
@@ -630,9 +630,9 @@
  },
  {
   "slug": "api-570-piping-inspector-exam-requirements",
-  "title": "API 570 Piping Inspector: Exam & Requirements [2026]",
+  "title": "API 570 Exam: Body of Knowledge, Format and Retake Rules",
   "category": "Certification & Career",
-  "metaDescription": "API 570 piping inspector exam: education-plus-experience eligibility (no NDT Level III needed), 170-question Prometric format, BOK reference"
+  "metaDescription": "API 570 exam requirements: the 170-question format, what each body of knowledge document covers, worked calculations, pacing, and what to do"
  },
  {
   "slug": "ndt-career-progression-from-technician-to-manager",
@@ -1213,9 +1213,9 @@
  },
  {
   "slug": "asme-b31-1-power-piping-code-explained",
-  "title": "ASME B31.1 Power Piping Code 2026 — Inspection Requirements Explained",
+  "title": "ASME B31.1 Power Piping Code Explained",
   "category": "Standards & Codes",
-  "metaDescription": "ASME B31.1 Power Piping Code explained — boiler external piping, design, welding, examination by weld type and service (Table 136.4), Grade "
+  "metaDescription": "ASME B31.1 explained: what power piping it covers, boiler external piping vs non-BEP, design, welding, examination by weld type, and the pre"
  },
  {
   "slug": "asme-b31-3-process-piping-code-explained",
@@ -1495,9 +1495,9 @@
  },
  {
   "slug": "asme-b31-5-refrigeration-piping-code-2026-decoded",
-  "title": "ASME B31.5 Refrigeration Piping 2026 — Inspection Requirements Decoded",
+  "title": "ASME B31.5 Refrigeration Piping Code Explained",
   "category": "Standards & Codes",
-  "metaDescription": "ASME B31.5 Refrigeration Piping 2026 — Inspection Requirements Decoded — inspection scope, NDE methods, weld acceptance, cross-references. A"
+  "metaDescription": "ASME B31.5 explained: latest edition, scope and exclusions, materials for ammonia vs halocarbon, welding and brazing, examination, pressure "
  },
  {
   "slug": "asme-b31-9-building-services-piping-code-2026-decoded",

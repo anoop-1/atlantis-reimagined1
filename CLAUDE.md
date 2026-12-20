@@ -4995,3 +4995,24 @@ Owner, 2026-12-20: "perform analysis of traffic patterns analyse weaker pages, u
 
 ### 102.5 Checkpoint
 2027-01-10 (holiday window: positions only) and 2027-01-24: CTR and position of the 17 pages vs 102.1 (mt vs pt p3.2 / 0.6%; astm e709 p9.6; api 1104 p9.8; 10 cfr 50 appendix b p9.7; asme b31.9 p7.9; ndt standards p11.8).
+
+## 103. Weak-page upgrades, batch 2: 14 more reference and service pages — 2026-12-20
+
+Owner, 2026-12-20: "further investigate refine & upgrade". Next 14 pages from `reports/weak-pages-2026-12-20.json` by 90-day impressions (under 2,000 own words, not owned by another module). Branch `release-2026-12-12-product-plan` (NOT on main). Brief `/home/claude/work/up1220b/BATCH.md` (scratch).
+
+### 103.1 Shipped (page-upgrade records, writer + independent fact reviewer, reviewed 2026-12-20; 2,180–3,070 words)
+/blog/asme-b31-1-power-piping-code-explained (current edition B31.1-2026 per asme.org/ANSI) · /blog/asme-section-viii-division-1-pressure-vessel-ndt (acceptance tables stay on /standards/asme-section-viii-acceptance-criteria) · /blog/asme-b31-5-refrigeration-piping-code-2026-decoded (latest edition 2022; "2026" dropped from the title) · /standards/asme-b31-3 (edition/structure reference; the blog keeps "explained") · /standards/iso-9712 (the standard itself; Atlantis does not train, examine or certify to ISO 9712) · /blog/visual-testing (procedure angle; complete guide owns its term) · /blog/wind-turbine-blade-inspection-and-monitoring (Atlantis does no blade, drone or rope-access work) · /blog/cwi-pass-rate-by-part-a-b-c-breakdown (no pass-rate figures) · /blog/api-617-centrifugal-compressor-inspection (9th ed. April 2022) · /blog/shear-wave-ut-for-thick-section-inspection · /blog/compression-wave-vs-shear-wave-technical-differences · /blog/defect-sizing-techniques-in-ultrasonic-inspection · /services/mfl-pipeline-inspection (kind service; Atlantis never runs ILI; dig verification + review of dig reports only; geo-depth block deleted, absorbed) · /blog/api-570-piping-inspector-exam-requirements (exam/BOK angle; /api-570-certification keeps the certification term).
+Skipped on purpose: pages at position ≤5 with steady clicks (ASME V Article 4 blog double-lists with the standards page), glossary entries (would compete with guides), pages owned by other modules (salary guide, exam schedule, ISO 9712 posts), FFS pages.
+
+### 103.2 Errors on the live site, now fixed
+- /standards/asme-b31-3 called Chapter VIII "severe cyclic"; it is Category M fluid service.
+- Wind blade post named IEC 61400-11 as a blade inspection standard; it covers acoustic noise.
+- Draft errors caught by reviewers: 17-4PH impellers called non-magnetic (they are magnetic; MT applies); Appendix 4 rounded-indication charts apply to fully radiographed welds only (UW-52 spot RT ignores rounded indications); VT light checked by light meter or verified source (the fine-line test is the procedure demonstration); MFL page offered review of a vendor's ILI listing while saying Atlantis does not analyse ILI data (now dig reports only); IIAR = International Institute of All-Natural Refrigeration.
+- Claims gate: a FAQ question "Does the Atlantis CWI course…" tripped NON-ASNT-SCHEME-OFFER outside the CWI allowlist — reworded. Phrase CWI FAQs on non-CWI pages without "Atlantis CWI course".
+
+### 103.3 Verified (build 2026-12-20)
+7,897 sitemap URLs, 0 failures · drift PASS · preflight 17/17 · pricing, RBI/FFS and claims gates PASS (dist) · 14/14 records ✓, max similarity 0.007 · all 14: one H1, indexable, editorial marker, in a sitemap.
+Unverified, worded generally: a possible ASME B31.3-2026 (ANSI listing seen, not opened; page says "latest edition we could confirm"), B31.1 butt-weld table thresholds and 1.5× hydrotest, AWS CWI retest rules, ISO 9712 vision/validity details, ASME V Art. 9 values (stated firm: 24 in., 30°, 100 fc).
+
+### 103.4 Checkpoint
+2027-01-10 (positions only) and 2027-01-24: "asme b31.1" (p7.5, 796 impr/28d, 4 clicks), "asme b31.5" (p7.6), "wind turbine blade inspection" (p14.5, 0 clicks), "api 617" (p17.7), "mfl corrosion inspection pipeline" (p30.2), "asme b31.3" on the standards page (p27), "iso 9712" (p28.9), "shear wave ut" (p9.0).
