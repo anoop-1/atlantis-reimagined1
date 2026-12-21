@@ -1752,6 +1752,193 @@
     "/ultrasonic-testing-training"
    ],
    "nas410": false
+  },
+  {
+   "slug": "paut-practical-exam-scan-plans",
+   "cluster": "practical-exams",
+   "working_title": "PAUT practical exam: scan plans, setup and evaluation a Level II trainee must show",
+   "queries": [
+    "paut practical exam",
+    "paut level 2 certification",
+    "paut scan plan"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'paut certification' 5i p12.6, 'asnt paut level 2' 5i p10.2, 'paut level 2' 4i p7.8; /blog/paut-level-2-certification-requirements owns the certification term. SERP is scheme documents (CSWIP/NRCan exam guides) and vendor scan-plan blogs; nobody walks a trainee through what the employer's practical actually checks. Angle: building and defending a scan plan (coverage, index offset, focal laws, encoder), calibration/TCG on the instrument, data acquisition and evaluation on the specimen, common fail points; simulator practice as training, not experience.",
+   "owners": [
+    "/blog/paut-level-2-certification-requirements",
+    "/training-guides/paut-training-path",
+    "/paut-level-2-training-course"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ut-thickness-on-corroded-surfaces",
+   "cluster": "methods",
+   "working_title": "UT thickness on corroded and pitted surfaces: dual-element probes, A-scan checks and minimum readings",
+   "queries": [
+    "ultrasonic thickness pitted surface",
+    "corrosion thickness gauging dual element",
+    "ut thickness pitting"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'pitting corrosion' 11i p53.5, 'localized pitting corrosion' 2i p81.5; check-topic finds no page on thickness over pitting. SERP is gauge-maker application notes (dual-element V-path, echo-echo) with no trainee practice. Angle: the trainee skills /training-guides/ut-thickness-gauging-training only touches: rough back walls, pit detection vs minimum remaining wall, V-path correction, doubling errors, through-coating modes and when an A-scan display is needed, scanning vs spot readings; links corrosion mapping for area coverage.",
+   "owners": [
+    "/training-guides/ut-thickness-gauging-training",
+    "/corrosion-mapping",
+    "/training-guides/ut-velocity-and-material-calibration"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "mt-yoke-vs-prods-field-technique",
+   "cluster": "methods",
+   "working_title": "MT yokes vs prods in the field: spacing, lift checks, arc strikes and coverage for trainees",
+   "queries": [
+    "prod method magnetic particle",
+    "yoke ndt",
+    "mt prod technique"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'prod method' 9i p17.3, 'yoke ndt' 3i p10.7, 'mt prod' 2i p24.0. SERP is a TWI FAQ, forum threads and exam-prep notes; none gives the hands-on sequence. Angle: field execution not technique choice (that is /training-guides/mt-technique-selection-training): yoke leg spacing and two-direction overlap, lift-power checks, prod spacing and current set from the procedure, arc-strike risk and where prods are barred, field indicators, coverage records.",
+   "owners": [
+    "/training-guides/mt-technique-selection-training",
+    "/practical-ndt/magnetic-particle-simulator",
+    "/magnetic-particle-testing"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "vt-lighting-and-viewing-requirements",
+   "cluster": "methods",
+   "working_title": "Visual testing lighting and viewing rules: direct vs remote VT, light checks and resolution demonstrations",
+   "queries": [
+    "direct visual testing",
+    "visual testing lighting requirements",
+    "remote visual testing requirements"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'direct visual testing dvt' 44i p18.0 (biggest VT training-shaped query), landing on /visual-testing which owns 'visual testing'. SERP is Section V Article 9 copies on Scribd and AWS forum threads. Angle: what a trainee measures and records before VT: light-meter checks, viewing distance and angle limits as the governing code edition states them, when remote VT must demonstrate equivalent resolution, lighting for welds vs castings; no numbers unless sourced to a named edition.",
+   "owners": [
+    "/visual-testing",
+    "/training-guides/vt-practical-exam",
+    "/training-guides/remote-visual-inspection-training"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "fluorescent-mt-pt-uv-a-inspection-training",
+   "cluster": "methods",
+   "working_title": "Fluorescent MT and PT: UV-A lamps, dark-area checks and eye adaptation for trainees",
+   "queries": [
+    "fluorescent magnetic particle inspection",
+    "fluorescent penetrant inspection",
+    "uv-a intensity check"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'fluorescent magnetic particle inspection' 11i p62.5, 'wet fluorescent magnetic particle testing' 10i p34.8, 'fluorescent penetrant inspection' 5i p16.2; check-topic: no page carries these terms in title/H1. SERP: Magnaflux blog, ASTM E3022/E2297 store pages, CEN TR 17108. Angle: the working routine — lamp warm-up and intensity checks, ambient white-light limits, dark adaptation, photochromic lenses, UV exposure safety, record of checks; why fluorescent indications are missed.",
+   "owners": [
+    "/blog/nace-sp0288-wet-fluorescent-magnetic-particle-2028",
+    "/training-guides/pt-process-control-checks-for-trainees",
+    "/training-guides/mt-equipment-checks-for-trainees"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-level-1-to-level-2-upgrade",
+   "cluster": "certification",
+   "working_title": "From NDT Level I to Level II: extra training, experience and exams under SNT-TC-1A",
+   "queries": [
+    "ndt level 1 to level 2",
+    "how to become ndt level 2",
+    "level 2 ndt requirements"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'what is ndt level 2' p8.2, 'ndt level 2' p12.0, 'level 2 questions' 36i p8.2 (seo-trends 2026-12-10). check-topic: 40 pages carry the words but none answers the step itself; SERP is NRCan/UTI/forum pages. Angle: the employer-side upgrade — cumulative training and experience hours from snt-tc-1a-hours.json, the Level II exam set, what the Level II signs that Level I cannot, a 6–18 month plan; hours only from the JSON.",
+   "owners": [
+    "/ndt-level-2-training",
+    "/training-guides/ndt-level-i-duties-and-limits",
+    "/training-guides/ndt-training-hours-calculation"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "writing-ndt-exam-questions",
+   "cluster": "programs",
+   "working_title": "Writing NDT exam questions for your own employees: question banks, rotation and security",
+   "queries": [
+    "ndt exam questions",
+    "ndt level 2 exam questions and answers",
+    "snt-tc-1a question bank"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'ndt level 2 exam questions and answers' 18i p5.7, 'ut level 2 questions and answers' 38i p3.2 (candidate intent, owned by practice pages). SERP: Scribd/flashcard question dumps, no guidance for the employer who must write them. Angle: the Level III/employer side — item writing from the topical outline, specific exams from the employer's own procedures, distractors, rotation, security and records; hands off bank development to /consulting/ndt-examination-question-bank-development.",
+   "owners": [
+    "/consulting/ndt-examination-question-bank-development",
+    "/training-guides/ndt-general-examination",
+    "/training-guides/ndt-specific-examination"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "ndt-trainee-experience-logbook",
+   "cluster": "programs",
+   "working_title": "NDT trainee experience logbook: what to record each day so hours count at certification",
+   "queries": [
+    "ndt experience log",
+    "ndt logbook",
+    "ndt hours log"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'what is logbook?' 1i p4.0 (thin), but SERP is filled with blank templates (dochub, US Legal Forms, PCN PSL/30 forms) and no US guidance on what makes an entry auditable. Angle: the trainee's daily record — method hours vs total NDT hours, supervisor sign-off, what auditors reject; /consulting/ndt-experience-logs owns the employer service and /training-guides/ndt-training-hours-calculation the arithmetic; link both.",
+   "owners": [
+    "/consulting/ndt-experience-logs",
+    "/training-guides/ndt-training-hours-calculation",
+    "/training-guides/ndt-on-the-job-training-task-lists"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "cwi-exam-code-book-study",
+   "cluster": "certification",
+   "working_title": "CWI exam code-book study: tabbing, finding clauses fast and practising Part C",
+   "queries": [
+    "cwi part c",
+    "cwi code book study",
+    "cwi exam study tips"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'cwi exam pass rate' 22i p5.6, 'cwi part a practice test' 1i p10.0, 'cwi part b practice test pdf' 1i p11.0; /blog/cwi-pass-rate-by-part-a-b-c-breakdown owns pass rates, /aws-cwi-training the course. SERP: AWS CWI page, exam-prep sites and forum threads with scattered tips. Angle: a code-application study method — how the code book is organised, tabbing and indexing as AWS rules allow, timed lookup drills, common trap clauses, mapping Part C practice to the 6-day course; no pass-rate claims.",
+   "owners": [
+    "/aws-cwi-training",
+    "/blog/cwi-pass-rate-by-part-a-b-c-breakdown",
+    "/training-guides/cwi-vs-ndt-level-ii-for-welders"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "mt-demagnetization-and-residual-field",
+   "cluster": "methods",
+   "working_title": "Demagnetization after MT: when it is required, how to do it and how to check residual field",
+   "queries": [
+    "residual magnetism",
+    "demagnetization after magnetic particle testing",
+    "residual field measurement"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'residual magnetism' 17i p21.4, 'residual magnetism definition' 4i p15.8, 'residual magnetism measurement' 2i p53.0; /glossary/demagnetization owns the definition. SERP: field-indicator product sheets and Scribd notes. Angle: the trainee practice — when the procedure or customer requires demag, AC/DC and coil-withdrawal technique, field indicator vs gaussmeter checks, recording the reading; limits stated only as the governing specification sets them.",
+   "owners": [
+    "/glossary/demagnetization",
+    "/training-guides/mt-equipment-checks-for-trainees",
+    "/magnetic-particle-testing"
+   ],
+   "nas410": false
+  },
+  {
+   "slug": "eddy-current-conductivity-and-coating-thickness-training",
+   "cluster": "methods",
+   "working_title": "Eddy current conductivity and coating thickness measurement: training for ET technicians",
+   "queries": [
+    "eddy current conductivity",
+    "conductivity measurement % iacs",
+    "eddy current coating thickness"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + check-topic and WebSearch 2026-12-21 (no reports/training-queries file yet). 'eddy current conductivity' 8i p76.3 on /eddy-current-testing; coating-thickness terms are owned by a coatings blog. SERP: research papers, ASTM E1004 copies, TWI FAQ — no training view. Angle: the ET applications beyond crack detection that trainees are examined on — conductivity standards and lift-off, temperature effects, nonconductive coating thickness, heat-damage and alloy sorting; ET is not one of the founder's Level III methods (say so). (2026-12-21: eddy-current-calibration-standards-training record not yet built; link it once live.)",
+   "owners": [
+    "/eddy-current-testing",
+    "/eddy-current-testing-training",
+    "/practical-ndt/eddy-current-simulator"
+   ],
+   "nas410": false
   }
  ]
 }

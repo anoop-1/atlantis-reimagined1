@@ -855,5 +855,24 @@
  "/ndt-training-anchorage": [
   "https://www.uaa.alaska.edu/admissions/academic-programs/nondestructive-testing-technology-oec.cshtml",
   "https://www.nrc.gov/agreement-states/alaska"
+ ],
+ "/ndt-training-montana": [
+  "https://www.fvcc.edu/?p=16528",
+  "https://gallatin.montana.edu/programs/welding.html",
+  "https://www.umt.edu/missoula-college-industrial-tech/welding-and-steel-fabrication/cas-welding/default.php",
+  "https://www.nrc.gov/agreement-states/montana",
+  "https://www.nrc.gov/agreement-states"
+ ],
+ "/ndt-training-arkansas": [
+  "https://www.sautech.edu/programs-degrees/non-destructive-testing",
+  "https://sautech.smartcatalogiq.com/en/current/catalog/academic-degrees-and-certificates/industrial-sciences-and-technology/nondestructive-testing/nondestructive-testing-technical-certificate",
+  "https://www.nrc.gov/agreement-states/arkansas"
+ ],
+ "/ndt-training-permian-basin": [
+  "https://www.actx.edu/ndt/program-information",
+  "https://www.monster.com/job-openings/emi-operator-inspector-midland-tx--75373aa1-43ba-4800-a618-0ad02778a1ee",
+  "https://www.monster.com/job-openings/rt-level-ii-tech-midland-tx--29b6b1b8-809b-4a68-8f8e-9f39a16c931d",
+  "https://www.careerbuilder.com/job-details/phased-array-technician-midland-tx--1069f236-920c-47db-ad68-02763a780f10",
+  "https://www.nrc.gov/agreement-states"
  ]
 }
