@@ -2,330 +2,6 @@
  "note": "Queue for the Monday US UT/MT/PT city run (CLAUDE.md §93; owner 2026-12-07: \"add 75 pages on weekly run schedule to add it every monday\"). 25 cities a week, top first. A city leaves the queue when it is in _cities.json with a reviewed record. Hints are leads for the writer to verify, never facts to copy. When fewer than 30 remain, research and append more US cities with real industrial NDT demand (refining, chemicals, shipyards, steel, aerospace, power, pipelines, fabrication), checking first that the slug is not already in _cities.json.",
  "cities": [
   {
-   "slug": "san-jose",
-   "city": "San Jose",
-   "st": "CA",
-   "state": "California",
-   "hub": "/inspection-services-california",
-   "training": "/ndt-training-san-jose",
-   "hint": "Semiconductor and power equipment. Verify."
-  },
-  {
-   "slug": "idaho-falls",
-   "city": "Idaho Falls",
-   "st": "ID",
-   "state": "Idaho",
-   "hub": null,
-   "training": "/ndt-training-idaho-falls",
-   "hint": "National laboratory, nuclear. Verify; no Appendix B claims."
-  },
-  {
-   "slug": "las-vegas",
-   "city": "Las Vegas",
-   "st": "NV",
-   "state": "Nevada",
-   "hub": null,
-   "training": "/ndt-training-las-vegas",
-   "hint": "Construction, power, water. Verify."
-  },
-  {
-   "slug": "reno",
-   "city": "Reno",
-   "st": "NV",
-   "state": "Nevada",
-   "hub": null,
-   "training": "/ndt-training-reno",
-   "hint": "Battery manufacturing, logistics. Verify."
-  },
-  {
-   "slug": "ogden",
-   "city": "Ogden",
-   "st": "UT",
-   "state": "Utah",
-   "hub": null,
-   "training": "/ndt-training-ogden",
-   "hint": "Air Force base and aerospace suppliers. Verify."
-  },
-  {
-   "slug": "colorado-springs",
-   "city": "Colorado Springs",
-   "st": "CO",
-   "state": "Colorado",
-   "hub": null,
-   "training": "/ndt-training-colorado-springs",
-   "hint": "Aerospace and defense. Verify."
-  },
-  {
-   "slug": "pueblo",
-   "city": "Pueblo",
-   "st": "CO",
-   "state": "Colorado",
-   "hub": null,
-   "training": "/ndt-training-pueblo",
-   "hint": "Steel mill, wind towers. Verify."
-  },
-  {
-   "slug": "casper",
-   "city": "Casper",
-   "st": "WY",
-   "state": "Wyoming",
-   "hub": null,
-   "training": "/ndt-training-casper",
-   "hint": "Oil and gas, refinery. Verify."
-  },
-  {
-   "slug": "billings",
-   "city": "Billings",
-   "st": "MT",
-   "state": "Montana",
-   "hub": null,
-   "training": "/ndt-training-billings",
-   "hint": "Refineries. Verify owners."
-  },
-  {
-   "slug": "williston",
-   "city": "Williston",
-   "st": "ND",
-   "state": "North Dakota",
-   "hub": null,
-   "training": "/ndt-training-williston",
-   "hint": "Bakken oilfield. Verify."
-  },
-  {
-   "slug": "des-moines",
-   "city": "Des Moines",
-   "st": "IA",
-   "state": "Iowa",
-   "hub": null,
-   "training": "/ndt-training-des-moines",
-   "hint": "Manufacturing, agriculture equipment. Verify."
-  },
-  {
-   "slug": "cedar-rapids",
-   "city": "Cedar Rapids",
-   "st": "IA",
-   "state": "Iowa",
-   "hub": null,
-   "training": "/ndt-training-cedar-rapids",
-   "hint": "Avionics and agri-processing. Verify."
-  },
-  {
-   "slug": "green-bay",
-   "city": "Green Bay",
-   "st": "WI",
-   "state": "Wisconsin",
-   "hub": null,
-   "training": "/ndt-training-green-bay",
-   "hint": "Paper mills, shipbuilding nearby. Verify."
-  },
-  {
-   "slug": "duluth",
-   "city": "Duluth",
-   "st": "MN",
-   "state": "Minnesota",
-   "hub": null,
-   "training": "/ndt-training-duluth",
-   "hint": "Port, mining, refinery in Superior, WI. Verify."
-  },
-  {
-   "slug": "farmington",
-   "city": "Farmington",
-   "st": "NM",
-   "state": "New Mexico",
-   "hub": null,
-   "training": "/ndt-training-farmington",
-   "hint": "San Juan Basin gas. Verify."
-  },
-  {
-   "slug": "hobbs",
-   "city": "Hobbs",
-   "st": "NM",
-   "state": "New Mexico",
-   "hub": null,
-   "training": "/ndt-training-hobbs",
-   "hint": "Permian Basin, New Mexico side. Verify."
-  },
-  {
-   "slug": "fairbanks",
-   "city": "Fairbanks",
-   "st": "AK",
-   "state": "Alaska",
-   "hub": "/inspection-services-alaska",
-   "training": "/ndt-training-fairbanks",
-   "hint": "Pipeline, refinery in North Pole, military. Verify."
-  },
-  {
-   "slug": "honolulu",
-   "city": "Honolulu",
-   "st": "HI",
-   "state": "Hawaii",
-   "hub": null,
-   "training": "/ndt-training-honolulu",
-   "hint": "Naval shipyard, refinery, utilities. Verify."
-  },
-  {
-   "slug": "springfield",
-   "city": "Springfield",
-   "st": "IL",
-   "state": "Illinois",
-   "hub": "/inspection-services-illinois",
-   "training": "/ndt-training-springfield",
-   "hint": "Utilities, manufacturing. Verify."
-  },
-  {
-   "slug": "panama-city",
-   "city": "Panama City",
-   "st": "FL",
-   "state": "Florida",
-   "hub": "/inspection-services-florida",
-   "training": null,
-   "hint": "Shipbuilding. Verify."
-  },
-  {
-   "slug": "beaver-pennsylvania",
-   "city": "Beaver",
-   "st": "PA",
-   "state": "Pennsylvania",
-   "hub": "/inspection-services-pennsylvania",
-   "training": null,
-   "hint": "Petrochemical plant in Monaca, river industry. Verify current owner."
-  },
-  {
-   "slug": "kalamazoo",
-   "city": "Kalamazoo",
-   "st": "MI",
-   "state": "Michigan",
-   "hub": "/inspection-services-michigan",
-   "training": null,
-   "hint": "Pharmaceutical and paper manufacturing. Verify."
-  },
-  {
-   "slug": "muskegon",
-   "city": "Muskegon",
-   "st": "MI",
-   "state": "Michigan",
-   "hub": "/inspection-services-michigan",
-   "training": null,
-   "hint": "Foundries, port. Verify."
-  },
-  {
-   "slug": "fort-myers",
-   "city": "Fort Myers",
-   "st": "FL",
-   "state": "Florida",
-   "hub": "/inspection-services-florida",
-   "training": null,
-   "hint": "Construction, utilities. Verify."
-  },
-  {
-   "slug": "tyler",
-   "city": "Tyler",
-   "st": "TX",
-   "state": "Texas",
-   "hub": "/inspection-services-texas",
-   "training": null,
-   "hint": "Refinery, HVAC manufacturing. Verify."
-  },
-  {
-   "slug": "lake-jackson",
-   "city": "Lake Jackson",
-   "st": "TX",
-   "state": "Texas",
-   "hub": "/inspection-services-texas",
-   "training": null,
-   "hint": "Next to Freeport chemical complex. Verify; avoid overlap with Freeport."
-  },
-  {
-   "slug": "ashland-kentucky",
-   "city": "Ashland",
-   "st": "KY",
-   "state": "Kentucky",
-   "hub": null,
-   "training": null,
-   "hint": "Refinery in nearby Catlettsburg. Verify."
-  },
-  {
-   "slug": "paducah",
-   "city": "Paducah",
-   "st": "KY",
-   "state": "Kentucky",
-   "hub": null,
-   "training": null,
-   "hint": "River industry, DOE site. Verify."
-  },
-  {
-   "slug": "huntington-west-virginia",
-   "city": "Huntington",
-   "st": "WV",
-   "state": "West Virginia",
-   "hub": null,
-   "training": null,
-   "hint": "Ohio River industry, chemicals. Verify."
-  },
-  {
-   "slug": "roanoke",
-   "city": "Roanoke",
-   "st": "VA",
-   "state": "Virginia",
-   "hub": null,
-   "training": null,
-   "hint": "Rail, manufacturing. Verify."
-  },
-  {
-   "slug": "macon",
-   "city": "Macon",
-   "st": "GA",
-   "state": "Georgia",
-   "hub": null,
-   "training": null,
-   "hint": "Manufacturing, logistics. Verify."
-  },
-  {
-   "slug": "brunswick-georgia",
-   "city": "Brunswick",
-   "st": "GA",
-   "state": "Georgia",
-   "hub": null,
-   "training": null,
-   "hint": "Port, pulp mill. Verify."
-  },
-  {
-   "slug": "topeka",
-   "city": "Topeka",
-   "st": "KS",
-   "state": "Kansas",
-   "hub": null,
-   "training": null,
-   "hint": "Manufacturing, rail. Verify."
-  },
-  {
-   "slug": "sioux-falls",
-   "city": "Sioux Falls",
-   "st": "SD",
-   "state": "South Dakota",
-   "hub": null,
-   "training": null,
-   "hint": "Manufacturing, agri-processing. Verify."
-  },
-  {
-   "slug": "lincoln",
-   "city": "Lincoln",
-   "st": "NE",
-   "state": "Nebraska",
-   "hub": null,
-   "training": null,
-   "hint": "Manufacturing, rail. Verify."
-  },
-  {
-   "slug": "fresno",
-   "city": "Fresno",
-   "st": "CA",
-   "state": "California",
-   "hub": "/inspection-services-california",
-   "training": null,
-   "hint": "Food processing, utilities. Verify."
-  },
-  {
    "slug": "stockton",
    "city": "Stockton",
    "st": "CA",
@@ -333,6 +9,425 @@
    "hub": "/inspection-services-california",
    "training": null,
    "hint": "Port, food processing. Verify."
+  },
+  {
+   "slug": "point-comfort",
+   "city": "Point Comfort",
+   "st": "TX",
+   "state": "Texas",
+   "hub": "/inspection-services-texas",
+   "training": "",
+   "hint": "Plastics and chemical complex on Lavaca Bay. Verify owner."
+  },
+  {
+   "slug": "port-neches",
+   "city": "Port Neches",
+   "st": "TX",
+   "state": "Texas",
+   "hub": "/inspection-services-texas",
+   "training": "",
+   "hint": "Petrochemical plants on the Neches River. Verify current owners."
+  },
+  {
+   "slug": "orange",
+   "city": "Orange",
+   "st": "TX",
+   "state": "Texas",
+   "hub": "/inspection-services-texas",
+   "training": "",
+   "hint": "Chemical plants and shipyards on the Sabine River. Verify."
+  },
+  {
+   "slug": "borger",
+   "city": "Borger",
+   "st": "TX",
+   "state": "Texas",
+   "hub": "/inspection-services-texas",
+   "training": "",
+   "hint": "Refinery and petrochemical plant in the Panhandle. Verify owners."
+  },
+  {
+   "slug": "big-spring",
+   "city": "Big Spring",
+   "st": "TX",
+   "state": "Texas",
+   "hub": "/inspection-services-texas",
+   "training": "",
+   "hint": "Refinery and Permian Basin service work. Verify owner."
+  },
+  {
+   "slug": "el-dorado-kansas",
+   "city": "El Dorado",
+   "st": "KS",
+   "state": "Kansas",
+   "hub": "",
+   "training": "",
+   "hint": "Refinery. Verify owner."
+  },
+  {
+   "slug": "coffeyville",
+   "city": "Coffeyville",
+   "st": "KS",
+   "state": "Kansas",
+   "hub": "",
+   "training": "",
+   "hint": "Refinery and fertilizer plant. Verify owners."
+  },
+  {
+   "slug": "enid",
+   "city": "Enid",
+   "st": "OK",
+   "state": "Oklahoma",
+   "hub": "/inspection-services-oklahoma",
+   "training": "",
+   "hint": "Fertilizer plant, Air Force base, oilfield service. Verify."
+  },
+  {
+   "slug": "ardmore",
+   "city": "Ardmore",
+   "st": "OK",
+   "state": "Oklahoma",
+   "hub": "/inspection-services-oklahoma",
+   "training": "",
+   "hint": "Refinery, tire plant. Verify owners."
+  },
+  {
+   "slug": "robinson",
+   "city": "Robinson",
+   "st": "IL",
+   "state": "Illinois",
+   "hub": "/inspection-services-illinois",
+   "training": "",
+   "hint": "Refinery. Verify owner."
+  },
+  {
+   "slug": "mount-vernon-indiana",
+   "city": "Mount Vernon",
+   "st": "IN",
+   "state": "Indiana",
+   "hub": "/inspection-services-indiana",
+   "training": "",
+   "hint": "Chemical and plastics plants on the Ohio River. Verify."
+  },
+  {
+   "slug": "hammond",
+   "city": "Hammond",
+   "st": "IN",
+   "state": "Indiana",
+   "hub": "/inspection-services-indiana",
+   "training": "",
+   "hint": "Steel, refinery support, lakefront industry. Verify; avoid overlap with Whiting."
+  },
+  {
+   "slug": "lorain",
+   "city": "Lorain",
+   "st": "OH",
+   "state": "Ohio",
+   "hub": "/inspection-services-ohio",
+   "training": "",
+   "hint": "Steel tube mill, port. Verify current status."
+  },
+  {
+   "slug": "middletown-ohio",
+   "city": "Middletown",
+   "st": "OH",
+   "state": "Ohio",
+   "hub": "/inspection-services-ohio",
+   "training": "",
+   "hint": "Steel works. Verify owner."
+  },
+  {
+   "slug": "monroe-michigan",
+   "city": "Monroe",
+   "st": "MI",
+   "state": "Michigan",
+   "hub": "/inspection-services-michigan",
+   "training": "",
+   "hint": "Large coal plant, nuclear plant nearby, auto suppliers. Verify; no Appendix B claims."
+  },
+  {
+   "slug": "midland-michigan",
+   "city": "Midland",
+   "st": "MI",
+   "state": "Michigan",
+   "hub": "/inspection-services-michigan",
+   "training": "",
+   "hint": "Chemical complex and polysilicon. Verify owners."
+  },
+  {
+   "slug": "marinette",
+   "city": "Marinette",
+   "st": "WI",
+   "state": "Wisconsin",
+   "hub": "",
+   "training": "",
+   "hint": "Naval shipyard. Verify; no Navy qualifications claims."
+  },
+  {
+   "slug": "cheyenne",
+   "city": "Cheyenne",
+   "st": "WY",
+   "state": "Wyoming",
+   "hub": "",
+   "training": "/ndt-training-cheyenne",
+   "hint": "Refinery, data centers, rail. Verify owner."
+  },
+  {
+   "slug": "great-falls",
+   "city": "Great Falls",
+   "st": "MT",
+   "state": "Montana",
+   "hub": "",
+   "training": "",
+   "hint": "Refinery, Air Force base. Verify owner."
+  },
+  {
+   "slug": "anacortes",
+   "city": "Anacortes",
+   "st": "WA",
+   "state": "Washington",
+   "hub": "/inspection-services-washington",
+   "training": "",
+   "hint": "Two refineries on March Point. Verify owners."
+  },
+  {
+   "slug": "ferndale-washington",
+   "city": "Ferndale",
+   "st": "WA",
+   "state": "Washington",
+   "hub": "/inspection-services-washington",
+   "training": "",
+   "hint": "Refinery and aluminum smelter site. Verify status."
+  },
+  {
+   "slug": "pocatello",
+   "city": "Pocatello",
+   "st": "ID",
+   "state": "Idaho",
+   "hub": "",
+   "training": "",
+   "hint": "Phosphate and fertilizer plants. Verify."
+  },
+  {
+   "slug": "geismar",
+   "city": "Geismar",
+   "st": "LA",
+   "state": "Louisiana",
+   "hub": "/inspection-services-louisiana",
+   "training": "",
+   "hint": "Chemical corridor on the Mississippi. Verify owners."
+  },
+  {
+   "slug": "plaquemine",
+   "city": "Plaquemine",
+   "st": "LA",
+   "state": "Louisiana",
+   "hub": "/inspection-services-louisiana",
+   "training": "",
+   "hint": "Chemical complex. Verify owner."
+  },
+  {
+   "slug": "natchez",
+   "city": "Natchez",
+   "st": "MS",
+   "state": "Mississippi",
+   "hub": "/inspection-services-mississippi",
+   "training": "",
+   "hint": "Paper and river industry. Verify current plants."
+  },
+  {
+   "slug": "columbus-mississippi",
+   "city": "Columbus",
+   "st": "MS",
+   "state": "Mississippi",
+   "hub": "/inspection-services-mississippi",
+   "training": "",
+   "hint": "Steel mills and aerospace near the airport. Verify."
+  },
+  {
+   "slug": "calvert-city",
+   "city": "Calvert City",
+   "st": "KY",
+   "state": "Kentucky",
+   "hub": "",
+   "training": "",
+   "hint": "Chemical complex on the Tennessee River. Verify owners."
+  },
+  {
+   "slug": "owensboro",
+   "city": "Owensboro",
+   "st": "KY",
+   "state": "Kentucky",
+   "hub": "",
+   "training": "",
+   "hint": "Aluminum, power, river industry. Verify."
+  },
+  {
+   "slug": "kingsport",
+   "city": "Kingsport",
+   "st": "TN",
+   "state": "Tennessee",
+   "hub": "",
+   "training": "",
+   "hint": "Large chemical plant, paper. Verify."
+  },
+  {
+   "slug": "gadsden",
+   "city": "Gadsden",
+   "st": "AL",
+   "state": "Alabama",
+   "hub": "/inspection-services-alabama",
+   "training": "",
+   "hint": "Steel and tire plants. Verify status."
+  },
+  {
+   "slug": "georgetown-south-carolina",
+   "city": "Georgetown",
+   "st": "SC",
+   "state": "South Carolina",
+   "hub": "",
+   "training": "",
+   "hint": "Steel mill, paper mill, port. Verify status."
+  },
+  {
+   "slug": "weirton",
+   "city": "Weirton",
+   "st": "WV",
+   "state": "West Virginia",
+   "hub": "",
+   "training": "",
+   "hint": "Steel works history, tin mill. Verify status."
+  },
+  {
+   "slug": "marcus-hook",
+   "city": "Marcus Hook",
+   "st": "PA",
+   "state": "Pennsylvania",
+   "hub": "/inspection-services-pennsylvania",
+   "training": "",
+   "hint": "Refinery-turned-terminal, petrochemical. Verify."
+  },
+  {
+   "slug": "bayonne",
+   "city": "Bayonne",
+   "st": "NJ",
+   "state": "New Jersey",
+   "hub": "/inspection-services-new-jersey",
+   "training": "",
+   "hint": "Tank terminals and port. Verify; avoid overlap with Linden."
+  },
+  {
+   "slug": "bridgeport",
+   "city": "Bridgeport",
+   "st": "CT",
+   "state": "Connecticut",
+   "hub": "",
+   "training": "",
+   "hint": "Power plant, manufacturing, helicopter plant nearby. Verify."
   }
- ]
+ ],
+ "heldOnRelease": {
+  "note": "2026-12-21: these cities already have UT/MT/PT records on branch release-2026-12-12-product-plan (not live). Held out of the Monday run so main does not duplicate them; drop this list once that branch merges, or move them back to cities if it is abandoned.",
+  "cities": [
+   {
+    "slug": "san-jose",
+    "city": "San Jose",
+    "st": "CA",
+    "state": "California",
+    "hub": "/inspection-services-california",
+    "training": "/ndt-training-san-jose",
+    "hint": "Semiconductor and power equipment. Verify."
+   },
+   {
+    "slug": "idaho-falls",
+    "city": "Idaho Falls",
+    "st": "ID",
+    "state": "Idaho",
+    "hub": null,
+    "training": "/ndt-training-idaho-falls",
+    "hint": "National laboratory, nuclear. Verify; no Appendix B claims."
+   },
+   {
+    "slug": "las-vegas",
+    "city": "Las Vegas",
+    "st": "NV",
+    "state": "Nevada",
+    "hub": null,
+    "training": "/ndt-training-las-vegas",
+    "hint": "Construction, power, water. Verify."
+   },
+   {
+    "slug": "reno",
+    "city": "Reno",
+    "st": "NV",
+    "state": "Nevada",
+    "hub": null,
+    "training": "/ndt-training-reno",
+    "hint": "Battery manufacturing, logistics. Verify."
+   },
+   {
+    "slug": "ogden",
+    "city": "Ogden",
+    "st": "UT",
+    "state": "Utah",
+    "hub": null,
+    "training": "/ndt-training-ogden",
+    "hint": "Air Force base and aerospace suppliers. Verify."
+   },
+   {
+    "slug": "colorado-springs",
+    "city": "Colorado Springs",
+    "st": "CO",
+    "state": "Colorado",
+    "hub": null,
+    "training": "/ndt-training-colorado-springs",
+    "hint": "Aerospace and defense. Verify."
+   },
+   {
+    "slug": "pueblo",
+    "city": "Pueblo",
+    "st": "CO",
+    "state": "Colorado",
+    "hub": null,
+    "training": "/ndt-training-pueblo",
+    "hint": "Steel mill, wind towers. Verify."
+   },
+   {
+    "slug": "casper",
+    "city": "Casper",
+    "st": "WY",
+    "state": "Wyoming",
+    "hub": null,
+    "training": "/ndt-training-casper",
+    "hint": "Oil and gas, refinery. Verify."
+   },
+   {
+    "slug": "billings",
+    "city": "Billings",
+    "st": "MT",
+    "state": "Montana",
+    "hub": null,
+    "training": "/ndt-training-billings",
+    "hint": "Refineries. Verify owners."
+   },
+   {
+    "slug": "panama-city",
+    "city": "Panama City",
+    "st": "FL",
+    "state": "Florida",
+    "hub": "/inspection-services-florida",
+    "training": null,
+    "hint": "Shipbuilding. Verify."
+   },
+   {
+    "slug": "fort-myers",
+    "city": "Fort Myers",
+    "st": "FL",
+    "state": "Florida",
+    "hub": "/inspection-services-florida",
+    "training": null,
+    "hint": "Construction, utilities. Verify."
+   }
+  ]
+ }
 }
