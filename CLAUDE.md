@@ -5064,3 +5064,24 @@ Owner, 2026-12-20: "add more strategic keywords and phrases, do a thourough comp
 
 ### 105.6 Checkpoint
 2027-01-10 (positions only) and 2027-01-24: the 12 queries in 105.1 on their owner pages, especially "asset integrity management software" (p17.7), "inspection data management system" (p15.4), "tank inspection software" (p18.9), "pressure vessel inspection services" (p21.8).
+
+## 106. UT/MT/PT pages in 18 more US cities (state gaps) — 2026-12-21
+
+Owner, 2026-12-21: "lets add in more NDT inspection pages primarily UT, MT & PT accross various US states." Branch `release-2026-12-12-product-plan` (NOT on main).
+
+### 106.1 What shipped
+- 18 cities × 3 = 54 pages (`/{ultrasonic|magnetic-particle|penetrant}-testing-{slug}`), records in `src/data/us-conventional-ndt-2026-11/`, `weekly: true` in `_cities.json`, every record written by one agent and fact-reviewed by another (reviewed 2026-12-21): Davenport IA, Fargo ND, Rapid City SD, Albany OR (`albany-oregon`), Worcester MA, Superior WI, Rosemount MN, McPherson KS, Linden NJ, Paulsboro NJ, Kenai AK, El Dorado AR (`el-dorado-arkansas`), Fort Smith AR, Parkersburg WV, Boise ID, Rock Springs WY, Ponca City OK, Elko NV. First UT/MT/PT pages in Iowa, North Dakota and South Dakota.
+- Chosen to fill states with no or one city page and to stay out of the Monday run's queue (no city here is in `scripts/us-conventional-refine/queue.json`).
+- `src/data/search-terms-places-2026-12.json` regenerated (`build-search-terms-places-2026-12.mjs`).
+
+### 106.2 Facts corrected in review (keep)
+Arconic Davenport Works is in Riverdale; ND boiler program = ND DEQ (NDAC 33.1-14); Bobcat's West Fargo headquarters opened 2017; Oregon Freeze Dry trades as OFD Foods; CHS McPherson coker started 2016; Kansas Boiler Safety Act covers boilers (State Fire Marshal) — do not claim it covers pressure vessels; Gibbstown dock projects are DRBC-approved; Superior is "one of the busiest" Great Lakes ports (largest is the port's own claim); Arkansas program name is the boiler inspection section/program of the Department of Labor and Licensing; Continental Carbon Ponca City expansion broke ground 2016; Dorada Foods (Ponca City) not confirmed operating — not named; MSHA Part 46 covers only sand, gravel, surface stone, clay, colloidal phosphate and limestone — metal mines (Elko gold) use Part 48; Idaho boiler work moved from DBS to DOPL (page tells readers to confirm the rule).
+
+### 106.3 Build lesson
+`us-conventional-validate.mjs` checks shared sentences only among city records; the build also checks them against page-upgrade and us-industry records. Two builds failed on six shared sentences (ISO 9001 line, PT surface line, Level III methods line, remaining-life lines). Before building a new batch, scan all records for 10+ word sentences shared with other families.
+
+### 106.4 Monday run collision (owner decision open)
+Main's queue starts with nine cities already written on this branch (san-jose, idaho-falls, las-vegas, reno, ogden, colorado-springs, pueblo, casper, billings). If the Monday task runs on main before this branch merges, it writes duplicates that conflict on merge. Owner asked whether to pause it.
+
+### 106.5 Checkpoint
+4 weeks after go-live: indexing of the 54 URLs; impressions for "ndt inspection {city}", "ultrasonic testing {city}", "magnetic particle inspection {state}" on these pages; GA4 inspection_rfq_submit from them.
