@@ -1939,6 +1939,232 @@
     "/practical-ndt/eddy-current-simulator"
    ],
    "nas410": false
+  },
+  {
+   "slug": "mt-magnetism-principles-for-trainees",
+   "cluster": "methods",
+   "working_title": "Magnetism for MT trainees: flux, permeability, hysteresis and leakage fields explained for the exam and the job",
+   "queries": [
+    "magnetic flux",
+    "magnetic flux definition",
+    "magnetic permeability",
+    "hysteresis loop magnetic particle testing"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'magnetic flux' 55i p50.9, 'magnetic flux definition' 22i p38.5, 'magnetic flux meaning' 13i p39.4, 'what is magnetic flux' 8i p56.4, 'magnetic permeability' 9i p71.0; the glossary entries own the definitions. SERP: ASNT student guide, NRC/IAEA course notes, Scribd/SlideShare decks — theory without the 'why it matters on the part'. Angle: the Level I/II theory trainees are examined on, tied to bench and yoke decisions (field direction vs discontinuity, retentivity and residual field, saturation, why leakage fields form), with worked exam-style reasoning; no numeric limits unless a named spec sets them.",
+   "owners": [
+    "/glossary/magnetic-flux",
+    "/glossary/magnetic-permeability",
+    "/glossary/residual-magnetism",
+    "/magnetic-particle-testing-training",
+    "/training-guides/mt-technique-selection-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "rt-gamma-sources-for-trainees",
+   "cluster": "methods",
+   "working_title": "Gamma radiography sources for trainees: Ir-192, Co-60 and Se-75 compared",
+   "queries": [
+    "cobalt 60 radiography",
+    "iridium 192 vs cobalt 60",
+    "rt source selection",
+    "selenium 75 radiography"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'cobalt 60' 31i p54.1, 'cobalt-60' 17i p50.2, 'cobalt 60 radiation' 9i p85.0, '60 cobalt' 8i p49.3, 'rt source' 7i p6.9, 'ir-192' 4i p4.3; /glossary/gamma-source owns the definition, radiation safety pages own dose and licensing. SERP: National Academies, Baker Hughes/TWI notes, an IRRSP prep site, ASTM E1114 — none frames selection as a technique skill. Angle: why trainees learn source choice (energy, half-life, focal size per ASTM E1114, steel thickness ranges as the procedure/code sets them, contrast vs penetration, Se-75 for thinner wall); technique only — Atlantis does no US radiography and handling stays with the licensee's RSO.",
+   "owners": [
+    "/glossary/gamma-source",
+    "/radiation-safety-training",
+    "/rt-level-2-training",
+    "/training-guides/rt-exposure-calculation-training",
+    "/training-guides/rt-half-value-layer-and-shielding-math"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "ut-dgs-avg-sizing-training",
+   "cluster": "methods",
+   "working_title": "DGS / AVG in ultrasonic testing: how the method works and how trainees learn to use it",
+   "queries": [
+    "dgs ultrasonic testing",
+    "dgs full form in ultrasonic testing",
+    "avg method ultrasonic",
+    "dgs vs dac"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'dgs full form in ultrasonic testing' 11i p7.2 with no click; /glossary/distance-gain-size-dgs owns the definition, the DAC/TCG guide owns 'dac vs tcg'. SERP: Evident tutorial, Springer chapter, a patent — reference text, no training sequence. Angle: when a procedure calls for DGS (ERS, probe-specific diagrams, transfer correction, attenuation), how a trainee sets it up and checks it against a reference block, its limits for planar flaws, and how it differs from DAC on an exam; codes named only where they allow it (e.g. EN ISO 16811 / ISO 17640 family).",
+   "owners": [
+    "/glossary/distance-gain-size-dgs",
+    "/training-guides/ut-dac-tcg-construction-training",
+    "/training-guides/ut-flaw-sizing-training",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "ut-straight-beam-lamination-scanning-training",
+   "cluster": "methods",
+   "working_title": "Straight-beam UT for trainees: lamination scans, back-wall checks and the scan before angle beam",
+   "queries": [
+    "straight beam ultrasonic testing",
+    "lamination ultrasonic testing",
+    "normal probe ultrasonic",
+    "lamination check before angle beam"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'normal probe' 8i p8.5, 'lamination and wall thickness testing with ultrasound' 6i p49.0, 'longitudinal wave' 13i p43.6; /glossary/lamination and /glossary/normal-beam-probe own the terms, the thickness-gauging guide owns thickness readings. SERP: LANL weld-UT course modules, NRC course notes, Scribd procedures. Angle: the flaw-detector straight-beam skill set — back-wall calibration, lamination scan of the base metal in the angle-beam path as procedures require (ASME V Article 4 language, ASTM A435/A578 plate scans), loss of back-wall vs lamination, recording; distinct from thickness gauging.",
+   "owners": [
+    "/glossary/lamination",
+    "/glossary/normal-beam-probe",
+    "/training-guides/ut-thickness-gauging-training",
+    "/training-guides/ut-angle-beam-skills-training",
+    "/ultrasonic-testing-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "ut-wave-modes-and-mode-conversion-training",
+   "cluster": "methods",
+   "working_title": "UT wave modes for trainees: longitudinal, shear, surface and Lamb waves, and mode conversion",
+   "queries": [
+    "mode conversion in ultrasonic testing",
+    "longitudinal and shear waves ultrasonic",
+    "ultrasonic wave modes",
+    "mode conversion ut"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'mode conversion' 12i p8.6, 'mode conversion in ultrasonic testing' 8i p7.8, 'longitudinal wave' 13i p43.6; 'lamb waves' 1,333i p9 is owned by /glossary/lamb-wave (link it, do not target it). SERP: Taylor & Francis topic page, patents, theses — no trainee view. Angle: what each mode does on a real job (critical angles, why wedges sit beyond the first critical angle, mode-converted echoes trainees misread as flaws, creeping/surface waves), with exam-style reasoning; formulas left to the UT formulas guide.",
+   "owners": [
+    "/glossary/mode-conversion",
+    "/glossary/longitudinal-wave",
+    "/glossary/lamb-wave",
+    "/blog/compression-wave-vs-shear-wave-technical-differences",
+    "/training-guides/ut-formulas-for-level-ii"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "automated-ultrasonic-testing-training-path",
+   "cluster": "methods",
+   "working_title": "Automated ultrasonic testing (AUT) training path: from manual UT to AUT operator and data analyst",
+   "queries": [
+    "automated ultrasonic testing training",
+    "aut training",
+    "aut data interpretation training",
+    "automated ultrasonic testing certification"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'automated ultrasonic inspection' 16i p52.4, 'automated ultrasonic testing' 13i p46.3, 'automated ultrasonic testing and quality assessment of plates' 7i, AUT equipment 6i+6i; glossary/blog/inspection pages own the method and service terms. SERP: TWI/CSWIP AUT inspector and data-interpretation courses, DNV-RP-F118 system qualification. Angle: the employer-based route — prerequisites (UT Level II, PAUT/TOFD), operator vs analyst roles, what system qualification under DNV-RP-F118 / API 1104 Annex expects of personnel, practice on recorded data; CSWIP named only as another scheme (Atlantis does not train for it).",
+   "owners": [
+    "/glossary/automated-ultrasonic-testing-aut",
+    "/blog/automated-ut-aut-systems-complete-overview",
+    "/inspection/ndt-inspection-services/advanced-ndt/automated-ultrasonic-testing",
+    "/training-guides/paut-training-path",
+    "/training-guides/tofd-training-path"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "pmi-xrf-operator-training",
+   "cluster": "methods",
+   "working_title": "PMI operator training: XRF and OES skills for API RP 578 alloy verification",
+   "queries": [
+    "pmi training",
+    "xrf pmi training",
+    "api rp 578 training",
+    "positive material identification training"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'astm e1476 positive material identification xrf' 34i p9.1, 'astm e1476 xrf positive material identification standard' 8i p10.9, '... standard' 3i p9.0; striking distance 'api 578' 193i p5.4 owned by /standards/api-578. SERP: Evident/Olympus API RP 578 training, API-U calendar (third-party RP 578 course), Thermo application notes. Angle: what an employer should teach before a technician signs a PMI record — XRF vs OES (carbon), surface prep, grade-match vs chemistry, light elements, verification standards, the XRF radiation-safety point, records per RP 578; no ASNT PMI scheme exists, so competence is employer-defined.",
+   "owners": [
+    "/standards/api-578",
+    "/blog/xrf-positive-material-identification-pmi-2028",
+    "/inspection/ndt-inspection-services/conventional-ndt/positive-material-identification",
+    "/radiation-safety-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "eddy-current-frequency-and-depth-of-penetration-training",
+   "cluster": "methods",
+   "working_title": "Eddy current frequency selection and depth of penetration: what ET trainees must understand",
+   "queries": [
+    "eddy current depth of penetration",
+    "eddy current frequency selection",
+    "how deep can eddy current detect",
+    "standard depth of penetration formula"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'how deep can eddy current detect porosity' 11i p9.0, 'eddy current testing limitations' 11i p41.7; the high-frequency thin-wall blog and impedance-plane guide sit nearby. SERP: Evident ECA tutorial, TWI FAQ, Eddyfi 'skin depth' post — physics without the setup decision. Angle: standard depth and the 37% rule, why conductivity and permeability move it, choosing frequency for surface cracks vs subsurface/ corrosion, lift-off and phase separation, what ET cannot reach; ET is not one of the founder's Level III methods (say so).",
+   "owners": [
+    "/blog/high-frequency-eddy-current-for-thin-wall-inspection",
+    "/training-guides/eddy-current-impedance-plane-training",
+    "/eddy-current-testing-training",
+    "/practical-ndt/eddy-current-simulator"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "vt-piping-external-visual-inspection-training",
+   "cluster": "methods",
+   "working_title": "Visual inspection of in-service piping: what VT trainees look for on an external piping walkdown",
+   "queries": [
+    "vt pipe inspection",
+    "visual inspection of piping",
+    "external visual inspection piping",
+    "piping walkdown checklist"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'vt pipe inspection' 60i p31.7, 'offshore visual inspection' 41i p24, 'visual inspection ndt' 47i p69; no page targets piping VT. SERP: NRC course notes, API 570 BOK and course material, Inspectioneering tag pages — inspector-level, not VT-technician training. Angle: the VT technician's part of an API 570 external inspection — supports, CUI-susceptible locations, soil-to-air, dead legs, small-bore and injection points, leaks, coating breakdown — recorded for the owner's authorized inspector, who stays inspector of record; links API 570 exam prep, no interval numbers.",
+   "owners": [
+    "/blog/visual-testing-vt-standards-what-asme-section-v-actually-requires",
+    "/training-guides/vt-weld-gauges-training",
+    "/api-570-training",
+    "/practical-ndt/visual-testing-simulator"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "rope-access-ndt-technician-path",
+   "cluster": "programs",
+   "working_title": "Rope access NDT technician: combining IRATA rope access with ASNT method certification",
+   "queries": [
+    "rope access ndt",
+    "rope access ndt technician",
+    "rope access ndt jobs",
+    "irata ndt"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'rope access ndt jobs' 6i p5.8, 'ndt rope access jobs' 3i p3.7, 'rope access paut' 5i p68.8; /inspection/technical-staffing-services mentions IRATA technicians but nothing covers the training path. SERP: AWS Inspection Trends feature, Acuren and IRATA step-by-step guides, job postings. Angle: two separate qualifications (access scheme vs employer SNT-TC-1A method certification), order to earn them, which methods suit rope work (UT thickness, MT, VT, PAUT), how hours log, supervision and rescue rules set by the access scheme; Atlantis gives method training only, no access training.",
+   "owners": [
+    "/inspection/technical-staffing-services",
+    "/training-guides/ndt-trainee-first-year",
+    "/training-guides/inspector-competency-ladder",
+    "/ndt-level-2-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "rt-pipe-weld-exposure-techniques-training",
+   "cluster": "methods",
+   "working_title": "Pipe weld radiography for trainees: single-wall, DWSI and DWDI (elliptical) techniques",
+   "queries": [
+    "double wall single image",
+    "double wall double image radiography",
+    "pipe weld radiography technique",
+    "elliptical radiography technique"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + check-topic and WebSearch 2026-12-22 (no reports/training-queries file yet; dist held only sitemaps, so owners were checked against the built sitemap). 'radiographic and ultrasonic testing of welds' 15i p15, 'radiographic testing weld porosity voids permanent record source' 8i p9.3, 'r t procedure' 11i p11; procedure pages own 'rt procedure'. SERP: Baker Hughes small-diameter pipe note, TWI job knowledge, ISO 17636 / ISO 20769 listings. Angle: choosing SWSI/DWSI/DWDI by diameter, number of exposures for coverage, source/film side IQI placement and location markers, offset for elliptical shots — taught as interpretation and simulator practice; Atlantis does no US radiography, so this is technique knowledge only.",
+   "owners": [
+    "/radiographic-testing-training",
+    "/rt-level-2-training",
+    "/training-guides/rt-iqi-selection-for-trainees",
+    "/training-guides/rt-exposure-calculation-training",
+    "/practical-ndt/radiography-simulator"
+   ],
+   "nas410": false,
+   "state": "new"
   }
  ]
 }
