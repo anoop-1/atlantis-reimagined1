@@ -5085,3 +5085,20 @@ Main's queue starts with nine cities already written on this branch (san-jose, i
 
 ### 106.5 Checkpoint
 4 weeks after go-live: indexing of the 54 URLs; impressions for "ndt inspection {city}", "ultrasonic testing {city}", "magnetic particle inspection {state}" on these pages; GA4 inspection_rfq_submit from them.
+
+## 108. Audit 2026-12-22 + weak-page upgrades batch 4 (16 pages) — release branch, NOT on main
+
+Owner, 2026-12-22: "audit SEO for Atlantis all together upgrade weak pages, to improve CTR, ranking, position & Traffic."
+
+### 108.1 Measured (GSC/GA4 API, A = 22 Nov–19 Dec, B = 25 Oct–21 Nov; reports/seo-trends-2026-12-22.json)
+- Site 5,657 → 7,051 clicks (+25%), impressions 373k → 605k, CTR 1.52% → 1.17%, position 13.1 → 14.4. US 1,448 → 1,661 clicks, position 17.8 → 16.8.
+- GA4: generate_lead 112 → 140 (US 37 → 55), training_enquiry 24 → 39, inspection_rfq_submit 18 → 25, level3_consulting_enquiry 7 → 11, ndt_simulation_demo_request 18 → 29; erp_demo_request 9 → 3.
+- Diagnostics (non-brand, ≥12-word prompts excluded): CTR leaks 26, striking distance (p8–20, ≥150 impr) 61, cannibalised queries 147.
+- **Biggest single finding: much of the decline is on pages already fixed on this unpushed release branch** (B31.1 and Section VIII blogs, /blog/radiographic-testing and RT/ET glossary entries that §94 301s, API 579 pages, asset integrity software). Live still serves the old versions. Pushing this branch is the largest available lever.
+
+### 108.2 Shipped to the release branch (page-upgrade records, writer + independent reviewer, reviewed 2026-12-22; 2,107–2,840 words)
+/blog/asme-b31-8-gas-pipeline-code-2026-decoded (B31.8-2025; 0.80 factor only under 49 CFR 192.620 alternative MAOP or a special permit) · /blog/asme-b31-3-process-piping-code-explained (B31.3-2024) · /standards/asme-section-v-article-1 (now the Section V overview + Article 1) · /standards/asme-section-xi (no nuclear work, not Appendix B/NQA-1/Appendix VIII) · /blog/pipe-wall-thickness-inspection-ut-procedures · /blog/heat-exchanger-tube-inspection-methods-procedures (ET review by a reviewer holding the ET certification the contract requires — never an Atlantis ET Level III) · /blog/magnetic-particle-testing-complete-guide · /blog/radiographic-testing-complete-guide (explainer; no Atlantis RT) · /blog/api-570-piping-inspection-code-requirements (titled "API 570 Requirements…", the bare term left to /standards/api-570) · /api-inspector-guide · /blog/cwi-certification-requirements-cost-career-impact · /blog/api-510-pressure-vessel-inspection-code · /glossary/lamb-wave · /glossary/cswip · /glossary/couplant · /glossary/level-ii.
+Build: 7,999 sitemap URLs, 0 failures; drift PASS; preflight 17/17; pricing, RBI/FFS, claims PASS (dist); page-upgrades 417 records ✓.
+
+### 108.3 Checkpoint
+After go-live + 3 weeks: positions/CTR for asme b31.8 (p7.1, 0.9%), asme section v (p6.9), lamb waves (p8.4, 0 clicks), cswip full form (p6.9), couplant (p7.2), cwi certification (p10.0), heat exchanger inspection (p12.5), api 570 requirements, pipe wall thickness UT (p20.7).
