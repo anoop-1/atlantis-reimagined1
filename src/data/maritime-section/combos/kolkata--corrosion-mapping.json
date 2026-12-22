@@ -1,0 +1,126 @@
+{
+  "port": "kolkata",
+  "service": "corrosion-mapping",
+  "title": "Kolkata Ship Corrosion Mapping | C-Scan in the Dock System",
+  "description": "Encoded ultrasonic corrosion mapping for ships in Kolkata: C-scan maps of pitted holds, silted double bottoms and worn bottom shell on feeders and coasters.",
+  "h1": "Corrosion mapping on ships in Kolkata: when an area map beats a spot reading",
+  "intro": "Spot thickness readings work well on plating that wastes evenly. Many ships trading up the Hooghly do not: silt sitting on double-bottom plating, wet bulk cargoes in holds and repeated groundings on soft river beds leave pitting, grooving and local thinning that a grid of single points can step over. Encoded ultrasonic corrosion mapping scans an area and returns a C-scan map of its thickness instead. Our technicians travel from Hyderabad with the scanner to ships lying in the Kolkata docks or in the port's dry docks and map the areas the owner or surveyor is worried about.",
+  "highlights": [
+    {
+      "h": "Maps where spot readings mislead",
+      "p": "A pitted tank top can show healthy spot readings between the pits. A C-scan covers the area at close spacing, so the deepest pit, the extent of a groove along a weld and the share of plate below a threshold all appear on one map."
+    },
+    {
+      "h": "Calm water suits a scanner",
+      "p": "Scanning needs a steady surface, couplant that stays put and cables that are not dragged about. A ship lying inside the locked docks gives exactly that, which makes in-port mapping of holds, tanks and deck practical on Kolkata calls."
+    },
+    {
+      "h": "A baseline the next survey can match",
+      "p": "Each map is tied to fixed datum points on the structure. A repeat scan from those datums at a later Kolkata call or docking can be overlaid on this one, which shows the real rate of loss instead of a guess from two scattered readings."
+    }
+  ],
+  "sections": [
+    {
+      "id": "spot-or-map",
+      "h": "Should a Kolkata ship get spot gauging or corrosion mapping?",
+      "p": [
+        "The two methods answer different questions, and most ships need both. Spot gauging with a manual A-scan instrument is the right tool for the survey programme itself: it covers many plates quickly and fills in the class tables. Corrosion mapping is slower per square metre and is used where a single figure per plate would hide what is happening. The table below is the rule of thumb applied when scoping a job on a ship in the Kolkata docks."
+      ],
+      "list": [
+        "Even wastage across a plate, coating broken down evenly: spot gauging is enough.",
+        "Scattered low readings with healthy ones between them: map the area before anyone signs off the plate.",
+        "Grooving along the toe of a weld or a longitudinal: map a strip along the weld to find length and depth.",
+        "Bottom shell or tank top where silt has sat for years: map after the mud is removed, because pitting under sediment is common.",
+        "A plate the surveyor is minded to renew on one low reading: map it to see whether an insert or a full plate is needed.",
+        "Areas to be watched over several surveys: map once to set a baseline, then repeat at the same datum."
+      ]
+    },
+    {
+      "id": "where-on-the-ship",
+      "h": "Which areas of Kolkata ships are mapped most often?",
+      "p": [
+        "On general cargo ships and feeders the tank top in way of the hatch opening is the usual candidate. Grab work and cargo handling scrape off coating, and water left in the hold after discharge sits in the same low spots voyage after voyage. The map shows whether the damage is a few deep pits that can be built up or a broad area that needs an insert.",
+        "Double-bottom plating and the lower longitudinals are the next. Ballast taken in the river brings fine mud that holds moisture against the steel, and the pitting underneath it often only appears once the sediment is cleared. Coasters and river-sea vessels add bottom shell and bilge strakes, which take abrasion in shallow water and are mapped when the ship is in dry dock.",
+        "Ships that work heavy project cargo bring tween decks and the plating under crane pedestals into the picture, and small product tankers have ballast tank bottoms next to cargo tanks mapped where heat and coating breakdown combine."
+      ]
+    },
+    {
+      "id": "doing-the-scan",
+      "h": "How is a corrosion map actually made on board?",
+      "p": [
+        "The surface is prepared first: loose scale, mud and failed coating are removed from the area to be scanned, because the probe has to sit flat and the couplant has to wet the steel. Sound, well-bonded coating can stay if the instrument has been checked through it on a reference block, and the report records that it did.",
+        "The technician then fixes a datum at a frame and a longitudinal, sets the encoder, and scans the area in overlapping passes. Each position is recorded with its thickness, so the software builds a C-scan image in which colour bands stand for thickness ranges. The lowest readings on the map are checked by hand with a single-element probe, and the deepest pits are measured individually, before anyone draws conclusions from the colours.",
+        "Where the surface is too rough or too curved for the scanner, for instance around tight bracket toes in a small double bottom, the area is covered with close-grid manual readings instead and the report says where the change of method happened."
+      ]
+    },
+    {
+      "id": "kolkata-practicalities",
+      "h": "What has to be arranged on a Kolkata call before mapping can start?",
+      "p": [
+        "Time inside the docks is the main asset, and it is easy to lose. The agent needs the team's names and equipment list for the port gate pass before the ship has even come upriver, and the team boards once the ship has locked in, not on a fixed hour. Mapping in a hold has to wait until the hold is empty and the stevedores have moved to another hatch, so the scope is agreed hatch by hatch with the master and the stevedoring supervisor.",
+        "Tanks to be mapped must be emptied, ventilated, cleaned of mud and certified safe for entry by the ship's own permit system. Lighting and a power supply for the scanner are agreed with the chief officer. In the dry dock, staging and access to the bottom shell are the repairer's responsibility, and the mapping is fitted in before blasting begins, because blasting removes the very surface condition the map is meant to record."
+      ],
+      "list": [
+        "Gate pass request through the ship's agent with names and equipment list.",
+        "Holds released one at a time after discharge.",
+        "Double-bottom tanks flushed of silt and certified for entry.",
+        "Power and lighting arranged on board or by the repairer.",
+        "Mapping scheduled before blasting and before any steel is cropped."
+      ]
+    },
+    {
+      "id": "reading-the-map",
+      "h": "How does a corrosion map turn into a repair decision?",
+      "p": [
+        "The map itself does not decide anything. It gives the surveyor and the superintendent three things that spot readings cannot: the minimum thickness and where it is, the area below any chosen threshold, and the shape of the damage. With original thickness and the allowable diminution from class written on the report, it becomes clear whether pitting is within the rules for pitting intensity, whether a groove can be repaired by welding, or whether the plate has to be renewed.",
+        "Atlantis does not set renewal limits or estimate remaining life; the class surveyor and the owner's engineers make those calls. Until an Atlantis class approval certificate is issued, maps support the owner's own planning and are not credited as survey readings. What the map does is take the guesswork out of the repair scope, so the steel ordered for the next docking matches the damage actually found."
+      ]
+    }
+  ],
+  "vessels": [
+    "General cargo ships",
+    "Container feeders",
+    "Coasters",
+    "River-sea vessels",
+    "Project and heavy-lift cargo ships",
+    "Small product tankers"
+  ],
+  "codes": [
+    "ISO 16809 for ultrasonic thickness measurement",
+    "ISO 16810 for general principles of ultrasonic testing",
+    "IACS UR Z7 for hull classification surveys",
+    "IACS UR Z10 series for bulk carriers and tankers on the enhanced survey programme",
+    "The class society's rules for allowable diminution and pitting"
+  ],
+  "deliverables": [
+    "C-scan maps of each area with a fixed, stated colour scale and frame and longitudinal datums",
+    "Minimum thickness, mean thickness and area below the agreed threshold for every map",
+    "Hand-verified pit depths and the location of the deepest pit",
+    "Sketch of each mapped area on the ship's structural drawings",
+    "Notes of any area covered by close-grid manual readings instead of the scanner",
+    "Raw scan files and calibration records"
+  ],
+  "faqs": [
+    {
+      "q": "Is corrosion mapping available for ships berthed in the Kolkata docks?",
+      "a": "Yes. Ships inside Netaji Subhas Dock and Kidderpore Docks lie in calm, impounded water, which suits an encoded scanner. Holds are mapped as they are emptied during discharge and tanks once they are cleaned and certified for entry. Bottom shell and bilge strakes are mapped when the ship goes into one of the port's dry docks."
+    },
+    {
+      "q": "Why map a tank top when spot gauging has already passed it?",
+      "a": "Because spot readings can land between pits. A tank top that has carried wet bulk cargoes or held water after discharge often has deep isolated pits with sound plate around them. Mapping shows the deepest pit, how many there are and how much area is affected, which spot gauging cannot."
+    },
+    {
+      "q": "Does silt in the double bottom stop corrosion mapping?",
+      "a": "Silt has to be removed from the area first, since the probe needs direct contact with the steel through couplant. On ships that take ballast in the Hooghly this is the main preparation task. Pitting under long-standing mud is common, so mapping after cleaning often changes the repair scope."
+    },
+    {
+      "q": "How large an area can be mapped during a normal Kolkata cargo stay?",
+      "a": "That depends on access, surface condition and how many spaces are released at once, so the scope is agreed per hatch and per tank before the ship arrives. The usual approach is to map the known problem areas first and add others if time inside the docks allows, rather than plan the whole ship."
+    },
+    {
+      "q": "Can a map from Kolkata be compared with one taken at a later docking elsewhere?",
+      "a": "Yes, if the datum points are recorded. Each map is tied to a frame and a longitudinal and comes with its raw data. A later scan from the same datum can be overlaid on it, which gives a measured rate of loss for that area across the survey interval."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

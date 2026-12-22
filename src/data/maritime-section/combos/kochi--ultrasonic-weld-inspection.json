@@ -1,0 +1,128 @@
+{
+  "port": "kochi",
+  "service": "ultrasonic-weld-inspection",
+  "title": "Kochi Ultrasonic Weld Inspection | Ship Repair Weld UT",
+  "description": "Angle-beam UT of butt welds, insert plates and repair welds on ships docked at Cochin Shipyard or repaired at Kochi berths, to class or specified criteria.",
+  "h1": "Weld UT on hull repairs and steel renewals for ships docked or repaired at Kochi",
+  "intro": "When wasted plating is cut out and new steel goes in during a Kochi docking, the full-penetration welds holding it need a volumetric check before the ship sails. Atlantis carries out that check with angle-beam ultrasonic testing on butt welds, insert plates, repair welds, crane pedestals and hatch coamings, judged against the class rules or the acceptance criteria named in the repair specification. Radiography is not offered by Atlantis. For each job at Cochin Shipyard, the Willingdon Island repair facility or a harbour berth, the technicians travel from Hyderabad and test the welds on board.",
+  "highlights": [
+    {
+      "h": "Tested while other trades keep working",
+      "p": "Ultrasonic testing needs no exclusion zone around the joint, so fitters, blasters and painters elsewhere in the dock carry on while welds are examined. On a crowded Cochin Shipyard programme that keeps the docking moving."
+    },
+    {
+      "h": "Single-side access is enough",
+      "p": "Many hull repairs at Kochi can only be reached from one side, such as an insert in the bottom shell over a tank still being cleaned. Angle-beam UT is applied from the accessible face, with the probe angle chosen for the plate thickness and joint shape."
+    },
+    {
+      "h": "Rejected lengths retested the same docking",
+      "p": "Indications that exceed the criteria are marked on the weld and reported to the yard straight away. Once the yard has gouged and rewelded the length, we retest it, so the final record shows each joint accepted before the ship floats out."
+    }
+  ],
+  "sections": [
+    {
+      "id": "kochi-weld-ut-checklist",
+      "h": "What should be ready before weld UT starts on a Kochi repair?",
+      "p": [
+        "Most delays in weld testing at a repair yard come from things nobody arranged in advance rather than from the welds themselves. Before the team boards at Kochi, the superintendent and the yard should be able to tick off this list."
+      ],
+      "list": [
+        "Acceptance criteria named in writing: the class rules for hull repairs, a stated standard such as ISO 11666 levels, or the owner's specification.",
+        "Extent of testing agreed with the class surveyor: every renewal butt, a percentage of seams, or selected joints.",
+        "Plate thickness, material grade and joint preparation for each weld, taken from the repair drawings.",
+        "Welds complete and cooled, with the time delay after welding observed where the procedure or class asks for one.",
+        "Scanning surface on both sides of the weld free of spatter, scale and loose paint, and the cap ground where the procedure requires it.",
+        "Joint numbering marked on the steel and on a sketch, so every result traces back to a location.",
+        "Lighting, staging and permits in place for welds high in tanks or on the shell."
+      ]
+    },
+    {
+      "id": "kochi-welds-usually-tested",
+      "h": "Which welds on ships repaired at Kochi are usually tested by UT?",
+      "p": [
+        "Butt welds joining renewed shell or deck plating to the surrounding steel are the most common, because they carry the hull's longitudinal strength. On tankers docked after service at the refinery berths, renewal inserts in the deck and bottom plating and the butts of replaced longitudinals are typical. On bulk carriers and general cargo ships in the coastal trades, inserts in hopper plating, tank tops and hatch coamings come up often.",
+        "Outfitting and lifting structure is the other group. Crane pedestal welds on geared ships, deck crane and davit foundations on offshore supply vessels lifted at Willingdon Island, and repaired brackets at hatch coaming corners are tested where the repair specification or the surveyor calls for it. Fillet welds are generally better suited to magnetic particle inspection, which finds surface-breaking cracks along the toes; full-penetration T-joints can be examined ultrasonically where the geometry permits."
+      ]
+    },
+    {
+      "id": "kochi-probe-angle-sensitivity",
+      "h": "How are probe angles and sensitivity set for hull plate welds?",
+      "p": [
+        "The flaw detector is calibrated for range on a standard calibration block, and sensitivity is set on a reference block of similar material and thickness with known side-drilled holes or notches, from which a distance-amplitude curve (DAC) or equivalent reference is drawn. The probe angle is chosen so the beam covers the full weld volume and fusion faces: steeper angles such as 70 degrees suit thinner plating, while 45 or 60 degrees are often used as plates get thicker, and a second angle is added where the joint preparation calls for it.",
+        "The technician scans each side of the weld, moving the probe back and forth with a small swivel, and evaluates any signal that rises above the recording level. Its position, depth, length and echo height are recorded and compared with the acceptance criteria. Signals from the weld root or cap geometry are distinguished from flaws by plotting their position against the joint profile.",
+        "Couplant, surface roughness and plate temperature all affect the reading, and steel in a Kochi dock can be wet from monsoon rain or warm from afternoon sun. Transfer corrections between the reference block and the actual plate surface are checked so the sensitivity used on the ship matches the calibration."
+      ]
+    },
+    {
+      "id": "kochi-why-not-radiography",
+      "h": "Why is ultrasonic testing chosen over radiography for repairs at Kochi?",
+      "p": [
+        "Radiography of a weld needs a controlled area cleared around the exposure, film or detector placement on the far side of the plate and time for each shot. In a busy repair dock that means stopping other work or testing at night. Ultrasonic testing works from one side, sizes the through-wall position of an indication and leaves the area open to other trades.",
+        "Class rules for hull repairs generally accept ultrasonic testing for butt welds in plating of normal ship thicknesses, and many repair specifications name it directly. Where an owner's specification calls for radiography, Atlantis does not perform it; the owner arranges that with a licensed provider, and we can test the remaining joints by UT."
+      ]
+    },
+    {
+      "id": "kochi-weld-ut-in-docking-programme",
+      "h": "Where does weld testing fall in a Kochi docking programme?",
+      "p": [
+        "Weld testing is one of the last steps before a renewal is closed out, and that is exactly why it gets squeezed. On a Cochin Shipyard docking the yard welds inserts in groups as each area is released, so the sensible plan is to test in batches too: the first bottom shell inserts while deck work is still going on, the deck butts once they are finished, and any late repairs on the final days. Each batch gives the yard time to repair a rejected length before the dock is flooded.",
+        "The south-west monsoon adds its own constraint. Joints on the open deck or the outer shell must be dry for reliable coupling, so during heavy rain the team moves to welds inside tanks and holds and returns to the exposed joints when the weather clears. Telling the yard's planner early which joints are weather-dependent keeps those from becoming the last items on the list."
+      ]
+    },
+    {
+      "id": "kochi-reporting-retest",
+      "h": "What does the owner receive after weld testing at Kochi?",
+      "p": [
+        "Each tested weld appears in the report with its number, location, length examined, probe angles used and the result. Any recordable indication is listed with its position along the weld, depth and length, together with the acceptance criterion applied and the decision. A sketch shows the tested joints against the frame and strake numbering of the repair drawings, so the surveyor can find each one.",
+        "Rejected lengths are marked on the steel in a way the yard's welders recognise. After repair the length is retested, and the retest result is added against the original entry rather than in a separate report. Calibration and reference block details travel with the report, as do the technicians' certificates issued under the Atlantis written practice, so the record stands on its own when the ship's file is reviewed later."
+      ]
+    }
+  ],
+  "vessels": [
+    "Crude and product tankers",
+    "LNG and LPG carriers",
+    "Bulk carriers",
+    "General cargo ships",
+    "Container ships and feeders",
+    "Offshore supply vessels"
+  ],
+  "codes": [
+    "ISO 17640 for ultrasonic testing of welded joints",
+    "ISO 11666 for acceptance levels",
+    "ISO 16810 for general principles of ultrasonic testing",
+    "IACS Recommendation 47 for shipbuilding and repair quality",
+    "ASME Section V Article 4 where the specification names it",
+    "The vessel's class rules for hull repairs"
+  ],
+  "deliverables": [
+    "Weld list with location, length tested and probe angles",
+    "Recordable indications with position, depth, length and echo height",
+    "Acceptance criteria applied and the decision for each weld",
+    "Sketch of tested joints referenced to frames and strakes",
+    "Retest results for repaired lengths",
+    "Calibration, reference block, DAC and certification records"
+  ],
+  "faqs": [
+    {
+      "q": "Can weld UT be done on a ship repaired at a Kochi berth rather than in dock?",
+      "a": "Yes. Afloat repairs inside the harbour, such as hatch coaming brackets, deck inserts or crane pedestal welds, are tested in the same way once the welds have cooled and the surface is prepared. Welds below the waterline obviously wait for a docking. The ship's hot work and entry permits and the berth's own rules apply while we work alongside."
+    },
+    {
+      "q": "Do you test insert plate welds in Cochin Shipyard's docks?",
+      "a": "Yes. Inserts in bottom, side and deck plating are the most common welds we test during Kochi dockings. We need the insert drawings, plate thickness and material, the acceptance criteria and the extent agreed with the surveyor. Testing is usually done in batches as the yard completes groups of inserts, so rejected lengths can be repaired without holding up the undocking."
+    },
+    {
+      "q": "Does Atlantis offer radiography for ship welds at Kochi?",
+      "a": "No. Atlantis does not perform radiographic testing, with its own technicians or through anyone else. Ship repair welds of normal hull thickness are commonly examined by ultrasonic testing instead. If a specification insists on radiography for particular joints, the owner arranges it separately, and we can examine the other welds by UT."
+    },
+    {
+      "q": "Which acceptance criteria do you use for weld UT at Kochi?",
+      "a": "The criteria the owner, the class surveyor or the repair specification names. For hull repairs that is usually the class society's rules or an ISO acceptance level such as those in ISO 11666; some specifications call up ASME or AWS criteria for particular structures. We confirm the criteria in writing before testing starts and state them against every result in the report."
+    },
+    {
+      "q": "Which welds are not suited to ultrasonic testing?",
+      "a": "Very thin plating, small fillet welds and joints with awkward geometry give poor ultrasonic coverage. Surface-breaking cracks at fillet weld toes are better found by magnetic particle inspection, which we can carry out in the same visit. We tell the owner before testing if a joint cannot be examined reliably, rather than reporting it as accepted."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

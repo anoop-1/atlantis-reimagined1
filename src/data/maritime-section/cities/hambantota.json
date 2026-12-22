@@ -1,0 +1,113 @@
+{
+  "slug": "hambantota",
+  "name": "Hambantota",
+  "country": "Sri Lanka",
+  "region": "south-asia",
+  "title": "Hambantota Ship UTM | Hull Gauging for Car Carriers and Tankers",
+  "description": "Thickness gauging at Hambantota on Sri Lanka's south coast: hull, deck and tank UTM on car carriers, bunkering ships and tankers at berth or at anchor.",
+  "h1": "Hull and Tank Thickness Gauging at Hambantota, Southern Sri Lanka",
+  "intro": "Hambantota faces the busiest stretch of sea around Sri Lanka: the East-West shipping lane passes just off the south coast. The port's business follows from that position, with car carriers transhipping vehicles, ships calling for bunkers, and others stopping for crew, stores or afloat repairs. A ship that pauses here has usually broken a long voyage, which makes it a sensible point to gauge. Atlantis has no base in Sri Lanka; technicians travel from India with the travel authorisation Sri Lanka asks for.",
+  "keywords": [
+    "ship thickness measurement hambantota",
+    "utm hambantota port",
+    "ultrasonic thickness gauging hambantota",
+    "car carrier deck gauging sri lanka",
+    "hull gauging south sri lanka",
+    "bunkering ship inspection hambantota",
+    "marine ndt hambantota",
+    "afloat repair gauging hambantota",
+    "pcc ro-ro thickness measurement",
+    "thickness gauging southern sri lanka"
+  ],
+  "highlights": [
+    {
+      "h": "Close to the East-West lane",
+      "p": "Ships between Suez and the Far East pass close to Hambantota. A call here for bunkers, crew or stores costs little in distance, and an owner can fit a gauging visit into it to check tanks, decks or piping between dry dockings without breaking the voyage plan."
+    },
+    {
+      "h": "Car carrier and ro-ro decks",
+      "p": "Hambantota handles vehicle transhipment, so car carriers and ro-ro ships call regularly. Their many decks, ramps and lashing points, and the ballast tanks below, wear in ways a superintendent wants measured: deck plating, ramp structure and the hoistable deck supports suffer most."
+    },
+    {
+      "h": "Afloat repairs and lay-by stays",
+      "p": "Some ships stop for afloat repairs, lying at a berth or at anchor while machinery or steel work is done. During such a stay, gauging can confirm the extent of wastage before repairs start, or check plating near repair areas."
+    }
+  ],
+  "port": {
+    "h": "Hambantota: a south-coast port on the main shipping lane",
+    "p": [
+      "Hambantota International Port is on the southern coast of Sri Lanka, in a harbour basin dug out of the land rather than built inside an older natural harbour. It is operated under a concession agreement with the Sri Lanka Ports Authority and is separate from the Colombo terminals on the west coast. Its location is the reason it exists: most traffic between the Suez Canal or the Gulf and East Asia rounds the southern tip of Sri Lanka, so Hambantota lies within a short diversion of ships that would never enter Colombo. That shapes what the port sells: services to passing ships as much as cargo for the island.",
+      "Vehicle transhipment is a major line of business. Car carriers bring vehicles from builders in East Asia and land them at Hambantota, where they are stored and reloaded onto other ships bound for the Middle East, Africa and South Asia. The port also handles bulk and general cargo, and it supplies marine fuel to ships calling off the coast or alongside. Ships come in from the open sea with a pilot, without a long channel, and berth in the basin; ships waiting for a berth or receiving services lie at anchor off the port.",
+      "The south-west monsoon, from about May to September, brings strong winds and swell along the south coast, and anchorage work and launch services can be held up on rough days, while ships inside the basin continue working. Calmer conditions usually return from the end of the year. Because Hambantota serves passing ships, calls are often short and arranged at little notice, and the port's traffic swings with route choices on the East-West lane, rising when ships move between Suez and the Cape routes and back."
+    ]
+  },
+  "facilities": {
+    "h": "Berths, anchorage and repair work at Hambantota",
+    "p": [
+      "Ships at the berths inside the basin are in sheltered water, which makes tank entry and gauging straightforward once the master agrees and the space is ventilated and tested. On a car carrier, the vehicle decks are accessible while cargo moves, but the deck being worked is busy with drivers, so gauging follows the loading plan deck by deck. Ballast tanks and the lower hold structure are usually gauged while vehicles are worked elsewhere. Bunker calls alongside are short, and the team works around the fuel transfer and the master's restrictions near the bunker station.",
+      "At the anchorage off the port, a ship in for bunkers or for an afloat repair can make more time available, and the team boards by launch through the agent. Hambantota has no large commercial dry dock of the kind Colombo Dockyard offers, so docking surveys are not done here; a ship needing a dry dock is gauged here beforehand to produce a pre-docking steel estimate for the yard where it will go."
+    ],
+    "list": [
+      "Basin berths: ballast tank, vehicle deck and ramp gauging on car carriers during transhipment.",
+      "Bulk and general cargo berths: hold, tank top and coaming readings on ships discharging or loading.",
+      "Anchorage off the port: owner's condition and pre-docking gauging on ships calling for bunkers or crew.",
+      "Afloat repair berths: wastage checks before steel work and crack detection around repaired areas.",
+      "Bunkering calls alongside: deck, piping and accessible tank readings within the fuel transfer window."
+    ]
+  },
+  "context": {
+    "h": "Sri Lankan oversight and why owners gauge here",
+    "p": [
+      "As a Sri Lankan port, Hambantota falls under port state control by the Merchant Shipping Secretariat within the Indian Ocean MoU regime. Many ships calling here are not trading to Sri Lanka at all, so the inspection risk that matters to their owners is often the next port in the voyage, a vetting inspection, or a class survey due in a few months. A stop at Hambantota is a convenient point to collect the readings that answer those questions in advance.",
+      "Car carriers and ro-ro ships face particular scrutiny of their decks, ramps and watertight doors, and charterers of vehicle tonnage want evidence that the structure carrying cargo is sound. For tankers and bulk carriers calling for fuel, a gauging visit can feed a pre-purchase decision, an on-hire condition report or the planning of steel renewal at the next docking. Older ships heading towards recycling in South Asia also need an inventory of hazardous materials since the Hong Kong Convention entered into force on 26 June 2025."
+    ]
+  },
+  "eca": "none",
+  "psc": "Indian Ocean MoU",
+  "jobs": {
+    "h": "Typical Hambantota gauging and NDT jobs",
+    "p": "The most frequent request on a car carrier is gauging of the vehicle decks, ramps, hoistable deck supports and the ballast tanks below, with visual inspection of ramp hinges and lashing fittings and MPI where cracks show at ramp hinges or deck brackets. Ships calling for bunkers ask for owner's condition gauging, pre-docking steel estimates and checks of fuel and ballast piping. Bulk carriers and general cargo ships at the berths ask for hold and hatch cover readings. During afloat repairs, the team measures the extent of wastage around damaged plating so the repairer knows how far to cut.",
+    "list": [
+      "Vehicle deck, ramp and hoistable deck gauging on car carriers and ro-ro ships.",
+      "Pre-docking steel estimates for ships calling for bunkers before a docking elsewhere.",
+      "Fuel, ballast and scrubber piping wall-thickness checks.",
+      "MPI and visual inspection at ramp hinges, deck brackets and lashing points.",
+      "Wastage mapping around areas to be cropped and renewed during afloat repairs."
+    ]
+  },
+  "logistics": "The team flies from India to Bandaranaike International Airport near Colombo and travels south by road along the southern expressway to Hambantota. Every technician carries the electronic travel authorisation or visa Sri Lanka requires when the trip is made. Port access and, for anchorage work, the launch are arranged by the ship's agent with the port operator, who needs names, travel documents and the equipment list beforehand. Short-notice calls are common here, so send the ship's details to info@atlantisndt.com as soon as the stop is planned.",
+  "vessels": [
+    "Car carriers (PCC and PCTC)",
+    "Ro-ro ships",
+    "Bulk carriers",
+    "Product tankers",
+    "Container ships",
+    "General cargo ships",
+    "Ships calling for bunkers"
+  ],
+  "faqs": [
+    {
+      "q": "Can gauging be done during a bunker call at Hambantota?",
+      "a": "Yes, within limits. A bunker call is usually short and the master restricts entry and hot areas near the bunker station during transfer. We focus on spaces that can be opened safely during that window, such as ballast tanks, deck plating and piping, and keep a priority list so the most important readings are taken even if the stay is brief."
+    },
+    {
+      "q": "What do you measure on a car carrier's vehicle decks?",
+      "a": "Deck plating on each vehicle deck, the hoistable deck panels and their supports, the stern and side ramps, and the ballast and fuel tanks below the lowest deck. Wear tends to concentrate where vehicles drive and turn and near drains. We follow the cargo plan so that no deck is gauged while vehicles are moving on it."
+    },
+    {
+      "q": "Can a ship be dry-docked at Hambantota?",
+      "a": "Hambantota does not offer the large commercial dry docks that Colombo Dockyard does. What we can do here is gauge the ship beforehand and produce a pre-docking steel estimate, so the owner can book the yard and the steel with real figures. Docking-survey gauging is then done at the yard where the ship docks."
+    },
+    {
+      "q": "How does the monsoon affect work at the Hambantota anchorage?",
+      "a": "From about May to September the south-west monsoon can raise the swell along the south coast, and launch boarding at the anchorage may stop on rough days. Ships alongside in the basin are sheltered, so berth work carries on. For anchorage jobs in those months we plan a fallback day with the agent."
+    }
+  ],
+  "nearby": [
+    "colombo",
+    "trincomalee",
+    "tuticorin",
+    "kochi"
+  ],
+  "reviewed": "2026-12-22"
+}

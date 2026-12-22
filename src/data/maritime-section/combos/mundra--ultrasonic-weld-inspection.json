@@ -1,0 +1,127 @@
+{
+  "port": "mundra",
+  "service": "ultrasonic-weld-inspection",
+  "title": "Mundra Ultrasonic Weld Testing | Afloat Repair Weld UT",
+  "description": "Weld UT at Mundra on afloat repairs: coaming and hold frame repairs on coal carriers, crane pedestal welds on geared bulkers and deck inserts, to set criteria.",
+  "h1": "Ultrasonic testing of repair welds on bulk carriers, container ships and tankers at Mundra",
+  "intro": "Weld repairs at Mundra happen afloat. A coal carrier whose hatch coaming bracket cracked under grab impact, a geared bulk carrier with a crane pedestal repair, a container ship with a deck insert done between calls: in each case the new full-penetration welds need a volumetric examination before the class surveyor will close the item. Atlantis examines them by angle-beam ultrasonic testing, judging each joint against the class rules or whatever criteria the repair specification names; radiography is not part of what Atlantis does. The technicians fly from Hyderabad to Gujarat and drive to Mundra for each job.",
+  "highlights": [
+    {
+      "h": "Testing that fits a cargo call",
+      "p": "Mundra is a cargo port, not a repair yard, so the testing has to fit the berth window. Joints are examined as soon as they have cooled and the time delay after welding is met, while cargo work continues elsewhere on deck."
+    },
+    {
+      "h": "One-sided access on afloat repairs",
+      "p": "A deck insert above a full ballast tank or a coaming repair beside a loaded hold can only be reached from one face. Angle-beam UT works from that face, with probe angles chosen to cover the whole weld section and both fusion faces."
+    },
+    {
+      "h": "MPI alongside where cracks start",
+      "p": "Cracks from grab damage and fatigue begin at weld toes and bracket ends. Magnetic particle inspection of those toes in the same visit complements the ultrasonic examination, so surface and internal condition are reported together."
+    }
+  ],
+  "sections": [
+    {
+      "id": "mundra-repairs-needing-weld-ut",
+      "h": "Which repairs at Mundra typically need ultrasonic weld testing?",
+      "p": [
+        "The repairs that reach us at Mundra follow the port's trade. The groups below cover most requests; each has its own joint types and its own reason for testing."
+      ],
+      "list": [
+        "Hatch coaming and coaming stay repairs on coal and dry bulk carriers after grab or bulldozer contact, including inserts in the coaming plate.",
+        "Hold frame bracket and lower frame renewals where wasted or detached frames were cropped and renewed.",
+        "Crane pedestal and crane foundation welds on supramax and handysize bulk carriers with their own cargo gear.",
+        "Deck plating inserts and butt welds on container ships and tankers repaired during a call or at anchor.",
+        "Hatch cover panel repairs where cracked or wasted top plating was renewed.",
+        "Butt welds in pipe spool repairs on deck where the specification asks for volumetric testing."
+      ]
+    },
+    {
+      "id": "mundra-hot-work-and-timing",
+      "h": "How do hot work rules at Mundra affect when welds can be tested?",
+      "p": [
+        "Welding on a ship at a Mundra terminal or at anchor needs the master's hot work permit and whatever permission the port operator and the terminal require. Coal dust on deck and in holds, and flammable atmospheres on tankers, make those permits strict, and repairs are often confined to particular hours or particular locations. The welding schedule therefore drives the testing schedule more than the testing drives anything.",
+        "For the owner that means telling us the planned welding sequence before the team travels, not just the date the ship arrives. Testing can then start on the first finished joints while later ones are still being welded, and any rejected length can be gouged out and rewelded within the same permit period. Leaving all testing to the last hours before sailing is the usual reason a repair item stays open."
+      ]
+    },
+    {
+      "id": "mundra-crane-pedestal-welds",
+      "h": "How are crane pedestal welds on geared bulk carriers examined at Mundra?",
+      "p": [
+        "A crane pedestal transfers the loads of a working deck crane into the deck and the supporting structure below. Repairs to the pedestal-to-deck connection, to a pedestal shell plate or to an internal ring often involve thick, full-penetration welds, which is where ultrasonic examination is most useful. The probe angle and the number of angles are chosen for the plate thickness and the joint preparation, and the weld is scanned from the pedestal side and the deck side where both are reachable.",
+        "Where the joint is a T-connection, the scan plan aims at lack of fusion on the fusion faces and at lamellar tearing in the deck plate beneath; where the underside of the deck can be reached, a straight-beam probe on that face can show it, and otherwise the coverage achieved is stated in the report. Weld toes are examined by magnetic particle inspection for surface cracking. The class surveyor and, where it applies, the crane maker's instructions decide what extent of testing is required; we test to the extent and criteria they give."
+      ]
+    },
+    {
+      "id": "mundra-coaming-and-frame-repairs",
+      "h": "What is tested after hatch coaming and hold frame repairs on coal carriers?",
+      "p": [
+        "Hatch coaming repairs on bulk carriers usually combine inserts in the coaming plate, renewed stays or brackets and re-welded connections to the deck. The butt welds of coaming inserts are full-penetration welds in a highly stressed member and are examined by UT. Fillet connections of stays and brackets are examined at their toes by MPI, because surface-breaking cracks are the expected defect there.",
+        "Hold frame renewals bring their own joints: the butt where a new frame section meets the old one, and the connections at the upper and lower brackets. Butts in the frame web and flange are tested ultrasonically where thickness and access allow; small or thin sections where UT coverage is poor are examined by MPI and the limitation is noted. The aim is a report the surveyor can read hold by hold, with every renewed frame accounted for."
+      ]
+    },
+    {
+      "id": "mundra-calibration-and-scanning",
+      "h": "How is the ultrasonic examination set up and recorded for each joint?",
+      "p": [
+        "For every material and thickness range the flaw detector's time base is calibrated on a standard block, and sensitivity is set on a reference block containing side-drilled holes at known depths. From those reflectors a distance-amplitude curve, or a time-corrected gain that flattens it, gives the reference level against which indications are judged. A transfer check between the reference block and the actual plate allows for differences in surface finish and coupling.",
+        "Scanning covers the weld body and the heat-affected zone on both sides of the cap, with the probe moved in a raster pattern and rotated slightly to catch flaws at angles to the beam. A separate scan along the weld, from on or beside the cap where it is ground, looks for transverse cracks. Every indication above the recording level is located, its length and depth measured and its echo amplitude noted against the reference curve before the acceptance criteria are applied.",
+        "In the Mundra heat, steel on deck can be too hot for some couplants and probe wedges. Testing of exposed joints is scheduled for the cooler parts of the day, and wedge temperature is kept within the probe maker's limits so the beam angle stays where it was calibrated."
+      ]
+    },
+    {
+      "id": "mundra-weld-report-close-out",
+      "h": "How does the weld test report help close the repair item?",
+      "p": [
+        "The report lists each tested joint with its location, length tested, probe angles, the acceptance criteria and the result, with recordable indications sized and positioned. A sketch ties each joint to frame and deck numbering. Rejected lengths are listed with their retest after repair. Calibration sheets, reference block details and the technicians' certificates go with it.",
+        "Closing the repair item is the class surveyor's decision. Some surveyors witness part of the testing, others review the report afterwards; either way the joint numbering and the criteria stated against each result let them check the work without repeating it."
+      ]
+    }
+  ],
+  "vessels": [
+    "Capesize and panamax bulk carriers",
+    "Supramax and handysize bulk carriers with cranes",
+    "Mainline container ships",
+    "Container feeders",
+    "Crude and product tankers",
+    "Car carriers"
+  ],
+  "codes": [
+    "ISO 17640 for ultrasonic testing of welded joints",
+    "ISO 11666 for acceptance levels",
+    "ISO 16810 for general principles of ultrasonic testing",
+    "IACS Recommendation 47 for shipbuilding and repair quality",
+    "ASME Section V Article 4 where the specification names it",
+    "The vessel's class rules for hull repairs"
+  ],
+  "deliverables": [
+    "Joint-by-joint record with location, length tested and probe angles",
+    "Sized and positioned indications compared with the reference level",
+    "Acceptance criteria applied and the decision for each joint",
+    "Sketch tying joints to frame and deck numbering",
+    "Retest results for repaired lengths and MPI results at weld toes",
+    "Calibration, reference block and certification records"
+  ],
+  "faqs": [
+    {
+      "q": "Can repair welds be UT tested while a coal carrier is discharging at Mundra?",
+      "a": "Often yes, if the repair is away from the area where grabs and bulldozers are working and the master's permits allow access. Coaming and deck repairs on holds already discharged are typical. Joints inside holds still being worked wait until those holds are released. We plan the sequence with the chief officer on arrival."
+    },
+    {
+      "q": "Is radiography available for weld repairs at Mundra through Atlantis?",
+      "a": "No. Atlantis does not perform radiographic testing, either directly or through anyone else. Repair welds in hull and deck plating of normal thickness are commonly examined by ultrasonic testing, which also avoids the need to clear the area around each exposure on a working cargo ship. Where a specification requires radiography, the owner arranges it separately."
+    },
+    {
+      "q": "Do you test crane pedestal welds on bulk carriers calling at Mundra?",
+      "a": "Yes. Pedestal-to-deck welds, pedestal shell inserts and foundation welds on geared bulk carriers are examined by UT, with MPI at the weld toes. We test to the extent and criteria set by the class surveyor, the repair specification and, where relevant, the crane maker's instructions, and record any part of a joint that could not be fully covered."
+    },
+    {
+      "q": "How soon after welding can a Mundra repair be tested?",
+      "a": "Once the weld has cooled and any delay required by the welding procedure or the class rules has passed. Some steels and thicknesses call for a waiting period before final examination to allow for delayed cracking. We follow what the specification or class states, and plan the visit around the welding sequence so that waiting does not push testing past sailing time."
+    },
+    {
+      "q": "What should be sent before booking weld UT at Mundra?",
+      "a": "The ship's name and type, expected berth or anchorage dates, the repair specification or class recommendation, drawings or sketches of the joints, plate thickness and material, and the acceptance criteria. Tell us when welding will be done and by whom. Email info@atlantisndt.com and we will confirm the scope and the team."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

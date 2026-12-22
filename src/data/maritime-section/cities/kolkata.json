@@ -1,0 +1,118 @@
+{
+  "slug": "kolkata",
+  "name": "Kolkata",
+  "country": "India",
+  "region": "south-asia",
+  "title": "Kolkata Ship UTM | Thickness Gauging in the Dock System",
+  "description": "Ultrasonic thickness gauging for ships at the Kolkata Dock System: hull, holds and tanks on general cargo ships, feeders and coasters, plus MPI and DPI.",
+  "h1": "Ship Thickness Measurement and Marine NDT at the Kolkata Dock System",
+  "intro": "Kolkata is a river port. Ships come up the Hooghly under pilotage, wait for the tide and lock into enclosed docks far from the open sea, so the vessels that call are smaller: general cargo ships, container feeders, coasters, project-cargo carriers and river-sea craft. A berth inside the locked docks is calm water with long stays, which suits methodical gauging. Our technicians fly from Hyderabad to Kolkata and go to the ship themselves; Atlantis keeps nobody stationed at the port.",
+  "keywords": [
+    "ship thickness measurement kolkata",
+    "utm company kolkata",
+    "ultrasonic thickness gauging kolkata port",
+    "hull gauging kolkata dock system",
+    "kolkata ship inspection",
+    "thickness measurement netaji subhas dock",
+    "marine ndt kolkata",
+    "pre-docking steel estimate kolkata",
+    "mpi dpi ship kolkata",
+    "coaster thickness gauging india"
+  ],
+  "highlights": [
+    {
+      "h": "Calm water behind the lock gates",
+      "p": "Once a ship has locked in, it lies in impounded water with no swell and a steady level, so ballast tanks, double bottoms and holds can be gauged from staging or ladders without the ship working against the river. It is about as stable a platform as a riverine port offers."
+    },
+    {
+      "h": "Smaller ships with long stays",
+      "p": "The draught limits on the Hooghly mean Kolkata sees feeders, coasters and handy-sized general cargo ships rather than large bulk carriers. Cargo work on such ships is often slow and berth stays long, which leaves room to gauge hold by hold as each one empties."
+    },
+    {
+      "h": "Dry docks inside the port",
+      "p": "The dock system includes dry docks, and where a ship's size and the dock programme allow, gauging timed to a docking gives full access to bottom and side shell plating, sea chests and rudder areas for steel renewal planning."
+    }
+  ],
+  "port": {
+    "h": "The Kolkata Dock System on the Hooghly",
+    "p": [
+      "The Kolkata Dock System sits on the east bank of the Hooghly, a distributary of the Ganges, a long way upriver from the Bay of Bengal. It is run by the Syama Prasad Mookerjee Port authority, which also runs the Haldia Dock Complex further downstream. Ships pick up their river pilot at the Sandheads, at the mouth of the estuary, and make the passage up to the city in stages, with pilots changing along the way. The river carries heavy silt, the channel shifts between monsoon seasons, and dredging is a constant task. That is why passage planning at Kolkata starts with the tide table and the declared draught rather than with the berth plan.",
+      "Draught is the defining limit. Shallow bars in the river channel restrict how deep a ship may be loaded, and the permitted figure changes with the season and with the latest survey of the channel, so the port publishes the draught it will accept and ships are planned against it. Transits are timed to the flood tide, and a ship that misses its window waits for the next one. Masters and agents therefore talk in tide windows rather than hours. Inside the port, the main enclosed docks, Netaji Subhas Dock and Kidderpore Docks, are entered through lock gates that hold water at a working level whatever the river is doing outside.",
+      "The traffic reflects those limits. Container feeders link Kolkata with the transhipment hubs at Colombo and Singapore, general cargo ships carry steel, machinery and bagged cargoes, and project-cargo carriers bring in heavy lifts for eastern India. Kolkata also handles transit cargo for Nepal and Bhutan, and coastal and river-sea vessels work the Indo-Bangladesh protocol routes. The south-west monsoon, roughly June to September, brings heavy rain and strong river flow; the Bay of Bengal cyclone seasons either side of it can close the river to traffic for a few days. Ships wait for clearance at the Sandheads or the outer anchorages when that happens."
+    ]
+  },
+  "facilities": {
+    "h": "Where gauging happens in the Kolkata docks",
+    "p": [
+      "Most Kolkata gauging is done with the ship lying at a berth inside the enclosed docks. The lock keeps the water level steady, there is no swell, and the long berth stays typical of general cargo work leave time to open ballast tanks and enter holds as they are discharged. Work is planned around the stevedores, because crane and grab operations over an open hatch and gauging in that hold cannot happen at the same time. Ships at the riverside jetties outside the locks feel the tidal stream and the river current, so tank entry there is planned with the master around mooring watches.",
+      "Where a ship can be docked in the dock system's dry docks, gauging during a docking covers the bottom shell, keel and bilge strakes, sea chests and the shell around the rudder and propeller, with readings handed to the repairer as plates are marked for renewal. Each repair contractor and the port run their own permit systems for hot work, staging and enclosed-space entry, and the team works inside them. Ships that cannot enter the river because of draught or a cyclone warning wait off the estuary, where boarding depends on sea state."
+    ],
+    "list": [
+      "Berths inside Netaji Subhas Dock and Kidderpore Docks: hold, ballast tank and double-bottom gauging during cargo work.",
+      "Dry docks in the dock system, where available: bottom shell, sea chest and steel renewal readings.",
+      "Riverside jetties outside the locks: deck, hatch coaming and piping gauging, with tank entry planned around the tide.",
+      "Lay-by berths: pre-docking steel estimates and owner's condition gauging on ships waiting for cargo or for a dock slot.",
+      "Sandheads and outer anchorages: limited deck and accessible-space work when a ship is held offshore and the sea allows boarding."
+    ]
+  },
+  "context": {
+    "h": "Indian rules, the river and the people who decide",
+    "p": [
+      "India is a member of the Indian Ocean MoU, and port state control at Kolkata is carried out by the Directorate General of Maritime Administration (formerly the Directorate General of Shipping) through its Mercantile Marine Department for the region. Detainable structural findings on older general cargo ships usually involve wastage in holds, hatch covers and coamings, and corrosion around the waterline that a crew has painted over. Owners who know a ship is heading for a port with active inspections often gauge suspect areas beforehand so a superintendent has numbers in hand. Coastal ships under the Indian flag are surveyed under the same class rules and add the Directorate's own requirements.",
+      "The ships that trade into Kolkata are often older, many of them several renewal surveys into their lives, and some are approaching the end of their trading life. With ship recycling yards in Bangladesh close by and at Alang on India's west coast, an owner weighing another survey against sale for recycling wants thickness data before deciding. The Hong Kong Convention entered into force on 26 June 2025, which means an inventory of hazardous materials matters at that stage too. Charterers of feeder and project tonnage increasingly ask for recent gauging, and monsoon delays in the river make it sensible to plan any work well before the season."
+    ]
+  },
+  "eca": "none",
+  "psc": "Indian Ocean MoU",
+  "jobs": {
+    "h": "Typical gauging and NDT work on ships in Kolkata",
+    "p": "On a general cargo ship or feeder lying inside the docks, the usual request is hold and double-bottom gauging while discharge goes on, so the superintendent can see how the tank tops, frames and hopper plating have worn under grabs and bulk cargoes. Older coasters and river-sea ships ask for owner's condition gauging ahead of an intermediate or renewal survey, or for a pre-docking steel estimate before booking a dry dock. Project-cargo carriers want hatch covers, coamings and tween-deck plating checked. Where a crack is suspected at a hatch corner, bracket toe or crane pedestal, MPI or DPI is added, and shear-wave UT is used where a weld needs looking at below the surface.",
+    "list": [
+      "Hold, tank top and hopper gauging during discharge on general cargo ships and feeders.",
+      "Pre-docking steel estimates for coasters and river-sea vessels before a dry docking.",
+      "Hatch cover, coaming and tween-deck thickness checks on project-cargo carriers.",
+      "MPI and DPI at hatch corners, bracket toes and crane pedestal welds.",
+      "Owner's condition gauging before a sale, a recycling decision or a renewal survey."
+    ]
+  },
+  "logistics": "Technicians fly from Hyderabad to Netaji Subhas Chandra Bose International Airport and reach the docks by road. The ship's agent applies for the ISPS gate pass from the port, so names, identity documents and the equipment list go to the agent ahead of arrival. Because river transits depend on the tide, the boarding time is fixed once the agent confirms when the ship has locked in or reached its berth. Enquiries go to info@atlantisndt.com with the ship's name, class and expected berth.",
+  "vessels": [
+    "General cargo ships",
+    "Container feeders",
+    "Coasters",
+    "Project and heavy-lift cargo ships",
+    "River-sea vessels",
+    "Small product tankers",
+    "Tugs and port craft"
+  ],
+  "faqs": [
+    {
+      "q": "Can a ship be gauged while it waits for a tide window to go upriver?",
+      "a": "Only partly. A ship held at the Sandheads or an outer anchorage is in open water, so boarding depends on swell and weather, and tank entry is limited to what the master allows at anchor. Deck plating, hatch covers and some accessible spaces can be done there. Holds and double bottoms are better gauged after the ship has locked into the docks, where the water is calm and the stay is longer."
+    },
+    {
+      "q": "Does the Hooghly draught limit affect gauging?",
+      "a": "It affects timing rather than the readings. Ships are loaded or lightened to meet the declared draught, and their arrival and departure follow the tide. We plan the job around when the ship will be at its berth, and we keep a prioritised list so that the most important spaces are measured first if a departure tide brings sailing forward."
+    },
+    {
+      "q": "Is it practical to gauge holds while cargo is being discharged in Kolkata?",
+      "a": "Yes, on most general cargo ships, hold by hold. Once a hold is empty and the stevedores move on, the hatch is opened up for access, the space is checked for safe entry, and the team gauges the tank top, frames and side shell before the next cargo goes in. The chief officer and the stevedoring foreman agree the order with us."
+    },
+    {
+      "q": "How does the monsoon change planning for Kolkata?",
+      "a": "From about June to September, heavy rain and strong river flow can slow traffic and shorten working periods on deck, and cyclone warnings in the Bay of Bengal can close the river for a few days. Internal spaces are unaffected once the ship is alongside. For a survey with a deadline we suggest gauging before the season if the ship's schedule allows it."
+    },
+    {
+      "q": "Can you gauge a ship that is being considered for recycling?",
+      "a": "Yes. Owners weighing one more renewal survey against selling a ship for recycling often want an independent picture of the hull first. A condition gauging of the main structure, with substantial corrosion marked against the class allowances, gives the figures needed to estimate steel renewal. Inventory of hazardous materials work is a separate task and is arranged on its own terms."
+    }
+  ],
+  "nearby": [
+    "haldia",
+    "paradip",
+    "visakhapatnam",
+    "chattogram",
+    "mongla"
+  ],
+  "reviewed": "2026-12-22"
+}

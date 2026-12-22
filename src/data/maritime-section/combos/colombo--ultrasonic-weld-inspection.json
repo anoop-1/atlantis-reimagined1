@@ -1,0 +1,132 @@
+{
+  "port": "colombo",
+  "service": "ultrasonic-weld-inspection",
+  "title": "Ultrasonic Weld Testing Colombo | Ship Repair Weld UT",
+  "description": "Shear-wave UT of ship repair welds at Colombo: renewed plating, inserts, hatch coamings, lashing bridges and crane pedestals, at the dockyard or afloat.",
+  "h1": "Angle-beam ultrasonic testing of ship repair welds at Colombo Dockyard, berths and anchorage",
+  "intro": "When steel is renewed or a crack is cut out and rewelded, the repair has to be checked below the surface as well as by eye. Shear-wave ultrasonic testing does that: an angled probe sends sound into the joint and shows lack of fusion, incomplete penetration, slag and cracks inside the weld. At Colombo the work comes mostly from Colombo Dockyard, where ships dock for survey and repair, and from container ships and bulk carriers repaired afloat between calls. The team travels from India to the ship for each job; Atlantis does not perform radiography, so weld examination here is by UT backed by visual and surface methods.",
+  "highlights": [
+    {
+      "h": "Testing after steel renewal",
+      "p": "Butt welds between new and existing plates, insert boundaries and renewed longitudinals are tested once the yard has finished and the welds have cooled. Results are reported weld by weld, so rejected lengths can be gouged out and rewelded while the ship is still in dock."
+    },
+    {
+      "h": "Coamings, lashing bridges and pedestals",
+      "p": "Container ships calling at Colombo bring repairs to hatch coamings, coaming stays and lashing bridge foundations. Geared bulk carriers and general cargo ships bring crane pedestal welds. Each joint gets probe angles chosen for its thickness and shape."
+    },
+    {
+      "h": "Acceptance set before testing",
+      "p": "The class rules for hull repairs, or the code named in the repair specification, decide what passes. The standard is agreed with the superintendent and the yard before the first scan, so nobody argues about criteria after results are in."
+    }
+  ],
+  "sections": [
+    {
+      "id": "sequence-colombo",
+      "h": "In what order does weld UT run on a Colombo Dockyard repair?",
+      "p": [
+        "Weld testing in a docking follows the repair, and it works best as a sequence agreed at the start. The steps below show how a typical job moves from the first weld finished to the closing report."
+      ],
+      "list": [
+        "The repair specification and the welds to be tested are listed with the yard and the superintendent, with the acceptance standard named for each group.",
+        "Each weld is visually checked first; surface defects, undercut and spatter are dealt with by the yard before UT.",
+        "The weld and both scanning surfaces are prepared, typically by grinding off spatter and loose scale so the probe can move freely.",
+        "The instrument is calibrated on a reference block, and sensitivity is set using a DAC curve or the reference level the standard requires.",
+        "Each weld is scanned from the agreed sides with the chosen probe angles; indications are located, sized and assessed against the standard.",
+        "Results are passed to the yard as each weld is assessed; rejected lengths are repaired and retested, and the final record is issued once all welds have passed."
+      ]
+    },
+    {
+      "id": "colombo-welds",
+      "h": "Which welds on ships repaired at Colombo are usually tested?",
+      "p": [
+        "The ships that dock or repair at Colombo shape the weld list. Container ships bring coaming and lashing repairs, bulk carriers bring hold structure, and tankers bring deck and ballast tank work. Typical joints include butt welds of renewed bottom, side and deck plating; insert plates in tank tops and bulkheads; hatch coaming plating and the welds of coaming stays and brackets; lashing bridge posts and their foundations on deck; crane pedestal connections on geared ships; and renewed longitudinals where full-penetration joints are specified.",
+        "Fillet welds are normally examined visually and, where cracks are suspected, by magnetic particle inspection. Shear-wave UT is aimed at full-penetration and butt welds, where internal flaws matter and where the plate thickness gives the sound a path through the joint."
+      ]
+    },
+    {
+      "id": "probe-choice",
+      "h": "How are probe angles and sensitivity chosen for each joint?",
+      "p": [
+        "Plate thickness and joint shape decide the probe. Thin deck and coaming plating usually takes a higher angle, such as 70 degrees, so the beam reaches the root and fusion faces within a short skip distance. Thicker bottom plates and pedestal flanges may need 45 or 60 degree probes to cover the full depth, often more than one angle on the same weld.",
+        "Sensitivity is set on a reference block containing known reflectors, and a distance-amplitude curve is built so an echo can be judged against the reference level at any depth. Transfer correction accounts for surface differences between the block and the ship's steel. The settings, probe and block are recorded with the results, so the test can be repeated if anyone questions a finding."
+      ]
+    },
+    {
+      "id": "criteria",
+      "h": "Which acceptance criteria apply to weld UT at Colombo?",
+      "p": [
+        "The class society's rules for hull construction and repair are the normal reference for structural welds, and many societies point to recognised ISO standards for testing technique and acceptance levels. Where the owner's repair specification or the yard contract names a different code, for example ASME Section V Article 4 for technique, the test follows that. The important thing is that one standard is agreed for each weld group before testing starts.",
+        "Indications are reported by position along the weld, depth and length, with the assessment against the agreed level. Where an indication is close to the limit, the report says so, so the superintendent can decide with the class surveyor whether to repair."
+      ]
+    },
+    {
+      "id": "afloat-repairs",
+      "h": "Can repair welds be tested afloat at a Colombo berth or anchorage?",
+      "p": [
+        "Yes, when the repair is accessible and the ship's operations allow it. Container ships sometimes repair coaming stays or lashing bridge posts during a port stay, and bulk carriers repair hold brackets while waiting at the anchorage. The team can test those welds on board, provided hot work has finished, the area is safe to work in and the scanning surfaces are clean.",
+        "On a short transhipment call the window is tight, so the weld list should be fixed before arrival and limited to joints that can be reached without stopping cargo. At the anchorage, launch boarding depends on the sea state, particularly from about May to September.",
+        "For crane pedestal repairs on geared bulk carriers and general cargo ships, the pedestal shell and the deck connection are often thick enough to need two probe angles, and the underdeck side may only be reachable from inside a tank or hold. Those spaces have to be ventilated and released by the ship before the team goes in, so it helps to plan the pedestal work for a stop when the neighbouring tank is already empty."
+      ]
+    },
+    {
+      "id": "no-radiography",
+      "h": "Why is UT used here instead of radiography?",
+      "p": [
+        "Radiography of ship welds needs a radiation-controlled area, which clears people from part of the ship or dock and can hold up other repairs. Ultrasonic testing needs no such area, so other trades can keep working nearby, and it finds planar flaws such as lack of fusion and cracks that can lie in orientations radiography handles poorly.",
+        "Atlantis does not perform radiography at Colombo or anywhere else. Where a contract demands radiography of particular joints, the owner arranges that with another contractor; the UT, visual and magnetic particle work can still be done by Atlantis on the remaining welds."
+      ]
+    }
+  ],
+  "vessels": [
+    "Container feeders",
+    "Mainline container ships",
+    "Bulk carriers",
+    "Product tankers",
+    "General cargo ships",
+    "Car carriers",
+    "Ships docking at Colombo Dockyard"
+  ],
+  "codes": [
+    "ISO 17640 for ultrasonic testing of welds",
+    "ISO 11666 for acceptance levels",
+    "ISO 23279 for characterisation of indications",
+    "ASME Section V Article 4 where the contract specifies it",
+    "IACS Recommendation 47 for shipbuilding and repair quality",
+    "The vessel's class rules for hull repairs"
+  ],
+  "deliverables": [
+    "Weld list with location sketch and the extent scanned",
+    "Acceptance standard applied to each weld group",
+    "Each indication with position, depth, length and assessment",
+    "Pass or reject result per weld, with retest results after repair",
+    "Probe angles, reference block, DAC and transfer correction record",
+    "Technician qualification record under the SNT-TC-1A written practice"
+  ],
+  "faqs": [
+    {
+      "q": "Can lashing bridge or coaming stay repairs be tested during a Colombo transhipment call?",
+      "a": "Often, if the repair has been finished and cooled and the area is clear of cargo work. The weld list should be agreed with the superintendent before arrival so the team can move straight to the joints. Surfaces need to be free of spatter and loose scale for the probe to scan properly."
+    },
+    {
+      "q": "Do you test insert plates fitted at Colombo Dockyard?",
+      "a": "Yes. Insert boundaries are butt welds, and we test them along their full length where the repair specification or class asks for it, paying attention to the corners where weld runs meet. Results go to the yard as each insert is finished, so any repair can be made before undocking."
+    },
+    {
+      "q": "Do you offer radiography of ship welds at Colombo?",
+      "a": "No. Atlantis does not perform radiography anywhere. We examine welds by ultrasonic testing, visual inspection and magnetic particle or dye penetrant methods. If radiography is required for specific joints, the owner arranges it separately."
+    },
+    {
+      "q": "How soon after welding can the UT be done?",
+      "a": "Once the weld has cooled to a temperature at which the probe and couplant can be used, and after any hold time the repair procedure sets for the steel. On higher-strength or thick sections, the specification may ask for a delay before testing so that delayed cracking can show. We follow the time stated in the repair procedure."
+    },
+    {
+      "q": "What happens if a weld fails the test?",
+      "a": "The rejected length is marked on the weld and reported to the yard and superintendent with the position and depth of the flaw. The yard removes and rewelds that length, and we retest it to the same standard. The final record shows both the original result and the retest."
+    },
+    {
+      "q": "What do you need to plan weld UT at Colombo?",
+      "a": "The ship's name, class, where it will be (dockyard, berth or anchorage) and when, the repair specification or a list of welds, plate thicknesses and the acceptance standard. Send it to info@atlantisndt.com; travel authorisation for Sri Lanka is arranged for each technician before departure."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

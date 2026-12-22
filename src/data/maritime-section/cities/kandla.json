@@ -1,0 +1,115 @@
+{
+  "slug": "kandla",
+  "name": "Kandla (Deendayal Port)",
+  "country": "India",
+  "region": "south-asia",
+  "title": "Kandla (Deendayal Port) Tanker & Bulk Carrier Thickness Gauging",
+  "description": "UTM at Kandla (Deendayal Port) on tankers and bulk carriers: cargo and ballast tank gauging, hold structure, pipelines and ESP-related owner's gauging.",
+  "h1": "Ultrasonic Thickness Measurement for Tankers and Bulk Carriers at Kandla",
+  "intro": "Kandla, now Deendayal Port, is a government major port at the head of the Gulf of Kutch that handles a large share of India's liquid bulk and dry bulk imports: edible oils, chemicals, petroleum products, fertiliser, coal, salt and timber. Tankers and bulk carriers dominate, many of them older ships on regional trades, and long waits at anchor are common. Atlantis technicians travel from Hyderabad for each job, by air to Gujarat and by road to the port.",
+  "keywords": [
+    "ship thickness measurement kandla",
+    "utm deendayal port",
+    "tanker gauging kandla",
+    "bulk carrier hold gauging kandla",
+    "ultrasonic thickness gauging gulf of kutch",
+    "cargo tank gauging kandla",
+    "marine ndt kandla",
+    "esp gauging tanker kandla",
+    "ihm ship recycling gauging gujarat",
+    "utm company gandhidham"
+  ],
+  "highlights": [
+    {
+      "h": "Tankers at the liquid cargo jetties",
+      "p": "Kandla's oil and liquid cargo jetties take product, chemical and edible-oil tankers on long discharges. Once cargo is out and tanks are washed and gas-freed, cargo and ballast tank structure, deck longitudinals and heating coils can be gauged before the ship loads again."
+    },
+    {
+      "h": "Bulk carrier holds after discharge",
+      "p": "Fertiliser, coal and salt are hard on hold steel. After grab discharge, hold frames, hopper plating and tank tops are exposed and can be gauged and checked for grab damage, pitting and wastage at frame brackets before the next cargo."
+    },
+    {
+      "h": "Older ships near Alang",
+      "p": "Some older tankers and bulk carriers calling at Kandla are nearing sale or recycling at Alang. Measured thickness data supports the buyer's valuation and the planning of a safe final voyage, alongside the separate Inventory of Hazardous Materials."
+    }
+  ],
+  "port": {
+    "h": "Deendayal Port at the head of the Gulf of Kutch",
+    "p": [
+      "Kandla was built after 1947 on Kandla Creek, a tidal inlet near the head of the Gulf of Kutch, to give western India a major port in place of Karachi. Renamed Deendayal Port, it is administered by the Deendayal Port Authority, one of the government's major ports, with Gandhidham as its working town. The port handles very large tonnages of bulk cargo, much of it imported: petroleum products, chemicals and vegetable oils through liquid cargo jetties and tank farms, and fertiliser, coal, salt, grain and timber over the dry cargo berths. Tuna Tekra, outside the creek towards the open gulf, adds deeper-water berths, and the port has been developing further terminals there.",
+      "The creek is tidal, with a large range between high and low water, and strong tidal currents run in and out of the gulf. Pilotage is compulsory, and ship movements in the creek are planned around the tide; deeper-laden ships come in and sail near high water, and the depth in the channel limits the size of ship that can reach the inner berths. Ships that cannot berth at once wait at the anchorage in the gulf, sometimes for several days when the jetties are busy or a cargo receiver is not ready, and lighterage of bulk cargo at anchor is part of the port's working routine.",
+      "Weather follows the Kutch pattern. The south-west monsoon from about June to September brings less rain here than further south on the coast but stronger winds and rough water in the gulf, and the Arabian Sea cyclone seasons before and after the monsoon can close the port for a time when a storm approaches. Summer heat is intense on deck and inside tanks. Ship types are mostly product, chemical and vegetable-oil tankers, bulk carriers from handysize to panamax, general cargo ships carrying timber and project cargo, and a steady flow of salt and fertiliser carriers."
+    ]
+  },
+  "facilities": {
+    "h": "Where ships are gauged at Kandla",
+    "p": [
+      "Kandla has no commercial dry dock for ocean-going ships, so gauging is done afloat: alongside at a liquid or dry cargo berth during a long discharge, at a lay-by berth, or at the anchorage in the gulf. On a tanker, the most useful time is after discharge and tank cleaning, when the crew can issue gas-free certificates for cargo tanks and the team can gauge bottom and deck longitudinals, transverse webs and the bulkheads of empty tanks. On a bulk carrier, holds are accessible once the grabs have finished and the holds have been swept, and the hopper and topside tanks are entered through manholes on deck.",
+      "The strong tide and currents in the creek make launch work at the anchorage dependent on the state of the tide and the weather, and boarding by pilot ladder is planned at slack water where possible. Shell plating below the waterline cannot be gauged here; for that, owners plan the measurement into the next dry docking at a repair yard elsewhere, using the Kandla readings as the internal half of a pre-docking steel estimate."
+    ],
+    "list": [
+      "Liquid cargo and oil jetties inside Kandla Creek",
+      "Dry cargo berths for bulk, timber and general cargo",
+      "Tuna Tekra berths outside the creek",
+      "Lay-by berths for ships waiting to load",
+      "Gulf anchorage for waiting tankers and bulk carriers"
+    ]
+  },
+  "context": {
+    "h": "DG Shipping, port state control and the recycling trade near Kandla",
+    "p": [
+      "Foreign ships at Kandla are inspected under the Indian Ocean MoU by the Directorate General of Maritime Administration (formerly the Directorate General of Shipping), and the Mercantile Marine Department at Kandla serves the Gujarat ports in this part of the coast. Older bulk carriers and tankers on regional trades are a frequent target for port state control, and corroded hatch coamings, wasted air pipes, holed ventilators and leaking ballast tanks are the kind of defect that can lead to a detention. Charterers and oil-major vetting inspectors also look closely at the age and condition of tankers loading Indian products, and a ship that cannot show recent thickness data for its cargo block may find its next fixture harder to secure.",
+      "Kandla's position in Gujarat puts it close to the ship-recycling beaches at Alang, and the Hong Kong Convention on ship recycling entered into force on 26 June 2025. Ships heading for recycling need an Inventory of Hazardous Materials and must be safe enough to make the voyage to the yard, and buyers want to know what the steel is worth. Owners selling an older tanker or bulk carrier at the end of a Kandla discharge sometimes ask for a last gauging round to support the sale, the delivery voyage or a decision to keep the ship trading for one more survey cycle."
+    ]
+  },
+  "eca": "none",
+  "psc": "Indian Ocean MoU",
+  "jobs": {
+    "h": "Typical gauging and NDT jobs at Kandla",
+    "p": "Most Kandla jobs are on tankers and bulk carriers in the later part of their lives. On tankers we gauge cargo and ballast tank structure after cleaning and gas-freeing, deck plating and longitudinals, cargo and heating coil piping, and the transverse sections an owner wants measured ahead of an ESP renewal survey elsewhere. On bulk carriers we gauge hold frames and brackets, hopper and topside tank plating, tank tops and hatch coamings after discharge, and check for cracks at frame end brackets with MPI. Before a sale or a recycling voyage we take a set of readings on the main structure to support the decision.",
+    "list": [
+      "Cargo and ballast tank gauging on tankers after gas-freeing",
+      "Owner's gauging of transverse sections ahead of an ESP renewal survey",
+      "Hold frame, hopper and tank top gauging on bulk carriers",
+      "MPI at hold frame brackets and hatch coaming corners",
+      "Heating coil and cargo piping gauging on vegetable-oil and chemical tankers",
+      "Condition gauging to support a sale or a recycling decision"
+    ]
+  },
+  "logistics": "The team flies from Hyderabad to the nearest Gujarat airport with flights that suit the job, usually Kandla airport near Gandhidham or Bhuj, or Ahmedabad with a longer road journey, and drives to the port. Port entry needs an ISPS gate pass, applied for by the ship's agent through the port authority's pass system with the technicians' identity documents; launches to ships at the gulf anchorage are booked through the agent and timed to the tide. Enquiries: info@atlantisndt.com.",
+  "vessels": [
+    "Product tankers",
+    "Chemical tankers",
+    "Vegetable-oil tankers",
+    "Bulk carriers",
+    "General cargo ships carrying timber",
+    "LPG carriers",
+    "Project cargo ships"
+  ],
+  "faqs": [
+    {
+      "q": "Can tanker cargo tanks be gauged alongside at Kandla?",
+      "a": "Yes, once the cargo is discharged, the tanks have been washed and ventilated, and the ship has issued gas-free certificates and enclosed-space entry permits for the tanks to be entered. The team then gauges bottom and deck longitudinals, webs and bulkheads. Port and terminal rules on hot work and on tank cleaning at the jetty apply, so the order of tanks is agreed with the chief officer and the terminal before the work begins."
+    },
+    {
+      "q": "Does the tide in Kandla Creek affect a gauging job?",
+      "a": "It affects the boarding and the timing rather than the measurement. Ships berth and sail around high water, so the berth window is set by the tide, and launches to the gulf anchorage run more easily near slack water. Once the team is aboard, work in tanks and holds goes ahead at any state of tide. We plan transfers with the agent using the port's tide tables."
+    },
+    {
+      "q": "Can bulk carrier holds be gauged straight after a fertiliser or salt discharge?",
+      "a": "They can once the holds are swept and safe to enter. Fertiliser and salt residues are corrosive and should be cleaned off the area being measured, because readings are taken on clean steel. Hold frames, lower brackets, hopper plating and the tank top under the hatch are where wastage and grab damage show first, so those areas usually come first in the scope."
+    },
+    {
+      "q": "Can you gauge a ship before it is sold for recycling at Alang?",
+      "a": "Yes. Before a recycling sale or the delivery voyage, owners and buyers often want measured thicknesses for the main hull girder, decks and key bulkheads, to confirm the ship is safe for the voyage and to support the commercial deal. The gauging report sits alongside the Inventory of Hazardous Materials, which the ship needs under the Hong Kong Convention, but it does not replace that inventory or the recycling plan."
+    }
+  ],
+  "nearby": [
+    "mundra",
+    "pipavav",
+    "mumbai",
+    "nhava-sheva",
+    "dubai"
+  ],
+  "reviewed": "2026-12-22"
+}

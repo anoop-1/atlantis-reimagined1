@@ -1,0 +1,119 @@
+{
+  "port": "kochi",
+  "service": "corrosion-mapping",
+  "title": "Kochi Corrosion Mapping for Ships | Encoded UT C-Scan",
+  "description": "Encoded ultrasonic corrosion mapping for ships at Kochi: tanker tank bottoms in Cochin Shipyard docks, sea chest plating and OSV tanks on the ship lift.",
+  "h1": "Ultrasonic corrosion mapping of hull plating and tanks for ships docking or lying at Kochi",
+  "intro": "A spot thickness reading answers one question about one point. Corrosion mapping answers it for a whole area: an encoded ultrasonic scanner is drawn across the plate and records wall thickness every few millimetres, building a C-scan picture of pits, grooves and wasted patches. At Kochi the method earns its place on tankers and gas carriers docked at Cochin Shipyard, on offshore supply vessels lifted at the Willingdon Island repair facility, and on ships waiting in the harbour for a dock date. The technicians and scanning kit travel from Hyderabad to the ship for every job.",
+  "highlights": [
+    {
+      "h": "Areas instead of isolated points",
+      "p": "Where spot UTM on a cargo tank bottom or a sea chest plate returns a few acceptable numbers, a map shows whether a cluster of pits sits between them. The superintendent sees the extent of the attack before deciding between a pad, an insert or a full plate."
+    },
+    {
+      "h": "Mapped during the dock days",
+      "p": "Bottom plating and areas around overboard discharges are only reachable from outside when the ship is on the blocks. Mapping them early in a Cochin Shipyard docking leaves the yard time to include any renewal in its programme rather than adding it at the end."
+    },
+    {
+      "h": "A baseline for the next docking",
+      "p": "Each map carries frame and longitudinal references, so the same patch can be scanned again two or five years later. Comparing the two pictures tells the owner whether pitting is active or has stopped, which a single reading cannot show."
+    }
+  ],
+  "sections": [
+    {
+      "id": "kochi-map-or-spot-gauge",
+      "h": "Should a ship at Kochi get corrosion mapping or ordinary spot gauging?",
+      "p": [
+        "Most of a survey's thickness work is still done by spot UTM, and should be. Mapping is the right tool where the corrosion is uneven and the decision on a plate depends on how deep and how widespread the attack really is. The short decision guide below is the one we use when an owner asks which method to book for a Kochi docking."
+      ],
+      "list": [
+        "Spot readings look uniform and match previous surveys: stay with spot gauging.",
+        "Pitting visible after cleaning in cargo tank or hold bottoms: map the pitted bays and gauge the rest by spot readings.",
+        "Readings near the allowable diminution on a plate the owner hopes to keep: map the plate before the renewal is decided.",
+        "Shell plating around sea chests, overboard discharges or a scrubber wash-water outlet: map the band around each opening.",
+        "Tank top or bulkhead above a heated tank: map the hottest area, where coating breaks down soonest.",
+        "Repeated localised wastage at the same spot in previous reports: map it and keep the file as a baseline."
+      ]
+    },
+    {
+      "id": "kochi-tanker-gas-carrier-mapping",
+      "h": "What gets mapped on tankers and gas carriers in a Cochin Shipyard dock?",
+      "p": [
+        "On crude and product tankers the usual target is the cargo tank bottom, where water settling out of the cargo and residues lying on the plate cause pitting that a grid of spot readings easily misses. Once the tanks are gas-free and cleaned, the scanner is run along the bays between bottom longitudinals, and the map shows each pit's position and remaining thickness. Ballast tank bottoms and the lower strakes of longitudinal bulkheads are the second priority on older ships with failed coating.",
+        "Gas carriers keep their cargo tanks largely free of internal corrosion, so mapping on them concentrates on the hull: ballast tank bottoms and lower side structure, the shell around sea chests, and any deck area where spray and deck equipment have broken the coating. The ship's own permits govern entry to every space, and nothing is mapped near the cargo system without the gas-free certificate in hand."
+      ]
+    },
+    {
+      "id": "willingdon-island-osv-mapping",
+      "h": "Can offshore supply vessels on the Willingdon Island ship lift be mapped?",
+      "p": [
+        "Yes, and smaller ships suit the method well. An offshore supply vessel raised on the ship lift and moved to a transfer berth gives full access to the bottom shell, the keel area and the lower side plating from outside. Inside, tanks that have carried drilling mud, brine or base oil often show localised attack on their bottoms and lower bulkheads, the kind that spot readings understate.",
+        "Because the repair periods for these vessels are usually short and tied to a charter, mapping is planned on the first days after lifting, while the yard is still preparing the work list. The owner then has the maps in hand before the steel list is fixed and the vessel goes back in the water."
+      ]
+    },
+    {
+      "id": "kochi-scan-setup",
+      "h": "How is an encoded corrosion scan set up and checked on board?",
+      "p": [
+        "The surface is cleaned of scale and loose coating along the scan path, and the area is marked out against the nearest frames and longitudinals so the map can be located later. A dual-element or phased array probe is mounted on a scanner with a position encoder, and water or gel couplant is fed under the probe as it moves. Before any scan the system is checked on a reference block of known thicknesses in the same material, and that check is repeated during the day and at the end.",
+        "The scanner is drawn across the plate in parallel strips with a small overlap, so no band between strips goes unscanned. Each strip records thickness against encoder position, and the software assembles the strips into one C-scan with a colour scale. Where the map shows an indication that looks like a pit or a loss of back-wall signal, the technician confirms it by hand with a calibrated gauge and checks the A-scan, which separates real metal loss from laminations, inclusions or coupling loss.",
+        "Kochi's humidity and the rain of the monsoon months matter less inside a dock than on an open deck, but condensation on cold plating early in the day can disturb coupling. Scans on the bottom shell are therefore planned for when the plate is dry and staging is in place."
+      ]
+    },
+    {
+      "id": "kochi-map-to-repair-list",
+      "h": "How does a Kochi corrosion map end up on the repair list?",
+      "p": [
+        "The owner receives each map with its location, minimum and mean thickness, the area below a stated threshold and the deepest confirmed pits. Zones below the allowable diminution given by class are outlined, so the yard's planner can draw an insert or count a plate without walking the tank again.",
+        "What happens to each zone is decided by the class surveyor and the owner's technical office. Some pitted bays are accepted, some are built up by welding to an approved procedure, and some need new steel. Atlantis maps and reports; it does not calculate remaining life or tell the owner which repair to choose. The map simply puts the decision on a measured footing during the days the ship is in the Kochi dock."
+      ]
+    }
+  ],
+  "vessels": [
+    "Crude and product tankers",
+    "LNG carriers",
+    "LPG carriers",
+    "Offshore supply vessels",
+    "Bulk carriers",
+    "Container ships",
+    "Ships fitted with exhaust gas cleaning systems"
+  ],
+  "codes": [
+    "ISO 16810 for general principles of ultrasonic testing",
+    "ISO 16809 for ultrasonic thickness measurement",
+    "IACS UR Z7 for hull classification surveys",
+    "IACS UR Z10 series for tanker and bulk carrier surveys",
+    "The vessel's class rules and allowable diminution figures"
+  ],
+  "deliverables": [
+    "C-scan map for each area with colour scale, frame and longitudinal references",
+    "Minimum and mean thickness and area below threshold per map",
+    "Hand-confirmed readings at the deepest pits with A-scan checks",
+    "Outline of zones below allowable diminution for the yard",
+    "Raw scan files, reference block checks and probe details",
+    "Comparison with earlier maps where a baseline exists"
+  ],
+  "faqs": [
+    {
+      "q": "Can corrosion mapping be done at Kochi while the ship waits for a dock slot?",
+      "a": "Inside the ship, yes. At a harbour lay-by berth we can map ballast tank bottoms, cargo hold tank tops and other internal plating once the crew has ventilated the spaces and issued entry permits. The external bottom and the shell around sea chests can only be scanned once the ship is in dock or on the ship lift, so those maps are planned into the docking."
+    },
+    {
+      "q": "Does corrosion mapping need the coating removed?",
+      "a": "Not always. Some probe and instrument combinations read the steel through a sound, thin coating, and we confirm that on a reference sample before relying on it. Thick, blistered or loose coating spoils coupling and the readings, so it is removed along the scan path. On cargo tank bottoms the plate is usually bare after cleaning anyway."
+    },
+    {
+      "q": "How large an area can be mapped during a Kochi docking?",
+      "a": "That depends on access, surface preparation and how many days the yard allows, so we do not promise a fixed area. Mapping is slower than spot gauging per square metre, which is why it is aimed at the areas where it changes a decision: pitted bays, plates near the renewal limit and the shell around openings. The rest is covered by ordinary spot readings."
+    },
+    {
+      "q": "Is a corrosion map accepted by the class surveyor at Kochi?",
+      "a": "The map is evidence for the owner's decisions. Our UR Z17 applications to DNV, Lloyd's Register and ABS are still under way, so for now these readings cannot be credited to a class survey. Many owners still use the maps to decide renewal areas with the surveyor and the yard, who can witness or check readings as they see fit."
+    },
+    {
+      "q": "Can you map scrubber overboard areas on ships docked at Kochi?",
+      "a": "Yes. The shell plating around an exhaust gas cleaning system's wash-water discharge can suffer localised attack, and the band around the outlet is mapped from outside once the ship is dry. Inside the engine room, the overboard pipe and its shell connection can be gauged as well, so the owner sees both sides of the penetration in one report."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

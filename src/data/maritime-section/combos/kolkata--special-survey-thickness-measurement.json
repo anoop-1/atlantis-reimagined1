@@ -1,0 +1,130 @@
+{
+  "port": "kolkata",
+  "service": "special-survey-thickness-measurement",
+  "title": "Kolkata Special Survey Thickness Measurement | Renewal UTM",
+  "description": "Survey thickness measurement for renewals and intermediates in Kolkata: gauging coasters, feeders and cargo ships inside the locked docks and in dry dock.",
+  "h1": "Renewal survey gauging for ships in the Kolkata Dock System, worked through one docking",
+  "intro": "Most ships that reach Kolkata for a renewal or intermediate survey are older general cargo ships, feeders, coasters and river-sea craft that have spent years in the Bay of Bengal trades. Their owners usually want two things settled before the survey starts: how much steel the gauging will show, and whether the readings can keep pace with a short stay in the port's dry dock. This page walks through how a survey thickness programme runs here, from tide window to final report. Our technicians fly in from Hyderabad and board the ship at her berth or in dock.",
+  "highlights": [
+    {
+      "h": "Gauge behind the lock before docking",
+      "p": "A ship that has locked into Netaji Subhas Dock lies in still water with a steady level for days. That window is long enough to gauge ballast tanks, the double bottom and emptied holds, so the steel estimate reaches the repairer while the dock date is still being fixed."
+    },
+    {
+      "h": "Readings in the class layout",
+      "p": "Every reading is entered against the strake, plate and frame numbering of the approved TM plan, in the tabular formats the classification society expects. The surveyor can compare a plate with its original thickness and allowable diminution without asking for the data to be redrawn."
+    },
+    {
+      "h": "Small ships, dense structure",
+      "p": "Coasters and feeders have tight double bottoms, narrow wing spaces and short holds. Access is slow even though the hull is small, so the plan allows for crawling time in each tank rather than counting readings alone."
+    }
+  ],
+  "sections": [
+    {
+      "id": "worked-example",
+      "h": "What does a Kolkata renewal survey gauging job look like in practice?",
+      "p": [
+        "Take a typical case. A general cargo ship of around twenty years, with two holds, a double bottom divided into ballast and fuel spaces, and topside and hopper tanks, is due for her fourth renewal survey. Her owner has booked a slot in one of the port's dry docks and has asked for the survey gauging to be done in step with the class surveyor. The ship comes up the Hooghly under pilotage on a flood tide, locks in and discharges her last cargo of steel coils at a berth inside the docks before moving to the dock.",
+        "While she discharges, the team gauges the ballast double bottom and the topside tanks, which the crew has already emptied and ventilated. Once a hold is clear, the tank top, hopper plating and lower frames in that hold are gauged before the stevedores have moved on to the next hatch. By the time the ship enters the dry dock, a large part of the internal programme has been read, and the list of plates near their allowable diminution has already gone to the superintendent.",
+        "In the dock the team turns to what could not be reached afloat: bottom and bilge strakes, the keel, side shell below the waterline, sea chests and the shell around the stern frame. The surveyor chooses the close-up areas and any additional transverse sections, and the readings come back to him space by space. When the repairer crops and renews plates, confirmation readings on the new steel close the record."
+      ]
+    },
+    {
+      "id": "extent-by-age",
+      "h": "How does the gauging extent change with the ship's age?",
+      "p": [
+        "The rules tie the extent of thickness measurement to the survey number and the ship type. On a general cargo ship the early renewal surveys ask for a limited set of suspect areas and selected plating, while later surveys add transverse sections through the cargo length, more of the deck and bottom, and close-up survey of hold frames and their brackets. A bulk carrier or tanker on the enhanced survey programme carries a heavier requirement again, with the number of transverse sections rising at each survey.",
+        "Many ships calling at Kolkata are at the later end of that scale. That matters for planning, because a fourth or fifth renewal survey on a ship that has worked wet bulk cargoes will produce a long list of plates in the substantial corrosion band, and every such area triggers its own follow-up readings. The plan therefore budgets extra time for re-gauging around suspect areas, not only for the minimum points named in the TM plan."
+      ],
+      "list": [
+        "Earlier renewal surveys: suspect areas, selected deck and bottom plating, and the areas the surveyor nominates.",
+        "Later renewal surveys: transverse sections across the cargo length, wider deck and shell coverage, close-up survey of hold frames.",
+        "Intermediate survey: a reduced programme concentrated on ballast tanks and areas previously recorded as suspect.",
+        "Any survey: extra points where substantial corrosion is found, to define how far it extends."
+      ]
+    },
+    {
+      "id": "tide-and-dock",
+      "h": "How do the tide and the lock gates shape the gauging schedule?",
+      "p": [
+        "In Kolkata the clock is set by the river. A ship cannot simply arrive on a chosen day; she comes up on a tide, locks in when the dock master allows, and leaves on another tide. The gauging plan is therefore written around the period between locking in and locking out, with the dry dock slot sitting somewhere inside it. If the ship misses a tide on the way up, the team waits ashore and boards once the agent confirms she is inside.",
+        "Inside the docks the impounded water removes most of the motion and level change that complicate tank work at an open berth. That is the main reason to do as much internal gauging as possible before the ship goes into dry dock: the conditions afloat in the enclosed docks are calm, and dock time is better spent on the shell, which can only be reached once the water is out."
+      ]
+    },
+    {
+      "id": "ship-types",
+      "h": "Which ships need survey gauging in Kolkata, and where is their steel usually thinnest?",
+      "p": [
+        "General cargo ships carrying steel, machinery and bagged cargoes tend to lose thickness on tank tops under grab and forklift work, on hold frames near the lower brackets and on hatch coamings and their stays. Container feeders show wear on deck plating around the hatch openings and in the ballast tanks that are cycled on every voyage. Coasters and river-sea vessels on the Indo-Bangladesh protocol routes often have thin bottom and bilge plating from shallow water and silt, along with heavily wasted ballast tanks where coating has long since failed.",
+        "Project-cargo carriers and ships with cranes add tween decks, hatch covers and crane pedestal structure to the list. Small product tankers bring a different pattern: wastage in ballast tanks next to cargo tanks, deck plating near the manifold, and cargo tank internals that can only be read once the tanks are certified gas-free in dock."
+      ]
+    },
+    {
+      "id": "coating-and-silt",
+      "h": "What makes the readings themselves harder on ships trading to Kolkata?",
+      "p": [
+        "Silt is the practical problem. Ballast taken in the Hooghly carries fine sediment that settles in double bottoms and along the lower longitudinals, and it hides the very plating the surveyor wants read. Before gauging, the crew or the repairer has to flush or dig out the mud from the areas to be measured; where that has not been done, the report states which positions could not be reached and why.",
+        "Coating condition is the second issue. Where ballast tank coating has broken down, each reading position is cleaned to bare steel. Where coating is sound, readings through it are taken only with a gauge mode proven on a reference block, and those points are marked separately in the report so that the surveyor knows which method applies to each figure."
+      ]
+    },
+    {
+      "id": "what-the-owner-decides",
+      "h": "Who decides on steel renewal once the readings are in?",
+      "p": [
+        "The class surveyor decides what must be renewed for class, and the owner decides what else to renew while the ship is in dock. Atlantis does neither. The report gives each reading against original thickness and the allowable diminution supplied by class, with substantial and excessive corrosion flagged, so that both decisions can be made quickly. Until Atlantis holds a class approval certificate, those readings inform the owner and are not credited to the survey itself.",
+        "For an older ship the same figures often feed a larger choice between another five years of trading and sale for recycling. Thickness data gathered before the survey, while the ship is still discharging, gives the owner time to weigh that choice before committing to a dock slot and a steel list."
+      ]
+    }
+  ],
+  "vessels": [
+    "General cargo ships",
+    "Container feeders",
+    "Coasters",
+    "River-sea vessels",
+    "Project and heavy-lift cargo ships",
+    "Small product tankers",
+    "Tugs and port craft"
+  ],
+  "codes": [
+    "IACS UR Z7 for hull classification surveys",
+    "IACS UR Z7.1 for general dry cargo ship surveys",
+    "IACS UR Z10 series and the ESP Code under SOLAS chapter XI-1 for bulk carriers and tankers",
+    "ASTM E797 for manual ultrasonic thickness measurement",
+    "The ship's TM plan and the class society's thickness measurement formats"
+  ],
+  "deliverables": [
+    "Readings by strake, plate and frame in the class TM formats, with original thickness and percentage diminution",
+    "Substantial and excessive corrosion flagged plate by plate",
+    "Tank sketches showing every gauged position and any position blocked by silt or access",
+    "Separate list of readings taken through coating, with the verification method",
+    "Confirmation readings on renewed plates",
+    "Photographs of representative wastage and cleaned positions"
+  ],
+  "faqs": [
+    {
+      "q": "Can special survey thickness measurement in Kolkata start before the ship enters dry dock?",
+      "a": "Yes, and for most ships it should. Once a ship has locked into the enclosed docks she lies in calm water, so ballast tanks, the double bottom and emptied holds can be gauged during discharge. That leaves dock time for the bottom, bilge and side shell below the waterline, which can only be reached once the water is out."
+    },
+    {
+      "q": "Does river silt in the ballast tanks affect gauging on Kolkata ships?",
+      "a": "It does. Hooghly ballast leaves fine mud in double bottoms and along lower longitudinals, and readings cannot be taken through it. The areas to be gauged need flushing or digging out beforehand. Any position that could not be cleaned is listed in the report with the reason, so the surveyor can decide whether to wait for it."
+    },
+    {
+      "q": "How is an intermediate survey handled differently from a renewal survey here?",
+      "a": "An intermediate survey asks for less gauging, normally ballast tanks and areas recorded as suspect at the last survey, so it often fits inside a normal cargo stay in the docks without a dry docking. A renewal survey adds transverse sections, shell plating and close-up areas that usually need the ship in dock."
+    },
+    {
+      "q": "What should the owner send before a Kolkata survey gauging job?",
+      "a": "The ship's name or IMO number, the class society, the survey due, the approved TM plan, the last survey gauging report and the expected berth and dock dates. With that, the team can mark the required positions in advance and tell the agent which spaces must be emptied, ventilated and cleaned. The documents can go by email to info@atlantisndt.com or be attached through this page's enquiry form."
+    },
+    {
+      "q": "Can you gauge a coaster or river-sea vessel booked into the port's dry dock?",
+      "a": "Yes. Small ships have tight double bottoms and narrow wing spaces, which slow access more than the hull size suggests, so the plan allows extra time per tank. Bottom and bilge plating on these ships is often worn by shallow water and silt, and that is gauged once the dock is pumped dry."
+    },
+    {
+      "q": "Will the readings tell us whether to renew or recycle an older ship?",
+      "a": "They give the facts for that decision, not the decision. The report shows each plate against its original thickness and the allowable diminution from class, with substantial and excessive corrosion marked. The surveyor sets what class requires, and the owner weighs that steel list against the ship's remaining trading prospects."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

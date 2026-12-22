@@ -1,0 +1,135 @@
+{
+  "port": "mumbai",
+  "service": "special-survey-thickness-measurement",
+  "title": "Mumbai Special Survey Thickness Measurement | Renewal UTM",
+  "description": "Renewal and intermediate survey gauging for ships docking in Mumbai: pre-docking steel estimates at anchor, then full TM in the harbour's dry docks.",
+  "h1": "Thickness measurement for renewal and intermediate surveys on ships docking at Mumbai",
+  "intro": "A renewal survey on a tanker, bulk carrier or offshore vessel at Mumbai usually starts weeks before the ship enters one of the port's dry docks. The superintendent needs a defensible steel quantity for the yard, and the class surveyor needs readings in the order of the survey programme. Both depend on gauging planned around the harbour's tide-bound docking, the anchorage waits and the monsoon. For every Mumbai job the Atlantis technicians fly in from Hyderabad and join the ship through her agent, whether she is lying at the outer anchorage, at a lay-by berth inside the docks or already on the blocks.",
+  "highlights": [
+    {
+      "h": "Steel quantities before the dock gate opens",
+      "p": "Readings taken at the outer anchorage or a lay-by berth in the weeks before docking give the yard measured plate areas by frame and strake. The repair specification can then be quoted and staged on measured wastage, not a lump allowance that grows once the cutting starts."
+    },
+    {
+      "h": "Readings sequenced to the tide-bound docking",
+      "p": "Ships enter and leave the enclosed docks around high water, so the docking window is fixed by the tide tables. The gauging sequence follows that window and the yard's cleaning order, keeping transverse sections and close-up areas ready when the surveyor walks the tanks."
+    },
+    {
+      "h": "One record from estimate to close-out",
+      "p": "Pre-docking readings, in-dock readings and confirmation readings on renewed plates sit in a single set of class TM formats. The surveyor, the yard and the owner's technical office each work from the same plate and frame references throughout the docking."
+    }
+  ],
+  "sections": [
+    {
+      "id": "mumbai-renewal-survey-sequence",
+      "h": "How does a renewal survey gauging job run for a ship docking in Mumbai?",
+      "p": [
+        "Think of the job as four stages that move with the ship from open water into the dock and back out. Each stage has a different purpose, a different set of spaces within reach and a different person waiting for the numbers. Keeping the stages separate in the plan stops the common failure, where everything is left to the dock and the steel quantity is still being argued while the ship's docking days run down."
+      ],
+      "list": [
+        "Stage one, at the outer anchorage or a lay-by berth: deck plating, ballast tanks, topside and wing tanks, cofferdams and piping on a ship that has been ventilated and made safe by her crew.",
+        "Stage two, the pre-docking estimate: renewal areas marked by strake and frame, with plate areas, diminution against original thickness and pitting or grooving noted where found.",
+        "Stage three, in the dry dock: bottom and side shell from the dock floor and staging, double bottom tanks once cleaned, sea chests, and the transverse sections the class programme calls for.",
+        "Stage four, after steel renewal: confirmation readings on inserts and new plates, and an updated report that replaces the estimate with final figures."
+      ]
+    },
+    {
+      "id": "which-surveys-at-mumbai",
+      "h": "Which surveys and which ships bring gauging work to Mumbai's docks?",
+      "p": [
+        "Renewal surveys at the five-year marks are the main driver, with the extent of thickness measurement growing at each one. By the third and fourth renewal surveys on a bulk carrier or tanker the class programme asks for several transverse sections, extensive close-up areas and readings on most of the ballast structure, so the number of points runs well into the thousands and the dock days have to be planned around them. Intermediate surveys on ships of the same age add their own measurement requirements in ballast tanks and cargo spaces, often done while the ship is afloat rather than in dock.",
+        "Mumbai's mix shapes the work. Product and crude tankers serving the refineries on the eastern waterfront, chemical carriers using the northern liquid berths, LPG carriers and bulk carriers all reach their renewal ages here. The offshore support fleet based in the harbour adds supply vessels and anchor handlers whose renewal surveys are usually timed between charters, so the docking date is fixed by a contract end rather than by the ship's trading pattern."
+      ]
+    },
+    {
+      "id": "esp-ships-mumbai",
+      "h": "What changes for an ESP tanker or bulk carrier gauged at Mumbai?",
+      "p": [
+        "Oil tankers and bulk carriers under the Enhanced Survey Programme carry stricter rules on how much is measured, where, and in what order. The class surveyor normally attends a survey planning meeting before the measurements start, at which the transverse sections, close-up areas and suspect areas are agreed and the TM firm is briefed. In Mumbai that meeting is often held on board at the anchorage or alongside, because the ship's manager is frequently based in the city and the surveyor can reach the ship without travel.",
+        "For these ships the report has to follow the class TM formats, record the location of every reading against the ship's own drawings, and flag substantial corrosion so that extra measurements can be taken in the same area. Grooving along the lower edges of longitudinals in ballast tanks and pitting on bottom plating of cargo tanks are the two patterns that most often extend a programme once the first readings are in, and both are easier to manage if the estimate stage has already looked for them."
+      ]
+    },
+    {
+      "id": "monsoon-and-tide-planning",
+      "h": "How do the tide and the monsoon affect gauging for a Mumbai docking?",
+      "p": [
+        "The tide sets the edges of the job. A ship enters the dock near high water and leaves the same way, so a slip in the gauging or the steel work can cost a full tidal cycle or more at undocking. Planning the in-dock gauging backwards from the intended undocking tide, with confirmation readings on renewed plates booked before that date, keeps the close-out from becoming the bottleneck.",
+        "The south-west monsoon, normally June to September, affects the earlier stages more than the dock stage. Launch transfers to the outer anchorage stop on days of heavy swell, and open-deck readings are hard to take in driving rain. Owners who can choose push the pre-docking stage into the dry months, or move it to a lay-by berth inside the docks where boarding does not depend on the sea. Inside a cleaned double bottom the monsoon makes little difference beyond humidity and ventilation."
+      ]
+    },
+    {
+      "id": "what-the-yard-needs",
+      "h": "What does a Mumbai repair yard need from the thickness readings?",
+      "p": [
+        "A yard quoting steel renewal needs areas, thicknesses and locations it can turn into plates, cutting plans and staging. A list of thin readings is not enough. The estimate stage therefore groups readings into renewal candidates: a strake between two frames, a bracket, a section of longitudinal, each with its measured minimum and average, its original thickness and the class allowable diminution supplied by the owner or surveyor. The decision on what to renew stays with the class surveyor and the owner's technical staff; the readings give them a measured basis for it.",
+        "Where the readings show pitting rather than general wastage, the report says so, with pit depths and the remaining thickness beneath them, because a yard may propose welding up isolated pits instead of a plate insert. Where readings sit close to the renewal limit, the report marks them separately so the superintendent can decide whether to renew now or to carry them to the next survey with a note."
+      ]
+    },
+    {
+      "id": "before-you-book",
+      "h": "What should be settled before booking renewal survey gauging in Mumbai?",
+      "p": [
+        "A short checklist, agreed by email with the superintendent, prevents most delays on board."
+      ],
+      "list": [
+        "Class society, survey type and ship age, with the class TM plan or the surveyor's list of sections and close-up areas.",
+        "Structural drawings, original thicknesses and the allowable diminution figures the class applies to this ship.",
+        "Dates: anchorage or lay-by window, docking tide, planned undocking.",
+        "Gas-free certificates, enclosed-space entry permits, lighting and ventilation for every tank to be entered.",
+        "Staging and cleaning order from the yard, and who provides access in the dock.",
+        "ISPS gate passes and launch bookings through the ship's agent."
+      ]
+    }
+  ],
+  "vessels": [
+    "Crude and product tankers",
+    "Chemical tankers",
+    "LPG carriers",
+    "Bulk carriers",
+    "Platform supply vessels and anchor handlers",
+    "General cargo and project cargo ships"
+  ],
+  "codes": [
+    "IACS UR Z7 and UR Z7.1 for hull surveys of general dry cargo ships",
+    "IACS UR Z10.2 for hull surveys of bulk carriers",
+    "IACS UR Z10.4 for hull surveys of double hull oil tankers",
+    "SOLAS chapter XI-1 regulation 2 and the ESP Code",
+    "ISO 16809 for ultrasonic thickness measurement",
+    "The vessel's class rules and TM programme"
+  ],
+  "deliverables": [
+    "Pre-docking steel estimate grouped by strake, frame and tank",
+    "Readings on the class TM formats with locations on the ship's drawings",
+    "Substantial corrosion, pitting and grooving marked for the surveyor",
+    "Transverse section results for the sections agreed with class",
+    "Confirmation readings on renewed plates and inserts",
+    "Gauge, probe and calibration records with technician certification"
+  ],
+  "faqs": [
+    {
+      "q": "How far ahead of a Mumbai docking should renewal survey gauging start?",
+      "a": "Early enough for the yard to order and cut steel before the ship arrives. In practice that means gauging at the anchorage or a lay-by berth some weeks before the docking tide, then sending the estimate to the yard straight away. Ships that arrive straight from sea into the dock can still be gauged there, but the steel quantity is then settled during the docking and the yard plans renewal while the clock is running."
+    },
+    {
+      "q": "Can the intermediate survey thickness measurement be done at the Mumbai anchorage?",
+      "a": "Often, yes. Intermediate survey measurements mostly concern ballast tanks and, on older ships, cargo spaces, which can be reached afloat once the crew has emptied, ventilated and certified them. The surveyor may want to attend while the readings are taken. Launch transfers in the south-west monsoon are unreliable, so an intermediate survey planned for June to September is better done at a berth inside the docks."
+    },
+    {
+      "q": "Are the readings accepted by the class surveyor for the renewal survey?",
+      "a": "Not yet as class-credited thickness measurement. Atlantis is working towards UR Z17 approval with several societies, and until a certificate is issued the readings support the owner's planning and repair decisions rather than standing as the survey's official TM record. Many owners use them for the pre-docking estimate and steel planning, with the credited programme carried out by an approved firm in the dock."
+    },
+    {
+      "q": "Do you decide which plates are renewed at a Mumbai dry dock?",
+      "a": "No. We report each reading against the original thickness and the allowable diminution given by class, mark areas of substantial corrosion, pitting and grooving, and group thin plating into candidate renewal areas. The class surveyor and the owner's technical office decide what is renewed, and the yard quotes for the work. Our part is to make sure that decision is made on measured figures and that the new steel is confirmed after welding."
+    },
+    {
+      "q": "How are offshore support vessels gauged for their renewal survey in Mumbai?",
+      "a": "Usually between charters, at a berth inside the docks or in one of the dry docks. The programme follows the class requirements for the ship type, and the readings on main deck plating, cargo rail, bulk and liquid mud tanks, tank tops and the stern area are reported in a form the owner can also show a charterer. Docking dates for these ships are fixed by contract ends, so we plan backwards from that date."
+    },
+    {
+      "q": "What happens if the readings show more wastage than the estimate expected?",
+      "a": "The report flags the area as soon as it is found, while the team is on board, so the superintendent and surveyor can decide on extra measurements and the yard can revise its steel list the same day. Additional points around substantial corrosion are taken in the same visit where access allows. A docking that discovers new wastage early loses far fewer days than one that finds it during close-out."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

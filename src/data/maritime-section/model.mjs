@@ -92,7 +92,7 @@ export const SERVICE_DEFS = [
 export const SERVICE_GROUPS = [['owner', 'Owner, buyer and charterer surveys'], ['survey', 'Surveys and class work'], ['compliance', 'Compliance surveys'], ['ndt', 'Marine NDT'], ['advanced', 'Advanced NDT'], ['guide', 'Ship inspection guides']];
 export const SERVICES = SERVICE_DEFS.map(([slug, label, text]) => [slug, label, text]);
 export const SERVICE_SLUGS = SERVICES.map(([s]) => s);
-export const REGIONS = [['europe', 'Europe'], ['middle-east', 'Middle East & Egypt'], ['asia', 'China & Singapore'], ['oceania', 'Australia & New Zealand']];
+export const REGIONS = [['europe', 'Europe'], ['middle-east', 'Middle East & Egypt'], ['asia', 'China & Singapore'], ['oceania', 'Australia & New Zealand'], ['south-asia', 'India, Sri Lanka & Bangladesh']];
 export const REGION_SLUGS = REGIONS.map(([s]) => s);
 const REGION_NAME = Object.fromEntries(REGIONS);
 const SERVICE_LABEL = Object.fromEntries(SERVICES.map(([s, l]) => [s, l]));
@@ -105,14 +105,17 @@ export const serviceLabel = (s) => SERVICE_LABEL[s] || s;
 
 export const countrySlug = (country) => String(country).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 /**
- * Country pages: every European country with two or more port pages, unless the country name is already
- * a port slug (Malta, Gibraltar). [slug, label, country as written in city-list.json]
+ * Country pages: every European or South Asian country with two or more port pages, unless the country name is
+ * already a port slug (Malta, Gibraltar). [slug, label, country as written in city-list.json, region]
+ * 2026-12-22 (owner): India, Sri Lanka and Bangladesh added as region south-asia, with country pages.
  */
+const HUB_REGIONS = new Set(['europe', 'south-asia']);
 export function countryHubs(cityList) {
   const count = new Map();
-  for (const [, , country, region] of cityList) if (region === 'europe') count.set(country, (count.get(country) || 0) + 1);
+  const regionOf = new Map();
+  for (const [, , country, region] of cityList) if (HUB_REGIONS.has(region)) { count.set(country, (count.get(country) || 0) + 1); regionOf.set(country, region); }
   const citySlugs = new Set(cityList.map((r) => r[0]));
-  return [...count].filter(([c, n]) => n >= 2 && !citySlugs.has(countrySlug(c))).map(([c]) => [countrySlug(c), c, c]);
+  return [...count].filter(([c, n]) => n >= 2 && !citySlugs.has(countrySlug(c))).map(([c]) => [countrySlug(c), c, c, regionOf.get(c)]);
 }
 
 export const ICON_FOR = Object.fromEntries(SERVICE_DEFS.map(([slug, , , , icon]) => [path(slug), icon]));
@@ -273,6 +276,16 @@ const TEAM_PARAS = [
   'We send the team from India to the ship for each job rather than keeping staff at the port, and plan the mobilisation around visas and the vessel\'s itinerary. The work is planned and supervised by the founder, our Responsible NDT Level III (ASNT NDT Level III in UT, RT, MT, PT and VT, with more than eleven years of international field experience). Technicians hold certification under the company\'s written practice to ASNT SNT-TC-1A; Atlantis is ISO 9001 and ISO 14001 certified.',
 ];
 
+/** Indian ports (2026-12-22): the team travels within India from Hyderabad, so no visa step. */
+const TEAM_PARAS_IN = [
+  'Atlantis sends its inspection team from Hyderabad to the vessel for each job; there is no Atlantis office at the port, so the team travels to the ship and the plan is fixed against the vessel\'s schedule and the port entry pass. Work is planned and supervised by our Responsible NDT Level III, the founder, who holds ASNT NDT Level III in UT, RT, MT, PT and VT and has more than eleven years of international field experience. Technicians are qualified and certified under the company\'s written practice to ASNT SNT-TC-1A, and Atlantis is certified to ISO 9001 and ISO 14001.',
+  'The inspection team travels from Hyderabad to the ship for each job, by air or rail depending on the port, and nobody is stationed at the port itself. Our founder and Responsible NDT Level III, who holds ASNT NDT Level III in UT, RT, MT, PT and VT and has over eleven years of international field experience, plans and supervises the work. Technicians are certified under the company\'s written practice to ASNT SNT-TC-1A, and the company holds ISO 9001 and ISO 14001 certification.',
+  'We send the team from Hyderabad to the vessel for each job rather than keeping staff at the port, and plan the visit around the ship\'s itinerary and the gate pass the agent arranges. The work is planned and supervised by the founder, our Responsible NDT Level III (ASNT NDT Level III in UT, RT, MT, PT and VT, with more than eleven years of international field experience). Technicians hold certification under the company\'s written practice to ASNT SNT-TC-1A; Atlantis is ISO 9001 and ISO 14001 certified.',
+];
+const inIndia = (country) => country === 'India';
+/** Swap the visa wording in a step list for domestic travel when the port is in India. */
+const localSteps = (steps, country) => (inIndia(country) ? steps.map((x) => x.replace(/visa lead times/g, 'travel from Hyderabad and the port entry pass').replace(/the visas the team needs/g, 'the port entry pass')) : steps);
+
 export function classApprovalText() {
   if (CLASS_APPROVALS.length) {
     const list = CLASS_APPROVALS.map((a) => `${a.society} (${a.scope}, certificate ${a.certificate})`).join('; ');
@@ -336,8 +349,8 @@ function cityPage(rec, byslug, hubFor, comboRows = []) {
       { id: 'survey-cycle', h: `Thickness measurement through the survey cycle at ${n}`, p: [pick(rec.slug, CYCLE_INTRO)(n)], table: SURVEY_TABLE },
       { id: 'context', h: rec.context.h, p: [...rec.context.p, (ECA_PARA[rec.eca] || ECA_PARA.none)(n)] },
       { id: 'jobs', h: rec.jobs.h, p: rec.jobs.p, list: rec.jobs.list },
-      { id: 'how-it-works', h: `How a thickness measurement job runs at ${n}`, p: [pick(rec.slug + 'h', HOW_INTRO)(n), rec.logistics], list: STEPS },
-      { id: 'team', h: 'Who does the work, and when class approval applies', p: [pick(rec.slug + 't', TEAM_PARAS), classApprovalText()] },
+      { id: 'how-it-works', h: `How a thickness measurement job runs at ${n}`, p: [pick(rec.slug + 'h', HOW_INTRO)(n), rec.logistics], list: localSteps(STEPS, rec.country) },
+      { id: 'team', h: 'Who does the work, and when class approval applies', p: [pick(rec.slug + 't', inIndia(rec.country) ? TEAM_PARAS_IN : TEAM_PARAS), classApprovalText()] },
     ],
     codes: CODES,
     deliverables: DELIVERABLES,
@@ -371,8 +384,8 @@ function comboPage(rec, byslug, hubFor, comboRows) {
   const steps = stepsFor(rec.service);
   const lower = label.replace(/ \(.*\)$/, '').toLowerCase();
   const howIntro = steps === STEPS ? pick(rec.port + rec.service + 'h', HOW_INTRO)(n) : pick(rec.port + rec.service + 'h', SERVICE_HOW_INTRO)(n, lower);
-  sections.push({ id: 'how-it-works', h: `How the job runs at ${n}`, p: [howIntro], list: steps });
-  const team = rec.service === 'infrared-thermography' ? pick(rec.port + rec.service + 't', IR_TEAM_PARAS) : pick(rec.port + rec.service + 't', TEAM_PARAS);
+  sections.push({ id: 'how-it-works', h: `How the job runs at ${n}`, p: [howIntro], list: localSteps(steps, port.country) });
+  const team = rec.service === 'infrared-thermography' ? pick(rec.port + rec.service + 't', IR_TEAM_PARAS) : pick(rec.port + rec.service + 't', inIndia(port.country) ? TEAM_PARAS_IN : TEAM_PARAS);
   sections.push({ id: 'team', h: tm ? 'Who does the work, and when class approval applies' : 'Who does the work', p: tm ? [team, classApprovalText()] : [team] });
   return {
     path: comboPath(rec.port, rec.service),
@@ -433,9 +446,9 @@ function textPage(rec, kind, parent, cityList, hubs, comboRows = []) {
     const byCountry = new Map();
     for (const [, name, country, region] of cityList) if (region === rec.slug) byCountry.set(country, [...(byCountry.get(country) || []), name]);
     const rows = [...byCountry].map(([country, names]) => [country, names.join(', ')]);
-    pg.sections.push({ id: 'ports', h: `Ports we cover in ${REGION_NAME[rec.slug]}`, p: [rec.slug === 'europe' ? 'Each European country with more than one port page has its own page, listed under "In this section" below, and every port has a page describing the traffic, the yards and anchorages where gauging happens, and the jobs we see there.' : 'Each port has its own page describing the traffic, the yards and anchorages where gauging happens, and the jobs we see there. The full list of port pages follows at the end of this page.'], table: { head: ['Country', 'Ports'], rows } });
+    pg.sections.push({ id: 'ports', h: `Ports we cover in ${REGION_NAME[rec.slug]}`, p: [rec.slug === 'europe' || rec.slug === 'south-asia' ? (rec.slug === 'south-asia' ? 'India, Sri Lanka and Bangladesh each have a country page, listed under "In this section" below, and every port has a page describing the traffic, the yards and anchorages where gauging happens, and the jobs we see there.' : 'Each European country with more than one port page has its own page, listed under "In this section" below, and every port has a page describing the traffic, the yards and anchorages where gauging happens, and the jobs we see there.') : 'Each port has its own page describing the traffic, the yards and anchorages where gauging happens, and the jobs we see there. The full list of port pages follows at the end of this page.'], table: { head: ['Country', 'Ports'], rows } });
     pg.related = [...SERVICE_DEFS.filter(([, , , g]) => g === 'survey').slice(0, 5).map(([s, l]) => [path(s), l]), [path('marine-ndt-services'), 'Marine NDT services'], ...REGIONS.filter(([s]) => s !== rec.slug).map(([s, l]) => [path(s), `Maritime inspection in ${l}`])];
-    pg.areaServed = rec.slug === 'europe' ? ['Europe'] : rec.slug === 'middle-east' ? ['Middle East', 'Egypt'] : rec.slug === 'oceania' ? ['Australia', 'New Zealand'] : ['China', 'Hong Kong', 'Singapore'];
+    pg.areaServed = rec.slug === 'europe' ? ['Europe'] : rec.slug === 'middle-east' ? ['Middle East', 'Egypt'] : rec.slug === 'oceania' ? ['Australia', 'New Zealand'] : rec.slug === 'south-asia' ? ['India', 'Sri Lanka', 'Bangladesh'] : ['China', 'Hong Kong', 'Singapore'];
   }
   if (kind === 'country') {
     const hub = hubs.find(([s]) => s === rec.slug);
@@ -444,7 +457,8 @@ function textPage(rec, kind, parent, cityList, hubs, comboRows = []) {
     const others = hubPairs.filter(([h]) => h !== path(rec.slug));
     const start = hubs.findIndex(([s]) => s === rec.slug);
     const neighbours = [...others.slice(start), ...others.slice(0, start)].slice(0, 6);
-    pg.related = [[path(UTM), 'Ultrasonic thickness measurement (UTM)'], [path(SPECIAL), 'Special survey thickness measurement'], [path('inventory-of-hazardous-materials'), 'IHM surveys'], [path('marine-ndt-services'), 'Marine NDT services'], ...neighbours, [path('europe'), 'Maritime inspection in Europe']];
+    const hubRegion = hub[3] || 'europe';
+    pg.related = [[path(UTM), 'Ultrasonic thickness measurement (UTM)'], [path(SPECIAL), 'Special survey thickness measurement'], [path('inventory-of-hazardous-materials'), 'IHM surveys'], [path('marine-ndt-services'), 'Marine NDT services'], ...neighbours.filter(([h]) => (hubs.find(([s]) => path(s) === h) || [])[3] === hubRegion), [path(hubRegion), `Maritime inspection in ${REGION_NAME[hubRegion]}`]];
     pg.areaServed = [hub[1]];
   }
   if (kind === 'service') {
@@ -492,7 +506,7 @@ export function buildMaritimeSection(cityList, records = {}, comboRows = []) {
   const landing = records[LANDING_SLUG];
   pages.push(landing ? textPage(landing, 'landing', null, cityList, hubs) : stub(LANDING_SLUG, 'landing', null, 'Maritime Inspection'));
   for (const [slug, label] of REGIONS) pages.push(records[slug] ? textPage(records[slug], 'region', ROOT, cityList, hubs) : stub(slug, 'region', ROOT, label));
-  for (const [slug, label] of hubs) pages.push(records[slug] ? textPage(records[slug], 'country', path('europe'), cityList, hubs) : stub(slug, 'country', path('europe'), label));
+  for (const [slug, label, , hubRegion] of hubs) pages.push(records[slug] ? textPage(records[slug], 'country', path(hubRegion || 'europe'), cityList, hubs) : stub(slug, 'country', path(hubRegion || 'europe'), label));
   for (const [slug, label] of SERVICES) pages.push(records[slug] ? textPage(records[slug], 'service', ROOT, cityList, hubs, comboRows) : stub(slug, 'service', ROOT, label));
   for (const [slug, name, country, region] of cityList) pages.push(records[slug] ? cityPage(records[slug], byslug, hubFor, comboRows) : stub(slug, 'city', hubFor[country] ? path(hubFor[country]) : path(region), name));
   for (const [port, service] of comboRows) {
@@ -530,7 +544,7 @@ export function buildMaritimeSection(cityList, records = {}, comboRows = []) {
       bandText: 'Send the vessel name or IMO number, the class, the survey due and the port. We reply with the scope, the mobilisation plan and a quote for that vessel. You can also email info@atlantisndt.com.',
       formId: FORM_ID,
     },
-    areaServed: ['Europe', 'Middle East', 'Egypt', 'China', 'Singapore', 'Australia', 'New Zealand'],
+    areaServed: ['Europe', 'Middle East', 'Egypt', 'China', 'Singapore', 'Australia', 'New Zealand', 'India', 'Sri Lanka', 'Bangladesh'],
   });
 }
 

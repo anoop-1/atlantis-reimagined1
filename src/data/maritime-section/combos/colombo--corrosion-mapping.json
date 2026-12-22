@@ -1,0 +1,132 @@
+{
+  "port": "colombo",
+  "service": "corrosion-mapping",
+  "title": "Corrosion Mapping Ships Colombo | Ultrasonic C-Scan, Sri Lanka",
+  "description": "Encoded UT corrosion mapping for ships at Colombo: C-scans of tank tops, bottom plating, scrubber overboard areas and decks at anchor or in the dockyard.",
+  "h1": "Encoded ultrasonic corrosion mapping on container ships, tankers and bulk carriers at Colombo",
+  "intro": "Where corrosion is patchy, a handful of thickness spots can miss the worst of it. Corrosion mapping scans a whole patch of plate with an encoded ultrasonic probe and turns the result into a coloured C-scan, showing every pit and groove inside the scanned area and the remaining wall around them. Colombo suits this work in three ways: boxships with scrubbers stop here between Europe and Asia, tankers and bulk carriers wait at the outer anchorage for bunkers, and Colombo Dockyard docks ships inside the harbour. The technicians come from India with the scanner and board the vessel at its berth, anchorage or dock.",
+  "highlights": [
+    {
+      "h": "Scrubber overboard areas on boxships",
+      "p": "Many container ships calling for transhipment carry open-loop or hybrid scrubbers. Shell plating near the wash-water overboard and the discharge piping inside are places where wastage can concentrate, and a map shows the extent where a few spot readings would not."
+    },
+    {
+      "h": "Tank tops and bottoms at anchor",
+      "p": "A bulk carrier or tanker stopping off Colombo for bunkers has empty spaces and a crew with time to ventilate them. Grab-worn tank tops, pitted cargo tank bottoms and ballast tank structure can be mapped bay by bay without touching cargo work."
+    },
+    {
+      "h": "Plating seen from outside in dock",
+      "p": "In Colombo Dockyard the bottom shell, sea chest surrounds and the boot-topping area are open to scanning from outside. Maps taken there show the owner which patches need inserts before the yard closes its steel list."
+    }
+  ],
+  "sections": [
+    {
+      "id": "choose-by-call",
+      "h": "Which Colombo call suits which corrosion map?",
+      "p": [
+        "The kind of stop the ship is making decides what can be mapped. The table below matches the usual Colombo calls to the areas that can be scanned during them and the areas that have to wait for another opportunity."
+      ],
+      "list": [
+        "Transhipment call at a South Harbour terminal: deck strakes near lashing sockets, hatch coaming plating from outside, and scrubber wash-water piping in the engine room and funnel casing. Holds usually stay closed.",
+        "Bunker or crew-change stop at the outer anchorage: ballast tank structure, cargo hold tank tops on bulk carriers, cargo tank bottoms on tankers that have discharged and been cleaned, and deck plating under pipe racks.",
+        "Lay-by berth awaiting a dock slot: hull plating above the waterline, the inside face of ballast tanks and hatch covers, while the ship waits.",
+        "Docking in Colombo Dockyard: bottom shell, sea chest boundaries, the area around the scrubber overboard on the shell and any plate the surveyor marks as suspect.",
+        "Any call: short pipe runs where the crew can isolate and drain the line for the scan."
+      ]
+    },
+    {
+      "id": "egcs-mapping",
+      "h": "Why map the scrubber overboard area on a container ship at Colombo?",
+      "p": [
+        "Wash water from an open-loop or hybrid exhaust gas cleaning system is acidic when it leaves the scrubber, and the piping and the shell plating around the overboard can lose wall faster than the rest of the hull. That loss tends to form in local patches, along pipe bends and at the shell penetration, so a few spot readings may land on sound steel next to a thinned area.",
+        "A map scanned around the overboard from inside, where the space allows, or from outside when the ship is in dock, shows the shape and depth of the thinned area. The owner then knows whether the problem is a small patch around the penetration or a wider area of shell. For the piping itself, scanning along bends and downstream of fittings gives a better picture than a ring of single readings at the flanges."
+      ]
+    },
+    {
+      "id": "bulk-tanker-mapping",
+      "h": "What do maps usually show on bulk carriers and tankers stopping off Colombo?",
+      "p": [
+        "On bulk carriers, tank tops take a beating from grabs and bulldozers during discharge, and the damage mixes with corrosion. A map separates the two reasonably well: mechanical gouges show as sharp, narrow lines and corrosion as softer patches with pits inside them. Hopper plating and the lower part of hold frames are other common targets.",
+        "On product and crude tankers, pitting forms on cargo tank bottoms, often under the bell mouths and near suction wells. Mapping a few bays where pitting has been reported tells the owner whether pits are scattered and can be welded up or whether they are close enough together to call for new plate. In the double hull, ballast tank structure with failed coating can be mapped along the longitudinal connections, where grooving tends to start."
+      ]
+    },
+    {
+      "id": "scan-steps",
+      "h": "How is a corrosion map made on board at Colombo?",
+      "p": [
+        "The equipment travels with the team and is set up on board once the space is released. Each scan follows the same steps, recorded so that it can be repeated at a later call."
+      ],
+      "list": [
+        "The area is chosen with the superintendent or chief officer and marked with datum points on fixed structure.",
+        "Loose scale and rust are removed so the probe sits flat; sound coating is left only where through-coating readings have been checked on a coated reference sample first.",
+        "The scanner is set up with its encoder and couplant feed, and the instrument is checked on a reference block of known thickness.",
+        "The probe is moved across the area in overlapping passes; the encoder records position, and the instrument records wall thickness at each step.",
+        "The C-scan is checked on site for gaps or loss of coupling, and any missed strip is rescanned before the space is closed.",
+        "Spot readings with a standard thickness gauge confirm the map at a few points and record the general plate thickness around it."
+      ]
+    },
+    {
+      "id": "colombo-conditions",
+      "h": "Do the monsoon and the heat affect mapping at Colombo?",
+      "p": [
+        "The south-west monsoon matters for getting on board, not for the scan itself. From about May to September, swell can halt launches to the outer anchorage on some days, so anchorage mapping in those months needs a spare day in the plan. Work inside the breakwaters and in the dockyard carries on as normal.",
+        "Inside spaces, heat and humidity are the practical issues. Steel in a ballast tank can sweat, and couplant can run on hot plate in the sun on deck. The team plans external deck scans for the cooler hours where the ship's programme allows, and keeps the couplant feed adjusted so the probe stays coupled."
+      ]
+    },
+    {
+      "id": "what-next",
+      "h": "What happens with a corrosion map after the Colombo call?",
+      "p": [
+        "The owner receives the C-scan with its colour scale, the minimum thickness and its position, and the extent of the area below any threshold the owner sets, such as the allowable diminution from the class rules. Atlantis reports what was measured; it does not forecast corrosion or calculate remaining life. The owner's technical team and the class surveyor decide what is done.",
+        "Because the datum points and raw data are kept, the same patch can be scanned again at a later Colombo call or at another port, and the two maps compared directly. Until Atlantis holds a class approval certificate, which it is working towards, maps serve the owner's own decisions rather than standing in for the thickness measurement of a class survey."
+      ]
+    }
+  ],
+  "vessels": [
+    "Mainline container ships with scrubbers",
+    "Container feeders",
+    "Product tankers",
+    "Crude tankers",
+    "Bulk carriers",
+    "Car carriers",
+    "Ships docking at Colombo Dockyard"
+  ],
+  "codes": [
+    "ISO 16810 for general principles of ultrasonic testing",
+    "ISO 16809 for ultrasonic thickness measurement",
+    "ASME Section V Article 4 where the contract specifies it",
+    "IACS UR Z7 for hull classification surveys",
+    "The vessel's class rules for allowable diminution"
+  ],
+  "deliverables": [
+    "C-scan maps with colour scale and datum points",
+    "Minimum thickness and its position for each mapped area",
+    "Area below the owner's chosen threshold, outlined on the map",
+    "Supporting spot readings and plate original thickness",
+    "Photographs and sketch showing where each scan sits on the ship",
+    "Instrument, probe and calibration record, with raw scan data on request"
+  ],
+  "faqs": [
+    {
+      "q": "Can the scrubber overboard area be mapped while the ship is afloat at Colombo?",
+      "a": "From inside, if the space next to the overboard can be reached, made safe and cleaned enough for the scanner. The wash-water piping in the engine room and casing can usually be scanned during a transhipment call. The outside of the shell around the overboard needs the ship in dock, for example at Colombo Dockyard."
+    },
+    {
+      "q": "How much area can be mapped during a bunker stop off Colombo?",
+      "a": "That depends on how many spaces the ship can release, how much cleaning the steel needs and how long the stop lasts. A useful plan picks a small number of high-priority areas, such as two or three tank-top bays or a run of cargo tank bottom, rather than trying to cover everything. We agree the list with the superintendent before the call."
+    },
+    {
+      "q": "Why map a cargo tank bottom that already has spot readings?",
+      "a": "Spot readings on a grid measure general wastage well but can sit between pits. If the crew have reported pitting, a map of those bays shows how deep the pits go and how close together they are, which decides whether pit welding is enough or plate has to be renewed."
+    },
+    {
+      "q": "Is mapping possible through the coating?",
+      "a": "Through sound, well-bonded coating, often yes, with the instrument set so the coating is not counted as steel, but only after that setting has been checked on a coated reference sample of known steel thickness. Where coating has failed, rust and scale have to be removed for the probe to couple. We judge this on site and note it in the report."
+    },
+    {
+      "q": "What should we send to plan corrosion mapping at Colombo?",
+      "a": "The ship's name and class, where it will lie at Colombo and when, the areas you want mapped and why, and any earlier thickness reports. Email info@atlantisndt.com. Travel authorisation for Sri Lanka is arranged for each technician before the trip, so a few days' notice is needed."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "india",
+  "navLabel": "India",
+  "title": "Ship Thickness Gauging in India | UTM at Indian Ports",
+  "description": "Ultrasonic thickness gauging for ships at Indian ports, from Mundra and Mumbai to Chennai, Visakhapatnam and Kolkata: hulls, holds, ballast tanks and piping.",
+  "h1": "Ultrasonic Thickness Measurement for Ships at Indian Ports",
+  "eyebrow": "Maritime inspection · India",
+  "intro": "India's coastline runs from the Gulf of Kutch to the mouth of the Hooghly, and almost every kind of merchant ship calls somewhere along it: capesize and panamax bulk carriers with coal, ore carriers loading in Goa and Odisha, VLCCs at the Gujarat terminals, container ships at Nhava Sheva and Mundra, LPG carriers, car carriers and a large Indian-flag coastal fleet. Atlantis NDT is based in Hyderabad, in the middle of the peninsula, so the team reaches either coast by a domestic flight or train without visas or border formalities. We measure hull, hold, tank and deck thickness, prepare pre-docking steel estimates, gauge scrubber and cargo piping, and carry out magnetic particle and dye penetrant crack detection, at a berth, at anchor or in a dry dock.",
+  "highlights": [
+    {
+      "h": "Both coasts from one inland base",
+      "p": "Hyderabad sits between the Arabian Sea and the Bay of Bengal ports, so a job in Gujarat, Goa, Tamil Nadu, Andhra Pradesh, Odisha or West Bengal starts from the same place. What sets the start date is usually the agent's gate pass and the release of spaces."
+    },
+    {
+      "h": "Coal and ore ships between cargoes",
+      "p": "Bulk carriers discharging coal at Indian power and steel ports, or loading ore and pellets on the east coast and in Goa, can have holds gauged one at a time after sweeping, with ballast tanks opened as the ship changes trim."
+    },
+    {
+      "h": "Indian-flag coastal ships",
+      "p": "Coastal tankers, cement carriers, bulk carriers and offshore support ships under the Indian flag go through their surveys in Indian ports. Gauging them where they trade avoids a positioning voyage and keeps the record in the same format for each survey."
+    }
+  ],
+  "sections": [
+    {
+      "id": "west-coast-east-coast",
+      "h": "West coast and east coast ports",
+      "p": [
+        "On the west coast, the Gujarat ports dominate tonnage. Kandla (Deendayal Port) on its creek and Mundra on the open Gulf of Kutch take crude, products, coal, containers and bulk cargo in huge volumes, and Pipavav on the Saurashtra coast adds containers, LPG and bulk. Further south, Mumbai Port and Jawaharlal Nehru Port share Mumbai harbour, one for liquid cargo, general cargo and offshore craft, the other for most of the region's container traffic. Mormugao in Goa is an ore and coal port, and Kochi in Kerala has a container terminal, oil and LNG berths and Cochin Shipyard.",
+        "On the east coast, Tuticorin faces the Gulf of Mannar with coal, containers and general cargo; Chennai and Kamarajar Port at Ennore split containers and cars from coal and energy cargo; Visakhapatnam combines a sheltered inner harbour with an outer harbour for ore and coal; Paradip in Odisha handles very large tonnages of coal and iron ore; and Haldia and Kolkata, both run by the Syama Prasad Mookerjee Port authority, serve eastern India from the Hooghly.",
+        "The two coasts differ in more than geography. Western ports are dominated by liquid cargo and containers and lie close to the Gulf trades; eastern ports lean towards dry bulk, especially coal and ore, and face the Bay of Bengal with its river silt, shallow approaches and cyclone seasons. The gauging scope tends to follow: tank and piping work on the west, hold and hatch coaming work on the east, with plenty of exceptions."
+      ]
+    },
+    {
+      "id": "major-and-non-major-ports",
+      "h": "Major ports, private ports and what changes for a gauging job",
+      "p": [
+        "India divides its ports into major ports, run by port authorities under the central government, and non-major ports, which come under the state maritime boards and include large private ports such as Mundra and Pipavav in Gujarat. For a ship's superintendent the difference shows up in day-to-day rules: who issues the gate pass, which berths allow work during cargo operations, and how hot work and tank entry are permitted.",
+        "In a major port the agent applies to the port authority for the boarding pass, and the port's security and safety departments set the rules for work alongside. In a private port the terminal operator usually controls access and permits, and its own safety rules can be stricter about who works on a ship's deck during cargo handling. In both cases the ship's own permit-to-work system still governs enclosed-space entry, and a gas-free certificate is needed before anyone goes into a tank that has carried oil, chemicals or gas.",
+        "We ask the agent early which authority holds the pass and what the terminal allows during cargo work, because that decides whether readings can be taken on deck while cranes are working or only once the hatches are closed."
+      ]
+    },
+    {
+      "id": "dgs-mercantile-marine",
+      "h": "The Directorate General of Shipping and the Mercantile Marine Departments",
+      "p": [
+        "India's maritime administration is the Directorate General of Maritime Administration, renamed from the Directorate General of Shipping under the Merchant Shipping Act, 2025, with its headquarters in Mumbai. It administers the Indian flag, supervises seafarer certification and carries out port state control on foreign ships through its Mercantile Marine Departments, which cover different stretches of the coast. India is a member of the Indian Ocean MoU, so inspections at Indian ports are recorded in that regime's database.",
+        "For Indian-flag ships the Mercantile Marine Departments are also part of the statutory picture, alongside the classification society that holds the ship's class. For foreign ships they are the inspectors who board in port. Either way, an older ship with wasted hatch coamings, thin deck plating around air pipes or leaking ballast tanks is the kind most likely to meet a deficiency, and a current set of readings with repairs already made is the practical defence.",
+        "Our gauging work is the owner's or the yard's record. It does not replace a survey by class or by the administration, and readings intended for crediting to a class survey need a firm approved by that ship's society under IACS UR Z17."
+      ]
+    },
+    {
+      "id": "dry-docks-repair-yards-india",
+      "h": "Dry docks and repair yards, by coast",
+      "p": [
+        "On the west coast, Cochin Shipyard in Kochi is the established commercial shipbuilding and ship-repair yard, with large dry docks and a separate repair facility on Willingdon Island for smaller ships. Cochin Shipyard and Drydocks World have formed a joint venture for ship repair at Kochi, a sign that more repair capacity is being planned in India. Mumbai Port keeps its own dry docks inside the enclosed dock system for smaller merchant and offshore craft.",
+        "On the east coast, Hindustan Shipyard at Visakhapatnam repairs merchant ships as well as building them, which makes it a natural docking point for bulk carriers in the ore and coal trades. North of Chennai, the Kattupalli yard run by L&T takes commercial dockings. Smaller yards and floating docks along both coasts take coastal ships, tugs and offshore support vessels.",
+        "Many foreign-flag ships trading to India still dock abroad, in the Gulf, Singapore or China. For those ships the Indian port call is where pre-docking gauging fits best: the readings go to the overseas yard with the steel list, and the in-dock gauging is shorter as a result."
+      ]
+    },
+    {
+      "id": "coastal-fleet-india",
+      "h": "The Indian-flag and coastal fleet",
+      "p": [
+        "India has long favoured Indian-flag ships in its coastal trade and has encouraged coastal shipping as an alternative to road and rail for cement, coal, fertiliser, steel and petroleum products. The result is a fleet of small and medium tankers, bulk carriers, cement carriers, container feeders, offshore supply vessels and harbour craft that spend their whole lives on the Indian coast, docking in Indian yards and surveyed in Indian ports.",
+        "These ships often run short voyages with frequent loading and discharge, which wears holds, hatch covers and ballast tanks faster than deep-sea trading does. Their owners also deal with the Indian administration directly for flag matters. Gauging them in the port where they load or discharge saves a positioning voyage, and the same team and report format can follow a ship from one survey to the next."
+      ]
+    },
+    {
+      "id": "jobs-by-port-india",
+      "h": "Typical jobs by port",
+      "p": [
+        "The work follows the cargo. At Mundra, Kandla, Paradip and the Chennai coal berths it is mostly bulk carriers: holds, hopper and topside tanks, hatch coamings and side shell frames, often with magnetic particle checks at bracket toes. At the Gujarat crude and product terminals, at Haldia's oil jetties and at Kochi, it is tankers and LPG carriers, with deck, cargo piping and gas-free ballast tank gauging. At Nhava Sheva, Mundra and Chennai container terminals, deck plating, hatch coamings, lashing structure and scrubber piping are what a liner call allows.",
+        "Kochi and Visakhapatnam are where dockings bring the full renewal survey scope, with transverse sections, double bottom and wing tank readings and close follow-up of steel renewal. Kolkata's enclosed docks and Mumbai's wet docks suit pre-purchase and owner's condition surveys, because a ship can lie quietly while spaces are opened in turn. Mormugao and the Goa anchorages are good places to gauge ore carriers waiting to load during the fair-weather season."
+      ]
+    }
+  ],
+  "codes": [
+    "Indian Ocean Memorandum of Understanding on Port State Control",
+    "IACS UR Z7, Z10.1 to Z10.5 and Z17",
+    "SOLAS chapter XI-1, regulation 2 and the 2011 ESP Code",
+    "Hong Kong International Convention on ship recycling (in force 26 June 2025)",
+    "ASTM E797 (ultrasonic pulse-echo contact thickness measurement)",
+    "ASTM E709 and E165 (magnetic particle and liquid penetrant testing)"
+  ],
+  "deliverables": [
+    "Thickness measurement report located on the ship's drawings",
+    "Pre-docking steel renewal estimate for an Indian or overseas yard",
+    "Hold, hopper and hatch coaming gauging records for bulk carriers",
+    "Cargo, ballast and scrubber piping condition by spool",
+    "MT and PT crack detection records",
+    "Pre-purchase and on-hire or off-hire condition reports"
+  ],
+  "industries": [
+    "Capesize, panamax and supramax bulk carriers",
+    "VLCC, Suezmax and product tankers",
+    "LPG carriers",
+    "Container ships and feeders",
+    "Car carriers",
+    "Indian-flag coastal tankers and cement carriers",
+    "Offshore supply vessels",
+    "Ship-repair yards in Kochi, Visakhapatnam and Chennai"
+  ],
+  "faqs": [
+    {
+      "q": "Does the team need a visa or special permit for an Indian port?",
+      "a": "No visa is needed, because the team travels within India from Hyderabad. What each port needs is an ISPS gate or boarding pass, which the ship's agent applies for with the team's identity documents and the ship's details. Private terminals may also ask for a safety induction before work on deck."
+    },
+    {
+      "q": "Can holds be gauged while a bulk carrier discharges coal?",
+      "a": "Usually, one hold at a time. Once a hold is discharged and swept, and the stevedores have moved to the next, the team can gauge frames, brackets, hopper plating and tank top under the terminal's rules. Ballast tanks are best opened as the ship ballasts during discharge, with the ship's entry permits in place."
+    },
+    {
+      "q": "Which Indian yards take merchant ships for steel renewal?",
+      "a": "Cochin Shipyard at Kochi and Hindustan Shipyard at Visakhapatnam repair merchant ships, and the Kattupalli yard north of Chennai takes commercial dockings. Mumbai Port's dry docks suit smaller ships. Many foreign-flag ships trading to India dock abroad, in which case gauging at the Indian port before the voyage gives the overseas yard a measured steel list."
+    },
+    {
+      "q": "Do you work on Indian-flag coastal ships?",
+      "a": "Yes. Indian-flag tankers, bulk carriers, cement carriers and offshore vessels are gauged in the ports where they trade, for owner's condition records, pre-docking estimates and pre-purchase surveys. For survey gauging, the ship's class decides which firm's readings it will credit, so name the society in the enquiry. Owner's condition records need no class involvement at all."
+    },
+    {
+      "q": "How does the monsoon affect work at Indian ports?",
+      "a": "On the west coast the south-west monsoon makes anchorage boarding unreliable in the middle of the year, and the east coast has its own wet season and Bay of Bengal cyclones. Work alongside, in enclosed docks and in dry docks continues, so we plan monsoon-season jobs around berths and enclosed spaces rather than launches."
+    },
+    {
+      "q": "Can Indian ports be used for pre-purchase inspection?",
+      "a": "Yes. A buyer inspecting a ship at an Indian berth or anchorage can have a gauging sample of the holds, ballast tanks, deck and shell, with the condition of coatings and visible structure recorded, to compare against the class records and the seller's description. Tell us what the sale terms allow to be opened."
+    }
+  ],
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "reviewed": "2026-12-22"
+}

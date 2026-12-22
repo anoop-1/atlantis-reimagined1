@@ -1,0 +1,129 @@
+{
+  "port": "visakhapatnam",
+  "service": "corrosion-mapping",
+  "title": "Corrosion Mapping Visakhapatnam | Ship Hull C-Scan, Vizag",
+  "description": "Ultrasonic C-scan corrosion mapping at Visakhapatnam for ore carriers and crude tankers: tank tops, hopper plating, tanker bottoms and deck at berth or in dock.",
+  "h1": "Ultrasonic corrosion mapping for bulk carriers and tankers calling at Vizag",
+  "intro": "The ships that keep Visakhapatnam busy are hard on their own steel. Iron ore and coking coal bulk carriers take grab blows and abrasive cargo on their tank tops; crude tankers discharging for the refinery carry warm cargo next to ballast spaces; fertiliser ships leave residues that attack coating. Wastage on these ships is rarely even, so a grid of spot readings may step over the deepest damage. Encoded ultrasonic corrosion mapping scans the suspect area and returns a C-scan of thickness across it. Our technicians fly in from Hyderabad and map at the cargo berths, at anchor or at Hindustan Shipyard.",
+  "highlights": [
+    {
+      "h": "One map, the whole damaged area",
+      "p": "Instead of one figure per plate, the scan records thickness at close spacing over the area. Pits, grooves along welds and local thinning near sea chests or heating coils show up as shapes on the map, with their depth and extent measured."
+    },
+    {
+      "h": "Settles insert size before the dock",
+      "p": "A map taken during a cargo call shows exactly where plating falls below the threshold the surveyor will apply. The yard can size inserts and order steel from it, rather than discovering the extent once the ship is on the blocks."
+    },
+    {
+      "h": "Repeatable on the next call",
+      "p": "Ore and coal carriers return to Vizag again and again. Each map is fixed to frame and longitudinal datums, so a later scan of the same plate can be laid over it and the loss between calls read off directly."
+    }
+  ],
+  "sections": [
+    {
+      "id": "ore-carriers",
+      "h": "Where should an iron ore carrier be mapped at Vizag?",
+      "p": [
+        "Ore is dense, so a hold carries a heavy concentrated load on a relatively small area of tank top, and grabs used at discharge ports strike the same plating every voyage. Coating goes early, and the bare tank top then wears and pits in patches, often worst in way of the hatch opening and along the hopper knuckle. Mapping these patches gives the minimum thickness, the area below the surveyor's threshold and whether the damage is isolated pitting or broad wastage.",
+        "The hopper sloping plate and the lower hold frames with their brackets are the second target. Frames in the lower hold suffer from both cargo impact and moisture trapped behind cargo residue, and grooving can develop along the frame-to-shell weld where a spot reading on the plate itself looks acceptable. A narrow strip scan along the weld toe shows whether grooving is present and how far it runs.",
+        "Ships loading at the outer harbour's ore berths are usually in ballast on arrival, which gives access to empty holds before loading starts. Agreeing which hold to release first, and for how long, is done with the master and the loading supervisor."
+      ]
+    },
+    {
+      "id": "coal-and-fertiliser",
+      "h": "What about coal and fertiliser carriers discharging in the harbour?",
+      "p": [
+        "Coking coal and thermal coal cargoes can be wet and sulphur-bearing, and the water that drains from them collects in bilge wells and along the lower part of the holds. On ships discharging at the coal berths, mapping of tank top plating near the bilges and of the lower frames is planned hold by hold as each one empties.",
+        "Fertiliser cargoes discharged at the inner harbour leave residues that, with moisture, are aggressive to coating and steel. Where a hold has carried fertiliser for years, the tank top and the lower part of the transverse bulkheads are mapped once the hold has been cleaned, because residue left on the steel spoils couplant contact and hides pitting."
+      ]
+    },
+    {
+      "id": "crude-tankers",
+      "h": "Which areas of crude tankers at the refinery berths are worth mapping?",
+      "p": [
+        "On tankers the pattern is different. Ballast tanks next to heated cargo tanks see temperature cycling that breaks coating down faster, and the bottom plating and lower bulkhead in those tanks are where pitting concentrates. During discharge at the oil berths, segregated ballast tanks can be emptied and entered under the ship's permit, and those areas mapped without touching the cargo system.",
+        "Cargo tank bottoms, where pitting under sludge is a known problem on crude carriers, are mapped only once the tanks have been cleaned and certified gas-free, which normally means at Hindustan Shipyard during a docking. Deck plating around the manifold and under deck piping supports can be mapped from deck during the call, subject to the terminal's rules."
+      ]
+    },
+    {
+      "id": "method",
+      "h": "What equipment and preparation does a mapping job need on board?",
+      "p": [
+        "The scanner uses an encoded probe holder that records position with every thickness value, connected to an instrument that builds the C-scan as the technician moves across the plate. The surface has to be free of scale, loose coating and cargo residue, and wetted with couplant; well-adhered coating can stay where the instrument has been verified through it on a reference block.",
+        "The technician fixes a datum, scans in overlapping passes, and then checks the lowest values on the map with a single-element probe, measuring the deepest pits by hand. Where curvature or tight brackets make the scanner unworkable, a close-spaced manual grid fills the gap and is marked as such."
+      ],
+      "list": [
+        "Area cleaned of scale, residue and failed coating",
+        "Power, lighting and ventilation agreed with the chief officer or the yard",
+        "Space emptied and certified safe for entry",
+        "Datum marks agreed so the area can be found again",
+        "Time slot fixed with the loading or discharge supervisor"
+      ]
+    },
+    {
+      "id": "weather",
+      "h": "Does the Vizag weather limit when mapping can be done?",
+      "p": [
+        "Inside holds and tanks, very little. On deck and at the anchorage, a good deal. Couplant and an encoder wheel both behave badly on wet plate, so deck mapping during the south-west monsoon is fitted into dry spells, with internal spaces kept as the fallback for rain. Launch transfers to ships at anchor are cancelled when the sea is up, which is more frequent from June to September.",
+        "The October to December cyclone period is the other constraint. If the port suspends movements, a ship due at the ore berths may wait offshore for days, and the mapping plan moves with her. Owners who need maps before a fixed dock date at Hindustan Shipyard therefore tend to book them on an earlier cargo call, when there is time to repeat a visit if the weather intervenes."
+      ]
+    },
+    {
+      "id": "after-mapping",
+      "h": "What does the owner receive, and what happens next?",
+      "p": [
+        "Each map comes with its colour scale, datums, minimum and mean thickness and the area below the agreed threshold, with original thickness and the class allowable diminution written beside them. The surveyor uses it to decide what class requires, and the superintendent uses it to size the repair. Atlantis does not set renewal limits, estimate remaining life or approve repairs, and until it holds a class approval certificate its maps support the owner's planning rather than counting as class survey readings.",
+        "If the ship is heading for a Hindustan Shipyard docking, the maps go to the yard with the repair specification. If she is not, they become a baseline: the next time she calls at Vizag, the same areas are scanned again from the same datums and the change is measured."
+      ]
+    }
+  ],
+  "vessels": [
+    "Capesize, Panamax and Supramax bulk carriers",
+    "Crude oil tankers",
+    "Product tankers",
+    "Fertiliser and chemical carriers",
+    "General cargo and steel product carriers"
+  ],
+  "codes": [
+    "ISO 16809 for ultrasonic thickness measurement",
+    "ISO 16810 for general principles of ultrasonic testing",
+    "IACS UR Z10.2 for hull surveys of bulk carriers",
+    "IACS UR Z10.4 for hull surveys of double hull oil tankers",
+    "The class society's rules for allowable diminution and pitting"
+  ],
+  "deliverables": [
+    "C-scan maps with datums, colour scale and scan direction",
+    "Minimum, mean and below-threshold area for each mapped region",
+    "Hand-checked deepest pit depths and their positions",
+    "Strip maps along weld toes where grooving was examined",
+    "Location sketches on the ship's structural drawings",
+    "Raw scan files and calibration records for later comparison"
+  ],
+  "faqs": [
+    {
+      "q": "Can corrosion mapping be done while an ore carrier loads at Visakhapatnam?",
+      "a": "Before loading starts, yes. Ships usually arrive at the ore berths in ballast with empty holds, so tank tops, hopper plating and lower frames can be mapped hold by hold. Once loading begins in a hold, work there stops. Ballast tanks and deck plating can still be mapped while loading continues."
+    },
+    {
+      "q": "Why map a tank top that already has spot thickness readings?",
+      "a": "Grab damage and wet cargo cause patchy pitting. Spot readings on a grid can fall between pits and report healthy plate. A map covers the area, shows the deepest pit and the share of plate below the threshold, and tells the yard whether to build up pits or fit an insert."
+    },
+    {
+      "q": "Can crude tanker cargo tank bottoms be mapped at the Vizag oil berths?",
+      "a": "No. Cargo tanks are entered only after cleaning and gas-freeing, which normally happens in dock at Hindustan Shipyard. During discharge the team maps segregated ballast tanks, which on tankers next to heated cargo often have the worst pitting, and deck plating where the terminal permits."
+    },
+    {
+      "q": "How long does corrosion mapping take on a Vizag call?",
+      "a": "It depends on how many areas, their surface condition and when each space is released, so the scope is agreed per hold and per tank before the ship arrives. Known problem areas are mapped first. Further areas are added only if the cargo programme leaves time."
+    },
+    {
+      "q": "Will maps from Visakhapatnam be accepted by the class surveyor?",
+      "a": "The surveyor can review them and use them for his own decisions, but Atlantis does not yet hold a class approval certificate for thickness measurement, so the maps are not credited as survey readings until a certificate is issued. They are most useful to the owner for planning repairs and for tracking wastage between calls."
+    },
+    {
+      "q": "What should we send before booking corrosion mapping at Visakhapatnam?",
+      "a": "The ship's name or IMO number, her class, the areas of concern with any earlier gauging or photographs, the berth or anchorage and the expected stay. With those, the team can say which areas are worth mapping on this call and what preparation the crew should start. Send them to info@atlantisndt.com or through the enquiry form."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

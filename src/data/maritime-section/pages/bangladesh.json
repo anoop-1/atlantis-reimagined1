@@ -1,0 +1,129 @@
+{
+  "slug": "bangladesh",
+  "navLabel": "Bangladesh",
+  "title": "Bangladesh Ship Thickness Measurement | UTM at Chattogram",
+  "description": "Ship thickness measurement in Bangladesh at Chattogram, Mongla and Payra: hold, hopper, ballast tank and deck gauging on bulk carriers, tankers and feeders.",
+  "h1": "Ship Thickness Measurement and Hull Gauging in Bangladesh",
+  "eyebrow": "Maritime inspection · Bangladesh",
+  "intro": "Bangladesh brings in grain, fertiliser, clinker, steel scrap, edible oil, fuel and coal by sea, and sends garments out in containers, through three seaports at the head of the Bay of Bengal. Chattogram on the Karnaphuli River carries most of the trade; Mongla on the Pashur River and Payra on the Rabnabad channel take a growing share. Many of the bulk carriers in these trades are older ships that spend days at anchor while cargo is lightered ashore, and those days can be used for gauging. Atlantis NDT sends its technicians from India for each job, with the Bangladesh visa the visit needs, to measure holds, tanks, decks and piping and to run crack detection on the ship where it lies.",
+  "highlights": [
+    {
+      "h": "Gauging during lighterage at anchor",
+      "p": "Large bulk carriers often discharge part or all of their cargo into lighters at the outer anchorage before they can enter the river. As each hold empties and is swept, the team can measure frames, hopper plating and tank top while the next hold is still working."
+    },
+    {
+      "h": "River draught shapes every call",
+      "p": "Chattogram, Mongla and Payra are all reached through river channels with draught and tidal limits. Ships enter and leave on the tide, sometimes after lightening, so the time alongside and at anchor is set by the river, not by the owner."
+    },
+    {
+      "h": "Late-life ships and the Sitakunda coast",
+      "p": "Many ships calling at Bangladeshi ports are older tonnage, and the recycling yards at Sitakunda, north of Chattogram, receive ships at the end of their lives. Gauging and IHM work help owners decide between one more survey and a sale."
+    }
+  ],
+  "sections": [
+    {
+      "id": "bangladesh-seaports",
+      "h": "Chattogram, Mongla and Payra",
+      "p": [
+        "Chattogram, still written Chittagong in many shipping documents, sits on the Karnaphuli a short way inside its mouth and is run by the Chittagong Port Authority. Its river berths take container feeders that link Bangladesh to Colombo, Singapore and other hubs, together with general cargo, bulk and tanker traffic. The largest ships cannot come up the river fully laden and lie at the outer anchorage, where cargo is transferred to lighters for the river and inland waterway run.",
+        "Mongla, on the Pashur River in the south-west, is reached by a long river passage beside the Sundarbans and is run by the Mongla Port Authority. It handles bulk cargo, clinker, fertiliser, coal and a car-import trade from Japan, much of it worked at river anchorages into lighters as well as at the port's jetties. Payra, in Patuakhali district, is the newest of the three and is run by the Payra Port Authority; a coal-fired power station beside it makes coal the dominant cargo, delivered by bulk carriers that may also lighten at anchor before entering.",
+        "Across the three ports the fleet profile is similar: geared and gearless bulk carriers, small and medium tankers, container feeders, cement and clinker carriers, general cargo ships and car carriers, with a higher share of older tonnage than on the main East–West routes."
+      ]
+    },
+    {
+      "id": "lighterage-outer-anchorage",
+      "h": "Lighterage and the outer anchorage",
+      "p": [
+        "Lighterage is a defining feature of Bangladeshi port work. A bulk carrier arrives, anchors off the coast and discharges into a stream of smaller vessels that carry the cargo upriver. Depending on the cargo and the receivers, this can take many days. During that time the ship is stationary, the crew are working cargo but the ship is not sailing, and holds become empty one by one.",
+        "That pattern suits hold gauging well. The team boards by launch through the ship's agent, measures each hold once it has been discharged and swept, and moves on as the stevedores move. Ballast tanks can be opened as the ship takes on ballast to keep its trim, provided they are ventilated and tested for entry. Hatch covers and coamings can be gauged and crack-checked between grab cycles if the stevedores agree.",
+        "The constraints are weather and the launch. Anchorage boarding in the Bay of Bengal depends on the sea state, and the monsoon and cyclone seasons can stop launch services for days. Night work at anchor is limited. We plan the hold programme around the discharge sequence and keep a margin for the days when no one can board."
+      ]
+    },
+    {
+      "id": "river-draught-bangladesh",
+      "h": "River draught, tides and time alongside",
+      "p": [
+        "Each port is entered through a river channel kept open by dredging, with depth set by the tide and by silt carried down from the Ganges–Brahmaputra–Meghna system. Ships time their passage to the tide, and their draught on entry is limited, which is why lightening is common. A ship may spend a few days at the outer anchorage, a short time alongside, and then leave at the next suitable tide.",
+        "For a gauging job that means the plan is built around the port authority's movement schedule rather than a fixed berth booking. The agent is the source of the expected tide windows and berthing plan, and we schedule the team to arrive when the most spaces will be available. If the ship is due to leave on a particular tide, the readings planned for that call must be finished and the tanks closed before then.",
+        "Ships that use the river regularly can also suffer from silt in ballast tanks, which hides the bottom plating. Tanks may need to be cleaned before bottom readings are meaningful, and we say so in the scope rather than gauging over mud."
+      ]
+    },
+    {
+      "id": "department-of-shipping",
+      "h": "The Department of Shipping and port state control",
+      "p": [
+        "Bangladesh's maritime administration is the Department of Shipping. It registers Bangladeshi-flag ships, surveys national-flag vessels and carries out port state control on foreign ships at Chattogram, Mongla and Payra. The port authorities, separately, control pilotage, berthing, anchorages and the movement of ships in the river channels.",
+        "Older bulk carriers calling at Bangladeshi ports are inspected for the structural items familiar across the region: wasted hold frames and brackets, corroded hatch coamings and covers, holed ventilators and air pipes, and thin deck plating. Charterers and receivers ask more questions about condition as ships age, and a current set of thickness readings, with any substantial corrosion repaired, puts the owner in a stronger position at the next inspection or charter negotiation."
+      ]
+    },
+    {
+      "id": "sitakunda-recycling",
+      "h": "Ship recycling at Sitakunda",
+      "p": [
+        "The beaching yards along the Sitakunda coast north of Chattogram form a major ship-recycling centre, and they shape the late-life market for ships trading in the region. Bangladesh acceded to the Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships in 2023, and its accession was one of the last needed to bring the Convention into force on 26 June 2025, so ships delivered to Bangladeshi yards need an Inventory of Hazardous Materials and the documents the Convention requires.",
+        "For an owner, the useful question comes before the sale. Will the next renewal survey demand so much steel that recycling makes more sense? Gauging during a Bangladeshi call or before a planned docking gives a measured estimate of the steel needed. If the ship is to be recycled, we can prepare or update the IHM. The recycling facility's own plan, the beaching and the dismantling, and the flag state's survey and certificate, are not part of our work."
+      ]
+    },
+    {
+      "id": "travel-bangladesh",
+      "h": "Travel from India and boarding",
+      "p": [
+        "The team travels from India, normally by air to Chattogram via Dhaka or on a direct regional flight where one runs, and needs the Bangladesh visa appropriate to a business visit. Visa processing times vary, so the visa is applied for as soon as the port and dates are firm, with supporting documents from the ship's agent. The agent then arranges the port pass and, for anchorage work, the launch.",
+        "Gauges, probes, calibration blocks and MT yokes travel with the team. Reports are issued in English with readings located on the ship's drawings and can be sent to the superintendent before the ship sails, so steel planning can start while the ship is still discharging."
+      ]
+    }
+  ],
+  "codes": [
+    "IACS UR Z7, Z10.1, Z10.2, Z10.5 and Z17",
+    "SOLAS chapter XI-1, regulation 2 and the 2011 ESP Code",
+    "Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009",
+    "ASTM E797 (ultrasonic pulse-echo contact thickness measurement)",
+    "ASTM E709 (magnetic particle testing)"
+  ],
+  "deliverables": [
+    "Hold-by-hold gauging record taken during lighterage",
+    "Hopper, topside and double bottom tank readings located on the ship's drawings",
+    "Hatch cover and coaming gauging with MT crack detection at corners",
+    "Pre-docking steel estimate for a yard abroad",
+    "Inventory of Hazardous Materials survey or update for ships sold for recycling",
+    "Pre-purchase and on-hire or off-hire condition reports"
+  ],
+  "industries": [
+    "Geared and gearless bulk carriers",
+    "Cement and clinker carriers",
+    "Container feeders",
+    "Product and edible oil tankers",
+    "Car carriers",
+    "General cargo ships",
+    "Ships nearing sale for recycling"
+  ],
+  "faqs": [
+    {
+      "q": "Can holds be gauged while a bulk carrier lightens at the outer anchorage?",
+      "a": "Yes. As each hold is discharged into lighters and swept, the team measures frames, brackets, hopper plating and tank top, and moves to the next hold as the stevedores do. Boarding is by launch through the agent, so the sea state decides which days are workable. Hatch covers can be checked between grab cycles."
+    },
+    {
+      "q": "Does the team need a visa for Bangladesh?",
+      "a": "Yes. The team travels from India and needs the Bangladesh visa appropriate to a business visit. We apply once the port and dates are confirmed, with supporting documents from the ship's agent, so the earlier the enquiry arrives, the more likely the team is in place for the start of discharge."
+    },
+    {
+      "q": "How do river draught limits affect the gauging plan?",
+      "a": "Ships move with the tide and their draught on entry is limited, so time alongside is often short and set by the port authority's movement plan. We take the expected tide windows from the agent and schedule the work so that tanks are closed and the team is ashore before the ship's planned departure."
+    },
+    {
+      "q": "Can you help with a ship being sold for recycling in Bangladesh?",
+      "a": "We can prepare or update the Inventory of Hazardous Materials and gauge the ship to estimate the steel the next survey would demand, which helps decide whether to sell. The recycling facility's plan, the beaching and dismantling, and the flag state's survey and certificate under the Hong Kong Convention are handled by others."
+    },
+    {
+      "q": "Does ballast tank silt affect the readings?",
+      "a": "It can. Ships that regularly take ballast in the rivers can carry silt that covers bottom plating and longitudinals. Readings on the bottom need clean steel, so tanks may have to be mucked out first. We note silted areas in the report rather than measuring through deposits. Tanks should be ventilated and tested before entry."
+    },
+    {
+      "q": "How do we send an enquiry for a Bangladeshi port?",
+      "a": "Email info@atlantisndt.com with the ship's name and type, class society, the port, whether the ship will lighten at anchor or go alongside, the expected dates and the spaces to be measured. We reply with a scope, the documents needed for the visa and the agent's boarding arrangements. Attach the previous thickness report if one exists."
+    }
+  ],
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "reviewed": "2026-12-22"
+}

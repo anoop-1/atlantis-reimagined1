@@ -1,0 +1,131 @@
+{
+  "port": "kolkata",
+  "service": "ultrasonic-weld-inspection",
+  "title": "Ultrasonic Weld Inspection Kolkata | Hull Repair Weld Testing",
+  "description": "Angle-beam UT of hull repair welds in Kolkata: insert plates, hatch coamings and crane pedestals on feeders, coasters and project carriers in the dock system.",
+  "h1": "Shear-wave testing of repair welds on ships in Kolkata: a checklist for owners and repairers",
+  "intro": "Steel renewal on a coaster in one of Kolkata's dry docks, a cracked hatch coaming repaired on a general cargo ship at a berth inside Netaji Subhas Dock, a crane pedestal rewelded on a project-cargo carrier: each leaves welds that someone has to examine before the ship goes back down the Hooghly. Angle-beam ultrasonic testing examines them through the thickness from a single face, needs no radiation and lets the other trades carry on. Our technicians come from Hyderabad to the ship, test the welds to the class rules or the code named in the repair specification, and report every indication found.",
+  "highlights": [
+    {
+      "h": "Fits around a busy repair",
+      "p": "Weld UT needs one scanning surface and a few metres of clear deck or tank. Welders, fitters and painters carry on nearby, which matters in a short dry-dock stay where every trade wants the same week."
+    },
+    {
+      "h": "Finds the flaws that open up",
+      "p": "Lack of fusion at the side wall, incomplete root penetration and cracks reflect angled sound strongly. On hatch corners and crane foundations, which flex with every lift and every sea, those are the defects that grow into fractures."
+    },
+    {
+      "h": "Judged against a named standard",
+      "p": "Before testing starts, the owner, repairer and surveyor agree which rules apply. Each indication is then sized and recorded against those acceptance criteria, so the decision to accept or cut out a length rests on documented results."
+    }
+  ],
+  "sections": [
+    {
+      "id": "before-testing",
+      "h": "What has to be settled before weld UT starts on a Kolkata repair?",
+      "p": [
+        "Most delays in weld testing come from questions left open until the technician is standing at the weld. On a Kolkata job the following points are agreed with the superintendent and the repairer before the team flies in, ideally when the repair specification is written."
+      ],
+      "list": [
+        "Which welds are to be tested and to what extent: full length, a percentage, or the lengths the surveyor picks.",
+        "Which acceptance criteria apply: the class society's rules, the repair specification, or a named ISO or ASME standard.",
+        "Plate thickness and joint type for each weld, so probe angles and reference blocks can be chosen in advance.",
+        "When welds will be ready: testing waits for cooling and, where specified, a hold period after welding.",
+        "Surface condition on both sides of the weld cap, which must be cleared of weld spatter, mill scale and flaking paint.",
+        "Who receives the results: the surveyor, the owner's site representative and the repairer's quality lead."
+      ]
+    },
+    {
+      "id": "which-welds",
+      "h": "Which welds on Kolkata ships are usually tested ultrasonically?",
+      "p": [
+        "Butt welds of insert plates and renewed shell or tank-top plating come first. Coasters, river-sea vessels and older general cargo ships docked in the port often leave with several new inserts in the bottom and bilge strakes or in the tank top, and the butt welds joining new steel to old are the welds the surveyor most often asks to see examined.",
+        "Hatch coaming and hatch corner repairs are the second group. General cargo ships and feeders working steel and machinery cargoes put heavy, repeated loads on coamings and their stays, and fatigue cracks at the corners are a recurring find. After a crack is gouged out and rewelded, UT checks that the repair has fused through the full thickness.",
+        "Project-cargo carriers add crane pedestal, foundation and heavy-lift seating welds, where full-penetration T-joints carry high local loads. Deck fittings, bollard foundations and towing points on tugs and port craft come up as well, usually after a damage repair."
+      ]
+    },
+    {
+      "id": "on-the-weld",
+      "h": "How does the technician test a weld on board?",
+      "p": [
+        "The instrument is set up on a calibration block, the probe's beam exit point and angle are checked, and a reference sensitivity is built from known reflectors on a reference block of similar steel and thickness, giving a DAC curve. A straight-beam scan of the parent plate beside the weld then confirms there are no laminations that would block the angled beam.",
+        "With couplant on the plate, the angle probe is moved across and along the weld from one or both sides, with the beam swept through the full weld volume and the heat-affected zone. Any echo above the recording level is investigated: its position along the weld, its depth, its length and its maximum amplitude against the DAC are recorded, and its likely nature is characterised. Where the joint geometry makes the result doubtful, a second probe angle is used.",
+        "Indications are then assessed against the agreed acceptance criteria. Lengths that fail are marked on the steel for the repairer, gouged out and rewelded, and the repaired length is tested again before the result is closed."
+      ]
+    },
+    {
+      "id": "kolkata-conditions",
+      "h": "What makes weld testing in Kolkata different from an open-sea port?",
+      "p": [
+        "The enclosed docks help. Behind the lock gates the ship does not range on her moorings, which keeps staging steady for work on coamings and shell repairs carried out afloat. Testing on ships at the riverside jetties outside the locks is planned with the master, since the tide and current move the ship more there.",
+        "Weather is the harder constraint. The south-west monsoon brings long spells of heavy rain, and water on a weld surface or in a probe cable connector spoils readings. Open-deck welds are tested between showers or under a temporary cover, and the plan keeps internal welds in reserve for days when the deck is too wet. Humidity also slows the drying of any paint that has to be removed and restored around tested lengths."
+      ]
+    },
+    {
+      "id": "radiography",
+      "h": "Can radiography be used on Kolkata repairs instead of UT?",
+      "p": [
+        "Some specifications still name radiography, but Atlantis does not perform it, and on a working ship in dock it is rarely the practical choice. It needs a cleared exclusion zone around each exposure, a film or detector placed behind the joint, and a licensed source handled under the port's radiation rules. Shear-wave UT needs none of that and is better suited to the planar flaws that drive fatigue failures.",
+        "Where a specification calls for radiography, the owner and surveyor can agree to accept ultrasonic testing in its place if the class rules allow. The repair specification should record that agreement before welding begins, so the test method and acceptance criteria are settled in writing."
+      ]
+    },
+    {
+      "id": "after-testing",
+      "h": "What happens once the welds have been tested?",
+      "p": [
+        "The surveyor reviews the results and decides whether the repair is acceptable for class; Atlantis reports what was found but does not issue class acceptance, and until it holds an approval certificate its results serve the owner and the repairer rather than counting as class survey records. The owner's site representative uses the same report to close the item on the repair list and to hold the repairer to the specification.",
+        "Copies stay with the ship. When the next survey or a port state inspector asks about a repaired coaming or an insert in the bottom shell, the weld-by-weld record shows what was tested, how and with what result."
+      ]
+    }
+  ],
+  "vessels": [
+    "General cargo ships",
+    "Container feeders",
+    "Coasters and river-sea vessels",
+    "Project and heavy-lift cargo ships",
+    "Small product tankers",
+    "Tugs and port craft"
+  ],
+  "codes": [
+    "ISO 17640 for ultrasonic testing of welded joints",
+    "ISO 11666 for acceptance levels in ultrasonic weld testing",
+    "ISO 23279 for characterisation of indications",
+    "ASME Section V Article 4 where the repair specification calls for it",
+    "IACS Recommendation 47 for shipbuilding and repair quality",
+    "The ship's class rules for weld examination after repair"
+  ],
+  "deliverables": [
+    "Weld-by-weld results with indication position, depth, length and amplitude",
+    "Acceptance criteria applied and the accept or reject result for each weld",
+    "Sketch of tested welds and the extent covered",
+    "Retest results for every repaired length",
+    "Probe, reference block and instrument settings, with technician qualification details"
+  ],
+  "faqs": [
+    {
+      "q": "Can repair welds be tested on a ship lying inside the Kolkata docks rather than in dry dock?",
+      "a": "Yes. Hatch coaming, deck and crane pedestal repairs are often made with the ship afloat at a berth inside Netaji Subhas Dock or Kidderpore Docks, and the welds can be tested there. Shell and bottom inserts are normally tested in dry dock, where both the welds and safe access to them are available."
+    },
+    {
+      "q": "How soon after welding can a repair be tested ultrasonically?",
+      "a": "Once it has cooled to a temperature at which couplant and probe work normally, and after any hold time the specification or class rules require for the steel and thickness involved. The repairer and surveyor confirm the hold time, and the team plans its visits around the welding sequence."
+    },
+    {
+      "q": "Which standard decides whether a weld passes?",
+      "a": "Whichever the owner, repairer and surveyor agree before testing: commonly the class society's rules, ISO 11666 acceptance levels with ISO 17640 as the test method, or ASME Section V where the specification refers to it. The report names the criteria used for every weld so the surveyor can check them."
+    },
+    {
+      "q": "Does the monsoon stop weld UT on Kolkata ships?",
+      "a": "Rain on an open deck interrupts it, because water on the scanning surface and in connectors affects the readings. Testing continues inside holds, tanks and covered areas, and open-deck welds are tested in dry spells or under temporary cover. The schedule keeps some internal welds in hand for wet days."
+    },
+    {
+      "q": "Do you perform radiography on ship repairs in Kolkata?",
+      "a": "No. Atlantis does not perform radiography anywhere. Shear-wave ultrasonic testing is offered instead; where a specification names radiography, the owner and surveyor can agree to substitute UT if the class rules permit, and that agreement should be written into the repair specification."
+    },
+    {
+      "q": "Can thin plating on coasters and port craft be tested with shear-wave UT?",
+      "a": "Down to a point. Very thin plate leaves little room for the beam to travel between skips, so higher-frequency, small-footprint angle probes and a reference block of matching thickness are used, and the technique is set out in the report. Where the joint is too thin for a reliable ultrasonic result, the surveyor is told before testing so another method, such as magnetic particle testing of the surface, can be agreed."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

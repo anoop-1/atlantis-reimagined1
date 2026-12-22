@@ -1,0 +1,125 @@
+{
+  "port": "chennai",
+  "service": "special-survey-thickness-measurement",
+  "title": "Chennai Special Survey Gauging | Renewal Survey UTM Kattupalli",
+  "description": "Renewal survey thickness measurement for ships calling at Chennai: gauging built up over port calls and anchorage waits, then finished at Kattupalli.",
+  "h1": "Renewal and intermediate survey thickness measurement for ships trading through Chennai",
+  "intro": "Few ships at Chennai have spare days. Container feeders turn quickly at the Bharathi Dock, and the dry dock work for ocean-going tonnage happens north of the city at Kattupalli, not inside the harbour. Survey gauging here is therefore built up in pieces: a set of tanks at one call, decks and coamings at the next, a longer session while the ship waits at the outer anchorage, and the shell and bottom once she is on the blocks. The Atlantis technicians fly from Hyderabad for each visit and meet the vessel wherever she is at that point in the plan.",
+  "highlights": [
+    {
+      "h": "Survey readings spread over several calls",
+      "p": "A container ship that calls at Chennai on a fixed rotation can have its programme divided into short scopes, one per call. By the time the docking date arrives, the internal structure is already measured and the dock days go to shell, bottom and renewal confirmation."
+    },
+    {
+      "h": "Kattupalli dockings planned on measured steel",
+      "p": "The yard north of the city quotes steel renewal before arrival. Readings collected during earlier calls give it plate areas by strake and frame, so the docking starts with a steel list rather than a guess."
+    },
+    {
+      "h": "Monsoon-aware scheduling",
+      "p": "Chennai's heavy weather arrives with the north-east monsoon, roughly October to December. Anchorage and open-deck stages are placed outside those months where possible, with tank work at berth kept as the wet-season fallback."
+    }
+  ],
+  "sections": [
+    {
+      "id": "worked-example-feeder",
+      "h": "What does a renewal survey gauging plan look like for a feeder calling at Chennai?",
+      "p": [
+        "Take a container feeder approaching her third renewal survey, on a rotation that brings her to Chennai every few weeks and with a docking booked at Kattupalli. Her class programme lists the transverse sections, the close-up areas and the general gauging of decks, coamings, ballast tanks and shell. No single Chennai call is long enough for all of that, so the superintendent and Atlantis divide it.",
+        "The split below is an illustration of how such a plan is usually arranged, not a fixed template; the order changes with the ship's loading pattern and which ballast tanks the crew can empty at each call."
+      ],
+      "list": [
+        "Call one, alongside at the Bharathi Dock: wing ballast tanks on one side that are empty for the loading condition, plus the forecastle store and steering gear flat.",
+        "Call two: the opposite wing tanks and the hatch coamings and cross-deck strips outside the bays being worked.",
+        "Anchorage wait before a later call: double bottom tanks that can be ventilated and certified, and deck piping and air pipe heads.",
+        "Kattupalli docking: bottom and side shell from the dock floor, sea chests, remaining close-up areas, and confirmation readings on renewed plates."
+      ]
+    },
+    {
+      "id": "container-ship-rules",
+      "h": "Which survey rules apply to container ships and multipurpose ships at Chennai?",
+      "p": [
+        "For container ships and multipurpose cargo ships the governing hull survey text is IACS UR Z7, rather than the Enhanced Survey Programme that applies to bulk carriers and oil tankers. The extent of thickness measurement still grows at each renewal survey, and the class surveyor still decides the sections and close-up areas, but the programme is shaped by the ship's own structure: hatch coamings, cross-deck strips, lashing bridges, wing and double bottom ballast tanks.",
+        "General cargo ships in the inner harbour's Jawahar and Dr Ambedkar docks, and product tankers at the oil berths, bring their own rules. Dry cargo ships of the relevant type fall under UR Z7.1, and oil tankers come under the ESP requirements of the UR Z10 series. We plan each ship against its own class programme, confirmed with the superintendent before the first visit."
+      ]
+    },
+    {
+      "id": "where-measured-chennai",
+      "h": "Where can each part of a survey programme be measured around Chennai?",
+      "p": [
+        "Inside the harbour the useful places are the container berths during cargo windows, the general cargo and project berths in the inner docks during longer stays, lay-by berths while a ship waits for orders, and the oil berths once spaces are gas-freed. These suit internal structure, decks and coamings. They do not give access to the bottom or to side shell below the waterline.",
+        "The outer anchorage off the breakwaters suits tank work on ships waiting for a berth, but the Bay of Bengal swell makes boarding by launch weather-dependent, and every anchorage visit needs a fallback date. Shell, bottom and sea chest readings wait for Kattupalli or another dock. The small dry dock inside Chennai harbour is suited to harbour craft rather than ocean-going cargo ships."
+      ]
+    },
+    {
+      "id": "recording-across-visits",
+      "h": "How are readings from different Chennai visits kept together?",
+      "p": [
+        "A programme measured over several visits is only useful if every reading sits in the same structure. All readings are logged on the class TM formats against the same frame, strake and tank references, with the date of each visit recorded. A space measured at an early call is not re-measured unless the surveyor asks for it, and any later corrosion found nearby is cross-referenced to the earlier readings.",
+        "The superintendent receives an updated running report after each visit, showing what has been measured, what remains and where substantial corrosion has already been found. That running report is what the Kattupalli yard sees before the docking, and what the class surveyor reviews at the survey planning stage."
+      ]
+    },
+    {
+      "id": "where-wastage-shows",
+      "h": "Where does survey gauging usually find wastage on ships trading to Chennai?",
+      "p": [
+        "On container ships the structure that works hardest is around the cargo spaces: coaming top plates and brackets, cross-deck strips between hatches, lashing bridge connections and the upper strakes of wing ballast tanks, which see heat, wetting and repeated ballast changes. On multipurpose and general cargo ships the tank top and lower hold frames take mechanical damage from cargo handling, and the hopper and double bottom tanks below them carry the corrosion. Product tankers show wastage in ballast tank structure and on deck around pipe supports.",
+        "Knowing these patterns helps divide the programme between calls. The areas most likely to reach substantial corrosion are measured early, so that if renewal is needed the yard has time to plan it, and the survey planning meeting can add close-up areas before the docking rather than during it."
+      ]
+    },
+    {
+      "id": "after-the-readings",
+      "h": "What happens to the readings once the docking starts at Kattupalli?",
+      "p": [
+        "At the yard the earlier readings become the basis for the steel list, and in-dock work concentrates on what could not be reached afloat. Where wastage in a measured area is close to the allowable diminution given by class, the surveyor may ask for extra points, and those are taken while the tank is open and staged. The decision on renewal belongs to the surveyor and the owner's technical staff; Atlantis reports measured thickness against original thickness and the class limits, and does not calculate remaining life.",
+        "Once the yard welds in new plating, confirmation readings show the installed thickness, and the final report replaces the estimate figures with the measured result. Weld testing of the new joints, where required, can be added in the same visit."
+      ]
+    }
+  ],
+  "vessels": [
+    "Container ships and feeders",
+    "Multipurpose and project cargo ships",
+    "General cargo ships",
+    "Product tankers",
+    "Vehicle carriers",
+    "Offshore support vessels"
+  ],
+  "codes": [
+    "IACS UR Z7 for hull classification surveys",
+    "IACS UR Z7.1 for general dry cargo ships",
+    "IACS UR Z10 series for oil tankers and bulk carriers",
+    "SOLAS chapter XI-1 regulation 2 and the ESP Code",
+    "ISO 16809 for ultrasonic thickness measurement",
+    "The vessel's class rules and TM programme"
+  ],
+  "deliverables": [
+    "Running TM report updated after each Chennai visit",
+    "Readings on the class TM formats against frame, strake and tank references",
+    "Substantial corrosion and pitting flagged for the surveyor",
+    "Pre-docking steel estimate for the Kattupalli yard",
+    "Confirmation readings on renewed steel",
+    "Calibration records and technician certification"
+  ],
+  "faqs": [
+    {
+      "q": "Can renewal survey gauging be split across several Chennai port calls?",
+      "a": "Yes, and for container ships on a fixed rotation it is often the most practical way. The class programme is divided into scopes that fit each call, based on which tanks will be empty for the loading condition and which deck areas are clear of stevedoring. Every reading is recorded on the same formats so the programme reads as one record when the surveyor reviews it."
+    },
+    {
+      "q": "Where do ships calling at Chennai dock for a renewal survey?",
+      "a": "Ocean-going ships that want to dock near Chennai usually go to the shipyard at Kattupalli, north of the city, which handles commercial repair and planned dockings. The small dry dock inside the harbour serves harbour craft. Some owners dock further afield and use Chennai calls only for the internal gauging before the docking."
+    },
+    {
+      "q": "Can the intermediate survey readings be taken at the Chennai anchorage?",
+      "a": "Often, if the sea state allows boarding and the crew can empty, ventilate and certify the ballast tanks concerned. The anchorage off the breakwaters is exposed, so a launch transfer is confirmed on the day and a fallback is agreed in advance, usually a berth or the next call. From October to December the north-east monsoon makes anchorage work least reliable."
+    },
+    {
+      "q": "Do the readings count as the class survey's thickness measurement?",
+      "a": "Not at present. No class society has yet approved Atlantis, whose UR Z17 applications are under way, so its readings serve the owner's planning: steel estimates, scoping and repair decisions. The credited thickness measurement for the survey is the job of a firm holding approval from the ship's own class society, and our earlier readings help that work start in the right places."
+    },
+    {
+      "q": "How many visits does a Chennai survey gauging plan usually need?",
+      "a": "That depends on the ship, the survey and the access at each call, so there is no fixed number. A small feeder at an early renewal survey may need one berth visit and the docking; a larger or older ship with many close-up areas may need several calls and an anchorage session. We agree the split with the superintendent once the class programme and the rotation are known."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}
