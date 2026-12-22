@@ -387,6 +387,26 @@
     ["tuzla", "Tuzla", "Turkey", "europe", "L"],
     ["aliaga", "Aliağa", "Turkey", "europe", "L"],
     ["iskenderun", "İskenderun", "Turkey", "europe", "L"],
-    ["khor-fakkan", "Khor Fakkan", "United Arab Emirates", "middle-east", "L"]
+    ["khor-fakkan", "Khor Fakkan", "United Arab Emirates", "middle-east", "L"],
+    ["mumbai", "Mumbai", "India", "south-asia", "M"],
+    ["nhava-sheva", "Nhava Sheva (JNPA)", "India", "south-asia", "M"],
+    ["mundra", "Mundra", "India", "south-asia", "M"],
+    ["kandla", "Kandla (Deendayal Port)", "India", "south-asia", "M"],
+    ["pipavav", "Pipavav", "India", "south-asia", "M"],
+    ["mormugao", "Mormugao (Goa)", "India", "south-asia", "M"],
+    ["kochi", "Kochi", "India", "south-asia", "M"],
+    ["tuticorin", "Tuticorin (V.O. Chidambaranar)", "India", "south-asia", "M"],
+    ["chennai", "Chennai", "India", "south-asia", "M"],
+    ["kamarajar", "Kamarajar Port (Ennore)", "India", "south-asia", "M"],
+    ["visakhapatnam", "Visakhapatnam", "India", "south-asia", "M"],
+    ["paradip", "Paradip", "India", "south-asia", "M"],
+    ["haldia", "Haldia", "India", "south-asia", "M"],
+    ["kolkata", "Kolkata", "India", "south-asia", "M"],
+    ["colombo", "Colombo", "Sri Lanka", "south-asia", "M"],
+    ["hambantota", "Hambantota", "Sri Lanka", "south-asia", "M"],
+    ["trincomalee", "Trincomalee", "Sri Lanka", "south-asia", "M"],
+    ["chattogram", "Chattogram", "Bangladesh", "south-asia", "M"],
+    ["mongla", "Mongla", "Bangladesh", "south-asia", "M"],
+    ["payra", "Payra", "Bangladesh", "south-asia", "M"]
   ]
 }

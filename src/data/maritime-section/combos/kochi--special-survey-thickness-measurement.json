@@ -1,0 +1,132 @@
+{
+  "port": "kochi",
+  "service": "special-survey-thickness-measurement",
+  "title": "Kochi Special Survey Thickness Measurement | Cochin Dock UTM",
+  "description": "Renewal and intermediate survey gauging for tankers, gas carriers and bulk carriers docking at Cochin Shipyard, with pre-docking estimates at Kochi berths.",
+  "h1": "Renewal and intermediate survey gauging for ships booked into Cochin Shipyard at Kochi",
+  "intro": "Owners send ships to Kochi for survey dockings because Cochin Shipyard's repair docks sit close to the main route round the southern tip of India. A renewal survey there still turns on one question: how much steel the hull needs. Answering it means thickness readings taken in the order the class programme asks for, released fast enough for the yard to plan, stage and quote the renewals. Our technicians fly from Hyderabad to Kochi for each job and work on the ship itself, at a lay-by berth while she waits, in the dock once she is on the blocks, and alongside again for confirmation readings.",
+  "highlights": [
+    {
+      "h": "Estimate the steel while the ship waits",
+      "p": "Ships often lie inside the sheltered harbour for days before their dock date. That wait is enough to gauge ballast tanks, deck and accessible internal structure, so the repair specification goes to Cochin Shipyard with measured renewal areas rather than an allowance."
+    },
+    {
+      "h": "Readings released space by space",
+      "p": "Once the ship is in dock, each tank and hold is gauged as soon as it is cleaned, ventilated and staged. Results go to the superintendent and surveyor as each space is finished, so marking and cutting are not held back waiting for one complete report."
+    },
+    {
+      "h": "Monsoon planning built into the dates",
+      "p": "Work under cover inside a Kochi dock carries on through the south-west monsoon. Shell plating from the dock floor and deck strakes depend more on dry spells, so the plan puts those items where the forecast and the yard's staging allow."
+    }
+  ],
+  "sections": [
+    {
+      "id": "kochi-third-renewal-tanker-example",
+      "h": "What does third renewal survey gauging look like on a product tanker docking at Kochi?",
+      "p": [
+        "Take a fifteen-year-old double-hull product tanker due her third renewal survey, booked into a Cochin Shipyard dock after discharging at the refinery berths. Under the Enhanced Survey Programme the class surveyor will want transverse sections in the cargo area, at the number and positions the class programme sets for this survey,, close-up survey of web frames and transverse bulkheads in selected cargo and ballast tanks, and readings in any area already recorded as suspect. On a ship of this age the extent is large, and the measurements have to be planned against the docking days, not crammed into the last few.",
+        "In practice the job splits into what can be measured before the dock and what cannot. The worked plan below shows how that split normally falls for a tanker of this type at Kochi, and who uses each block of readings."
+      ],
+      "list": [
+        "At the lay-by berth, before docking: double hull ballast tanks and the double bottom where the crew can ventilate them, the main deck with its longitudinals beneath, the cofferdams and the pump room.",
+        "Survey planning meeting: the surveyor confirms transverse section positions and close-up areas against the TM plan, and the pre-docking readings are reviewed for substantial corrosion that will need extra points.",
+        "In the dock, once cargo tanks are gas-free and cleaned: inner bottom and bottom longitudinals inside the cargo tanks, transverse bulkheads, the remaining transverse section points and close-up areas reached by staging.",
+        "From the dock floor: bottom and side shell plating, the bilge strake, sea chests and areas around overboard discharges.",
+        "After renewal: confirmation readings on every inserted plate and renewed longitudinal, entered in the same report."
+      ]
+    },
+    {
+      "id": "kochi-before-dock-date",
+      "h": "Which parts of a Kochi survey can be gauged before the dock date?",
+      "p": [
+        "Anything inside the ship that the crew can make safe for entry is a candidate. On a bulk carrier that means topside and hopper tanks, the double bottom tanks and the cargo holds once swept. On a gas carrier it is the ballast spaces around the cargo containment, the void spaces where entry is permitted and the main deck. On a container ship waiting for her slot it is the ballast tanks, the hatch coamings and the upper deck. The bottom shell and anything below the waterline wait for the dock.",
+        "Pre-docking readings are only useful if they are taken against the same reference points the class TM plan uses. We work from the ship's own TM plan or structural drawings, number plates by strake and frame, and record original thickness from the drawings. That way the in-dock readings slot into the same tables, and the surveyor is never asked to reconcile two numbering systems for one tank.",
+        "Where time at the lay-by berth runs short, the order matters. Ballast tanks with known coating breakdown and the areas the last survey report flagged go first, because they set most of the steel quantity. Plating that has been sound at the previous two surveys can be left for the dock without much risk to the estimate."
+      ]
+    },
+    {
+      "id": "cochin-shipyard-contractor-steps",
+      "h": "How does survey gauging fit Cochin Shipyard's contractor procedures?",
+      "p": [
+        "Every repair yard controls who works on its docks, and Cochin Shipyard is no exception. The yard's contractor registration, induction and permit-to-work rules sit on top of the ISPS gate pass that the ship's agent arranges. Names, identity documents, certificates for the technicians and a list of the gauges and probes have to reach the yard through the superintendent before the team arrives, or the first day in dock is spent at the gate.",
+        "Inside the dock the gauging follows the yard's sequence of hold and tank cleaning, gas-freeing and staging. A tank that has been certified safe and lit is gauged first; one still being mucked out waits. Close-up areas high in the web frames depend on the yard's staging or access equipment, so those points are agreed with the yard's planner at the start rather than requested piecemeal."
+      ]
+    },
+    {
+      "id": "kochi-wastage-patterns",
+      "h": "Where does survey gauging usually find thin steel on ships docking at Kochi?",
+      "p": [
+        "The pattern depends on the trade more than on the port, but the ships that dock at Kochi share some habits. Product and crude tankers serving the refinery show wastage on deck longitudinals under the main deck, pitting on cargo tank bottoms, and grooving at the lower edge of longitudinals in ballast tanks where coating has failed. Gas carriers tend to keep their cargo areas clean but show corrosion in ballast tanks and around deck fittings exposed to spray.",
+        "Bulk carriers and general cargo ships in the coastal and Gulf trades show the familiar hold pattern: frames and lower brackets wasted near the tank top, and hopper plating thinned by cargo abrasion. Offshore supply vessels lifted at the Willingdon Island facility often carry localised wastage in tanks that have held drilling fluids or brine. On every ship type, the areas around sea chests and overboard discharges deserve a close look once the ship is dry.",
+        "Where readings show pitting or grooving rather than general wastage, a single point per plate is not enough. We add readings around the deepest pits, record pit depth where the class asks for it, and flag the area for the surveyor so that the renewal decision rests on what the plate really holds."
+      ]
+    },
+    {
+      "id": "kochi-compare-yards",
+      "h": "How can a pre-docking estimate help when weighing Kochi against another yard?",
+      "p": [
+        "Superintendents often choose between Kochi, a Gulf yard, Colombo or a Southeast Asian yard on the strength of the repair quotations. Those quotations are only comparable if every yard quotes for the same steel. A pre-docking estimate built on measured readings gives each yard the same plate list, by strake and frame, with the area to be renewed. Yards then quote the work rather than guess it.",
+        "The estimate does not tell the owner which plates class will require renewed. That decision belongs to the class surveyor, using the readings against the allowable diminution in the class rules. What the estimate does is remove the largest unknown from the repair specification before the ship sails for her dock."
+      ]
+    },
+    {
+      "id": "kochi-booking-window",
+      "h": "When should renewal survey gauging at Kochi be booked?",
+      "p": [
+        "Book as soon as the dock slot is fixed. Contractor registration at the yard and the agent's gate passes take time, and the lay-by days before docking are the best gauging time the ship will get. Between November and May the weather rarely interferes, which is when owners usually schedule Kochi dockings. During the monsoon months the dock work goes on, but any reading planned for the outer anchorage or for open deck is treated as weather-dependent.",
+        "For intermediate surveys the planning is lighter, because much of the measurement can be done afloat at a berth or in the harbour. The same rules apply on sequence: agree the spaces with the surveyor before the team boards, and gauge the suspect areas first."
+      ]
+    }
+  ],
+  "vessels": [
+    "Crude and product tankers",
+    "LNG carriers",
+    "LPG carriers",
+    "Bulk carriers",
+    "Container ships and feeders",
+    "General cargo ships",
+    "Offshore supply vessels"
+  ],
+  "codes": [
+    "IACS UR Z7 for hull classification surveys",
+    "IACS UR Z10.2 for bulk carrier surveys and the UR Z10 series for tankers",
+    "SOLAS chapter XI-1 regulation 2 and the ESP Code",
+    "ASTM E797 for ultrasonic thickness measurement by the manual contact pulse-echo method",
+    "The vessel's class rules, TM plan and thickness measurement formats"
+  ],
+  "deliverables": [
+    "Pre-docking steel estimate by strake, plate and frame, with renewal areas and plate areas",
+    "Survey readings in the class TM formats with original thickness and diminution",
+    "Substantial and excessive corrosion highlighted for the surveyor",
+    "Pitting and grooving records with the deepest readings located on sketches",
+    "Confirmation readings on renewed plates and longitudinals",
+    "Gauge, probe and calibration records for the job"
+  ],
+  "faqs": [
+    {
+      "q": "Can survey gauging start at a Kochi berth before the ship enters Cochin Shipyard?",
+      "a": "Yes, and it is usually the best use of the waiting time. Ballast tanks, the double bottom, deck plating and other spaces the crew can make safe are gauged at the lay-by berth. Those readings feed the pre-docking estimate and are reused in the survey report if the surveyor accepts their positions. The bottom shell and cargo tanks still needing cleaning are left for the dock."
+    },
+    {
+      "q": "How many readings does a renewal survey need on a tanker docking at Kochi?",
+      "a": "It depends on the ship's age, size and survey number, and on what the class programme and the survey planning meeting fix. A first renewal survey on a young tanker needs far fewer points than a third or fourth, where several transverse sections and wide close-up areas are required. We size the team once we have the TM plan, the survey status and the previous report."
+    },
+    {
+      "q": "Will Atlantis decide which plates must be renewed at Kochi?",
+      "a": "No. Every figure in our report sits beside the as-built thickness and the diminution limit class allows, with substantial and excessive corrosion picked out. Renewal decisions are made by the class surveyor and the owner's technical office. Until our UR Z17 approval is issued, our readings support the owner's planning and the estimate; they are not credited to the class survey."
+    },
+    {
+      "q": "Can gas carriers be gauged for survey at Kochi?",
+      "a": "Yes, for the hull structure the crew can make safe: ballast tanks, the double bottom, void spaces where entry is allowed, and the deck. Entry to any space near the cargo system follows the ship's gas-free certification and permits, and the terminal's rules apply while the ship is at the LNG berth. Most survey gauging on gas carriers is planned for the repair berth or the dock."
+    },
+    {
+      "q": "Does the monsoon delay renewal survey gauging at Kochi?",
+      "a": "Inside a dock it rarely does, since tanks, holds and machinery spaces are under cover and rain screens protect open manholes. Bottom shell readings from the dock floor and deck readings can lose hours to heavy showers, so we schedule them for drier spells. Outer-anchorage work between June and September is the part most likely to move."
+    },
+    {
+      "q": "What should we send to plan survey gauging at Kochi?",
+      "a": "The ship's name, type and class society, when the survey falls due, the dock date at Cochin Shipyard, the TM plan or structural drawings, and the last thickness report with any recommendations. Say whether you want a pre-docking estimate as well as the survey readings. Write to info@atlantisndt.com and we reply with a proposed scope and team size."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

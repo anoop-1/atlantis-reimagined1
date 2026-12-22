@@ -1,0 +1,119 @@
+{
+  "port": "mundra",
+  "service": "corrosion-mapping",
+  "title": "Mundra Corrosion Mapping | C-Scan of Coal Holds and Tanks",
+  "description": "Encoded ultrasonic corrosion mapping at Mundra: coal carrier tank tops and hoppers after discharge, hatch covers, tanker ballast bottoms and scrubber piping.",
+  "h1": "Corrosion mapping by encoded ultrasonic C-scan for coal carriers, tankers and container ships at Mundra",
+  "intro": "At Mundra the steel worth mapping is mostly inside the ship. Coal carriers leave the dry bulk terminal with tank tops and hopper plating pitted by wet cargo and gouged by grabs; crude tankers waiting at the Gulf of Kutch anchorage carry pitting on ballast tank bottoms; container ships bring hatch covers and coamings that spray and cargo have worked on. An encoded ultrasonic scanner records thickness across each area and produces a C-scan map that shows where the metal loss actually is. The team and equipment come from Hyderabad to the ship for each call, working from the berth or by launch at anchor.",
+  "highlights": [
+    {
+      "h": "Tank tops scanned straight after discharge",
+      "p": "Once a coal carrier's holds are swept, the tank top is bare, dry and as exposed as it will ever be. Mapping it then shows pit clusters and grab-gouged zones that a widely spaced grid of spot readings may step over."
+    },
+    {
+      "h": "Mapping fitted to the cargo call",
+      "p": "Mundra has no repair dock, so every map is taken during cargo work, after discharge or at anchor. Scans are planned hold by hold or tank by tank in the order the crew releases spaces, and the scope adjusts if sailing time moves."
+    },
+    {
+      "h": "Maps the docking yard can use",
+      "p": "Each map is located against frames and longitudinals and outlines the zones below the allowable diminution. The owner can send those outlines to the yard where the ship will dock, so inserts are planned before arrival rather than measured out again."
+    }
+  ],
+  "sections": [
+    {
+      "id": "mundra-coal-tank-top-hopper",
+      "h": "Why map the tank tops and hopper plating of coal carriers at Mundra?",
+      "p": [
+        "Coal moisture, often acidic, collects on the tank top and at the foot of the hopper, and it stays there for much of the voyage. The result is scattered pitting that can be deep in places while the plate between the pits keeps much of its thickness. A spot reading in the middle of a plate may say the plate is fine; a map of the same plate can show a band of pits along a weld seam or under a frame bracket where the water lay.",
+        "Grab damage adds another pattern: dents and gouges where the grab has struck the plate, sometimes with local thinning where the steel was scraped. A map of the struck area distinguishes local gouging, which may only need fairing or a small insert, from general wastage, which affects the decision on the whole plate. For the superintendent planning the next docking, that difference changes the steel list.",
+        "Mapping is aimed at the areas the crew and the hold walk-down point to: the strip of tank top beside the hopper, the area under the hatch opening where grabs strike most, and the lower hopper strakes. Other plating is covered by ordinary spot readings so the hold can be finished within the ship's stay."
+      ]
+    },
+    {
+      "id": "mundra-hatch-covers-coamings",
+      "h": "What can be mapped on container ships and bulk carriers' hatch covers at Mundra?",
+      "p": [
+        "Hatch cover top plating and the coaming top plate are exposed to spray, trapped water and cargo damage. On container ships, covers landed on the quay or on deck during cargo work can be scanned on their top plating and, where access allows, on the panel undersides. On bulk carriers the covers are reachable when open or before closing after loading.",
+        "Mapping is useful where corrosion collects in drainage channels, around cleats and at the coaming top near the compression bar, because these narrow strips are easily missed by point readings. The maps show the owner whether a cover needs local renewal, which affects weathertightness, before the ship's next survey or port state inspection."
+      ]
+    },
+    {
+      "id": "mundra-tanker-ballast-bottoms",
+      "h": "Which areas of crude tankers waiting at Mundra are worth mapping?",
+      "p": [
+        "Tankers waiting at anchor for the single point moorings, or riding at anchor after discharge, can be mapped inside their segregated ballast tanks once the crew has ventilated them and issued entry permits. The usual targets are the double bottom and the lower parts of the double side where coating has broken down, and the bottom plating near suction bellmouths where flow and sediment concentrate the attack.",
+        "Cargo tank bottoms, where pitting is common on crude carriers, need the tanks gas-freed and cleaned, which rarely fits a call at Mundra. Those are better mapped at the docking. The ballast maps from Mundra then complete the internal picture together with the in-dock cargo tank maps."
+      ]
+    },
+    {
+      "id": "mundra-heated-and-scrubber-areas",
+      "h": "Should heated tank tops and scrubber piping be mapped at Mundra?",
+      "p": [
+        "Where a hold or tank sits above a heated fuel oil tank, the plate between them runs warm, coating breaks down sooner and corrosion tends to be faster. Mapping that plate on the hold or ballast side gives the owner a measured view of the hottest area rather than an average.",
+        "On large bulk carriers and container ships fitted with exhaust gas cleaning systems, wash-water piping and the overboard pipe can suffer localised attack. From inside the engine room, accessible pipe runs and the inboard side of the overboard connection can be scanned or gauged during the call. The shell plating around the outlet itself is mapped from outside, which needs the ship in dock, so that item is listed for the docking yard."
+      ]
+    },
+    {
+      "id": "mundra-scan-procedure",
+      "h": "How is a corrosion map taken inside a hold or tank at Mundra?",
+      "p": [
+        "Residue and loose scale are cleared along each scan path, and the area is marked out from the nearest frames, longitudinals or weld seams. A dual-element or phased array probe on an encoded scanner is checked on a reference block of known thicknesses before work starts, and the check is repeated during the shift. Water couplant is used; in the heat of a Mundra hold it evaporates quickly, so the feed is kept steady and the scan strips are kept short enough to stay wet.",
+        "Strips are scanned side by side with overlap so the map has no gaps. The software builds a C-scan from the encoder positions and thickness values, and the technician then checks the lowest readings by hand with a calibrated gauge, using the A-scan to separate genuine metal loss from laminations or poor coupling. Coal dust on the plate is a common cause of coupling dropout, which is why cleaning along the path matters as much as the instrument."
+      ]
+    },
+    {
+      "id": "mundra-when-not-to-map",
+      "h": "When is spot gauging enough instead of a map?",
+      "p": [
+        "Mapping is slower per square metre than spot gauging, and on a fast cargo call time is the scarcest thing on board. Where plating is uniformly wasted, where previous reports show steady general corrosion without pitting, or where a renewal decision has already been made, spot readings answer the question. We say so when an owner asks for mapping on such areas, and spend the call where the map will change a decision.",
+        "Atlantis reports thickness and the zones below the allowable diminution given by class. Remaining-life figures and the choice of repair are outside our work: the class surveyor and the shipowner's engineers make those calls."
+      ]
+    }
+  ],
+  "vessels": [
+    "Capesize and panamax bulk carriers in the coal trade",
+    "Supramax and handysize bulk carriers",
+    "Crude tankers",
+    "Mainline container ships",
+    "Container feeders",
+    "Ships fitted with exhaust gas cleaning systems"
+  ],
+  "codes": [
+    "ISO 16810 for general principles of ultrasonic testing",
+    "ISO 16809 for ultrasonic thickness measurement",
+    "IACS UR Z10.2 for bulk carrier hull surveys",
+    "IACS UR Z7 for hull classification surveys",
+    "The vessel's class rules and allowable diminution figures"
+  ],
+  "deliverables": [
+    "C-scan maps located by hold or tank, frame and longitudinal",
+    "Minimum and mean thickness and area below threshold for each map",
+    "Hand-checked readings at the lowest points with A-scan confirmation",
+    "Zones below allowable diminution outlined for the docking yard",
+    "Raw scan files, reference block checks and probe records",
+    "Items left for the dock, such as shell around the scrubber outlet"
+  ],
+  "faqs": [
+    {
+      "q": "Can coal carrier holds be corrosion mapped at Mundra before the ship sails?",
+      "a": "Yes, once the holds are swept and the crew has made them safe to enter with lighting and access to the areas chosen. The tank top beside the hopper and the area under the hatch opening are usually mapped first, as that is where wet coal and grabs do most harm. The scope then follows the time left before the ship ballasts or sails."
+    },
+    {
+      "q": "Can crude tankers be mapped while on the single point mooring?",
+      "a": "Not usually. Boarding a tanker for inspection while she discharges at a single point mooring is rarely practical, and the terminal's rules govern any access there. Mapping is planned at the Gulf of Kutch anchorage before or after the discharge, in ballast tanks the ship has ventilated and certified for entry. The agent arranges the launch, and the ship's own permit system governs each space."
+    },
+    {
+      "q": "Does coal dust stop the ultrasonic scan?",
+      "a": "It interferes with coupling, so the scan path is cleaned before mapping. Loose coal, dust and scale are removed along each strip, and where a patch stays dirty the scanner records poor coupling rather than a false thickness. Those patches are rescanned after cleaning or reported as not covered, so the owner knows exactly what the map shows."
+    },
+    {
+      "q": "Will the map tell us whether to renew the tank top at the next docking?",
+      "a": "It tells you where the plate is thin and how much of it is below the allowable diminution class gives. The renewal decision is made by the class surveyor and the technical department of the owner. Until Atlantis holds UR Z17 approval, our maps support your planning and are not credited to a class survey, though they often guide the repair list sent to the yard."
+    },
+    {
+      "q": "What should we tell you before booking corrosion mapping at Mundra?",
+      "a": "The ship's name and type, the expected berth or anchorage dates, which holds or tanks you suspect, previous thickness reports and any photographs of pitting or grab damage. Tell us where and when the ship will dock next, so the maps can be prepared for that yard. Email info@atlantisndt.com with the details."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

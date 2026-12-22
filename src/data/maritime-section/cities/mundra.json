@@ -1,0 +1,116 @@
+{
+  "slug": "mundra",
+  "name": "Mundra",
+  "country": "India",
+  "region": "south-asia",
+  "title": "Mundra Port UTM | Gauging for Container, Coal and Bulk Ships",
+  "description": "Ship thickness measurement at Mundra for container ships, coal and dry bulk carriers and crude tankers: hold, hatch cover, ballast tank and deck UTM, plus MPI.",
+  "h1": "Ship Gauging at Mundra for Container Ships, Coal Carriers and Tankers",
+  "intro": "Mundra, on the northern shore of the Gulf of Kutch, is a privately developed deep-water port run by Adani Ports and SEZ and one of the largest commercial ports in India by cargo handled. Container ships, capesize and panamax coal carriers, dry bulk ships and crude tankers at offshore moorings all call here, many on fast turnarounds. Atlantis technicians come from Hyderabad to each job, flying to Gujarat and driving to the port, and board through the ship's agent.",
+  "keywords": [
+    "utm mundra port",
+    "ship thickness measurement mundra",
+    "coal carrier hold gauging mundra",
+    "container ship gauging mundra",
+    "ultrasonic thickness gauging adani port mundra",
+    "bulk carrier gauging gujarat",
+    "hatch cover gauging mundra",
+    "marine ndt mundra",
+    "ballast tank gauging mundra",
+    "utm company kutch"
+  ],
+  "highlights": [
+    {
+      "h": "Coal carrier holds after grab discharge",
+      "p": "Large coal carriers discharging at Mundra's dry bulk terminal leave with holds that grabs and bulldozers have worked hard. Before ballasting out, hold frames, lower brackets, hopper plating and tank tops can be gauged and checked for grab damage and pitting."
+    },
+    {
+      "h": "Container calls at a deep-water port",
+      "p": "Mundra's container terminals take mainline ships with fixed berth windows. As at any hub, gauging is planned in parts: hatch covers while landed, accessible ballast tanks, upper deck and coaming tops, and scrubber piping from the engine room."
+    },
+    {
+      "h": "Crude tankers between offshore moorings",
+      "p": "Crude for the inland refineries comes ashore through single point moorings off Mundra. Tankers waiting their turn at anchor can have ballast tanks, deck structure and cargo piping gauged before or after the discharge, under the ship's own permits."
+    }
+  ],
+  "port": {
+    "h": "Mundra: a private deep-water port on the Gulf of Kutch",
+    "p": [
+      "Mundra was developed from the late 1990s as a private port under the Gujarat Maritime Board's framework, outside the group of government major ports, and has grown into a large multi-purpose port and special economic zone operated by Adani Ports and SEZ. It sits on the open northern coast of the Gulf of Kutch rather than inside a creek, which gives it deeper water close to the berths than most west coast ports. Several container terminals operate along its waterfront, some in partnership with international shipping lines, and dedicated terminals handle coal and other dry bulk, liquid cargo and vehicles, all linked by rail and road to the industrial north and west of India.",
+      "Large crude tankers do not come alongside. They discharge at single point moorings offshore, with pipelines carrying the crude to tank farms and on to refineries inland, so tanker traffic at Mundra is a mix of ships moored at the buoys and ships waiting at anchor in the gulf. Pilotage is compulsory for ships entering the port, and although the berths have more water than the creek ports, the large tidal range in the gulf still affects the timing of deep-draught movements. Capesize and panamax bulk carriers bringing coal for power stations nearby and further inland are among the largest ships to berth.",
+      "The weather is that of the Kutch coast: hot and dry for much of the year, with the south-west monsoon from about June to September bringing strong winds and rough water in the gulf more than heavy rain. Cyclones forming in the Arabian Sea in the pre-monsoon and post-monsoon periods can force the port to suspend operations while a storm passes. Traffic includes container ships from feeders to large mainline vessels, coal and dry bulk carriers, crude and product tankers, LPG carriers, car carriers and general cargo ships."
+    ]
+  },
+  "facilities": {
+    "h": "Where ships are gauged at Mundra",
+    "p": [
+      "Mundra is built for cargo throughput, so gauging fits into cargo calls rather than repair periods. At the dry bulk terminal, coal carriers spend long enough alongside for hold gauging after the last grab, while the crew cleans and prepares the holds for ballast or the next cargo. Container ships at the container terminals give shorter windows, best used for hatch covers, coamings, accessible ballast tanks and piping. Ships at the liquid berths and LPG facilities can be gauged on deck and in ballast spaces under the terminal's safety rules.",
+      "Tankers at the single point moorings are not normally boarded for inspection during discharge, so tanker work is done at anchor before or after the buoy, when the ship can certify tanks for entry and the agent can arrange a launch. External shell plating and the bottom are left for a dry docking at a yard elsewhere; readings taken at Mundra give the owner the internal half of a steel estimate in advance of that docking."
+    ],
+    "list": [
+      "Dry bulk and coal terminal berths",
+      "Container terminal berths",
+      "Liquid cargo and LPG berths",
+      "Gulf anchorage for ships waiting for a berth or a mooring",
+      "Offshore single point moorings (gauging before or after, at anchor)"
+    ]
+  },
+  "context": {
+    "h": "Port state control, charterers and a private port's routine at Mundra",
+    "p": [
+      "Although Mundra is privately operated, the Directorate General of Maritime Administration (formerly the Directorate General of Shipping) carries out port state control here as at any Indian port, under the Indian Ocean MoU, through its Mercantile Marine Department officers. Large bulk carriers are a frequent inspection target, because hold frames, hatch covers and ballast tanks on older capesize and panamax ships are where structural defects show, and a detention at a busy coal berth is costly for the charterer as well as the owner. The port operator's own safety and access rules also apply to everyone boarding, and they are strictly enforced at the terminal gates.",
+      "Coal is a demanding cargo for hold steel. Moisture and sulphur in the coal attack frames and plating, and grabs and bulldozers used to trim and discharge the cargo dent and gouge tank tops and lower hopper plating. Charterers of bulk carriers and the power companies that receive the coal increasingly ask for hold condition records, and buyers of second-hand bulk carriers want measured data on the cargo hold region. Regular gauging at the discharge port gives an owner a record of how fast the holds are wasting, so steel renewal can be planned before a survey rather than found at it."
+    ]
+  },
+  "eca": "none",
+  "psc": "Indian Ocean MoU",
+  "jobs": {
+    "h": "Typical gauging and NDT jobs at Mundra",
+    "p": "Mundra jobs follow the cargo. On coal and dry bulk carriers we gauge hold frames, lower and upper brackets, hopper and topside tank plating, tank tops and hatch coamings after discharge, and use MPI at frame brackets and coaming corners where cracks are suspected. On container ships we gauge hatch covers, coaming tops, the upper deck and the ballast tanks the crew can make safe during the call. On tankers waiting at anchor we gauge ballast tanks, deck plating and longitudinals and cargo piping. Owners preparing for a renewal survey use these readings for a pre-docking steel estimate.",
+    "list": [
+      "Hold structure and tank top gauging on coal carriers after discharge",
+      "MPI of hold frame brackets and hatch coaming corners",
+      "Hatch cover and coaming gauging on container ships",
+      "Ballast tank and deck gauging on crude tankers at anchor",
+      "Scrubber wash-water piping gauging on large bulk and container ships",
+      "Pre-docking steel estimate from internal readings"
+    ]
+  },
+  "logistics": "The team flies from Hyderabad to the nearest Gujarat airport with suitable flights, usually Bhuj or Kandla airport near Gandhidham, or Ahmedabad when connections are better, and completes the journey by road. Mundra's terminals control entry tightly: the ship's agent requests the ISPS gate pass and terminal access through the port operator's system for each named technician, and launches to ships at anchor or near the moorings are booked through the agent. Enquiries: info@atlantisndt.com.",
+  "vessels": [
+    "Capesize and panamax bulk carriers in the coal trade",
+    "Handysize and supramax bulk carriers",
+    "Mainline container ships",
+    "Container feeders",
+    "Crude tankers",
+    "Product tankers",
+    "LPG carriers",
+    "Car carriers"
+  ],
+  "faqs": [
+    {
+      "q": "Can coal carrier holds be gauged at Mundra before the ship sails?",
+      "a": "Yes, if the holds are swept after the last grab and the crew makes them safe to enter. Coal dust and residue are removed from the areas to be measured, and lighting and access to the upper parts of frames are arranged by the ship. Hold frames, lower brackets and tank tops are measured first, because that is where grab damage and coal corrosion are greatest, and the scope then follows the time left."
+    },
+    {
+      "q": "Can tankers be gauged while discharging at the offshore moorings?",
+      "a": "Not normally. A tanker on a single point mooring is in a hazardous operation and boarding for inspection is not usually allowed. Gauging is planned at anchor before or after the discharge, when the ship can ventilate ballast tanks, issue gas-free certificates and enclosed-space entry permits, and the agent can bring the team out by launch. Deck, ballast tank and piping gauging fits well into that time."
+    },
+    {
+      "q": "How does gauging fit into a container ship's call at Mundra?",
+      "a": "The same way it does at any busy hub: a scope fixed before arrival and measured in the berth window. Hatch covers landed during cargo work, coaming tops, the upper deck and the ballast tanks the crew can certify are typical. For ships on a regular service, we split a larger gauging plan over several calls so the owner builds a complete record without delaying the ship."
+    },
+    {
+      "q": "Does the weather stop work at Mundra?",
+      "a": "Strong winds and rough water during the south-west monsoon slow launch transfers to the anchorage, and the port suspends operations when a cyclone approaches. Work inside holds and tanks of a ship alongside usually carries on outside those events. Heat on deck and in holds is the larger everyday issue for much of the year, so the work plan allows for rest breaks and ventilation."
+    }
+  ],
+  "nearby": [
+    "kandla",
+    "pipavav",
+    "mumbai",
+    "nhava-sheva",
+    "dubai"
+  ],
+  "reviewed": "2026-12-22"
+}

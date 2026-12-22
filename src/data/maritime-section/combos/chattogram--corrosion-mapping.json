@@ -1,0 +1,129 @@
+{
+  "port": "chattogram",
+  "service": "corrosion-mapping",
+  "title": "Chattogram Corrosion Mapping | Ship C-Scan, Chittagong",
+  "description": "Ultrasonic C-scan corrosion mapping at Chattogram: tank tops after lighterage, heated edible oil tank bottoms and hull plating where spot readings miss pits.",
+  "h1": "Mapping pitting and localised wastage on ships at Chattogram with encoded ultrasonic scans",
+  "intro": "Older bulk carriers and tankers calling at Chattogram often carry the kind of corrosion that spot gauging handles poorly: pitting on tank tops, grooving along longitudinals and patches of wastage around heating coils. An encoded ultrasonic scanner records wall thickness continuously across a chosen patch and produces a C-scan, so the owner sees the whole damaged area rather than a few points on it. The long stays during lighterage at the outer anchorage, and the cleaned tanks of tankers after discharge, give time for this work. Our technicians come from India for each job and carry the scanner on board.",
+  "highlights": [
+    {
+      "h": "Tank tops freed during lighterage",
+      "p": "As each hold of a lightering bulk carrier empties, its tank top is open for scanning. Maps over grab-damaged and pitted bays show how deep the losses go and how far they spread, which decides between welding, inserts and full renewal."
+    },
+    {
+      "h": "Heated cargo tanks on edible oil ships",
+      "p": "Edible oil and other heated cargo tankers calling at Chattogram can show wastage on tank bottoms around heating coils. After cleaning, a map of those bays gives a picture that a grid of points would not."
+    },
+    {
+      "h": "Evidence for a sell-or-repair decision",
+      "p": "Before choosing between recycling and another cycle, an owner may want to know whether pitting is local or widespread. Maps of the worst areas, combined with spot readings elsewhere, give that answer in measured terms."
+    }
+  ],
+  "sections": [
+    {
+      "id": "checklist-before",
+      "h": "What needs to be ready on board before mapping starts at Chattogram?",
+      "p": [
+        "Corrosion mapping needs more preparation than spot gauging, and most of it is the ship's side of the job. This checklist is what the team asks the chief officer and superintendent to confirm before boarding."
+      ],
+      "list": [
+        "The spaces to be mapped are emptied, swept or cleaned, ventilated and covered by a gas-free certificate and an enclosed-space entry permit.",
+        "Lighting and safe access to each area are in place; in holds, that may mean the ship's portable lights and ladders.",
+        "A fresh-water supply or the agreed couplant is available for the scanner, and drainage will not flood the area being scanned.",
+        "Heavy scale over the scan area can be removed with hand or power tools; sound coating stays only where through-coating readings have been checked on a coated reference sample.",
+        "Previous thickness reports and any crew notes on pitting or leaks are shared so the scan areas can be chosen.",
+        "The launch or port pass for the team is booked through the agent, with a fallback date during the monsoon."
+      ]
+    },
+    {
+      "id": "where-mapped",
+      "h": "Which areas on Chattogram ships are most often worth mapping?",
+      "p": [
+        "Bulk carriers bring the largest share of mapping work here. Tank tops are scarred by grabs and pitted by wet cargo residues, and the damage tends to concentrate in the bays under hatch openings and near the hopper knuckle. Lower hold frames and the plating of lower stools are other common areas where localised loss shows up.",
+        "On tankers, cargo tank bottoms near suction wells and under heating coils are typical scan areas, together with ballast tank longitudinals where coating has broken down. Container feeders more often need maps of deck strakes near lashing sockets and of scrubber wash-water piping, where the ship carries a scrubber. Hull plating near sea chests can be mapped from inside if the space allows, or from outside when the ship is docked."
+      ]
+    },
+    {
+      "id": "scan-method",
+      "h": "How does the scanner build a map on a tank top?",
+      "p": [
+        "A straight-beam ultrasonic probe sits in a small carriage with an encoder wheel. As the technician moves it across the plate in overlapping strips, the encoder records the probe's position and the instrument records the back-wall echo, giving a thickness value at each step. The values are assembled into a C-scan image with a colour scale, where thin areas stand out against the surrounding plate.",
+        "Before scanning, the instrument is checked on a reference block of known thickness, and datum marks are placed on fixed structure, such as a longitudinal or a bracket toe, so the map can be located again. During scanning, the image is watched for loss of coupling, which shows as gaps; those strips are rescanned. Afterwards, spot readings with a standard gauge confirm the map at a few positions."
+      ]
+    },
+    {
+      "id": "silt-and-residue",
+      "h": "Do cargo residues and silt get in the way of mapping?",
+      "p": [
+        "They can. Wet bulk residues, fertiliser dust and clinker left on a tank top have to be cleared from the scan area, because the probe needs direct contact with the steel or with sound coating. Lighterage sweeping usually leaves the plate clean enough for spot gauging but may need extra cleaning for a scan, so the crew are asked to pay attention to the chosen bays.",
+        "In ballast tanks filled from the river and the bay, silt settles in the double bottom. Where it lies over the plating to be mapped, it has to be removed first. Owners who want double-bottom plating mapped at Chattogram often combine the scan with a tank cleaning that the crew had planned anyway."
+      ]
+    },
+    {
+      "id": "worked-case",
+      "h": "What might mapping show on a twenty-year-old Supramax at the outer anchorage?",
+      "p": [
+        "Suppose the crew of a geared Supramax have reported pitting in the forward bays of two holds, and a previous gauging report shows the tank top near its limit in places. During lighterage, the superintendent asks for those bays to be mapped while the rest of the hold structure is spot gauged in the usual way.",
+        "The maps can come back in one of two broad patterns. In one, the pits are scattered, the plate between them keeps most of its thickness and the deepest pits sit in a few clusters; the owner may then choose pit welding at the next docking. In the other, pits run together into a continuous band of wastage across the bay, and the remaining wall over a wide area falls close to the class allowance; renewal of that part of the tank top then becomes the likely outcome. Either way, the owner goes to the yard with a measured outline of the area instead of a guess drawn between grid points."
+      ]
+    },
+    {
+      "id": "after-map",
+      "h": "What does the map tell the owner, and what does it not?",
+      "p": [
+        "Each map shows minimum thickness and its location, the outline of any area below a threshold the owner chooses, such as the allowable diminution from the class rules, and the general wall thickness around it. With that, the owner and the class surveyor can judge whether pits are isolated and can be built up, whether an insert will do, or whether a whole plate should go.",
+        "A map does not predict how fast the steel will thin in future, and Atlantis does not calculate remaining life. A later scan of the same area, located by the datum marks, gives a measured comparison. Atlantis is in the process of obtaining class approval for thickness measurement, so for now maps support the owner's decisions and are not used as class survey readings."
+      ]
+    }
+  ],
+  "vessels": [
+    "Bulk carriers discharging by lighterage",
+    "Edible oil tankers",
+    "Crude and product tankers",
+    "Container feeders",
+    "General cargo ships",
+    "LPG carriers"
+  ],
+  "codes": [
+    "ISO 16810 for general principles of ultrasonic testing",
+    "ISO 16809 for ultrasonic thickness measurement",
+    "ASME Section V Article 4 where the contract specifies it",
+    "IACS UR Z10.2 for bulk carriers",
+    "The vessel's class rules for allowable diminution"
+  ],
+  "deliverables": [
+    "C-scan map for each area with colour scale and datum marks",
+    "Minimum thickness and position, with the outline of areas below threshold",
+    "Spot readings confirming each map and plate original thickness",
+    "Location sketch and photographs of every scanned area",
+    "Notes on grab damage, grooving and pit clusters",
+    "Scan settings, probe and calibration record"
+  ],
+  "faqs": [
+    {
+      "q": "Can a tank top be mapped while the other holds are still discharging into lighters?",
+      "a": "Yes, once that hold is empty, swept and released. We work hold by hold in step with lighterage, so one hold can be scanned while cargo is still being worked in others. The chief officer confirms each release and the entry permit."
+    },
+    {
+      "q": "Is mapping worth it on a ship heading for recycling?",
+      "a": "If the owner is still deciding, often yes. Maps of the worst areas show whether pitting is local and repairable or widespread across the structure, which bears directly on how much steel another survey would need. If the ship is sold for further trading, a buyer will usually want that information too."
+    },
+    {
+      "q": "Can heated tanks on an edible oil tanker be mapped at Chattogram?",
+      "a": "After discharge and cleaning, and once the tank is gas-free and cooled to a safe working temperature, yes. Bays around heating coils are scanned where the coils leave enough space for the scanner; where they do not, close spot readings are taken instead."
+    },
+    {
+      "q": "Can grab gouges be told apart from corrosion on a tank top map?",
+      "a": "Usually, yes. Gouges from grabs and bulldozers appear on the C-scan as narrow, sharp-edged lines or dents, often in straight runs, while corrosion shows as softer-edged patches with pits inside them. Where the two overlap, the report describes both and gives the minimum thickness in each, so the owner and surveyor can judge the repair."
+    },
+    {
+      "q": "Does the monsoon stop corrosion mapping at the outer anchorage?",
+      "a": "The scan itself is not affected, but getting to the ship can be. From about June to September, and when cyclone warnings are raised, launches may not run. We plan anchorage jobs with spare days in those periods."
+    },
+    {
+      "q": "What should we send before booking mapping at Chattogram?",
+      "a": "The ship's name and class, its expected position and dates, the areas you want mapped and why, earlier thickness reports and the discharge plan. Email info@atlantisndt.com. Each technician needs a visa for Bangladesh, so early notice helps."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

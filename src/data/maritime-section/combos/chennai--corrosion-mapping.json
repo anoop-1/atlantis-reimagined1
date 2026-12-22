@@ -1,0 +1,123 @@
+{
+  "port": "chennai",
+  "service": "corrosion-mapping",
+  "title": "Corrosion Mapping Ships Chennai | Ultrasonic C-Scan Survey",
+  "description": "Ultrasonic corrosion mapping of ships at Chennai and Kattupalli: C-scans of coamings, tank tops, ballast tanks and bottom plating to size steel repairs.",
+  "h1": "Encoded ultrasonic corrosion scanning for container, multipurpose and tanker structure at Chennai",
+  "intro": "Chennai's ships wear in particular places. Container ships lose steel around coamings, cross-deck strips and wing tanks; multipurpose ships take damage and corrosion on tank tops after project cargo; product tankers corrode in ballast structure. Where that loss is patchy, a grid of spot readings may step past the thinnest steel. Encoded ultrasonic corrosion mapping records the whole area and presents it as a C-scan, so the owner sees the extent and depth of the loss before deciding on repairs. Our technicians come from Hyderabad to the ship, at a Chennai berth or in dock at Kattupalli.",
+  "highlights": [
+    {
+      "h": "Areas sized for short container calls",
+      "p": "A single coaming bracket or a strip of cross-deck plating can be mapped within a berth window at the Bharathi Dock. Choosing small, high-value areas keeps mapping inside the cargo schedule and still gives a clear picture where pitting is suspected."
+    },
+    {
+      "h": "Tank tops after project cargo",
+      "p": "Multipurpose ships discharging heavy lifts in the inner docks often show gouging, local deformation and corrosion on tank tops and hopper plating. A map of the affected bays separates mechanical damage from wastage and shows how far each extends."
+    },
+    {
+      "h": "Shell and bottom at Kattupalli",
+      "p": "External plating near sea chests and overboard discharges can only be mapped in dock. At the yard north of Chennai those maps can be taken as the hull is cleaned, giving the yard insert sizes before cutting begins."
+    }
+  ],
+  "sections": [
+    {
+      "id": "coamings-and-cross-deck",
+      "h": "Can hatch coamings and cross-deck strips on container ships be mapped at Chennai?",
+      "p": [
+        "Yes, and they are among the most useful areas to map on box ships. Coaming top plates, the brackets beneath them and the cross-deck strips between hatches stay wet, carry heavy loads and are often hard to recoat, so corrosion develops unevenly along edges and around fittings. A spot grid reads the plate in a few places; a map shows whether the loss is a narrow strip along a weld or a wide patch.",
+        "At Chennai these areas can be reached during a berth window as long as the bays beside them are not being worked. The scope is agreed with the superintendent so that scanning does not cross the stevedores' path, and the same areas can be scanned again at a later call to show change over time."
+      ]
+    },
+    {
+      "id": "tank-tops-multipurpose",
+      "h": "How are tank tops on multipurpose ships mapped after discharge at Chennai?",
+      "p": [
+        "After project or break-bulk cargo leaves a hold in the Jawahar or Dr Ambedkar docks, the tank top is accessible but rarely clean. Residues and loose scale are cleared along the scan lines, and the bays of concern are scanned with an encoded probe tied to frame numbers. Gouges, dents and areas of mechanical damage are recorded separately from corrosion, because the repair for each is different.",
+        "The double bottom tanks beneath can be mapped from inside if the crew empties, ventilates and certifies them. Comparing the map from above and the readings from below helps confirm whether loss is on the hold side, the tank side or both, which changes how the yard would repair it."
+      ]
+    },
+    {
+      "id": "tanker-ballast-chennai",
+      "h": "What can mapping show in the ballast tanks of product tankers at Chennai's oil berths?",
+      "p": [
+        "Product tankers using the oil berths in the Bharathi Dock carry most of their structural corrosion in ballast spaces: grooving along longitudinal and stiffener connections, pitting on bottom plating, and wastage at bracket toes where coating has failed. Spot readings measure plates but rarely follow a groove. A strip map along the weld line gives the groove's length and depth, which the class surveyor and the owner need to judge its seriousness.",
+        "Entry to tanker spaces at the oil berths follows the terminal's rules and the ship's gas-free and enclosed-space procedures, and scanning is planned only after those permits are in place. Where terminal rules limit the work, the mapping moves to a lay-by berth, the anchorage or the next docking."
+      ]
+    },
+    {
+      "id": "shell-at-kattupalli",
+      "h": "Which external areas are worth mapping when a ship docks at Kattupalli?",
+      "p": [
+        "Once the hull is dry and cleaned, the external areas that most often justify a map are the plating around sea chests and overboard discharges, bottom plating where internal pitting has been seen from inside the tanks, and side shell at the boot-top where coating damage is visible. Where an exhaust gas cleaning system is fitted, the shell around its overboard discharge is a further candidate, because loss there can be quick and local.",
+        "Mapping these areas early in the docking gives the yard measured boundaries for inserts before it starts cutting. Doing it late, after the steel list is fixed, tends to add work to a schedule already in progress."
+      ]
+    },
+    {
+      "id": "scan-setup-chennai",
+      "h": "How is an ultrasonic corrosion scan set up on a ship at a Chennai berth?",
+      "p": [
+        "The scanner carries a probe on an encoded frame or wheeled carriage, and each reading is stored with its position so the software can build a C-scan. Before scanning, the flaw detector and probe are checked on a reference block of known thickness, and the settings are recorded so the same area can be scanned the same way later. Couplant is fed continuously, and on vertical bulkheads or coaming sides the carriage uses magnetic wheels or a fixed frame.",
+        "Chennai's heat and humidity affect the job more than the readings. Steel on an open deck in the afternoon can be too hot for comfortable scanning and couplant dries quickly, so deck areas are often scanned early in the day. In enclosed tanks the limits are ventilation, lighting and rest breaks, which the crew and Atlantis agree before entry. Coating in good condition can be scanned through only where the technique has been verified on that coating; flaking or blistered coating is removed along the scan lines first."
+      ]
+    },
+    {
+      "id": "what-the-owner-receives",
+      "h": "What does the owner receive from a corrosion map taken at Chennai?",
+      "p": [
+        "Each mapped area is delivered as a colour C-scan with a stated scale and datum references, plus figures the superintendent can use directly: lowest and average readings, the share of each area under the owner's chosen limits, and the deepest pits, checked by hand with a calibrated gauge. Where the owner supplies original thickness and the allowable diminution from class, zones below the limit are outlined for the yard.",
+        "Atlantis does not calculate remaining life or decide on repairs; those decisions belong to the class surveyor and the owner's engineers. What the map gives them is a measured area instead of a sample, and, where an earlier map exists, a comparison showing how much steel has been lost since."
+      ],
+      "list": [
+        "Bring original thicknesses and class allowable diminution figures if zones below limit are wanted.",
+        "Say which areas are suspected, so scans go where they change decisions.",
+        "Arrange cleaning, lighting and permits for each tank or hold before the visit."
+      ]
+    }
+  ],
+  "vessels": [
+    "Container ships and feeders",
+    "Multipurpose and project cargo ships",
+    "Product tankers",
+    "General cargo ships",
+    "Vehicle carriers",
+    "Ships fitted with exhaust gas cleaning systems"
+  ],
+  "codes": [
+    "ISO 16809 for ultrasonic thickness measurement",
+    "ISO 16810 for general principles of ultrasonic testing",
+    "IACS UR Z7 for hull classification surveys",
+    "IACS UR Z10 series for hull surveys of tankers",
+    "The vessel's class rules and allowable diminution tables"
+  ],
+  "deliverables": [
+    "Colour C-scan maps with datum references and frame numbers",
+    "Minimum and mean thickness with area below threshold per map",
+    "Deepest pits confirmed by hand",
+    "Zones below class allowable diminution outlined for the yard",
+    "Mechanical damage recorded separately from corrosion",
+    "Raw scan data, calibration records and the scanning procedure"
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to map an area during a Chennai container call?",
+      "a": "It depends on the size of the area, surface condition and access, so we do not quote a fixed time. Small, well-chosen areas such as a coaming bracket or a short strip of cross-deck plating are realistic within a normal berth window if the surface is prepared and the bay beside it is not being worked. Larger areas are planned for a longer stay, the anchorage or a docking."
+    },
+    {
+      "q": "Is corrosion mapping possible during the north-east monsoon in Chennai?",
+      "a": "Inside tanks and holds at berth, usually yes, provided ventilation and humidity are controlled. Open-deck mapping on coamings and cross-deck strips is difficult in heavy rain because the surface has to be dry and couplant held steadily, and anchorage work may be stopped by swell. From October to December we place deck scans on days with a dry window or move them to a later call."
+    },
+    {
+      "q": "Can you tell mechanical damage from corrosion on a tank top map?",
+      "a": "The map shows thickness, and the scan pattern together with visual examination usually distinguishes the two: gouges and dents from cargo handling have sharp, localised outlines and often show deformation, while corrosion spreads more gradually. We record both and mark them separately in the report, because the surveyor treats them differently and the yard repairs them in different ways."
+    },
+    {
+      "q": "Do you need the ship in dock to map the bottom plating?",
+      "a": "From outside, yes. External bottom and side shell below the waterline can be mapped only when the ship is dry, which for ships calling at Chennai normally means the Kattupalli yard or another dock. Inside the double bottom, plating can be scanned afloat if the tanks are emptied and certified safe, which can show internal pitting before the docking."
+    },
+    {
+      "q": "Can a map from one Chennai call be compared with a later one?",
+      "a": "Yes. Each map is fixed to frame and longitudinal references and stored with its raw data and colour scale. Scanning the same area at a later call or the next docking, with the same settings, allows a direct comparison of thickness across the area, which is often more convincing for a charterer or surveyor than two sets of spot readings."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

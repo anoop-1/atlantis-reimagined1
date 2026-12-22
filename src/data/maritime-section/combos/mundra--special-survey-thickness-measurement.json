@@ -1,0 +1,131 @@
+{
+  "port": "mundra",
+  "service": "special-survey-thickness-measurement",
+  "title": "Mundra Special Survey Gauging | Renewal UTM Before Docking",
+  "description": "Renewal and intermediate survey thickness readings at Mundra: hold and ballast tank gauging on coal carriers, tankers at anchor and container ships on call.",
+  "h1": "Survey thickness measurement at Mundra for ships heading to a renewal or intermediate survey",
+  "intro": "Mundra has no repair dock, yet a great deal of survey gauging can be done there. Coal carriers spend long enough at the dry bulk berths for their holds and ballast tanks to be measured after discharge, container ships on regular services return often, and crude tankers wait at anchor in the Gulf of Kutch before or after the offshore moorings. Readings taken here can cover the internal half of a renewal or intermediate survey programme and form the pre-docking steel estimate for the yard. For each job our technicians travel from Hyderabad to Gujarat and board through the ship's agent.",
+  "highlights": [
+    {
+      "h": "Internal gauging done before the yard",
+      "p": "Cargo holds, topside and hopper tanks, the double bottom and deck plating can all be measured during a Mundra call. Only the outer shell and bottom are left for the docking, which shortens the work the yard and surveyor face later."
+    },
+    {
+      "h": "Coal holds measured where they waste most",
+      "p": "Frames, lower brackets and tank tops in coal carriers take the brunt of corrosive cargo and grab damage. Measuring them right after discharge at Mundra shows the steel at its worst, before ballast or a new cargo hides it."
+    },
+    {
+      "h": "Several calls, one survey record",
+      "p": "For ships that call Mundra on a regular rotation, a survey programme can be spread over successive visits within the window class accepts. Every reading uses the same plate and frame references, so the final report reads as one survey."
+    }
+  ],
+  "sections": [
+    {
+      "id": "mundra-without-dock",
+      "h": "Can survey thickness measurement be done at Mundra when the ship will dock elsewhere?",
+      "p": [
+        "Yes, provided the readings are planned against the class survey programme from the start. A renewal survey asks for measurements across transverse sections, in close-up areas and in spaces already recorded as suspect. Most of those points are inside the ship: in cargo holds, ballast tanks, the double bottom and on deck. Those can be gauged wherever the ship is safely accessible, and Mundra's long bulk calls and anchorage waits give that access.",
+        "What cannot be done at Mundra is the external bottom and the side shell below the waterline. Those readings, and any confirmation readings on new steel, are taken at the docking yard. The owner then has a measured internal picture before the ship sails for her dock, and the yard receives a specification built on readings rather than allowances.",
+        "Readings intended for the survey should be agreed with the class surveyor in advance, including when they may be taken relative to the survey due date. Because Atlantis does not yet hold a UR Z17 certificate from any class society, the readings shape the owner's steel planning but are not credited to the survey itself."
+      ]
+    },
+    {
+      "id": "mundra-capesize-worked-plan",
+      "h": "How would gauging be split for a capesize coal carrier discharging at Mundra?",
+      "p": [
+        "Picture a capesize bulk carrier approaching her third renewal survey, discharging coal at the dry bulk terminal with a docking booked in a Gulf or Far East yard a few months later. The table-style plan below is how such a call is usually divided so the most decision-critical steel is measured first."
+      ],
+      "list": [
+        "Before arrival: TM plan and last thickness report reviewed, transverse section positions and close-up areas confirmed with the owner and, where possible, the surveyor.",
+        "During the last stages of discharge: main deck plating and hatch coamings on holds already emptied, plus topside tanks the crew has ventilated.",
+        "After the final grab and sweeping: hold frames and lower brackets, hopper plating, tank top plating and the lower stool, hold by hold in the order they are released.",
+        "While the ship ballasts or waits for orders: double bottom and hopper tanks, then the fore and aft peak tanks if time allows.",
+        "Before departure: readings and the pre-docking estimate sent to the superintendent, with a list of spaces left for the dock."
+      ]
+    },
+    {
+      "id": "mundra-container-rotation",
+      "h": "How is a container ship's survey gauging built up over repeated Mundra calls?",
+      "p": [
+        "A mainline container ship gives a short berth window, often fully taken up by cargo work and lashing crews. The answer is to divide the survey into parcels that fit a call: on one visit the hatch coamings, upper deck strakes and landed hatch covers; on the next, a group of ballast tanks the crew can ventilate and certify during cargo operations; on a third, the remaining tanks and the engine room spaces in the programme.",
+        "This only works if every visit uses the same plate numbering and the same reference thicknesses, and if each parcel is closed out in the report before the next begins. Readings taken months apart on the same plate can then be compared, and the surveyor sees one continuous record instead of several part reports."
+      ]
+    },
+    {
+      "id": "mundra-tanker-anchorage",
+      "h": "What survey gauging can a crude tanker get at the Mundra anchorage?",
+      "p": [
+        "Crude tankers discharge at the single point moorings offshore, where boarding for inspection during discharge is rarely practical. The anchorage before or after the discharge is the working time. There the ship can ventilate segregated ballast tanks, issue gas-free certificates and entry permits, while the agent books a launch to take the technicians out.",
+        "In that time the usual scope covers double hull ballast tanks, the deck with its longitudinals, and the pump room and cofferdams. Cargo tanks need the ship to be gas-freed for entry, which is a decision for the master and the operator rather than something to fit around a discharge, so cargo tank internals are usually measured at the docking. For tankers under the Enhanced Survey Programme, the anchorage readings are organised by transverse section and tank so they drop straight into the ESP reporting formats."
+      ]
+    },
+    {
+      "id": "mundra-coal-hold-wastage",
+      "h": "What do survey readings on coal carriers at Mundra usually reveal?",
+      "p": [
+        "Coal trades are hard on hold steel. Moisture and sulphur in the cargo attack the frames and the plating behind them, and the attack is worst low in the hold where wet coal sits longest. Lower frame brackets and the web near the hopper often show more wastage than the shell plating they are attached to, and frame flanges can thin enough to matter before the web does.",
+        "Grabs and bulldozers leave a different mark: gouged, dented and locally thinned tank top plating and hopper strakes, sometimes with fractures at the frame connections. Gauging records the thickness; visual examination and, where cracks are suspected, magnetic particle inspection record the damage. Both go into the same report so the surveyor sees the whole condition of each hold.",
+        "The value for the owner is the trend. A coal carrier that is gauged on several Mundra discharges shows how quickly its holds are losing steel, which lets renewal be planned for the next docking rather than discovered by the surveyor at it."
+      ]
+    },
+    {
+      "id": "mundra-readings-to-yard",
+      "h": "How do Mundra readings reach the docking yard and the surveyor?",
+      "p": [
+        "The report from a Mundra call lists every reading against original thickness and the allowable diminution class gives, with substantial and excessive corrosion highlighted. The pre-docking estimate summarises renewal areas by hold or tank, strake and frame, with plate areas so the yard can quote. A separate list names the spaces and items still to be gauged at the dock.",
+        "Decisions on what must be renewed stay with the class surveyor and the owner's technical office. Our part is to make sure the numbers they decide on were measured in the right places and are presented in the format they expect."
+      ]
+    }
+  ],
+  "vessels": [
+    "Capesize and panamax bulk carriers",
+    "Supramax and handysize bulk carriers",
+    "Crude tankers",
+    "Product tankers",
+    "Mainline container ships",
+    "LPG carriers"
+  ],
+  "codes": [
+    "IACS UR Z10.2 for bulk carrier hull surveys",
+    "IACS UR Z10 series for oil tanker surveys",
+    "SOLAS chapter XI-1 regulation 2 and the ESP Code",
+    "IACS UR Z7 for hull classification surveys",
+    "ASTM E797 for ultrasonic thickness measurement by the manual contact pulse-echo method",
+    "The vessel's class rules and thickness measurement formats"
+  ],
+  "deliverables": [
+    "Readings by hold or tank, strake and frame in the class TM formats",
+    "Original thickness, percentage diminution and allowable limit for each plate",
+    "Pre-docking steel estimate with plate areas for the yard",
+    "List of spaces and items left for the docking",
+    "Notes and photographs of grab damage and suspected cracking",
+    "Gauge and probe calibration records"
+  ],
+  "faqs": [
+    {
+      "q": "Can a renewal survey's thickness readings be taken at Mundra rather than in dock?",
+      "a": "The internal part often can: holds, ballast tanks, the double bottom and deck. The outer shell, the bottom and confirmation readings on renewed steel need the docking. Agree with the class surveyor beforehand which readings will be used for the survey and when they may be taken, because the timing relative to the survey due date is set by the class rules."
+    },
+    {
+      "q": "How long does a coal carrier need at Mundra for hold gauging?",
+      "a": "It depends on the size of the ship, how many holds are in scope and how quickly the crew sweeps and releases each hold after discharge. We do not fix a duration in advance. We start with the holds released first and work in the order agreed with the superintendent, so the readings that matter most are taken even if the ship sails earlier than planned."
+    },
+    {
+      "q": "Can an intermediate survey's thickness measurement be done during a Mundra call?",
+      "a": "Usually, since intermediate surveys on bulk carriers and tankers mostly involve ballast tanks and cargo spaces that can be reached afloat. The extent depends on the ship's age, type and the class programme. We plan the scope from the survey requirements and the previous report, and confirm it with the surveyor where they are attending."
+    },
+    {
+      "q": "Do readings from several Mundra calls make one survey report?",
+      "a": "They can, if each visit follows the same TM plan, plate numbering and reference thicknesses and all fall within the window class allows for that survey. We keep one running report for the ship, close each parcel of spaces as it is finished, and issue the full set when the programme is complete."
+    },
+    {
+      "q": "Does the hot weather at Mundra affect survey gauging?",
+      "a": "Heat in holds and tanks is the everyday constraint for much of the year, so the plan allows for ventilation, rest breaks and the hottest hours of the day. Monsoon winds and rough water in the gulf mainly affect launch boardings at the anchorage. Work inside a ship lying alongside usually continues unless the port suspends operations for a cyclone."
+    },
+    {
+      "q": "What details do you need to plan survey gauging at Mundra?",
+      "a": "Send the ship's name, type, class society and survey due, the expected Mundra berth or anchorage dates, the TM plan or drawings and the last thickness report. Tell us where the ship will dock and whether a pre-docking estimate is needed. Email info@atlantisndt.com and we will propose a scope that fits the call."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

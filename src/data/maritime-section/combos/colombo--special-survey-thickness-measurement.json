@@ -1,0 +1,132 @@
+{
+  "port": "colombo",
+  "service": "special-survey-thickness-measurement",
+  "title": "Colombo Special Survey Thickness Measurement | Renewal UTM",
+  "description": "Renewal and intermediate survey gauging for ships at Colombo: pre-docking readings at the anchorage, full UTM in Colombo Dockyard, class TM formats.",
+  "h1": "Renewal and intermediate survey thickness gauging for ships calling at, or docking in, Colombo",
+  "intro": "A ship approaching its renewal survey needs two things from thickness measurement: a fair idea of the steel bill before the yard is booked, and a complete set of readings once it is in dock. Colombo can supply both. Tankers and bulk carriers that stop off the port for bunkers or a crew change can be gauged at anchor months before docking, and the same ship can later enter Colombo Dockyard for the survey itself. Feeders and mainline boxships calling for transhipment give shorter windows. For every job the technicians come over from India and board the vessel, wherever in the port it lies.",
+  "highlights": [
+    {
+      "h": "Estimate at anchor, measure in dock",
+      "p": "A bunkering stop off Colombo is long enough to sample deck, side shell, a few ballast tanks and the holds the master can release. Those readings size the likely renewal before the owner commits to a yard, and they show where the class surveyor will want closer attention."
+    },
+    {
+      "h": "Survey readings on the class format",
+      "p": "In Colombo Dockyard the gauging follows the extent the class rules set for the ship's type and age: transverse sections, close-up areas, suspect areas. Results go onto the society's TM forms so the attending surveyor can review them space by space."
+    },
+    {
+      "h": "Readings feed the yard's steel list",
+      "p": "Plates and longitudinals found below the allowable diminution are marked and listed as each space is finished. The dockyard can cut, order and fit while gauging continues elsewhere, instead of waiting for the whole report before planning the renewal."
+    }
+  ],
+  "sections": [
+    {
+      "id": "worked-example-colombo",
+      "h": "How might a fifteen-year-old bulk carrier's renewal survey gauging run through Colombo?",
+      "p": [
+        "Take a Supramax bulk carrier on a regular route between the Gulf and the Far East, due for its third renewal survey and surveyed under the enhanced survey programme. The owner plans to dock it in Colombo Dockyard after a discharge in the region. Gauging is split into three stages, each tied to a point when the ship is already in or near the port.",
+        "In the first stage, months ahead, the ship stops at the outer anchorage for bunkers. The team boards by launch and measures deck plating, hatch coamings, a sample of side shell from the main deck down to the ballast waterline, the topside tanks the chief officer can ventilate and two empty holds. The superintendent receives an interim sheet with readings against original thickness and a rough count of plates near the renewal limit.",
+        "In the second stage the ship is in dock. The full extent required for its age is measured: the transverse sections the class rules ask for, close-up areas in holds and ballast tanks, bottom shell and the areas the first visit flagged. The third stage comes after renewal, when replaced plates and new inserts are gauged and the final report is closed."
+      ]
+    },
+    {
+      "id": "extent-by-age",
+      "h": "What does the gauging extent look like at each renewal survey?",
+      "p": [
+        "The age of the hull sets how much has to be measured, and the exact extent comes from the class rules and, for bulk carriers and oil tankers, from the enhanced survey programme. The list below is a general guide to how the scope grows; the surveyor's survey programme for the ship is what the job is planned against."
+      ],
+      "list": [
+        "Renewal survey at five years: suspect areas and a limited set of readings, with some ESP ship types, oil tankers for example, also asked for deck plating readings across the cargo area.",
+        "Renewal survey at ten years: more spaces and, for ESP ships, transverse sections in the cargo length, with close-up readings at frames and brackets in holds and wing tanks.",
+        "Renewal survey at fifteen years: the extent widens again, taking in a larger share of hold and ballast tank structure in the close-up zones and further sections along the cargo length.",
+        "Renewal survey at twenty years and later: the heaviest programme, with readings across most of the main structure, where the steel list is usually decided.",
+        "Intermediate survey: a smaller extent between renewals, often measurable without docking, for instance at anchor off Colombo during a bunker stop."
+      ]
+    },
+    {
+      "id": "colombo-call-types",
+      "h": "Which parts of Colombo suit which part of the gauging programme?",
+      "p": [
+        "Colombo gives three different settings, and each fits a different piece of survey work. The outer anchorage suits sampling and intermediate survey readings on tankers and bulk carriers, because cargo operations are not running and the crew have time to ventilate spaces. Launch boarding there depends on the sea, especially during the south-west monsoon.",
+        "The container terminals of the South Harbour are a poor place for a renewal survey, since bays are being worked and holds are rarely free. They do suit the deck, coaming and ballast tank readings a feeder or mainline ship might need between dockings. Colombo Dockyard is where the full renewal survey programme belongs, with tanks cleaned and gas-freed, staging or access equipment rigged by the yard and the bottom shell exposed."
+      ]
+    },
+    {
+      "id": "ship-types-colombo",
+      "h": "Which ships at Colombo usually need survey gauging, and where is their steel thinnest?",
+      "p": [
+        "Each ship type that uses the port wears in its own places. Knowing where to look first keeps the gauging plan focused on the areas most likely to decide the steel list."
+      ],
+      "list": [
+        "Bulk carriers: hold frames and their lower brackets, hopper plating, tank tops worn by grabs, and the transverse bulkhead lower stools.",
+        "Product tankers: ballast tank structure in the double hull, deck plating under pipe supports, and cargo tank bottoms where pitting forms.",
+        "Container feeders: hatch coamings and their stays, deck strakes near the lashing points, and ballast tanks in the double bottom forward.",
+        "General cargo ships: tween-deck plating, hold side frames and the lower hold plating where cargo damage and wastage meet.",
+        "Offshore and service vessels: deck plating under heavy deck cargo, and the tanks used for liquid mud or brine."
+      ]
+    },
+    {
+      "id": "reading-quality",
+      "h": "What affects reading quality on ships gauged in Colombo?",
+      "p": [
+        "Heat and humidity are constant in Colombo, and condensation inside cold ballast tanks can make couplant behave badly and coatings sweat. The technicians check the probe against a calibrated reference block at the start of each space and again during the shift, and record the instrument settings with the readings.",
+        "On coated surfaces the gauge's echo-to-echo mode is used where the gauge supports it and the mode has been checked on a coated reference sample, so the coating is not counted as steel; where scale or heavy rust has to be removed, the reading spot is cleaned to bright metal. Pitted plates get a note of the deepest pit found beside the general reading, because a single averaged figure hides what the surveyor needs to know."
+      ]
+    },
+    {
+      "id": "after-the-readings",
+      "h": "What does the owner do with the survey readings from Colombo?",
+      "p": [
+        "The readings are compared with the original thickness and with the allowable diminution given by the class rules. Atlantis reports that comparison and highlights substantial corrosion and any plate or member beyond the limit; it does not decide renewals and does not calculate how long the steel will last. The class surveyor and the owner's technical team make those calls.",
+        "Until Atlantis receives a class approval certificate, now being sought, these readings support the owner's planning and are not credited to a class survey by themselves. Owners use them to size the docking, to agree the steel specification with Colombo Dockyard and to check that the yard's renewal covers every member found below the limit."
+      ]
+    }
+  ],
+  "vessels": [
+    "Bulk carriers",
+    "Product tankers",
+    "Container feeders",
+    "Mainline container ships",
+    "General cargo ships",
+    "Offshore support vessels",
+    "Car carriers"
+  ],
+  "codes": [
+    "IACS UR Z7 for hull classification surveys",
+    "IACS UR Z10.2 for bulk carriers",
+    "IACS UR Z10.1 and UR Z10.4 for oil tankers",
+    "SOLAS XI-1 reg. 2 and the ESP Code",
+    "The vessel's class rules for allowable diminution"
+  ],
+  "deliverables": [
+    "Readings on the class society's TM forms, space by space",
+    "Sketches showing transverse sections and close-up locations",
+    "Original thickness, measured thickness and diminution for each reading",
+    "Marked list of plates and members beyond the allowable diminution",
+    "Notes on pitting, grooving and areas of substantial corrosion",
+    "Instrument, probe and calibration record for the job"
+  ],
+  "faqs": [
+    {
+      "q": "Can Colombo Dockyard be used for a renewal survey with your gauging?",
+      "a": "Yes. The owner books the docking with the yard, and we gauge inside it under the yard's permit and safety rules. Readings are released by space so the yard can start steel work where it is needed while we continue elsewhere. The report follows the class format for the ship so the attending surveyor can check it against the survey programme."
+    },
+    {
+      "q": "How many Colombo stops are needed for a full survey gauging plan?",
+      "a": "It depends on the ship and its age. Many owners use one anchorage call for sampling ahead of the docking, then the docking itself for the full extent. An intermediate survey can often be gauged in a single bunkering stop if the spaces are ventilated and released. We suggest a plan once we see the survey programme and the ship's schedule."
+    },
+    {
+      "q": "Can a transhipment call at the South Harbour be used for survey gauging?",
+      "a": "For limited parts of it. With cranes working, holds are rarely available, but deck strakes, coamings and ballast tanks the crew can free are within reach. A feeder approaching its intermediate survey may cover a useful part of the extent this way. Full renewal gauging on a container ship needs a docking."
+    },
+    {
+      "q": "Will you tell us which plates to renew?",
+      "a": "We mark every reading that is beyond the allowable diminution set by the class rules and list those members clearly. The decision on what is renewed, and how, rests with the class surveyor and the owner's technical team. We do not calculate remaining life or corrosion forecasts."
+    },
+    {
+      "q": "What should we send before booking survey gauging at Colombo?",
+      "a": "The ship's name and class society, the survey due and its window, the survey programme if the class has issued one, previous TM reports, where the ship will lie and the expected date. Send it to info@atlantisndt.com. The team's travel authorisation for Sri Lanka has to be arranged before the trip, so early notice helps."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

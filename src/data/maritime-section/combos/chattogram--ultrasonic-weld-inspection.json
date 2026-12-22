@@ -1,0 +1,138 @@
+{
+  "port": "chattogram",
+  "service": "ultrasonic-weld-inspection",
+  "title": "Ship Weld UT Chattogram | Shear-Wave Testing of Repair Welds",
+  "description": "Shear-wave ultrasonic testing of ship repair welds at Chattogram: hatch corners, coaming brackets, crane pedestals and renewed plating, afloat or in dock.",
+  "h1": "Testing hatch corner, coaming, pedestal and steel-renewal welds on ships at Chattogram by angle-beam UT",
+  "intro": "Repairs on ships trading to Chattogram often deal with fatigue and corrosion on older structure: cracks at hatch corners and coaming brackets, crane pedestal welds on geared bulk carriers, and steel renewed after a survey. Once the welding is done, angle-beam ultrasonic testing checks what a visual inspection cannot see: lack of fusion, root defects, slag and buried cracks. Much of the repair work here is done afloat at the outer anchorage or a river berth, with some at local yards the owner selects. The team travels from India to the ship for each job; Atlantis does not perform radiography.",
+  "highlights": [
+    {
+      "h": "Crack repairs at hatch corners",
+      "p": "Cracks found at hatch corners and coaming brackets are first traced with magnetic particle inspection, then cut out and rewelded by the ship's or a contractor's welders. UT of the repaired joint confirms that the full depth has fused and nothing remains in the root."
+    },
+    {
+      "h": "Pedestal welds on geared ships",
+      "p": "Supramax and Handysize bulk carriers calling at Chattogram carry their own cranes. Pedestal-to-deck welds and the connections below deck are tested with probe angles chosen for their thickness, from the deck side and from inside the space below where it can be reached."
+    },
+    {
+      "h": "Repairs tested before the ship sails",
+      "p": "Testing afloat means a repair made during a long lighterage stay can be checked and, if needed, redone before the ship leaves. The superintendent gets a weld-by-weld record to show the class surveyor or a port state inspector."
+    }
+  ],
+  "sections": [
+    {
+      "id": "questions-first",
+      "h": "What should owner, crew and repair contractor settle before weld UT starts?",
+      "p": [
+        "Most delays in weld testing come from questions that were not answered beforehand. On a Chattogram job, where the ship may be at anchor and the repair contractor comes out by boat, settling these points in advance saves days."
+      ],
+      "list": [
+        "Which welds are to be tested, and to what extent: full length or a percentage.",
+        "Which standard sets acceptance: the class rules for hull repairs or a code named in the repair specification.",
+        "Whether the repair procedure sets a waiting time after welding before testing.",
+        "Who removes spatter and grinds the scanning surfaces, and when.",
+        "How rejected lengths will be repaired and retested, and by whom.",
+        "Whether the class surveyor wants to attend any part of the test."
+      ]
+    },
+    {
+      "id": "chattogram-repairs",
+      "h": "Which welds are usually tested on ships repaired at Chattogram?",
+      "p": [
+        "The repairs follow the kind of ship and its age. On bulk carriers, cracks at hatch corners, at coaming bracket toes and at hold frame connections are common, along with crane pedestal welds and the welds of any steel renewed in holds or ballast tanks. General cargo and project cargo ships bring crane and derrick foundations and tween-deck repairs. Tankers bring deck repairs around pipe supports and renewed ballast tank structure.",
+        "Full-penetration and butt welds are the main targets for shear-wave UT. Fillet welds and the toes of repaired welds are better checked by magnetic particle inspection, which finds surface cracks quickly. Most jobs combine the two: MPI to find and confirm the crack before repair and to check the weld surface after, UT to check the body of the weld."
+      ]
+    },
+    {
+      "id": "how-tested",
+      "h": "How is each repair weld tested with an angle-beam probe?",
+      "p": [
+        "The technician first measures the plate thickness next to the weld with a straight-beam probe, which also checks for laminations in the scanning area that would block the angled beam. The angle probe is then calibrated on a reference block, and a distance-amplitude curve is set using known reflectors so that echoes can be judged at any depth.",
+        "The probe is moved along the weld from each permitted side, sweeping forwards and backwards across the joint so the beam covers the root, both fusion faces and the cap. Any echo above the recording level is located by its distance and depth, its length is measured by moving the probe along it, and it is assessed against the agreed acceptance level. Where geometry blocks a scan, such as at a bracket toe, the report records the part that could not be covered."
+      ]
+    },
+    {
+      "id": "afloat-or-yard",
+      "h": "Is weld UT at Chattogram done afloat or in a yard?",
+      "p": [
+        "Mostly afloat. Large ocean-going ships often repair cracks and small steel items during a long lighterage stay at the outer anchorage, or during a berth stay on the river, and the welds can be tested on board once the repair is finished. The team needs safe access, lighting and clean scanning surfaces; for repairs inside holds or tanks, the space must be ventilated and released.",
+        "Some owners dock at yards in or near Chattogram that take ocean-going ships, and the team can attend there under the yard's permits. Many large foreign-flag ships dock further afield, in India, Sri Lanka or further east; for those, Chattogram is where cracks are found and temporary repairs are made, with permanent repairs and testing at the docking."
+      ]
+    },
+    {
+      "id": "conditions",
+      "h": "How do the monsoon and the river affect weld testing here?",
+      "p": [
+        "Deck welds can only be tested on dry steel, and the south-west monsoon, from about June to September, brings heavy rain that interrupts work on open decks. Welds inside holds and tanks are less affected. Launch access to the outer anchorage is the other limit: on rough days, or when cyclone warnings are in force, the team cannot reach the ship.",
+        "At the river berths, tidal timing fixes the length of the stay, so weld testing during a berth call has to be planned to finish before the ship unberths. A repair finished late in the stay may need to be tested at the next port instead."
+      ]
+    },
+    {
+      "id": "common-flaws",
+      "h": "What flaws does UT tend to find in repairs on older Chattogram ships?",
+      "p": [
+        "Crack repairs on older structure bring their own problems. When a crack is gouged out, part of it can be left at the bottom of the groove if the excavation stops short, and the new weld then sits on a remnant that UT shows as a planar echo near the root. Welding onto plate that has thinned since the ship was built can also lead to burn-through or poor root fusion, because the welder expects the original thickness.",
+        "Other findings are those of any repair carried out in difficult conditions: lack of sidewall fusion where access was awkward, slag lines between passes and porosity where the steel was damp. On a ship at anchor with rain coming and going, moisture on the joint is a real risk. The report states each finding plainly, so the repair contractor knows what to put right."
+      ]
+    },
+    {
+      "id": "no-rt-chattogram",
+      "h": "Why not radiograph the welds instead?",
+      "p": [
+        "Radiography needs a controlled area clear of people, which is hard to arrange on a working ship at anchor with lighters alongside and crew moving around. Ultrasonic testing needs no exclusion zone, so other work on the ship can carry on. It is also well suited to planar flaws such as lack of sidewall fusion and cracks lying at an angle to the radiation beam, which radiography can miss in many joint shapes.",
+        "Atlantis does not perform radiography in Bangladesh or anywhere else. Where a specification calls for radiography on certain joints, the owner arranges it with another contractor, and Atlantis can test the other welds by UT, MPI and visual inspection."
+      ]
+    }
+  ],
+  "vessels": [
+    "Supramax and Handysize bulk carriers",
+    "Panamax bulk carriers",
+    "General cargo ships",
+    "Project cargo ships",
+    "Crude and product tankers",
+    "Container feeders"
+  ],
+  "codes": [
+    "ISO 17640 for ultrasonic testing of welds",
+    "ISO 11666 for acceptance levels",
+    "ISO 23279 for characterisation of indications",
+    "ASME Section V Article 4 where the contract specifies it",
+    "IACS Recommendation 47 for shipbuilding and repair quality",
+    "The vessel's class rules for hull repairs"
+  ],
+  "deliverables": [
+    "List and sketch of tested welds with the extent covered",
+    "Acceptance standard applied to each weld",
+    "Indications with position, depth, length and assessment",
+    "Pass or reject result per weld and retest results",
+    "MPI results for crack tracing and weld surfaces where carried out",
+    "Probe, reference block, DAC and calibration record"
+  ],
+  "faqs": [
+    {
+      "q": "Can hatch corner crack repairs be tested at the outer anchorage?",
+      "a": "Yes, if the repair is finished, the area has cooled and the surfaces are clean. We use MPI to check the weld surface and toe for cracks and shear-wave UT to check the body of the repair weld. Results go to the superintendent as each weld is assessed."
+    },
+    {
+      "q": "Do you test crane pedestal welds from below deck?",
+      "a": "Where the space below can be ventilated, released and safely entered, yes. Testing from both sides gives better coverage of thick pedestal connections. If the space cannot be entered, we test from the deck side and record the coverage achieved."
+    },
+    {
+      "q": "Do you carry out radiography of welds at Chattogram?",
+      "a": "No. Atlantis does not perform radiography anywhere. Weld examination is by ultrasonic testing, magnetic particle inspection, dye penetrant and visual inspection. Any radiography an owner needs is arranged separately."
+    },
+    {
+      "q": "How long after welding can the repair be tested?",
+      "a": "Once the weld has cooled enough for the probe and couplant, and after any waiting time set in the repair procedure for the steel and thickness involved. We follow the procedure; if none is set, we agree a time with the superintendent and record it."
+    },
+    {
+      "q": "What if a weld fails at the anchorage and the ship is about to sail?",
+      "a": "We report the rejected length and its depth straight away. Whether the ship repairs it before sailing, sails with a temporary measure agreed with class, or repairs it at the next port is the owner's and class surveyor's decision. We can retest wherever the repair is made."
+    },
+    {
+      "q": "What should we send before booking weld UT at Chattogram?",
+      "a": "The ship's name, class and position, the repair description and weld list, plate thicknesses, the acceptance standard and the expected dates. Email info@atlantisndt.com. Each technician needs a visa for Bangladesh, so allow time for that."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "nhava-sheva",
+  "name": "Nhava Sheva (JNPA)",
+  "country": "India",
+  "region": "south-asia",
+  "title": "Nhava Sheva (JNPA) Ship Thickness Gauging | Container Ship UTM",
+  "description": "Ultrasonic thickness gauging at Nhava Sheva (JNPA) during short container-ship calls: hatch covers, ballast tanks, decks and scrubber piping, plus weld MPI.",
+  "h1": "Thickness Gauging on Container Ships Calling at Nhava Sheva",
+  "intro": "Jawaharlal Nehru Port at Nhava Sheva is one of India's two busiest container gateways, a deep-water port on the mainland side of Mumbai harbour where mainline and feeder container ships turn round in a day or two. Few ships stay long, so gauging here is about using a fixed berth window well: a planned scope finished while cranes work cargo. Atlantis sends its technicians from Hyderabad to the berth for each call, travelling by air to Mumbai and by road across the harbour.",
+  "keywords": [
+    "utm nhava sheva",
+    "ship thickness measurement jnpa",
+    "container ship gauging nhava sheva",
+    "hatch cover gauging jnpt",
+    "ultrasonic thickness gauging jawaharlal nehru port",
+    "scrubber piping gauging nhava sheva",
+    "ballast tank gauging nhava sheva",
+    "marine ndt jnpa",
+    "utm company navi mumbai",
+    "owner's condition gauging nhava sheva"
+  ],
+  "highlights": [
+    {
+      "h": "Gauging inside a short berth window",
+      "p": "Container calls at JNPA are planned to the hour, and a ship rarely stays more than a couple of days. We fix the scope against the stowage and crane plan, gauge spaces the crew can open safely during cargo work, and finish before the pilot boards."
+    },
+    {
+      "h": "Hatch covers, coamings and lashing bridges",
+      "p": "Pontoon hatch covers, coaming tops and lashing structure on container ships wear and corrode in ways the crew sees only in passing. While covers are lifted for cargo, their plating, stiffeners and bearing pads can be gauged and checked for cracks."
+    },
+    {
+      "h": "Scrubber piping on mainline tonnage",
+      "p": "Many larger container ships calling here run exhaust gas cleaning systems. Wash-water lines, the overboard discharge and the shell around it can be gauged alongside from inside the engine room without interrupting the call."
+    }
+  ],
+  "port": {
+    "h": "JNPA: a main container gateway across the harbour",
+    "p": [
+      "Jawaharlal Nehru Port, run by the Jawaharlal Nehru Port Authority and still widely called JNPT or Nhava Sheva, was built on the eastern shore of Mumbai harbour to take container traffic away from the congested city docks. It handles a large share of India's container trade, serving the industrial belt of western and northern India through rail corridors and road links. Several container terminals operate side by side along the waterfront, most of them run by private operators under concessions from the port authority, including terminals operated by DP World, APM Terminals and PSA, alongside other terminal operators. A shallow-water berth handles smaller ships and coastal cargo, and a liquid cargo jetty serves product and chemical tankers.",
+      "Ships reach the port through the main harbour channel shared with Mumbai Port, then follow the dredged approach to the JNPA berths under compulsory pilotage. The channel has been deepened in stages to take larger container ships, but draught and tide still decide when the biggest ships can sail, so a deep-laden mainline ship's departure is often tied to the tide. Waiting ships anchor in the designated anchorages off the harbour mouth, and berth windows for mainline services are scheduled in advance; feeders and extra loaders fit around them. When the terminals are congested, ships can wait at anchor for longer than planned, which occasionally gives time for a gauging job that would otherwise not fit.",
+      "The south-west monsoon, roughly June to September, brings heavy rain and strong winds to the harbour. Container work slows or stops in squalls, and that changes berth times at short notice; anyone planning work on a ship must allow for it. The rest of the year is dry and warm. Traffic is dominated by container ships of every size, from small feeders to large mainline vessels, with car carriers, product tankers at the liquid jetty and general cargo ships at the multi-purpose berths making up the remainder."
+    ]
+  },
+  "facilities": {
+    "h": "Where gauging is done at Nhava Sheva",
+    "p": [
+      "JNPA is a cargo port, not a repair port. There is no dry dock at the terminals, and terminal operators expect a container ship to work cargo and leave, so gauging is done alongside during the call or at anchor if the ship has to wait. That limits what can be measured: ballast tanks, void spaces, the double bottom where manholes can be opened, cargo hold structure in empty bays, decks, hatch covers, coamings, lashing bridges, and engine-room and scrubber piping. External shell below the waterline is left for the next dry docking, usually at a yard elsewhere.",
+      "Because the window is short, the useful pattern is to gauge part of the ship at each call. A container ship on a regular service through Nhava Sheva can have a gauging plan split over several visits, with the agreed tanks and structure measured each time, so that by the time the ship reaches its renewal survey the owner already holds a full set of measured thicknesses. For heavier work, such as a pre-docking steel estimate, the owner can hold the ship at the anchorage for an extra day and have the team gauge there."
+    ],
+    "list": [
+      "Container terminal berths during the cargo call",
+      "Shallow-water berth for feeders and coastal ships",
+      "Liquid cargo jetty for product and chemical tankers",
+      "Multi-purpose berths for car carriers and general cargo",
+      "Harbour anchorages for ships waiting for a berth window"
+    ]
+  },
+  "context": {
+    "h": "Port state control, charterers and the container trade at JNPA",
+    "p": [
+      "Port state control at Nhava Sheva is carried out under the Indian Ocean MoU by officers of the Directorate General of Maritime Administration (formerly the Directorate General of Shipping), whose Mercantile Marine Department in Mumbai covers both harbour ports. Container ships are inspected like any other foreign ship, and wasted hatch cover plating, corroded air pipe heads, holed vent trunks and cracked lashing structure are typical findings that lead to deficiencies. Liner operators and the owners who charter tonnage to them also inspect hatch covers and coamings at delivery and redelivery, because leaking covers mean wet cargo claims, and an on-hire or off-hire gauging record settles arguments about who wore out the steel.",
+      "Container ships have their own corrosion pattern. Ballast tanks along the sides and in the double bottom work hard on ships that ballast and deballast at almost every port, and the upper deck, hatch coaming tops and the sheer strake carry high stress as well as wet weather exposure. Charter periods are long and dry-dock intervals are stretched as far as class allows, so a manager often has less measured data on a container ship than on a tanker of the same age. Gauging during routine calls at a busy hub fills that gap without taking the ship off its service."
+    ]
+  },
+  "eca": "none",
+  "psc": "Indian Ocean MoU",
+  "jobs": {
+    "h": "Typical gauging jobs on ships at JNPA",
+    "p": "Nearly every job at Nhava Sheva is planned around a berth window that the terminal fixes and the weather can move. We agree the list of spaces with the superintendent before arrival, ask the ship to ventilate and certify the tanks on the way in, and board as soon as the gangway is down. Typical work is ballast tank and double bottom gauging in parts, hatch cover and coaming gauging while covers are landed ashore, upper deck and sheer strake readings, and engine-room and scrubber piping. Cracks found on lashing bridges or coaming brackets are checked by MPI or DPI before the ship sails.",
+    "list": [
+      "Rolling ballast tank gauging split over regular calls",
+      "Hatch cover, coaming and lashing bridge gauging with crack checks",
+      "Upper deck and sheer strake readings on container ships",
+      "Scrubber wash-water and overboard piping gauging",
+      "On-hire or off-hire condition gauging at delivery",
+      "Pre-docking steel estimate while waiting at anchor"
+    ]
+  },
+  "logistics": "Technicians fly from Hyderabad into Mumbai and travel by road across the harbour to the JNPA terminals, or into the newer airport at Navi Mumbai where flights suit. Each terminal controls access to its own berths, so the ship's agent applies for the ISPS gate pass and terminal entry for the named technicians before the ship arrives, and the team boards with safety shoes, helmets and high-visibility clothing as the terminal requires. Launches to waiting ships at anchor are booked by the agent. Enquiries: info@atlantisndt.com.",
+  "vessels": [
+    "Mainline container ships",
+    "Container feeders",
+    "Car carriers",
+    "Product tankers",
+    "Chemical tankers",
+    "General cargo ships",
+    "Bulk carriers at the multi-purpose berths"
+  ],
+  "faqs": [
+    {
+      "q": "How much gauging can be done during a normal container ship call at JNPA?",
+      "a": "It depends on the berth time and on how many spaces the crew can certify for entry. On a typical one- or two-day call a team can usually gauge a few ballast tanks, a section of the upper deck and the hatch covers landed ashore, plus engine-room piping. We agree the list with the superintendent beforehand, so the time on board goes on measurement rather than on deciding where to start."
+    },
+    {
+      "q": "Can hatch covers be gauged while the terminal is working cargo?",
+      "a": "Yes, when the covers are lifted and placed on the quay or on another bay. The team works around the crane sequence, measuring top plating, side plates, stiffeners and bearing areas and looking for cracks at the cleats and coaming brackets. Terminal and ship safety rules decide where we may stand, so we coordinate with the chief officer and the terminal supervisor before each cover is measured."
+    },
+    {
+      "q": "Can a container ship's gauging be split across several calls at Nhava Sheva?",
+      "a": "Yes, and for ships on a fixed liner service it is often the most practical approach. We prepare a plan that divides the tanks and structure into groups, gauge one group at each call, and keep a running record on the class report formats. By the time the renewal survey is due the owner holds a complete set of readings, gathered without taking the ship off its service."
+    },
+    {
+      "q": "What happens if the monsoon changes the ship's berth time?",
+      "a": "Squalls during the south-west monsoon can stop crane work and push a ship's arrival or departure. We stay in touch with the agent and adjust the boarding time; tank work continues if the ship stays alongside longer, and the scope is trimmed if the call is cut short. Owners who need a fixed amount of gauging during the monsoon sometimes add an anchorage day to protect it."
+    }
+  ],
+  "nearby": [
+    "mumbai",
+    "pipavav",
+    "mundra",
+    "kandla",
+    "mormugao"
+  ],
+  "reviewed": "2026-12-22"
+}

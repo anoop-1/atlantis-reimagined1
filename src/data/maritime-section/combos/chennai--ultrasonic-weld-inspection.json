@@ -1,0 +1,140 @@
+{
+  "port": "chennai",
+  "service": "ultrasonic-weld-inspection",
+  "title": "Ultrasonic Weld Testing Chennai | Ship Repair UT at Kattupalli",
+  "description": "Weld UT for ships repaired at Chennai and Kattupalli: angle-beam testing of renewed plating, coaming and lashing bridge repairs and crane pedestal welds.",
+  "h1": "Shear-wave ultrasonic examination of ship repair welds at Chennai berths and the Kattupalli yard",
+  "intro": "Repairs on ships trading through Chennai happen in two settings: afloat at a berth in the harbour, where a contractor renews a coaming bracket or lashing bridge member between calls, and in dock at Kattupalli, north of the city, where wasted plating is cut out and new steel welded in. In both, the full-penetration welds need a volumetric check before the ship trades again. Atlantis tests them by angle-beam ultrasonic methods to the class rules or the acceptance criteria in the repair specification, and does not perform radiography. The technicians travel from Hyderabad to wherever the work is.",
+  "highlights": [
+    {
+      "h": "Repairs afloat between container calls",
+      "p": "Lashing bridge, coaming and hatch cover repairs on container ships are often welded at the berth during a call. UT of the finished joints can follow within the same window, so the repair is tested before the ship sails rather than carried forward untested."
+    },
+    {
+      "h": "Renewal welds tested at Kattupalli",
+      "p": "When a docking renews shell, bottom or tank-top plating, the boundary butts of each insert are tested as sections are completed. Staged testing keeps rejected lengths from surfacing on the last day of the docking."
+    },
+    {
+      "h": "Depth information for the repair welder",
+      "p": "Ultrasonic results give the depth and length of each indication, so the yard knows how far to gouge before rewelding. That shortens repairs compared with methods that show only that something is present."
+    }
+  ],
+  "sections": [
+    {
+      "id": "two-settings",
+      "h": "How does weld UT differ between a Chennai berth and the Kattupalli dock?",
+      "p": [
+        "At a berth the repair is usually small and the deadline is the ship's departure. A contractor replaces a corroded lashing bridge post, a coaming bracket or a section of hatch cover, and the joints are tested once they have cooled and been dressed. Access is from the deck or from inside the space concerned, and the test plan is limited to the welds of that repair. The superintendent wants a result before sailing, so the UT is booked for the end of the welding rather than the next call.",
+        "In dock the scale changes. Inserts in bottom, side shell or tank tops have long boundary butts, often in several tanks at once, and the welding runs over days. Testing is arranged section by section with the yard's quality staff, and each completed insert is tested and released before staging moves on. The class surveyor attending the docking sees the results as the work progresses."
+      ]
+    },
+    {
+      "id": "container-ship-welds",
+      "h": "Which container ship welds repaired at Chennai are usually tested?",
+      "p": [
+        "Container ships bring a recognisable set of repairs, and most of them involve thick, load-bearing connections that suit angle-beam UT."
+      ],
+      "list": [
+        "Coaming top plate and bracket repairs where fatigue cracking or wastage has been cut out.",
+        "Lashing bridge posts and their deck connections after renewal.",
+        "Hatch cover panel repairs at the main girder and side plate connections.",
+        "Cross-deck strip inserts between hatches.",
+        "Crane pedestal welds on geared feeders and multipurpose ships.",
+        "Insert plates in wing ballast tank structure renewed at Kattupalli."
+      ]
+    },
+    {
+      "id": "ut-or-mpi",
+      "h": "When is UT used, and when is magnetic particle inspection better, on Chennai repairs?",
+      "p": [
+        "The two methods answer different questions. Angle-beam UT looks through the thickness of a butt or full-penetration weld for internal flaws such as lack of fusion, incomplete root penetration, slag and cracks below the surface. Magnetic particle inspection finds cracks that break the surface, at weld toes and in fillet welds, which UT may not resolve well.",
+        "For most Chennai repairs the scope uses both: UT on full-penetration joints and MPI on fillet welds, weld toes and areas where fatigue cracking was the reason for the repair. Thin plating below the practical range of manual angle-beam UT is examined by MPI and visual methods instead. Radiography is not offered by Atlantis; where a contract insists on it for a joint, the owner arranges it with another contractor."
+      ]
+    },
+    {
+      "id": "setting-up-the-test",
+      "h": "How is the ultrasonic test set up and recorded?",
+      "p": [
+        "Before scanning, the technician confirms the weld identification, plate thickness, joint preparation and the acceptance criteria in writing. The flaw detector is calibrated on a reference block, a distance-amplitude curve is set for each probe angle, and the scanning surfaces either side of the weld are cleaned of spatter and scale. Probe angles are chosen to suit thickness and geometry, and where possible each weld is scanned at two angles and from both sides.",
+        "Indications above the reporting level are located along the weld, sized for length and depth, characterised where the procedure requires it and compared with the acceptance criteria. Accepted and rejected lengths are marked on the steel and in the report, which also records equipment, settings and the technician's certification under the Atlantis written practice."
+      ]
+    },
+    {
+      "id": "criteria-and-class",
+      "h": "Which acceptance criteria and class requirements apply?",
+      "p": [
+        "At Kattupalli and on berth repairs alike, the starting point is the ship's class rules together with IACS Recommendation 47; repair specifications frequently add ISO 17640 as the test technique and ISO 11666 for acceptance levels. Some owners' specifications, particularly for equipment foundations, refer to ASME Section V Article 4 or another code. Whatever applies is agreed before the test.",
+        "The class surveyor attending the repair decides which test records will be accepted and from whom. Since Atlantis holds no class approval yet and its UR Z17 applications are still in progress, owners confirm with the surveyor in advance how our results will be used. Our reports are laid out to make technique, sensitivity and results easy for the surveyor to check."
+      ]
+    },
+    {
+      "id": "ready-for-testing",
+      "h": "What must be ready on board before weld UT starts at Chennai?",
+      "p": [
+        "Most lost hours on a weld testing visit come from welds that are not ready or not reachable. A short readiness check, confirmed by the superintendent or the yard's quality staff on the morning of the test, avoids them."
+      ],
+      "list": [
+        "Welding finished on the joints listed for testing, with any waiting time required by the procedure passed.",
+        "Weld caps and both scanning surfaces free of spatter, slag, loose scale and wet paint.",
+        "Joints identified on the steel and on a sketch, with plate thicknesses noted.",
+        "Staging, lighting and safe access to each side of the weld that will be scanned.",
+        "Gas-free certificate and enclosed-space permit for any tank or void entered.",
+        "Hot-work and lifting operations nearby paused or kept clear of the technician's position.",
+        "The class surveyor told when testing will take place, if the surveyor wishes to witness it."
+      ]
+    },
+    {
+      "id": "monsoon-chennai-welding",
+      "h": "Does the north-east monsoon affect weld testing at Chennai?",
+      "p": [
+        "From roughly October to December, heavy rain affects open-deck repairs more than the testing. Welding outdoors in the rain is restricted, so coaming and lashing bridge repairs on deck often wait for dry spells, and the UT waits with them. Tank and underdeck repairs carry on. At Kattupalli the docking schedule is set by the yard, and staged testing helps protect the undocking date if weather delays the deck work. For berth repairs in those months, owners often schedule deck welding and its testing further along the liner rotation, and keep the Chennai visit for work inside tanks and holds that the rain does not reach."
+      ]
+    }
+  ],
+  "vessels": [
+    "Container ships and feeders",
+    "Multipurpose and project cargo ships",
+    "General cargo ships",
+    "Product tankers",
+    "Vehicle carriers",
+    "Offshore support vessels"
+  ],
+  "codes": [
+    "ISO 17640 for ultrasonic testing of welds",
+    "ISO 11666 for acceptance levels",
+    "ISO 23279 for characterisation of indications",
+    "IACS Recommendation 47 for shipbuilding and repair quality",
+    "ASME Section V Article 4 where the specification names it",
+    "The vessel's class rules for hull repairs"
+  ],
+  "deliverables": [
+    "Record of each weld tested with position, length and depth of indications",
+    "Acceptance criteria applied and the decision for every weld",
+    "Marked-up sketch of tested joints and scanned extent",
+    "Repair and retest results for rejected lengths",
+    "Calibration, DAC settings, probes and technician certification"
+  ],
+  "faqs": [
+    {
+      "q": "Can a lashing bridge repair be UT tested during a single Chennai call?",
+      "a": "Often, yes, if the welding is finished early enough in the call for the joints to cool and be dressed. We agree the timing with the repair contractor and superintendent so the test fits before departure. If the welding runs late, the tested and untested joints are clearly separated in the report and the remainder is picked up at the next convenient port."
+    },
+    {
+      "q": "Do you test insert plate welds at the Kattupalli shipyard?",
+      "a": "Yes. During a docking we test boundary butts of inserts in shell, bottom, side and tank-top plating as each section is completed, working with the yard's quality staff. Rejected lengths are reported the same day with depth information so the yard can repair and we can retest before the staging moves on."
+    },
+    {
+      "q": "Is radiography available for ship welds in Chennai through Atlantis?",
+      "a": "No. Atlantis does not perform radiography of any kind. Volumetric testing of repair welds is carried out by angle-beam ultrasonic methods, which suit thick hull and foundation welds and need no exclusion zone. If a particular joint must be radiographed under the contract, the owner or yard engages a separate contractor for it."
+    },
+    {
+      "q": "Which welds cannot be tested reliably by UT?",
+      "a": "Very thin plate, some fillet and partial-penetration joints, and certain geometries where the beam cannot reach the weld root give unreliable ultrasonic results. For those, magnetic particle inspection and visual examination are the usual methods. The report states where UT was not suitable and which method was used instead, so the surveyor knows how each weld was examined."
+    },
+    {
+      "q": "What information should we send before booking weld UT in Chennai?",
+      "a": "The repair specification or class requirements, a list or sketch of the welds to be tested with plate thicknesses, the acceptance criteria, where the ship will be and when the welding is due to finish. Once that pack reaches info@atlantisndt.com, or arrives through the enquiry form, we reply with the proposed Chennai scope and visit plan."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

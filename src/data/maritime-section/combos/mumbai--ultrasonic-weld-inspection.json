@@ -1,0 +1,132 @@
+{
+  "port": "mumbai",
+  "service": "ultrasonic-weld-inspection",
+  "title": "Ultrasonic Weld Inspection Mumbai | Ship Repair Weld UT",
+  "description": "Shear-wave UT of ship repair welds in Mumbai: insert plates, butt welds after steel renewal, crane pedestals and stern equipment on offshore vessels.",
+  "h1": "Angle-beam ultrasonic testing of repair and renewal welds on ships in Mumbai",
+  "intro": "When a Mumbai yard welds in new shell plates, renews a deck strake or rebuilds a crane foundation on a supply vessel, someone has to show that the full-penetration welds are sound before the ship sails. Angle-beam ultrasonic testing does that from one side of the plate, with no radiation controls on a crowded repair berth. Atlantis does not perform radiography; volumetric checks on repair welds are done with shear-wave UT to the class rules or the specified acceptance criteria. Technicians travel from Hyderabad to the dock or berth where the ship is under repair.",
+  "highlights": [
+    {
+      "h": "No exclusion zone on a busy berth",
+      "p": "Ultrasonic testing needs no controlled area, so welders, riggers and painters can keep working on the next section while finished welds are tested. In the confined docks of Mumbai harbour that keeps a repair programme moving instead of clearing the area for each test."
+    },
+    {
+      "h": "Offshore deck equipment foundations",
+      "p": "Supply vessels and anchor handlers based at Mumbai carry cranes, A-frames, winches and stern rollers whose foundations take heavy cyclic load. Repair welds there are tested by UT for internal flaws and by MPI for surface cracks where the scope calls for both."
+    },
+    {
+      "h": "Results while the staging stands",
+      "p": "Indications are reported to the superintendent and the yard's quality staff on the day, so a weld that needs gouging and rewelding is repaired and retested before staging comes down and the dock is flooded."
+    }
+  ],
+  "sections": [
+    {
+      "id": "weld-types-mumbai",
+      "h": "Which welds on ships repaired in Mumbai are usually tested by UT?",
+      "p": [
+        "The weld list follows the repair, and Mumbai repairs fall into a few recurring groups. Each group has its own geometry and its own likely flaws, which decides probe angles and scanning positions."
+      ],
+      "list": [
+        "Butt welds joining renewed shell or bottom plates to existing steel after a dry-dock steel renewal: full-length testing where the class or the repair specification asks for it.",
+        "Insert plates in decks, tank tops and bulkheads: the four boundary butts, with extra attention at the corners where weld runs meet.",
+        "Crane pedestal and A-frame foundation welds on offshore support vessels: full-penetration connections to the deck and underdeck stiffening.",
+        "Stern roller, towing pin and winch seating welds on anchor handlers.",
+        "Hatch coaming and coaming bracket repairs on bulk carriers and general cargo ships.",
+        "Renewed longitudinals and their connections where the repair includes full-penetration joints."
+      ]
+    },
+    {
+      "id": "why-ut-at-mumbai",
+      "h": "Why is ultrasonic testing used instead of radiography on Mumbai repairs?",
+      "p": [
+        "Radiography of ship welds needs a licensed source, a cleared area and time when no one else can be near the joint. On a repair berth inside Mumbai's enclosed docks, with several contractors on the same ship, that is a heavy constraint. Ultrasonic testing works from one side, needs no exclusion zone and gives depth information on any indication, which helps the yard decide how deep to gouge for a repair. It is also well suited to the thick plate found in crane foundations and heavy deck structure.",
+        "Ultrasonic testing does have limits. Thin plate, coarse-grained material and some joint geometries reduce its reliability, and surface-breaking cracks are better found by magnetic particle inspection. Where a weld falls outside the practical range of manual angle-beam UT, the report says so and recommends the method that fits, rather than forcing a result. Atlantis does not perform radiography in any form; if a class rule or contract demands it for a particular weld, the owner arranges it separately."
+      ]
+    },
+    {
+      "id": "inspection-day",
+      "h": "What happens on the day weld UT is carried out at a Mumbai dock?",
+      "p": [
+        "The work follows a set order so that every weld tested can be traced afterwards. Agreeing the order with the yard's quality staff the day before avoids testing welds that are not yet finished or ground."
+      ],
+      "list": [
+        "Confirm the weld list, drawings and acceptance criteria with the superintendent and yard.",
+        "Check the welds are complete, visually acceptable and cooled, with spatter and scale removed from the scanning surfaces.",
+        "Calibrate the flaw detector and probes on the reference block and set the DAC for each probe angle.",
+        "Scan each weld from the accessible side or sides, at two angles where thickness and geometry allow.",
+        "Size and locate any indication, assess it against the acceptance criteria and mark it on the plate.",
+        "Report rejected lengths to the yard the same day, and retest after repair."
+      ]
+    },
+    {
+      "id": "acceptance-criteria",
+      "h": "Which acceptance criteria apply to repair welds tested in Mumbai?",
+      "p": [
+        "The criteria come from the ship's class society, the repair specification or a standard named in the contract, never from the inspector's preference. Class rules govern hull repairs, supported by IACS Recommendation 47 on repair quality, and a Mumbai repair specification will often call up ISO 17640 for the test technique with ISO 11666 acceptance levels. Contracts drafted by owners or charterers in the offshore sector sometimes cite ASME Section V Article 4 or another code instead. We confirm the criteria in writing before testing begins.",
+        "Once the criteria are fixed, the report states the testing level, probe angles, reference block and sensitivity settings used, so that a class surveyor or a later inspector can reproduce the test. Indications are reported with position along the weld, depth, length and the decision reached, and rejected lengths are tied to the repair and retest records."
+      ]
+    },
+    {
+      "id": "what-ut-finds-in-repairs",
+      "h": "What flaws does UT usually find in repair welds on Mumbai-docked ships?",
+      "p": [
+        "Repair welds are made in harder conditions than new construction: in old steel that may carry residual coating, scale or contamination, in awkward positions under staging, and often against a deadline. The indications that turn up most often reflect that. Lack of sidewall fusion and incomplete root penetration appear where joint preparation or access was difficult, slag inclusions where interpass cleaning was rushed, and porosity where moisture or coating residue reached the weld pool. In thick foundation plate on offshore vessels, cracking near the root or in the heat-affected zone is the indication the yard most needs to hear about early.",
+        "The report separates planar indications, such as lack of fusion and cracks, from volumetric ones like porosity and slag, because acceptance criteria treat them differently and the repair method differs too. Knowing which kind dominates also helps the yard correct the welding practice on the remaining joints of the same repair."
+      ]
+    },
+    {
+      "id": "planning-around-mumbai",
+      "h": "How should weld UT be planned around a Mumbai docking or lay-up?",
+      "p": [
+        "The tide decides when a ship leaves the enclosed docks, so the final welds on a renewal must be finished, tested and, if necessary, repaired before the undocking tide. Booking UT in stages as sections are completed, instead of in one block at the end, protects that date. On offshore vessels between charters the limit is usually the contract start, and the same staged approach applies to crane and deck equipment foundations.",
+        "The south-west monsoon matters for open-deck welds. Rain and humidity affect welding and surface preparation more than the UT itself, but wet surfaces and moving water on deck slow scanning. Underdeck and in-tank work continues through the season if access and ventilation are in place."
+      ]
+    }
+  ],
+  "vessels": [
+    "Platform supply vessels and anchor handlers",
+    "Crude and product tankers",
+    "Bulk carriers",
+    "Chemical tankers",
+    "General cargo and project cargo ships",
+    "Harbour tugs and service craft"
+  ],
+  "codes": [
+    "ISO 17640 for ultrasonic testing of welds",
+    "ISO 11666 for acceptance levels",
+    "ISO 23279 for characterisation of indications",
+    "ASME Section V Article 4 where the contract specifies it",
+    "IACS Recommendation 47 for shipbuilding and repair quality",
+    "The vessel's class rules for hull repairs"
+  ],
+  "deliverables": [
+    "Weld-by-weld record with position, depth and length of each indication",
+    "Acceptance criteria applied and the result for every weld",
+    "Sketch of tested welds and the extent scanned",
+    "Repair and retest records for rejected lengths",
+    "Probe, reference block, DAC settings and technician certification"
+  ],
+  "faqs": [
+    {
+      "q": "Can you test crane pedestal welds on a supply vessel at a Mumbai berth?",
+      "a": "Yes. Crane pedestal and foundation welds are usually full-penetration joints in thick plate, which suits angle-beam UT. We test from the accessible faces, at two probe angles where the geometry allows, and add MPI on the weld toes where the scope includes surface crack detection. The vessel needs to be at a berth or in dock with safe access to the deck and underdeck side of the foundation."
+    },
+    {
+      "q": "Do you offer radiography of ship welds in Mumbai?",
+      "a": "No. Atlantis does not perform radiography anywhere. Volumetric examination of repair welds is done with shear-wave ultrasonic testing, which needs no exclusion zone and suits the busy repair berths inside Mumbai's docks. If a contract specifically requires radiography for a joint, the owner or yard arranges it with a separate contractor, and we can test the remaining welds by UT."
+    },
+    {
+      "q": "How soon after welding can the UT be done?",
+      "a": "Once the weld has cooled to a temperature at which couplant and probes work reliably, and any delay the welding procedure or specification calls for has passed. Some steels and thick sections need a waiting time before testing to allow for delayed cracking. We agree that timing with the yard's welding engineer so that tests are neither rushed nor left until the undocking tide."
+    },
+    {
+      "q": "What if a repair weld fails the ultrasonic test?",
+      "a": "The rejected length is marked on the plate and reported to the yard and superintendent the same day, with the indication's depth so the yard knows how deep to gouge. After repair welding, the same length is retested with the same settings. The final report shows the original result, the repair and the retest, so the class surveyor sees the whole history of that weld."
+    },
+    {
+      "q": "Are your weld UT results accepted for class purposes?",
+      "a": "Acceptance of weld testing rests with the class surveyor attending the repair, who decides whether to rely on a given firm's results. Atlantis is still working towards class approval as a service supplier, so owners usually check with the surveyor before the repair which records will be accepted and how. Our reports are laid out so the surveyor can see technique, sensitivity and results clearly."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

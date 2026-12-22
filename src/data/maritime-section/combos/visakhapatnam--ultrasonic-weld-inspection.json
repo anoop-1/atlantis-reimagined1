@@ -1,0 +1,132 @@
+{
+  "port": "visakhapatnam",
+  "service": "ultrasonic-weld-inspection",
+  "title": "Ultrasonic Weld Testing Visakhapatnam | Ship Weld UT, Vizag",
+  "description": "Angle-beam UT of ship welds at Visakhapatnam: steel renewal butts at Hindustan Shipyard, hatch coaming and cleat repairs on ore carriers, tanker deck welds.",
+  "h1": "Weld UT for ships repaired at Visakhapatnam, joint by joint",
+  "intro": "When a bulk carrier or tanker leaves Hindustan Shipyard's repair dock after a renewal survey, she carries new plates, inserts and rewelded brackets, and the surveyor wants to know those welds are sound. Ore carriers loading at the outer harbour also come in with cracked hatch coaming brackets and cleats that are repaired alongside. Angle-beam ultrasonic testing examines each of these joints from one side, with no radiation and no halt to the work around it. Our technicians travel to Vizag from Hyderabad, test welds to the agreed acceptance criteria, and report every indication to the owner and yard.",
+  "highlights": [
+    {
+      "h": "Keeps pace with a full repair dock",
+      "p": "With the repair complex heavily booked, a ship's dock days are tightly planned. Weld UT can follow the welders tank by tank, so tested lengths are released for coating while welding continues elsewhere."
+    },
+    {
+      "h": "Sized and located indications",
+      "p": "Every echo above the recording level is reported with its position along the weld, depth, length and amplitude against the reference curve. The surveyor and the yard see exactly where a repair cut is needed, rather than a pass or fail alone."
+    },
+    {
+      "h": "Suited to fatigue-prone joints",
+      "p": "Hatch coaming brackets, crane foundations and frame-to-bracket welds on heavily loaded bulk carriers fail by cracking and lack of fusion. Those planar flaws reflect angled sound strongly, which makes shear-wave UT the natural test for them."
+    }
+  ],
+  "sections": [
+    {
+      "id": "renewal-butts",
+      "h": "How are butt welds of renewed plating tested after a Vizag docking?",
+      "p": [
+        "Steel renewal after a renewal survey on an ore or coal carrier often means new tank top plates, hopper inserts, lower frame sections and patches of side shell. Each new plate is joined to the old by butt welds, and those joints, between fresh steel and steel that may be decades old, are where the surveyor concentrates. The welds are scanned with angle probes chosen for the plate thickness, from one or both sides of the cap, after a straight-beam check of the parent plate for laminations.",
+        "The common findings are lack of side-wall fusion where the old plate edge was poorly prepared, incomplete root penetration where the root gap was tight, and slag lines in multi-pass welds. Each is recorded, assessed and, where it fails, cut out and rewelded before the length is tested again."
+      ],
+      "list": [
+        "Tank top and inner bottom inserts",
+        "Hopper and topside tank sloping plate renewals",
+        "Side shell and bilge strake inserts",
+        "Deck plating renewed around hatch openings"
+      ]
+    },
+    {
+      "id": "coaming-repairs",
+      "h": "What about hatch coaming, bracket and cleat repairs on ore carriers?",
+      "p": [
+        "Coamings on bulk carriers in the ore trade flex under heavy hatch covers and seagoing loads, and cracks start at bracket toes, at the coaming top plate where stays land, and at cleat and securing device attachments. These are commonly repaired while the ship lies at a berth, sometimes between cargo calls, by gouging out the crack and rewelding.",
+        "Ultrasonic testing then checks that the repair weld has fused through the full thickness and that no crack remains below the surface. Where the geometry is awkward, around a bracket toe for instance, a second probe angle is used, and magnetic particle testing of the surface is added if the surveyor asks for it. A crack that reappears in the same place after repair is worth reporting to the superintendent as a design or detail problem rather than a welding one."
+      ]
+    },
+    {
+      "id": "tanker-welds",
+      "h": "Which welds on tankers at Visakhapatnam call for UT?",
+      "p": [
+        "On crude and product tankers the welds usually tested after repair are deck plating inserts, pipe support and stool welds on deck, and renewed longitudinals and brackets inside ballast tanks. Deck work can be tested during a call at the oil berths only where the terminal permits hot work beforehand and access afterwards, so most tanker weld testing follows repairs made in dock.",
+        "Inside the cargo area, any repair to a cargo tank boundary is tested once the tank is gas-free and the weld has cooled, in the sequence the yard sets for releasing tanks. The report is kept with the ship because a vetting inspector may later ask for evidence that a boundary repair was examined."
+      ]
+    },
+    {
+      "id": "pedestals",
+      "h": "How are crane pedestal and foundation welds examined?",
+      "p": [
+        "Geared Supramax and Handymax bulk carriers and some general cargo ships calling at Vizag have deck cranes, and their pedestals are joined to the deck and to supporting structure below by full-penetration welds that carry large cyclic loads. Repairs here, or renewed deck plating around a pedestal, call for full-length ultrasonic testing of the joint, normally from the deck side and, where access allows, from below.",
+        "Because a T-joint presents the beam with a different geometry from a butt weld, the technique, probe angles and scanning positions are set out before testing and recorded in the report, so a later examination can repeat it."
+      ]
+    },
+    {
+      "id": "setup",
+      "h": "How is the instrument set up for each joint on a Vizag repair?",
+      "p": [
+        "Setup starts before the team leaves Hyderabad. The list of welds, with plate thickness and joint type, decides which probe angles and frequencies travel and which reference blocks are packed, because a block of the wrong thickness range cannot be borrowed on the quay. On board, the instrument's range and probe index are checked on a calibration block, and sensitivity is set on the reference block so that a distance-amplitude curve covers the full sound path through the thickest joint of the day.",
+        "Heat and humidity in Vizag affect the work more than people expect. Steel plating in the sun can get hot enough to dry couplant quickly and affect probe wedges, so deck welds are often tested early in the day, and settings are rechecked whenever the probe or the plate temperature changes noticeably. Inside a docked tank the conditions are steadier, which is one reason internal welds are often scheduled for the afternoon."
+      ]
+    },
+    {
+      "id": "agreements",
+      "h": "What should the owner and yard agree before testing begins?",
+      "p": [
+        "The extent of testing and the acceptance criteria should be fixed in the repair specification before the ship enters dock: whether class rules alone apply, or ISO 11666 with ISO 17640 as the method, or ASME Section V where the specification uses it. Some specifications still call for radiography; Atlantis does not perform radiography, so if UT is to replace it, the owner and surveyor should agree that in writing at the outset, where the class rules allow it.",
+        "The yard's hot work and enclosed-space permits govern access, and the owner's site representative arranges staging and lighting with the yard. Atlantis reports results; the class surveyor decides on acceptance for class, and until Atlantis holds a class approval certificate its reports serve the owner and yard rather than counting as class survey records."
+      ]
+    }
+  ],
+  "vessels": [
+    "Capesize, Panamax and Supramax bulk carriers",
+    "Handymax bulk carriers with deck cranes",
+    "Crude oil tankers",
+    "Product tankers",
+    "General cargo and steel product carriers",
+    "Offshore and port service vessels"
+  ],
+  "codes": [
+    "ISO 17640 for ultrasonic testing of welded joints",
+    "ISO 11666 for acceptance levels",
+    "ISO 23279 for characterisation of indications",
+    "ASME Section V Article 4 where specified",
+    "IACS Recommendation 47 for shipbuilding and repair quality",
+    "The ship's class rules for examination of repair welds"
+  ],
+  "deliverables": [
+    "Results for each weld with indication position, depth, length and amplitude",
+    "Acceptance criteria used and accept or reject for every length",
+    "Marked-up sketches of the tested welds and the extent covered",
+    "Retest results after repair of rejected lengths",
+    "Instrument, probe and reference block details, and technician qualification"
+  ],
+  "faqs": [
+    {
+      "q": "Can weld UT be done at Hindustan Shipyard while other repair work continues?",
+      "a": "Yes. Ultrasonic testing needs only access to one side of the weld and a clean scanning surface, so welders and fitters can keep working in adjacent areas. The team follows the yard's sequence, testing welds as they cool and releasing lengths for coating while welding continues in other tanks."
+    },
+    {
+      "q": "Are hatch coaming crack repairs on ore carriers tested with UT or with MPI?",
+      "a": "Often with both. UT checks that the repair weld has fused through the thickness and that no crack remains below the surface; magnetic particle testing checks the surface and weld toes for fine cracks. The surveyor or the repair specification usually decides which is required."
+    },
+    {
+      "q": "Do you offer radiography of ship welds in Visakhapatnam?",
+      "a": "No. Atlantis does not perform radiography. Where a specification names it, the owner and surveyor can agree to ultrasonic testing instead if the class rules allow; that agreement should be recorded in the repair specification before welding starts."
+    },
+    {
+      "q": "Can tanker deck welds be tested while the ship is at the Vizag oil berths?",
+      "a": "Only where the terminal's rules allow the repair and testing to take place there. Most tanker weld repairs, and their testing, are done in dock once tanks are gas-free. At the berth the team can examine welds that were repaired earlier, subject to the terminal's permit system."
+    },
+    {
+      "q": "How are rejected weld lengths handled?",
+      "a": "The rejected length is marked on the steel and shown on the sketch with its position and depth. The yard gouges it out and rewelds it, and the team tests the repaired length again. The final report shows the original indication, the repair and the retest result together."
+    },
+    {
+      "q": "What information helps plan a weld UT job at Visakhapatnam?",
+      "a": "The repair specification, a list of the welds to be tested with plate thickness and joint type, the acceptance criteria agreed with the surveyor, and the dock dates. Send these to info@atlantisndt.com or through the form, and the team can prepare probes and reference blocks before travelling."
+    },
+    {
+      "q": "Does the cyclone or monsoon season affect weld testing at Visakhapatnam?",
+      "a": "Inside a ship in dock, hardly at all. Open-deck welds cannot be tested reliably in rain, because water on the plate and in connectors disturbs the readings, so deck work moves to dry spells. In the October to December cyclone period a ship's arrival in dock can be delayed, and the testing plan moves with the docking."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

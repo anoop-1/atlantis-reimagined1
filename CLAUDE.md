@@ -4793,3 +4793,25 @@ Owner, 2026-12-12: "lets add atleast 10 new pages per day, with 2000+ words of h
 
 ### 96.3 Checkpoints
 2026-12-26: indexing of `/training-guides/*` (gsc-url-inspect.py) and impressions for "ndt practical exam", "snt-tc-1a practical", "ndt simulator", "ndt instructor qualifications"; 2027-01-12: guide clicks, `intent_route_click`/`contact_cta_click` from guides, training_enquiry trend.
+
+## 107. Maritime South Asia: India, Sri Lanka and Bangladesh ports (UTM, corrosion mapping, weld UT) — 2026-12-22 (DEPLOYED)
+
+Owner, 2026-12-22: "add a lot of maritime based UTM, UT thickness gauging, ultrasonic testing pages in various India port cities. Chennai, Mumbai, Kolkata, Sri Lanka. And Bangladesh … use technical words as per maritime industry … make it live so we get the inquiries." This lifts the §86.8 maritime pause for this scope only (other new maritime pages still need the owner's word). Shipped on top of main alone (branch maritime-south-asia-2026-12); the unpushed December release branch was not pushed.
+
+### 107.1 What shipped (48 pages, each written by one agent and fact-reviewed by another, records carry "reviewed": "2026-12-22")
+- Region `south-asia` ("India, Sri Lanka & Bangladesh") in `REGIONS`; `countryHubs()` now builds country pages for Europe AND South Asia (`HUB_REGIONS`), hubs carry their region as a 4th element (country page parent and related links follow it).
+- 20 ports (`city-list.json`, batch "M"): India — mumbai, nhava-sheva, mundra, kandla, pipavav, mormugao, kochi, tuticorin, chennai, kamarajar, visakhapatnam, paradip, haldia, kolkata; Sri Lanka — colombo, hambantota, trincomalee; Bangladesh — chattogram, mongla, payra.
+- Hubs: /maritime/south-asia, /maritime/india, /maritime/sri-lanka, /maritime/bangladesh.
+- 24 port × inspection pages: {mumbai, chennai, kolkata, visakhapatnam, kochi, mundra, colombo, chattogram} × {special-survey-thickness-measurement, corrosion-mapping, ultrasonic-weld-inspection}.
+- Indian ports: template team paragraphs and steps say the team travels from Hyderabad (no visa wording) — `TEAM_PARAS_IN`, `localSteps()` in model.mjs. Sri Lanka/Bangladesh: travel from India with the visa/authorisation required (general terms).
+- Build 2026-12-22: 7,339 sitemap URLs, 0 failures; maritime guard PASS (616 pages, 407 ports, 134 combos, port min 2,854 words); drift PASS; preflight 17/17; pricing, RBI/FFS, claims PASS (dist).
+
+### 107.2 Facts fixed or settled in review (keep)
+- India's maritime administration is now the **Directorate General of Maritime Administration** (Merchant Shipping Act, 2025; dgma.gov.in); pages say "(formerly the Directorate General of Shipping)".
+- Bangladesh's Indian Ocean MoU membership NOT confirmed — Bangladesh pages credit port state control to the Department of Shipping only. India and Sri Lanka are IOMOU members.
+- Hong Kong Convention in force 26 June 2025 (Bangladesh and Liberia acceded June 2023; India 2019).
+- Cochin Shipyard–Drydocks World 50:50 ship-repair JV (Kochi); Cochin Shipyard runs repair at Mumbai Port; L&T Kattupalli docks commercial ships (Maersk); Hindustan Shipyard repairs merchant ships; Paradip crude via IOCL SPMs; Navi Mumbai airport open since 25 Dec 2025; Kolkata's Kidderpore dry dock now run by naval builder GRSE (pages stay general); Hughes Dry Dock not named.
+- Left out on purpose: Vadinar/Nayara (sanctions rule), naval dockyards, Chittagong Dry Dock, the former Pipavav shipyard.
+
+### 107.3 Checkpoint
+4–6 weeks: impressions for "ship thickness measurement {mumbai|chennai|kolkata|colombo|chittagong}", "utm company india", "ultrasonic thickness gauging"; maritime enquiries (form variant `maritime`) from these pages.

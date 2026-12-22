@@ -1,0 +1,117 @@
+{
+  "port": "mumbai",
+  "service": "corrosion-mapping",
+  "title": "Corrosion Mapping Ships Mumbai | Encoded UT C-Scan of Hulls",
+  "description": "Encoded ultrasonic corrosion mapping for ships in Mumbai: C-scans of bottom plating, sea chests, tank tops and mud tanks where spot UTM misses pitting.",
+  "h1": "Ultrasonic C-scan corrosion mapping of hull plating, tanks and piping on ships in Mumbai harbour",
+  "intro": "Spot thickness readings tell a superintendent what the steel measures at a grid of points. On a tanker's cargo tank bottom, an offshore vessel's mud tank or the plating around a sea chest, that grid can step straight over the pits and grooves that matter. Corrosion mapping replaces the points with an area: an encoded ultrasonic scanner records thousands of readings and turns them into a C-scan map. At Mumbai the work suits dry-docked ships in the harbour's docks and offshore vessels laid up between charters, and the technicians fly in from Hyderabad to the vessel for each job.",
+  "highlights": [
+    {
+      "h": "Area maps where points are not enough",
+      "p": "A C-scan shows where wall loss starts, how far it spreads and how deep the deepest pits go. That is the information a superintendent needs to choose between pit welding, a small insert or a full plate, and spot readings rarely supply it."
+    },
+    {
+      "h": "Matched to Mumbai's docking and lay-up windows",
+      "p": "Mapping needs clean, dry steel and steady access. The harbour's dry docks and the berths where offshore vessels wait between contracts provide exactly that, so scans can be planned into a docking or a lay-up rather than squeezed between cargo operations."
+    },
+    {
+      "h": "A baseline for the next comparison",
+      "p": "Each map is stored with its datum points, colour scale and raw data. A Mumbai docking some years on can repeat the scan over that bay, laying old and new maps over each other plate for plate, giving a corrosion rate drawn from measurement for the owner's engineers to use."
+    }
+  ],
+  "sections": [
+    {
+      "id": "map-or-spot-readings",
+      "h": "When should a ship at Mumbai be mapped instead of spot gauged?",
+      "p": [
+        "The choice is not either-or. Most jobs use spot UTM for the bulk of the structure and switch to mapping where the pattern of corrosion makes points unreliable. The table below sets out how that decision usually falls on the ships that use Mumbai harbour."
+      ],
+      "list": [
+        "General, even wastage on side shell or deck plating: spot UTM is enough; a map adds little.",
+        "Scattered pitting on cargo tank bottoms of crude and product tankers: map the bays where pitting is seen, because pit depth decides whether pits are welded or the plate is renewed.",
+        "Grooving along longitudinal connections in ballast tanks: map a strip either side of the weld line to show the groove's length and depth.",
+        "Mud, brine and base oil tanks on offshore supply vessels: map tank tops and lower bulkheads, where settled solids and water hold corrosion against the steel.",
+        "Plating around sea chests and overboard discharges: map the surrounding plates in dock, where turbulence and galvanic effects concentrate loss.",
+        "Exhaust gas cleaning system overboard areas, where fitted: map the shell around the discharge, which can thin quickly and locally."
+      ]
+    },
+    {
+      "id": "where-in-mumbai",
+      "h": "Where in Mumbai can corrosion mapping be carried out?",
+      "p": [
+        "The port's dry docks give the fullest access. With the dock pumped out, shell plating is within reach from the floor and the yard's staging, the sea chest gratings come off, and the yard cleans the double bottom tanks. That is the place to map external plating and the shell around openings, and it is where most bottom-plating maps on Mumbai jobs are taken.",
+        "Inside the enclosed docks, repair and lay-by berths suit internal mapping on ships afloat: tank tops, ballast tank structure, cargo tank bottoms after cleaning and gas-freeing, and pipe runs on deck. Offshore support vessels returning from the western fields are often mapped this way, with their bulk and liquid tanks emptied and washed between contracts. The outer anchorage is suitable only for limited internal scans, since launch transfers and swell make carrying a scanner, umbilical and laptop on board harder and the monsoon closes that option for days at a time."
+      ]
+    },
+    {
+      "id": "how-the-scan-works",
+      "h": "How is an encoded ultrasonic corrosion scan taken on ship plating?",
+      "p": [
+        "A probe on a wheeled or frame-mounted scanner is moved across the plate in overlapping lines, with an encoder recording position so that each thickness reading is tied to a location. The data are assembled into a C-scan image in which colour represents remaining thickness, and the operator reviews the A-scan behind any point that looks doubtful. The equipment is checked on a reference block of known thickness before and after the scan.",
+        "Surface condition decides the quality of the map. Coatings in sound condition can be scanned through where the technique has first been verified on that coating, but loose scale, blistered coating and residues have to be removed along the scan lines. Couplant is applied continuously, and on vertical or overhead surfaces the scanner needs a frame or magnetic wheels. Each map is tied to fixed references such as frame numbers and longitudinal numbers, so the yard can find the same area again with a tape measure."
+      ]
+    },
+    {
+      "id": "offshore-vessels-mumbai",
+      "h": "Why is mapping useful for offshore support vessels based at Mumbai?",
+      "p": [
+        "Supply vessels carry drilling mud, brine, base oil, fresh water and dry bulk in tanks below the main deck, and these cargoes are hard on steel. Settled solids, trapped water and repeated washing leave patchy loss on tank tops, lower bulkheads and internals that spot readings can miss entirely. Charterers on the western offshore fields audit hull and tank condition at each contract, and a map of the worst tanks answers their questions with evidence rather than a sample.",
+        "Mapping also helps decide how much work a lay-up between charters can absorb. If the map shows isolated pitting, the owner may weld the pits and recoat in the time available; if it shows wide, deep loss, a larger repair goes into the next docking plan. In both cases the map becomes the baseline for the vessel's next audit."
+      ]
+    },
+    {
+      "id": "from-map-to-decision",
+      "h": "How does the map turn into a repair decision at a Mumbai yard?",
+      "p": [
+        "The report gives, for each mapped area, the lowest and average thickness, how much of the area falls under limits the owner chooses, the deepest pits found and checked by hand, and a drawing of the zones that fall below the allowable diminution supplied by class. A yard can use those zones directly to size inserts and plan cutting lines. The decision to renew, weld or monitor is made by the class surveyor and the owner's engineers; Atlantis does not calculate remaining life, it supplies the measured picture on which that judgement rests.",
+        "Because Mumbai is where many Indian ship managers sit, the superintendent can often review the colour maps on board while the team is still there. Questions about a particular pit or edge are answered by rescanning or hand-checking on the spot, rather than by email after the team has left the ship."
+      ]
+    }
+  ],
+  "vessels": [
+    "Crude and product tankers",
+    "Platform supply vessels and anchor handlers",
+    "Chemical tankers",
+    "Bulk carriers",
+    "LPG carriers",
+    "Ships fitted with exhaust gas cleaning systems"
+  ],
+  "codes": [
+    "ISO 16809 for ultrasonic thickness measurement",
+    "ISO 16810 for general principles of ultrasonic testing",
+    "IACS UR Z10 series for hull surveys of tankers and bulk carriers",
+    "IACS UR Z7 for hull classification surveys",
+    "The vessel's class rules and allowable diminution tables"
+  ],
+  "deliverables": [
+    "C-scan maps with stated colour scale, datum points and frame references",
+    "Minimum and mean thickness and area below threshold for each map",
+    "Deepest pits confirmed by hand with a calibrated gauge",
+    "Zones below allowable diminution drawn for the yard",
+    "Raw scan files and calibration records",
+    "Comparison with previous maps where a baseline exists"
+  ],
+  "faqs": [
+    {
+      "q": "Is corrosion mapping better than ordinary UTM for a Mumbai dry docking?",
+      "a": "It answers a different question. Ordinary gauging tells you the general condition of a large structure quickly; mapping tells you exactly how a specific area has corroded. At a Mumbai docking the usual approach is spot gauging across the programme and mapping on the bays, strakes or sea chest surrounds where pitting or grooving shows up. That keeps the job efficient and puts mapping where it changes the repair decision."
+    },
+    {
+      "q": "Can you map the mud and brine tanks of a supply vessel at a Mumbai berth?",
+      "a": "Yes, once the tanks have been emptied, washed, ventilated and certified safe for entry. Tank tops and lower bulkhead strakes are the usual targets. Residues have to be cleared along the scan lines, and the crew or yard provides lighting and access. The result is a map of each tank that the owner can show a charterer and compare at the next lay-up."
+    },
+    {
+      "q": "Can a corrosion scan be done through the coating?",
+      "a": "Often it can, where the coating is intact and well bonded, using a technique that separates the coating from the steel. Where the coating is blistered, cracked or flaking, it must be removed along the scan lines or the readings become unreliable. We agree the approach for each area with the superintendent, since removing coating for the scan means recoating afterwards."
+    },
+    {
+      "q": "Does the monsoon affect corrosion mapping in Mumbai?",
+      "a": "Mainly for work reached by launch. From roughly June to September, swell and rain can stop transfers to the outer anchorage and make open-deck scanning impractical. Scans in a dry dock, in enclosed tanks or at berths inside the docks usually carry on, provided ventilation and humidity are managed so that couplant and steel surfaces behave consistently."
+    },
+    {
+      "q": "Will a corrosion map tell us how long the plate will last?",
+      "a": "Not by itself, and we do not calculate remaining life. The map gives measured thickness across the area; if a previous map exists, comparing them shows how much has been lost between dockings. Class surveyors and the owner's engineers use that evidence to decide on renewal, repair or monitoring, and to set the next inspection."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

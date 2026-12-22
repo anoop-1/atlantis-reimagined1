@@ -1,0 +1,127 @@
+{
+  "port": "chattogram",
+  "service": "special-survey-thickness-measurement",
+  "title": "Chattogram Special Survey Gauging | Renewal UTM, Chittagong",
+  "description": "Renewal and intermediate survey thickness measurement at Chattogram: hold and tank gauging during lighterage, steel estimates before docking or recycling.",
+  "h1": "Survey thickness measurement for bulk carriers, tankers and feeders at Chattogram's river berths and outer anchorage",
+  "intro": "Ships trading to Chattogram tend to be older, and many arrive close to a renewal or intermediate survey. Thickness measurement here usually happens afloat: bulk carriers lightening at the outer anchorage free their holds one by one, tankers ballast down after discharge, and feeders give short windows on the Karnaphuli. Readings taken during those stays give the owner a measured steel estimate before choosing a dock, or before choosing between another survey cycle and sale. For each job the team flies in from India, with the visa Bangladesh asks for, and boards wherever the ship lies.",
+  "highlights": [
+    {
+      "h": "Gauging in step with lighterage",
+      "p": "Lightering a large bulk carrier into river craft takes days. As each hold is emptied, swept and released, the team gauges its tank top, hoppers, frames and bulkheads, so a full hold programme can be completed without holding the ship at anchor longer than discharge requires."
+    },
+    {
+      "h": "A steel estimate before docking elsewhere",
+      "p": "Capacity for large ocean-going ships at local yards is limited, and many owners dock in India, Sri Lanka or further east. Readings taken at Chattogram let the owner send a steel list to the chosen yard and compare quotations before the ship sails."
+    },
+    {
+      "h": "Measured basis for a recycle-or-renew choice",
+      "p": "With the Sitakunda beaches nearby, a Chattogram call often becomes the moment an owner decides whether an older ship faces one more renewal. A renewal-style survey of the main structure shows how much steel that would take."
+    }
+  ],
+  "sections": [
+    {
+      "id": "lighterage-plan",
+      "h": "How is survey gauging fitted around lighterage at the outer anchorage?",
+      "p": [
+        "A Panamax or Supramax bulk carrier at the outer anchorage discharges into lighters hold by hold, and the order is set by the stevedores and the receivers, not by the gauging plan. The practical approach is to follow the discharge: the team keeps a running list of which holds are empty, which are being swept and which are still being worked, and moves to each space as soon as the chief officer releases it.",
+        "Ballast tanks come into play as the ship ballasts down. Topside and hopper tanks, and the double bottom, can be entered once ventilated and tested for gas, which tends to happen in the later days of discharge. By the time the last lighter leaves, the hold and tank structure in the survey extent can be measured, leaving only the bottom shell and any areas needing staging for a docking."
+      ]
+    },
+    {
+      "id": "decision-table",
+      "h": "Which readings can be taken at Chattogram, and which need a dock?",
+      "p": [
+        "Splitting the programme between afloat work at Chattogram and a later docking is the usual plan for large ships. The list below shows where each part of a typical bulk carrier renewal survey extent usually falls."
+      ],
+      "list": [
+        "Cargo hold tank tops, hopper plating and lower frames: at the outer anchorage, as holds are released during lighterage.",
+        "Hold side frames, brackets and transverse bulkheads above reach from the tank top: partly at anchor, with the rest left for the docking where the yard can rig access.",
+        "Topside, hopper and double-bottom ballast tanks: at anchor once the ship has ballasted down and the tanks are gas-free.",
+        "Deck plating, hatch coamings and hatch covers: at anchor or at a river berth, during any stay.",
+        "Transverse sections across the cargo length: mostly afloat, with the bottom shell readings completed in dock.",
+        "Bottom shell, sea chests and the boot-topping area: in dock, at a yard of the owner's choosing."
+      ]
+    },
+    {
+      "id": "older-ships",
+      "h": "Why does survey gauging matter more for older ships trading to Chattogram?",
+      "p": [
+        "The fleet calling at Chattogram includes many bulk carriers and general cargo ships in their third or fourth renewal cycle. At that age the class rules ask for the widest thickness measurement extent, close-up surveys cover more of the hold and tank structure, and the enhanced survey programme applies to bulk carriers and oil tankers. Wastage has had time to build up in the places it usually does: the lower parts of hold frames, hopper and stool plating, the tank top under grab damage, and the upper parts of topside tanks.",
+        "Port state control at Chattogram is carried out by Bangladesh's Department of Shipping, and on older tonnage holds and ballast tanks are natural places for any inspector to look. Charterers also vet older ships before fixing them. Thickness records that are current and that show known wastage measured and dealt with answer both kinds of scrutiny."
+      ]
+    },
+    {
+      "id": "river-berths",
+      "h": "What can be done on a feeder or tanker at the Karnaphuli berths?",
+      "p": [
+        "Ships that berth upriver are timed to the tide, so the stay is set before arrival and rarely stretches. On a container feeder, survey gauging in a single river call is limited to what can be reached without stopping cargo: deck strakes, hatch coamings, and ballast tanks the officers can release. That can cover part of an intermediate survey extent and the sampling for a renewal estimate.",
+        "Tankers at the oil berths, once discharged, can open ballast tanks and in some cases cargo tanks if they are cleaned and gas-freed. Owners of edible oil tankers often want readings in cargo tanks with heating coils, where the plating around the coils is a known place for wastage. The ship's gas-free certificate and enclosed-space entry permit govern every entry.",
+        "LPG carriers calling at Chattogram are a different case. Their cargo tanks are rarely opened during a trading call, so afloat gauging concentrates on the hull envelope, ballast tanks and deck structure around the tank domes, leaving cargo tank work to the docking that the class rules plan for it."
+      ]
+    },
+    {
+      "id": "weather-window",
+      "h": "When in the year is survey gauging at Chattogram easiest to plan?",
+      "p": [
+        "The drier months from about November to March are the easiest for work from launches at the outer anchorage. During the south-west monsoon, from about June to September, the anchorage is often rough and launches may not run on the worst days, while strong river currents affect the berths. Cyclone warnings, more common around April to May and October to November, can stop small-craft traffic altogether.",
+        "A survey gauging job planned in the monsoon or the cyclone months should include spare days. Where the survey window allows a choice, owners often schedule the afloat part of the programme for the dry season and leave the docking for later."
+      ]
+    },
+    {
+      "id": "handover",
+      "h": "What does the owner receive, and who decides on renewal?",
+      "p": [
+        "Readings are reported against the original scantlings and the allowable diminution the class rules set, on the class society's TM formats, with substantial corrosion and members beyond the limit marked clearly. Atlantis does not decide which steel is renewed and does not estimate how long it will last; those decisions belong to the class surveyor and the owner's technical team.",
+        "While Atlantis's application for class approval is still in progress, the readings support the owner's planning, docking specification and sale-or-renew decision, and are not credited to the class survey on their own. Many owners use them to prepare the yard's steel list and then have the attending surveyor witness or repeat measurements in dock."
+      ]
+    }
+  ],
+  "vessels": [
+    "Supramax and Panamax bulk carriers",
+    "Handysize bulk carriers",
+    "Container feeders",
+    "Crude and product tankers",
+    "Edible oil tankers",
+    "General cargo ships",
+    "LPG carriers"
+  ],
+  "codes": [
+    "IACS UR Z7 for hull classification surveys",
+    "IACS UR Z10.2 for bulk carriers",
+    "IACS UR Z7.1 for general dry cargo ships",
+    "SOLAS XI-1 reg. 2 and the ESP Code",
+    "The vessel's class rules for allowable diminution"
+  ],
+  "deliverables": [
+    "Readings on the class society's TM forms, by hold and tank",
+    "Hold-by-hold interim sheets released during lighterage",
+    "Diminution against original thickness and the class allowance",
+    "List of plates and members beyond the allowable diminution",
+    "Notes on pitting, grooving and grab damage on tank tops",
+    "Draft steel list for the owner to send to the docking yard"
+  ],
+  "faqs": [
+    {
+      "q": "Can renewal survey gauging at Chattogram be finished without dry-docking?",
+      "a": "Most of the hold, tank and deck structure can be measured afloat during lighterage, but the bottom shell and some upper hold structure need a dock or staging. Owners usually complete those parts at the docking yard they choose, using the Chattogram readings to plan the steel work in advance."
+    },
+    {
+      "q": "Will gauging hold the ship at the outer anchorage longer?",
+      "a": "The plan is built to avoid that. We gauge each hold as it is emptied and released, and each ballast tank as it becomes safe to enter. Whether the whole extent fits into the discharge time depends on the ship's age, the extent and how quickly spaces are released, which we discuss with the superintendent before the job."
+    },
+    {
+      "q": "Is an intermediate survey extent practical at a river berth?",
+      "a": "Part of it often is. Deck, coaming and ballast tank readings can be taken during a river call, and tankers can open more spaces after discharge. Holds and larger tanks on bulk carriers are better suited to the outer anchorage, where the ship stays longer."
+    },
+    {
+      "q": "Do the readings count towards the class survey?",
+      "a": "Not yet on their own. Atlantis is working towards class approval for thickness measurement, and until a certificate is issued the readings are for the owner's planning. Many owners use them to prepare the docking and steel list, with the class surveyor confirming measurements at the survey."
+    },
+    {
+      "q": "What should we send to plan survey gauging at Chattogram?",
+      "a": "Ship name and class, the survey due, previous TM reports, the discharge plan and whether the ship will lie at the outer anchorage or a river berth, and the expected arrival. Email info@atlantisndt.com. Each technician needs a visa for Bangladesh, so the details should reach us early."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}

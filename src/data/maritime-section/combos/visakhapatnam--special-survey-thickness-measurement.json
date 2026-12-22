@@ -1,0 +1,129 @@
+{
+  "port": "visakhapatnam",
+  "service": "special-survey-thickness-measurement",
+  "title": "Vizag Special Survey Thickness Measurement | Renewal Gauging",
+  "description": "Special survey thickness measurement in Visakhapatnam: pre-docking gauging at anchor or berth, then the full TM programme at Hindustan Shipyard's repair dock.",
+  "h1": "Renewal and intermediate survey gauging at Visakhapatnam, phase by phase",
+  "intro": "Visakhapatnam is one of the few places on India's east coast where an ocean-going bulk carrier or tanker can be dry-docked for its renewal survey, at Hindustan Shipyard's repair complex. Slots there are hard to get, so owners of Supramax and Panamax bulk carriers and crude tankers want the steel scope fixed long before the ship goes on the blocks. Survey thickness measurement at Vizag therefore runs in phases: early readings at anchor or at a cargo berth, then the full programme in dock. Our team flies the short hop from Hyderabad and boards for each phase.",
+  "highlights": [
+    {
+      "h": "Steel scope before the dock date",
+      "p": "With few east-coast docks able to take ocean-going merchant ships, a slot lost to surveying is hard to replace. Gauging during a cargo call or at anchor gives the yard a measured steel list before the ship arrives, so dock days go on repairs."
+    },
+    {
+      "h": "Ore and coal ships, known weak points",
+      "p": "Bulk carriers on the iron ore and coking coal trades wear in predictable places: tank tops, hopper plating, lower hold frames and the topside tank sloping plate. The programme starts there, where substantial corrosion is most likely to change the steel list."
+    },
+    {
+      "h": "Tanker gauging under terminal rules",
+      "p": "Crude tankers at the refinery's oil berths can have ballast tanks and deck plating read during discharge. Cargo tanks wait until the yard has cleaned them and issued gas-free certificates, which keeps the work inside the terminal's permit system."
+    }
+  ],
+  "sections": [
+    {
+      "id": "phase-one",
+      "h": "Phase one: what can be gauged at anchor or at a Vizag cargo berth?",
+      "p": [
+        "Many ships bound for a Hindustan Shipyard docking wait at the anchorage off the harbour entrance for the slot to open, or make a last cargo call at the ore, coal or oil berths. Either gives a window for early gauging. At anchor, the team goes out by a launch the agent books, weather permitting; at a berth, it is by gangway under the port's gate pass, which is simpler and less exposed to weather.",
+        "In this phase the team concentrates on spaces that can be made safe without yard help: ballast tanks that the crew can empty and ventilate, topside and hopper tanks, the main deck, hatch coamings, and on bulk carriers the holds that are empty after discharge. The aim is not to finish the survey programme but to find where the steel list will come from, plate by plate, so the yard can scope and plan the renewal."
+      ],
+      "list": [
+        "Ballast double bottoms, topside and hopper tanks emptied by the crew",
+        "Main deck plating, hatch corners and coamings",
+        "Empty holds on bulk carriers after discharge: tank top, hopper, lower frames",
+        "Deck and cargo piping on tankers during discharge, under terminal permit",
+        "Areas recorded as suspect at the last survey"
+      ]
+    },
+    {
+      "id": "phase-two",
+      "h": "Phase two: how does the full programme run in Hindustan Shipyard's dock?",
+      "p": [
+        "Once the ship is in dock, the yard provides staging, lighting, ventilation and gas-free certificates, and the full thickness measurement programme for the survey is worked through in the order spaces are released. Transverse sections are read girth by girth across bottom, bilge, side shell, deck and the internal members in each section. The class surveyor nominates the close-up survey areas and any extra points, and the team reads those as he finishes each space.",
+        "Bottom and side shell below the waterline, sea chests and the plating around the stern can only be reached now, and on ore carriers that have spent years loading at the outer harbour the bottom plating is often less of a concern than the internals. Daily lists of plates at or beyond their allowable diminution go to the superintendent and the yard planner, so cropping can begin in one tank while gauging continues in the next."
+      ]
+    },
+    {
+      "id": "phase-three",
+      "h": "Phase three: what is measured after steel renewal?",
+      "p": [
+        "New plates and inserts are gauged once fitted to confirm the thickness actually installed, which the surveyor needs before closing the item. Where the yard has built up pitting by welding rather than renewing plate, the area is re-read after grinding. The final report then shows each plate as found, the renewal decision, and the replacement thickness, which is the record the next survey will start from."
+      ]
+    },
+    {
+      "id": "extent",
+      "h": "How much gauging does each renewal survey require at this port's typical ships?",
+      "p": [
+        "The extent rises with age and depends on ship type. For bulk carriers and oil tankers on the enhanced survey programme, the number of transverse sections, the share of deck and bottom plating to be read, and the close-up survey areas all increase from the second renewal survey onward, with the heaviest programme at the fourth and later surveys. General cargo ships, steel carriers and container feeders follow the general dry cargo requirements, which are lighter but still grow with age.",
+        "The ore and coal trades through Vizag employ many older ships, so a fourth or fifth renewal survey is a common case here. At that age the programme is long, and areas of substantial corrosion add further readings beyond the minimum, because the rules ask for the extent of such areas to be defined. Planning for that from the start avoids a programme that runs past the yard's schedule."
+      ]
+    },
+    {
+      "id": "seasons",
+      "h": "When in the year is survey gauging at Visakhapatnam easiest to plan?",
+      "p": [
+        "Work inside a ship in dock goes on through most weather. The seasons matter for the anchorage and open-deck phase. During the south-west monsoon, roughly June to September, rain interrupts deck gauging and the anchorage becomes rougher for launch transfers. From October to December the cyclone risk is highest on this coast, and the port may stop ship movements at short notice, which can delay a ship's arrival in dock.",
+        "Owners with a flexible survey window often prefer to gauge in the drier months that follow, and to book a pre-docking visit during a cargo call at a berth rather than at anchor if the dock date falls in a wet or cyclone-prone period."
+      ]
+    },
+    {
+      "id": "decisions",
+      "h": "What does the owner do with the readings?",
+      "p": [
+        "Each reading is reported against original thickness and the allowable diminution set by class, with substantial and excessive corrosion marked. The surveyor decides what class requires; the owner decides what else to renew and whether the ship's future justifies the steel. Atlantis does neither and does not estimate remaining life. Until it holds a class approval certificate, its readings inform the owner's planning and are not credited to the class survey.",
+        "For a bulk carrier near the end of her trading life, the early readings from phase one often settle the bigger question. If the steel list is long, the owner may decide on recycling before committing to a dock slot that another ship could use."
+      ]
+    }
+  ],
+  "vessels": [
+    "Capesize, Panamax and Supramax bulk carriers",
+    "Crude oil tankers",
+    "Product tankers",
+    "General cargo and steel product carriers",
+    "Fertiliser and chemical carriers",
+    "Container feeders"
+  ],
+  "codes": [
+    "IACS UR Z10.2 for hull surveys of bulk carriers",
+    "IACS UR Z10.1 and Z10.4 for hull surveys of oil tankers",
+    "SOLAS chapter XI-1 regulation 2 and the ESP Code",
+    "IACS UR Z7 and Z7.1 for general dry cargo ships",
+    "ASTM E797 for manual ultrasonic thickness measurement",
+    "The ship's approved TM plan and class thickness measurement formats"
+  ],
+  "deliverables": [
+    "Phase one summary of suspect plates for the yard's steel estimate",
+    "Full readings in the class TM formats, by strake, plate and frame",
+    "Transverse section sheets with every girth point recorded",
+    "Daily lists of plates at or beyond allowable diminution during the docking",
+    "Confirmation readings on renewed plates and repaired pitting",
+    "Tank sketches with reading positions and the method used at each"
+  ],
+  "faqs": [
+    {
+      "q": "Can renewal survey thickness measurement be done at Hindustan Shipyard in Visakhapatnam?",
+      "a": "Yes. The repair complex docks merchant ships, and the full programme is carried out there once the yard has staged and gas-freed the spaces. Bottom and side shell, transverse sections and the surveyor's close-up areas are all read in dock, with daily lists of suspect plates going to the superintendent and the yard planner."
+    },
+    {
+      "q": "Is it worth gauging at the Vizag anchorage before the docking?",
+      "a": "Usually, because slots at the repair complex are scarce and the yard needs a steel scope early. Ballast tanks, topside and hopper tanks, the deck and any empty holds can be gauged at anchor or at a cargo berth. A berth is easier when weather is poor, since anchorage boarding by launch depends on sea state."
+    },
+    {
+      "q": "Which areas of ore and coal carriers usually show the most wastage here?",
+      "a": "Tank tops and hopper plating under grab work and dense cargo, lower hold frames and their brackets, topside tank sloping plating and hatch coamings. Ballast double bottoms on older ships add general wastage where coating has failed. The programme starts with those areas because they drive most of the steel list."
+    },
+    {
+      "q": "How does the cyclone season affect a Vizag survey gauging job?",
+      "a": "From October to December the port may stop ship movements at short notice, which can hold a ship at anchor or delay her entry into dock. Work inside a docked ship carries on, but anchorage visits and open-deck gauging are planned with more slack in those months."
+    },
+    {
+      "q": "Can cargo tanks on a crude tanker be gauged during discharge at the oil berths?",
+      "a": "No. Crude cargo tanks stay closed to the team until the yard has washed them and a gas-free certificate is in hand, which normally happens in dock. During discharge the team gauges ballast tanks, deck plating and deck piping under the terminal's permit rules, and leaves cargo tank internals for the docking."
+    },
+    {
+      "q": "What does Atlantis need to plan a Visakhapatnam survey gauging?",
+      "a": "The ship's name or IMO number, class society, survey due date, the TM plan, the previous gauging report, and the dock booking or expected cargo call. Email them to info@atlantisndt.com or use the enquiry form; the team will then propose which spaces to read in each phase."
+    }
+  ],
+  "reviewed": "2026-12-22"
+}
