@@ -2165,6 +2165,216 @@
    ],
    "nas410": false,
    "state": "new"
+  },
+  {
+   "slug": "wind-turbine-blade-ndt-training-path",
+   "cluster": "programs",
+   "working_title": "Wind turbine blade NDT: the training path for blade inspection technicians",
+   "queries": [
+    "wind turbine blade inspection training",
+    "wind turbine blade ndt",
+    "blade inspection technician",
+    "wind blade inspection"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-23 (no reports/training-queries file yet; dist was mid-build, so check-topic matched nothing and owners were checked against the built sitemap). 'wind turbine blade inspection' 86i p47.7, 'blade inspection' 80i p43.2, 'wind turbine blade ndt inspection' 79i p30.6, 31 blade queries 403i in total, all landing on inspection blogs at p30-48; nothing answers the technician's training route. SERP: rope-access blade-technician courses, GWO Blade Repair training standard, BINDT wind NDT training news — repair and access schemes, little on NDT method qualification. Angle: separate the access/repair/safety schemes (GWO, rope access) from employer method certification; which methods suit glass/carbon composite blades (VT, tap/UT, phased array, thermography, shearography as specialist) and what a written practice must say for composites; drone visual data review vs hands-on; Atlantis gives method training only, no access, GWO or repair training.",
+   "owners": [
+    "/blog/wind-turbine-blade-inspection-and-monitoring",
+    "/blog/ndt-for-wind-turbine-blade-inspection-an-emerging-market",
+    "/training-guides/composite-ndt-training",
+    "/training-guides/infrared-thermography-training-path",
+    "/consulting/offshore-wind-ndt-consulting-us"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "nuclear-ndt-personnel-qualification",
+   "cluster": "certification",
+   "working_title": "NDT in nuclear plants: CP-189, ASME Section XI Appendix VII and performance demonstration explained for technicians",
+   "queries": [
+    "asme section xi appendix vii",
+    "nuclear ndt certification",
+    "nqa-1 certification ndt",
+    "asme section xi personnel qualification"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-23 (no reports/training-queries file yet; dist was mid-build, so check-topic matched nothing and owners were checked against the built sitemap). 'asme section xi' 216i p11.1 (striking distance), 'nqa-1 certification' 18i p46, 'nqa 1 certification' 17i p44, 15 NQA-1 queries 62i at p26-51; existing NQA-1/Section XI pages are compliance-record and consulting pages, not the technician route. SERP: EPRI, NRC documents and the WNA CORDEL harmonisation report — dense and code-text heavy, nothing a technician can plan from. Angle: why nuclear ISI asks for CP-189 rather than SNT-TC-1A, what Appendix VII adds for UT examiners, where Appendix VIII performance demonstration fits, what NQA-1 is (a QA standard for suppliers, not a personal certificate), how a technician moves from conventional work into nuclear; no hour figures unless read in a named edition; Atlantis makes no Appendix B / NQA-1 supplier claim and offers no PDI.",
+   "owners": [
+    "/compliance/asme-section-xi",
+    "/compliance/asme-nqa-1/personnel-certification-records",
+    "/consulting/nqa-1-nuclear-supplier-ndt-program",
+    "/training-guides/cp-189-practical-examination",
+    "/training-guides/ndt-performance-demonstration-preparation"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "ndt-personnel-requirements-by-code",
+   "cluster": "certification",
+   "working_title": "Which code asks what of NDT personnel: ASME Section V, B31.3, AWS D1.1 and API 1104 compared",
+   "queries": [
+    "aws d1.1 ndt requirements",
+    "asme section v personnel qualification",
+    "b31.3 examiner qualification",
+    "api 1104 ndt personnel"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-23 (no reports/training-queries file yet; dist was mid-build, so check-topic matched nothing and owners were checked against the built sitemap). 'aws d1.1 ndt requirements' 14i p5.4 with 0 clicks; code head terms sit in striking distance ('asme section v' 594i p9.6, 'api 1104' 438i p9.5) but the standards pages explain the code, not who may perform the examination. SERP: AWS Inspection Trends feature on NDE personnel to D1.1/D1.5, ASNT Source excerpts, forum threads — no single side-by-side. Angle: one table of what each code says about the examiner (SNT-TC-1A/CP-189 basis, Level II for evaluation, D1.1 third-party bases, B31.3 'examiner' and owner's Inspector, API 1104 personnel clause), how a written practice covers several codes at once, what auditors check; editions named, clause numbers only where read.",
+   "owners": [
+    "/compliance/aws-d1-1",
+    "/standards/asme-section-v-article-1",
+    "/ndt-written-practice-development",
+    "/training-guides/written-practice-training-section",
+    "/training-guides/ndt-level-ii-duties-and-signoff"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "paut-setup-and-calibration-training",
+   "cluster": "methods",
+   "working_title": "PAUT setup and calibration for trainees: probe and wedge entry, focal laws, wedge delay, ACG/TCG and encoder checks",
+   "queries": [
+    "paut calibration",
+    "paut equipment setup",
+    "phased array wedge delay calibration",
+    "paut acg tcg calibration"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-23 (no reports/training-queries file yet; dist was mid-build, so check-topic matched nothing and owners were checked against the built sitemap). 'paut equipment' 154i p16, 'paut instrument' 45i p23.8, 'paut' 598i p24.8 — equipment-shaped searches with no page showing a trainee how a setup is built and verified; scan plans and the practical exam already have guides. SERP: vendor calibration-wizard blog (Eddyfi), slide decks and an OmniScan training deck — instrument-specific button sequences. Angle: vendor-neutral order of work — probe and wedge parameters, velocity, focal law set (sectorial vs linear), wedge delay, sensitivity (ACG) and TCG across the angle range, encoder calibration, checks before and after the scan, what the written procedure and ASME V Article 4 ask to be recorded (from the edition read), simulator practice; no figures unless read in a named edition.",
+   "owners": [
+    "/training-guides/paut-training-path",
+    "/training-guides/paut-practical-exam-scan-plans",
+    "/blog/iso-18563-paut-equipment-2028",
+    "/paut-level-2-training-course",
+    "/practical-ndt/phased-array-ut-simulator"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "mt-wet-horizontal-bench-training",
+   "cluster": "methods",
+   "working_title": "Wet horizontal MT bench training: head shots, coil shots, current and bath checks",
+   "queries": [
+    "magnetic particle bench",
+    "wet horizontal magnetic particle",
+    "head shot coil shot",
+    "magnetic particle bench unit"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-23 (no reports/training-queries file yet; dist was mid-build, so check-topic matched nothing and owners were checked against the built sitemap). 'magnetic particle bench' 5i p7.6, 'magnetic bench' 1i p8, 'magnetic particle inspection bench unit' 1i p16 — small but at page one with no clicks, landing on a glossary entry; the yoke/prods guide covers field technique only. SERP: equipment brochures (Magnaflux), a DOT report, slide decks — product features rather than operator skill. Angle: setting up head and coil shots, sequence for two-direction coverage, fill factor and coil position, multidirectional benches, bath concentration and contamination checks, UV-A and white-light checks for fluorescent work, recording shots on the technique sheet; current values from the procedure and ASTM E1444/E709, not from memory.",
+   "owners": [
+    "/glossary/magnetic-bench",
+    "/training-guides/mt-yoke-vs-prods-field-technique",
+    "/training-guides/mt-technique-selection-training",
+    "/training-guides/fluorescent-mt-pt-uv-a-inspection-training",
+    "/mt-level-2-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "acfm-training-path",
+   "cluster": "methods",
+   "working_title": "ACFM training path: learning alternating current field measurement after MT and ET",
+   "queries": [
+    "acfm training",
+    "alternating current field measurement",
+    "acfm testing",
+    "acfm certification"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-23 (no reports/training-queries file yet; dist was mid-build, so check-topic matched nothing and owners were checked against the built sitemap). 19i across 10 ACFM queries ('alternating current field measurement' 4i p14.5, 'acfm testing' 3i p47.3, 'propeller acfm' 3i p37); existing ACFM pages sell inspection and define the term, no training route. SERP: OneStopNDT course listings and unrelated 'technician certification' results — no explanation of how ACFM fits a certification scheme. Angle: what ACFM measures (Bx/Bz), why it is used through coatings and subsea, how it relates to ET, how an employer adds it to the written practice under SNT-TC-1A, training and experience set by the written practice, practice on crack specimens; Atlantis method-training scope stated plainly (ACFM is outside the founder's Level III methods).",
+   "owners": [
+    "/inspection/ndt-inspection-services/advanced-ndt/acfm-inspection",
+    "/glossary/alternating-current-field-measurement-acfm",
+    "/eddy-current-testing-training",
+    "/training-guides/eddy-current-surface-probe-training",
+    "/training-guides/guided-wave-training-path"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "ut-instrument-linearity-checks-training",
+   "cluster": "methods",
+   "working_title": "UT instrument checks for trainees: screen height and amplitude control linearity",
+   "queries": [
+    "screen height linearity",
+    "amplitude control linearity",
+    "ultrasonic flaw detector linearity check",
+    "astm e317"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-23 (no reports/training-queries file yet; dist was mid-build, so check-topic matched nothing and owners were checked against the built sitemap). 'astm e317 latest edition' 2i p8 lands on a 2028-dated blog about the standard; no training page shows a trainee how to run and record the checks. SERP: ASTM store and preview listings for E317-21 only — no worked procedure. Angle: what horizontal linearity, screen height linearity and amplitude control linearity show, how ASME Section V Article 4 asks for them (frequency of checks from the edition read), the two-signal method on a block, recording and what to do when an instrument fails, simulator practice; acceptance values only where read in a named edition.",
+   "owners": [
+    "/blog/astm-e317-electronic-characteristics-ut-2028",
+    "/training-guides/ut-dac-tcg-construction-training",
+    "/training-guides/ut-velocity-and-material-calibration",
+    "/standards/asme-section-v-article-4",
+    "/practical-ndt/ultrasonic-testing-simulator"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "ndt-level-ii-vs-api-inspector-certification",
+   "cluster": "certification",
+   "working_title": "NDT Level II vs API inspector certification: different jobs, different rules, and how they combine",
+   "queries": [
+    "ndt level 2 vs api 510",
+    "asnt level ii vs api inspector",
+    "difference between ndt technician and api inspector",
+    "ndt level 2 or api 570"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-23 (no reports/training-queries file yet; dist was mid-build, so check-topic matched nothing and owners were checked against the built sitemap). Conversational query 'practical difference between holding an asnt ndt level ii and holding a code inspector certification like a pressure vessel or piping inspector cert' 93i p26.5 (0 clicks), plus related prompts at p38-57 (41i, 34i, 24i). SERP: ASNT career pages, Rigzone and UTI career articles, AWS 'complementary certifications' — each covers one credential, none compares duties. Angle: employer certification (SNT-TC-1A) vs API ICP individual certification, who signs what (Level II accepts/rejects NDT results, the API inspector decides on intervals and fitness for continued service), eligibility overlap, which to earn first for a refinery career; Atlantis offers Level II training and API exam prep, API certifies.",
+   "owners": [
+    "/training-guides/ndt-knowledge-for-api-inspector-exams",
+    "/api-inspection/asme-authorized-inspector-vs-api-inspector",
+    "/api-inspector-guide",
+    "/api-510-training",
+    "/ndt-level-2-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "refinery-inspector-certification-roadmap",
+   "cluster": "certification",
+   "working_title": "Refinery and petrochemical inspector certifications: what contracts ask for and in what order to earn them",
+   "queries": [
+    "inspector certifications refinery",
+    "what certifications do inspectors need in oil and gas",
+    "most respected inspection certifications petrochemical",
+    "oil and gas inspector certifications"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-23 (no reports/training-queries file yet; dist was mid-build, so check-topic matched nothing and owners were checked against the built sitemap). Prompts 'what inspector certifications are oil majors and big midstream operators actually requiring on contracts in 2026' 76i p18.7, 'what certifications do inspectors typically need to work in oil and gas refineries in the us' 24i p57.5, 'most respected inspection certifications … petrochemicals and refining' 20i p44.8 — no clicks, no page aimed at the career-planning reader. SERP: API ICP pages, Rigzone Q&A, resumes and contractor credential notices. Angle: map the common contract asks (NDT Level II by method, AWS CWI, API 510/570/653, API 577/571/580 supplements, site safety cards) to job roles, a sensible order by experience, what operators verify (API lookup, certification files); no claims about what named operators require.",
+   "owners": [
+    "/training-guides/inspector-competency-ladder",
+    "/ndt-certification-guide",
+    "/api-inspector-guide",
+    "/aws-cwi-training",
+    "/training-guides/cwi-vs-ndt-level-ii-for-welders"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "ut-austenitic-and-dissimilar-weld-training",
+   "cluster": "methods",
+   "working_title": "UT of austenitic and dissimilar metal welds: why it is harder and how trainees learn it",
+   "queries": [
+    "ultrasonic testing austenitic welds",
+    "dissimilar metal weld ultrasonic testing",
+    "refracted longitudinal wave probe",
+    "coarse grain ultrasonic inspection"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-23 (no reports/training-queries file yet; dist was mid-build, so check-topic matched nothing and owners were checked against the built sitemap). Thin direct demand ('inspection of dissimilar metal' 1i p40) but the ut-wave-modes and angle-beam guides stop at carbon steel and stainless/duplex work recurs in the industry pages. SERP: Evident application notes, NRC and OSTI research, patents — equipment- and research-led, nothing for a Level II learning the skill. Angle: coarse grain and anisotropy, beam skew and attenuation, refracted longitudinal (TRL) dual probes vs shear waves, reference blocks made from the same weld procedure, when PAUT or an extra performance demonstration is asked for, practice plan; values from the procedure only.",
+   "owners": [
+    "/training-guides/ut-angle-beam-skills-training",
+    "/training-guides/ut-weld-scanning-patterns-training",
+    "/training-guides/ut-attenuation-measurement-training",
+    "/ut-level-2-training",
+    "/training-guides/paut-training-path"
+   ],
+   "nas410": false,
+   "state": "new"
   }
  ]
 }
