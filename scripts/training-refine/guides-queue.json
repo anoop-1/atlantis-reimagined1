@@ -2375,6 +2375,209 @@
    ],
    "nas410": false,
    "state": "new"
+  },
+  {
+   "slug": "rt-principles-for-trainees",
+   "cluster": "methods",
+   "working_title": "Radiographic testing principles for trainees: how a radiograph forms and what the exams ask",
+   "queries": [
+    "rt principle",
+    "principle of radiographic testing",
+    "rt principle in ndt",
+    "how radiography works ndt"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-24 (no reports/training-queries file yet). 'rt principle' 33i p14.5, 'principle of radiographic testing' 8i p33.1, 'rt principle in ndt' 7i p3.9 (2 clicks) — check-topic: no page carries 'principle' for RT; the RT complete guide is a method overview. SERP: ASNT and TWI one-screen definitions, Wikipedia, university slide PDFs, Scribd notes — nothing that walks a Level I/II trainee through differential absorption, the inverse square law, film/detector response, contrast and definition as one chain. Angle: the physics chain from source to image as a trainee is examined on it (X-ray vs gamma generation, attenuation and thickness/density, scatter, subject vs film contrast, geometric unsharpness, IQI sensitivity), a worked density/contrast example, common general-exam traps; link the existing exposure, HVL and unsharpness guides for the maths; no US radiography offer (Atlantis teaches RT theory only).",
+   "owners": [
+    "/blog/radiographic-testing-complete-guide",
+    "/rt-level-2-training",
+    "/training-guides/rt-exposure-calculation-training",
+    "/training-guides/rt-geometric-unsharpness-training",
+    "/radiation-safety-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "eddy-current-principles-for-trainees",
+   "cluster": "methods",
+   "working_title": "Eddy current testing principles for trainees: induction, lift-off, skin depth and fill factor",
+   "queries": [
+    "eddy current testing principle",
+    "principles of eddy current testing",
+    "basic principles of eddy current inspection",
+    "eddy current theory for level 2"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-24 (no reports/training-queries file yet). 'eddy current testing principle' 16i p44.9, 'basic principles of eddy current inspection' 5i p44, 'principles of eddy current testing' 5i p40 — the ET complete guide (blog) gets these queries at p40+ because it is a method/service overview. SERP: TWI FAQ on factors affecting eddy currents, Wikipedia, MDPI/PMC review papers and theses — academic or one-paragraph; nothing structured for a trainee. Angle: Faraday and Lenz in plain steps, what changes coil impedance (conductivity, permeability, lift-off, fill factor, edge effect), standard depth of penetration with a worked calculation, why frequency is the main control, how each principle shows up on the impedance plane and in the practical exam; hand detailed impedance-plane and probe work to the existing guides; ET is outside the founder's Level III methods, so say ET content is approved by the employer's ET Level III.",
+   "owners": [
+    "/blog/eddy-current-testing-complete-guide",
+    "/training-guides/eddy-current-impedance-plane-training",
+    "/training-guides/eddy-current-surface-probe-training",
+    "/et-level-2-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "lamb-waves-and-dispersion-for-trainees",
+   "cluster": "methods",
+   "working_title": "Lamb waves and dispersion curves explained for UT and guided wave trainees",
+   "queries": [
+    "lamb waves",
+    "lamb wave modes",
+    "dispersion curves guided waves",
+    "plate waves ultrasonic"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-24 (no reports/training-queries file yet). 'lamb waves' 1,333i at p9.0 with 0 clicks (biggest striking-distance query in the 2026-12-10 report), currently served by /glossary/lamb-wave, a short definition. SERP: Wikipedia, Insight journal paper on dispersion, TU Delft/DLR/Imperial theses, patents — all research-grade. Angle: a trainee-level explanation that does not compete with the glossary definition: symmetric vs antisymmetric modes, why plate thickness × frequency sets which modes exist, reading a group-velocity dispersion curve step by step, why guided wave screening picks low-dispersion torsional/longitudinal modes in pipe, where Lamb waves show up as unwanted signals in thin-plate contact UT; link the glossary for the definition and the guided wave path for the job.",
+   "owners": [
+    "/glossary/lamb-wave",
+    "/guided-wave-testing",
+    "/training-guides/guided-wave-training-path",
+    "/ut-level-2-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "pipeline-operator-qualification-vs-ndt-certification",
+   "cluster": "certification",
+   "working_title": "Pipeline operator qualification (OQ) vs NDT certification: what a pipeline NDT technician needs",
+   "queries": [
+    "asme b31q pipeline personnel qualification",
+    "pipeline operator qualification ndt",
+    "oq vs snt-tc-1a",
+    "49 cfr 192 subpart n covered tasks ndt"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-24 (no reports/training-queries file yet). 'asme b31q pipeline personnel qualification' 16i p60.2 on /api-inspection/asme-b31q-pipeline-personnel-qualification (a code explainer, not a technician guide). SERP: eCFR 49 CFR 192 Subpart N and 195 Subpart G, Cornell LII, ASNT Materials Evaluation articles — regulation text, no plain answer to 'does my Level II UT cover my OQ?'. Angle: OQ qualifies a person for a covered task (evaluate, abnormal operating conditions) while SNT-TC-1A certifies NDT method competence; where they overlap on digs, girth welds and ILI verification; how operators and contractors document both; what auditors (PHMSA, state) ask for; table of common NDT-related covered tasks described generally (no invented task numbers); Atlantis trains NDT, does not run OQ evaluations.",
+   "owners": [
+    "/api-inspection/asme-b31q-pipeline-personnel-qualification",
+    "/pipeline-inspection-services",
+    "/snt-tc-1a-certification",
+    "/training-guides/certifying-contract-ndt-technicians"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "corrosion-mapping-training-path",
+   "cluster": "methods",
+   "working_title": "Corrosion mapping training: from UT thickness to encoded C-scan mapping",
+   "queries": [
+    "corrosion mapping training",
+    "corrosion mapping operator",
+    "automated corrosion mapping",
+    "paut corrosion mapping course"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-24 (no reports/training-queries file yet). 'corrosion mapping' 97i p27.9, 'corrosion mapping services' 26i p11, 'automated corrosion mapping' 21i p21.7, 'hull corrosion mapping' 15i p22.6 — the queries land on /corrosion-mapping (service) and the multi-method blog; no page tells a technician how to get there. SERP for operator training: vendor product classes (Eddyfi RMS PA academy), Australian/PCN scheme syllabi, an AMPP corrosion course — product- or scheme-led. Angle: the skill ladder (thickness gauging → manual A/B-scan grid → encoded single-element or PAUT C-scan), what the employer's written practice should require before a mapping technician signs data, scanner set-up, encoder calibration, gate and colour-palette choices, data-quality checks, common errors; no scheme training offer (PCN/ISO 9712 only as comparison).",
+   "owners": [
+    "/corrosion-mapping",
+    "/blog/corrosion-mapping-with-multiple-ndt-methods",
+    "/training-guides/ut-thickness-on-corroded-surfaces",
+    "/training-guides/paut-training-path"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "asnt-accp-retirement-what-it-means",
+   "cluster": "certification",
+   "working_title": "ASNT ACCP retirement: what it means for ACCP Level II and III holders and their employers",
+   "queries": [
+    "asnt accp",
+    "accp level 2",
+    "accp ndt",
+    "accp certification"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-24 (no reports/training-queries file yet). 'asnt accp' 34i p8.1, 'accp level 2' 31i p5.8 (1 click), 'accp ndt' 26i p9.0, 'asnt accp level 2' 13i p8.3, 'accp certification' 10i p1.4 (0 clicks) — the only owner, /asnt-ndt-level-ii-exam-prep, mentions ACCP in passing. SERP: ASNT announcement on the ACCP and CWI/SCWI update, ASNT ACCP recertification page, AWS forum threads, O*NET listings of ACCP certifications still live. Angle: what ACCP was, the retirement timeline (last active certifications expire in 2029 per ASNT, Aug 2026 — re-verify), what an ACCP card still proves until expiry, what employers must do in their written practice (employer certification under SNT-TC-1A or CP-189 continues), how ASNT's other programmes relate (comparison only, no ISO 9712/ASNT 9712 training offer).",
+   "owners": [
+    "/asnt-ndt-level-ii-exam-prep",
+    "/asnt-certification",
+    "/training-guides/snt-tc-1a-recertification-by-examination",
+    "/training-guides/transferring-ndt-certification-to-new-employer"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "asnt-level-iii-exam-booking-and-scheduling",
+   "cluster": "certification",
+   "working_title": "Booking the ASNT NDT Level III exams: application, scheduling windows and exam-day steps",
+   "queries": [
+    "asnt level 3 exam schedule 2026",
+    "asnt level iii exam dates",
+    "how to book asnt level 3 exam",
+    "asnt level iii pearson vue"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-24 (no reports/training-queries file yet). 'asnt level 3 exam schedule 2026' 91i p7.5 with 0 clicks — check-topic: no page carries 'exam schedule' for ASNT Level III; the Basic/method exam-prep pages cover content, not booking. SERP: ASNT certification pages, Pearson VUE's ASNT page (the delivery provider shown in results — confirm on asnt.org whether Level III runs at Pearson VUE or another provider before writing), exam-prep blogs and docsity question dumps. Angle: application and eligibility approval, the eligibility window, choosing Basic + method order, booking a test centre seat, what to bring, results and retake waits, recertification later — every number taken from ASNT's current pages or left out; Atlantis offers exam-prep training, ASNT administers and certifies.",
+   "owners": [
+    "/asnt-level-iii-basic-exam-prep",
+    "/asnt-level-iii-training",
+    "/training-guides/level-iii-method-examination",
+    "/training-guides/asnt-level-iii-refresher-study-plan"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "ut-indication-characterization-training",
+   "cluster": "methods",
+   "working_title": "Characterising UT indications: telling cracks, porosity, slag and geometry apart",
+   "queries": [
+    "ultrasonic testing defects",
+    "type of defect in ultrasonic testing",
+    "ut defect signals",
+    "ut indication characterization"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-24 (no reports/training-queries file yet). 'ultrasonic testing defects' 54i p20.6, 'type of defect in ultrasonic testing' 8i p15.6, 'ut defect signals' 6i p10.5 — no page carries these words; existing guides cover sizing, DAC/TCG and scan presentations but not echo characterisation. SERP: FAA AC 43-7, NRC/IAEA and DOT research reports, Evident glossary — reference-grade, nothing teaching a Level II to read echo dynamics. Angle: planar vs volumetric reflectors, echo-dynamic patterns while orbiting, swivelling and moving the probe, multi-angle response, mode-converted and geometric signals (root, cap, counterbore, mismatch), a decision table, practice drill on known-defect specimens; acceptance decided by the code, not by the shape alone.",
+   "owners": [
+    "/training-guides/ut-flaw-sizing-training",
+    "/training-guides/weld-discontinuity-recognition-training",
+    "/training-guides/ut-a-b-c-scan-presentations-training",
+    "/training-guides/ut-dac-tcg-construction-training",
+    "/ut-level-2-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "casting-and-forging-discontinuities-for-trainees",
+   "cluster": "methods",
+   "working_title": "Casting and forging discontinuities for NDT trainees: what forms where and which method finds it",
+   "queries": [
+    "forging lap defect",
+    "seam defect in forging",
+    "casting discontinuities ndt",
+    "lap defect in forging"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-24 (no reports/training-queries file yet). 'seam defect in forging' 21i p4.1 (0 clicks), 'forging lap defect' 20i p9.2, 'forging lap' 18i p8.9, 'lap defect in forging' 7i p6.4, 'nde aerospace forgings' 19i p49.4 — owner /blog/forging-defect-detection-and-assessment is an assessment piece; the inherent/primary-processing discontinuities trainees are examined on (Level II specific/general, Level III Basic materials section) have no page. SERP: Eddyfi/Zetec/Evident forging UT application notes, NASA and NRC reports, exam-prep study guides — equipment- or exam-dump led. Angle: ingot → casting → forging → rolling chain, discontinuity by stage (pipe, segregation, shrinkage, gas porosity, cold shut, hot tear, laps, seams, bursts, flakes), orientation and which method finds each (table), worked examples; link the castings/forgings service pages for the work itself.",
+   "owners": [
+    "/blog/forging-defect-detection-and-assessment",
+    "/ultrasonic-testing-castings-forgings",
+    "/magnetic-particle-inspection-castings-forgings",
+    "/training-guides/weld-discontinuity-recognition-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "surface-and-subsurface-discontinuities-by-method",
+   "cluster": "methods",
+   "working_title": "Surface vs subsurface discontinuities: which NDT method detects what, and why",
+   "queries": [
+    "surface breaking discontinuities",
+    "surface breaking defects",
+    "subsurface discontinuities ndt",
+    "which ndt method detects subsurface defects"
+   ],
+   "angle": "Data: _audit-all-queries (2026-09 snapshot) + reports/seo-trends-2026-12-10 + WebSearch 2026-12-24 (no reports/training-queries file yet). 'surface breaking discontinuities' 21i p32.1, 'surface breaking defects' 10i p7.9 — owners are /blog/surface-breaking-crack-detection-comprehensive-methods (crack detection methods for engineers) and /blog/subsurface-defect-detection-with-advanced-ut (advanced UT). SERP: method overviews from labs and vendors; general-exam questions on method capability are scattered. Angle: the trainee/general-exam view — what 'surface', 'near-surface' and 'subsurface' mean for each method (PT, MT AC vs DC, ET, UT, RT, VT), the physics limit for each, orientation effects, a capability table, typical exam questions and traps; links the method-choice and MT vs PT guides instead of repeating them.",
+   "owners": [
+    "/blog/surface-breaking-crack-detection-comprehensive-methods",
+    "/blog/subsurface-defect-detection-with-advanced-ut",
+    "/training-guides/mt-vs-pt-training",
+    "/training-guides/ndt-general-examination",
+    "/training-guides/which-ndt-method-to-learn-by-industry"
+   ],
+   "nas410": false,
+   "state": "new"
   }
  ]
 }
