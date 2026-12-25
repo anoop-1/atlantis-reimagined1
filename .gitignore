@@ -99,3 +99,6 @@ __pycache__/
 
 # 2026-11-17 GSC/GA4 raw pulls (seo-trends-pull.py); commit only reports/seo-trends-*.json
 scripts/seo-trends-raw/
+
+# Files written by `vercel env pull` hold real values
+.vercel*.env
