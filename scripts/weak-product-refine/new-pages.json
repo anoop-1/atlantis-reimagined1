@@ -1,0 +1,1355 @@
+{
+ "note": "200+ NEW pages (owner 2026-12-25). Done = record has \"reviewed\". group = one writer.",
+ "pages": [
+  {
+   "path": "/ndt-erp-kentucky",
+   "product": "erp",
+   "kind": "place",
+   "group": "E1"
+  },
+  {
+   "path": "/ndt-erp-tennessee",
+   "product": "erp",
+   "kind": "place",
+   "group": "E1"
+  },
+  {
+   "path": "/ndt-erp-mississippi",
+   "product": "erp",
+   "kind": "place",
+   "group": "E1"
+  },
+  {
+   "path": "/ndt-erp-alabama",
+   "product": "erp",
+   "kind": "place",
+   "group": "E1"
+  },
+  {
+   "path": "/ndt-erp-georgia",
+   "product": "erp",
+   "kind": "place",
+   "group": "E1"
+  },
+  {
+   "path": "/ndt-erp-oklahoma",
+   "product": "erp",
+   "kind": "place",
+   "group": "E2"
+  },
+  {
+   "path": "/ndt-erp-kansas",
+   "product": "erp",
+   "kind": "place",
+   "group": "E2"
+  },
+  {
+   "path": "/ndt-erp-missouri",
+   "product": "erp",
+   "kind": "place",
+   "group": "E2"
+  },
+  {
+   "path": "/ndt-erp-minnesota",
+   "product": "erp",
+   "kind": "place",
+   "group": "E2"
+  },
+  {
+   "path": "/ndt-erp-wisconsin",
+   "product": "erp",
+   "kind": "place",
+   "group": "E2"
+  },
+  {
+   "path": "/ndt-erp-indiana",
+   "product": "erp",
+   "kind": "place",
+   "group": "E3"
+  },
+  {
+   "path": "/ndt-erp-maryland",
+   "product": "erp",
+   "kind": "place",
+   "group": "E3"
+  },
+  {
+   "path": "/ndt-erp-new-jersey",
+   "product": "erp",
+   "kind": "place",
+   "group": "E3"
+  },
+  {
+   "path": "/ndt-erp-connecticut",
+   "product": "erp",
+   "kind": "place",
+   "group": "E3"
+  },
+  {
+   "path": "/ndt-erp-massachusetts",
+   "product": "erp",
+   "kind": "place",
+   "group": "E3"
+  },
+  {
+   "path": "/ndt-erp-utah",
+   "product": "erp",
+   "kind": "place",
+   "group": "E4"
+  },
+  {
+   "path": "/ndt-erp-wyoming",
+   "product": "erp",
+   "kind": "place",
+   "group": "E4"
+  },
+  {
+   "path": "/ndt-erp-montana",
+   "product": "erp",
+   "kind": "place",
+   "group": "E4"
+  },
+  {
+   "path": "/ndt-erp-washington-state",
+   "product": "erp",
+   "kind": "place",
+   "group": "E4"
+  },
+  {
+   "path": "/ndt-erp-oregon",
+   "product": "erp",
+   "kind": "place",
+   "group": "E4"
+  },
+  {
+   "path": "/ndt-erp-arizona",
+   "product": "erp",
+   "kind": "place",
+   "group": "E5"
+  },
+  {
+   "path": "/ndt-erp-virginia",
+   "product": "erp",
+   "kind": "place",
+   "group": "E5"
+  },
+  {
+   "path": "/ndt-erp-south-carolina",
+   "product": "erp",
+   "kind": "place",
+   "group": "E5"
+  },
+  {
+   "path": "/ndt-erp-red-deer",
+   "product": "erp",
+   "kind": "place",
+   "group": "E5"
+  },
+  {
+   "path": "/ndt-erp-grande-prairie",
+   "product": "erp",
+   "kind": "place",
+   "group": "E5"
+  },
+  {
+   "path": "/ndt-erp-finland",
+   "product": "erp",
+   "kind": "place",
+   "group": "E6"
+  },
+  {
+   "path": "/ndt-erp-austria",
+   "product": "erp",
+   "kind": "place",
+   "group": "E6"
+  },
+  {
+   "path": "/ndt-erp-switzerland",
+   "product": "erp",
+   "kind": "place",
+   "group": "E6"
+  },
+  {
+   "path": "/ndt-erp-czech-republic",
+   "product": "erp",
+   "kind": "place",
+   "group": "E6"
+  },
+  {
+   "path": "/ndt-erp-romania",
+   "product": "erp",
+   "kind": "place",
+   "group": "E6"
+  },
+  {
+   "path": "/ndt-erp-portugal",
+   "product": "erp",
+   "kind": "place",
+   "group": "E7"
+  },
+  {
+   "path": "/ndt-erp-croatia",
+   "product": "erp",
+   "kind": "place",
+   "group": "E7"
+  },
+  {
+   "path": "/ndt-erp-hungary",
+   "product": "erp",
+   "kind": "place",
+   "group": "E7"
+  },
+  {
+   "path": "/ndt-erp-wales",
+   "product": "erp",
+   "kind": "place",
+   "group": "E7"
+  },
+  {
+   "path": "/ndt-erp-northern-ireland",
+   "product": "erp",
+   "kind": "place",
+   "group": "E7"
+  },
+  {
+   "path": "/ndt-erp-china",
+   "product": "erp",
+   "kind": "place",
+   "group": "E8"
+  },
+  {
+   "path": "/ndt-erp-mexico",
+   "product": "erp",
+   "kind": "place",
+   "group": "E8"
+  },
+  {
+   "path": "/ndt-erp-chile",
+   "product": "erp",
+   "kind": "place",
+   "group": "E8"
+  },
+  {
+   "path": "/ndt-erp-peru",
+   "product": "erp",
+   "kind": "place",
+   "group": "E8"
+  },
+  {
+   "path": "/digital-twin-georgia",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D1"
+  },
+  {
+   "path": "/digital-twin-alabama",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D1"
+  },
+  {
+   "path": "/digital-twin-mississippi",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D1"
+  },
+  {
+   "path": "/digital-twin-tennessee",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D1"
+  },
+  {
+   "path": "/digital-twin-kentucky",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D1"
+  },
+  {
+   "path": "/digital-twin-oklahoma",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D2"
+  },
+  {
+   "path": "/digital-twin-kansas",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D2"
+  },
+  {
+   "path": "/digital-twin-missouri",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D2"
+  },
+  {
+   "path": "/digital-twin-arkansas",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D2"
+  },
+  {
+   "path": "/digital-twin-iowa",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D2"
+  },
+  {
+   "path": "/digital-twin-indiana",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D3"
+  },
+  {
+   "path": "/digital-twin-minnesota",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D3"
+  },
+  {
+   "path": "/digital-twin-wisconsin",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D3"
+  },
+  {
+   "path": "/digital-twin-new-jersey",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D3"
+  },
+  {
+   "path": "/digital-twin-virginia",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D3"
+  },
+  {
+   "path": "/digital-twin-utah",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D4"
+  },
+  {
+   "path": "/digital-twin-wyoming",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D4"
+  },
+  {
+   "path": "/digital-twin-montana",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D4"
+  },
+  {
+   "path": "/digital-twin-new-mexico",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D4"
+  },
+  {
+   "path": "/digital-twin-washington-state",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D4"
+  },
+  {
+   "path": "/digital-twin-west-virginia",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D5"
+  },
+  {
+   "path": "/digital-twin-south-carolina",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D5"
+  },
+  {
+   "path": "/digital-twin-british-columbia",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D5"
+  },
+  {
+   "path": "/digital-twin-saskatchewan",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D5"
+  },
+  {
+   "path": "/digital-twin-manitoba",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D5"
+  },
+  {
+   "path": "/digital-twin-quebec",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D6"
+  },
+  {
+   "path": "/digital-twin-new-brunswick",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D6"
+  },
+  {
+   "path": "/digital-twin-nova-scotia",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D6"
+  },
+  {
+   "path": "/digital-twin-newfoundland-and-labrador",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D6"
+  },
+  {
+   "path": "/digital-twin-mexico",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D6"
+  },
+  {
+   "path": "/digital-twin-poland",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D7"
+  },
+  {
+   "path": "/digital-twin-sweden",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D7"
+  },
+  {
+   "path": "/digital-twin-denmark",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D7"
+  },
+  {
+   "path": "/digital-twin-ireland",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D7"
+  },
+  {
+   "path": "/digital-twin-finland",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D7"
+  },
+  {
+   "path": "/digital-twin-queensland",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D8"
+  },
+  {
+   "path": "/digital-twin-western-australia",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D8"
+  },
+  {
+   "path": "/digital-twin-victoria-australia",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D8"
+  },
+  {
+   "path": "/digital-twin-new-south-wales",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D8"
+  },
+  {
+   "path": "/digital-twin-portugal",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D8"
+  },
+  {
+   "path": "/digital-twin-romania",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D8"
+  },
+  {
+   "path": "/digital-twin-chile",
+   "product": "digital-twin",
+   "kind": "place",
+   "group": "D8"
+  },
+  {
+   "path": "/ndt-reporting-texas",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R1"
+  },
+  {
+   "path": "/ndt-reporting-louisiana",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R1"
+  },
+  {
+   "path": "/ndt-reporting-oklahoma",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R1"
+  },
+  {
+   "path": "/ndt-reporting-alabama",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R1"
+  },
+  {
+   "path": "/ndt-reporting-georgia",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R1"
+  },
+  {
+   "path": "/ndt-reporting-california",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R2"
+  },
+  {
+   "path": "/ndt-reporting-washington-state",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R2"
+  },
+  {
+   "path": "/ndt-reporting-new-jersey",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R2"
+  },
+  {
+   "path": "/ndt-reporting-pennsylvania",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R2"
+  },
+  {
+   "path": "/ndt-reporting-ohio",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R3"
+  },
+  {
+   "path": "/ndt-reporting-michigan",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R3"
+  },
+  {
+   "path": "/ndt-reporting-illinois",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R3"
+  },
+  {
+   "path": "/ndt-reporting-ontario",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R3"
+  },
+  {
+   "path": "/ndt-reporting-quebec",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R3"
+  },
+  {
+   "path": "/ndt-reporting-alberta",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R4"
+  },
+  {
+   "path": "/ndt-reporting-british-columbia",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R4"
+  },
+  {
+   "path": "/ndt-reporting-scotland",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R4"
+  },
+  {
+   "path": "/ndt-reporting-ireland",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R4"
+  },
+  {
+   "path": "/ndt-reporting-poland",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R5"
+  },
+  {
+   "path": "/ndt-reporting-western-australia",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R5"
+  },
+  {
+   "path": "/ndt-reporting-queensland",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R5"
+  },
+  {
+   "path": "/ndt-reporting-hong-kong",
+   "product": "reporting",
+   "kind": "place",
+   "group": "R5"
+  },
+  {
+   "path": "/consulting/ndt-consulting-minneapolis",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C1"
+  },
+  {
+   "path": "/consulting/ndt-consulting-portland",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C1"
+  },
+  {
+   "path": "/consulting/ndt-consulting-boston",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C1"
+  },
+  {
+   "path": "/consulting/ndt-consulting-richmond",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C1"
+  },
+  {
+   "path": "/consulting/ndt-consulting-albuquerque",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C1"
+  },
+  {
+   "path": "/ndt-consulting-kitimat",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C2"
+  },
+  {
+   "path": "/ndt-consulting-sudbury",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C2"
+  },
+  {
+   "path": "/ndt-consulting-red-deer",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C2"
+  },
+  {
+   "path": "/ndt-consulting-winnipeg",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C2"
+  },
+  {
+   "path": "/ndt-consulting-finland",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C3"
+  },
+  {
+   "path": "/ndt-consulting-austria",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C3"
+  },
+  {
+   "path": "/ndt-consulting-switzerland",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C3"
+  },
+  {
+   "path": "/ndt-consulting-czech-republic",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C3"
+  },
+  {
+   "path": "/ndt-consulting-romania",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C3"
+  },
+  {
+   "path": "/ndt-consulting-portugal",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C3"
+  },
+  {
+   "path": "/ndt-consulting-mexico",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C3"
+  },
+  {
+   "path": "/erp/guides/ndt-change-orders-and-extra-work",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G1"
+  },
+  {
+   "path": "/erp/guides/ndt-standby-and-wait-time-billing",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G1"
+  },
+  {
+   "path": "/erp/guides/ndt-subcontractor-management",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G1"
+  },
+  {
+   "path": "/erp/guides/ndt-turnaround-crew-planning",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G1"
+  },
+  {
+   "path": "/erp/guides/ndt-prevailing-wage-and-union-timesheets",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G1"
+  },
+  {
+   "path": "/erp/guides/ndt-month-end-close",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G2"
+  },
+  {
+   "path": "/erp/guides/ndt-retention-and-payment-terms",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G2"
+  },
+  {
+   "path": "/erp/guides/ndt-multi-branch-company-management",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G2"
+  },
+  {
+   "path": "/erp/guides/ndt-company-kpis",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G2"
+  },
+  {
+   "path": "/erp/guides/ndt-job-safety-paperwork",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G2"
+  },
+  {
+   "path": "/erp/guides/ndt-consumables-inventory-control",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G3"
+  },
+  {
+   "path": "/erp/guides/ndt-proposal-and-estimating-process",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G3"
+  },
+  {
+   "path": "/erp/guides/ndt-master-service-agreement-rate-schedules",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G3"
+  },
+  {
+   "path": "/erp/guides/ndt-client-prequalification-records",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G3"
+  },
+  {
+   "path": "/erp/guides/ndt-company-sale-due-diligence-records",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G3"
+  },
+  {
+   "path": "/erp/guides/ndt-erp-data-migration",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G4"
+  },
+  {
+   "path": "/erp/guides/ndt-erp-field-adoption",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G4"
+  },
+  {
+   "path": "/erp/guides/ndt-erp-implementation-project-plan",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G4"
+  },
+  {
+   "path": "/erp/guides/ndt-project-manager-role",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G4"
+  },
+  {
+   "path": "/erp/guides/ndt-nonconformance-and-corrective-action",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G4"
+  },
+  {
+   "path": "/erp/guides/first-software-for-a-small-ndt-company",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G5"
+  },
+  {
+   "path": "/erp/guides/ndt-vehicle-and-equipment-fleet-management",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G5"
+  },
+  {
+   "path": "/erp/guides/ndt-work-order-lifecycle",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G5"
+  },
+  {
+   "path": "/erp/guides/ndt-fixed-price-vs-time-and-material",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G5"
+  },
+  {
+   "path": "/erp/guides/ndt-cash-flow-management",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G6"
+  },
+  {
+   "path": "/erp/guides/ndt-capacity-planning",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G6"
+  },
+  {
+   "path": "/erp/guides/ndt-record-retention-periods",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G6"
+  },
+  {
+   "path": "/erp/guides/weld-map-and-ndt-traceability-records",
+   "product": "erp",
+   "kind": "guide",
+   "group": "G6"
+  },
+  {
+   "path": "/erp/apps/project/usa",
+   "product": "erp",
+   "kind": "module",
+   "group": "M1"
+  },
+  {
+   "path": "/erp/apps/project/canada",
+   "product": "erp",
+   "kind": "module",
+   "group": "M1"
+  },
+  {
+   "path": "/erp/apps/timesheets/usa",
+   "product": "erp",
+   "kind": "module",
+   "group": "M1"
+  },
+  {
+   "path": "/erp/apps/timesheets/canada",
+   "product": "erp",
+   "kind": "module",
+   "group": "M1"
+  },
+  {
+   "path": "/erp/apps/crm/usa",
+   "product": "erp",
+   "kind": "module",
+   "group": "M2"
+  },
+  {
+   "path": "/erp/apps/crm/canada",
+   "product": "erp",
+   "kind": "module",
+   "group": "M2"
+  },
+  {
+   "path": "/erp/apps/inventory/usa",
+   "product": "erp",
+   "kind": "module",
+   "group": "M2"
+  },
+  {
+   "path": "/erp/apps/inventory/canada",
+   "product": "erp",
+   "kind": "module",
+   "group": "M2"
+  },
+  {
+   "path": "/erp/apps/maintenance/usa",
+   "product": "erp",
+   "kind": "module",
+   "group": "M3"
+  },
+  {
+   "path": "/erp/apps/maintenance/canada",
+   "product": "erp",
+   "kind": "module",
+   "group": "M3"
+  },
+  {
+   "path": "/erp/apps/expenses/usa",
+   "product": "erp",
+   "kind": "module",
+   "group": "M3"
+  },
+  {
+   "path": "/erp/apps/expenses/canada",
+   "product": "erp",
+   "kind": "module",
+   "group": "M3"
+  },
+  {
+   "path": "/blog/what-data-do-you-need-to-build-a-digital-twin-of-a-plant",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T1"
+  },
+  {
+   "path": "/blog/digital-twin-cml-management-for-piping-circuits",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T1"
+  },
+  {
+   "path": "/blog/digital-twin-for-tank-floor-corrosion-mapping-data",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T1"
+  },
+  {
+   "path": "/blog/point-cloud-to-digital-twin-inspection-workflow",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T1"
+  },
+  {
+   "path": "/blog/digital-twin-equipment-hierarchy-and-tag-naming",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T2"
+  },
+  {
+   "path": "/blog/digital-twin-pilot-project-scope-and-acceptance",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T2"
+  },
+  {
+   "path": "/blog/digital-twin-inspection-history-migration-from-paper-records",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T2"
+  },
+  {
+   "path": "/blog/digital-twin-for-boiler-tube-inspection-data",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T2"
+  },
+  {
+   "path": "/blog/digital-twin-for-water-and-wastewater-treatment-plants",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T3"
+  },
+  {
+   "path": "/blog/digital-twin-for-bridge-inspection-data",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T3"
+  },
+  {
+   "path": "/blog/digital-twin-for-pulp-and-paper-mill-inspection",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T3"
+  },
+  {
+   "path": "/blog/digital-twin-for-mineral-processing-plants",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T3"
+  },
+  {
+   "path": "/blog/digital-twin-governance-who-owns-the-asset-model",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T4"
+  },
+  {
+   "path": "/blog/digital-twin-for-marine-terminals-and-jetties",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T4"
+  },
+  {
+   "path": "/blog/digital-twin-for-chimneys-stacks-and-cooling-towers",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T4"
+  },
+  {
+   "path": "/blog/digital-twin-for-chemical-plant-mechanical-integrity",
+   "product": "digital-twin",
+   "kind": "blog",
+   "group": "T4"
+  },
+  {
+   "path": "/blog/ndt-report-review-and-approval-workflow",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S1"
+  },
+  {
+   "path": "/blog/ndt-report-corrections-and-reissue",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S1"
+  },
+  {
+   "path": "/blog/ndt-report-numbering-and-revision-control",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S1"
+  },
+  {
+   "path": "/blog/why-clients-reject-ndt-reports",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S1"
+  },
+  {
+   "path": "/blog/how-to-shorten-ndt-report-turnaround-time",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S2"
+  },
+  {
+   "path": "/blog/field-data-to-ndt-report-workflow",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S2"
+  },
+  {
+   "path": "/blog/photo-evidence-in-ndt-reports",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S2"
+  },
+  {
+   "path": "/blog/daily-ndt-field-reports",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S2"
+  },
+  {
+   "path": "/blog/mt-and-pt-report-fields-by-code",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S3"
+  },
+  {
+   "path": "/blog/paut-and-tofd-report-contents",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S3"
+  },
+  {
+   "path": "/blog/ultrasonic-thickness-survey-report-contents",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S3"
+  },
+  {
+   "path": "/blog/ndt-turnover-package-final-documentation",
+   "product": "reporting",
+   "kind": "blog",
+   "group": "S3"
+  },
+  {
+   "path": "/blog/outsourced-ndt-level-iii-monthly-scope-of-work",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L1"
+  },
+  {
+   "path": "/blog/written-practice-gap-analysis-checklist",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L1"
+  },
+  {
+   "path": "/blog/how-to-change-your-ndt-level-iii-provider",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L1"
+  },
+  {
+   "path": "/blog/responding-to-ndt-audit-findings",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L1"
+  },
+  {
+   "path": "/blog/ndt-level-iii-support-for-asme-fabrication-shops",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L2"
+  },
+  {
+   "path": "/blog/ndt-program-setup-for-a-new-inspection-company",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L2"
+  },
+  {
+   "path": "/blog/ndt-technique-sheet-vs-procedure",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L2"
+  },
+  {
+   "path": "/blog/ndt-procedure-demonstration-evidence",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L2"
+  },
+  {
+   "path": "/blog/how-to-write-an-ndt-scope-of-work",
+   "product": "inspection",
+   "kind": "blog",
+   "group": "I1"
+  },
+  {
+   "path": "/blog/how-to-compare-ndt-inspection-bids",
+   "product": "inspection",
+   "kind": "blog",
+   "group": "I1"
+  },
+  {
+   "path": "/blog/thickness-survey-planning-cml-and-grid-layout",
+   "product": "inspection",
+   "kind": "blog",
+   "group": "I1"
+  },
+  {
+   "path": "/blog/pre-shutdown-ndt-planning-checklist",
+   "product": "inspection",
+   "kind": "blog",
+   "group": "I1"
+  },
+  {
+   "path": "/blog/rbi-data-collection-checklist",
+   "product": "inspection",
+   "kind": "blog",
+   "group": "I2"
+  },
+  {
+   "path": "/blog/how-to-run-an-rbi-workshop",
+   "product": "inspection",
+   "kind": "blog",
+   "group": "I2"
+  },
+  {
+   "path": "/blog/ndt-report-validation-sampling-plan",
+   "product": "inspection",
+   "kind": "blog",
+   "group": "I2"
+  },
+  {
+   "path": "/blog/inspection-access-and-surface-preparation-for-ndt",
+   "product": "inspection",
+   "kind": "blog",
+   "group": "I2"
+  },
+  {
+   "path": "/blog/ndt-training-plan-for-fabrication-shops",
+   "product": "training",
+   "kind": "blog",
+   "group": "N1"
+  },
+  {
+   "path": "/blog/in-house-vs-outsourced-ndt-training",
+   "product": "training",
+   "kind": "blog",
+   "group": "N1"
+  },
+  {
+   "path": "/blog/visual-testing-cross-training-for-welders-and-fitters",
+   "product": "training",
+   "kind": "blog",
+   "group": "N1"
+  },
+  {
+   "path": "/blog/ndt-training-for-plant-maintenance-teams",
+   "product": "training",
+   "kind": "blog",
+   "group": "N2"
+  },
+  {
+   "path": "/blog/how-to-measure-ndt-training-effectiveness",
+   "product": "training",
+   "kind": "blog",
+   "group": "N2"
+  },
+  {
+   "path": "/blog/blended-ndt-training-theory-simulator-hands-on",
+   "product": "training",
+   "kind": "blog",
+   "group": "N2"
+  },
+  {
+   "path": "/consulting/ndt-consulting-queensland",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C4"
+  },
+  {
+   "path": "/consulting/ndt-consulting-western-australia",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C4"
+  },
+  {
+   "path": "/consulting/ndt-consulting-new-south-wales",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C4"
+  },
+  {
+   "path": "/consulting/ndt-consulting-victoria-australia",
+   "product": "consulting",
+   "kind": "place",
+   "group": "C4"
+  },
+  {
+   "path": "/blog/ndt-level-iii-support-for-pipeline-contractors",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L3"
+  },
+  {
+   "path": "/blog/ndt-level-iii-support-for-shipyards-and-marine-fabricators",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L3"
+  },
+  {
+   "path": "/blog/ndt-level-iii-support-for-structural-steel-fabricators",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L3"
+  },
+  {
+   "path": "/blog/ndt-level-iii-support-for-foundries-and-forge-shops",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L3"
+  },
+  {
+   "path": "/blog/ndt-level-iii-support-for-in-house-plant-teams",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L4"
+  },
+  {
+   "path": "/blog/ndt-written-practice-for-multi-country-companies",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L4"
+  },
+  {
+   "path": "/blog/ndt-exam-administration-service-explained",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L4"
+  },
+  {
+   "path": "/blog/ndt-specification-review-before-bidding",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L4"
+  },
+  {
+   "path": "/blog/remote-ndt-level-iii-consulting-how-it-works",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L5"
+  },
+  {
+   "path": "/blog/ndt-level-iii-cover-during-absence",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L5"
+  },
+  {
+   "path": "/blog/ndt-equipment-control-program-setup",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L5"
+  },
+  {
+   "path": "/blog/ndt-supplier-audit-checklist-for-buyers",
+   "product": "consulting",
+   "kind": "blog",
+   "group": "L5"
+  }
+ ]
+}
