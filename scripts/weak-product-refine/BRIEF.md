@@ -4,7 +4,7 @@ Owner's goal: ERP / NDT reporting software, Level III consulting, digital twin, 
 
 READ FIRST (rules there are binding): `scripts/page-upgrade-refine/page-brief.md`. For anything about ERP or software also read
 `scripts/page-upgrade-refine/erp-guide-brief.md` (product facts and limits), `src/data/erp-decision.json`, and the `src/data/erp-apps/*.json` you mention.
-Digital twin facts: `src/data/dt-sample.json` and the built pages `/tmp/refdist/digital-twin-reporting/index.html`, `/tmp/refdist/digital-twins/index.html`. Be neutral on whether the twin calculates corrosion rate or remaining life: say it DISPLAYS readings against their location; never that it calculates corrosion rate, remaining life, risk or intervals.
+Digital twin facts: `src/data/dt-sample.json` and the built pages `/tmp/refdist/digital-twin-reporting/index.html`, `/tmp/refdist/digital-twins/index.html`. The digital twin DOES calculate corrosion rate and gives a remaining life assessment from the input parameters the user enters (owner, 2026-12-25). Always say the result depends on the inputs the user gives, and that the owner's inspector or engineer reviews it and sets the interval. Do not claim it runs RBI, fitness-for-service or sets inspection intervals, and do not transfer the claim to the ERP.
 RBI: remote study to API RP 580/581; owner's inspector approves intervals; no software named as ours. FFS (API 579) is NOT offered.
 
 Record: `src/data/page-upgrades-2026-12/<path, leading / removed, / -> __>.json`, kind "guide" (existing pages: NO "create" field; pages marked NEW ERP: topic "erp-guide" per the ERP brief, path /erp/guides/<slug>; pages marked NEW BLOG: kind "guide", no create field, and add "newBlog": true).
@@ -22,7 +22,7 @@ Funnel: include one natural in-text link to the right enquiry:
 Head terms owned elsewhere (link with that anchor, do not target): "ndt software"/"ndt reporting software" → /best-ndt-reporting-software-2026; "ndt inspection software" → /ndt-inspection-software; "asnt level iii consulting" → /consulting/ndt-consulting-level-iii; "ndt consulting" → /consulting; "asset integrity management software" → /asset-integrity-management-software; "risk based inspection services" → /inspection/risk-based-inspection; "api 581" → /standards/api-581.
 
 Hard rules (failures seen before): no prices or fees of any kind; no "cohort", live class, date; no radiography offered anywhere, by anyone on our behalf; ISO 9001 + ISO 14001 only, never 17020/17025 held; no NAS 410; no named person; no clients; no "best/leading/#1/first"; no guarantee; only promise "we reply within one business day"; no Russia/Venezuela/Iran; no Odoo; no AI, offline, native-app, encryption, uptime claims. Do not say Atlantis lacks MFL, TOFD or eddy current: those are "scoped and quoted separately".
-Research: WebSearch (mode "standard"), 3-8 searches per page. You may WebFetch ONLY URLs that a WebSearch returned; if a fetch is refused, carry on without it. State only what official or primary pages support, otherwise keep it general. No invented statistics, vendor features or clause numbers.
+Research: WebSearch (mode "standard"), 2-6 searches per page. Writers do NOT use WebFetch (the shared budget is kept for the reviewers). State only what official or primary pages support, otherwise keep it general. No invented statistics, vendor features or clause numbers.
 Use your own temp folder under /tmp/w/<your-name>. Finish with: path, word count, ✓ or not, and unverified points. Keep the report under 150 words.
 
 ## Place pages (/ndt-erp-<place>, /digital-twin-<place>, /ndt-consulting-<state>)
@@ -42,3 +42,14 @@ Reporting place pages (/ndt-reporting-<place>): the client specifications, codes
 Mexico, Chile, Peru, China: software and remote consulting only, no field inspection. Do not state or deny inspection crews on software pages.
 Field inspection wording only for the US, Canada, Middle East, existing European locations, Singapore and India.
 Write each JSON with a small Python or Node script (json.dump) so quoting is safe.
+
+## Rebuild rounds (all weak pages, from 2026-12-25)
+Your batch file lists existing pages: path, own words today, views, and the searches they already appear for (views, position). Keep the page's search intent: the title and first paragraph must answer the searches listed (when any), and must not take a head term owned elsewhere. The page's old text can contain template filler, wrong clauses and invented facts; treat it as a hint, never as a source.
+- Existing page: no "create". If --check says the page is owned elsewhere, skip it and report it.
+- /compliance/<regime>/<topic>: what an auditor asks for on this topic under this regime, the documents, how to prepare, common findings, a worked record, what Atlantis does (Level III consulting, remote) and does not do. Name the regime correctly and never imply Atlantis holds the approval.
+- /ndt-training-<place>: follow scripts/training-refine/city-brief.md for facts and limits (no classroom there; theory online, simulator, practicals at the employer's facility; the employer certifies).
+- /services/<method>-inspection-<place>, /inspection/*: field inspection wording only where Atlantis inspects (US, Canada, Middle East, existing European locations, Singapore, India). Elsewhere make it a specifier's guide with remote Level III support and say plainly that field crews are not offered there.
+- Radiography pages: explain only; Atlantis does not perform radiography anywhere. FFS (API 579) pages: explain only. Nuclear, Navy, class society pages: context only, no approval claims.
+- Never reuse a sentence of 10+ words across pages, including the ISO 9001 line, the FAQ on methods, and the closing call to action: word them freshly every time.
+- Hub pages (a /compliance/<regime> page with sub-pages, a region page, a comparison index): keep links to every sub-page the old page listed.
+- Keep a page's comparison fair: say when the other product or method is the better choice, and describe competitors only by what their own site states.

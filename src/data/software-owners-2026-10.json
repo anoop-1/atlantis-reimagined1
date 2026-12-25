@@ -97,7 +97,7 @@
       "id": "scope",
       "h2": "What Atlantis does not do",
       "paragraphs": [
-        "Atlantis does not run risk-based inspection (API RP 580 or API RP 581), fitness-for-service assessment (API 579-1), inspection-interval calculation under API 510, API 570 or API 653, or corrosion-rate and remaining-life calculation. Those belong to the asset owner's integrity programme and its API inspectors. Atlantis delivers the signed readings, and the technician, instrument and procedure behind each one, that they work from.",
+        "The Atlantis ERP does not run risk-based inspection (API RP 580 or API RP 581), fitness-for-service assessment (API 579-1), inspection-interval calculation under API 510, API 570 or API 653, or corrosion-rate and remaining-life calculation. Risk, fitness and interval decisions belong to the asset owner's integrity programme and its API inspectors. If you need the arithmetic, the Atlantis Digital Twin, a separate product, calculates corrosion rate and an estimated remaining life from the readings, dates and thickness limits you enter. The ERP delivers the signed readings, and the technician, instrument and procedure behind each one, that they work from.",
         "It is not instrument software either. Acquisition and analysis stay in the instrument's own software; exported instrument reports, scan files and photos are attached to the inspection report and the job. Reading a specific instrument's file format into report fields is scoped during implementation."
       ]
     },
@@ -169,7 +169,7 @@
       },
       {
         "q": "Does it calculate inspection intervals, corrosion rates or remaining life?",
-        "a": "No. Atlantis does not run risk-based inspection, fitness-for-service assessment, inspection-interval calculation or corrosion-rate and remaining-life calculation. Those belong to the asset owner's integrity programme and its API inspectors; Atlantis delivers the signed readings they work from."
+        "a": "Not in the ERP. It does not run risk-based inspection, fitness-for-service assessment, inspection-interval calculation or corrosion-rate and remaining-life calculation; it delivers the signed readings the owner's API inspectors work from. The Atlantis Digital Twin, sold separately, calculates corrosion rate and an estimated remaining life from the figures a user enters, and the inspector reviews the result and sets the interval."
       },
       {
         "q": "Can we try it before we buy?",

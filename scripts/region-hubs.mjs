@@ -317,7 +317,7 @@ function erpHub(region, ctx) {
     <ul>
       <li>Certification currency per method — SNT-TC-1A, ISO 9712 and client-specific approvals — with computed status, 90-day expiry warning tasks, email alerts, timesheet warnings and blocked double-booking.</li>
       <li>Calibration control with ISO 17025 traceability across flaw detectors, thickness gauges, probes, wedges, reference blocks and step wedges.</li>
-      <li>Condition-driven inspection scheduling: next-inspection dates computed from measured corrosion rate under API 510/570/653 rather than a fixed calendar.</li>
+      <li>Inspection scheduling from the due dates your inspector sets under API 510/570/653, with reminders before they fall due.</li>
       <li>Offline mobile field capture for confined spaces, vessels, offshore platforms and remote sites with no connectivity.</li>
       <li>Client-specific report templates rendered from one dataset, so the same survey issues three ways without re-keying.</li>
       <li>Work-order-level job costing including mobilisation, standby and travel, so per-contract margin is visible while the contract is running.</li>
@@ -388,7 +388,7 @@ function dtHub(region, ctx) {
     <ul>
       <li>Binds every thickness reading and indication to a CML or TML with persistent identity, so a reading taken years apart is genuinely comparable.</li>
       <li>Assigns damage mechanisms per API RP 571 against actual process service — sulfidation, naphthenic acid corrosion, HTHA per API 941, wet H2S cracking, chloride SCC, CUI, MIC, erosion-corrosion — so inspection targets the mechanism that is credible for that circuit.</li>
-      <li>Calculates corrosion rates from measured readings at each CML rather than defaults, and exports them to your RBI software through the Atlantis API.</li>
+      <li>Calculates corrosion rate and an estimated remaining life from the readings, dates and minimum thickness entered at each CML, and exports the readings and rates through the Atlantis API.</li>
       <li>Renders the stored wall-thickness grid spatially, so the measured data your fitness-for-service engineers need sits in one place.</li>
       <li>Retains full provenance on every record: procedure revision, inspector certification state and instrument calibration state at the time of test.</li>
       <li>Full data export, plus an open REST API for SAP, Maximo and other systems.</li>

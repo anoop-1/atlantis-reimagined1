@@ -399,7 +399,7 @@ export const OWNER_PAGES = {
   '/blog/asset-integrity-digital-twin-guide-2026': {
     source: 'tsx',
     title: 'Digital Twins for Integrity Teams: CML and Damage Data in 3D',
-    description: 'How a digital twin puts CML thickness trends, damage mapping and corrosion-rate forecasts on one 3D model, and what integrity teams at refineries, FPSOs and pipelines use it for.',
+    description: 'How a digital twin puts CML thickness trends, damage mapping and calculated corrosion rates on one 3D model, and what integrity teams at refineries, FPSOs and pipelines use it for.',
     h1: 'Digital Twins for Integrity Teams: A Practical Guide',
     p: `For the Atlantis platform itself, see the ${TWIN} page; for the inspection reports it issues, see ${TWINREP}.`,
   },

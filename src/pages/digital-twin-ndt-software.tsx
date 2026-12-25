@@ -65,7 +65,7 @@ export default function DigitalTwinNDTSoftware() {
             {[
               { title: "3D Asset Visualization", desc: "Interactive 3D models with inspection data overlay" },
               { title: "Real-Time Monitoring", desc: "Live condition monitoring and anomaly detection" },
-              { title: "Predictive Analytics", desc: "AI-driven remaining life prediction" },
+              { title: "Remaining Life Assessment", desc: "Calculated from the readings and limits you enter" },
               { title: "Historical Comparison", desc: "Track asset degradation over time" },
               { title: "Scenario Planning", desc: "Test maintenance and replacement scenarios" },
               { title: "Integration Ready", desc: "Connects with ERP, CMMS, and IoT systems" }

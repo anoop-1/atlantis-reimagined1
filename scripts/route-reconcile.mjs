@@ -384,6 +384,22 @@ const NAV_ERP = [['/', 'Home'], ['/erp', 'ERP'], ['/ndt-inspection-software', 'I
 const NAV_TRAIN = [['/', 'Home'], ['/training', 'Training'], ['/asnt-certification', 'ASNT'], ['/consulting', 'Consulting'], ['/contact', 'Enquire']];
 const NAV_CONSULT = [['/', 'Home'], ['/consulting', 'Consulting'], ['/training', 'Training'], ['/erp', 'ERP'], ['/contact', 'Free Consultation']];
 
+// The twin calculates corrosion rate and remaining life from what the user enters (owner, 2026-12-25).
+// Wording varies by slug so the city family does not repeat one sentence.
+const DT_LIFE_SENTENCES = [
+  (c) => `Enter the readings, dates and minimum thickness, and the twin calculates corrosion rate and an estimated remaining life for each ${c} location; your inspector reviews both and sets the interval.`,
+  (c) => `For ${c} assets it works out corrosion rate and remaining life from the thickness values and dates your team enters, so the estimate follows your inputs and your engineer checks it.`,
+  (c) => `Corrosion rate and a remaining life estimate are calculated from the nominal, measured and minimum thickness entered at each point, and the ${c} site inspector decides the next date.`,
+  (c) => `A remaining life assessment comes built in: ${c} users supply dated readings and thickness limits, the software returns the corrosion rate and the estimate, and an engineer reviews them.`,
+  (c) => `Type in or upload dated readings with the thickness limits and the ${c} team gets a calculated corrosion rate and estimated remaining life, ready for the inspector to review.`,
+  (c) => `The twin calculates how fast the wall is thinning and how long it may last, using the figures ${c} users enter; the owner's inspector confirms the result before setting an interval.`,
+];
+function dtLifeSentence(slug, city) {
+  let h = 0;
+  for (const ch of String(slug)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return DT_LIFE_SENTENCES[h % DT_LIFE_SENTENCES.length](city);
+}
+
 function dtCityBody(k, slug, city, country) {
   const ctx = k.dtContext[slug];
   const assets = k.dtAssets[slug] || [];
@@ -394,7 +410,7 @@ function dtCityBody(k, slug, city, country) {
   const body = `${H.nav(NAV_DT)}
   <main>
     <h1>${esc(dtCityMeta(city).h1)}</h1>
-    <p><strong>Atlantis NDT Digital Twin</strong> gives integrity teams in ${esc(city)}${country ? `, ${esc(country)}` : ''} one 3D model of the asset with every UT, PAUT, TOFD, RT, MT, PT and ET reading mapped to the exact location it was taken. Corrosion rates and remaining-life trends update automatically as new readings land, from measured thickness instead of a spreadsheet snapshot.</p>
+    <p><strong>Atlantis NDT Digital Twin</strong> gives integrity teams in ${esc(city)}${country ? `, ${esc(country)}` : ''} one 3D model of the asset with every UT, PAUT, TOFD, RT, MT, PT and ET reading mapped to the exact location it was taken. ${dtLifeSentence(slug, esc(city))}</p>
 ${ctx ? `    <h2>The ${esc(city)} asset base this is built for</h2>\n    <p>${esc(ctx)}</p>` : ''}
 ${assets.length ? `    <h2>Asset classes covered in ${esc(city)}</h2>\n    ${H.ul(assets)}` : ''}
 ${industries.length ? `    <h2>Industries served from ${esc(city)}</h2>\n    ${H.ul(industries)}` : ''}

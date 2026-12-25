@@ -13,7 +13,7 @@ const comparison = [
     { dim: "Sensor Integration",  model: "None.",                                         twin: "PMUT, ECA, AE, strain gauges, DCS tags." },
     { dim: "Inspection Records",  model: "Not linked.",                                   twin: "Every reading pinned to geometry with provenance." },
     { dim: "Analytics",           model: "None.",                                         twin: "Damage-mechanism engines, wall-loss forecasting, probability of failure." },
-    { dim: "Decision Support",    model: "Manual interpretation only.",                    twin: "Automated next-inspection dates, repair prioritisation, work-order triggers." },
+    { dim: "Decision Support",    model: "Manual interpretation only.",                    twin: "Corrosion rate and remaining-life estimates from entered readings, repair prioritisation, work-order triggers." },
     { dim: "Tech Stack",          model: "CAD (Revit, SolidWorks) or mesh (OBJ, FBX).",    twin: "3D engine + time-series DB + RDBMS + blob store + analytics + API layer." },
     { dim: "Refresh Cadence",     model: "Re-scan every turnaround (3-5 yr).",             twin: "Seconds to hours, depending on signal." },
     { dim: "Governance",          model: "File-versioning only.",                         twin: "Full provenance: who, when, which procedure, which code revision." },

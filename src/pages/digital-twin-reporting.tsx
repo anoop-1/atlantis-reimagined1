@@ -107,7 +107,7 @@ const howItWorks = [
         icon: Eye,
         title: "Visualize & Analyze",
         description: "The 3D model renders with color-coded condition mapping — green (acceptable), amber (monitor), red (at or near retirement). Click any point to see full reading history, ASME/API retirement criteria, and remaining life.",
-        detail: "Corrosion rate trending, remaining life projection, next inspection date per API 510/570/653."
+        detail: "Corrosion rate and estimated remaining life, calculated from the readings, dates and thickness limits you enter."
     },
     {
         step: "04",
@@ -122,7 +122,7 @@ const features = [
     {
         icon: Box,
         title: "3D Color-Coded Model",
-        description: "Real-time 3D rendering with color mapping based on ASME/API retirement criteria. Green = acceptable, amber = enhanced monitoring required, red = retirement thickness reached or predicted within next interval.",
+        description: "Real-time 3D rendering with color mapping based on ASME/API retirement criteria. Green = acceptable, amber = enhanced monitoring required, red = at or near the minimum thickness you set.",
         highlight: "Code-based colors"
     },
     {
@@ -134,7 +134,7 @@ const features = [
     {
         icon: TrendingUp,
         title: "Corrosion Rate & Remaining Life",
-        description: "Automatic corrosion rate calculation where two or more inspections exist. Remaining life projection and next inspection date calculated per API 510, 570, or 653 as applicable.",
+        description: "Enter two or more dated readings with the nominal and minimum thickness, and the software calculates the corrosion rate and an estimated remaining life. Your inspector reviews the result and sets the next inspection date under API 510, 570 or 653.",
         highlight: "API compliant"
     },
     {
@@ -157,9 +157,9 @@ const features = [
     },
     {
         icon: BarChart3,
-        title: "Predictive Analytics",
-        description: "Machine learning models trained on your inspection history predict areas of future concern. Risk-ranked inspection prioritization reduces cost while maintaining safety margins.",
-        highlight: "AI-powered"
+        title: "Wall-Loss Forecasting",
+        description: "Trends built from the readings you enter show which locations are losing wall fastest. The forecast depends on the quality of those inputs, and your engineer reviews it before the inspection plan changes.",
+        highlight: "Based on your inputs"
     },
     {
         icon: Cpu,
@@ -172,7 +172,7 @@ const features = [
 const colorThresholds = [
     { color: "bg-green-500", label: "Acceptable", description: "Measured wall ≥ minimum required thickness. No action required until next scheduled inspection." },
     { color: "bg-yellow-400", label: "Enhanced Monitoring", description: "Wall thickness approaching minimum but remaining life > next inspection interval. Monitor at increased frequency." },
-    { color: "bg-orange-500", label: "Action Required", description: "Predicted to reach retirement thickness within the current inspection interval. Plan repair or engineering review." },
+    { color: "bg-orange-500", label: "Action Required", description: "Estimated to reach minimum thickness within the inspection interval your inspector has set. Plan repair or engineering review." },
     { color: "bg-red-600", label: "At Retirement", description: "Measured wall ≤ retirement thickness per API 510/570/653. Immediate action required — repair, replace, or engineering review." }
 ];
 
@@ -195,7 +195,7 @@ const useCases = [
     },
     {
         title: "Pipeline Integrity Management",
-        description: "Integrate ILI (intelligent pig) data, manual UT digs, and DCVG coating surveys on a single pipeline centerline model. Color coding immediately highlights anomaly clusters. Next-run date and inspection intervals auto-calculated per ASME B31.8S.",
+        description: "Integrate ILI (intelligent pig) data, manual UT digs, and DCVG coating surveys on a single pipeline centerline model. Color coding immediately highlights anomaly clusters. Readings from each run stay together, so your integrity engineer can set the next-run date under ASME B31.8S.",
         roi: "Replaces 3 separate software tools"
     },
     {
@@ -229,7 +229,7 @@ const faqs = [
     },
     {
         question: "How is historical inspection data migrated?",
-        answer: "We migrate your existing inspection history from PDF reports, spreadsheets, or legacy software. Historical readings are time-stamped to their original inspection date, enabling corrosion rate calculation from day one. Data migration is included in the implementation package."
+        answer: "We migrate your existing inspection history from PDF reports, spreadsheets, or legacy software. Historical readings are time-stamped to their original inspection date, so the software can calculate corrosion rates from that history as soon as it is loaded. Data migration is included in the implementation package."
     },
     {
         question: "Is this cloud-based or can we run it on-premise?",
@@ -273,7 +273,7 @@ export default function DigitalTwinReporting() {
                 "@type": "SoftwareApplication",
                 "name": "Digital Twin NDT Reporting Software",
                 "applicationCategory": "BusinessApplication",
-                "description": "3D asset visualization software for NDT inspection data. Input asset dimensions, add inspection readings, view color-coded 3D model showing asset condition. API 510/570/653 corrosion rate and remaining life calculations built in.",
+                "description": "3D asset visualization software for NDT inspection data. Input asset dimensions, add inspection readings, view color-coded 3D model showing asset condition. Corrosion rate and estimated remaining life are calculated from the readings, dates and thickness limits the user enters.",
                 "operatingSystem": "Web-based (Cloud or On-Premise)",
                 "provider": {
                     "@type": "Organization",
@@ -285,7 +285,7 @@ export default function DigitalTwinReporting() {
                     "Parametric asset model generation",
                     "UT / PAUT / ECT / MFL data import",
                     "API 510/570/653 retirement criteria checking",
-                    "Corrosion rate and remaining life calculation",
+                    "Corrosion rate and remaining life calculation from user-entered inputs",
                     "Damage and indication mapping",
                     "Code-compliant report generation",
                     "Multi-site portfolio management"
@@ -336,7 +336,7 @@ export default function DigitalTwinReporting() {
                                 Enter your asset dimensions and NDT data. A 3D color-coded model appears instantly — showing exactly where your asset is thin, corroded, or approaching retirement.
                             </p>
                             <p className="text-lg text-white/65 mb-8">
-                                Corrosion rates, remaining life, and API 510/570/653 retirement criteria calculated automatically. Save, share, and analyze across inspection campaigns.
+                                The software calculates corrosion rate and gives a remaining life assessment from the readings, dates and thickness limits you enter. Save, share, and analyze across inspection campaigns.
                             </p>
                             <div className="flex flex-col sm:flex-row gap-4">
                                 <a href="https://dt.atlantisndt.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-white px-8 py-4 rounded-lg font-semibold transition shadow-lg">

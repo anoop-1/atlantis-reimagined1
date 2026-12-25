@@ -294,7 +294,7 @@ const ASSET_INTEGRITY_MANAGEMENT_SOFTWARE: MoneyPage = {
     {
       question: 'How is an asset integrity digital twin different from a 3D model?',
       answer:
-        'A 3D model is geometry. A digital twin binds live condition data to that geometry: each CML carries its thickness history, each weld its indication history, each circuit its governing damage mechanisms. The distinction that matters in practice is that a twin changes when new inspection data arrives — corrosion rates recompute and the condition map updates — whereas a model does not.',
+        'A 3D model is geometry. A digital twin binds live condition data to that geometry: each CML carries its thickness history, each weld its indication history, each circuit its governing damage mechanisms. The distinction that matters in practice is that a twin changes when new inspection data arrives — corrosion rate and estimated remaining life are recalculated from the values entered, and the condition map updates — whereas a model does not.',
     },
     {
       question: 'How does it integrate with SAP, Maximo or our historian?',

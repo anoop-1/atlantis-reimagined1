@@ -84,7 +84,7 @@ const faqs = [
     },
     {
         question: "How does this help with API 653 and API 510 inspections?",
-        answer: "Digital twins automatically calculate corrosion rates, remaining life, and next inspection dates per API standards. They generate compliant reports and track all required documentation."
+        answer: "The Atlantis twin calculates corrosion rate and an estimated remaining life from the readings, dates and minimum thickness you enter; your API inspector reviews them and sets the next inspection date. It can also generate reports and track all required documentation."
     }
 ];
 

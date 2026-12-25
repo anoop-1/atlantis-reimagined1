@@ -54,7 +54,7 @@ const URL = "https://atlantisndt.com/digital-twins";
 const dtFaqs = [
    {
       q: "How much does the Atlantis Digital Twin platform cost?",
-      a: "The Atlantis Digital Twin platform is available as a full enterprise SaaS license. That subscription includes unlimited assets up to 500 per tenant, every NDT data connector we ship (UT, RT, MT, PT, ET, PAUT, TOFD, AUT, ILI, drone, IoT corrosion probes), CML thickness and corrosion-rate trending, remaining-life trending, colour-coded condition maps, automated API 510/570/653 reporting, AI-led predictive maintenance, ASNT Level III consulting hours included annually, choice of cloud or on-prem deployment, support terms agreed in your contract, and source-code escrow. Per-asset onboarding for 3D mesh creation, plant historian connectors, and KPI dashboards is scoped per major asset depending on complexity. Enterprises with >500 assets, multi-tenant rollouts, or air-gap defense deployments move to a custom enterprise quote — and remains meaningfully below Hexagon, Bentley, AVEVA, GE, or IBM equivalent programs."
+      a: "The Atlantis Digital Twin platform is available as a full enterprise SaaS license. That subscription includes unlimited assets up to 500 per tenant, every NDT data connector we ship (UT, RT, MT, PT, ET, PAUT, TOFD, AUT, ILI, drone, IoT corrosion probes), corrosion rate and estimated remaining life calculated from the readings and thickness limits you enter, colour-coded condition maps, automated API 510/570/653 reporting, AI-led predictive maintenance, ASNT Level III consulting hours included annually, choice of cloud or on-prem deployment, support terms agreed in your contract, and source-code escrow. Per-asset onboarding for 3D mesh creation, plant historian connectors, and KPI dashboards is scoped per major asset depending on complexity. Enterprises with >500 assets, multi-tenant rollouts, or air-gap defense deployments move to a custom enterprise quote — and remains meaningfully below Hexagon, Bentley, AVEVA, GE, or IBM equivalent programs."
    },
    {
       q: "Can the Digital Twin run on-prem or air-gapped instead of in the cloud?",
@@ -446,7 +446,7 @@ export default function DigitalTwins() {
          />
          <Navigation />
               <TableOfContents items={[{ id: "overview", label: "Digital Twin Platform Overview" }, { id: "use-cases", label: "Use Cases" }, { id: "integrations", label: "Integrations" }, { id: "faq", label: "FAQ" }]} />
-      <QuickAnswerBox question="What is a digital twin for NDT and asset integrity?" answer="A digital twin for NDT is a 3D model of an asset (refinery vessel, pipeline, FPSO, heat exchanger) overlaid with live inspection data — UT thickness readings, PAUT scans, corrosion rates, weld inspection results. It maps damage and indications, trends CML thickness, corrosion rate and remaining life, and generates automated API 510/570/653 reports and audit-ready evidence packs. Affordable, accessible, fully customizable." bullets={["Overlays UT/PAUT/TOFD scan data on 3D asset geometry","Trends CML thickness, corrosion rate and remaining life on colour-coded condition maps","Exports audit packs for insurer, regulator, and Jurisdictional inspector review"]} />
+      <QuickAnswerBox question="What is a digital twin for NDT and asset integrity?" answer="A digital twin for NDT is a 3D model of an asset (refinery vessel, pipeline, FPSO, heat exchanger) overlaid with live inspection data — UT thickness readings, PAUT scans, corrosion rates, weld inspection results. It maps damage and indications, calculates corrosion rate and an estimated remaining life from the values you enter, and generates automated API 510/570/653 reports and audit-ready evidence packs. Affordable, accessible, fully customizable." bullets={["Overlays UT/PAUT/TOFD scan data on 3D asset geometry","Calculates corrosion rate and estimated remaining life from your readings, dates and thickness limits","Exports audit packs for insurer, regulator, and Jurisdictional inspector review"]} />
 
 
          <div className="w-full min-h-screen flex flex-col bg-white">
@@ -466,7 +466,7 @@ export default function DigitalTwins() {
                         Asset Integrity Digital Twin — Your Inspection Data and CMLs on One 3D Model
                      </h1>
                      <p className="text-lg md:text-xl text-[#004aad] leading-relaxed mb-3 max-w-3xl mx-auto">
-                        ASNT Level III-engineered. UT/PAUT 3D overlay. CML thickness and corrosion-rate trends. Audit-pack export in one click. Affordable. Accessible. Fully customizable.
+                        ASNT Level III-engineered. UT/PAUT 3D overlay. Corrosion rate and remaining life calculated from your readings. Audit-pack export in one click. Affordable. Accessible. Fully customizable.
                      </p>
                      <p className="text-lg md:text-xl text-[#004aad] leading-relaxed mb-8 max-w-3xl mx-auto">
                         Browser-first, cloud or air-gap on-prem. Built for refineries, FPSOs, pipelines, and power assets.
@@ -663,7 +663,7 @@ export default function DigitalTwins() {
                            <h3 className="text-xl font-bold text-slate-900">Predict — corrosion rate &amp; remaining-life</h3>
                         </div>
                         <p className="text-slate-700 leading-relaxed">
-                           Once the inspection record is on the twin, trending engages. Short-term and long-term corrosion rates are calculated per CML from inspection-to-inspection thickness deltas, and remaining life is projected from the measured rates and shown on a colour-coded condition map. Anomaly detection flags step changes in the corrosion-probe stream. Every prediction is a recommendation, never an autonomous action — the ASNT Level III on the customer team signs off the final inspection plan and the work-order push to the EAM.
+                           Once the inspection record is on the twin, trending engages. The twin calculates short-term and long-term corrosion rates for each CML from the readings and dates you enter, then estimates remaining life against the minimum thickness you set and shows it on a colour-coded condition map. Anomaly detection flags step changes in the corrosion-probe stream. Each result depends on those inputs and is there for review, never an autonomous action — the ASNT Level III on the customer team signs off the final inspection plan and the work-order push to the EAM.
                         </p>
                      </Card>
                   </div>

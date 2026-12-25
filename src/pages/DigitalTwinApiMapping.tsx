@@ -12,8 +12,8 @@ type Row = { clause: string; requirement: string; twinSatisfies: string };
 
 const api510: Row[] = [
     { clause: "§5.5 Thickness-Measurement Locations (CMLs)", requirement: "Record thickness at designated CMLs with traceability to procedure and technician.", twinSatisfies: "CMLs pinned to 3D geometry; each reading carries personnel cert, procedure rev, and timestamp." },
-    { clause: "§5.6 Corrosion Rate Determination", requirement: "Calculate short-term and long-term corrosion rates per CML.", twinSatisfies: "Time-series store computes both rates continuously; surfaces in twin per-CML chart." },
-    { clause: "§6.3 Inspection Intervals (RBI option references API 580)", requirement: "Set inspection intervals by half remaining life or, where the owner has an RBI programme, by that assessment.", twinSatisfies: "Twin trends corrosion rate and remaining life per CML and flags locations approaching half-life; any RBI assessment itself is the owner's, performed outside the twin." },
+    { clause: "§5.6 Corrosion Rate Determination", requirement: "Calculate short-term and long-term corrosion rates per CML.", twinSatisfies: "The twin calculates both rates from the readings and dates entered for the CML and shows them on its chart." },
+    { clause: "§6.3 Inspection Intervals (RBI option references API 580)", requirement: "Set inspection intervals by half remaining life or, where the owner has an RBI programme, by that assessment.", twinSatisfies: "Twin calculates corrosion rate and an estimated remaining life per CML from the entered values; the inspector sets the interval; any RBI assessment itself is the owner's, performed outside the twin." },
     { clause: "§7.2 On-Stream Inspection", requirement: "Permit on-stream monitoring in lieu of internal where appropriate.", twinSatisfies: "PMUT + AE telemetry provides the continuous evidence on-stream inspection requires." },
     { clause: "§8.1 Records Retention", requirement: "Maintain permanent records of thickness data, repairs, and alterations.", twinSatisfies: "Twin acts as the canonical record store with provenance and version history." }
 ];
