@@ -53,3 +53,5 @@ Your batch file lists existing pages: path, own words today, views, and the sear
 - Never reuse a sentence of 10+ words across pages, including the ISO 9001 line, the FAQ on methods, and the closing call to action: word them freshly every time.
 - Hub pages (a /compliance/<regime> page with sub-pages, a region page, a comparison index): keep links to every sub-page the old page listed.
 - Keep a page's comparison fair: say when the other product or method is the better choice, and describe competitors only by what their own site states.
+- If the page is an interactive tool, viewer, download page or quiz (check its React page in src/pages or the route table), skip it and report it: a rebuilt record would remove the tool.
+- Quality test before you finish each page: swap the place or product name in your head. If the page still reads true, it is a template: add the substance only this page can have, or say in the report that the page has none.

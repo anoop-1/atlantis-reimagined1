@@ -30,6 +30,11 @@ const RULES = [
   ['reporting', P(/reporting-software|^\/ndt-software|inspection-software|inspection-management-software|^\/ndt-reporting(-|$)|^\/blog\/(?!erp-).*(ndt-report|reporting|report-fields|report-contents|field-reports|turnover-package)/)],
   ['erp', (p) => /^\/(erp|ndt-erp)(\/|-|$)/.test(p) || W('erp|cmms|calibration').test(p) || /asset-integrity-management-software|^\/resources\/(business-software|spreadsheet-to-system|qualification-and-calibration|contract-margin|client-audit)/.test(p)],
   ['dt', P(/digital-twin/)],
+  // 2026-12-25 (second pass): software comparison pages, software buyer articles, technician-career articles, API
+  // inspection guides and the inspection service pages and articles below still had no form.
+  ['reporting', P(/^\/(zertify|drive-ndt|agilendt|floodlight)[a-z-]*-alternatives$|inspection-data-(lake|management)|mobile-ndt-applications|cloud-based-ndt-data|ndt-software-(for|pricing)/)],
+  ['erp', P(/^\/mechanical-integrity-software$|(^|[/-])crm([/-]|$)|software-for-|^\/compare\/vs-/)],
+  ['training', P(/day-in-the-life|ndt-technician|highest-paying-ndt|beginners-guide|ndt-ojt|^\/api-inspector-guide$|^\/compare\/api-\d+-vs/)],
   // Consulting: the consulting tree, compliance pages, anything about consulting, written practice, audits.
   ['consulting', (p) => /^\/(consulting|compliance)(\/|-|$)/.test(p) || /consult|written-practice|procedure-(development|qualification)|audit-(preparation|documentation)|outsourced-(ndt-)?level/.test(p)],
   // Simulator pages keep their own demo form.
@@ -46,6 +51,8 @@ const RULES = [
     || /^\/(pipeline-inspection-services|magnetic-flux-leakage-testing|acoustic-emission-testing)$/.test(p)
     // 2026-12-14 §98: UT thickness / corrosion mapping city pages
     || /^\/ultrasonic-thickness-testing-[a-z0-9-]+$/.test(p)],
+  ['inspection', P(/^\/ndt-inspection-(?!software|management)[a-z-]+$|^\/[a-z-]+-inspection-services$|^\/services\/|^\/industry\/|^\/api-\d+-[a-z]+-inspection-|^\/visual-inspection-|^\/blog\/(?!.*(asme|astm|aws|iso|iacs)-).*(ndt-inspection-cost|corrosion-mapping|pipe-wall-thickness|storage-tank|tank-external|tank-floor|heat-exchanger-tube|heater-tube|pipeline-integrity-inspection|weld-inspection|crack-detection|nozzle-inspection|forging-defect|offshore-platform-inspection|chemical-plant|lng-plant|phased-array|mt-vs-pt|rt-vs-ut|magnetic-particle|penetrant|ultrasonic|eddy-current|tofd|mfl-pipeline)/)],
+  ['consulting', P(/^\/api-inspection\//)],
   // Codes and standards guides: readers who need a procedure written or qualified to the code.
   ['consulting', (p) => /^\/(standards|blog)\//.test(p) && W('asme|aws|b31|astm|nbic|code|codes|standard|standards|section-v|api-(5|6|1)\\d\\d').test(p)],
 ];
