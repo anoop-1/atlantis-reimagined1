@@ -1,43 +1,46 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export const metadata: Metadata = {
-  alternates: { canonical: "https://power-generation-ndt.vercel.app/plant" },
-  title: 'Power Generation NDT — In-Depth Articles',
-  description: 'Long-form practical articles on power generation NDT (fossil, gas, nuclear, renewable) for power station inspection engineers, boiler/turbine NDT specialists.',
+const hub = {
+  "path": "/plant",
+  "h1": "Power plant inspection guides",
+  "intro": "Boiler tubes, heat recovery steam generators, steam lines, turbine blade roots and generators. Each guide ties the inspection to the way the component ages and to the outage time available.",
+  "items": [
+    {
+      "href": "/plant/turbine-blade-root-inspection-eddy-current-and-paut",
+      "title": "Blade root inspection with eddy current and phased array: choosing by root type and access",
+      "description": "Choose between eddy current and phased array for turbine blade roots and disk steeples: what each one reaches, mock-ups, sizing error and the record."
+    },
+    {
+      "href": "/plant/steam-piping-creep-damage-monitoring-program",
+      "title": "Creep monitoring for main steam and hot reheat piping",
+      "description": "Set up a creep monitoring program for main steam and hot reheat piping: rank the welds, know what replicas and ultrasonics miss, and set the next check."
+    },
+    {
+      "href": "/plant/generator-stator-and-rotor-ndt-techniques",
+      "title": "Generator stator and rotor NDT: choosing the scope for a minor or major outage",
+      "description": "Plan generator stator and rotor testing: core flux tests, wedges, retaining rings and rotor teeth, with rotor-in and rotor-out scopes compared."
+    },
+    {
+      "href": "/plant/boiler-tube-inspection-program-for-fossil-plants",
+      "title": "How to build a boiler tube inspection program around the way tubes fail",
+      "description": "Plan boiler tube inspection zone by zone: which damage to expect, where to take thickness readings, what they miss, and how to use the results."
+    },
+    {
+      "href": "/plant/hrsg-tube-inspection-for-combined-cycle-plants",
+      "title": "HRSG tube inspection when most of the tubes are out of reach",
+      "description": "How to inspect HRSG tubes you mostly cannot touch: where damage sits, what borescopes and ultrasonics can reach, tube sampling and deposit limits."
+    }
+  ]
 };
 
-export default function ContainerIndex() {
-  return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">Power Generation NDT — In-Depth Articles</h1>
-      <p className="text-gray-600 mt-3">Practical long-form guides on power generation NDT (fossil, gas, nuclear, renewable), written for power station inspection engineers, boiler/turbine NDT specialists.</p>
-      <ul className="mt-8">
-        <li className="border-b border-gray-200 py-6">
-          <a href="/plant/boiler-tube-inspection-program-for-fossil-plants" className="text-xl font-semibold text-gray-900 hover:text-yellow-600">Boiler Tube Inspection Program for Fossil Plants</a>
-          <p className="text-sm text-gray-500 mt-2">By Halvar Strøm, EPRI-certified &middot; 2024-09-30</p>
-          <p className="text-gray-700 mt-3">Boiler Tube Inspection Program for Fossil Plants</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/plant/turbine-blade-root-inspection-eddy-current-and-paut" className="text-xl font-semibold text-gray-900 hover:text-yellow-600">Turbine Blade Root Inspection: Eddy Current and PAUT in Practice</a>
-          <p className="text-sm text-gray-500 mt-2">By Halvar Strøm, EPRI-certified &middot; 2025-03-04</p>
-          <p className="text-gray-700 mt-3">Turbine Blade Root Inspection: Eddy Current and PAUT in Practice</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/plant/gas-turbine-hot-section-inspection-borescope-and-fpi" className="text-xl font-semibold text-gray-900 hover:text-yellow-600">Gas Turbine Hot Section Inspection: Borescope and FPI in Practice</a>
-          <p className="text-sm text-gray-500 mt-2">By Yvonne Daw, NDT Engineer &middot; 2025-08-18</p>
-          <p className="text-gray-700 mt-3">Gas Turbine Hot Section Inspection: Borescope and FPI in Practice</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/plant/condenser-tube-inspection-for-power-plants" className="text-xl font-semibold text-gray-900 hover:text-yellow-600">Condenser Tube Inspection for Power Plants: A Practical Workflow</a>
-          <p className="text-sm text-gray-500 mt-2">By Halvar Strøm, EPRI-certified &middot; 2025-12-21</p>
-          <p className="text-gray-700 mt-3">Condenser Tube Inspection for Power Plants: A Practical Workflow</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/plant/inspection-of-wind-turbine-tower-flange-bolts" className="text-xl font-semibold text-gray-900 hover:text-yellow-600">Inspection of Wind Turbine Tower Flange Bolts: Why It Keeps Surprising People</a>
-          <p className="text-sm text-gray-500 mt-2">By Yvonne Daw, NDT Engineer &middot; 2026-04-17</p>
-          <p className="text-gray-700 mt-3">Inspection of Wind Turbine Tower Flange Bolts: Why It Keeps Surprising People</p>
-        </li>
-      </ul>
-    </div>
-  );
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Power Generation NDT" },
+  description: "Boiler tubes, heat recovery steam generators, steam lines, turbine blade roots and generators. Each guide ties the inspection to the way the component ages.",
+  alternates: { canonical: "https://power-generation-ndt.vercel.app/plant" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

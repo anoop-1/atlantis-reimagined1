@@ -1,0 +1,103 @@
+{
+  "site": "pipeline-integrity-guide",
+  "path": "/case-studies/direct-assessment-eca-dca-ica-which-when",
+  "title": "Direct Assessment: When to Use ECDA, ICDA or SCCDA",
+  "description": "Choose external corrosion, internal corrosion or stress corrosion cracking direct assessment, see where each breaks down, and learn how to pick the digs.",
+  "h1": "Direct assessment for pipelines: ECDA, ICDA and SCCDA, and when each applies",
+  "summary": "Direct assessment is three separate methods, one for each time-dependent threat. External corrosion direct assessment (ECDA) uses surveys above the pipe. Internal corrosion direct assessment (ICDA) predicts where water collects. Stress corrosion cracking direct assessment (SCCDA) selects digs from operating and coating history. None covers another threat, so a segment with two threats needs two assessments or a different tool.",
+  "offer": "consulting",
+  "handoff": "Specialist help makes sense when survey regions, low-point modelling or dig selection must stand up to a regulator, or when the crew exposing the pipe has no one qualified to look for cracks.",
+  "sections": [
+    {
+      "heading": "Which method for which threat",
+      "html": "<p>Pipeline teams often shorten the names in ways that cause trouble. ECA, for example, normally means engineering critical assessment, which is a calculation on a known flaw and not a survey method. This page uses the full abbreviations ECDA, ICDA and SCCDA. It is written for the corrosion or integrity engineer planning an assessment of a line that cannot easily be pigged.</p><table><caption>The three methods side by side</caption><thead><tr><th></th><th>ECDA</th><th>ICDA</th><th>SCCDA</th></tr></thead><tbody><tr><td>Threat addressed</td><td>External corrosion at coating faults</td><td>Internal corrosion where liquid settles</td><td>Axial cracks under failed coating</td></tr><tr><td>Main evidence</td><td>Electrical surveys from the surface</td><td>Flow and elevation modelling</td><td>Stress, temperature, coating, soil and history</td></tr><tr><td>What is excavated</td><td>Indications ranked by severity</td><td>Predicted wet locations</td><td>Locations with matching conditions</td></tr><tr><td>What is done at the dig</td><td>Measure corrosion and coating</td><td>Measure wall from outside</td><td>Remove coating, clean and test for cracks</td></tr><tr><td>Main weakness</td><td>Shielded pipe gives no signal</td><td>Wrong or missing flow history</td><td>Cracks are clustered and easy to miss</td></tr></tbody></table><p>The US pipeline regulator describes direct assessment as a structured process and restricts it to the threats it was designed for. A line with seam defects or a manufacturing flaw problem needs a pressure test or a suitable <a href=\"/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat\">in-line inspection tool</a>.</p>"
+    },
+    {
+      "heading": "The four steps all three share",
+      "html": "<p>Although the evidence differs, each method moves through the same stages. The order protects the result, because each step can send you back to the one before.</p><ol><li><strong>Pre-assessment.</strong> Gather records, decide whether the method can work here, and divide the line into regions with similar conditions.</li><li><strong>Indirect inspection.</strong> Survey or model the pipe to rank likely locations.</li><li><strong>Direct examination.</strong> Excavate, measure, and find out what caused any damage.</li><li><strong>Post-assessment.</strong> Estimate how long remaining flaws can be left, set the next assessment and judge whether the process worked.</li></ol><p>Stage one is a real gate. If diameter, coating type, cathodic protection history or past pressures are unknown and cannot be estimated with support, the honest result is that direct assessment is not feasible. Recording that early saves a season of survey work.</p>"
+    },
+    {
+      "heading": "ECDA: pairing surveys so that one covers the other’s blind spot",
+      "html": "<p>ECDA relies on at least two surveys that work on different principles. One usually looks at the protection level along the pipe and another looks for individual coating faults.</p><table><caption>Common ECDA surveys</caption><thead><tr><th>Survey</th><th>What it measures</th><th>Poor choice when</th></tr></thead><tbody><tr><td>Close-interval potential survey</td><td>Pipe-to-soil potential every metre or so</td><td>Stray current is strong or surface contact is poor</td></tr><tr><td>Direct current voltage gradient</td><td>Voltage in the soil around a coating fault</td><td>Cathodic protection current cannot be switched cleanly</td></tr><tr><td>Alternating current voltage gradient</td><td>Same idea, using an applied AC signal</td><td>Other buried metal distorts the signal</td></tr><tr><td>AC current attenuation</td><td>How fast a signal leaks away along the pipe</td><td>Small single faults must be separated</td></tr><tr><td>Soil resistivity</td><td>How aggressive and conductive the ground is</td><td>Used alone; it shows conditions, not damage</td></tr></tbody></table><p>Survey the same stationing on both passes and do them close together in time. A wet week between the two can change every reading. Combine the results by location, and rank a spot higher when a coating fault and weak protection fall together.</p><p>Regions matter as much as instruments. Cased crossings, rocky backfill, paved streets and river crossings each change what a survey can see. Do not carry the tool choice from an open field into a cased crossing without asking whether it still works there.</p><p>Agree the severity rules before the first reading is taken. Write down what counts as severe, moderate and minor for each instrument, and what happens when two instruments disagree. Rules written after the results arrive tend to fit the number of digs the budget allows. A short trial over a location with a known fault is also worthwhile, because it shows whether the crew, the current source and the ground conditions can produce a readable signal at all. Keep the trial results with the survey file.</p>"
+    },
+    {
+      "heading": "Example: turning two surveys into a dig list",
+      "html": "<p>This is an invented example that shows the logic. The severity classes would come from the written ECDA plan, set before the survey started.</p><table><caption>Example: combined ranking of five indications</caption><thead><tr><th>Station</th><th>Potential survey</th><th>Gradient survey</th><th>Other facts</th><th>Priority</th></tr></thead><tbody><tr><td>2+140</td><td>Below criterion, on and off</td><td>Severe fault</td><td>Corrosion found nearby in the past</td><td>Dig first</td></tr><tr><td>3+905</td><td>Dips but meets criterion</td><td>Severe fault</td><td>High-resistivity sand</td><td>Scheduled dig</td></tr><tr><td>5+260</td><td>Below criterion</td><td>No fault found</td><td>Shrink sleeves at joints</td><td>Resolve the conflict, then rank</td></tr><tr><td>7+015</td><td>Meets criterion</td><td>Minor fault</td><td>Clay, well drained</td><td>Monitor</td></tr><tr><td>8+480</td><td>Meets criterion</td><td>No indication</td><td>Same region as 2+140</td><td>Candidate for a check dig</td></tr></tbody></table><p>Station 5+260 deserves attention. Two surveys disagree, and shrink sleeves are known to come loose and block current. Averaging the two results into a medium rank would bury the most interesting location on the list.</p><p>Station 8+480 looks clean, which is the point. A dig at a location with no indication tests whether the process misses corrosion. Without at least one such check, the assessment can only confirm its own predictions.</p>"
+    },
+    {
+      "heading": "ICDA: find where the water stopped",
+      "html": "<p>In a line that carries mostly dry gas, small upsets can bring in water. Gas drags it along until the pipe rises too steeply for the flow to push the film uphill. The water then sits at the foot of that slope, and corrosion can start there. ICDA for dry gas uses that behaviour. If the first places able to hold water are sound, places further downstream are less likely to have been wet.</p><table><caption>Example: comparing pipe slope with a modelled critical angle of 2.0°</caption><thead><tr><th>Section</th><th>Rise</th><th>Length</th><th>Slope</th><th>Can hold water?</th></tr></thead><tbody><tr><td>A</td><td>0.9 m</td><td>60 m</td><td>0.9°</td><td>No</td></tr><tr><td>B</td><td>0.4 m</td><td>30 m</td><td>0.8°</td><td>No</td></tr><tr><td>C</td><td>1.8 m</td><td>40 m</td><td>2.6°</td><td>Yes, first candidate</td></tr><tr><td>D</td><td>2.1 m</td><td>70 m</td><td>1.7°</td><td>No, but close</td></tr><tr><td>E</td><td>3.2 m</td><td>50 m</td><td>3.7°</td><td>Yes, second candidate</td></tr></tbody></table><p>Slope is the angle whose sine is rise divided by length. For section C, 1.8 ÷ 40 = 0.045, which gives 2.6 degrees. The critical angle here is assumed for illustration. In real work it comes from pressure, temperature, gas speed and pipe bore, and it must be calculated for the worst credible period, not for today’s flow.</p><p>Section D shows the danger of a single number. If gas speed was lower for two years after a customer left, the critical angle for those years was also lower, and D may have held water then. Low flow is the condition to search for in the records.</p><p>Wet gas and liquid lines need their own ICDA procedures. The regulation for gas transmission deals with ICDA in 49 CFR 192.927 and links it to a named industry standard. Drips, dead legs and inlets are examined on their own merits, because the slope model does not describe them.</p>"
+    },
+    {
+      "heading": "SCCDA: choose digs by conditions, then look properly",
+      "html": "<p>Stress corrosion cracking (SCC) appears in colonies on the outside of the pipe, usually where coating has come loose and the steel has been wet for years. No survey from the surface detects it. SCCDA therefore selects locations where the known ingredients come together.</p><ul><li>Operating stress that is high in relation to the pipe grade, and pressure that cycles.</li><li>Warm pipe downstream of a compressor station, for the high-pH form of cracking.</li><li>A coating that can come away in sheets while blocking protection current, such as field-applied tape.</li><li>Pipe age, manufacturer and surface preparation similar to joints that have cracked before.</li><li>Local soils and drainage that match earlier finds, and dents or bends that add stress.</li></ul><p>ASME B31.8S gives screening factors for gas lines, and the regulation covers SCCDA in 49 CFR 192.929. Take the numerical screening values from the edition your programme uses.</p><p>The dig itself decides the outcome. Record coating condition and any liquid under it before anything is disturbed. Remove coating without gouging the steel, clean to a finish suited to magnetic particle testing, and examine the full circumference where practical. A crew that wipes the pipe, sees no corrosion and backfills has not carried out an SCC examination. More on handling the finds is in the page about <a href=\"/case-studies/crack-management-program-pipeline-asme-b31-8s\">crack management</a>.</p>"
+    },
+    {
+      "heading": "Where direct assessment breaks down",
+      "html": "<p>Each method is an argument built on assumptions. These conditions remove an assumption and with it the conclusion:</p><table><caption>Failure points and alternatives</caption><thead><tr><th>Condition</th><th>Why it matters</th><th>Alternative to consider</th></tr></thead><tbody><tr><td>Coating that shields protection current</td><td>Surveys may show nothing over active corrosion</td><td>In-line inspection or planned exposures</td></tr><tr><td>Metallic casing in contact with the pipe</td><td>The casing distorts electrical readings</td><td>Guided wave testing or an in-line tool</td></tr><tr><td>Bare pipe</td><td>There is no coating fault to find</td><td>Methods written for bare pipe</td></tr><tr><td>Regular liquid in the line</td><td>The dry gas model no longer applies</td><td>Wet gas or liquid ICDA, or in-line inspection</td></tr><tr><td>Internal lining or frequent cleaning pigs</td><td>Water distribution is changed</td><td>Case-by-case justification</td></tr><tr><td>Cracks in the long seam</td><td>The method was not designed for them</td><td>Pressure test or crack detection tool</td></tr></tbody></table><p>Shielding deserves its own plan. The companion page on <a href=\"/case-studies/pipeline-coating-disbondment-detection-tools\">finding disbonded coating</a> explains which surveys go blind and why.</p>"
+    },
+    {
+      "heading": "Closing the assessment",
+      "html": "<p>Post-assessment is where a set of digs becomes a statement about pipe that nobody saw. Compare the severity predicted by the indirect step with the damage measured in the trench. If minor indications hid worse corrosion than severe ones, the ranking rule is wrong. The rest of the list must then be ranked again before the interval is set.</p><ul><li>State the largest flaw that could remain, and how that size was chosen.</li><li>State the growth rate used, its source, and why it suits this soil or product.</li><li>Give the resulting interval and compare it with the maximum the regulation allows.</li><li>List the causes found and the work ordered to remove them, such as a recoat or a current adjustment.</li><li>Record any region where the method proved unfeasible and what will assess it instead.</li></ul><p>The remaining-life estimate depends wholly on the flaw size and growth rate that somebody enters. Keep both beside the result so that a later reader can challenge them. If the soil, the product or the operating pressure changes before the interval ends, repeat the estimate instead of waiting for the planned date. A new leak in the same region is also a reason to reopen it at once.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is direct assessment equal to in-line inspection?",
+      "a": "They answer different questions. A suitable in-line tool measures the whole length it passes through. Direct assessment infers the condition of the whole from surveys, models and a few excavations. It is mainly useful where pigging or pressure testing is impractical."
+    },
+    {
+      "q": "What is confirmatory direct assessment?",
+      "a": "A lighter form of ECDA and ICDA that US gas rules allow for certain interim reassessments. It is described in 49 CFR 192.931. It does not replace a full assessment at the longer interval."
+    },
+    {
+      "q": "Can one excavation serve two methods?",
+      "a": "Yes, if both plans call for that location or the extra examination is written into the dig sheet. Checking for cracks whenever coating is removed is good practice, but opportunistic checks do not amount to a complete SCCDA."
+    },
+    {
+      "q": "How many digs are required?",
+      "a": "The number depends on the method, the region, the severity of indications and whether it is a first assessment. Take it from the regulation and the referenced standard for your line. Treat it as a minimum."
+    },
+    {
+      "q": "Does ECDA find third-party damage?",
+      "a": "It may reveal coating faults caused by a strike, so it can support that work. A dent under intact coating gives no electrical signal. Mechanical damage needs a geometry tool, line patrol data and excavation records."
+    },
+    {
+      "q": "Can the surveys be done in winter?",
+      "a": "Frozen or very dry ground raises contact resistance and may stop a potential or gradient survey from working. Set limits for soil condition in the plan and record moisture on the day."
+    }
+  ],
+  "related": [
+    "/case-studies/pipeline-coating-disbondment-detection-tools",
+    "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
+    "/case-studies/crack-management-program-pipeline-asme-b31-8s"
+  ],
+  "references": [
+    {
+      "label": "PHMSA fact sheet: Direct assessment, gas pipelines",
+      "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fsdirectassessmentgas"
+    },
+    {
+      "label": "49 CFR 192.925, External corrosion direct assessment (eCFR)",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-192/subpart-O/section-192.925"
+    },
+    {
+      "label": "49 CFR 192.927, Internal corrosion direct assessment (Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.927"
+    },
+    {
+      "label": "49 CFR 192.931, Confirmatory direct assessment (Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.931"
+    },
+    {
+      "label": "PHMSA research report: ECDA unique threats, project DTPH56-06-T-0012",
+      "url": "https://primis.phmsa.dot.gov/rd/FileGet/6456/ECDA_Unique_Threats_Final__report_DTPH56_06_T_0012.pdf"
+    }
+  ],
+  "queries": [
+    "ecda vs icda vs sccda",
+    "pipeline direct assessment steps",
+    "external corrosion direct assessment survey tools",
+    "when can direct assessment be used"
+  ]
+}

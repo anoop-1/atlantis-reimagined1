@@ -13,7 +13,7 @@ export default function FeaturedArticles() {
         <a href="/topics" className="text-sm text-slate-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/topics/cross-sector-ndt-program-benchmarks-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-slate-500 hover:shadow transition">
+        <a href="/topics" className="block p-4 bg-white border border-gray-200 rounded hover:border-slate-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-slate-600">2024-09-04</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Cross-Sector NDT Program Benchmarks (2026)</div>
           <div className="mt-2 text-sm text-gray-600">Cross-Sector NDT Program Benchmarks (2026)</div>
@@ -23,12 +23,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">In-House vs Outsourced NDT Program: A Total-Cost View</div>
           <div className="mt-2 text-sm text-gray-600">In-House vs Outsourced NDT Program: A Total-Cost View</div>
         </a>
-        <a href="/topics/integrity-data-management-platforms-buyer-guide" className="block p-4 bg-white border border-gray-200 rounded hover:border-slate-500 hover:shadow transition">
+        <a href="/topics" className="block p-4 bg-white border border-gray-200 rounded hover:border-slate-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-slate-600">2025-06-25</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Integrity Data Management Platforms: A Buyer Guide for 2026</div>
           <div className="mt-2 text-sm text-gray-600">Integrity Data Management Platforms: A Buyer Guide for 2026</div>
         </a>
-        <a href="/topics/training-budget-allocation-ndt-team" className="block p-4 bg-white border border-gray-200 rounded hover:border-slate-500 hover:shadow transition">
+        <a href="/topics/multi-method-ndt-team-staffing-model" className="block p-4 bg-white border border-gray-200 rounded hover:border-slate-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-slate-600">2025-10-08</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Training Budget Allocation for a Multi-Method NDT Team</div>
           <div className="mt-2 text-sm text-gray-600">Training Budget Allocation for a Multi-Method NDT Team</div>
@@ -48,7 +48,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Inspection Contract Clauses That Quietly Protect the Owner</div>
           <div className="mt-2 text-sm text-gray-600">Inspection Contract Clauses That Quietly Protect the Owner</div>
         </a>
-        <a href="/topics/mobilization-demobilization-cost-discipline" className="block p-4 bg-white border border-gray-200 rounded hover:border-slate-500 hover:shadow transition">
+        <a href="/topics/inspection-contract-clauses-that-protect-the-owner" className="block p-4 bg-white border border-gray-200 rounded hover:border-slate-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-slate-600">2025-12-10</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Mobilization and Demobilization Cost Discipline on NDT Projects</div>
           <div className="mt-2 text-sm text-gray-600">Mobilization and Demobilization Cost Discipline on NDT Projects</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Standard Operating Procedures for Cross-Discipline Inspection Teams</div>
           <div className="mt-2 text-sm text-gray-600">Standard Operating Procedures for Cross-Discipline Inspection Teams</div>
         </a>
-        <a href="/topics/benchmarking-cost-per-weld-inspected-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-slate-500 hover:shadow transition">
+        <a href="/topics/inspection-contract-clauses-that-protect-the-owner" className="block p-4 bg-white border border-gray-200 rounded hover:border-slate-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-slate-600">2026-05-04</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Benchmarking Cost Per Weld Inspected: A 2026 Reference</div>
           <div className="mt-2 text-sm text-gray-600">Benchmarking Cost Per Weld Inspected: A 2026 Reference</div>

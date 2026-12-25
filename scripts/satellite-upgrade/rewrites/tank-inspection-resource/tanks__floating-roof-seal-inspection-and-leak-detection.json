@@ -1,0 +1,102 @@
+{
+  "site": "tank-inspection-resource",
+  "path": "/tanks/floating-roof-seal-inspection-and-leak-detection",
+  "title": "Floating Roof Seal Inspection: Gaps, LEL and Records",
+  "description": "How to inspect internal and external floating roof seals: gap measurement, the area-per-diameter sum, LEL readings, repair clocks and what to record.",
+  "h1": "Floating roof seal inspection: gap surveys, vapour readings and leak clues",
+  "summary": "On an external floating roof, inspect the seals by measuring every gap between seal and shell, adding the gap areas and dividing by tank diameter. On an internal floating roof, look through the hatches and, where the newer federal rule applies, measure vapour above the roof. Seal checks and roof-deck leak checks are different jobs, so plan and record them separately.",
+  "offer": "reporting",
+  "handoff": "Consider outside help when several tanks fall due together, when people must work on the roof, or when gap sheets, photographs and repair dates sit in separate files and have to become one report.",
+  "sections": [
+    {
+      "heading": "Which inspection does your roof need?",
+      "html": "<p>For a terminal environmental or reliability engineer, the first fact to settle is the roof type. An external floating roof (EFR) is open to the sky, so an examiner can reach the seal and measure it. An internal floating roof (IFR) sits below a fixed roof. The routine check there is visual, from the hatches, with a closer look when the tank is empty.</p><p>The second fact is the governing rule. In the United States, 40 CFR Part 60 Subpart Kb covers many volatile liquid tanks. Subpart Kc, published in October 2024, applies to newer ones, with 4 October 2023 as the dividing date for construction, reconstruction or modification. State rules, permits and other federal subparts may be stricter. The permit is the document to read first.</p><table><caption>Two US rules compared: main seal checks</caption><thead><tr><th>Check</th><th>Subpart Kb</th><th>Subpart Kc</th></tr></thead><tbody><tr><td>IFR, in service</td><td>Visual at least every 12 months for the common seal arrangements</td><td>Visual plus vapour reading at least every 12 calendar months</td></tr><tr><td>IFR, emptied and degassed</td><td>Whenever emptied, at most 10 years apart, or 5 years on the double-seal option</td><td>Whenever emptied, at most 120 months apart</td></tr><tr><td>EFR primary seal gaps</td><td>Around first fill, then at least every 5 years</td><td>At least every 60 months</td></tr><tr><td>EFR secondary seal gaps</td><td>Around first fill, then at least once a year</td><td>At least every 12 months</td></tr><tr><td>Notice before a gap survey</td><td>30 days</td><td>30 days</td></tr></tbody></table>"
+    },
+    {
+      "heading": "How the seals are built and where they give way",
+      "html": "<p>The rim space is the ring between the roof edge and the shell. A <strong>primary seal</strong> closes it. Common forms are the mechanical shoe, a metal band held on the shell by hangers with a fabric across the gap, and the resilient seal, a foam or liquid-filled tube in an envelope. A <strong>secondary seal</strong>, usually a wiper mounted on the rim above, covers the primary.</p><p>Seals fail through movement. The shell is never a perfect circle, and it changes shape with settlement and liquid head. The roof drifts and may rotate. A seal set up for a narrow rim space opens where the space widens.</p><ul><li><strong>Shoe seals:</strong> bent or broken hangers, a shoe hanging off the wall, corroded shoe plates, torn vapour fabric behind the shoe.</li><li><strong>Tube seals:</strong> foam soaked with product, a split envelope, flattening, or a tube pulled down into the rim space.</li><li><strong>Wiper seals:</strong> tips turned under, hard or cracked edges, missing bolts, open joints between lengths.</li><li><strong>All types:</strong> wax or rust ridges on the shell, weld spatter, and damage next to ladders and anti-rotation devices.</li></ul>"
+    },
+    {
+      "heading": "Setting up an external roof gap survey",
+      "html": "<p>Measure with the roof floating off its legs. Under Subpart Kb the test uses a probe of 0.32 cm (1/8 inch) diameter. Where it passes freely between seal and shell, without forcing or binding, there is a gap. The length of that gap along the circumference is recorded, and probes of several widths establish its width along that length.</p><p>The roof itself is a hazardous place. A roof well below the rim can be treated as a confined space, vapours may collect in the well, and a wet deck is slippery. Agree the entry permit, gas testing, rescue plan and roof level with operations before booking the crew.</p><ol><li>Mark the clock positions from the ladder or gauge pole and photograph each marker.</li><li>Walk the full secondary seal and record every gap start and finish by position.</li><li>Record widths often enough to describe the shape of each opening, not just its widest point.</li><li>Pull back the secondary seal in sections to reach the primary, then repeat.</li><li>Note tears, holes and loose fixings, even where no gap exists.</li><li>Record roof height and product, since the same roof can give different gaps at another level.</li></ol>"
+    },
+    {
+      "heading": "Worked gap calculation for a 40 m tank",
+      "html": "<p>Kb sets two tests for each seal. For the primary, total gap area must not exceed 212 cm² per metre of tank diameter, and no gap may be wider than 3.81 cm. For the secondary the limits are 21.2 cm² per metre and 1.27 cm. The same seal must also have no holes or tears. Example, with illustrative figures.</p><table><caption>Example: gap areas on a 40 m diameter roof (illustrative)</caption><thead><tr><th>Seal and position</th><th>Length, cm</th><th>Average width, cm</th><th>Widest, cm</th><th>Area, cm²</th></tr></thead><tbody><tr><td>Primary, 1 to 2 o'clock</td><td>300</td><td>1.2</td><td>1.8</td><td>360</td></tr><tr><td>Primary, 5 o'clock</td><td>220</td><td>2.0</td><td>2.6</td><td>440</td></tr><tr><td>Primary, 9 o'clock</td><td>90</td><td>3.0</td><td>3.4</td><td>270</td></tr><tr><td>Secondary, 2 o'clock</td><td>180</td><td>0.6</td><td>0.9</td><td>108</td></tr><tr><td>Secondary, 5 o'clock</td><td>240</td><td>0.8</td><td>1.1</td><td>192</td></tr><tr><td>Secondary, 10 o'clock</td><td>150</td><td>1.2</td><td>1.4</td><td>180</td></tr></tbody></table><p>Primary total: 360 + 440 + 270 = 1,070 cm². Divide by 40 m and the answer is 26.75 cm² per metre, far below 212. The widest primary opening is 3.4 cm, inside 3.81 cm. The primary meets both tests.</p><p>Secondary total: 108 + 192 + 180 = 480 cm², which gives 12.0 cm² per metre against 21.2. The area passes, yet the opening at 10 o'clock reaches 1.4 cm and the width limit is 1.27 cm. That secondary seal does not meet the rule. A report showing only the area ratio would have hidden it.</p>"
+    },
+    {
+      "heading": "Internal floating roofs: what a hatch look can tell you",
+      "html": "<p>From an open hatch, use a safe lamp or a camera and work round the roof in sectors. Look for liquid on the deck, a tilted or submerged area, detached seal, holes in the fabric and open covers on wells and legs. Say how much of the rim you could see. If the light reached only two thirds of it, write two thirds.</p><p>Subpart Kc adds a measurement. The vapour concentration is read as a percentage of the lower explosive limit (LEL), no more than 3 feet above the internal roof. The reading lasts at least 20 minutes, with values logged every 15 seconds and averaged over rolling five-minute periods. A result above 25 percent of the LEL counts as a failed inspection.</p><p>Weather and operations affect the number. Wind through the vents, recent filling and calibration gas all matter, so record them. A high reading says vapour is escaping somewhere. It does not say whether the source is the rim seal, a gauge-pole well, a leg sleeve or liquid on the deck.</p>"
+    },
+    {
+      "heading": "Leak detection: separate the four possible sources",
+      "html": "<p>People often write \"roof leak\" for four faults that need different tests.</p><table><caption>Matching the symptom to the check</caption><thead><tr><th>Symptom</th><th>Likely source</th><th>Check that settles it</th></tr></thead><tbody><tr><td>Smell or high vapour reading, dry deck</td><td>Seal or deck fitting</td><td>Seal survey, then optical gas imaging or portable analyser at each fitting</td></tr><tr><td>Product on the deck near a seam</td><td>Cracked or pinholed deck weld</td><td>Vacuum box or tracer test with the roof out of service</td></tr><tr><td>Product inside a pontoon compartment</td><td>Pontoon bottom or bulkhead</td><td>Compartment opening, gas test and leak test</td></tr><tr><td>Water rising in the product</td><td>Roof drain hose or joint</td><td>Drain line pressure test</td></tr><tr><td>Oil at the drain outlet outside</td><td>Same drain line, leaking inward</td><td>Close the drain valve and test the line</td></tr></tbody></table><p>A deck weld test belongs on another work order; the pontoon and vacuum box guide listed below describes it. An optical gas camera is useful for finding a source quickly. It is not a substitute for the gap measurement that a rule asks for.</p>"
+    },
+    {
+      "heading": "Hazards and conditions that spoil the survey",
+      "html": "<p>The tank should be quiet. Filling or emptying moves the roof while measurements are being taken, and liquid turbulence raises vapour. Agree a still period and record the roof level at the start and finish.</p><p>Static electricity deserves thought because the crew may be standing beside an open rim space. Use tools and lamps rated for the area, look at the shunts or bonding cables between roof and shell, and keep away during thunderstorms. A broken shunt is a finding for the report as well as a hazard for the visit.</p><p>Do not force a seal back with a pry bar to reach the primary. Old fabric tears easily, and the inspection then creates the defect. If a section cannot be lifted safely, mark it as not measured and give the reason. Snow, standing rainwater and thick wax can hide openings in the same way.</p><p>Access also decides how honest the result is. A survey done from the ladder landing covers the part of the rim beside the ladder. Say so plainly, then arrange the rest.</p>"
+    },
+    {
+      "heading": "Repair clock and what counts as finished",
+      "html": "<p>Both federal rules start a clock when a defect is found with product in the tank. Repair the item, or empty the tank, within 45 days. One extension of up to 30 days is possible under the conditions in the rule. Those conditions include showing that alternative storage is not available and stating a schedule, so start gathering that evidence in the first week.</p><p>Temporary fixes deserve suspicion. A wiper re-bent by hand may touch the shell today and lift again after one fill cycle. After a repair, measure the same stretch again, plus a few metres on each side, at the roof height of the first survey. If the gap came from an out-of-round shell, new seal material will not cure it. Ask for a roundness and rim-space survey.</p><p>Before refilling an emptied tank, both rules require the roof, seals and fittings to be inspected and any faults repaired. They also call for advance notice, 30 days when the work is planned. Put that date on the turnaround plan and not in someone's memory.</p>"
+    },
+    {
+      "heading": "A seal record that survives an audit",
+      "html": "<ul><li>Tank number, diameter, product, roof type, seal types and the rule or permit condition used.</li><li>Date, roof height, weather, last fill and instrument or probe identity.</li><li>Raw gap table with positions, lengths and widths, followed by the calculation.</li><li>Photographs keyed to the same positions, including one of a sound section.</li><li>Sectors not seen or not reached, and the reason.</li><li>Each defect with date found, due date, repair date and repeat measurement.</li><li>Copies of notices sent, with dates.</li></ul><p>Keep the survey sheets for earlier years beside the new one. A gap that has grown at the same position three years running points to the shell or the guide pole. Random new gaps point to ageing seal material. Reporting software can sort and plot this history, but a competent person still judges the seal against the rule.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How often should floating roof seals be inspected?",
+      "a": "Under the US rules described here, secondary seals on external roofs are measured yearly and primary seals every five years. Internal roofs get a check about every twelve months. Your permit or state rule can shorten these periods."
+    },
+    {
+      "q": "Can seal gaps be measured with the tank in service?",
+      "a": "Yes for an external roof, provided it is floating off its legs and access is safe. Internal roof seals are normally viewed from the hatches and examined closely when the tank is empty and gas-free."
+    },
+    {
+      "q": "What is the difference between primary and secondary seal limits?",
+      "a": "The secondary seal limit is ten times tighter by area in Subpart Kb, 21.2 against 212 square centimetres per metre of diameter. The permitted single gap width is also smaller."
+    },
+    {
+      "q": "Does a passed gap survey mean emissions are low?",
+      "a": "Not by itself. Vapour also escapes at gauge poles, guide poles, leg sleeves, vents and drains. Inspect fittings and covers in the same visit."
+    },
+    {
+      "q": "Is vapour above an internal roof always a seal problem?",
+      "a": "No. Liquid on the deck, an open well cover or recent filling can raise the reading. Use the result as a trigger to look for the source."
+    },
+    {
+      "q": "Do these rules apply outside the United States?",
+      "a": "No. Other countries set their own requirements. The measuring method is still useful, but take limits and frequencies from the local permit or regulation."
+    }
+  ],
+  "related": [
+    "/tanks/tank-roof-pontoon-leak-detection-vacuum-box",
+    "/tanks/api-653-out-of-service-internal-inspection-checklist",
+    "/blog/tank-programme-evidence-chain-what-auditors-read"
+  ],
+  "references": [
+    {
+      "label": "40 CFR 60.113b, Subpart Kb testing and procedures (Cornell LII)",
+      "url": "https://www.law.cornell.edu/cfr/text/40/60.113b"
+    },
+    {
+      "label": "40 CFR 60.113c, Subpart Kc testing and procedures (Cornell LII)",
+      "url": "https://www.law.cornell.edu/cfr/text/40/60.113c"
+    },
+    {
+      "label": "Federal Register, 15 October 2024: review of standards for volatile organic liquid storage vessels",
+      "url": "https://www.federalregister.gov/documents/2024/10/15/2024-22823/new-source-performance-standards-review-for-volatile-organic-liquid-storage-vessels-including"
+    },
+    {
+      "label": "eCFR 40 CFR 63.1063, floating roof requirements",
+      "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-63/subpart-WW/section-63.1063"
+    }
+  ],
+  "queries": [
+    "floating roof seal inspection",
+    "floating roof seal gap measurement",
+    "internal floating roof LEL inspection"
+  ]
+}

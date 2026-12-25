@@ -1,5 +1,103 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/buyer-guide/implementation",
+      "destination": "/buyer-guide",
+      "permanent": true
+    },
+    {
+      "source": "/buyer-guide/roi-calculator",
+      "destination": "/buyer-guide",
+      "permanent": true
+    },
+    {
+      "source": "/comparisons/digital-twin-platforms",
+      "destination": "/comparisons",
+      "permanent": true
+    },
+    {
+      "source": "/comparisons/erp-software",
+      "destination": "/comparisons",
+      "permanent": true
+    },
+    {
+      "source": "/comparisons/reporting-software",
+      "destination": "/comparisons",
+      "permanent": true
+    },
+    {
+      "source": "/features/ai-defect-detection",
+      "destination": "/features",
+      "permanent": true
+    },
+    {
+      "source": "/features/automated-reports",
+      "destination": "/features",
+      "permanent": true
+    },
+    {
+      "source": "/features/inspection-dashboards",
+      "destination": "/features",
+      "permanent": true
+    },
+    {
+      "source": "/features/mobile-data-collection",
+      "destination": "/features",
+      "permanent": true
+    },
+    {
+      "source": "/industry/aerospace",
+      "destination": "/industry",
+      "permanent": true
+    },
+    {
+      "source": "/industry/oil-gas",
+      "destination": "/industry",
+      "permanent": true
+    },
+    {
+      "source": "/resources",
+      "destination": "/buyer-guide",
+      "permanent": true
+    },
+    {
+      "source": "/resources/paper-to-digital",
+      "destination": "/buyer-guide",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/api-first-ndt-software-evaluation-criteria",
+      "destination": "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/choosing-a-cmms-aware-ndt-platform-2026",
+      "destination": "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/integrating-paut-files-into-an-integrity-platform",
+      "destination": "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/ndt-reporting-software-buyer-checklist-2026",
+      "destination": "/buyer-guide",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/on-prem-vs-saas-ndt-platforms-trade-offs",
+      "destination": "/buyer-guide",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

@@ -113,7 +113,7 @@ export default function ArticlePage() {
 <h2>Related on Pipeline Integrity Guide</h2>
 <ul>
 <li><a href="/case-studies/direct-assessment-eca-dca-ica-which-when">Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared</a></li>
-<li><a href="/case-studies/crack-management-program-pipeline-asme-b31-8s">Pipeline Crack Management Program: Aligning with ASME B31.8S</a></li>
+<li><a href="/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat">Pipeline Crack Management Program: Aligning with ASME B31.8S</a></li>
 </ul>
 ` }} />
     </article>

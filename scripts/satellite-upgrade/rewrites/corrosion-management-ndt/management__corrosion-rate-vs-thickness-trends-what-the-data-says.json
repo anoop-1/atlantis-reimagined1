@@ -1,0 +1,100 @@
+{
+  "site": "corrosion-management-ndt",
+  "path": "/management/corrosion-rate-vs-thickness-trends-what-the-data-says",
+  "title": "Corrosion Rate vs Thickness Trend: How to Read UT Data",
+  "description": "How to tell real metal loss from scatter in UT thickness data, with worked short-term, long-term and best-fit corrosion rates and a review routine.",
+  "h1": "Corrosion Rate vs Thickness Trends: What the Data Can and Cannot Tell You",
+  "summary": "A thickness trend is what was measured. A corrosion rate is a sum done on it. The rate is only as good as the two readings behind it and the years between them. Before using one, check that both readings came from the same spot, that the loss is larger than the measurement scatter, and that the process has not changed since.",
+  "offer": "reporting",
+  "handoff": "Outside help makes sense when old readings cannot be matched to locations, or when a new baseline is needed before the next interval is set. Ask for records that keep every reading, its position and its set-up, not only the lowest value.",
+  "sections": [
+    {
+      "heading": "Trend first, rate second",
+      "html": "<p>This guide is for the inspector or integrity engineer who owns the thickness database for a process unit and must defend an inspection date. The database prints a corrosion rate for every condition monitoring location (CML). The question is which of those numbers deserve belief.</p><p>Work in this order. Plot the readings against time. Look at the shape. Then calculate, and keep the plot beside the answer.</p><ul><li><strong>Straight, gentle slope over four or more surveys:</strong> long-term and short-term rates agree, and either will serve.</li><li><strong>Steeper at the end:</strong> something may have changed. Treat the short-term rate as a warning until a repeat reading confirms or clears it.</li><li><strong>Saw-tooth:</strong> the points are moving more than the metal is. The calculated rate is mostly noise.</li><li><strong>Rising wall:</strong> steel does not grow. A reading, a location or a component has changed.</li><li><strong>Two points only:</strong> there is a rate but no trend. One bad reading controls everything.</li></ul><p>Most arguments about a rate end once both parties look at the same plot with the dates, instruments and repairs marked on it.</p>"
+    },
+    {
+      "heading": "One location worked three ways",
+      "html": "<p>Inspection codes for in-service vessels and piping use two simple rates. The long-term rate runs from the first (or nominal) thickness to the latest. The short-term rate runs from the previous reading to the latest. A best-fit line uses every point. Here is a carbon steel elbow measured four times. The figures are illustrative.</p><table><caption>Example: one CML, readings in millimetres</caption><thead><tr><th>Survey year</th><th>Reading</th><th>Loss since last survey</th><th>Rate for that period</th></tr></thead><tbody><tr><td>2012</td><td>9.50</td><td>Start</td><td>Start</td></tr><tr><td>2017</td><td>9.10</td><td>0.40</td><td>0.080 mm/year</td></tr><tr><td>2022</td><td>8.80</td><td>0.30</td><td>0.060 mm/year</td></tr><tr><td>2026</td><td>8.20</td><td>0.60</td><td>0.150 mm/year</td></tr></tbody></table><p>Take a required thickness of 5.00 mm for this example. The metal left to lose is 8.20 minus 5.00, or 3.20 mm.</p><table><caption>Example: three rates from the same four readings</caption><thead><tr><th>Method</th><th>Working</th><th>Rate</th><th>Remaining life</th></tr></thead><tbody><tr><td>Long-term</td><td>(9.50 − 8.20) ÷ 14 years</td><td>0.093 mm/year</td><td>3.20 ÷ 0.093 = about 34 years</td></tr><tr><td>Short-term</td><td>(8.80 − 8.20) ÷ 4 years</td><td>0.150 mm/year</td><td>3.20 ÷ 0.150 = about 21 years</td></tr><tr><td>Best-fit line</td><td>Least squares through all four points</td><td>0.088 mm/year</td><td>3.20 ÷ 0.088 = about 36 years</td></tr></tbody></table><p>Three honest methods give answers from 21 to 36 years. None is wrong. They answer different questions. Long-term asks what the average has been. Short-term asks what happened lately. The fitted line asks what single slope explains all the points best.</p><p>The code answer is normally to govern by the rate that gives the shorter life, unless the inspector and corrosion specialist can justify another. The justification must be written down. API 510 and API 570 set the rules for vessels and piping, so check the edition your jurisdiction and site have adopted.</p><p>Notice the fitted line here. It misses the 2022 point by about 0.14 mm on one side and the 2026 point by about 0.10 mm on the other. That pattern can be a 2022 reading that was slightly high. It can also be a slope that broke after 2022. The numbers alone cannot say which. A repeat reading can.</p>"
+    },
+    {
+      "heading": "How much of the rate is measurement scatter?",
+      "html": "<p>Every thickness reading carries some error. Couplant film, probe rocking, surface roughness, zero setting, temperature and probe position all move it. A rate uses the difference between two readings, so it inherits the error of both.</p><p>Suppose repeat readings at one spot scatter with a standard deviation of 0.20 mm. That is an assumed value for the sum; find your own from repeat trials. The scatter of a difference is 0.20 multiplied by the square root of two, or 0.28 mm. Divide by the years between surveys to turn it into rate scatter.</p><table><caption>Example: rate scatter from two readings with 0.20 mm repeatability</caption><thead><tr><th>Years between readings</th><th>Rate scatter (one standard deviation)</th><th>Approximate 95% band</th></tr></thead><tbody><tr><td>1</td><td>0.28 mm/year</td><td>± 0.55 mm/year</td></tr><tr><td>2</td><td>0.14 mm/year</td><td>± 0.28 mm/year</td></tr><tr><td>5</td><td>0.06 mm/year</td><td>± 0.11 mm/year</td></tr><tr><td>10</td><td>0.03 mm/year</td><td>± 0.06 mm/year</td></tr></tbody></table><p>Now look back at the elbow. The last period lasted four years, so its 95% band is 0.55 divided by 4, or about ± 0.14 mm/year. The short-term rate was 0.150. The rise is suggestive, but it sits only just outside what scatter alone could give when no metal is being lost.</p><p>Two lessons follow. Measuring more often with the same technique makes individual short-term rates worse, not better. And cutting scatter is worth as much as adding years. If repeatability improves from 0.20 to 0.10 mm, a two-year gap tells you as much as a four-year gap did before.</p>"
+    },
+    {
+      "heading": "When the average hides the damage",
+      "html": "<p>A circuit average suits general, even thinning. It misleads badly when loss is local. The next set comes from eight CMLs on one pipe circuit after five years.</p><table><caption>Example: eight CMLs, loss over five years (mm)</caption><thead><tr><th>CML</th><th>Component</th><th>Loss</th><th>Rate (mm/year)</th></tr></thead><tbody><tr><td>1</td><td>Straight pipe</td><td>0.1</td><td>0.02</td></tr><tr><td>2</td><td>Elbow</td><td>0.0</td><td>0.00</td></tr><tr><td>3</td><td>Straight pipe</td><td>−0.1</td><td>−0.02</td></tr><tr><td>4</td><td>Reducer</td><td>0.2</td><td>0.04</td></tr><tr><td>5</td><td>Straight pipe</td><td>0.1</td><td>0.02</td></tr><tr><td>6</td><td>Elbow after control valve</td><td>0.9</td><td>0.18</td></tr><tr><td>7</td><td>Straight pipe</td><td>0.1</td><td>0.02</td></tr><tr><td>8</td><td>Tee</td><td>0.0</td><td>0.00</td></tr></tbody></table><p>The mean loss is 1.3 divided by 8, or 0.16 mm, which gives 0.03 mm/year. CML 6 is thinning at 0.18 mm/year, more than five times faster. Anyone reading only the circuit mean would call this line quiet.</p><p>CML 6 also has a reason to be different: it sits downstream of a control valve. A high reading with a physical cause is information, not an outlier. Move it to its own circuit, extend the grid around it, and look at other fittings after valves. The background on flow damage is in <a href=\"/types/erosion\">erosion corrosion</a>.</p><p>For pitting, even a location-by-location rate can fail. A pit may start late and then grow fast, or a probe may land beside it. Rate from spot readings should not set the interval for a pitting service. Area scanning and a pit-depth approach are needed, as explained under <a href=\"/types/pitting\">pitting corrosion</a>.</p>"
+    },
+    {
+      "heading": "Wall that appears to grow",
+      "html": "<p>Negative corrosion rates turn up in every database. Many programs hide them by setting the rate to zero. That throws away the best evidence you have about data quality. Sort them by cause first.</p><table><caption>Apparent wall gain: likely causes and the check that settles each</caption><thead><tr><th>What the record shows</th><th>Likely cause</th><th>Check</th></tr></thead><tbody><tr><td>One CML up by a large step, then normal</td><td>Pipe or fitting replaced and not logged</td><td>Work orders, weld map, new nominal</td></tr><tr><td>A whole survey up by a similar amount</td><td>Calibration, velocity setting or paint included</td><td>Calibration log, test block reading, coating state</td></tr><tr><td>One reading doubled</td><td>Second echo measured on thin wall</td><td>Stored A-scan, or repeat with a dual-element probe</td></tr><tr><td>Up when hot, down when cold</td><td>Sound velocity falls as metal heats, so thickness reads high</td><td>Surface temperature on both dates</td></tr><tr><td>Random gains across the circuit</td><td>Probe position moved</td><td>Photographs, permanent marks, grid origin</td></tr></tbody></table><p>A new pipe section needs a new baseline, and the old history must be closed rather than carried across. Mixing the two gives a false gain first and a false rate later. The steps for repairing broken histories are set out in <a href=\"/guides/reconciling-mismatched-corrosion-campaign-baselines\">reconciling mismatched campaign baselines</a>.</p>"
+    },
+    {
+      "heading": "Process changes break the line",
+      "html": "<p>A rate is a forecast that tomorrow will resemble the past. Feed changes, higher temperature, a new injection point, more water, lost inhibitor or a longer dead leg all end that assumption.</p><p>Consider a line that lost 0.05 mm/year for ten years, then 0.40 mm in a single year after a feed change. The total is 0.90 mm in 11 years. Its long-term rate reads 0.08 mm/year, about one fifth of what is happening now. The older the plant, the more the past dilutes the present.</p><p>The short-term rate would show 0.40, but one-year readings with 0.20 mm repeatability cannot prove it. This is where thickness data needs a second witness: corrosion probes, coupons, iron counts, water chemistry or a permanently mounted thickness sensor. The strengths of two of those are compared in <a href=\"/management/ph-monitoring-vs-corrosion-coupons-which-data-trust\">pH monitoring against coupons</a>.</p><p>Record process changes on the same time axis as the readings. A break in slope that lines up with a dated change can be acted on. A break with no known cause needs a repeat measurement and a wider look.</p>"
+    },
+    {
+      "heading": "Making the next survey worth trending",
+      "html": "<p>Rate quality is decided in the field, before any calculation. These controls matter most.</p><ol><li><strong>Same place.</strong> Mark a grid origin that survives painting. For an elbow, state extrados or intrados, clock position and distance from the weld.</li><li><strong>Same method.</strong> Do not compare the lowest value from a scan with a single spot reading from an earlier year. A scan finds the thinnest place, so its minimum will nearly always be lower.</li><li><strong>Same settings.</strong> Record instrument, probe type, frequency, velocity, calibration block and whether coating was measured through or removed.</li><li><strong>Temperature logged.</strong> Calibrate near the working temperature or apply the correction in the written procedure.</li><li><strong>Repeat a sample.</strong> Have a second technician re-measure a few CMLs without seeing the first results. The spread is your real repeatability.</li><li><strong>Challenge surprises on the day.</strong> A reading that differs from the forecast by more than an agreed amount is repeated before the scaffold comes down.</li></ol><p>Probe choice and coating effects are covered in <a href=\"/ndt-methods/ut-thickness\">UT thickness testing</a>. A short pre-job check for matching two campaigns is in the <a href=\"/guides/thickness-campaign-comparability\">thickness campaign comparability guide</a>.</p>"
+    },
+    {
+      "heading": "From a believable rate to a date",
+      "html": "<p>Once a rate has been accepted, the remaining life is the thickness above the required minimum divided by that rate. The required minimum comes from the pressure design sum and structural needs, not from the nominal wall less a corrosion allowance. Someone competent has to calculate it for that component.</p><p>The inspection date is then set as a fraction of remaining life and capped by a maximum interval in the governing code. For the elbow, a half-life rule on the short-term rate would give about ten years, and a cap could shorten that. The authorized inspector and owner fix the date.</p><p>Software can run these sums across thousands of points in seconds. It cannot know that a spool was replaced, or that a thickness was typed with a digit missing. Its output depends on the readings, dates and minimum thickness that people entered. More on the sum itself is in <a href=\"/management/remaining-life\">remaining life calculation</a>.</p><p>If the measured thickness is already close to the minimum, or the loss is a local groove, stop trending and refer the item. An assessment to API 579-1/ASME FFS-1 belongs to the owner’s engineer, and it needs a thickness grid rather than one low number.</p>"
+    },
+    {
+      "heading": "What to write in the review record",
+      "html": "<p>A reviewer five years from now should be able to follow the decision without phoning anyone. For each CML that drives a date, keep these items together.</p><ul><li>The plot, with replaced sections, process changes and instrument changes marked.</li><li>Long-term and short-term rates, and which one was used.</li><li>The reason if a less severe rate was accepted, and who accepted it.</li><li>Readings excluded, with the evidence. Never delete them.</li><li>The estimated repeatability of the survey.</li><li>Required thickness, its source and its date.</li><li>The next action: repeat, extend, monitor, assess or replace.</li></ul><p>Separate what was seen from what was concluded. “8.20 mm, repeated twice at 8.2 and 8.1” is an observation. “Rate has increased since the feed change” is a judgement, and it should carry a name.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should I use the short-term or the long-term corrosion rate?",
+      "a": "Calculate both and start from the one that gives the shorter life. A less severe rate needs a written reason agreed by the inspector and a corrosion specialist. Check the adopted edition of API 510 or API 570 for the exact rule."
+    },
+    {
+      "q": "How many readings make a trend?",
+      "a": "Two readings give a rate but no check on it. Three show whether the slope is steady. Four or more, taken the same way at the same spot, let you see scatter and changes in slope separately."
+    },
+    {
+      "q": "Is a negative corrosion rate always an error?",
+      "a": "It is always a sign that the two readings do not describe the same metal in the same way. The part may have been replaced, the probe moved or the calibration changed. Find the cause before setting the value to zero."
+    },
+    {
+      "q": "Does measuring every year improve the corrosion rate?",
+      "a": "Not by itself. Over one year the metal lost is often smaller than the reading scatter. Annual surveys help when they are analysed together, or when the technique is repeatable enough to see the small change."
+    },
+    {
+      "q": "Can I average the readings around a pipe?",
+      "a": "Averaging suits uniform thinning and reduces scatter. Keep the minimum as well. If one quadrant is thinning and three are not, the average hides the part that matters."
+    },
+    {
+      "q": "Can I combine hand-held UT readings with a corrosion map?",
+      "a": "Yes, if the comparison is like for like. Pull the map value at the old grid position and trend that. Report the map minimum separately as a new finding, since earlier spot readings never searched for it."
+    }
+  ],
+  "related": [
+    "/management/remaining-life",
+    "/ndt-methods/ut-thickness",
+    "/guides/thickness-campaign-comparability",
+    "/management/erosion-corrosion-vs-flow-accelerated-corrosion"
+  ],
+  "references": [
+    {
+      "label": "Imperial College London: High Accuracy Ultrasonic Corrosion Rate Monitoring",
+      "url": "https://spiral.imperial.ac.uk/entities/publication/5ab4eab8-c5d6-4a72-90b2-095cf97bc532"
+    },
+    {
+      "label": "Imperial College London: Gajdacsi PhD thesis on ultrasonic corrosion monitoring (2015)",
+      "url": "https://t4awstest.cc.ic.ac.uk/media/imperial-college/research-centres-and-groups/non-destructive-evaluation/Gajdacsi-A-2015-PhD-Thesis.pdf"
+    },
+    {
+      "label": "Imperial College London: Benstock PhD thesis on ultrasonic thickness inspection (2016)",
+      "url": "https://t4awstest.cc.ic.ac.uk/media/imperial-college/research-centres-and-groups/non-destructive-evaluation/Benstock-D-2016-PhD-Thesis.pdf"
+    }
+  ],
+  "queries": [
+    "short term vs long term corrosion rate",
+    "negative corrosion rate ut thickness",
+    "corrosion rate calculation from thickness readings",
+    "ut thickness measurement error corrosion rate"
+  ]
+}

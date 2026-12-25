@@ -1,0 +1,100 @@
+{
+  "site": "welding-inspection-hub",
+  "path": "/inspect/macro-etch-test-on-welds-what-it-actually-shows",
+  "title": "Macro-Etch Test on Welds: What It Shows and Misses",
+  "description": "What a weld macro-etch shows: penetration, fusion, leg and throat size, bead sequence and dilution. How to cut, polish, etch, measure and report one well.",
+  "h1": "The macro-etch test on welds: what one polished slice can tell you",
+  "summary": "A macro-etch shows the shape of a weld at one cut: fusion to the root and side walls, bead sequence, heat-affected zone, leg and throat size, and flaws that the cut happens to cross. It does not show strength, toughness or the condition of the rest of the weld. Its value depends on where you cut and how well you prepare the surface.",
+  "offer": "consulting",
+  "handoff": "Use an independent laboratory or witness when the macro supports a procedure qualification, a dispute over weld size, or a decision about production already shipped.",
+  "sections": [
+    {
+      "heading": "What you will see on the slice",
+      "html": "<p>Cut across a weld, polish the face and wipe it with a suitable acid. The weld metal, the heat-affected zone and the parent metal react at different rates, and a pattern appears that you can read by eye or with a low-power lens. This page is for a welding inspector who has to witness, judge or request that test.</p><table><caption>What the macro shows, and how far to trust it</caption><thead><tr><th>Feature</th><th>Visible?</th><th>Trust it for</th></tr></thead><tbody><tr><td>Root fusion on a fillet or groove</td><td>Yes</td><td>This cut only</td></tr><tr><td>Side wall and inter-run fusion</td><td>Usually, if the finish is fine enough</td><td>This cut only</td></tr><tr><td>Leg length, throat, convexity</td><td>Yes, measurable</td><td>This cut, if it was square to the weld</td></tr><tr><td>Bead count and sequence</td><td>Usually</td><td>Comparison with the procedure</td></tr><tr><td>Heat-affected zone width</td><td>Yes</td><td>Shape and symmetry</td></tr><tr><td>Pores, slag, larger cracks</td><td>If the cut crosses them</td><td>Presence, not absence elsewhere</td></tr><tr><td>Hardness, strength, toughness</td><td>No</td><td>Needs mechanical tests</td></tr><tr><td>Fine cracks and grain-scale phases</td><td>Rarely</td><td>Needs a microscope</td></tr></tbody></table><p>The last column is the point. One slice through a 600 mm weld looks at one plane. A clean macro says \"fused here\". It never says \"fused everywhere\".</p>"
+    },
+    {
+      "heading": "Macro, micro and nick-break are different questions",
+      "html": "<p>A <strong>macro</strong> is viewed by eye or at low magnification, commonly up to about ten times. It is about geometry and gross soundness. A <strong>micro</strong> needs a finer polish and a microscope. It is about grain structure, phases and very small cracks. A <strong>nick-break</strong> splits the weld open along its length, and shows trapped slag and pores over an area instead of a line.</p><p>Choose by asking what would change your decision. If the argument is \"did the fillet reach the corner?\", a macro settles it for that position. If the argument is \"is the HAZ too hard?\", request a hardness traverse on the same section. If the argument is \"is there porosity along the run?\", the macro is the weakest tool of the three.</p>"
+    },
+    {
+      "heading": "Choose the cut before you choose the saw",
+      "html": "<p>Location causes more bad conclusions than polishing does. Mark the cut on the part and photograph it before anyone starts a machine.</p><ul><li><strong>For a welder or procedure test</strong>, use the positions in the governing standard. Do not shift them to avoid an ugly start or stop.</li><li><strong>For a production process check</strong>, cut at the place most likely to be cold: the first weld of the run, a start, a corner or the thicker side of a joint.</li><li><strong>For a failure enquiry</strong>, let the investigator choose. Cutting can destroy the fracture face.</li><li><strong>For a disputed weld size</strong>, take at least three cuts. A single thin place may be a local dip, and a single good place may hide a trend.</li></ul><p>Keep the cut square to the weld axis. A slanted cut stretches everything in one direction. At 20 degrees off square, a 6.0 mm leg measured in the stretched direction reads 6.0 / cos 20 = 6.4 mm. That is enough to turn a reject into an accept.</p><p>Mark both halves, with an arrow for weld direction. Label the side that will be polished. After etching, two unlabelled coupons look remarkably alike.</p>"
+    },
+    {
+      "heading": "Prepare the face so the etch tells the truth",
+      "html": "<h3>Cutting and grinding</h3><p>Use a cooled saw or abrasive cutter. A torch or a dry disc overheats the face and creates a false HAZ. Remove the cut-damaged layer, then grind through successively finer papers. Turn the sample a quarter turn at each step, so that you can see when the earlier scratches have gone. For a simple size check, a fine paper finish may be enough. To see thin fusion lines, go finer.</p><h3>Etching</h3><p>The etchant depends on the metal. Dilute nitric acid in alcohol is common for carbon steel at room temperature. Stainless steels, aluminium and nickel alloys need other reagents, some of them far more hazardous. ASTM E340 is a standard practice for macroetching metals and alloys. Take the solution, temperature and time from it or from the laboratory's own method, not from a forum post.</p><p>Acid work needs eye protection, gloves, ventilation and a rinse station. Add acid to the other liquid as the safety sheet instructs, never the reverse. Alcohol mixtures are flammable. Follow local rules for storage and waste.</p><p>Etch lightly, look, then etch again if required. An over-etched face goes dark and hides fine lines. Rinse, dry with alcohol and warm air, and photograph soon, because carbon steel starts to rust within minutes. A coat of clear lacquer keeps it for later.</p><table><caption>False readings from poor preparation</caption><thead><tr><th>What you see</th><th>What it may be</th><th>How to check</th></tr></thead><tbody><tr><td>Thin dark line along the bevel</td><td>Lack of fusion, or an etched fusion boundary</td><td>Repolish and view unetched; a real gap remains</td></tr><tr><td>Round dark dots</td><td>Pores, or pits from over-etching</td><td>Repolish lightly and compare</td></tr><tr><td>Smooth face with no root line</td><td>Smeared metal covering a gap</td><td>Finer polish with light pressure</td></tr><tr><td>Wide pale band on one side</td><td>HAZ, or heat from cutting</td><td>Look for the same band away from the weld</td></tr><tr><td>Stain running from a hole</td><td>Trapped acid in a crack or pore</td><td>Rinse, dry, look again under a lens</td></tr></tbody></table>"
+    },
+    {
+      "heading": "Measure a fillet correctly",
+      "html": "<p>Use a scale in the photograph or a calibrated viewer. Write down the scale each time. Example, with illustrative numbers: on a printed photo, 10 mm of the scale bar measures 42 mm, so the enlargement is 4.2 times. A leg that measures 31.5 mm on the print is 31.5 / 4.2 = 7.5 mm on the part.</p><p>For an unequal fillet on a square corner, the theoretical throat comes from the triangle inside the legs.</p><table><caption>Example: throat of an unequal fillet</caption><thead><tr><th>Step</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Legs measured on the macro</td><td>9.0 mm and 7.5 mm</td><td>Given</td></tr><tr><td>Product of the legs</td><td>9.0 x 7.5</td><td>67.5</td></tr><tr><td>Sloping face</td><td>Square root of (81 + 56.25)</td><td>11.72 mm</td></tr><tr><td>Theoretical throat</td><td>67.5 / 11.72</td><td>5.76 mm</td></tr><tr><td>Throat if both legs were 9.0 mm</td><td>0.707 x 9.0</td><td>6.36 mm</td></tr></tbody></table><p>Reporting \"9 mm fillet\" would overstate the throat by 0.6 mm. For a concave face, the real throat is smaller again, so measure it from the root to the face directly. Root penetration beyond the corner can add effective throat, but only if the design code allows it to be counted and the procedure shows that it is repeatable.</p>"
+    },
+    {
+      "heading": "Read bead sequence and dilution",
+      "html": "<p>Compare the bead count with the procedure. A drawing showing six passes and a macro showing three wide ones means the arc energy was probably different too. Look at tie-in between beads, at the last bead's position on the toe, and at whether both sides of a double joint overlap.</p><p>Dilution is the share of the weld that came from melted parent metal. It matters for dissimilar joints and overlay. Trace the original joint outline on the photo. Then measure the melted parent area and the added filler area. Example: 18 square millimetres of melted parent and 42 of filler give 18 / (18 + 42) = 30 percent dilution. The figure is an estimate, because the original edge has to be inferred. State how it was traced.</p>"
+    },
+    {
+      "heading": "Decide what a finding means",
+      "html": "<p>Judge the section against the standard that called for it. Structural, pressure and pipeline codes do not share one macro table. They differ on how many sections are needed, whether a small root gap is tolerated and how fillet leg difference is limited. Look up the current edition of the code in the contract, for example <a href=\"/standards/aws-d1-1\">AWS D1.1</a> for many structural steel jobs.</p><p>When a macro shows <a href=\"/defects/lack-of-fusion\">lack of fusion</a>, resist two temptations. The first is to cut a second sample a few centimetres away and keep the better one. The second is to reject only the coupon. Take these steps instead.</p><ol><li>Keep the failed section and both halves.</li><li>Hold production made with the same settings since the last good check.</li><li>Compare arc settings, torch angle, joint cleanliness and fit-up with the approved procedure.</li><li>Examine retained product with a method that can cover its length, such as <a href=\"/ndt-methods/ut-weld\">ultrasonic testing</a> where the joint suits it.</li><li>Correct the cause, make a new sample and cut at the same relative position.</li></ol>"
+    },
+    {
+      "heading": "How often to take a macro in production",
+      "html": "<p>Some robot and series production lines cut a sample every shift or after each tool change. There is no single right interval. Link it to how much product you are ready to hold if the next one fails. Example: a cell makes 60 parts a shift. One macro per shift puts up to 60 parts at risk. A macro at start, middle and end cuts the exposed batch to about 30, for two more sacrificed parts. The engineer picks the balance; the inspector should make it visible.</p><p>Trend the measurements as well. Root penetration of 1.8, 1.6, 1.3 and 1.0 mm over four shifts may all pass. The direction deserves attention before the fifth.</p>"
+    },
+    {
+      "heading": "What to write in the report",
+      "html": "<ul><li>Part, joint number, procedure and revision, welder or robot.</li><li>Cut location and orientation, with a photograph taken before cutting.</li><li>Preparation finish, reagent, time and temperature.</li><li>Viewing magnification and scale reference.</li><li>Measurements with locations drawn on the image.</li><li>Flaws seen, with size and position.</li><li>Standard and edition used for judgement, and the result.</li><li>Names of the examiner and any witness, with date.</li><li>Where the section is stored and for how long.</li></ul><p>A photograph without a scale bar is an illustration, not a record, because nobody can check the size afterwards. So is a sentence such as \"macro satisfactory\" with no location.</p>"
+    },
+    {
+      "heading": "Where the method stops",
+      "html": "<p>A macro cannot prove that a procedure gives enough strength or ductility. Tensile and bend tests do that. It cannot show whether hydrogen cracking will start tomorrow, and it may miss a crack that lies parallel to the cut face. It also consumes the part, which is why it belongs on test pieces, run-off plates and sampled products.</p><p>Used well, it is still one of the quickest ways to correct a weld setting. The welder sees the root, the sides and the bead sequence on one small surface. Show it to the person who made it. Ten minutes at the bench with the etched section often fixes what a month of rejection slips did not.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a macro-etch destructive?",
+      "a": "Yes. The part must be cut to expose a full section. A surface can be polished and etched in place to show the edges of a weld, but that does not reveal penetration or root fusion."
+    },
+    {
+      "q": "What magnification should be used?",
+      "a": "Low power, often from unaided viewing up to about ten times. Follow the figure in the governing standard, since some state one. If you need more enlargement to decide, you may be asking a microscopy question."
+    },
+    {
+      "q": "Can a macro replace bend tests for a welder?",
+      "a": "Some codes accept macro sections for certain fillet or special joints, while others require bends, fracture tests or volumetric examination. The substitution must be written in the code. An inspector cannot agree to it informally."
+    },
+    {
+      "q": "Why does the HAZ look wider on one side?",
+      "a": "The plates may differ in thickness or grade, the arc may have been offset, or the cut may be slanted. Check the cut angle first, then the joint set-up, before blaming the welder."
+    },
+    {
+      "q": "How should etched samples be stored?",
+      "a": "Neutralise and rinse them, dry them fully, coat the face with clear lacquer and keep them in a dry labelled bag. Photograph before storage, because the coating will not last forever."
+    },
+    {
+      "q": "Does a dark line at the root always mean rejection?",
+      "a": "No. It may be an etched boundary, a permitted unfused land in a partial penetration joint, or a true gap. Repolish, look again without etching, and compare with the drawing and code."
+    }
+  ],
+  "related": [
+    "/inspect/weld-procedure-qualification-record-pqr-from-zero",
+    "/inspect/gtaw-vs-gmaw-process-influence-on-weld-quality",
+    "/defects/lack-of-fusion",
+    "/standards/aws-d1-1"
+  ],
+  "references": [
+    {
+      "label": "ASTM E340-23, Standard Practice for Macroetching Metals and Alloys",
+      "url": "https://store.astm.org/e0340-23.html"
+    },
+    {
+      "label": "Open Washington Pressbooks, welding college text, Soundness: Macro-Etch Test",
+      "url": "https://openwa.pressbooks.pub/lwtechweldingpipe/?p=103"
+    }
+  ],
+  "queries": [
+    "macro etch test weld",
+    "what does a macro etch show",
+    "weld macro acceptance criteria",
+    "how to measure fillet weld throat on macro"
+  ]
+}

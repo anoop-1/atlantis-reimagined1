@@ -132,7 +132,7 @@ export default function ArticlePage() {
 <h2>Related on Coating Inspection Guide</h2>
 <ul>
 <li><a href="/inspections/ssp-sp10-vs-sp5-blast-profile-decisions">SSPC-SP10 vs SP5 Blast Profile Decisions on Carbon Steel</a></li>
-<li><a href="/inspections/wet-film-thickness-vs-dry-film-thickness-when-each-fails">Wet Film Thickness vs Dry Film Thickness: When Each Fails You</a></li>
+<li><a href="/inspections/tsa-thermal-spray-aluminum-inspection-cui">Wet Film Thickness vs Dry Film Thickness: When Each Fails You</a></li>
 </ul>
 ` }} />
     </article>

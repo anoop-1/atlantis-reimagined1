@@ -13,12 +13,12 @@ export default function FeaturedArticles() {
         <a href="/inspect" className="text-sm text-amber-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/inspect/cwi-vs-cswip-vs-iwi-which-cert-for-which-market" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/career" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2024-08-18</div>
           <div className="mt-1 text-base font-semibold text-gray-900">CWI vs CSWIP vs IWI: Which Cert Fits Which Market?</div>
           <div className="mt-2 text-sm text-gray-600">CWI vs CSWIP vs IWI: Which Cert Fits Which Market?</div>
         </a>
-        <a href="/inspect/visual-weld-acceptance-by-code-asme-vs-aws" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/defects" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-02-01</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Visual Weld Acceptance by Code: ASME Section IX vs AWS D1.1</div>
           <div className="mt-2 text-sm text-gray-600">Visual Weld Acceptance by Code: ASME Section IX vs AWS D1.1</div>
@@ -28,7 +28,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Weld Procedure Qualification Record (PQR) From Zero</div>
           <div className="mt-2 text-sm text-gray-600">Weld Procedure Qualification Record (PQR) From Zero</div>
         </a>
-        <a href="/inspect/welding-distortion-control-on-thin-plate-fabrication" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/inspect/gtaw-vs-gmaw-process-influence-on-weld-quality" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-10-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Welding Distortion Control on Thin-Plate Fabrication</div>
           <div className="mt-2 text-sm text-gray-600">Welding Distortion Control on Thin-Plate Fabrication</div>
@@ -38,12 +38,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Macro-Etch Test on Welds: What It Actually Shows You</div>
           <div className="mt-2 text-sm text-gray-600">Macro-Etch Test on Welds: What It Actually Shows You</div>
         </a>
-        <a href="/inspect/aws-d17-1-aerospace-fusion-welding-walkthrough" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/standards" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-05-19</div>
           <div className="mt-1 text-base font-semibold text-gray-900">AWS D17.1 Aerospace Fusion Welding: A Walkthrough</div>
           <div className="mt-2 text-sm text-gray-600">AWS D17.1 Aerospace Fusion Welding: A Walkthrough</div>
         </a>
-        <a href="/inspect/iwip-and-iwip-c-paths-vs-cwi-comparison" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/career" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-09-11</div>
           <div className="mt-1 text-base font-semibold text-gray-900">IWIP and IWIP-C Paths vs CWI: Comparison for Inspector Choice</div>
           <div className="mt-2 text-sm text-gray-600">IWIP and IWIP-C Paths vs CWI: Comparison for Inspector Choice</div>

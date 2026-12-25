@@ -1,121 +1,117 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "rail-ndt-resource",
+  "path": "/rail/rolling-stock-wheel-set-ndt-paut-and-mt",
+  "title": "Wheelset NDT: Phased Array and MT Inspection Plan",
+  "description": "Plan wheelset NDT zone by zone: phased array for shattered and vertical split rims, magnetic particle for plate and axle, scan sums and shop records.",
+  "h1": "Rolling stock wheelset NDT with phased array and MT",
+  "summary": "Use phased array ultrasound for buried rim flaws and magnetic particle testing for surface cracks in the plate, flange and exposed axle. Scan the rim from the tread and side face, because horizontal and vertical cracks reflect differently. Do the recorded tests after turning, and state every covered or unread zone.",
+  "offer": "inspection",
+  "handoff": "Outside testers can help when a shop is proving a new array set-up, clearing a suspect wheel batch or lacks one of the two methods. Have wheel drawings, numbers, turning records and the required standard ready.",
+  "related": [
+    "/rail/rail-axle-ultrasonic-inspection-procedure",
+    "/wheel-inspection"
+  ],
+  "references": [
+    {
+      "label": "FRA: Broken Rims in Railroad Wheels",
+      "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/14325/Broken%20Rims%20in%20Railroad%20Wheels_final.pdf"
+    },
+    {
+      "label": "FRA (2023): Vertical Split Rim, causes and prevention",
+      "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2023-09/Vertical%20Split%20Rim%20Causes%20and%20Prevention.pdf"
+    },
+    {
+      "label": "49 CFR 215.103, Defective wheel",
+      "url": "https://www.law.cornell.edu/cfr/text/49/215.103"
+    },
+    {
+      "label": "EN 16910-1:2018, NDT of wheelsets in maintenance",
+      "url": "https://www.evs.ee/en/evs-en-16910-1-2018"
+    },
+    {
+      "label": "Evident: Inspecting train wheels using phased array",
+      "url": "https://ims.evidentscientific.com/en/applications/inspecting-train-wheels-using-phased-array"
+    },
+    {
+      "label": "ASNT Materials Evaluation (2024): railway axle inspection review",
+      "url": "https://source.asnt.org/20s0u1v/31"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Assign each zone to a method first",
+      "html": "\u003cp>Phased array ultrasonic testing (PAUT) and magnetic particle testing (MT) are not rivals in a wheel shop. PAUT looks inside the rim. MT finds cracks open to, or just under, a magnetic steel surface. A sound shop plan gives each wheelset zone one main method, one backup and a named gap.\u003c/p>\u003ctable>\u003ccaption>Zone plan for a typical solid wheel and axle\u003c/caption>\u003cthead>\u003ctr>\u003cth>Zone\u003c/th>\u003cth>Main method\u003c/th>\u003cth>Why\u003c/th>\u003cth>Gap to declare\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Rim below the tread\u003c/td>\u003ctd>PAUT or 0° UT from tread\u003c/td>\u003ctd>Horizontal shelling cracks reflect well\u003c/td>\u003ctd>Near-surface dead zone\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Rim, vertical plane\u003c/td>\u003ctd>UT from the rim side face\u003c/td>\u003ctd>Crack faces the side probe\u003c/td>\u003ctd>Areas under the clamp or paint build-up\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Flange root and tread surface\u003c/td>\u003ctd>MT or eddy current after turning\u003c/td>\u003ctd>Short surface cracks\u003c/td>\u003ctd>Depth of crack\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Plate, both faces\u003c/td>\u003ctd>MT or close visual\u003c/td>\u003ctd>Fatigue at fillets, holes and stamp marks\u003c/td>\u003ctd>Coated or shot-peened areas\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Hub bore and wheel seat\u003c/td>\u003ctd>Special UT from axle or hub\u003c/td>\u003ctd>Covered by the press fit\u003c/td>\u003ctd>MT cannot see this area while assembled\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Axle body and fillets\u003c/td>\u003ctd>MT with parts off, UT with parts on\u003c/td>\u003ctd>Transverse fatigue\u003c/td>\u003ctd>Backing ring, seats and discs\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>In Europe, EN 16910-1 covers testing of wheelsets during in-service and off-vehicle maintenance, including ultrasonic, magnetic particle and eddy current methods, documents and traceability. It does not cover product quality at the wheel maker. Use the maintenance standard named by the vehicle keeper, and do not carry over new-wheel limits without asking.\u003c/p>"
+    },
+    {
+      "heading": "Two rim failures that need two beam directions",
+      "html": "\u003cp>A shattered rim grows as a mostly horizontal crack under the tread. It starts at an inclusion in a forged wheel or a void in a cast wheel, with high wheel load helping it along. A Federal Railroad Administration (FRA) study placed typical origins about 0.5 to 0.75 inch below the tread in heavy haul service. It noted that flaws of only about 1 mm could be enough.\u003c/p>\u003cp>A vertical split rim (VSR) is different. The crack runs around the wheel in a near-vertical plane and can take the outer part of the rim with it. In the same study, origins were shallow, with a median depth of 0.17 inch below the worn tread, and 29 of 35 broken wheels had shells near the start point. A later FRA report from 2023 says the root cause was still not known, but it again links the failures to tread shells and spalls.\u003c/p>\u003cp>The test result makes the practical point. Tread probes found horizontal cracks in 27 of 35 broken wheels. A 0° probe on the front rim face found vertical cracking beyond the visible break in 16 of 35. A tread-only scan is therefore not a full rim test.\u003c/p>"
+    },
+    {
+      "heading": "Reading the wheel before it reaches the probe",
+      "html": "\u003cp>Start with the condition limits that already stop the wheel. In the United States, 49 CFR 215.103 lists defects that bar a freight car wheel from service. They include a crack or break in flange, rim, plate or hub, worn flange and rim dimensions, large flat or shelled spots, signs of a loose wheel, and overheating marks that extend more than 4 inches into the plate on both sides.\u003c/p>\u003cp>Overheating deserves its own box on the job card. Heavy tread braking may change the residual stress in the rim from helpful compression to tension. Normal UT does not measure that change. A wheel can pass the flaw scan and still be unfit because of its heat history.\u003c/p>\u003cul>\u003cli>Read wheel number, maker, steel class, date and axle number before cleaning hides or removes a mark.\u003c/li>\u003cli>Pull the wheel impact, hot box and brake alarms linked to that number.\u003c/li>\u003cli>Photograph shells, slides and thermal cracks before turning.\u003c/li>\u003cli>Decide whether the wheel will be turned, and plan the final UT after the cut.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "Building the phased array scan of the rim",
+      "html": "\u003cp>One manufacturer describes a workshop set-up with a 5 MHz, 128-element linear array on the tread after reprofiling, and a second array on the rim side face for rim manufacture. Its page reports sensitivity equal to flat-bottom holes from 1 to 3.2 mm from the tread. Treat such numbers as a starting point for your own trial, since the worn profile, coupling and speed decide the real result.\u003c/p>\u003ctable>\u003ccaption>Example: scan sums for a 920 mm diameter wheel\u003c/caption>\u003cthead>\u003ctr>\u003cth>Item\u003c/th>\u003cth>Working\u003c/th>\u003cth>Result\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Beams from 128 elements with a 16-element group\u003c/td>\u003ctd>128 - 16 + 1\u003c/td>\u003ctd>113 beams\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Beam width across rim at 1 mm pitch\u003c/td>\u003ctd>(113 - 1) × 1 mm\u003c/td>\u003ctd>112 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Tread circumference\u003c/td>\u003ctd>3.1416 × 920 mm\u003c/td>\u003ctd>2,890 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Positions at one frame per 3 mm\u003c/td>\u003ctd>2,890 / 3\u003c/td>\u003ctd>about 963\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Time for one turn at 150 mm/s\u003c/td>\u003ctd>2,890 / 150\u003c/td>\u003ctd>about 19 s\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Allow overlap at the start and finish of the turn. The encoder should run on the wheel, not on the drive roller, because roller slip shrinks or stretches the map. Confirm the full circle by finding the same engraved mark or reference reflector twice.\u003c/p>\u003cp>Choose the group size and focus from the depth that matters. Shallow VSR-related damage may sit inside the dead zone of a direct contact array. A water path, a delay wedge, a dual-element probe or a scan from the side face can recover that layer. Prove it on a wheel piece with shallow targets, not on a flat block.\u003c/p>"
+    },
+    {
+      "heading": "Reference reflectors and the reject level",
+      "html": "\u003cp>A useful calibration wheel has the same rim shape as production and carries flat-bottom holes from tread and side directions at more than one depth. Add a shallow target and one near the flange side, where beams are often lost. Record the lowest response seen while the wheel turns at normal speed, not the best static signal.\u003c/p>\u003cp>The FRA study reports thresholds used in North America at the time, based on a distance-amplitude curve set on a 1/8 inch flat-bottom hole. For new wheels it lists rejection at 25% of that signal from June 2006. For reprofiled wheels it lists 25% at 0.5 to 0.875 inch deep and 50% below that. These are quoted as history. Check the current Association of American Railroads standard before setting a gate.\u003c/p>\u003cp>Remember what amplitude means here. A tilted 6 mm crack may return less sound than a flat 3 mm hole. When a signal is broad, changes with skew or reduces the echo from behind it, review the beam views and scan from the other face before calling it small.\u003c/p>"
+    },
+    {
+      "heading": "Magnetic particle testing on wheel and axle",
+      "html": "\u003cp>MT needs the field to cross the crack. One current direction cannot do that for every crack in a wheel. Apply two fields at roughly right angles, and check each one with a flux indicator placed on the plate fillet, hub fillet and flange root, not only on the easy flat area.\u003c/p>\u003ctable>\u003ccaption>Set-up choices by part and likely crack direction\u003c/caption>\u003cthead>\u003ctr>\u003cth>Part\u003c/th>\u003cth>Field set-up\u003c/th>\u003cth>Crack it is meant to show\u003c/th>\u003cth>Typical false call\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Axle body\u003c/td>\u003ctd>Encircling coil moved along the axle\u003c/td>\u003ctd>Transverse fatigue\u003c/td>\u003ctd>Tool marks and fretting edge\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Axle body\u003c/td>\u003ctd>Current along the axle or a second field\u003c/td>\u003ctd>Lengthwise seams\u003c/td>\u003ctd>Handling scratches\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Wheel plate\u003c/td>\u003ctd>Yoke or coil in two directions\u003c/td>\u003ctd>Cracks around the plate fillet or from a hole\u003c/td>\u003ctd>Forging marks, scale\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Flange and tread edge\u003c/td>\u003ctd>Yoke across the suspected line\u003c/td>\u003ctd>Thermal and fatigue cracks\u003c/td>\u003ctd>Rolled metal lip\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Hub face\u003c/td>\u003ctd>Field around and across the hub\u003c/td>\u003ctd>Radial cracks at the bore edge\u003c/td>\u003ctd>Gap at the axle fit\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Published descriptions of railway axle shops show the axle turned on rollers while a motor-driven coil with a bath ring moves along it, using wet fluorescent particles. Whichever set-up you use, keep the bath flowing until just before the current stops. Late flow can wash a weak indication away.\u003c/p>\u003cp>Remove leftover magnetism before bearings go back on. It attracts wear debris and can disturb later work. Measure at the journal ends and at diameter changes, where the residual field tends to collect.\u003c/p>"
+    },
+    {
+      "heading": "Which test comes before turning, and which comes after",
+      "html": "\u003col>\u003cli>Check identity, alarms and visual condition as received.\u003c/li>\u003cli>Run a quick UT if there is a deep shell or rim noise. Turning a wheel that is already split wastes machine time and may be unsafe.\u003c/li>\u003cli>Turn the tread until shells and heat-damaged metal are removed or the diameter limit is reached.\u003c/li>\u003cli>Clean off coolant and chips, then perform the recorded rim scan on the fresh surface.\u003c/li>\u003cli>Test plate, flange and exposed axle surfaces by MT. Demagnetise and clean.\u003c/li>\u003cli>Close open indications with a second person before the wheelset is painted, pressed or stored.\u003c/li>\u003c/ol>\u003cp>Turning helps detection because it gives steady coupling. It also moves the running surface nearer to deeper inclusions. A flaw that lay 28 mm down on a new wheel may be 18 mm down after wear and two cuts, which puts it inside the depth band where shattered rims typically start. Keep the depth reference clear: write whether each value is measured from the original tread or from the freshly cut one. Compare the current depth with the last file, corrected for metal removed.\u003c/p>"
+    },
+    {
+      "heading": "Decisions and wheelset record",
+      "html": "\u003cp>Separate three questions: is it a crack, is it over the shop limit, and does it change what happens to sister wheels? A confirmed crack in a wheel under United States freight rules is not a sizing debate. A buried reflector is judged against the named UT standard. A group of similar reflectors from one heat needs a message to the vehicle keeper and wheel supplier.\u003c/p>\u003ctable>\u003ccaption>Example: disposition log for one shift\u003c/caption>\u003cthead>\u003ctr>\u003cth>Observation\u003c/th>\u003cth>Shop action\u003c/th>\u003cth>Information sent on\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Horizontal rim echo above limit\u003c/td>\u003ctd>Quarantine, repeat from both faces, scrap if confirmed\u003c/td>\u003ctd>Heat, maker, depth, map\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Side-face echo near an old shell\u003c/td>\u003ctd>Treat as possible VSR; no further turning\u003c/td>\u003ctd>Impact and shell history\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Plate MT line that vanishes after light dressing\u003c/td>\u003ctd>Repeat MT and measure remaining thickness if allowed\u003c/td>\u003ctd>Before and after photographs\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Uncovered 60 mm arc in the scan\u003c/td>\u003ctd>Re-scan; do not average or fill the map\u003c/td>\u003ctd>None if closed\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Axle seat not reached by MT\u003c/td>\u003ctd>Use the axle UT procedure or remove the wheel\u003c/td>\u003ctd>Limitation and next check\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Keep the raw PAUT file, encoder check, calibration wheel number, surface condition and software set-up beside the MT field check and light readings. Link all of it to both wheel numbers and the axle number. If wheels are swapped later, the history must follow the wheel and not the bogie.\u003c/p>\u003cp>The covered axle zones have their own method choices. See \u003ca href=\"/rail/rail-axle-ultrasonic-inspection-procedure\">rail axle ultrasonic inspection\u003c/a> for press-fit echoes, reference axles and scan direction.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can PAUT replace magnetic particle testing on a wheelset?",
+      "a": "No. PAUT is good at buried rim flaws, while MT shows fine surface cracks over plate and axle areas that are awkward to scan. Shops generally need both or another proven surface method."
+    },
+    {
+      "q": "Can MT detect a shattered rim?",
+      "a": "Not at the early stage, because the crack is buried well below the tread. MT may show it only after it reaches a surface. Ultrasound is the method for early detection."
+    },
+    {
+      "q": "Why scan the rim side face as well as the tread?",
+      "a": "A vertical crack is almost edge-on to a tread beam and reflects little. The side-face beam meets it more squarely. The two scans look for different crack planes."
+    },
+    {
+      "q": "Should wheels be tested before or after turning?",
+      "a": "Do the recorded scan after turning, when the surface is clean and the final rim is known. Add an early scan when the wheel arrives with deep shells, a split or a severe impact alarm."
+    },
+    {
+      "q": "Does UT show that a wheel was overheated?",
+      "a": "A standard flaw scan does not. Use the visual limits, brake history and any residual stress method allowed by the vehicle keeper. Thermal cracks still need a surface test."
+    },
+    {
+      "q": "What should be repeated if calibration fails at the end of a shift?",
+      "a": "Hold all wheels tested since the last good check. Find the cause, restore the set-up and re-test them. The system file should list those wheels by number."
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Rolling Stock Wheel Set NDT: PAUT and MT in Practice",
-  description: "A field-oriented walkthrough of wheel set NDT for rail track engineers, with decision matrices, code references, and the documentation auditors actually want.",
-  keywords: ["wheel set NDT","rolling stock","axle NDT","rail wheel inspection"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://rail-ndt-resource.vercel.app/rail/rolling-stock-wheel-set-ndt-paut-and-mt" },
-  openGraph: {
-    title: "Rolling Stock Wheel Set NDT: PAUT and MT in Practice",
-    description: "A field-oriented walkthrough of wheel set NDT for rail track engineers, with decision matrices, code references, and the documentation auditors actually want.",
-    type: 'article',
-    url: "https://rail-ndt-resource.vercel.app/rail/rolling-stock-wheel-set-ndt-paut-and-mt",
-    siteName: "Rail NDT Resource",
-    locale: 'en_US',
-    publishedTime: "2025-02-21T00:00:00.000Z",
-    modifiedTime: "2025-02-21T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://rail-ndt-resource.vercel.app/rail/rolling-stock-wheel-set-ndt-paut-and-mt", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Rolling Stock Wheel Set NDT: PAUT and MT in Practice",
-  "description": "A field-oriented walkthrough of wheel set NDT for rail track engineers, with decision matrices, code references, and the documentation auditors actually want.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://rail-ndt-resource.vercel.app"
-  },
-  "datePublished": "2025-02-21T00:00:00.000Z",
-  "dateModified": "2025-02-21T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://rail-ndt-resource.vercel.app/rail/rolling-stock-wheel-set-ndt-paut-and-mt"
-  },
-  "keywords": "wheel set NDT, rolling stock, axle NDT, rail wheel inspection"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/rail" className="hover:underline">rail</a>
-        <span> / </span>
-        <span>Rolling Stock Wheel Set NDT: PAUT and MT in Practice</span>
-      </nav>
-      <h1>Rolling Stock Wheel Set NDT: PAUT and MT in Practice</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions rail track engineers, rolling-stock NDT, rail mechanical leads need to make when working on rail NDT (track and rolling stock). The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of wheel set ndt that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any rail track engineers how often wheel set ndt drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most wheel set ndt programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Component and programme</th><td>Which operator or customer programme governs this task?</td></tr><tr><th>Technique and personnel</th><td>Who verifies the proposed personnel and procedure for the specific scope?</td></tr><tr><th>Disposition record</th><td>Who decides whether the component is released, restricted or withdrawn?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to wheel set ndt usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible wheel set ndt report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of wheel set ndt should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize wheel set ndt in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How wheel set NDT fits into the bigger picture</h3>
-<p>It is easy to study wheel set NDT as an isolated subject — most courses do exactly that — but the engineering value only appears when you place wheel set NDT alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.aws.org/standards" rel="noopener nofollow">the AWS standards catalog</a> to align their practice with what is already published in the wider community. For most rail track engineers the question is not "what is wheel set NDT?" but "where does wheel set NDT sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in wheel set NDT, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on rolling stock</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>rail wheel inspection engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in wheel set NDT usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-
-<h2>Related on Rail NDT Resource</h2>
-<ul>
-<li><a href="/rail/rail-flaw-detection-vehicle-types-and-tradeoffs">Rail Flaw Detection Vehicles: Types, Speeds, and Trade-Offs</a></li>
-<li><a href="/rail/thermite-weld-inspection-on-continuous-welded-rail">Thermite Weld Inspection on Continuous Welded Rail</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

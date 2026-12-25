@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/guides/bog-compressor-inspection-and-monitoring",
+      "destination": "/guides",
+      "permanent": true
+    },
+    {
+      "source": "/guides/gravity-base-structure-gbs-lng-inspection-considerations",
+      "destination": "/guides/cryogenic-tank-inspection-9-percent-nickel-steel",
+      "permanent": true
+    },
+    {
+      "source": "/guides/lng-spill-protection-systems-inspection-and-test",
+      "destination": "/guides",
+      "permanent": true
+    },
+    {
+      "source": "/guides/lng-storage-tank-roof-inspection-from-inside-and-outside",
+      "destination": "/guides/cryogenic-tank-inspection-9-percent-nickel-steel",
+      "permanent": true
+    },
+    {
+      "source": "/guides/small-scale-lng-asset-integrity-program",
+      "destination": "/guides",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

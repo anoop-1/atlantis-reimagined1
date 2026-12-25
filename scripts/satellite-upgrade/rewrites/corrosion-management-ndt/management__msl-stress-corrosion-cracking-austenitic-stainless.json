@@ -1,0 +1,107 @@
+{
+  "site": "corrosion-management-ndt",
+  "path": "/management/msl-stress-corrosion-cracking-austenitic-stainless",
+  "title": "Chloride and Polythionic SCC in Austenitic Stainless Steel",
+  "description": "Chloride versus polythionic acid stress corrosion cracking in austenitic stainless steel: when each occurs, where to look, which NDT finds it and what to do.",
+  "h1": "Stress Corrosion Cracking of Austenitic Stainless Steel: Chloride or Polythionic Acid?",
+  "summary": "Two cracking mechanisms catch 300-series stainless steel in refineries. Chloride cracking needs chlorides, water, tension and usually warmth, and it can grow in service. Polythionic acid cracking strikes during shutdown, when sulphide scale on sensitised steel meets air and moisture. Thickness readings find neither. Ask when the crack formed and whether the steel was sensitised.",
+  "offer": "inspection",
+  "handoff": "Bring in crack-detection specialists when stainless equipment is opened after chloride exposure or an unprotected shutdown. Agree the cleaning method, the weld list and the ultrasonic set-up beforehand, and keep any sizing results for the owner's engineer.",
+  "sections": [
+    {
+      "heading": "One alloy family, two very different days",
+      "html": "<p>This guide is for the unit inspector who has a branching crack indication on a 304 or 321 stainless line and a restart date. Stress corrosion cracking (SCC) needs three things together: a susceptible metal, a specific environment and tensile stress. Residual stress from welding or cold forming is enough. The line does not have to be under pressure.</p><p>The first question is which environment did it, because the answer decides where else to look.</p><table><caption>The two mechanisms compared</caption><thead><tr><th>Question</th><th>Chloride SCC</th><th>Polythionic acid SCC</th></tr></thead><tbody><tr><td>When does it happen?</td><td>In service, or while warm and wet</td><td>At shutdown, on opening, or at start-up</td></tr><tr><td>What is needed?</td><td>Chloride, liquid water, tension, usually warmth</td><td>Sulphide scale, air, moisture, tension</td></tr><tr><td>Must the steel be sensitised?</td><td>No</td><td>Yes, in practice</td></tr><tr><td>Usual crack path</td><td>Through the grains, with many branches</td><td>Along the grain boundaries</td></tr><tr><td>Which side?</td><td>Outside under insulation, or inside where water dries</td><td>Inside, on the sulphided process side</td></tr><tr><td>Typical places</td><td>Insulated warm lines, thermowells, deadlegs, exchanger tubes</td><td>Hydroprocessing and reformer piping, heater tubes, reactor internals</td></tr><tr><td>Main defence</td><td>Keep chlorides and water off warm steel</td><td>Keep air and water off the scale, or neutralise it</td></tr></tbody></table><p>Sensitised means that chromium carbides have formed at the grain edges after time at high temperature. The metal beside them is short of chromium. Welding can do it in a narrow band. Years of hot service can do it to a whole tube.</p>"
+    },
+    {
+      "heading": "Chloride cracking: a little salt goes a long way",
+      "html": "<p>Bulk water analysis misleads people here. Water with a modest chloride level can be harmless in a full pipe. The same water dripping on to warm steel dries and leaves its salt. The next drop adds more. A simple mass balance shows the effect.</p><table><caption>Example: 50 ppm chloride water drying on a warm surface</caption><thead><tr><th>Water evaporated</th><th>Concentration factor</th><th>Chloride in the liquid left</th></tr></thead><tbody><tr><td>None</td><td>1</td><td>50 ppm</td></tr><tr><td>90%</td><td>10</td><td>500 ppm</td></tr><tr><td>99%</td><td>100</td><td>5,000 ppm</td></tr></tbody></table><p>In this illustrative case, a film that is almost dry holds a hundred times the starting level. That is why cracks favour places that wet and dry in turn: under insulation, at a vapour line, in a crevice, or behind a leaking tracer.</p><p>Salt can also arrive as air. A 2013 safety bulletin from the UK Health and Safety Executive describes long reactor thermowells that drew in outside air as they cooled and pushed it out as they heated. Most of the cracks were in the extension above the vessel, where nobody expected process chloride.</p><p>Temperature matters too. API 571, the refinery damage mechanism document, is usually cited for a value near 60 °C as the point above which chloride cracking becomes a concern. Read the current edition for its wording. Do not treat the figure as a safe floor. Heavy salt, high stress or acid conditions can bring cracking at lower temperatures.</p><p>Nickel content has a large effect. The common 304, 316, 321 and 347 grades sit in the vulnerable range. The molybdenum in 316 helps against pitting and gives only modest help against cracking. Duplex and high-nickel alloys resist better, within limits of their own.</p>"
+    },
+    {
+      "heading": "Polythionic acid cracking: the shutdown problem",
+      "html": "<p>In hot sulphur service, stainless steel grows a thin sulphide scale. It does no harm while the unit runs. Open the equipment, let in air and moisture, and the scale reacts to form polythionic acids. If the steel beneath is sensitised and stressed, cracks can form quickly. They may appear between the first walkdown and the restart.</p><ul><li>A line that was sound at the last inspection can leak at start-up, with no process upset to blame.</li><li>A hydrotest or a water wash can supply the moisture.</li><li>Damage is worst at welds, bends and supports, where stress and sensitisation meet.</li><li>Stabilised grades such as 321 and 347 resist sensitising, and low-carbon grades resist it for a time. Long exposure at high temperature can still catch them.</li></ul><p>NACE SP0170 (earlier issued as RP0170) is the practice for protecting stainless equipment from this cracking during a shutdown. It covers keeping air out with dry nitrogen, keeping surfaces dry, and washing with an alkaline soda ash solution. Solution strength, chloride limits and contact rules should come from the current document and the site procedure. An uncontrolled wash can bring in chlorides and trade one mechanism for the other.</p>"
+    },
+    {
+      "heading": "Where to put the inspection hours",
+      "html": "<table><caption>Priority list for a mixed stainless system</caption><thead><tr><th>Item</th><th>Suspect mechanism</th><th>Reach it by</th></tr></thead><tbody><tr><td>Insulated line with a damaged jacket, running warm</td><td>Chloride, outside</td><td>Stripping, then surface examination of the bottom and welds</td></tr><tr><td>Thermowell or instrument tapping in wet chloride service</td><td>Chloride, inside or in the crevice</td><td>Removal, or angled ultrasonics from outside where shape allows</td></tr><tr><td>Tubes near the top tubesheet of a vertical cooler</td><td>Chloride where water dries</td><td>Eddy current from the tube bore</td></tr><tr><td>Bellows expansion joint</td><td>Either; thin, cold-worked and highly stressed</td><td>Visual and penetrant where open; often replacement</td></tr><tr><td>Heater outlet piping opened to air</td><td>Polythionic, inside</td><td>Internal penetrant at welds, or ultrasonics from outside</td></tr><tr><td>Clad or overlay vessel after hot service</td><td>Polythionic in the layer</td><td>Internal penetrant of attachment welds</td></tr><tr><td>Socket welds and drain stubs</td><td>Either</td><td>Outside penetrant plus targeted ultrasonics</td></tr></tbody></table><p>For chloride cracks under insulation, the strip decision comes first. The guide on <a href=\"/management/cui-inspection-strategy-when-to-strip-insulation\">when to strip insulation</a> covers it.</p>"
+    },
+    {
+      "heading": "Which method finds the cracks",
+      "html": "<p>Magnetic particle testing is out. Austenitic stainless steel is not magnetic enough for it. Thickness gauging is out as well, because the wall is all still there.</p><table><caption>Detection methods for SCC in 300-series steel</caption><thead><tr><th>Method</th><th>Good for</th><th>Watch for</th></tr></thead><tbody><tr><td>Liquid penetrant</td><td>Cracks open to a surface you can reach and clean</td><td>Cracks packed with salt or product; smeared metal after grinding</td></tr><tr><td>Eddy current, surface array</td><td>Fast cover of large areas, less cleaning</td><td>Weld crowns, local magnetic patches, lift-off</td></tr><tr><td>Eddy current, tube bore</td><td>Exchanger tubes</td><td>Tubesheet edge and U-bends need the right probe</td></tr><tr><td>Angle-beam or phased array ultrasonics</td><td>Inside cracks from outside, plus height estimates</td><td>Coarse grain in welds scatters sound; branches hide the tip</td></tr><tr><td>Acoustic emission</td><td>Live equipment with growing cracks</td><td>Noise; it points to an area and sizes nothing</td></tr><tr><td>Field metallography</td><td>Crack path, sensitised structure</td><td>Shows one small polished spot only</td></tr></tbody></table><p>Use low-halogen penetrant materials where the procedure asks for them, and remove all residue. Clean with stainless brushes that have never touched carbon steel. If a fine penetrant line looks doubtful, polish lightly and repeat. Do not reach for the grinder.</p>"
+    },
+    {
+      "heading": "Worked example: setting up ultrasonics from the outside",
+      "html": "<p>Take an 8 mm wall and a 45 degree shear wave. The beam travels to the inside surface, turns, and returns to the outside. The sum tells you how far from the weld the probe must be able to move.</p><ul><li>Surface distance to the inside wall: 8 × tan 45° = 8 mm.</li><li>Sound path to the inside wall: 8 ÷ cos 45° = 11.3 mm.</li><li>Surface distance for a full skip back to the outside: 16 mm.</li><li>Sound path for the full skip: 22.6 mm.</li></ul><p>An inside crack shows its corner echo near 11 mm of sound path. An outside crack shows near 23 mm. If the weld crown or a support keeps the probe exit point further back than 8 mm, the first leg cannot reach a crack at the root line on that side. Raise the angle, use a second skip, or grind the crown flush with approval.</p><p>Prove the set-up on a reference piece in the same grade and thickness, with notches and, if available, real SCC. A clean machined notch is an easy target. A branched crack gives several weak echoes spread over a patch. Operators trained only on fatigue cracks may call that patch grain noise.</p>"
+    },
+    {
+      "heading": "Reading the pattern on the metal",
+      "html": "<p>Look before cutting. The pattern steers the next step.</p><ol><li><strong>Spider or lightning shapes spreading from a stain or pit</strong> suggest chloride. Look for white salt or wet insulation at the same spot.</li><li><strong>A dense net of fine cracks beside a weld on the process side</strong> suggests polythionic acid, most of all if the unit has just been opened.</li><li><strong>A single straight crack at a support or branch</strong> may be fatigue. Ask about vibration and thermal cycling.</li><li><strong>Cracks only on cold-bent sections</strong> point to residual stress as the driver.</li></ol><p>Only a section under the microscope settles it. Through-grain branching supports chloride. Grain-edge cracking supports polythionic acid, though chloride can also run along the grains when steel is sensitised. Ask the laboratory for the crack path, the degree of sensitisation, and chloride and sulphur at the crack tip.</p>"
+    },
+    {
+      "heading": "What to do when a crack is confirmed",
+      "html": "<table><caption>First decisions after a finding</caption><thead><tr><th>Situation</th><th>Do now</th><th>Do not</th></tr></thead><tbody><tr><td>Crack on live equipment</td><td>Clear the area, tell operations and the owner's engineer</td><td>Strip more insulation next to it without a plan</td></tr><tr><td>Crack found with equipment open</td><td>Map extent with a second method; keep surfaces dry</td><td>Water-wash until the solution is approved</td></tr><tr><td>One weld cracked on a line</td><td>Examine all welds with the same exposure</td><td>Repair one and close the job</td></tr><tr><td>Shallow cracks proposed for grinding</td><td>Get the engineer's minimum wall; repeat penetrant after each pass</td><td>Assume the crack ends where the colour fades</td></tr><tr><td>Weld repair proposed</td><td>Check sensitisation and salt removal first</td><td>Weld over contaminated metal; cracks run ahead of the weld</td></tr></tbody></table><p>SCC does not follow a steady rate that can be trended like wall loss. It may sit for years and then grow through the wall in a short time. A second inspection date is therefore not a control in itself. Remove the environment, lower the stress or change the alloy. Any case for running with a known crack is fitness-for-service work for the owner's engineer.</p>"
+    },
+    {
+      "heading": "Prevention notes worth putting in the plan",
+      "html": "<p><strong>Against chloride:</strong></p><ul><li>Coat warm stainless steel before insulating it. Bare stainless under insulation relies on luck and sealant.</li><li>Buy insulation suited to stainless steel. ASTM C692 is the test for whether a thermal insulation tends to cause external cracking.</li><li>Control hydrotest water quality, then drain and dry at once.</li><li>Keep PVC tape, marine air exposure and wash-down water in mind. All bring chlorides.</li></ul><p><strong>Against polythionic acid:</strong></p><ul><li>List every stainless item in hot sulphur service before the shutdown, with its grade and hours at temperature.</li><li>Decide item by item: nitrogen, dry air control, or soda ash wash.</li><li>Give one person authority over opening order, so that nothing sits open and unprotected overnight.</li><li>Record when each item was opened, how it was protected and when it was closed.</li></ul>"
+    },
+    {
+      "heading": "The record to leave behind",
+      "html": "<p>A crack report without exposure history is half a report. Alongside the indication map, keep the grade confirmed by material test, wall temperature range, insulation state, water and deposit analysis, shutdown dates and protection used. Add the method, surface condition, reference standard and the areas that could not be reached.</p><p>State the negative result with care. \"No penetrant indications on the outside of welds 1 to 12\" is accurate. \"No SCC\" is not, when nobody has seen the inside. More on the damage itself is on the <a href=\"/types/scc\">stress corrosion cracking page</a>, and the <a href=\"/management/rbi\">risk-based inspection page</a> shows how such findings change a ranking.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is 316 stainless steel immune to chloride cracking?",
+      "a": "No. The molybdenum in 316 improves pitting resistance, but the grade still cracks in hot, wet chloride service. Duplex or higher-nickel alloys are the usual step up, chosen by a materials engineer."
+    },
+    {
+      "q": "Can thickness readings show stress corrosion cracking?",
+      "a": "No. SCC removes almost no metal, so the wall reads normal until it leaks. It needs surface crack detection or angled ultrasonics aimed at the crack."
+    },
+    {
+      "q": "What does \"sensitised\" mean?",
+      "a": "Chromium carbides have formed along the grain edges after heating, leaving the metal beside them low in chromium. Such steel is open to polythionic acid cracking and to other attack along the grains."
+    },
+    {
+      "q": "Why wash with soda ash at shutdown?",
+      "a": "The alkaline solution neutralises acids as they form and leaves a protective residue. The mix, chloride limit and method should follow NACE SP0170 and the site procedure."
+    },
+    {
+      "q": "Can a stress corrosion crack be ground out?",
+      "a": "Sometimes, if it is shallow and enough wall remains. Branches often run deeper than they look. Check with penetrant after each pass, and let the owner's engineer approve the remaining wall."
+    },
+    {
+      "q": "Will stress relief heat treatment solve it?",
+      "a": "It lowers residual stress, but the wrong temperature can sensitise the steel or distort the part. It needs a materials engineer's procedure for that grade and service."
+    }
+  ],
+  "related": [
+    "/types/scc",
+    "/management/cui-inspection-strategy-when-to-strip-insulation",
+    "/management/rbi",
+    "/standards/nace"
+  ],
+  "references": [
+    {
+      "label": "HSE Research Report RR902: chloride stress corrosion cracking",
+      "url": "https://www.hse.gov.uk/Research/rrhtm/rr902.htm"
+    },
+    {
+      "label": "HSE safety bulletin HID 2-2013: chloride induced stress corrosion cracking of stainless steel thermowells",
+      "url": "https://www.hse.gov.uk/safetybulletins/thermowell-corrosion.htm"
+    },
+    {
+      "label": "NACE RP0170: protection of austenitic stainless steels from polythionic acid SCC (preview)",
+      "url": "https://webstore.ansi.org/preview-pages/NACE/preview_NACE+Standard+RP0170-2004.pdf"
+    },
+    {
+      "label": "ASTM C692: influence of thermal insulations on external SCC of austenitic stainless steel",
+      "url": "https://store.astm.org/standards/c692"
+    }
+  ],
+  "queries": [
+    "chloride stress corrosion cracking austenitic stainless steel",
+    "polythionic acid stress corrosion cracking",
+    "scc inspection stainless steel"
+  ]
+}

@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     locale: 'en_US',
     publishedTime: "2025-02-11",
     modifiedTime: "2025-02-11",
-    authors: ["Rachel Doyle, NACE Coating Inspector Level 3"],
   },
 };
 
@@ -24,8 +23,9 @@ const jsonLd = {
   "headline": "Coating & CP Inspection Data: ERP Best Practices Guide",
   "description": "How inspection companies structure DFT, holiday testing, adhesion, and CP survey data inside an ERP for auditable, code-compliant coating programs.",
   "author": {
-    "@type": "Person",
-    "name": "Rachel Doyle, NACE Coating Inspector Level 3"
+    "@type": "Organization",
+    "name": "Atlantis NDT",
+    "url": "https://atlantisndt.com"
   },
   "datePublished": "2025-02-11",
   "dateModified": "2025-02-11",
@@ -49,7 +49,7 @@ export default function ArticlePage() {
         <span>Managing Coating Inspection and Cathodic Protection Data in an Inspection ERP</span>
       </nav>
       <h1>Managing Coating Inspection and Cathodic Protection Data in an Inspection ERP</h1>
-      <p className="text-sm text-gray-500 mb-8">By Rachel Doyle, NACE Coating Inspector Level 3 &middot; Published 2025-02-11</p>
+      <p className="text-sm text-gray-500 mb-8">Published by Atlantis NDT &middot; Published 2025-02-11</p>
       <div dangerouslySetInnerHTML={{ __html: `<p>Managing coating inspection and cathodic protection (CP) data in an ERP means capturing dry film thickness, holiday detection, adhesion, visual condition, and CP potential readings as structured, traceable records tied to a specific asset and inspection point, rather than as disconnected spreadsheets or PDF reports that cannot be trended or audited. For asset owners running multi-year coating maintenance and CP programs across tank farms, pipelines, and structural steel, that structure is the difference between a defensible integrity file and a folder of orphaned documents.</p>
 
 <h2>Why Coating and CP Programs Outgrow Spreadsheets</h2>

@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/blog/automating-ndt-reporting-with-inspection-erp",
@@ -32,7 +32,7 @@ export const resources = [
   },
   {
     "href": "/deepdives",
-    "title": "Advanced NDT Techniques — In-Depth Articles",
+    "title": "Advanced NDT technique guides",
     "group": "Subject resources"
   },
   {
@@ -56,12 +56,7 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/deepdives/digital-radiography-cr-vs-dr-which-system",
-    "title": "Digital Radiography: CR vs DR — Which System Fits Which Site?",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepdives/eddy-current-array-for-heat-exchanger-tubes",
+    "href": "/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
     "title": "Eddy Current Array for Heat Exchanger Tubes: A Field Workflow",
     "group": "Subject resources"
   },
@@ -81,23 +76,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/deepdives/industrial-ct-scanning-buyers-mindset",
-    "title": "Industrial CT Scanning: A Buyer's Mindset for 2026",
-    "group": "Subject resources"
-  },
-  {
     "href": "/industries-and-applications",
     "title": "Industries and applications",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
-    "title": "Low-Frequency Eddy Current for Thick Aluminum and Clad Components",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepdives/paut-vs-tofd-when-to-combine",
-    "title": "PAUT vs TOFD: When to Combine vs When to Pick One",
     "group": "Subject resources"
   },
   {
@@ -113,11 +93,6 @@ export const resources = [
   {
     "href": "/software",
     "title": "Software and Data Management",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepdives/time-of-flight-diffraction-tofd-on-thin-wall-pipe",
-    "title": "Time-of-Flight Diffraction (TOFD) on Thin-Wall Pipe: Where It Struggles",
     "group": "Subject resources"
   },
   {

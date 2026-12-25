@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/video-annotation-location-confidence-handover",
@@ -22,22 +22,12 @@ export const resources = [
   },
   {
     "href": "/deepwater",
-    "title": "Deepwater Operations and NDT",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepwater/fpso-hull-inspection-program-class-survey-coordination",
-    "title": "FPSO Hull Inspection Program: Coordinating With Class Surveys",
+    "title": "Subsea inspection guides",
     "group": "Subject resources"
   },
   {
     "href": "/industries-and-applications",
     "title": "Industries and applications",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepwater/mattress-and-stabilization-cover-inspection-pipelines",
-    "title": "Mattress and Stabilization Cover Inspection for Subsea Pipelines",
     "group": "Subject resources"
   },
   {
@@ -48,11 +38,6 @@ export const resources = [
   {
     "href": "/deepwater/rov-inspection-class-iii-vs-class-iv-which-tooling",
     "title": "ROV Inspection Class III vs Class IV: Which Tooling Fits Which Scope",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepwater/rov-pilot-handoff-from-vessel-to-onshore-team",
-    "title": "ROV Pilot Hand-Off: From Vessel to Onshore Engineering Team",
     "group": "Subject resources"
   },
   {
@@ -71,11 +56,6 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/deepwater/subsea-manifold-anode-program-design",
-    "title": "Subsea Manifold Anode Program Design and Inspection",
-    "group": "Subject resources"
-  },
-  {
     "href": "/materials",
     "title": "Subsea Materials and Corrosion",
     "group": "Subject resources"
@@ -83,11 +63,6 @@ export const resources = [
   {
     "href": "/deepwater/subsea-pipeline-fjellsiganger-inspection-flooded-member",
     "title": "Subsea Pipeline FMD: Detecting Flooded Members With Reliability",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepwater/subsea-weld-flaw-sizing-with-paut-and-tofd",
-    "title": "Subsea Weld Flaw Sizing With PAUT and TOFD: Field Workflow",
     "group": "Subject resources"
   },
   {

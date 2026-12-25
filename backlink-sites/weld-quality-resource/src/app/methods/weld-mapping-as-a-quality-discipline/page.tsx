@@ -108,7 +108,7 @@ export default function ArticlePage() {
 
 <h2>Related on Weld Quality Resource</h2>
 <ul>
-<li><a href="/methods/aws-d1-1-weld-acceptance-cracks-vs-incomplete-fusion">AWS D1.1 Weld Acceptance: Cracks vs Incomplete Fusion vs Slag</a></li>
+<li><a href="/defects">AWS D1.1 Weld Acceptance: Cracks vs Incomplete Fusion vs Slag</a></li>
 <li><a href="/methods/phased-array-vs-radiography-girth-welds-which-finds-more">Phased Array vs Radiography on Girth Welds: Which Finds More Defects?</a></li>
 </ul>
 ` }} />

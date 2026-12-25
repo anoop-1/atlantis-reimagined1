@@ -120,7 +120,7 @@ export default function ArticlePage() {
 <h2>Related on Pressure Vessel NDT</h2>
 <ul>
 <li><a href="/operation/api-510-internal-vs-external-inspection-decision">API 510 Internal vs External Inspection: Choosing the Right Approach</a></li>
-<li><a href="/operation/asme-section-viii-fabrication-ndt-requirements-walkthrough">ASME Section VIII Fabrication NDT Requirements: A Walkthrough</a></li>
+<li><a href="/fabrication">ASME Section VIII Fabrication NDT Requirements: A Walkthrough</a></li>
 </ul>
 ` }} />
     </article>

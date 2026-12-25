@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/ndt-equipment-demo-checklist",
@@ -21,18 +21,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/reviews/crawler-vs-handheld-aut-for-pipeline-girths",
+    "href": "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
     "title": "Crawler vs Handheld AUT for Pipeline Girth Welds",
     "group": "Subject resources"
   },
   {
     "href": "/reviews/digital-rt-detectors-flat-panel-vs-line-scan",
     "title": "Digital RT Detectors: Flat Panel vs Line Scan in 2026",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/reviews/epoch-6lt-vs-epoch-650-real-world-comparison",
-    "title": "Epoch 6LT vs Epoch 650: A Real-World Comparison for Field UT",
     "group": "Subject resources"
   },
   {
@@ -47,32 +42,12 @@ export const resources = [
   },
   {
     "href": "/reviews",
-    "title": "NDT Equipment Reviews — In-Depth Articles",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/reviews/omniscan-x3-vs-x3-64-which-channel-count-fits",
-    "title": "OmniScan X3 vs X3 64: Which Channel Count Actually Fits Your Work?",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
-    "title": "Phased Array Probe Buying Guide: Frequency, Aperture, and Elements",
+    "title": "NDT equipment selection guides",
     "group": "Subject resources"
   },
   {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/reviews/rt-source-projector-comparison-iridium-vs-selenium",
-    "title": "RT Source Projector Comparison: Iridium-192 vs Selenium-75",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/reviews/thermal-imaging-cameras-for-industrial-ndt-2026",
-    "title": "Thermal Imaging Cameras for Industrial NDT in 2026",
     "group": "Subject resources"
   },
   {

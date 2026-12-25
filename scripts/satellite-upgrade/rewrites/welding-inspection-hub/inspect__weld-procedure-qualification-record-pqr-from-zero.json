@@ -1,0 +1,103 @@
+{
+  "site": "welding-inspection-hub",
+  "path": "/inspect/weld-procedure-qualification-record-pqr-from-zero",
+  "title": "Weld PQR Explained: Build a Qualification Record From Zero",
+  "description": "What a weld PQR is, how it supports a WPS, how to plan the test coupon, record actual values, read tensile and bend results, and spot a weak PQR in review.",
+  "h1": "The weld procedure qualification record (PQR), built step by step",
+  "summary": "A PQR is the record of one welded test coupon: the exact conditions used and the results of the tests cut from it. It proves that a welding method can give the required properties. It is not the instruction the welder follows; that is the WPS. Plan the coupon from the production range first, then record actual values as welding happens.",
+  "offer": "consulting",
+  "handoff": "Independent review helps when an old PQR must support new materials or thicknesses, or when the original coupon data has gaps that a customer or authorised inspector will question.",
+  "sections": [
+    {
+      "heading": "The idea in one example",
+      "html": "<p>Suppose you are a junior welding engineer and the shop will weld 12 to 25 mm carbon steel plate with a process it has not used before. You cannot test every production joint to destruction. So you weld one plate under controlled conditions, cut it up and test the pieces. If they pass, you have evidence that this combination of metal, filler, heat and technique works.</p><p>The sheet that records what you did and what the pieces did is the <strong>procedure qualification record</strong>, or PQR. From it you write a <strong>welding procedure specification</strong>, or WPS, which tells welders what range they may work in.</p><table><caption>Three documents that are often confused</caption><thead><tr><th>Document</th><th>Answers</th><th>Written</th><th>Can it change?</th></tr></thead><tbody><tr><td>PQR</td><td>What happened on one coupon?</td><td>During and after the test</td><td>No, apart from corrections that are identified and justified</td></tr><tr><td>WPS</td><td>What may the welder do?</td><td>Before production</td><td>Yes, within limits; otherwise requalify</td></tr><tr><td>Welder qualification record</td><td>Can this person deposit sound metal?</td><td>After a performance test</td><td>Extended or renewed under its own rules</td></tr></tbody></table><p>A short memory aid: the PQR looks back, the WPS looks forward, and the welder record looks at a person.</p>"
+    },
+    {
+      "heading": "Start from production, not from the coupon",
+      "html": "<p>Beginners often weld whatever plate is lying near the machine. Then they discover that it qualifies the wrong thickness. Work backwards.</p><ol><li>List the production materials, thickness range, joint types, positions, filler, heat treatment and any toughness or hardness requirement.</li><li>Find the construction code. It tells you which qualification standard applies: Section IX for much ASME work, AWS D1.1 for many steel structures, API 1104 for many pipelines, or an ISO standard.</li><li>Read that standard's variables for your process.</li><li>Choose a coupon whose qualified range covers production with some room.</li><li>Add customer rules, which may demand impacts, hardness or macros beyond the code.</li></ol><p>Do not mix codes in one step. A coupon tested to one standard can sometimes support another, but only after you compare every variable and test. Similar-looking bend specimens are not enough.</p>"
+    },
+    {
+      "heading": "Understand the variables before welding",
+      "html": "<p>A welding variable is a condition that may alter the result: base metal group, filler class, thickness, preheat, shielding gas, current type, heat treatment. Standards sort them by consequence.</p><p><strong>Essential</strong> variables change the mechanical properties. Go outside the range and a new qualification is needed. <strong>Supplementary essential</strong> variables, in ASME language, join the list when toughness testing is required. <strong>Nonessential</strong> variables must still be stated in the WPS but can be changed by revising it.</p><p>The sorting depends on the process and the standard. A gas change that is minor for one process can be essential for another. Always use the table for your own process in the edition named by the contract. ASME Section IX is reissued regularly, and the 2025 edition is listed by the ANSI webstore. An older PQR does not become void only because a new edition appears, but its use for a new WPS has to be checked under the current rules.</p><table><caption>How production facts shape the coupon</caption><thead><tr><th>Production fact</th><th>Question for the standard</th><th>Coupon consequence</th></tr></thead><tbody><tr><td>Plate from 12 to 25 mm</td><td>What thickness range does one coupon qualify?</td><td>Pick a thickness that covers both ends</td></tr><tr><td>Two steels joined</td><td>Does each fall in the same material group?</td><td>Match groups, not just trade names</td></tr><tr><td>Service at low temperature</td><td>Are impact tests needed?</td><td>Add specimens; watch arc energy and position</td></tr><tr><td>Post-weld heat treatment</td><td>Is treatment a separate qualification?</td><td>Treat the coupon in the same way</td></tr><tr><td>Two processes in one joint</td><td>What thickness does each deposit?</td><td>Record each layer's process and depth</td></tr></tbody></table>"
+    },
+    {
+      "heading": "Record the coupon as it happens",
+      "html": "<p>The most common weakness is a PQR filled in from the draft WPS after welding. It shows ranges such as \"100 to 140 A\", which means nobody wrote the real number. A PQR needs what was read on the day.</p><p>Prepare a pass sheet. Give one person the job of reading meters and timing travel, so the welder can weld.</p><table><caption>Example: pass sheet for the first four passes (illustrative)</caption><thead><tr><th>Pass</th><th>Process</th><th>Filler size</th><th>Amps</th><th>Volts</th><th>Travel, mm/min</th><th>Interpass, °C</th></tr></thead><tbody><tr><td>1</td><td>GTAW</td><td>2.4 mm</td><td>118</td><td>11</td><td>72</td><td>24, start</td></tr><tr><td>2</td><td>GTAW</td><td>2.4 mm</td><td>135</td><td>12</td><td>85</td><td>96</td></tr><tr><td>3</td><td>SMAW</td><td>3.2 mm</td><td>122</td><td>23</td><td>140</td><td>131</td></tr><tr><td>4</td><td>SMAW</td><td>3.2 mm</td><td>126</td><td>23</td><td>148</td><td>158</td></tr></tbody></table><p>Pass 4 gives arc energy of 23 x 126 x 60 / (148 x 1,000) = 1.17 kJ/mm. Work it out for each pass, not once from averages. If impacts are required, the highest value may set the limit for the WPS.</p><p>Also write down plate heat numbers, filler batch, gas flow, joint sketch with real root gap, cleaning, back-gouging and the welder's name. Keep the material certificates with the sheet. \"A36 plate\" without a certificate is a guess.</p>"
+    },
+    {
+      "heading": "Send the right pieces to the laboratory",
+      "html": "<p>Mark the coupon before cutting: top, direction of welding and specimen positions. The standard shows where each piece is taken. It also states the number, size and preparation.</p><ul><li><strong>Tensile tests</strong> pull a strip across the weld to measure strength.</li><li><strong>Bend tests</strong> fold a strip to open up poor fusion or low ductility.</li><li><strong>Impact tests</strong> strike a notched bar at a set temperature when toughness is specified.</li><li><strong>Hardness surveys</strong> check the heat-affected zone when service or the client requires it.</li><li><strong><a href=\"/inspect/macro-etch-test-on-welds-what-it-actually-shows\">Macro sections</a></strong> show fusion and bead placement, mandatory for some joints.</li></ul><p>A visual or radiographic check before cutting saves time. It does not replace mechanical tests in a groove weld procedure qualification.</p><h3>Check a tensile result yourself</h3><p>Example with illustrative values: a strip is 19.0 mm wide and 12.5 mm thick, so its area is 237.5 square millimetres. It breaks at 124 kN. Strength is 124,000 / 237.5 = 522 MPa. If the lowest specified strength of the parent steel is 485 MPa, the result is above it. Then look at where it broke. A break in the parent metal is reassuring. A break in the weld at that value may still pass, but look at the fracture face for pores or unfused areas.</p><h3>Read a bend result with care</h3><p>The report should state former diameter, specimen thickness, angle and any opening with its length. \"Bend OK\" is not data. A corner crack may be judged differently from one in the middle of the face, so the laboratory should say where the opening began and whether a flaw caused it.</p>"
+    },
+    {
+      "heading": "Write the WPS from the evidence",
+      "html": "<p>The WPS may be wider than the PQR, but only as far as the standard permits. One coupon at 126 A does not limit production to 126 A. The limits come from variable tables, the filler maker's range and good practice.</p><p>Take each line of the WPS and point to its support. Thickness range points to the coupon thickness and the table. Preheat points to the coupon start temperature. Heat treatment points to the furnace chart. If a line has no support, either it is a nonessential choice or something is missing. This line-by-line check takes an hour and finds nearly all serious errors.</p>"
+    },
+    {
+      "heading": "Review someone else's PQR",
+      "html": "<p>Suppose a subcontractor sends you a PQR dated 2009. Read it in the order below, which puts the likely stoppers first.</p><table><caption>Review sequence and warning signs</caption><thead><tr><th>Check</th><th>Warning sign</th></tr></thead><tbody><tr><td>Identity</td><td>Company name differs, or PQR was bought or borrowed</td></tr><tr><td>Material</td><td>Trade name only, no group or certificate</td></tr><tr><td>Thickness</td><td>Range on the WPS exceeds what the coupon supports</td></tr><tr><td>Actual values</td><td>Ranges in place of readings</td></tr><tr><td>Heat treatment</td><td>Box left blank rather than \"none\"</td></tr><tr><td>Tests</td><td>Specimen count or size does not match the standard</td></tr><tr><td>Dates</td><td>Laboratory report earlier than welding</td></tr><tr><td>Signature</td><td>No certification by the responsible organisation</td></tr></tbody></table><p>Dates deserve a second look. Tests before welding, or filler certificates issued after use, signal either careless typing or something worse. Ask for the raw laboratory sheet, not a retyped summary.</p><p>Under ASME rules the organisation that does production welding carries responsibility for its own qualifications, with defined exceptions such as certain standard procedures and shared control. A PQR sent by a friend at another shop is not, by itself, your qualification.</p>"
+    },
+    {
+      "heading": "A simple day plan for the test weld",
+      "html": "<p>Good evidence depends on ordinary preparation. The order below suits a first qualification.</p><ol><li><strong>The day before:</strong> check meter calibration, thermometer, filler certificates and plate heat numbers. Mark specimen positions on the plate.</li><li><strong>Before the arc:</strong> photograph the fit-up and measure root gap and bevel angle at three places.</li><li><strong>During welding:</strong> one person reads, one person writes. Stop if a reading is missed, since a passed moment cannot be measured again.</li><li><strong>After cooling:</strong> complete visual examination, photograph both faces and transfer the plate number to every strip before it is cut.</li><li><strong>When results arrive:</strong> compare specimen numbers with the cutting sketch, repeat the area and strength sums, then complete the record.</li></ol><p>Leave spare material at both ends. A 50 mm allowance saves repeating the whole test because one bend strip was cut too narrow. Keep the tested specimens as well, labelled and dry, until the record has been reviewed and accepted. A reviewer who questions a fracture surface can then look at the piece itself instead of a photograph.</p>"
+    },
+    {
+      "heading": "When a test fails",
+      "html": "<p>Stop and keep every piece. Find out whether the specimen, the machine or the weld was at fault. A machining notch can break a sound bend specimen. A tensile grip can slip. Standards allow retests in some cases and set conditions for them. Do not simply cut extra pieces until enough of them pass.</p><p>If the weld itself failed, change the cause and weld a new coupon with a new number. Keep the failed record. It shows honest development, and it stops the next engineer from repeating the same setting.</p>"
+    },
+    {
+      "heading": "What a PQR does not prove",
+      "html": "<p>A PQR does not show that every welder can make the joint. It does not show that production fit-up, access or wind will match the test bay. It says little about fatigue, corrosion or cracking under heavy restraint unless those were tested. A small, free plate cools and moves differently from a thick nozzle in a stiff shell.</p><p>That is why production still needs qualified welders, supervision and examination. If joint design, restraint or service is unusual, the engineer may ask for a mock-up with extra tests. Treat the PQR as the floor under the procedure, and check the <a href=\"/standards/asme-ix\">Section IX overview</a> or your own governing code for the exact rules.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can one PQR support several WPSs?",
+      "a": "Yes. One record may support more than one instruction if each stays inside the qualified ranges. The reverse is also common: one WPS may combine two or more PQRs, for example to cover thickness or two processes."
+    },
+    {
+      "q": "Does a PQR expire?",
+      "a": "In ASME practice it does not lapse through age alone. It must still be valid evidence for the variables, tests and service now required. Contracts may add their own age or witness limits."
+    },
+    {
+      "q": "Who should sign the record?",
+      "a": "The organisation responsible for the qualification certifies it, following the governing standard. A laboratory signs its own test report. A third-party witness signature is an addition required by some contracts, not a universal rule."
+    },
+    {
+      "q": "Can I correct a mistake on an old PQR?",
+      "a": "Correct it only with evidence, such as an original certificate or pass sheet. Mark the change, date and reason. Never add a value because it \"must have been\" that number."
+    },
+    {
+      "q": "What is a prequalified WPS?",
+      "a": "Some structural codes list joint details, materials and limits that may be used without a separate qualification test. Every condition must be met. Move one item outside the limits and testing is usually needed."
+    },
+    {
+      "q": "Do I need a separate PQR for repairs?",
+      "a": "Not always. The existing qualification may cover the repair if material, process, thickness, heat treatment and other variables fit. Shallow excavations, wet conditions or no heat treatment often need separate review."
+    }
+  ],
+  "related": [
+    "/standards/asme-ix",
+    "/inspect/macro-etch-test-on-welds-what-it-actually-shows",
+    "/inspect/gtaw-vs-gmaw-process-influence-on-weld-quality"
+  ],
+  "references": [
+    {
+      "label": "ANSI Webstore, ASME BPVC Section IX 2025 listing",
+      "url": "https://webstore.ansi.org/standards/asme/bpvcix2025"
+    },
+    {
+      "label": "American Petroleum Institute, guidance on auditing the welding process (WI-2016)",
+      "url": "https://www.api.org/-/media/Files/Certification/Monogram-APIQR/0_API-Monogram-APIQR/Resources/WI-2016_Guidance_on_Auditing_Welding_Process_20230206.pdf"
+    },
+    {
+      "label": "Cornell Legal Information Institute, 49 CFR 192.225 Welding procedures",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.225"
+    }
+  ],
+  "queries": [
+    "what is a PQR in welding",
+    "PQR vs WPS",
+    "how to write a weld PQR",
+    "PQR essential variables checklist"
+  ]
+}

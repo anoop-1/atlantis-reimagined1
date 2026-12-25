@@ -108,7 +108,7 @@ export default function ArticlePage() {
 
 <h2>Related on Advanced NDT Techniques</h2>
 <ul>
-<li><a href="/deepdives/paut-vs-tofd-when-to-combine">PAUT vs TOFD: When to Combine vs When to Pick One</a></li>
+<li><a href="/deepdives/automated-ut-scanner-deployment-2026">PAUT vs TOFD: When to Combine vs When to Pick One</a></li>
 <li><a href="/deepdives/guided-wave-screening-program-design">Guided Wave Screening Program Design for Long Pipelines</a></li>
 </ul>
 ` }} />

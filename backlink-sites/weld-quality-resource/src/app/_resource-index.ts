@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/repair-reexamination-evidence-chronology",
@@ -16,7 +16,7 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/methods/aws-d1-1-weld-acceptance-cracks-vs-incomplete-fusion",
+    "href": "/defects",
     "title": "AWS D1.1 Weld Acceptance: Cracks vs Incomplete Fusion vs Slag",
     "group": "Subject resources"
   },
@@ -46,13 +46,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/methods/visual-weld-inspection-vt-pitfalls-cwi-experience",
-    "title": "Visual Weld Inspection (VT) Pitfalls: A CWI Field Perspective",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/defects",
-    "title": "Weld Defects",
+    "href": "/methods",
+    "title": "Weld inspection and quality guides",
     "group": "Subject resources"
   },
   {
@@ -61,28 +56,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/methods/weld-inspection-for-cryogenic-services-9-percent-nickel",
-    "title": "Weld Inspection for Cryogenic Services: 9% Nickel and Beyond",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods",
-    "title": "Weld Inspection Methods",
-    "group": "Subject resources"
-  },
-  {
     "href": "/methods/weld-mapping-as-a-quality-discipline",
     "title": "Weld Mapping as a Quality Discipline, Not a Paperwork Burden",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/weld-repair-vs-replace-decisions-on-pressure-piping",
-    "title": "Weld Repair vs Replace Decisions on Pressure Piping",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/welder-qualification-vs-procedure-qualification-records",
-    "title": "Welder Qualification vs Procedure Qualification Records: Who Owns What?",
     "group": "Subject resources"
   },
   {

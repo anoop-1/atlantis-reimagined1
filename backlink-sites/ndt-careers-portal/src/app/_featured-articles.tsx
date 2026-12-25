@@ -13,7 +13,7 @@ export default function FeaturedArticles() {
         <a href="/paths" className="text-sm text-rose-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/paths/ndt-salary-by-method-and-region-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
+        <a href="/salary/by-method" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-rose-600">2024-08-09</div>
           <div className="mt-1 text-base font-semibold text-gray-900">NDT Salary by Method and Region: A 2026 Snapshot</div>
           <div className="mt-2 text-sm text-gray-600">NDT Salary by Method and Region (2026 Snapshot)</div>
@@ -23,7 +23,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Transitioning From Welder to NDT Inspector: A Practical Roadmap</div>
           <div className="mt-2 text-sm text-gray-600">Transitioning From Welder to NDT Inspector: A Practical Roadmap</div>
         </a>
-        <a href="/paths/remote-ndt-jobs-are-they-real" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
+        <a href="/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-rose-600">2025-05-29</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Remote NDT Jobs: Are They Real?</div>
           <div className="mt-2 text-sm text-gray-600">Remote NDT Jobs: Are They Real?</div>
@@ -33,7 +33,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Offshore vs Onshore NDT Careers: Financial and Lifestyle Trade-Offs</div>
           <div className="mt-2 text-sm text-gray-600">Offshore vs Onshore NDT Careers: Financial and Lifestyle Trade-Offs</div>
         </a>
-        <a href="/paths/building-a-level-iii-consulting-practice" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
+        <a href="/careers/level-iii-consultant" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-rose-600">2026-03-30</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Building a Level III Consulting Practice: From Salaried to Self-Employed</div>
           <div className="mt-2 text-sm text-gray-600">Building a Level III Consulting Practice: From Salaried to Self-Employed</div>
@@ -48,12 +48,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Interviewing for an NDT Supervisor Role: What the Hiring Manager Looks For</div>
           <div className="mt-2 text-sm text-gray-600">Interviewing for an NDT Supervisor Role: What the Hiring Manager Looks For</div>
         </a>
-        <a href="/paths/side-income-options-for-a-working-ndt-inspector" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
+        <a href="/paths" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-rose-600">2025-12-03</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Side Income Options for a Working NDT Inspector</div>
           <div className="mt-2 text-sm text-gray-600">Side Income Options for a Working NDT Inspector</div>
         </a>
-        <a href="/paths/mid-career-pivot-from-field-ndt-to-software" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
+        <a href="/paths/ndt-resume-templates-that-actually-pass-screening" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-rose-600">2026-02-23</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Mid-Career Pivot from Field NDT to NDT Software</div>
           <div className="mt-2 text-sm text-gray-600">Mid-Career Pivot from Field NDT to NDT Software</div>

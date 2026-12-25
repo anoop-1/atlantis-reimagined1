@@ -1,0 +1,103 @@
+{
+  "site": "weld-quality-resource",
+  "path": "/methods/weld-mapping-as-a-quality-discipline",
+  "title": "Weld Mapping: Numbering, Traceability and Repair History",
+  "description": "How to build a weld map that holds up: joint numbering, heat and welder links, repairs and cut-outs, lot sampling, a daily routine and a recall test.",
+  "h1": "Weld mapping as a quality discipline, from joint number to handover",
+  "summary": "A weld map ties every joint on a drawing to its material, procedure, welder, examinations and repairs. It works only if each joint has one permanent number and the map is updated the day something changes. Test it with two questions: can you find any joint from its record, and can you find every joint affected by one bad heat or welder?",
+  "offer": "erp",
+  "handoff": "Outside help makes sense when joint records already sit in several spreadsheets that disagree, or when a project needs one register linking welds, certificates and examination reports before work begins.",
+  "sections": [
+    {
+      "heading": "What the map must be able to answer",
+      "html": "<p>A weld map is a marked drawing. A weld log is the table behind it. People use the names loosely, but you need both. This page is for the quality manager or document controller who will be asked, usually at the worst moment, to prove what happened at one joint.</p><p>Judge the system by the questions it can answer without phone calls.</p><table><caption>Questions a working weld map should answer</caption><thead><tr><th>Question</th><th>Asked by</th><th>Data needed</th></tr></thead><tbody><tr><td>Where is joint 47?</td><td>Field inspector</td><td>Drawing, revision, location mark</td></tr><tr><td>Who made its root pass?</td><td>Client auditor</td><td>Welder identity by pass or layer</td></tr><tr><td>Was the welder qualified that day?</td><td>Inspector</td><td>Welder record, date, range</td></tr><tr><td>Which joints contain heat H2231?</td><td>Quality manager</td><td>Heat number on both sides of each joint</td></tr><tr><td>Which examinations are still open?</td><td>Project planner</td><td>Required extent against completed reports</td></tr><tr><td>How many repairs did it have?</td><td>Owner's engineer</td><td>Attempt history</td></tr></tbody></table><p>If answering any of these takes an afternoon, the fault is in the map, not the person searching.</p>"
+    },
+    {
+      "heading": "Give each joint one permanent number",
+      "html": "<p>A joint number is an identity, not a description. Do not build pipe size, welder or status into it, because all of those can change. Keep it short enough to paint legibly on steel.</p><p>Assign numbers from the approved drawing before cutting starts. If the shop adds a joint because a pipe length was short, give it a new number and mark the drawing. Do not squeeze it in as an unofficial \"47-and-a-half\" remembered only by the foreman.</p><table><caption>A simple numbering pattern</caption><thead><tr><th>Event</th><th>Number</th><th>Reason</th></tr></thead><tbody><tr><td>Original joint</td><td>47</td><td>Permanent identity</td></tr><tr><td>First repair</td><td>47 R1</td><td>Same joint, local excavation</td></tr><tr><td>Second repair</td><td>47 R2</td><td>Shows the count at a glance</td></tr><tr><td>Joint cut out and rewelded</td><td>47 C1</td><td>A new weld in the same place</td></tr><tr><td>Added joint due to a pup piece</td><td>212</td><td>Next free number; not a variant of 47</td></tr><tr><td>Joint deleted by design change</td><td>47, void</td><td>Never reused</td></tr></tbody></table><p>Note the difference between R and C. A repair leaves part of the first weld in place, so its history still matters. A cut-out removes the weld and its heat-affected zone, so examinations start again. Write the chosen letters into the procedure. Projects fail when the shop uses \"R\" for a repair and the site uses it for \"re-weld\".</p>"
+    },
+    {
+      "heading": "Fields worth keeping, and fields that waste time",
+      "html": "<p>The log should stay lean. Each field needs an owner and a use.</p><h3>Fields to enter before welding</h3><ul><li>Joint number, drawing and revision, line or assembly.</li><li>Joint type, diameter, thickness and shop or field status.</li><li>Material and heat number on side A and side B.</li><li>Welding procedure and revision.</li><li>Required examinations with extent and source document.</li></ul><h3>Fields to enter during and after welding</h3><ul><li>Date, welder for root and for remaining passes, filler batch.</li><li>Preheat and interpass check where required.</li><li>Visual result with inspector identity.</li><li>Report numbers for each examination, and result.</li><li>Heat treatment chart, hardness report, pressure test package.</li><li>Repairs with reason, procedure and re-examination.</li></ul><p>Avoid a free-text \"remarks\" column as the main home for anything important. Nobody can count or filter remarks. If a remark appears three times, make it a field.</p><p>What codes ask for differs. Pipeline, pressure vessel, structural and high-purity rules each have their own record and marking needs. US pipeline safety rules, for example, address qualified and documented welding procedures in 49 CFR 192.225. Take the mandatory fields from the contract documents and list the source against each one in the <a href=\"/guides/weld-acceptance-document-map\">acceptance document map</a>.</p>"
+    },
+    {
+      "heading": "Run the map as a daily habit",
+      "html": "<p>Maps decay fastest on busy days. A short fixed routine keeps them honest.</p><ol><li><strong>Before the shift:</strong> issue the joint list with the current drawing revision. Withdraw the old one.</li><li><strong>At fit-up:</strong> the inspector reads heat numbers from the metal, not from the pick list.</li><li><strong>At completion:</strong> the welder marks the joint with number and stamp or paint, as the material allows.</li><li><strong>Before leaving:</strong> the day's joints are entered and compared with a photo of the marked drawing.</li><li><strong>Next morning:</strong> someone other than the person who typed it checks a sample against the steel.</li></ol><p>Take care with marking. Hard stamps can start cracks in some service, and some markers contain chlorides that harm stainless steel. The project specification should name what is allowed.</p><p>Example: the crew reports 18 joints. The log gains 17 rows. The drawing shows 18 crosses. One joint is therefore missing from the log, and tomorrow's examination request will omit it. A three-way count of crew, log and drawing takes two minutes and finds this the same day.</p>"
+    },
+    {
+      "heading": "Use the map to pick examination samples properly",
+      "html": "<p>Partial examination depends on lots. A common pattern is a percentage of each welder's joints. The map has to define the lot first and count second.</p><p>Suppose 120 joints were made by three welders, and 10 percent of each welder's work must be examined. The numbers are illustrative.</p><table><caption>Example: sample size by welder lot</caption><thead><tr><th>Welder</th><th>Joints</th><th>10 percent</th><th>Rounded up</th></tr></thead><tbody><tr><td>A</td><td>44</td><td>4.4</td><td>5</td></tr><tr><td>B</td><td>51</td><td>5.1</td><td>6</td></tr><tr><td>C</td><td>25</td><td>2.5</td><td>3</td></tr><tr><td>Total</td><td>120</td><td>12.0</td><td>14</td></tr></tbody></table><p>Counting the pool gives 12, while counting by lot gives 14. Worse, a pool of 12 might include no joints from welder C. The map should show who chose the sample, when, and from which list. If a welder chooses his own best joints, the sample is worthless even when the count is right.</p><p>Penalty rules also run on the map. When a sampled joint fails, many codes call for extra joints from the same lot. That is possible only if the lot was frozen before the result came in. Read the governing code for the number of extra joints and what follows a second failure.</p>"
+    },
+    {
+      "heading": "Test the map with a mock recall",
+      "html": "<p>Audits check whether boxes are filled. A recall test checks whether the system works. Pick one heat number, one welder and one filler batch, then start the clock.</p><p>Example: the mill reports that heat H2231 has a wrong certificate. The log shows it on side A of joints 12, 13, 31 and on side B of joints 30 and 58. Side B matters. A log with only one heat column would have returned three joints and left two in the line.</p><p>After the search, walk to at least two of the joints and read the metal. Then run the test backwards: choose an unlabelled joint in the plant and find its record from the drawing. The forward test proves the table. The backward test proves the marking.</p><p>Write down three results: time taken, joints found and joints missed. Repeat it halfway through the project, when there is still time to repair the system.</p>"
+    },
+    {
+      "heading": "Handle changes and conflicts",
+      "html": "<p>Real maps collect contradictions. Decide in advance which source wins.</p><table><caption>Common conflicts and how to settle them</caption><thead><tr><th>Conflict</th><th>First action</th><th>Do not</th></tr></thead><tbody><tr><td>Heat on metal differs from log</td><td>Hold the joint; read both sides again and photograph</td><td>Correct the log quietly to match the pick list</td></tr><tr><td>Two joints carry the same number</td><td>Stop issuing reports; renumber one with a cross-reference</td><td>Guess which report belongs to which</td></tr><tr><td>Report uses an old drawing revision</td><td>Compare joint positions; reissue the reference if needed</td><td>Stamp the old report as current</td></tr><tr><td>Welder stamp unreadable</td><td>Check the shift record and supervisor's list</td><td>Assign the welder by handwriting alone</td></tr><tr><td>Examination dated before repair</td><td>Treat the joint as open</td><td>Count it as final acceptance</td></tr></tbody></table><p>Corrections need a trail: old value, new value, reason, name and date. An entry that changed without a trace is more damaging in an audit than an honest blank.</p><p>Repair history deserves extra care. Each attempt needs its own excavation, weld and examination entries, in time order. The <a href=\"/guides/repair-reexamination-evidence-chronology\">repair sequence guide</a> sets out that order in detail.</p>"
+    },
+    {
+      "heading": "Three warning signs that the map is failing",
+      "html": "<p><strong>The status column is always green.</strong> On a real job some joints are waiting, some are rejected and some are on hold. A log with no open items usually means that nobody records them until they are closed.</p><p><strong>Entries arrive in blocks.</strong> Forty joints typed on Friday evening with the same handwriting, time and preheat value were probably filled from memory. Compare the entry date with the welding date once a week. A growing gap is an early signal that the site needs help with records, not another reminder.</p><p><strong>Reports outnumber joints, or the reverse.</strong> Count the joints that need an examination, then count accepted reports by joint number. The two numbers should reconcile, with repairs listed separately. If they do not, find the reason that week. After insulation, coating or burial, the missing joint may be very hard to reach.</p>"
+    },
+    {
+      "heading": "Paper, spreadsheet or database",
+      "html": "<p>A paper map on a clipboard works for forty joints. A spreadsheet works for a few hundred, if one person controls it. Past that point, parallel copies start to appear, and nobody knows which is current. A database helps when it links joints to drawings, welder qualifications, certificates and reports instead of holding file names alone.</p><p>Software can warn that a welder's qualification is out of date or that a report is missing. It cannot tell whether the heat number was read from the pipe or copied from a list, and it does not accept welds. Acceptance stays with the authorised person. Before you buy or build anything, run the numbering pattern and daily routine on paper for one week. A poor process moved into software is only a faster poor process.</p><p>Keep an export that opens without the original program. Owners may need these records many years after the contractor has left.</p>"
+    },
+    {
+      "heading": "Hand over a map the owner can use",
+      "html": "<p>The final package should include the as-built drawing with every joint, the complete log, a list of void numbers, a list of open or conceded items, and the reports filed by joint number. State which joints were not examined because the plan was partial. Silence on that point is often read as full coverage.</p><p>A map proves identity and sequence. It does not prove that the weld is sound, that a certificate is genuine or that the examiner had a good day. Those need material checks, competent examination and surveillance. The map's job is to make sure the evidence belongs to the right piece of steel.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who should own the weld map?",
+      "a": "One named person in quality or document control, with a deputy. Welding, inspection and planning all supply data, but only the owner issues numbers and releases revisions. Shared ownership usually leads to duplicate numbers."
+    },
+    {
+      "q": "Should tack welds and seal welds be numbered?",
+      "a": "Follow the contract. Pressure-retaining and load-bearing welds normally need identity. Seal welds and attachments to pressure parts are often forgotten, so decide before work starts and show the rule on the drawing legend."
+    },
+    {
+      "q": "How do I number welds on repeated identical spools?",
+      "a": "Use the spool's own serial number plus the joint number, for example S014-03. Then joint 03 can appear on each spool without confusion. Reports must quote the full identity every time."
+    },
+    {
+      "q": "Can photographs replace the log?",
+      "a": "They support it. A dated photo with the joint number visible is strong evidence of marking and position. It cannot be sorted by welder or heat, so the table still has to exist."
+    },
+    {
+      "q": "What if a welder's mark is missing after painting?",
+      "a": "Rely on the map, provided it was completed before painting. If the location can be fixed from the drawing and dimensions, record that. If not, the joint's identity is unproven and the quality manager must decide what evidence is needed."
+    },
+    {
+      "q": "How often should the drawing be updated?",
+      "a": "Mark up the same day and issue a clean revision at agreed points, such as spool release or test package completion. Waiting until handover turns the as-built drawing into a memory exercise."
+    }
+  ],
+  "related": [
+    "/guides/weld-acceptance-document-map",
+    "/guides/repair-reexamination-evidence-chronology",
+    "/methods/orbital-welding-inspection-semiconductor-pharma-piping"
+  ],
+  "references": [
+    {
+      "label": "Cornell Legal Information Institute, 49 CFR 192.225 Welding procedures",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.225"
+    },
+    {
+      "label": "American Petroleum Institute, guidance on auditing the welding process (WI-2016)",
+      "url": "https://www.api.org/-/media/Files/Certification/Monogram-APIQR/0_API-Monogram-APIQR/Resources/WI-2016_Guidance_on_Auditing_Welding_Process_20230206.pdf"
+    },
+    {
+      "label": "The Fabricator, documenting welds from an orbital welding power supply",
+      "url": "https://www.thefabricator.com/thewelder/article/tubepipefabrication/documenting-welds-from-an-orbital-welding-power-supply"
+    }
+  ],
+  "queries": [
+    "what is a weld map",
+    "weld map numbering system",
+    "weld log traceability heat number",
+    "weld map repair numbering R1"
+  ]
+}

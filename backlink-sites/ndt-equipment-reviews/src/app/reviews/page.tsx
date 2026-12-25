@@ -1,43 +1,46 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export const metadata: Metadata = {
-  alternates: { canonical: "https://ndt-equipment-reviews.vercel.app/reviews" },
-  title: 'NDT Equipment Reviews — In-Depth Articles',
-  description: 'Long-form practical articles on NDT equipment selection and reviews for inspection contractors, NDT equipment buyers, QA leads.',
+const hub = {
+  "path": "/reviews",
+  "h1": "NDT equipment selection guides",
+  "intro": "Selection guides for probes, blocks, couplants, magnetising equipment and digital detectors. They start from the job and the procedure. They do not rank brands, and no manufacturer pays to appear.",
+  "items": [
+    {
+      "href": "/reviews/calibration-blocks-buying-guide-2026",
+      "title": "Calibration Blocks Buying Guide (2026): Don't Buy the Cheapest",
+      "description": "Practical guide for inspection contractors: how to apply calibration block in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/reviews/digital-rt-detectors-flat-panel-vs-line-scan",
+      "title": "Digital RT Detectors: Flat Panel vs Line Scan in 2026",
+      "description": "Working notes for inspection contractors on digital RT detector: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/reviews/magnetic-particle-yoke-vs-prod-vs-coil-real-world",
+      "title": "Magnetic Particle Yoke vs Prod vs Coil: Real-World Comparison",
+      "description": "Working notes for inspection contractors on MPI yoke: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
+      "title": "Phased Array Probe Buying Guide: Frequency, Aperture, and Elements",
+      "description": "Practical guide for inspection contractors: how to apply PAUT probe in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits",
+      "title": "UT Couplant: Glycerin vs Gel vs Paste — When Each One Fits",
+      "description": "UT Couplant explained for inspection contractors — covering UT couplant, common pitfalls, and the data your audit packet needs."
+    }
+  ]
 };
 
-export default function ContainerIndex() {
-  return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">NDT Equipment Reviews — In-Depth Articles</h1>
-      <p className="text-gray-600 mt-3">Practical long-form guides on NDT equipment selection and reviews, written for inspection contractors, NDT equipment buyers, QA leads.</p>
-      <ul className="mt-8">
-        <li className="border-b border-gray-200 py-6">
-          <a href="/reviews/epoch-6lt-vs-epoch-650-real-world-comparison" className="text-xl font-semibold text-gray-900 hover:text-emerald-600">Epoch 6LT vs Epoch 650: A Real-World Comparison for Field UT</a>
-          <p className="text-sm text-gray-500 mt-2">By Lukas Holt, NDT Equipment Reviewer &middot; 2024-10-26</p>
-          <p className="text-gray-700 mt-3">Epoch 6LT vs Epoch 650: A Real-World Comparison for Field UT</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/reviews/omniscan-x3-vs-x3-64-which-channel-count-fits" className="text-xl font-semibold text-gray-900 hover:text-emerald-600">OmniScan X3 vs X3 64: Which Channel Count Actually Fits Your Work?</a>
-          <p className="text-sm text-gray-500 mt-2">By Lukas Holt, NDT Equipment Reviewer &middot; 2025-03-08</p>
-          <p className="text-gray-700 mt-3">OmniScan X3 vs X3 64: Which Channel Count Actually Fits Your Work?</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/reviews/crawler-vs-handheld-aut-for-pipeline-girths" className="text-xl font-semibold text-gray-900 hover:text-emerald-600">Crawler vs Handheld AUT for Pipeline Girth Welds</a>
-          <p className="text-sm text-gray-500 mt-2">By Yara Ahmadi, Pipeline AUT &middot; 2025-08-12</p>
-          <p className="text-gray-700 mt-3">Crawler vs Handheld AUT for Pipeline Girth Welds</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/reviews/calibration-blocks-buying-guide-2026" className="text-xl font-semibold text-gray-900 hover:text-emerald-600">Calibration Blocks Buying Guide (2026)</a>
-          <p className="text-sm text-gray-500 mt-2">By Lukas Holt, NDT Equipment Reviewer &middot; 2025-11-29</p>
-          <p className="text-gray-700 mt-3">Calibration Blocks Buying Guide (2026): Don\'t Buy the Cheapest</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/reviews/digital-rt-detectors-flat-panel-vs-line-scan" className="text-xl font-semibold text-gray-900 hover:text-emerald-600">Digital RT Detectors: Flat Panel vs Line Scan in 2026</a>
-          <p className="text-sm text-gray-500 mt-2">By Yara Ahmadi, Pipeline AUT &middot; 2026-04-13</p>
-          <p className="text-gray-700 mt-3">Digital RT Detectors: Flat Panel vs Line Scan in 2026</p>
-        </li>
-      </ul>
-    </div>
-  );
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "NDT Equipment Selection" },
+  description: "Selection guides for probes, blocks, couplants, magnetising equipment and digital detectors. They start from the job and the procedure. They do not rank.",
+  alternates: { canonical: "https://ndt-equipment-reviews.vercel.app/reviews" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

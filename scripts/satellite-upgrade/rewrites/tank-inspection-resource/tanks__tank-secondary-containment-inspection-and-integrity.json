@@ -1,0 +1,102 @@
+{
+  "site": "tank-inspection-resource",
+  "path": "/tanks/tank-secondary-containment-inspection-and-integrity",
+  "title": "Tank Secondary Containment Inspection: Dikes and Liners",
+  "description": "Inspect dikes, bunds, liners, drains and penetrations around storage tanks: a net-capacity example, seepage test, defect table and drainage log.",
+  "h1": "Tank secondary containment inspection: capacity, tightness and drains",
+  "summary": "A containment inspection answers three questions: is there enough volume, will the floor and walls hold liquid long enough to clean it up, and is the drain shut? Check all three on site, because each can fail while the other two look fine. Settled walls, unsealed pipe openings and a drain valve left open are the faults to look for first.",
+  "offer": "inspection",
+  "handoff": "Bring in a qualified engineer or inspection contractor when capacity has to be re-surveyed, a wall has moved, a liner needs leak testing or the containment plan must be certified again.",
+  "sections": [
+    {
+      "heading": "Three questions to answer on site",
+      "html": "<p>This guide is for the facility manager or spill-plan holder who signs the containment inspection. A dike, also called a bund, is passive equipment. Nothing trips when it stops working. You find out on the day of the spill, or on the day of the inspection.</p><table><caption>The three functions and their usual weak point</caption><thead><tr><th>Function</th><th>What proves it</th><th>Usual weak point</th></tr></thead><tbody><tr><td>Volume</td><td>Levels and dimensions, less everything that takes up space</td><td>Settled wall crest, extra tanks or slabs added later</td></tr><tr><td>Tightness</td><td>Condition survey, permeability evidence, seepage test</td><td>Pipe penetrations and joints</td></tr><tr><td>Isolation</td><td>Valve position, lock, drainage log</td><td>Drain left open after rain</td></tr></tbody></table><p>Write a separate result for each. \"Containment satisfactory\" on one line tells the next reader nothing about which function was tested.</p>"
+    },
+    {
+      "heading": "What the rules ask for, and what they leave to you",
+      "html": "<p>In the United States, the Spill Prevention, Control, and Countermeasure (SPCC) rule, 40 CFR Part 112, requires bulk storage containment to hold the largest single container plus enough freeboard for rain. It must also be \"sufficiently impervious\" to contain oil. EPA guidance explains that this does not mean impervious for ever. The containment has to hold until the oil can be cleaned up and before it reaches navigable waters.</p><p>The same guidance does not fix one design storm. It mentions the 25-year, 24-hour event as a common choice but leaves the decision to the certifying engineer. EPA also advises keeping the capacity calculation with the plan, although the rule does not demand the calculation itself.</p><p>In the United Kingdom, guidance from the Health and Safety Executive (HSE) says bunds should be sized for 110 percent of the largest tank. It also calls for a system of inspection to keep them sound. CIRIA report C736 is the usual UK design reference. A fire code or insurer may ask for more, so list every requirement that applies before measuring.</p>"
+    },
+    {
+      "heading": "Worked example: net capacity, not wall height times area",
+      "html": "<p>Example, all dimensions illustrative. A dike measures 60 m by 45 m inside, with a wall 1.5 m high. It holds a tank of 18 m diameter filled to 12 m, and a second tank of 12 m diameter. The larger tank stands on a pad 0.3 m high.</p><table><caption>Example: volume available after deductions (illustrative)</caption><thead><tr><th>Step</th><th>Calculation</th><th>m³</th></tr></thead><tbody><tr><td>Gross volume</td><td>60 × 45 × 1.5</td><td>4,050</td></tr><tr><td>Less second tank, up to wall height</td><td>113.1 m² × 1.5</td><td>−170</td></tr><tr><td>Less pad below the larger tank</td><td>254.5 m² × 0.3</td><td>−76</td></tr><tr><td>Less supports, stairs and pipework</td><td>Estimated from drawings</td><td>−20</td></tr><tr><td><strong>Net volume</strong></td><td></td><td><strong>3,784</strong></td></tr><tr><td>Contents of the larger tank</td><td>254.5 m² × 12</td><td>3,054</td></tr><tr><td>Rain allowance of 150 mm</td><td>2,700 m² × 0.15</td><td>405</td></tr><tr><td><strong>Volume needed</strong></td><td>3,054 + 405</td><td><strong>3,459</strong></td></tr></tbody></table><p>The margin is 325 m³, or roughly 120 mm of depth. Now suppose a survey finds one short length of wall has settled by 100 mm. Liquid escapes at the lowest point, so the whole dike is only 1.4 m deep. Recalculated at that level, the net volume is about 3,525 m³ and the margin falls to 66 m³.</p><p>Two metres of sunken wall used up four fifths of the spare volume. A tape measure at the gate would never show it. Survey the crest all the way round with a level, and repeat after any road crossing or excavation.</p>"
+    },
+    {
+      "heading": "Earth, concrete, block and liner: how each one leaks",
+      "html": "<p><strong>Earth dikes</strong> lose crest height through rain, traffic and animals. EPA tells its inspectors to look for erosion, large-rooted plants and burrows. Soil permeability has to be evaluated, not assumed from the word \"clay\". Dry clay shrinks and cracks, so a summer visit can reveal what a wet spring hides.</p><p><strong>Concrete</strong> leaks at joints before it leaks through the slab. Look at sealant that has pulled off one face, cracks running into a sump, spalling and exposed bars. Note whether a crack is wet on the outside.</p><p><strong>Block and brick</strong> depend on mortar and lining. Stepped cracks point to settlement, and a bulge or lean raises a structural question that needs an engineer.</p><p><strong>Membrane liners</strong> fail at seams, corners, clamps and places where someone has dragged equipment. Buried liners cannot be seen at all, so the evidence must come from installation records, leak-location surveys and protected test areas.</p><table><caption>Finding, meaning and first action</caption><thead><tr><th>Finding</th><th>Why it matters</th><th>First action</th></tr></thead><tbody><tr><td>Pipe sleeve with missing seal</td><td>Direct path through the wall at low level</td><td>Fit a temporary plug and raise a permanent repair</td></tr><tr><td>Drain valve open or handle missing</td><td>No containment at all</td><td>Close, lock, then ask why</td></tr><tr><td>Standing water with sheen</td><td>Lost volume and a possible leak</td><td>Trace the source before draining</td></tr><tr><td>Dark staining outside the wall</td><td>Seepage has already taken place</td><td>Mark, photograph and test</td></tr><tr><td>Tree or shrub in the slope</td><td>Roots open channels</td><td>Plan removal with an earthworks repair</td></tr><tr><td>Gravel or slabs added inside</td><td>Volume reduced since the calculation</td><td>Recalculate</td></tr></tbody></table>"
+    },
+    {
+      "heading": "Penetrations deserve their own list",
+      "html": "<p>Walk the wall with the piping drawing and number each sleeve, conduit, cable duct and old capped line. Every one is an opening below the design liquid level. Check the seal on both faces. Flexible sealants shrink from the pipe, and rigid grout cracks when the pipe grows with heat.</p><p>Look for openings that are not on the drawing. Cable contractors make them. So do temporary hoses for tank cleaning, when a block is removed and never put back. Then ask what the sealant is resistant to: foam that keeps out rain may dissolve in gasoline within minutes. Match the product data sheet to the liquid stored.</p>"
+    },
+    {
+      "heading": "Buried and hidden liners: gathering evidence",
+      "html": "<p>A liner under gravel cannot be judged by looking at the gravel. Start with the installer's file: material type, thickness, seam test results, the drawing of panels and the details at each pipe boot. Missing papers do not prove a bad liner, but they mean the evidence has to be built again.</p><p>Next, choose a few places to expose. Good candidates are a corner, one pipe boot, a seam, the wall clamp and a spot under a vehicle route. Uncover by hand, since a shovel edge is a common cause of the hole you are looking for. Feel for stiffness, swelling and shrinkage, then have the opening closed and tested by a competent liner contractor.</p><p>Electrical leak location can search a large covered area where conditions suit it. It relies on the liner being an electrical insulator with conductive, moist material above and below. Metal pipes, concrete bases and earthing cables that bridge the liner disturb the readings. Ask the surveyor to demonstrate the method on a deliberate, repairable hole before trusting a clean result.</p>"
+    },
+    {
+      "heading": "A seepage test that gives a number",
+      "html": "<p>Visual checks cannot measure tightness. Where a concrete or lined area can be flooded safely, a ponding test gives a figure. Check first that the structure can carry the water load, that no tank could float and that the water can be disposed of lawfully. HSE guidance also warns that high walls raise the risk of tanks floating as the bund fills.</p><p>Example with illustrative readings: a 40 m² section is flooded for 48 hours. A pan of water beside it shows evaporation, and no rain falls.</p><table><caption>Example: ponding test over 48 hours (illustrative)</caption><thead><tr><th>Reading</th><th>Test area</th><th>Evaporation pan</th></tr></thead><tbody><tr><td>Start level</td><td>200 mm</td><td>200 mm</td></tr><tr><td>End level</td><td>186 mm</td><td>191 mm</td></tr><tr><td>Fall</td><td>14 mm</td><td>9 mm</td></tr></tbody></table><p>The loss that evaporation does not explain is 14 − 9 = 5 mm. Over 40 m² that is 0.20 m³ in two days. Whether it is acceptable depends on the criterion the engineer set before the test. Record that criterion first. Choosing it after seeing the result is not a test.</p><p>Water is not oil. A thinner or more viscous product will pass through a crack at a different rate, so describe the outcome as water loss under test and nothing more.</p>"
+    },
+    {
+      "heading": "Drainage: the control that people operate",
+      "html": "<p>Rainwater has to leave, and that makes the drain the busiest part of the system. The SPCC rule calls for manual valves of open-and-closed design on diked areas and rules out flapper valves. Water must be inspected before release, and a record kept of the event.</p><p>A useful log line takes a minute to write: date, valve number, appearance of the water, sheen or no sheen, time opened, time closed, name. The closing time is the entry that matters. A log full of openings with no closings describes a dike that may be open now.</p><p>Check that the valve really seals. Dirt under a gate leaves it passing while the handle says shut. After rain, look at the outlet with the valve closed. A steady drip is a finding.</p>"
+    },
+    {
+      "heading": "Inspection rounds and the file behind them",
+      "html": "<table><caption>A working split of tasks</caption><thead><tr><th>Round</th><th>Who</th><th>What to do</th></tr></thead><tbody><tr><td>Routine walk</td><td>Operator</td><td>Valve closed and locked, water level, sheen, obvious damage, rubbish</td></tr><tr><td>Periodic check</td><td>Trained site inspector</td><td>Joints, seals, numbered penetrations, vegetation, crest and slopes, log review</td></tr><tr><td>Detailed survey</td><td>Engineer or specialist</td><td>Crest levels, capacity recalculation, tightness evidence, structural movement</td></tr><tr><td>After an event</td><td>Named responsible person</td><td>Flood, impact, earthwork, spill or new equipment inside the dike</td></tr></tbody></table><p>The spill plan or permit sets the actual frequency. Use the table to divide the work, not to choose dates.</p><ul><li>Current plan with levels, wall numbers and the numbered penetration list.</li><li>Capacity calculation, including every object deducted, and the date of the last crest survey.</li><li>Permeability evidence: soil results, liner certificates or test reports.</li><li>Photographs from fixed points, so movement shows up from year to year.</li><li>Open repairs with an owner, a due date and any interim control.</li></ul><p>When a finding affects volume or tightness today, treat it as a loss of protection. Lower the tank level, place temporary barriers or station spill equipment until the repair is done, and write down who agreed to that arrangement.</p>"
+    },
+    {
+      "heading": "Handling the finding on the day",
+      "html": "<p>Sort findings by function first and cosmetic state last. An open sleeve near ground level outranks ten metres of flaking paint. Use three groups: containment lost now, containment reduced, and deterioration to watch.</p><p>For the first group, tell operations before leaving the area. For the second, state the reduced volume or the uncertain length of wall so a fill limit can be set. For the third, fix a marker beside the crack or slump and give a date for the next look. A pencil line with a date across the end of a crack is cheap and remarkably persuasive a year later.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much must secondary containment hold?",
+      "a": "In the US SPCC rule, the largest single container plus sufficient freeboard for rain. UK guidance uses 110 percent of the largest tank. Fire codes, permits and insurers can add their own requirement."
+    },
+    {
+      "q": "Does the volume of other tanks in the dike count?",
+      "a": "Yes. Any object standing in the dike below the wall crest takes up space, including other tanks, pads, stairs and equipment. Deduct them before comparing with the volume needed."
+    },
+    {
+      "q": "Is compacted soil acceptable as a dike floor?",
+      "a": "It can be, if its permeability has been evaluated and a spill could be recovered before it escapes. The engineer has to make that case for the stored product and local ground."
+    },
+    {
+      "q": "Can rainwater simply be drained off?",
+      "a": "Only after it has been checked for oil and other contamination, and only under the permit or plan that covers the discharge. Record the inspection and the closing of the valve."
+    },
+    {
+      "q": "What should be done about a crack in a concrete dike?",
+      "a": "Record its length, width and position, check whether it reaches a joint or passes through the wall, and look for seepage outside. Seal minor cracks with a product-resistant system and refer moving cracks to an engineer."
+    },
+    {
+      "q": "Do double-wall tanks still need containment checks?",
+      "a": "The outer wall can serve as containment, but its interstice, sensors and fittings need inspection. Transfer areas, overfill and pipework may still need separate protection."
+    }
+  ],
+  "related": [
+    "/above-ground",
+    "/tanks/soil-side-corrosion-on-tank-floors-and-detection",
+    "/maintenance"
+  ],
+  "references": [
+    {
+      "label": "US EPA: secondary containment calculations for SPCC plans",
+      "url": "https://www.epa.gov/oil-spills-prevention-and-preparedness-regulations/secondary-containment-calculations-spcc-plan"
+    },
+    {
+      "label": "US EPA: SPCC guidance for regional inspectors, chapter 4, secondary containment (PDF)",
+      "url": "https://19january2021snapshot.epa.gov/sites/static/files/2014-04/documents/4_secondarycontainment_impracticability_2014.pdf"
+    },
+    {
+      "label": "UK HSE: secondary containment technical measures",
+      "url": "https://hse.gov.uk/comah/sragtech/techmeascontain.htm"
+    }
+  ],
+  "queries": [
+    "secondary containment inspection checklist",
+    "dike capacity calculation example",
+    "tank bund integrity inspection"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+ "site": "pressure-vessel-ndt",
+ "path": "/operation/pressure-vessel-nozzle-weld-inspection-deep-dive",
+ "title": "Pressure Vessel Nozzle Weld Inspection: Methods and Limits",
+ "description": "Nozzle weld inspection explained for in-service vessels: set-on and set-in joints, repads, crack sites, UT beam geometry, MT and PT, and coverage records.",
+ "h1": "Nozzle weld inspection on in-service pressure vessels",
+ "summary": "Inspect a nozzle weld by first finding out how it was made. A set-in nozzle, a set-on nozzle and a nozzle with a reinforcing pad put their fusion faces in different planes and block different scan paths. Use magnetic particle or penetrant testing for toe cracks, angle-beam ultrasonics for buried and inside-surface flaws, and write down honestly the part of the weld that no beam reached.",
+ "offer": "inspection",
+ "handoff": "A nozzle with a pad, tight access or a history of cracking may need a specialist ultrasonic procedure proved on a mock-up. Sizing a crack for continued operation is a task for the owner’s engineer.",
+ "sections": [
+  {
+   "heading": "Identify the joint before choosing a method",
+   "html": "<p>The reader in mind is the engineer writing a nozzle scope for a shutdown, or the Level II who has been handed one that says “UT nozzle welds, 100 per cent”. That instruction cannot be carried out until someone knows the joint type.</p><p>Three details decide the whole job. Does the nozzle neck pass through the shell opening (set-in), or sit on top of the shell (set-on)? Is the attachment weld full penetration, or are there partial-penetration welds and fillets? Is there a separate reinforcing plate, often called a repad?</p><p>The answers are on the fabrication drawing. If the drawing is lost, a thickness scan around the neck helps. On a set-in nozzle the shell stops at the neck. On a set-on nozzle the shell plate runs beneath the neck wall up to the bore.</p><table><caption>How joint type changes the examination</caption><thead><tr><th>Joint</th><th>Where the fusion faces lie</th><th>Beam that meets them well</th><th>Typical blind area</th></tr></thead><tbody><tr><td>Set-in, full penetration</td><td>Close to the nozzle wall, running through the shell thickness</td><td>Angle beam from the shell surface, aimed at the nozzle; straight beam from inside the bore</td><td>Lower part of the weld on the far side of the root when the bore is closed</td></tr><tr><td>Set-on, full penetration</td><td>Close to the shell outer surface, running through the neck thickness</td><td>Angle beam from the neck; straight beam from inside the shell, if entered</td><td>Weld root near the bore corner when the neck is short</td></tr><tr><td>With reinforcing pad</td><td>As above, plus pad fillets</td><td>Same beams, but access moves outward beyond the pad or to the neck side</td><td>Shell weld hidden under the pad</td></tr><tr><td>Partial penetration</td><td>An unfused land exists by design</td><td>Any beam will show the land</td><td>A crack starting from the land looks like the land itself</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Where cracks and thinning start",
+   "html": "<p>A nozzle is a hole in a stressed cylinder with a pipe pulling on it. Stress is highest at the opening edge and changes with position around it. For a radial nozzle in a cylinder under internal pressure, the highest membrane stress at the bore corner is normally on the plane that contains the vessel axis. Piping loads, thermal movement and vibration add their own pattern on top.</p><ul><li><strong>Outside weld toes.</strong> Fatigue from vibration or thermal cycling starts here, on the shell side or the neck side. Cracks usually run along the toe.</li><li><strong>Inner bore corner.</strong> Thermal cycling, for example cold feed into a hot vessel, can open cracks that spread out from the corner like spokes.</li><li><strong>Inside heat-affected zone.</strong> Wet hydrogen sulfide, amine, caustic and similar services can crack hard or unrelieved weld zones from the process side.</li><li><strong>Neck wall.</strong> Dead legs and drains thin by stagnant water; flowing nozzles thin by erosion on the side the stream hits.</li><li><strong>Under the pad.</strong> Water that enters a failed pad seal corrodes the hidden faces of the shell and pad.</li><li><strong>Buried weld flaws.</strong> Lack of fusion and slag left from fabrication. Many have sat harmlessly for decades; the question is whether they have grown.</li></ul>"
+  },
+  {
+   "heading": "Surface methods come first",
+   "html": "<p>Most service cracks that matter can be found from the surface where they begin, provided that surface can be reached. Wet fluorescent magnetic particle testing is the usual choice for carbon and low-alloy steel. Penetrant testing is used for austenitic stainless steel, nickel alloys and other materials that cannot be magnetised.</p><p>On a nozzle the yoke feet do not sit flat, and one of the two field directions is always awkward. Position the yoke across the toe so that the field crosses a crack running along it, and move round the nozzle with overlapping placements. Then turn through about 90 degrees for cracks that run across the weld. Check field strength and direction on the curved part, not on flat plate beside it. Articulated legs are close to a necessity on small nozzles.</p><p>Clean the toe properly. Paint, scale and rough weld profile can hold particles in a line that copies a crack. Light dressing of the toe often settles the matter, but it removes metal and needs the inspector’s agreement first.</p>"
+  },
+  {
+   "heading": "Angle-beam geometry worked through",
+   "html": "<p>For ultrasonics from the shell plate, the beam travels to the inside surface and back. The full-skip distance on flat plate is 2 × thickness × the tangent of the beam angle. The table is for a 1.0 in. shell.</p><table><caption>Skip distance on 1.0 in. plate</caption><thead><tr><th>Beam angle</th><th>Half skip (in.)</th><th>Full skip (in.)</th><th>Sound path at full skip (in.)</th></tr></thead><tbody><tr><td>45°</td><td>1.00</td><td>2.00</td><td>2.83</td></tr><tr><td>60°</td><td>1.73</td><td>3.46</td><td>4.00</td></tr><tr><td>70°</td><td>2.75</td><td>5.49</td><td>5.85</td></tr></tbody></table><p><strong>Example.</strong> A pad reaches 4.0 in. out from the nozzle, its fillet adds 0.5 in., and the probe’s exit point is 0.6 in. behind its front edge. The closest the beam can start is 5.1 in. from the neck. A 60° beam lands back at the outer surface at 3.46 in., so its first full skip never gets to the weld. A 70° beam reaches 5.49 in., so it can touch the upper part of the weld on a path of nearly 6 in. The bottom of the weld would need one and a half skips. Each extra bounce loses energy and adds position error.</p><p>Curvature matters as well. When the beam travels round the circumference, the angle at the inner wall is steeper than the angle in the wedge. For a 25 in. outside radius and 24 in. inside radius, a 60° beam meets the inner wall at about 64°, and a 70° beam at about 78°. Anything above roughly 74° in the shell passes by without touching the inner wall at all. The same probe scanning parallel to the vessel axis behaves as if the plate were flat. Coverage therefore changes as the probe goes round the nozzle.</p>"
+  },
+  {
+   "heading": "What phased array and time-of-flight add",
+   "html": "<p>Phased array ultrasonic testing (PAUT) sweeps a range of angles from one probe position, which helps where standing room is short. It does not cancel geometry. The weld normal turns relative to the probe as the scan moves round the opening, so a fixed probe setting drifts away from the ideal incidence.</p><p>A TWI paper on a thick reactor feedwater nozzle shows how much effort a hard case takes. The developers used a two-dimensional matrix probe so that the beam could be skewed as well as steered, a purpose-built scanner, and beam modelling before the trials. In that work electronic skew improved detection of flaws turned out of line. An ordinary linear array can skew only when the probe itself is turned.</p><p>Time-of-flight diffraction (TOFD) needs a probe on each side of the weld at matching height. On a nozzle that arrangement is seldom possible, except on some large set-on or forged designs. If a scope lists TOFD for a small set-in nozzle, ask for the sketch that shows where the second probe goes.</p><p>Radiography is awkward for the same reasons: film cannot lie flat against a corner joint and thickness changes sharply across the image. Butt welds between a neck and its flange are different, and suit it well.</p>"
+  },
+  {
+   "heading": "Pads, telltale holes and the shell you cannot see",
+   "html": "<p>A reinforcing pad on the outside of an ASME vessel normally has a small telltale hole. It was used to test the pad welds with low-pressure air, and in service it vents the gap. A leak of product at that hole means the shell or the inner weld beneath the pad has been breached. Treat it as a leak to be controlled straight away, not as a housekeeping item.</p><ul><li>Find every hole and record whether it is open, greased, painted over or plugged. A permanent plug that holds pressure defeats the purpose.</li><li>Look for rust staining or damp insulation under it.</li><li>Take shell thickness from inside when the vessel is open; that is the direct way to measure plate under a pad.</li><li>Do not read through the pad and call it shell. An air gap separates the plates, so the probe reports pad thickness only.</li><li>Examine the outer pad fillet with a surface method, since it carries load and is the seal that keeps water out.</li></ul>"
+  },
+  {
+   "heading": "Choosing which nozzles to open up",
+   "html": "<p>Examining every nozzle in full seldom makes good use of a shutdown. Rank them on what can cause damage and on what a leak would do.</p><table><caption>Example: ranking five nozzles on one column (illustrative)</caption><thead><tr><th>Nozzle</th><th>Reason for concern</th><th>Suggested examination</th></tr></thead><tbody><tr><td>Feed, 10 in.</td><td>Feed colder than contents, daily flow swings</td><td>Internal surface method at bore corner; angle beam from shell</td></tr><tr><td>Reflux, 4 in.</td><td>Water and chlorides near top</td><td>Neck thickness on four sides; internal visual examination</td></tr><tr><td>Level bridle, 2 in., two off</td><td>Vibration, unsupported piping, stagnant leg</td><td>Toe crack check outside; neck thickness</td></tr><tr><td>Relief outlet, 8 in.</td><td>Heavy valve above, reaction loads</td><td>Toe crack check, repad fillet, support condition</td></tr><tr><td>Manway, 24 in.</td><td>Opened every outage, large opening</td><td>Visual, gasket face, attachment weld if earlier records show flaws</td></tr></tbody></table><p>Relief connections bring their own questions about support and isolation. They are treated in the article on <a href=\"/operation/pressure-vessel-thermal-relief-valve-and-prv-tie-ins\">relief valve tie-ins</a>.</p>"
+  },
+  {
+   "heading": "The coverage record",
+   "html": "<p>“100 per cent UT, no recordable indications” is a poor record for a nozzle. The useful record allows the next examiner to repeat the scan and lets the inspector see the gap. Ask for the following items on each nozzle sheet.</p><ol><li>Joint sketch with real dimensions: shell and neck thickness, weld size, pad size, bore and weld cap width.</li><li>Clock datum and direction. State whether 0° is the top, north, or the vessel axis, and viewed from where.</li><li>Scan surfaces, beam angles, probe details, sensitivity block and transfer correction.</li><li>Beam plots for at least two planes: along the vessel axis and at right angles to it.</li><li>Coverage reached, in degrees of arc and in weld depth, with the reason for each gap.</li><li>Each indication: position round the nozzle, depth, length, height if sized, amplitude and which angles saw it.</li><li>Comparison with fabrication or earlier service records.</li></ol>"
+  },
+  {
+   "heading": "When an indication is found",
+   "html": "<p>First decide whether it is real. Corner reflections from the bore, the unfused land and weld cap echoes all give steady signals around the full circumference. A flaw tends to appear over part of the arc, and it moves on the screen differently from the geometry echo beside it.</p><p>Next ask when it dates from. A buried flaw matching a construction record is a different matter from one at the inside surface in cracking service. Repeat the scan with a second angle, and use a surface method from the inside if entry is possible.</p><p>After that the finding goes to the inspector and the owner’s engineer. The choices are to accept it under the construction or inspection code, remove it by grinding and measure what is left, repair by a qualified organisation, or have the flaw assessed for continued service. The examiner supplies size, position and uncertainty. The examiner does not decide that the vessel may run.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a nozzle weld with a repad be fully inspected by UT?",
+   "a": "Usually not from outside. The pad moves the probe away from the weld and stops sound from passing directly into the shell. Access from the neck, the bore or the inside of the vessel can recover some coverage, and the rest should be stated as not examined."
+  },
+  {
+   "q": "Which is better for nozzle toe cracks, MT or PT?",
+   "a": "Magnetic particle testing on ferromagnetic steel, because it is quicker and can show cracks filled with scale. Penetrant testing is used where the material cannot be magnetised, and it needs the crack open and clean at the surface."
+  },
+  {
+   "q": "What is the difference between set-in and set-on nozzles?",
+   "a": "A set-in nozzle passes into a hole cut to the neck outside diameter, so the weld joins the shell edge to the neck. A set-on nozzle rests on the shell outer surface, so the weld joins the end of the neck to the shell face."
+  },
+  {
+   "q": "Does phased array replace manual shear wave on nozzles?",
+   "a": "It gives more angles from each position and a stored image. Manual probes are still useful in tight corners and for following up an indication. Neither can see a zone that its beam does not cross."
+  },
+  {
+   "q": "Why does the telltale hole matter in service?",
+   "a": "It shows leakage that would otherwise build pressure between pad and shell. Keep it open to atmosphere or closed only with material that cannot hold pressure."
+  },
+  {
+   "q": "How often should nozzle welds be examined?",
+   "a": "API 510 does not set one interval for all nozzles. The inspector sets the extent and timing from the damage expected, earlier findings and the inspection interval of the vessel."
+  }
+ ],
+ "related": [
+  "/operation/pressure-vessel-thermal-relief-valve-and-prv-tie-ins",
+  "/operation/asme-section-viii-fabrication-ndt-requirements-walkthrough",
+  "/guides/vessel-thickness-weld-repair-scope"
+ ],
+ "references": [
+  {
+   "label": "TWI, Development of an automated scanner and phased array technique for nozzle welds",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/development-of-an-automated-scanner-and-phased-array-ultrasonic-testing-technique-for-the-inspection-of-nozzle-welds"
+  },
+  {
+   "label": "UK Health and Safety Executive, COMAH technical measures: Inspection and non-destructive testing",
+   "url": "https://hse.gov.uk/comah/sragtech/techmeasndt.htm"
+  },
+  {
+   "label": "Eddyfi Technologies, Nozzle weld inspection in a 3D environment",
+   "url": "https://blog.eddyfi.com/en/putting-ultrasonic-nozzle-weld-inspection-into-perspective-with-a-3d-environment"
+  },
+  {
+   "label": "API 510, Pressure Vessel Inspection Code, 9th edition 2006 (public copy)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+  }
+ ],
+ "queries": [
+  "nozzle weld inspection",
+  "set in vs set on nozzle ut",
+  "repad nozzle ultrasonic inspection",
+  "telltale hole reinforcing pad"
+ ]
+}

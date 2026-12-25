@@ -23,11 +23,11 @@ export const site = {
       "label": "Aerospace NDT Standards Overview"
     },
     {
-      "href": "/standards/nas-410",
+      "href": "/standards/nas-410-vs-en-4179-aerospace-certification-paths",
       "label": "NAS 410 Certification Guide"
     },
     {
-      "href": "/standards/nadcap",
+      "href": "/standards/nadcap-audit-readiness-aerospace-ndt-shop",
       "label": "NADCAP Accreditation Guide"
     },
     {
@@ -35,7 +35,7 @@ export const site = {
       "label": "Aerospace NDT Applications"
     },
     {
-      "href": "/applications/composite-inspection",
+      "href": "/applications",
       "label": "Composite Material NDT"
     }
   ],

@@ -1,43 +1,46 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export const metadata: Metadata = {
-  alternates: { canonical: "https://welding-inspection-hub.vercel.app/inspect" },
-  title: 'Welding Inspection Hub — In-Depth Articles',
-  description: 'Long-form practical articles on welding inspection and QA/QC for CWIs, CSWIPs, IWIs, welding QA managers.',
+const hub = {
+  "path": "/inspect",
+  "h1": "Welding inspection guides",
+  "intro": "From procedure qualification to macro etch, clad components and underwater welds. Each guide explains what the inspector checks and what the result does and does not prove.",
+  "items": [
+    {
+      "href": "/inspect/gtaw-vs-gmaw-process-influence-on-weld-quality",
+      "title": "GTAW vs GMAW Process Influence on Weld Quality and Inspection Findings",
+      "description": "Practical guide for CWIs: how to apply GTAW GMAW in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/inspect/macro-etch-test-on-welds-what-it-actually-shows",
+      "title": "Macro-Etch Test on Welds: What It Actually Shows You",
+      "description": "Practical guide for CWIs: how to apply macro etch in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/inspect/underwater-welding-inspection-class-and-standard",
+      "title": "Underwater Welding Inspection: Class and Standard Considerations",
+      "description": "A field-oriented walkthrough of underwater welding for CWIs, with decision matrices, code references, and the documentation auditors actually want."
+    },
+    {
+      "href": "/inspect/weld-acceptance-on-coated-and-cladded-components",
+      "title": "Weld Acceptance on Coated and Cladded Components",
+      "description": "Working notes for CWIs on cladded weld: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/inspect/weld-procedure-qualification-record-pqr-from-zero",
+      "title": "Weld Procedure Qualification Record (PQR) From Zero",
+      "description": "Weld Procedure Qualification Record (PQR) From Zero explained for CWIs — covering PQR welding, common pitfalls, and the data your audit packet needs."
+    }
+  ]
 };
 
-export default function ContainerIndex() {
-  return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">Welding Inspection Hub — In-Depth Articles</h1>
-      <p className="text-gray-600 mt-3">Practical long-form guides on welding inspection and QA/QC, written for CWIs, CSWIPs, IWIs, welding QA managers.</p>
-      <ul className="mt-8">
-        <li className="border-b border-gray-200 py-6">
-          <a href="/inspect/cwi-vs-cswip-vs-iwi-which-cert-for-which-market" className="text-xl font-semibold text-gray-900 hover:text-amber-600">CWI vs CSWIP vs IWI: Which Cert Fits Which Market?</a>
-          <p className="text-sm text-gray-500 mt-2">By Magda Krasinski, AWS CWI &middot; 2024-08-18</p>
-          <p className="text-gray-700 mt-3">CWI vs CSWIP vs IWI: Which Cert Fits Which Market?</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/inspect/visual-weld-acceptance-by-code-asme-vs-aws" className="text-xl font-semibold text-gray-900 hover:text-amber-600">Visual Weld Acceptance by Code: ASME Section IX vs AWS D1.1</a>
-          <p className="text-sm text-gray-500 mt-2">By Magda Krasinski, AWS CWI &middot; 2025-02-01</p>
-          <p className="text-gray-700 mt-3">Visual Weld Acceptance by Code: ASME Section IX vs AWS D1.1</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/inspect/weld-procedure-qualification-record-pqr-from-zero" className="text-xl font-semibold text-gray-900 hover:text-amber-600">Weld Procedure Qualification Record (PQR) From Zero</a>
-          <p className="text-sm text-gray-500 mt-2">By Carlos Andrade, IWE &middot; 2025-06-08</p>
-          <p className="text-gray-700 mt-3">Weld Procedure Qualification Record (PQR) From Zero</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/inspect/welding-distortion-control-on-thin-plate-fabrication" className="text-xl font-semibold text-gray-900 hover:text-amber-600">Welding Distortion Control on Thin-Plate Fabrication</a>
-          <p className="text-sm text-gray-500 mt-2">By Magda Krasinski, AWS CWI &middot; 2025-10-26</p>
-          <p className="text-gray-700 mt-3">Welding Distortion Control on Thin-Plate Fabrication</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/inspect/macro-etch-test-on-welds-what-it-actually-shows" className="text-xl font-semibold text-gray-900 hover:text-amber-600">Macro-Etch Test on Welds: What It Actually Shows You</a>
-          <p className="text-sm text-gray-500 mt-2">By Carlos Andrade, IWE &middot; 2026-03-28</p>
-          <p className="text-gray-700 mt-3">Macro-Etch Test on Welds: What It Actually Shows You</p>
-        </li>
-      </ul>
-    </div>
-  );
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Welding Inspection Hub" },
+  description: "From procedure qualification to macro etch, clad components and underwater welds. Each guide explains what the inspector checks and what the result does and.",
+  alternates: { canonical: "https://welding-inspection-hub.vercel.app/inspect" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

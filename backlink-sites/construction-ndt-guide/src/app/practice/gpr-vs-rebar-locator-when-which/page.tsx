@@ -119,7 +119,7 @@ export default function ArticlePage() {
 
 <h2>Related on Construction NDT Guide</h2>
 <ul>
-<li><a href="/practice/concrete-strength-with-rebound-hammer-vs-ut-velocity">Concrete Strength: Rebound Hammer vs Ultrasonic Pulse Velocity</a></li>
+<li><a href="/practice/post-fire-concrete-inspection-strategy">Concrete Strength: Rebound Hammer vs Ultrasonic Pulse Velocity</a></li>
 <li><a href="/practice/bridge-deck-deterioration-mapping-methods">Bridge Deck Deterioration Mapping: Methods That Actually Work</a></li>
 </ul>
 ` }} />

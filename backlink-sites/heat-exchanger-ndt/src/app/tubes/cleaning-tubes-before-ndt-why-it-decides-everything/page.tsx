@@ -116,7 +116,7 @@ export default function ArticlePage() {
 <h2>Related on Heat Exchanger NDT</h2>
 <ul>
 <li><a href="/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision">IRIS vs ECT vs RFET: Tube Inspection Method Decision Matrix</a></li>
-<li><a href="/tubes/air-cooler-tube-bundle-inspection-program">Air Cooler Tube Bundle Inspection Program: Building One That Works</a></li>
+<li><a href="/tubes/air-cooler-header-box-inspection-for-cracks">Air Cooler Tube Bundle Inspection Program: Building One That Works</a></li>
 </ul>
 ` }} />
     </article>

@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/blog/four-things-called-ndt-software-and-why-buyers-confuse-them",
@@ -26,13 +26,8 @@ export const resources = [
     "group": "Articles"
   },
   {
-    "href": "/guides/building-a-personal-ndt-study-library-2026",
-    "title": "Building a Personal NDT Study Library on a Limited Budget (2026)",
-    "group": "Practical guides"
-  },
-  {
-    "href": "/guides/common-ndt-acronyms-explained-glossary-2026",
-    "title": "Common NDT Acronyms Explained: A Field Engineer Glossary (2026)",
+    "href": "/guides",
+    "title": "NDT fundamentals and how-to guides",
     "group": "Practical guides"
   },
   {
@@ -46,13 +41,8 @@ export const resources = [
     "group": "Practical guides"
   },
   {
-    "href": "/guides/how-to-pass-asnt-level-iii-basic-exam-study-plan",
+    "href": "/certifications/asnt-level-iii",
     "title": "How to Pass the ASNT Level III Basic Exam: 90-Day Study Plan",
-    "group": "Practical guides"
-  },
-  {
-    "href": "/guides/ndt-career-paths-from-level-i-to-level-iii-engineer",
-    "title": "NDT Career Paths: From Level I Trainee to Level III Engineer",
     "group": "Practical guides"
   },
   {
@@ -61,7 +51,7 @@ export const resources = [
     "group": "Practical guides"
   },
   {
-    "href": "/guides/ndt-procedure-writing-from-blank-page-to-approved-doc",
+    "href": "/guides/reading-ndt-procedures-asme-section-v-walkthrough",
     "title": "NDT Procedure Writing: From Blank Page to Approved Document",
     "group": "Practical guides"
   },
@@ -78,11 +68,6 @@ export const resources = [
   {
     "href": "/guides/practical-vt-checklist-for-new-level-i-inspectors",
     "title": "Practical VT Checklist for New Level I Inspectors",
-    "group": "Practical guides"
-  },
-  {
-    "href": "/guides/reading-ndt-procedures-asme-section-v-walkthrough",
-    "title": "Reading NDT Procedures: A Practical Walkthrough of ASME Section V",
     "group": "Practical guides"
   },
   {
@@ -116,11 +101,6 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/certifications/asnt-level-iii",
-    "title": "ASNT Level III Certification Guide | Complete Exam Requirements & Study Tips",
-    "group": "Subject resources"
-  },
-  {
     "href": "/atlantis-products-services",
     "title": "Atlantis products services",
     "group": "Subject resources"
@@ -148,11 +128,6 @@ export const resources = [
   {
     "href": "/methods/magnetic-particle-testing",
     "title": "Magnetic Particle Testing (MT) Guide | Ferromagnetic Defect Detection",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/guides",
-    "title": "NDT Career Guides & Professional Development Resources",
     "group": "Subject resources"
   },
   {

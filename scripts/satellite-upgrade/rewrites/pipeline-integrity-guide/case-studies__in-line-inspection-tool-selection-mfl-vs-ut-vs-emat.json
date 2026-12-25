@@ -1,0 +1,99 @@
+{
+  "site": "pipeline-integrity-guide",
+  "path": "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
+  "title": "MFL vs UT vs EMAT: How to Choose an In-Line Inspection Tool",
+  "description": "Match magnetic flux leakage, ultrasonic and EMAT in-line inspection tools to the threat, the fluid and the line, with a worked speed check.",
+  "h1": "MFL, UT or EMAT: choosing an in-line inspection tool by threat",
+  "summary": "Choose the tool by the defect you need to find. Magnetic flux leakage (MFL) suits general metal loss in gas or liquid lines. Ultrasonic wall measurement (UT) gives direct thickness but needs liquid between sensor and steel. Electromagnetic acoustic transducers (EMAT) look for cracks and coating disbondment without liquid. Many lines need two technologies because no single run covers every threat.",
+  "offer": "consulting",
+  "handoff": "Bring in outside help when the threat list is disputed, when two vendors offer different technologies for the same threat, or when nobody in the team can check a performance specification. An independent review of the specification before the contract is signed is the usual scope.",
+  "sections": [
+    {
+      "heading": "Start with the threat, then rule tools out",
+      "html": "<p>This guide is for the integrity engineer who has to specify a run and defend the choice. The order of work is simple. List the credible threats for the segment, write down the shape and direction of the defect each one makes, and then ask which sensor responds to that shape.</p><p>Direction matters more than size at this stage. A wide, shallow corrosion patch and a narrow axial groove can have the same depth, yet one tool will report the first clearly and pass over the second. A crack may have almost no lost volume, so a tool that measures lost volume has little to work with.</p><table><caption>Threat to first-choice technology</caption><thead><tr><th>Threat</th><th>Typical defect shape</th><th>First tool to consider</th><th>What it can leave behind</th></tr></thead><tbody><tr><td>General external or internal corrosion</td><td>Patches and pits with volume</td><td>Axial-field MFL, or UT wall measurement in liquid</td><td>Narrow axial grooves (MFL); very small pits (either)</td></tr><tr><td>Selective corrosion along a long seam</td><td>Narrow, axial, beside the weld</td><td>Circumferential-field MFL</td><td>Tight cracks with no gap</td></tr><tr><td>Stress corrosion cracking in gas</td><td>Axial crack colonies on the outside</td><td>EMAT crack tool</td><td>Short or shallow cracks below the stated threshold</td></tr><tr><td>Fatigue cracks at a seam in a liquid line</td><td>Axial, planar, in or near the weld</td><td>Angle-beam UT crack tool</td><td>Unfavourably tilted planes</td></tr><tr><td>Dents and ovality</td><td>Shape change, no metal loss</td><td>Geometry (caliper) tool</td><td>Cracks inside the dent</td></tr><tr><td>Ground movement</td><td>Bending strain over many joints</td><td>Inertial mapping unit</td><td>Strain present before the first run, unless the shape shows it</td></tr></tbody></table>"
+    },
+    {
+      "heading": "How each sensor sees the pipe wall",
+      "html": "<h3>Magnetic flux leakage</h3><p>Strong magnets drive the pipe wall close to magnetic saturation. Where metal is missing, some of the field leaks out and sensors record it. Depth is not measured directly. It is inferred from the size and shape of the leakage signal, so the sizing model and the calibration pulls behind it decide how good the answer is.</p><p>The direction of the field sets the blind spot. An axial field is disturbed by features that lie across it, so a long thin axial slot barely shows. Circumferential-field tools turn the magnets by a quarter turn and respond to exactly those slots, but they are weaker on features that are narrow the other way.</p><h3>Ultrasonic wall measurement and crack detection</h3><p>A wall-measurement tool sends pulses straight into the pipe and times the echoes from the inner and outer surfaces. The result is remaining thickness, not an estimate from lost volume. The same data shows laminations and says plainly whether loss is internal or external.</p><p>A crack-detection tool fires the sound at an angle so that it travels through the wall as a shear wave and reflects from planar faces. Wall-measurement and crack sensors may ride on one carrier, but they are separate measurements with separate specifications.</p><h3>EMAT</h3><p>An EMAT coil and magnet create the sound inside the steel itself. No liquid is needed, which is why the technology matters for dry gas lines. The waves run around the wall between a sender and a receiver. A crack reflects part of the energy, while bonded coating soaks some of it up, so an unusually strong transmitted signal can point to coating that has come away.</p>"
+    },
+    {
+      "heading": "What the fluid and the line will allow",
+      "html": "<p>Once the threat has picked a technology, the pipeline gets a vote. These checks stop a sound choice from failing in the field.</p><ul><li><strong>Couplant.</strong> Conventional UT needs a clean, single-phase liquid. In a gas line that means running the tool in a slug of water or other liquid between sealing pigs, with the supply, disposal and drying that follow.</li><li><strong>Wax and scale.</strong> Deposits scatter ultrasound and lift MFL sensors off the wall. Cleaning must be judged by what the last pigs bring back, not by the number of pigs run.</li><li><strong>Wall thickness.</strong> Heavy wall is hard to magnetise. Ask the vendor for the field strength expected in the thickest joint, not the average one.</li><li><strong>Bore and bends.</strong> Compare minimum bore, bend radius, back-to-back bends, unbarred tees and valve type with the tool data sheet. EMAT and combined tools can be longer and stiffer than a basic MFL tool.</li><li><strong>Traps.</strong> Measure the barrel and the oversize section. A tool that fits the line may still not fit the launcher.</li></ul><p>Record each check as passed, failed or unknown. Unknown is a legitimate entry and it should trigger a gauge pig, a bore survey or a records search. The site guide on <a href=\"/guides/pipeline-inspection-scope-boundaries\">setting inspection scope boundaries</a> covers how to fix the start and end points of the run.</p>"
+    },
+    {
+      "heading": "Worked example: will the tool travel too fast?",
+      "html": "<p>Sensors sample at a fixed rate and magnetisation takes time, so every tool has a speed window. In gas the line speed is often above it. The figures below are an illustrative example, not a real line.</p><table><caption>Example: gas speed in a DN600 line</caption><thead><tr><th>Step</th><th>Value</th></tr></thead><tbody><tr><td>Inside diameter</td><td>0.5906 m, giving a flow area of 0.2740 m²</td></tr><tr><td>Standard flow</td><td>6.0 million m³ a day at 101.325 kPa and 15 °C</td></tr><tr><td>Line condition</td><td>6.0 MPa absolute, 15 °C, compressibility factor 0.87</td></tr><tr><td>Actual flow</td><td>6.0 million × (0.101325 ÷ 6.0) × 0.87 ÷ 86,400 = 1.020 m³/s</td></tr><tr><td>Gas speed</td><td>1.020 ÷ 0.2740 = 3.72 m/s</td></tr><tr><td>Assumed upper tool speed</td><td>3.0 m/s</td></tr><tr><td>Flow that brings the gas to 3.0 m/s</td><td>6.0 × 3.0 ÷ 3.72 = about 4.8 million m³ a day</td></tr></tbody></table><p>The operator in this example has three choices: cut flow by about a fifth during the run, raise line pressure, or use a tool with gas bypass that travels slower than the product. Repeat the sum at the low-pressure end, because gas speeds up as pressure falls. A tool that is inside its window at the launcher may be outside it before the receiver.</p><p>Run time is the second half of the check. At 2.0 m/s, a 120 km section takes 16.7 hours, and at 3.0 m/s it takes 11.1 hours. Battery life and data storage need margin beyond that for time spent in the trap and for a stop along the way.</p>"
+    },
+    {
+      "heading": "Reading a performance specification without being misled",
+      "html": "<p>Two standards frame the conversation in North America. NACE SP0102 covers how in-line inspection (ILI) is planned and run. API Standard 1163 covers how ILI systems are qualified and how their results are verified. Federal rules for gas transmission refer to in-line inspection standards in 49 CFR 192.493, so check which editions the current rule names before writing them into a contract.</p><p>A vendor specification usually states four things: the smallest feature the tool should detect, the probability of detecting it, the chance of naming it correctly, and the sizing tolerance with its certainty. Read them together. A tight depth tolerance means little if it applies only to features longer and wider than the ones you fear.</p><table><caption>Questions to put to the vendor</caption><thead><tr><th>Statement in the specification</th><th>Follow-up question</th></tr></thead><tbody><tr><td>Depth tolerance as a percentage of wall</td><td>For which feature classes, and at what certainty? Does it widen at seam and girth welds?</td></tr><tr><td>Minimum crack depth and length</td><td>Is this for single cracks, colonies or both? What happens to closely spaced cracks?</td></tr><tr><td>Probability of detection</td><td>Was it shown by pull tests, field digs or calculation? How many features?</td></tr><tr><td>Speed range</td><td>What is reported when speed leaves the range: reduced accuracy, or no data?</td></tr><tr><td>Sensor loss limit</td><td>How many neighbouring sensors may fail before the run is repeated?</td></tr><tr><td>Pipe grade and wall range</td><td>Is my thickest and thinnest joint inside it?</td></tr></tbody></table><p>Get the answers in writing and attach them to the order. They become the yardstick for the <a href=\"/case-studies/ili-data-validation-workflow-anomaly-truth-table\">validation digs after the run</a>.</p>"
+    },
+    {
+      "heading": "When one technology is not enough",
+      "html": "<p>Combined threats usually need combined data. A coal-tar-coated gas line with a history of external corrosion and stress corrosion cracking is a common case. MFL finds the corrosion. EMAT looks for the cracks. Neither report alone explains a corroded area that also holds a crack colony.</p><table><caption>Pairings and what the second data set adds</caption><thead><tr><th>Pair</th><th>Extra information gained</th><th>Watch for</th></tr></thead><tbody><tr><td>Axial MFL and circumferential MFL</td><td>Better shape for long narrow corrosion near the seam</td><td>Two depth values for one feature; agree which governs</td></tr><tr><td>MFL and geometry</td><td>Shows metal loss that lies inside a dent</td><td>Clock-position offset between tool modules</td></tr><tr><td>UT wall and UT crack</td><td>Separates laminations from surface-breaking planes</td><td>Echo loss at rough internal corrosion</td></tr><tr><td>EMAT and MFL</td><td>Helps sort crack-like signals from corrosion edges</td><td>Different odometer slip on separate runs</td></tr><tr><td>Any tool and inertial mapping</td><td>Places features on the ground for digs and finds bending strain</td><td>Survey control points must be tied in</td></tr></tbody></table><p>Data sets only combine when both are tied to the same girth welds. The guide to <a href=\"/guides/reconcile-chainage-coordinates-feature-identity\">reconciling chainage, coordinates and feature identity</a> explains the joint-by-joint match.</p>"
+    },
+    {
+      "heading": "What no in-line tool will tell you",
+      "html": "<p>A clean report means that nothing above the reporting threshold was recognised in the pipe that was actually covered. It does not mean the pipe is free of defects. Cracks shorter or shallower than the threshold remain. So do features under failed sensors, in sections run too fast, and in fittings the tool crossed without full contact.</p><p>Material strength and toughness are normally outside the scope as well, unless a dedicated tool was run for them. If the failure pressure calculation relies on assumed properties, the ILI result inherits that assumption. Planar defects that could fail before the next inspection may call for a pressure test instead, as discussed in the page on <a href=\"/case-studies/integrity-verification-process-post-spike-hydrotest\">pressure testing and integrity verification</a>.</p><p>Lines that cannot be pigged at all need another route, such as a tethered or robotic tool, a pressure test, or <a href=\"/case-studies/direct-assessment-eca-dca-ica-which-when\">direct assessment</a> where the rules allow it for the threat in question.</p>"
+    },
+    {
+      "heading": "Selection record to keep on file",
+      "html": "<p>An auditor will not ask which tool was cheapest. The question will be why this tool was suitable for this threat. Keep a short record that answers it:</p><ol><li>Segment limits, diameter, grade, seam type, wall range and coating.</li><li>Threats considered, with the evidence for keeping or dismissing each one.</li><li>Defect shape and direction for each threat, and the sensor chosen for it.</li><li>Pipeline checks: bore, bends, traps, wall range, cleanliness, speed and couplant.</li><li>The vendor performance specification, with any exclusions marked.</li><li>Threats the run does not address, and the other assessment that covers them.</li><li>Acceptance limits for the run: sensor loss, speed excursions, distance error.</li><li>The name of the person who approved the choice, and the date.</li></ol><p>Item six is the one most often missing. Write it even when the answer is awkward.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can UT tools run in a gas pipeline?",
+      "a": "Conventional ultrasonic tools can, but only inside a liquid batch that keeps the sensors wetted. That brings water supply, disposal, drying and elevation-pressure questions. EMAT was developed for gas lines largely because it avoids the liquid."
+    },
+    {
+      "q": "Does MFL detect cracks?",
+      "a": "Not reliably. MFL responds to lost volume. Some cracks with an open gap that lie across the magnetic field may give a signal, but a tight crack may give none. Use a crack-detection technology when cracking is a credible threat."
+    },
+    {
+      "q": "Is UT more accurate than MFL for corrosion depth?",
+      "a": "UT measures remaining wall directly, so it avoids the sizing model that MFL depends on. That advantage disappears if deposits block the sound or if a steep-sided pit sends the echo away from the sensor. Compare the two specifications for your own defect shapes."
+    },
+    {
+      "q": "Does EMAT measure coating condition?",
+      "a": "It can indicate areas where coating has come away from the steel, because bonded coating damps the sound. It does not show whether cathodic protection reaches the steel there, and it does not replace a look at the pipe in a dig."
+    },
+    {
+      "q": "How often should the tool choice be reviewed?",
+      "a": "Before every run. New leak history, a change of product, a pressure increase or a crack found in a dig can add a threat that the last tool was never meant to find."
+    },
+    {
+      "q": "What if two tools report different depths for the same corrosion?",
+      "a": "First confirm it is the same feature by joint, distance from the girth weld and clock position. Then check whether its shape sits inside both specifications. If the difference still matters to the response, expose it and measure it."
+    }
+  ],
+  "related": [
+    "/case-studies/ili-data-validation-workflow-anomaly-truth-table",
+    "/case-studies/crack-management-program-pipeline-asme-b31-8s",
+    "/case-studies/pipeline-coating-disbondment-detection-tools"
+  ],
+  "references": [
+    {
+      "label": "49 CFR 192.493, In-line inspection of pipelines (Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.493"
+    },
+    {
+      "label": "PHMSA fact sheet: In-line inspections (smart pig)",
+      "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fssmartpig"
+    },
+    {
+      "label": "US Department of Energy OSTI report on in-line detection of stress corrosion cracks with EMAT ultrasonics",
+      "url": "https://www.osti.gov/biblio/5537726"
+    },
+    {
+      "label": "Oil & Gas Journal: In-line EMAT expands integrity management capabilities",
+      "url": "https://www.ogj.com/pipelines-transportation/pipelines/article/17208850/inline-emat-expands-im-capabilities"
+    }
+  ],
+  "queries": [
+    "mfl vs ut in line inspection",
+    "emat vs mfl pipeline inspection",
+    "ili tool selection",
+    "which smart pig detects cracks"
+  ]
+}

@@ -133,7 +133,7 @@ export default function ArticlePage() {
 <h2>Related on NDT Knowledge Hub</h2>
 <ul>
 <li><a href="/guides/ndt-method-selection-decision-framework-2026">NDT Method Selection: A Decision Framework for Inspection Engineers</a></li>
-<li><a href="/guides/how-to-pass-asnt-level-iii-basic-exam-study-plan">How to Pass the ASNT Level III Basic Exam: 90-Day Study Plan</a></li>
+<li><a href="/certifications/asnt-level-iii">How to Pass the ASNT Level III Basic Exam: 90-Day Study Plan</a></li>
 </ul>
 ` }} />
     </article>

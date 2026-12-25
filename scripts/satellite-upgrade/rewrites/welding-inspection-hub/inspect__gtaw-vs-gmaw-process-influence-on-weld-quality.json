@@ -1,0 +1,104 @@
+{
+  "site": "welding-inspection-hub",
+  "path": "/inspect/gtaw-vs-gmaw-process-influence-on-weld-quality",
+  "title": "GTAW vs GMAW Weld Quality: What Inspectors Should Expect",
+  "description": "How GTAW and GMAW shape weld quality: arc energy, transfer mode, lack of fusion, porosity, tungsten inclusions, spatter, test choice and in-process checks.",
+  "h1": "GTAW vs GMAW: how the process shapes the flaws you should look for",
+  "summary": "Neither process gives better welds by itself. GTAW (TIG) offers close control of the pool, so typical faults come from shielding, contamination and operator technique. GMAW (MIG/MAG) feeds wire continuously and quickly, so the main hidden risk is lack of fusion under a neat bead. Match your inspection to those habits instead of using one checklist for both.",
+  "offer": "training",
+  "handoff": "Training or outside support helps when inspectors must judge transfer mode at the machine, or when volumetric examination keeps finding fusion flaws that visual checks did not predict.",
+  "sections": [
+    {
+      "heading": "What the process tells you to look for",
+      "html": "<p>An inspector walks up to two finished joints. Both look smooth. One was made by <strong>gas tungsten arc welding</strong> (GTAW, also called TIG), the other by <strong>gas metal arc welding</strong> (GMAW, also called MIG or MAG). The same smooth cap carries different odds underneath.</p><table><caption>First suspicion by process</caption><thead><tr><th>Flaw</th><th>GTAW</th><th>GMAW</th><th>What to watch for</th></tr></thead><tbody><tr><td>Lack of fusion at side wall</td><td>Possible with a cold root or thick part</td><td>More likely, above all with short-circuit transfer</td><td>Pool running ahead of the arc</td></tr><tr><td>Tungsten inclusion</td><td>Yes</td><td>No, there is no tungsten electrode</td><td>Dip, worn tip, excess current</td></tr><tr><td>Spatter</td><td>Very little</td><td>Often</td><td>Wrong setting, long arc, dirty steel</td></tr><tr><td>Porosity</td><td>Gas loss, damp or dirty filler</td><td>Gas loss, wind, dirty steel, blocked nozzle</td><td>Clusters at starts or along a windy side</td></tr><tr><td>Root oxidation on stainless</td><td>If purge is poor</td><td>If purge is poor</td><td>Dark or sugary inside</td></tr><tr><td>Crater crack</td><td>If current stops suddenly</td><td>If the crater is not filled</td><td>Star-shaped marks at stops</td></tr><tr><td>Burn-through on thin sheet</td><td>Better controlled</td><td>Easier to cause</td><td>Gap, travel speed</td></tr><tr><td>Cold lap at toe</td><td>Uncommon</td><td>Common if travel or voltage is wrong</td><td>Rounded toe with a thin shadow</td></tr></tbody></table><p>The table shows tendencies, not a verdict. A careless GTAW root can be worse than a well-set GMAW joint.</p>"
+    },
+    {
+      "heading": "Two arcs, two ways of adding metal",
+      "html": "<p>In GTAW the arc runs from a non-melting tungsten tip. The welder adds filler with the other hand or a feeder. Heat and metal are controlled separately, so the welder can pause, melt both root edges and then add wire. That control costs speed.</p><p>In GMAW the wire is the electrode. It melts and crosses the arc into the pool. Metal arrives as long as the trigger is held, whether or not the plate beneath is hot enough. This is the source of its most troublesome fault: metal lying against steel it has not joined.</p><p>That one difference explains much of the rest. When GTAW goes cold, the welder usually sees the filler refuse to flow. When GMAW goes cold, the bead continues to build and may look excellent.</p>"
+    },
+    {
+      "heading": "Arc energy: compare it properly",
+      "html": "<p>Many people believe GTAW is the \"low heat\" process. It uses modest power, but it moves slowly. Work it out before repeating the claim.</p><table><caption>Example: arc energy for two passes (illustrative figures)</caption><thead><tr><th>Value</th><th>GTAW pass</th><th>GMAW pass</th></tr></thead><tbody><tr><td>Voltage</td><td>12 V</td><td>19 V</td></tr><tr><td>Current</td><td>130 A</td><td>140 A</td></tr><tr><td>Travel speed</td><td>80 mm/min</td><td>250 mm/min</td></tr><tr><td>Power</td><td>1,560 W</td><td>2,660 W</td></tr><tr><td>Arc energy</td><td>1,560 x 60 / 80,000 = 1.17 kJ/mm</td><td>2,660 x 60 / 250,000 = 0.64 kJ/mm</td></tr></tbody></table><p>In this case the GTAW pass puts in nearly twice the arc energy per millimetre. With an efficiency factor, the gap narrows, because GMAW passes a larger share of its arc power into the work. The lesson for inspection is direct. On distortion-sensitive or heat-sensitive material, check travel speed as well as amps. On thick, cold plate, a fast GMAW pass deserves suspicion for fusion.</p><p>For pulsed or waveform-controlled machines, volts multiplied by average amps can be misleading. Use the instantaneous energy or power reading from the machine if the governing standard asks for it.</p>"
+    },
+    {
+      "heading": "Ask which GMAW you are looking at",
+      "html": "<p>\"GMAW\" on a joint card is incomplete. The way metal crosses the arc changes the risk.</p><p><strong>Short-circuit transfer</strong> touches the wire to the pool many times each second. It runs cool and suits thin sheet, open roots and out-of-position work. On thicker steel, its limited heat makes lack of fusion a well-known danger. Many codes and owners restrict it or demand special tests. Industry standard procedures exist specifically for this mode; one published by US mechanical contractors is labelled GMAW-S.</p><p><strong>Globular transfer</strong> drops large, irregular blobs. It gives spatter and is usually avoided where quality matters.</p><p><strong>Spray transfer</strong> sends a stream of fine drops at higher current, usually with an argon-rich gas. It gives strong penetration on flat and horizontal joints and a fluid pool that is hard to hold overhead.</p><p><strong>Pulsed transfer</strong> switches between high and low current. It can give spray-like fusion at lower average heat, but only when program, wire and gas match.</p><table><caption>Questions to ask at the machine</caption><thead><tr><th>Ask</th><th>Acceptable answer</th><th>Warning</th></tr></thead><tbody><tr><td>Which transfer mode does the procedure name?</td><td>A named mode with ranges</td><td>\"Just normal MIG\"</td></tr><tr><td>What gas is connected?</td><td>Bottle label matches the procedure</td><td>Mixed racks, unlabelled hose</td></tr><tr><td>What wire is fitted?</td><td>Class, size and batch recorded</td><td>Spool cover missing</td></tr><tr><td>Where were amps and volts read?</td><td>Calibrated meter during the arc</td><td>Dial setting copied</td></tr><tr><td>How far is the nozzle from the work?</td><td>Distance stated and followed</td><td>Long reach into a groove</td></tr></tbody></table><p>Listen too. A steady crackle often means short-circuiting. Spray makes a smoother hiss. Sound is a prompt to check the settings, not evidence for the report.</p>"
+    },
+    {
+      "heading": "Shielding failures look different",
+      "html": "<p>GTAW often uses argon or an argon and helium mixture on the face. Carbon dioxide is not used because it attacks the hot tungsten. GMAW may use argon mixtures or carbon dioxide on steel. Both lose their cover in wind. GMAW may continue to run noisily through a poor shield, while GTAW soon shows a dirty tip and pool.</p><p>When you find <a href=\"/defects/porosity\">porosity</a>, map it before talking about gas flow. Pores at starts suggest gas timing or contamination at the restart. Pores along the full length point to wrong gas, a leak or dirty material. Pores in one sector of a pipe point to a draught. Raising flow can make things worse, because a turbulent stream pulls in air.</p><p>Clean metal matters more for GTAW. There is no flux, and the slow pool gives oil and oxide time to react. GMAW solid wire also lacks flux and is less forgiving than people expect. Mill scale on a structural plate may be tolerated by one procedure and forbidden by another.</p>"
+    },
+    {
+      "heading": "Which examination answers which worry",
+      "html": "<p>Lack of fusion on a bevel is flat and tilted. A radiograph may not show it well, because the beam passes through very little missing metal. <a href=\"/ndt-methods/ut-weld\">Angle-beam ultrasonic testing</a> is often the better choice where thickness, access and grain allow it. For a tungsten inclusion, radiography is excellent: tungsten is denser than steel or aluminium and shows as a bright spot on film.</p><table><caption>Match the test to the suspected flaw</caption><thead><tr><th>Suspicion</th><th>Good choice</th><th>Weak choice</th></tr></thead><tbody><tr><td>GMAW side wall lack of fusion</td><td>Ultrasonic at bevel angle; section on trial piece</td><td>Visual alone</td></tr><tr><td>GTAW tungsten inclusion</td><td>Radiography</td><td>Penetrant, unless it breaks the surface</td></tr><tr><td>Crater crack on stainless</td><td>Penetrant</td><td>A photograph</td></tr><tr><td>Oxidised root</td><td>Internal visual</td><td>External colour only</td></tr><tr><td>Cold lap at toe</td><td>Close visual, surface test after light dressing</td><td>Fillet gauge alone</td></tr><tr><td>Scattered pores in the weld</td><td>Radiography</td><td>Surface method</td></tr></tbody></table><p>Qualification rules reflect the same concern. ASME Section IX has long treated short-circuiting GMAW with extra care when deciding which tests may qualify a welder. The exact wording must come from the edition in the contract; the current listing is dated 2025. Do not assume that a radiograph can replace bend tests because it did for another process.</p>"
+    },
+    {
+      "heading": "A practical in-process check",
+      "html": "<p>Finished-weld inspection arrives too late for the most likely GMAW fault. Use three short visits instead of one long one.</p><ol><li><strong>Before welding:</strong> joint cleaned, gap measured, wire and gas verified, contact tip in good order, earth clamp on clean metal.</li><li><strong>First 150 mm:</strong> read volts, amps and travel speed. Look at whether the arc stays at the leading edge of the pool. Stop if the pool rolls ahead.</li><li><strong>At a stop:</strong> look at the bead edges before the next pass. Grind a high, rounded edge so that the next arc can reach the corner.</li><li><strong>After the root:</strong> view the inside where possible. For a GTAW root covered by GMAW fill, accept the root first.</li></ol><p>Example: the procedure allows 220 to 300 mm/min. A 150 mm length takes 45 seconds, so travel is 200 mm/min. That is under the minimum, and arc energy is therefore higher than planned. A tape and a phone stopwatch found it in under a minute. Report the reading and stop the weld for a decision; do not average it with a faster pass.</p>"
+    },
+    {
+      "heading": "Mixed-process joints",
+      "html": "<p>Many pipe welds use GTAW for the root and GMAW, flux-cored or stick welding for the fill. This combines root control with fill speed. It also creates a boundary to watch. A thin GTAW root can melt through when a hot spray pass follows. A cold short-circuit pass may fail to melt into a tall root bead.</p><p>Record the thickness deposited by each process. Procedure and welder qualifications may be counted by process and deposit depth. Check the <a href=\"/inspect/weld-procedure-qualification-record-pqr-from-zero\">supporting PQR</a> for both, and check that the person on each part is qualified for that part. When a flaw is found, its depth helps identify which process made it. A flaw at 3 mm from the inside of a joint with a 4 mm GTAW root points to the root, not to the fill team.</p>"
+    },
+    {
+      "heading": "Respond to a finding by cause",
+      "html": "<p>Do not send \"lack of fusion, repair\" to the welder and leave. State position, depth and likely process. For GMAW, review transfer mode, voltage, wire extension, torch angle, travel and bevel access. For GTAW, review amps, joint thickness, pool size and whether filler was added before both edges melted.</p><p>Then check the neighbours. A wrong machine setting may affect all joints made since the last verified reading. If fusion flaws appear in two of five examined joints from one booth, a bigger sample from that booth makes more sense than an equal spread across the shop.</p><p>A weld repair may use a different process from the original. That is common and can be sensible, but it needs a procedure that covers the cavity, material and thickness. The record should not say \"TIG touch-up\" without a number.</p>"
+    },
+    {
+      "heading": "The record, and what it cannot tell you",
+      "html": "<p>Keep process, transfer mode, wire or filler class, gas, tungsten type if used, polarity, readings, travel speed, welder, machine and pass sequence. Those fields allow a later engineer to connect a flaw with a cause. Images of the root and one intermediate layer are more useful than three more images of the cap.</p><p>Process choice does not predict acceptance. Skill, joint design, access, cleanliness and supervision often matter more. Mechanical properties also depend on filler, gas and cooling, which need qualification tests. When someone claims that \"TIG means high quality\", ask for the root view, the settings and the test result. The label on the machine is not evidence.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is TIG stronger than MIG?",
+      "a": "Not by default. Strength depends on filler, parent metal, fusion, size and cooling. A sound weld from either process can meet the required strength if its procedure was qualified for that material and thickness."
+    },
+    {
+      "q": "Why does a neat MIG bead fail a bend test?",
+      "a": "The surface can be smooth while the side wall was never melted. Bending opens that thin gap. Review transfer mode, heat, torch angle and joint cleanliness instead of looking only at bead appearance."
+    },
+    {
+      "q": "Can an inspector ban short-circuit transfer?",
+      "a": "Only if the code, contract or procedure excludes it or the approved range is not being followed. If you have a technical concern, place a hold through the agreed route and ask the welding engineer for a decision."
+    },
+    {
+      "q": "Which process is easier to inspect visually?",
+      "a": "GTAW usually has little spatter and no slag, so its cap is clear to view. That helps surface checks only. Internal fusion, root condition and fine cracks still need suitable methods."
+    },
+    {
+      "q": "Should tungsten inclusions always be repaired?",
+      "a": "Apply the acceptance table in the governing code. Some treat isolated inclusions in a similar way to rounded slag or porosity, others set separate limits. Several inclusions show that technique or current needs correction."
+    },
+    {
+      "q": "Does flux-cored welding count as GMAW?",
+      "a": "It is normally classed as a separate process, even when the same power source and feeder are used. Its slag, wire and qualification details differ. Write the exact process on the joint card."
+    }
+  ],
+  "related": [
+    "/defects/lack-of-fusion",
+    "/defects/porosity",
+    "/ndt-methods/ut-weld",
+    "/inspect/weld-procedure-qualification-record-pqr-from-zero"
+  ],
+  "references": [
+    {
+      "label": "UA/MCAA standard welding procedure specification GMAW-S-1 (short-circuiting transfer)",
+      "url": "https://dev.mcaa.org/wp-content/uploads/_pda/2024/04/GMAW-S-1.pdf"
+    },
+    {
+      "label": "TWI, Welding and joining process classification",
+      "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/welding-and-joining-process-classification-001"
+    },
+    {
+      "label": "ANSI Webstore, ASME BPVC Section IX 2025 listing",
+      "url": "https://webstore.ansi.org/standards/asme/bpvcix2025"
+    }
+  ],
+  "queries": [
+    "GTAW vs GMAW weld quality",
+    "TIG vs MIG weld defects",
+    "GMAW short circuit lack of fusion inspection",
+    "tungsten inclusion GTAW"
+  ]
+}

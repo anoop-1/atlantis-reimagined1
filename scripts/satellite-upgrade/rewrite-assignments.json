@@ -1,0 +1,370 @@
+{
+ "advanced-ndt-techniques": [
+  "/deepdives/automated-ut-scanner-deployment-2026",
+  "/deepdives/electromagnetic-acoustic-transducer-emat-realistic-uses",
+  "/deepdives/full-matrix-capture-fmc-tfm-when-it-justifies-its-cost",
+  "/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
+  "/deepdives/guided-wave-screening-program-design"
+ ],
+ "aerospace-ndt-standards": [
+  "/standards/engine-disk-bore-inspection-eddy-current-array",
+  "/standards/fluorescent-penetrant-inspection-fpi-aerospace-process-control",
+  "/standards/magnetic-particle-on-landing-gear-components",
+  "/standards/nas-410-vs-en-4179-aerospace-certification-paths",
+  "/standards/nadcap-audit-readiness-aerospace-ndt-shop"
+ ],
+ "api-certification-guide": [
+  "/study/api-510-vs-api-570-which-cert-first",
+  "/study/api-936-refractory-personnel-prep-real-syllabus",
+  "/study/api-source-inspection-personnel-program-explained",
+  "/study/open-book-questions-api-510-test-strategy",
+  "/study/api-icp-recertification-2-cycle-cycle"
+ ],
+ "asset-integrity-hub": [
+  "/blog/damage-mechanism-review-dmr-step-by-step",
+  "/blog/integrity-operating-windows-ow-best-practices-refineries",
+  "/blog/measuring-asset-integrity-kpis-that-actually-matter",
+  "/blog/turnaround-readiness-review-30-day-window",
+  "/blog/inspection-data-quality-when-it-quietly-fails-rbi"
+ ],
+ "coating-inspection-guide": [
+  "/inspections/holiday-detection-low-voltage-vs-high-voltage",
+  "/inspections/dew-point-vs-substrate-temp-painting-decision-rule",
+  "/inspections/ssp-sp10-vs-sp5-blast-profile-decisions",
+  "/inspections/tsa-thermal-spray-aluminum-inspection-cui",
+  "/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment"
+ ],
+ "composite-testing-hub": [
+  "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
+  "/techniques/composite-overwrapped-pressure-vessel-copv-inspection",
+  "/techniques/shearography-on-composite-pressure-vessels",
+  "/techniques/wind-blade-trailing-edge-bond-line-inspection",
+  "/techniques/composite-bolted-joint-inspection-aerospace"
+ ],
+ "construction-ndt-guide": [
+  "/practice/gpr-vs-rebar-locator-when-which",
+  "/practice/bridge-deck-deterioration-mapping-methods",
+  "/practice/post-tensioned-cable-inspection-impact-echo-and-ut",
+  "/practice/post-fire-concrete-inspection-strategy",
+  "/practice/high-strength-bolt-inspection-on-structural-connections"
+ ],
+ "corrosion-management-ndt": [
+  "/management/corrosion-rate-vs-thickness-trends-what-the-data-says",
+  "/management/cui-inspection-strategy-when-to-strip-insulation",
+  "/management/erosion-corrosion-vs-flow-accelerated-corrosion",
+  "/management/microbiologically-influenced-corrosion-mic-detection",
+  "/management/msl-stress-corrosion-cracking-austenitic-stainless"
+ ],
+ "heat-exchanger-ndt": [
+  "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision",
+  "/tubes/tube-to-tubesheet-weld-inspection-techniques",
+  "/tubes/air-cooler-header-box-inspection-for-cracks",
+  "/tubes/cleaning-tubes-before-ndt-why-it-decides-everything",
+  "/tubes/fouling-vs-corrosion-tube-signal-interpretation"
+ ],
+ "industrial-inspection-resources": [
+  "/topics/inspection-contract-clauses-that-protect-the-owner",
+  "/topics/standard-operating-procedures-for-cross-discipline-teams",
+  "/topics/building-an-in-house-vs-outsourced-ndt-program",
+  "/topics/multi-method-ndt-team-staffing-model",
+  "/topics/iso-9712-vs-asnt-snt-tc-1a-multi-region-teams"
+ ],
+ "manufacturing-ndt-quality": [
+  "/practices/magnetic-particle-on-castings-fluorescent-vs-dry",
+  "/practices/inline-ut-on-tube-mills-defect-detection",
+  "/practices/additive-manufactured-parts-ndt-cap-cct-vs-ut",
+  "/practices/phased-array-ut-on-thick-wall-monobloc-forgings",
+  "/practices/first-article-inspection-fai-with-ndt-integration"
+ ],
+ "marine-offshore-ndt": [
+  "/offshore/mooring-chain-inspection-onshore-vs-in-situ",
+  "/offshore/jacket-platform-girth-weld-inspection-from-rope-access",
+  "/offshore/flexible-riser-inspection-techniques-emerging",
+  "/offshore/fpso-turret-inspection-and-swivel-stack",
+  "/offshore/in-water-survey-vs-drydock-survey-ndt-coverage"
+ ],
+ "middle-east-ndt-resource": [
+  "/region/sour-service-h2s-inspection-program-gcc",
+  "/region/gcc-tank-inspection-saes-d-vs-api-653",
+  "/region/gcc-welder-qualification-recognition-across-borders",
+  "/region/desert-pipeline-cui-aramco-saes-l",
+  "/region/saes-l-inspection-of-buried-pipeline-coatings-update"
+ ],
+ "ndt-automation-future": [
+  "/future/ai-defect-detection-on-rt-films-state-of-art",
+  "/future/human-in-the-loop-validation-of-automated-ndt-results",
+  "/future/crawler-localization-without-gps-underground",
+  "/future/autonomous-drone-inspection-of-tanks-and-flares",
+  "/future/cloud-vs-on-prem-ndt-data-the-2026-decision"
+ ],
+ "ndt-careers-portal": [
+  "/paths/transitioning-from-welder-to-ndt-inspector",
+  "/paths/ndt-resume-templates-that-actually-pass-screening",
+  "/paths/interviewing-for-an-ndt-supervisor-role",
+  "/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle",
+  "/paths/visa-and-relocation-for-international-ndt-work"
+ ],
+ "ndt-equipment-reviews": [
+  "/reviews/calibration-blocks-buying-guide-2026",
+  "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
+  "/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits",
+  "/reviews/magnetic-particle-yoke-vs-prod-vs-coil-real-world",
+  "/reviews/digital-rt-detectors-flat-panel-vs-line-scan"
+ ],
+ "ndt-knowledge-hub": [
+  "/guides/reading-ut-a-scans-without-getting-fooled",
+  "/guides/practical-vt-checklist-for-new-level-i-inspectors",
+  "/guides/ndt-method-selection-decision-framework-2026",
+  "/guides/reading-ndt-procedures-asme-section-v-walkthrough",
+  "/guides/practical-rt-film-interpretation-from-density-to-defect"
+ ],
+ "ndt-safety-compliance": [
+  "/compliance/confined-space-entry-for-ndt-permits-and-rescue",
+  "/compliance/incident-investigation-after-ndt-source-loss",
+  "/compliance/lockout-tagout-for-ut-and-mt-on-rotating-equipment",
+  "/compliance/fume-control-during-magnetic-particle-and-penetrant",
+  "/compliance/transport-of-ndt-sources-iata-imdg"
+ ],
+ "ndt-software-solutions": [
+  "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
+  "/solutions/inspection-photo-management-best-practices",
+  "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
+  "/solutions/mobile-data-capture-offline-inspection-apps",
+  "/solutions/role-based-access-control-for-inspection-data"
+ ],
+ "ndt-standards-library": [
+  "/library/aws-d1-1-vs-aws-d1-5-vs-aws-d1-6-pick-the-correct-code",
+  "/library/asme-section-viii-div-2-vs-div-1-ndt-comparison",
+  "/library/european-pressure-equipment-directive-ped-ndt-rules",
+  "/library/choosing-the-right-pipe-code-asme-b31-1-vs-b31-3-vs-b31-8",
+  "/library/iso-17640-vs-en-iso-17640-piping-paut"
+ ],
+ "ndt-training-academy": [
+  "/curriculum/designing-a-level-ii-ut-course-syllabus",
+  "/curriculum/mt-and-pt-practical-stations-for-classroom-courses",
+  "/curriculum/eye-exam-jaeger-near-vision-ndt-acceptance",
+  "/curriculum/scheduling-and-tracking-on-the-job-training-hours",
+  "/curriculum/online-vs-in-person-ndt-courses-where-each-wins"
+ ],
+ "nuclear-ndt-resource": [
+  "/techniques/asme-section-xi-isi-program-essentials",
+  "/techniques/asme-section-xi-iwe-iwl-containment-inspection",
+  "/techniques/steam-generator-tube-inspection-eddy-current-strategies",
+  "/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification",
+  "/techniques/phased-array-qualification-for-nuclear-applications"
+ ],
+ "oil-gas-inspection-guide": [
+  "/sectors/lease-tank-battery-inspection-program",
+  "/sectors/wellhead-inspection-and-pressure-testing",
+  "/sectors/separator-and-knockout-drum-inspection",
+  "/sectors/lact-skid-and-meter-prover-inspection",
+  "/sectors/gas-processing-plant-inspection-priority-units"
+ ],
+ "petrochemical-ndt-hub": [
+  "/processes/coker-drum-inspection-program-bulge-and-crack",
+  "/processes/high-temperature-hydrogen-attack-htha-inspection-strategy",
+  "/processes/sulfidation-corrosion-crude-units-monitoring-program",
+  "/processes/amine-unit-corrosion-monitoring-and-ut-strategies",
+  "/processes/hydroprocessing-reactor-internals-inspection-2026"
+ ],
+ "pipeline-integrity-guide": [
+  "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
+  "/case-studies/ili-data-validation-workflow-anomaly-truth-table",
+  "/case-studies/direct-assessment-eca-dca-ica-which-when",
+  "/case-studies/pipeline-coating-disbondment-detection-tools",
+  "/case-studies/pipeline-rehabilitation-options-composite-vs-steel-sleeve"
+ ],
+ "pressure-vessel-ndt": [
+  "/operation/corrosion-monitoring-locations-cml-selection-guide",
+  "/operation/pressure-vessel-nozzle-weld-inspection-deep-dive",
+  "/operation/api-510-internal-vs-external-inspection-decision",
+  "/operation/low-temperature-vessel-impact-test-requirements",
+  "/operation/on-stream-inspection-with-pulsed-eddy-current"
+ ],
+ "renewable-energy-ndt": [
+  "/renewables/wind-blade-leading-edge-erosion-detection-and-repair",
+  "/renewables/pv-module-electroluminescence-and-infrared-inspection",
+  "/renewables/wind-turbine-foundation-grout-inspection-offshore",
+  "/renewables/hydrogen-storage-vessel-inspection-considerations",
+  "/renewables/wind-turbine-gearbox-and-bearing-condition-monitoring"
+ ],
+ "subsea-inspection-guide": [
+  "/deepwater/cathodic-protection-survey-deepwater-cp-monitoring",
+  "/deepwater/subsea-pipeline-fjellsiganger-inspection-flooded-member",
+  "/deepwater/subsea-bolts-inspection-and-replacement-strategy",
+  "/deepwater/subsea-jumper-and-spool-inspection-2026-workflow",
+  "/deepwater/rov-inspection-class-iii-vs-class-iv-which-tooling"
+ ],
+ "tank-inspection-resource": [
+  "/tanks/soil-side-corrosion-on-tank-floors-and-detection",
+  "/tanks/tank-floor-mfl-vs-paut-which-fits-the-job",
+  "/tanks/floating-roof-seal-inspection-and-leak-detection",
+  "/tanks/tank-secondary-containment-inspection-and-integrity",
+  "/tanks/tank-relocation-and-reerection-ndt-rules"
+ ],
+ "weld-quality-resource": [
+  "/methods/duplex-stainless-weld-inspection-watchouts",
+  "/methods/orbital-welding-inspection-semiconductor-pharma-piping",
+  "/methods/phased-array-vs-radiography-girth-welds-which-finds-more",
+  "/methods/weld-distortion-vs-residual-stress-different-problems",
+  "/methods/weld-mapping-as-a-quality-discipline"
+ ],
+ "welding-inspection-hub": [
+  "/inspect/macro-etch-test-on-welds-what-it-actually-shows",
+  "/inspect/weld-procedure-qualification-record-pqr-from-zero",
+  "/inspect/weld-acceptance-on-coated-and-cladded-components",
+  "/inspect/underwater-welding-inspection-class-and-standard",
+  "/inspect/gtaw-vs-gmaw-process-influence-on-weld-quality"
+ ],
+ "lng-inspection-hub": [
+  "/guides/cryogenic-tank-inspection-9-percent-nickel-steel",
+  "/guides/lng-piping-weld-acceptance-criteria",
+  "/guides/lng-vaporizer-and-srv-inspection-program",
+  "/guides/lng-loading-arm-inspection-program",
+  "/guides/lng-trailer-and-isotainer-inspection-checklist"
+ ],
+ "mining-ndt-hub": [
+  "/mining/haul-truck-frame-crack-inspection-program",
+  "/mining/dragline-boom-and-bucket-inspection-program",
+  "/mining/underground-mining-shaft-rope-inspection",
+  "/mining/mill-shell-girth-weld-inspection-sag-ball",
+  "/mining/crusher-and-mill-liner-bolt-inspection-strategies"
+ ],
+ "rail-ndt-resource": [
+  "/rail/rail-axle-ultrasonic-inspection-procedure",
+  "/rail/rail-flaw-detection-vehicle-types-and-tradeoffs",
+  "/rail/rail-corrosion-fatigue-detection-rcf-cracking",
+  "/rail/thermite-weld-inspection-on-continuous-welded-rail",
+  "/rail/rolling-stock-wheel-set-ndt-paut-and-mt"
+ ],
+ "power-generation-ndt": [
+  "/plant/boiler-tube-inspection-program-for-fossil-plants",
+  "/plant/steam-piping-creep-damage-monitoring-program",
+  "/plant/generator-stator-and-rotor-ndt-techniques",
+  "/plant/turbine-blade-root-inspection-eddy-current-and-paut",
+  "/plant/hrsg-tube-inspection-for-combined-cycle-plants"
+ ],
+ "_sections": {
+  "aerospace-ndt-standards": [
+   "/applications",
+   "/methods",
+   "/career"
+  ],
+  "construction-ndt-guide": [
+   "/structural",
+   "/methods",
+   "/applications",
+   "/standards"
+  ],
+  "corrosion-management-ndt": [
+   "/types",
+   "/ndt-methods",
+   "/industry",
+   "/standards"
+  ],
+  "manufacturing-ndt-quality": [
+   "/processes",
+   "/automation",
+   "/industries",
+   "/standards"
+  ],
+  "marine-offshore-ndt": [
+   "/components",
+   "/techniques",
+   "/vessels",
+   "/standards"
+  ],
+  "middle-east-ndt-resource": [
+   "/certification",
+   "/countries",
+   "/industry",
+   "/career"
+  ],
+  "ndt-software-solutions": [
+   "/buyer-guide",
+   "/comparisons",
+   "/features",
+   "/industry"
+  ],
+  "oil-gas-inspection-guide": [
+   "/api-codes",
+   "/downstream",
+   "/upstream",
+   "/technology"
+  ],
+  "power-generation-ndt": [
+   "/components",
+   "/plant-types",
+   "/technology",
+   "/standards"
+  ],
+  "welding-inspection-hub": [
+   "/defects",
+   "/ndt-methods",
+   "/standards",
+   "/career"
+  ]
+ },
+ "_thin": {
+  "advanced-ndt-techniques": [
+   "/software",
+   "/phased-array",
+   "/automation"
+  ],
+  "coating-inspection-guide": [
+   "/standards"
+  ],
+  "composite-testing-hub": [
+   "/defects",
+   "/methods"
+  ],
+  "heat-exchanger-ndt": [
+   "/tube-inspection"
+  ],
+  "lng-inspection-hub": [
+   "/terminals",
+   "/safety",
+   "/equipment"
+  ],
+  "mining-ndt-hub": [
+   "/safety",
+   "/equipment"
+  ],
+  "ndt-safety-compliance": [
+   "/regulations",
+   "/certifications"
+  ],
+  "ndt-standards-library": [
+   "/international",
+   "/asme",
+   "/api"
+  ],
+  "nuclear-ndt-resource": [
+   "/regulatory",
+   "/reactor-systems"
+  ],
+  "pressure-vessel-ndt": [
+   "/fabrication",
+   "/design"
+  ],
+  "rail-ndt-resource": [
+   "/wheel-inspection",
+   "/methods",
+   "/track-assessment"
+  ],
+  "renewable-energy-ndt": [
+   "/solar",
+   "/wind",
+   "/geothermal"
+  ],
+  "subsea-inspection-guide": [
+   "/certification",
+   "/materials"
+  ],
+  "tank-inspection-resource": [
+   "/above-ground",
+   "/underground",
+   "/maintenance"
+  ]
+ }
+}

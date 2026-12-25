@@ -91,7 +91,7 @@ export default function ArticlePage() {
 <h3>What changes when the asset is in a regulated environment?</h3>
 <p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
 <p>If we had to summarize desert pipeline cui in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp" rel="noopener">the Atlantis NDT ERP overview (Odoo apps, $18,000/yr all-in)</a> to align their practice with what is already published in the wider community.</p><h3>How desert pipeline CUI fits into the bigger picture</h3>
+<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp" rel="noopener">the Atlantis NDT ERP overview</a> to align their practice with what is already published in the wider community.</p><h3>How desert pipeline CUI fits into the bigger picture</h3>
 <p>It is easy to study desert pipeline CUI as an isolated subject — most courses do exactly that — but the engineering value only appears when you place desert pipeline CUI alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.asnt.org/" rel="noopener nofollow">ASNT (American Society for Nondestructive Testing)</a> to align their practice with what is already published in the wider community. For most GCC inspection contractors the question is not "what is desert pipeline CUI?" but "where does desert pipeline CUI sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
 <p>If your team is being asked to justify investment in desert pipeline CUI, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
 <h3>Operator behaviours that actually move the needle on Aramco SAES-L</h3>
@@ -132,7 +132,7 @@ export default function ArticlePage() {
 
 <h2>Related on Middle East NDT Resource</h2>
 <ul>
-<li><a href="/region/aramco-cssp-vs-adnoc-mp-getting-approved-vendor">Aramco CSSP vs ADNOC MP: Getting on the Approved-Vendor List</a></li>
+<li><a href="/industry">Aramco CSSP vs ADNOC MP: Getting on the Approved-Vendor List</a></li>
 <li><a href="/region/gcc-welder-qualification-recognition-across-borders">GCC Welder Qualification Recognition Across Borders</a></li>
 </ul>
 ` }} />

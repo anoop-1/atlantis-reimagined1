@@ -111,7 +111,7 @@ export default function ArticlePage() {
 <h2>Related on Aerospace NDT Standards</h2>
 <ul>
 <li><a href="/standards/nas-410-vs-en-4179-aerospace-certification-paths">NAS 410 vs EN 4179: Two Aerospace NDT Certification Paths Compared</a></li>
-<li><a href="/standards/composite-aircraft-structure-ndt-cfrp-inspection">Composite Aircraft Structure NDT: CFRP Inspection Methods</a></li>
+<li><a href="/applications">Composite Aircraft Structure NDT: CFRP Inspection Methods</a></li>
 </ul>
 ` }} />
     </article>

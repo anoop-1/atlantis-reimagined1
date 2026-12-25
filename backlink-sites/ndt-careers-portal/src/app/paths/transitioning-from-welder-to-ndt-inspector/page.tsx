@@ -107,8 +107,8 @@ export default function ArticlePage() {
 
 <h2>Related on NDT Careers Portal</h2>
 <ul>
-<li><a href="/paths/ndt-salary-by-method-and-region-2026">NDT Salary by Method and Region: A 2026 Snapshot</a></li>
-<li><a href="/paths/remote-ndt-jobs-are-they-real">Remote NDT Jobs: Are They Real?</a></li>
+<li><a href="/salary/by-method">NDT Salary by Method and Region: A 2026 Snapshot</a></li>
+<li><a href="/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle">Remote NDT Jobs: Are They Real?</a></li>
 </ul>
 ` }} />
     </article>

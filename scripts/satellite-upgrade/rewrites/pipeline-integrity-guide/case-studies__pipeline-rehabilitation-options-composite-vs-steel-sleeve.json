@@ -1,0 +1,107 @@
+{
+  "site": "pipeline-integrity-guide",
+  "path": "/case-studies/pipeline-rehabilitation-options-composite-vs-steel-sleeve",
+  "title": "Composite Wrap vs Steel Sleeve: Choosing a Pipeline Repair",
+  "description": "Compare composite wraps, Type A and Type B steel sleeves and pipe replacement by defect type, with load-sharing and carbon equivalent examples and hold points.",
+  "h1": "Composite wrap, steel sleeve or cut-out: choosing a pipeline repair",
+  "summary": "Pick the repair by defect, not by habit. A composite wrap reinforces pipe weakened by external metal loss. A Type A steel sleeve also reinforces but does not hold pressure. A Type B sleeve is welded to the pipe and can contain a leak or a through-wall flaw. Cracks, growing internal corrosion, leaks and poor steel narrow the choice quickly, sometimes to replacement.",
+  "offer": "inspection",
+  "handoff": "Outside inspection helps before installation, to map the wall and check for cracks and laminations at the weld zones, and after it, to examine sleeve welds. Pressure and repair design stay with the owner’s engineer.",
+  "sections": [
+    {
+      "heading": "Decision table: defect first, repair second",
+      "html": "<p>The person this page has in mind is standing beside an open trench with a measured defect and a crew waiting. The table gives a first filter. The operator’s repair manual, the applicable regulation and the design of the specific repair product decide the final answer.</p><table><caption>First filter for common defects</caption><thead><tr><th>Defect</th><th>Composite wrap</th><th>Type A sleeve</th><th>Type B sleeve</th><th>Cut-out</th></tr></thead><tbody><tr><td>External metal loss, no leak</td><td>Common choice</td><td>Suitable</td><td>Suitable, more than needed</td><td>For extensive loss</td></tr><tr><td>Internal corrosion still active</td><td>Only with a design for continued growth</td><td>Same limit</td><td>Often considered</td><td>Often considered</td></tr><tr><td>Leak or through-wall flaw</td><td>Only systems designed and accepted for leaks</td><td>No</td><td>Suitable, with a safe welding plan</td><td>Suitable</td></tr><tr><td>Crack</td><td>Not a default; remove or qualify first</td><td>Only under a manual that permits it</td><td>Often used, subject to engineering review</td><td>Often used</td></tr><tr><td>Plain dent</td><td>With filler and an assessment</td><td>With filler and an assessment</td><td>With filler and an assessment</td><td>If severe</td></tr><tr><td>Dent with a gouge or crack</td><td>After damage is removed and assessed</td><td>After damage is removed and assessed</td><td>Subject to assessment</td><td>Often preferred</td></tr><tr><td>Faulty girth weld</td><td>Special design for axial load needed</td><td>Gives little axial strength</td><td>Possible, with attention to fit and axial load</td><td>Common</td></tr></tbody></table><p>Two columns are often confused. Type A and Type B sleeves look alike in a stock yard. The difference is the end welds, and with them the ability to hold pressure.</p>"
+    },
+    {
+      "heading": "How a composite repair carries load",
+      "html": "<p>A composite repair is a system of three parts: a filler that rebuilds the outside shape, an adhesive, and layers of fibre in resin wrapped around the pipe. The filler matters more than its appearance suggests. It passes load from the thinned steel to the wrap, so a void under the wrap leaves the defect without support.</p><p>Fibre layers are usually much less stiff than steel. The wrap picks up load mainly when the pipe expands after installation. If a wrap is applied at full pressure and the pressure never rises, the thinned steel goes on carrying nearly all of the stress it had before. This is why pressure is commonly lowered during the work.</p><table><caption>Example: sharing of added load when pressure is restored</caption><thead><tr><th>Item</th><th>Composite wrap</th><th>Steel sleeve</th></tr></thead><tbody><tr><td>Pipe</td><td>610 mm × 9.5 mm steel</td><td>610 mm × 9.5 mm steel</td></tr><tr><td>Repair thickness</td><td>12 mm</td><td>9.5 mm</td></tr><tr><td>Stiffness in the hoop direction (assumed)</td><td>25 GPa</td><td>207 GPa</td></tr><tr><td>Stiffness × thickness, repair</td><td>300</td><td>1,966.5</td></tr><tr><td>Stiffness × thickness, pipe</td><td>1,966.5</td><td>1,966.5</td></tr><tr><td>Share of added load taken by the repair</td><td>300 ÷ 2,266.5 = 13%</td><td>50%</td></tr><tr><td>Added load for a rise of 1.4 MPa</td><td>427 N per mm of length</td><td>427 N per mm of length</td></tr><tr><td>Added stress in the pipe wall</td><td>39 MPa</td><td>22 MPa</td></tr></tbody></table><p>The example treats the pipe as full thickness, with perfect contact and elastic behaviour. Its figures are illustrative. At a corroded area the steel is thinner and may yield, so the wrap takes a larger share there. Repair design standards handle that properly. The lesson is that a wrap is not simply added wall thickness.</p>"
+    },
+    {
+      "heading": "Where steel sleeves differ",
+      "html": "<h3>Type A: reinforcement only</h3><p>Two half shells are placed around the pipe and joined along their sides. The ends are not welded to the pipe. The sleeve restrains bulging at the defect, provided it fits tightly and a hardenable filler occupies the gaps. It cannot hold a leak. Water can enter at the open ends, so the edges need sealing and a coating that protection current can live with.</p><h3>Type B: a pressure-containing part</h3><p>Here the ends are joined to the pipe with circumferential fillet welds. If the defect leaks later, the sleeve and its welds see full line pressure. They must be designed for it. The space between pipe and sleeve may also fill with product, which changes how the original defect is loaded.</p><p>The end fillet welds are the weak point. They are made on a pipe with flowing product that pulls heat away, which leaves hard steel beside the weld. Hard steel, hydrogen and stress together cause cracking that may appear hours after the weld has cooled.</p>"
+    },
+    {
+      "heading": "Checks before anyone welds on a live line",
+      "html": "<p>Welding on pipe in service brings two opposite risks. Too much heat on a thin wall can burn through. Too little heat, with fast cooling, makes hard, crack-prone steel. The procedure has to steer between them for the actual wall, flow and steel.</p><table><caption>Hold points for in-service sleeve welding</caption><thead><tr><th>Hold point</th><th>What to establish</th><th>Stop if</th></tr></thead><tbody><tr><td>Wall at the weld zones</td><td>Ultrasonic thickness around the full circumference at both ends</td><td>Wall is below the procedure limit</td></tr><tr><td>Laminations</td><td>Straight-beam scan of the same bands</td><td>A lamination lies under the weld</td></tr><tr><td>Steel chemistry</td><td>Mill record or field analysis</td><td>Carbon equivalent exceeds the qualified range</td></tr><tr><td>Flow and pressure</td><td>Agreed limits, held during welding</td><td>Control room cannot maintain them</td></tr><tr><td>Fit-up</td><td>Gap between sleeve end and pipe</td><td>Gap exceeds the procedure</td></tr><tr><td>Seam weld</td><td>Pipe seam ground flush only as permitted</td><td>Seam type or condition is unknown</td></tr><tr><td>Atmosphere</td><td>Gas tests and trench ventilation</td><td>Any unsafe reading</td></tr></tbody></table><p>Carbon equivalent (CE) gives a quick view of how readily a steel hardens. Take an example steel with 0.22% carbon, 1.20% manganese, 0.05% chromium, 0.02% molybdenum, 0.01% vanadium, 0.05% nickel and 0.15% copper. The common formula is C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15. That gives 0.22 + 0.20 + 0.016 + 0.013 = 0.45. Whether 0.45 is acceptable depends on the range of the qualified welding procedure, not on a general rule.</p>"
+    },
+    {
+      "heading": "Pressure reduction: why the number needs a reason",
+      "html": "<p>Crews often ask for a percentage cut before they approach a defect. The purpose is to put a margin between the present stress and the highest stress the defect has recently survived. It follows that the recent pressure at the defect matters, not the design pressure on a drawing.</p><table><caption>Example: hoop stress before and after a 20% cut</caption><thead><tr><th>Quantity</th><th>At 7.0 MPa</th><th>At 5.6 MPa</th></tr></thead><tbody><tr><td>Hoop stress, P × D ÷ 2t, sound pipe</td><td>225 MPa</td><td>180 MPa</td></tr><tr><td>Share of 359 MPa minimum yield</td><td>63%</td><td>50%</td></tr></tbody></table><p>Correct the pressure for elevation and for distance from the nearest gauge. A defect at the bottom of a valley in a liquid line sees more pressure than the station reports. Hold the reduced pressure until the repair reaches its working condition, which for a wrap means the resin has cured at the temperature that was measured, not the one that was planned.</p><p>The operator’s engineer sets the reduction. Regulations may also fix one for certain conditions, and the US rules on repair criteria were under proposed revision in July 2026.</p>"
+    },
+    {
+      "heading": "Rules and standards that frame the choice",
+      "html": "<p>In the United States, permanent field repair of imperfections and damage on gas transmission lines is covered by 49 CFR 192.713, and leaks by 192.717. The regulator has also published questions and answers on temporary and permanent repairs. Hazardous liquid lines fall under Part 195. Each needs to be read in its current form.</p><p>ASME PCC-2 is the best-known repair standard for pressure equipment and piping. Its 2022 edition has articles on composite systems and on welded steel sleeves. ISO 24817 also deals with composite repairs. A product tested under one of these is qualified within stated limits of temperature, substrate, defect type and service life. Ask for those limits, not for a certificate cover page.</p><ul><li>Check that the system tested is the one supplied: same fibre, resin, filler and primer.</li><li>Check that the installer’s qualification covers the pipe size and orientation.</li><li>Check that the design life matches the plan for the line. A shorter life means a future task that somebody must own.</li><li>Check that later in-line tools can recognise the repair. Some composite wraps need a steel marker so that they show on the log.</li></ul>"
+    },
+    {
+      "heading": "Inspecting the finished repair",
+      "html": "<p>Acceptance checks differ by repair type because the failure modes differ. A wrap fails through poor bonding, voids or poor cure. A Type B sleeve fails through weld cracking.</p><table><caption>What to examine after installation</caption><thead><tr><th>Repair</th><th>Checks</th><th>What they will not show</th></tr></thead><tbody><tr><td>Composite wrap</td><td>Layer count, wrap length past the defect, resin hardness, tap test, edges</td><td>Weak adhesion that still sounds solid</td></tr><tr><td>Type A sleeve</td><td>Contact and filler, side welds, edge sealing</td><td>Voids hidden in the middle of the annulus</td></tr><tr><td>Type B sleeve</td><td>Visual and magnetic particle testing of end fillets after the delay in the procedure; ultrasonic testing where geometry allows</td><td>Small cracks under a poor weld profile</td></tr><tr><td>Cut-out</td><td>Full examination of tie-in welds and pipe records</td><td>Defects just beyond the new pipe</td></tr></tbody></table><p>Before anything is covered, prove that the defect being buried is the one in the report. Record the joint, the distance from the girth weld, the clock position and final dimensions after grinding or cleaning. Those numbers also feed the <a href=\"/case-studies/ili-data-validation-workflow-anomaly-truth-table\">validation of the inspection run</a> that found the defect.</p>"
+    },
+    {
+      "heading": "When a longer rehabilitation makes more sense",
+      "html": "<p>Repairs treat points. If defects are close together, or the coating has failed over a long section, single repairs become a slow and uneven way of rebuilding the line.</p><ul><li><strong>Recoat in place</strong> when the steel is still sound and the coating is the root cause.</li><li><strong>Replace a section</strong> when defects are dense, the seam type is suspect or the line needs to be made piggable.</li><li><strong>Lower the operating pressure</strong> when the line has spare capacity and the integrity engineer agrees that the margin solves the problem.</li><li><strong>Insert a liner or smaller pipe</strong> when reduced capacity is acceptable and excavation is difficult. Pressure limits need separate design.</li></ul><p>Example: a section has 14 defects that need repair across six joints of 12 m. That is one for every 5 m or so (72 ÷ 14 = 5.1). If each repair extends 1.2 m along the pipe, 16.8 m of the 72 m would be covered, before any allowance for access. At that density a cut-out deserves a proper comparison, because sixteen further metres of unknown pipe under wraps will complicate every later inspection.</p><p>Whatever is chosen, find the cause. Wrapping corrosion that began under loose coating protects one spot and leaves its neighbours. The page on <a href=\"/case-studies/pipeline-coating-disbondment-detection-tools\">detecting disbonded coating</a> covers that search.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a composite wrap a permanent repair?",
+      "a": "It can be, where the regulation accepts the method and testing and design support the required life. The word permanent should be backed by a design life, a temperature range and a defect type. Without those it is only a label."
+    },
+    {
+      "q": "Can a composite repair be used on a leaking pipe?",
+      "a": "Some systems are designed and tested for through-wall defects, mostly at low pressure and for limited conditions. Transmission line rules may not accept them. A Type B sleeve or a cut-out is the more usual answer for a leak."
+    },
+    {
+      "q": "Why not use Type B sleeves for everything?",
+      "a": "Because the end welds bring their own risks: burn-through, hydrogen cracking and high local stress. For plain external corrosion, a reinforcement that needs no welding on the pipe avoids those risks altogether."
+    },
+    {
+      "q": "Does grinding out a crack make a wrap acceptable?",
+      "a": "Possibly. Removal must be proved by a surface crack test, and the remaining wall must be measured and assessed. The case then becomes one of metal loss with a known shape. The operator’s procedure sets the depth and length limits for grinding."
+    },
+    {
+      "q": "Will an in-line inspection tool still see the defect under a repair?",
+      "a": "A flux leakage tool will still see the metal loss and will also show a steel sleeve. A composite wrap may be invisible unless a marker was installed. Keep a repair list matched to joints so that old, repaired features are not dug again."
+    },
+    {
+      "q": "What records should stay with the repair?",
+      "a": "Defect dimensions and photographs, wall readings at weld zones, pressures during the work, material batch numbers, cure or weld records, inspection results, installer or welder qualifications, coordinates and the approval of the responsible engineer."
+    }
+  ],
+  "related": [
+    "/case-studies/ili-data-validation-workflow-anomaly-truth-table",
+    "/case-studies/pipeline-coating-disbondment-detection-tools",
+    "/case-studies/pipeline-girth-weld-quality-management-eca-strain"
+  ],
+  "references": [
+    {
+      "label": "PHMSA fact sheet: Pipeline repairs",
+      "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fspipelinerepairs"
+    },
+    {
+      "label": "PHMSA: Temporary and permanent repair FAQs (2022)",
+      "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2022-11/PHMSA%20Temporary-Permanent%20Repair%20FAQs.pdf"
+    },
+    {
+      "label": "ASME PCC-2 2022 table of contents",
+      "url": "https://www.asme.org/getmedia/6adee048-ce17-4a4e-be87-e3e35e6ab89d/pcc-2_2022_toc.pdf"
+    },
+    {
+      "label": "49 CFR 192.713, Transmission lines: permanent field repair of imperfections and damages (FindLaw)",
+      "url": "https://codes.findlaw.com/cfr/title-49-transportation/cfr-sect-49-192-713/"
+    },
+    {
+      "label": "49 CFR 192.717, Transmission lines: permanent field repair of leaks (FindLaw)",
+      "url": "https://codes.findlaw.com/cfr/title-49-transportation/cfr-sect-49-192-717/"
+    },
+    {
+      "label": "PHMSA repair criteria notice of proposed rulemaking, July 2026",
+      "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2026-07/PHMSA%20Pipeline%20Repair%20Criteria%20NPRM.pdf"
+    }
+  ],
+  "queries": [
+    "composite wrap vs steel sleeve pipeline repair",
+    "type a vs type b sleeve",
+    "pipeline repair methods for corrosion",
+    "composite repair for pipeline cracks"
+  ]
+}

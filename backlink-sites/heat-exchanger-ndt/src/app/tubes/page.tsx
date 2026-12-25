@@ -1,43 +1,46 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export const metadata: Metadata = {
-  alternates: { canonical: "https://heat-exchanger-ndt.vercel.app/tubes" },
-  title: 'Heat Exchanger NDT — In-Depth Articles',
-  description: 'Long-form practical articles on heat exchanger NDT and tube inspection for heat exchanger inspectors, refinery turnaround engineers.',
+const hub = {
+  "path": "/tubes",
+  "h1": "Heat exchanger tube inspection guides",
+  "intro": "Tube material, cleanliness and the likely damage decide which inspection works. These guides cover technique choice, cleaning, signal interpretation and the joints and headers that tube probes cannot reach.",
+  "items": [
+    {
+      "href": "/tubes/air-cooler-header-box-inspection-for-cracks",
+      "title": "Air Cooler Header Box Inspection for Cracks and Distortion",
+      "description": "Practical guide for heat exchanger inspectors: how to apply header box inspection in real inspection work, what auditors expect, and where most programs fa..."
+    },
+    {
+      "href": "/tubes/cleaning-tubes-before-ndt-why-it-decides-everything",
+      "title": "Cleaning Tubes Before NDT: Why It Decides Everything",
+      "description": "A field-oriented walkthrough of tube cleaning for heat exchanger inspectors, with decision matrices, code references, and the documentation auditors actual..."
+    },
+    {
+      "href": "/tubes/fouling-vs-corrosion-tube-signal-interpretation",
+      "title": "Fouling vs Corrosion in Tube Signals: How to Tell Them Apart",
+      "description": "Working notes for heat exchanger inspectors on tube fouling: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision",
+      "title": "IRIS vs ECT vs RFET: Tube Inspection Method Decision Matrix",
+      "description": "Working notes for heat exchanger inspectors on IRIS tubes: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/tubes/tube-to-tubesheet-weld-inspection-techniques",
+      "title": "Tube-to-Tubesheet Weld Inspection: Methods That Hold Up to Audit",
+      "description": "Practical guide for heat exchanger inspectors: how to apply tube to tubesheet in real inspection work, what auditors expect, and where most programs fall s..."
+    }
+  ]
 };
 
-export default function ContainerIndex() {
-  return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">Heat Exchanger NDT — In-Depth Articles</h1>
-      <p className="text-gray-600 mt-3">Practical long-form guides on heat exchanger NDT and tube inspection, written for heat exchanger inspectors, refinery turnaround engineers.</p>
-      <ul className="mt-8">
-        <li className="border-b border-gray-200 py-6">
-          <a href="/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision" className="text-xl font-semibold text-gray-900 hover:text-red-600">IRIS vs ECT vs RFET: Tube Inspection Method Decision Matrix</a>
-          <p className="text-sm text-gray-500 mt-2">By Petros Vasilakos, ASNT Level III &middot; 2024-10-04</p>
-          <p className="text-gray-700 mt-3">IRIS vs ECT vs RFET: Tube Inspection Method Decision Matrix</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/tubes/cleaning-tubes-before-ndt-why-it-decides-everything" className="text-xl font-semibold text-gray-900 hover:text-red-600">Cleaning Tubes Before NDT: Why It Decides Everything</a>
-          <p className="text-sm text-gray-500 mt-2">By Petros Vasilakos, ASNT Level III &middot; 2025-02-26</p>
-          <p className="text-gray-700 mt-3">Cleaning Tubes Before NDT: Why It Decides Everything</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/tubes/air-cooler-tube-bundle-inspection-program" className="text-xl font-semibold text-gray-900 hover:text-red-600">Air Cooler Tube Bundle Inspection Program: Building One That Works</a>
-          <p className="text-sm text-gray-500 mt-2">By Aiko Nakashima, Reliability Engineer &middot; 2025-07-21</p>
-          <p className="text-gray-700 mt-3">Air Cooler Tube Bundle Inspection Program: Building One That Works</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/tubes/fouling-vs-corrosion-tube-signal-interpretation" className="text-xl font-semibold text-gray-900 hover:text-red-600">Fouling vs Corrosion in Tube Signals: How to Tell Them Apart</a>
-          <p className="text-sm text-gray-500 mt-2">By Petros Vasilakos, ASNT Level III &middot; 2025-11-30</p>
-          <p className="text-gray-700 mt-3">Fouling vs Corrosion in Tube Signals: How to Tell Them Apart</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/tubes/plugging-vs-retubing-heat-exchanger-economics" className="text-xl font-semibold text-gray-900 hover:text-red-600">Plugging vs Retubing: The Economics of Tube Failure Response</a>
-          <p className="text-sm text-gray-500 mt-2">By Aiko Nakashima, Reliability Engineer &middot; 2026-04-14</p>
-          <p className="text-gray-700 mt-3">Plugging vs Retubing: The Economics of Tube Failure Response</p>
-        </li>
-      </ul>
-    </div>
-  );
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Heat Exchanger Inspection Resources" },
+  description: "Tube material, cleanliness and the likely damage decide which inspection works. These guides cover technique choice, cleaning, signal interpretation and the.",
+  alternates: { canonical: "https://heat-exchanger-ndt.vercel.app/tubes" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

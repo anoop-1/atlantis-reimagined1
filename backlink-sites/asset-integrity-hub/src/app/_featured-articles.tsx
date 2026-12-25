@@ -13,17 +13,17 @@ export default function FeaturedArticles() {
         <a href="/blog" className="text-sm text-blue-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/blog/risk-based-inspection-vs-time-based-which-cuts-cost-more" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/blog/damage-mechanism-review-dmr-step-by-step" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2024-09-30</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Risk-Based Inspection vs Time-Based Inspection: Which Cuts Cost More?</div>
           <div className="mt-2 text-sm text-gray-600">Risk-Based Inspection vs Time-Based: Which Cuts Cost More?</div>
         </a>
-        <a href="/blog/building-an-asset-integrity-management-system-12-month-roadmap" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/blog/measuring-asset-integrity-kpis-that-actually-matter" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2025-01-15</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Building an Asset Integrity Management System: A 12-Month Roadmap</div>
           <div className="mt-2 text-sm text-gray-600">Building an Asset Integrity Management System: A 12-Month Roadmap</div>
         </a>
-        <a href="/blog/fitness-for-service-api-579-when-to-use-which-level" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/blog/damage-mechanism-review-dmr-step-by-step" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2025-05-22</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Fitness-for-Service (API 579): When to Use Level 1, 2, or 3 Assessment</div>
           <div className="mt-2 text-sm text-gray-600">Fitness-for-Service (API 579): When to Use Level 1, 2, or 3</div>
@@ -53,12 +53,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Turnaround Readiness Review: What Matters in the Final 30-Day Window</div>
           <div className="mt-2 text-sm text-gray-600">Turnaround Readiness Review: What Matters in the Final 30-Day Window</div>
         </a>
-        <a href="/blog/integrity-management-software-pitfalls-buyers-miss" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/blog/inspection-data-quality-when-it-quietly-fails-rbi" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2026-03-04</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Integrity Management Software: Five Pitfalls Buyers Almost Always Miss</div>
           <div className="mt-2 text-sm text-gray-600">Integrity Management Software: Five Pitfalls Buyers Almost Always Miss</div>
         </a>
-        <a href="/blog/closing-the-loop-from-ndt-finding-to-integrity-action" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/blog/inspection-data-quality-when-it-quietly-fails-rbi" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2026-05-09</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Closing the Loop: From an NDT Finding to a Recorded Integrity Action</div>
           <div className="mt-2 text-sm text-gray-600">Closing the Loop: From an NDT Finding to a Recorded Integrity Action</div>

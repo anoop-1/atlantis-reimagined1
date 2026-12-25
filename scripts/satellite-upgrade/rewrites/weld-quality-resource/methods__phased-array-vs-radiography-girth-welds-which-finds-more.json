@@ -1,0 +1,107 @@
+{
+  "site": "weld-quality-resource",
+  "path": "/methods/phased-array-vs-radiography-girth-welds-which-finds-more",
+  "title": "Phased Array vs Radiography on Girth Welds Compared",
+  "description": "Which finds more girth weld flaws, phased array or radiography? Compare by flaw type, bevel angle, wall and access, with worked beam and contrast examples.",
+  "h1": "Phased array or radiography on girth welds: which one finds the flaws you have?",
+  "summary": "Neither method finds more flaws in every weld. Phased array ultrasonic testing is stronger on cracks and lack of fusion, and it measures depth. Radiography is stronger on porosity, slag and root shape, and it gives a picture that is easy to review. Choose from the welding process, bevel, wall, material and the acceptance rules that apply.",
+  "offer": "inspection",
+  "handoff": "Seek a qualified ultrasonic examiner when the bevel, material or wall falls outside the technique already proven on site, or when a written scan plan must be shown to work before radiography is dropped.",
+  "sections": [
+    {
+      "heading": "Answer the question by flaw, not by method",
+      "html": "<p>The reader here is a project or QA engineer choosing how to examine circumferential pipe welds. The useful question is \"which flaw would hurt this line, and which method sees it?\" A sharp planar flaw at the bevel is far more serious than a scatter of small pores. If the welding process tends to leave bevel flaws, a method that looks straight along the pipe wall is a weak choice.</p><table><caption>Detection by flaw type in a carbon steel butt weld</caption><thead><tr><th>Flaw</th><th>Phased array</th><th>Radiography</th><th>Why</th></tr></thead><tbody><tr><td>Side wall lack of fusion</td><td>Strong when the beam meets the bevel square on</td><td>Weak unless the beam lines up with the bevel</td><td>Thin, smooth and tilted</td></tr><tr><td>Lack of inter-run fusion</td><td>Moderate</td><td>Poor</td><td>Lies nearly flat between beads</td></tr><tr><td>Crack along the weld</td><td>Strong with the right angle</td><td>Depends on tilt and opening</td><td>Tight, may be branched</td></tr><tr><td>Crack across the weld</td><td>Only with a dedicated scan</td><td>Moderate if open and aligned</td><td>Runs parallel to normal ultrasonic beams</td></tr><tr><td>Scattered porosity</td><td>Weak to moderate, hard to size</td><td>Strong</td><td>Round pores return little sound</td></tr><tr><td>Slag line</td><td>Moderate to strong</td><td>Strong</td><td>Has volume and length</td></tr><tr><td>Incomplete root penetration</td><td>Strong</td><td>Strong</td><td>Clear geometry for both</td></tr><tr><td>Root concavity or burn-through</td><td>Hard to separate from normal root signals</td><td>Strong</td><td>Shape shows as density change</td></tr></tbody></table><p>US nuclear research programmes run at Pacific Northwest National Laboratory have studied ultrasonic testing in place of radiography for piping welds. They are useful reading because they compare methods on welds with known flaws. Read the test conditions before you borrow a conclusion, since wall, material and flaw set all affect the result.</p>"
+    },
+    {
+      "heading": "Why tilt defeats a radiograph",
+      "html": "<p>A radiograph records how much metal the rays pass through. A crack does not absorb anything. It shows only because the ray crosses a small gap of missing metal. How long that path is depends on tilt.</p><p>Take a fusion flaw with a face opening of 0.1 mm and a height of 4 mm in a 20 mm wall. The figures are illustrative.</p><table><caption>Example: missing metal seen by a ray through a thin planar flaw</caption><thead><tr><th>Tilt between ray and flaw face</th><th>Path through the gap</th><th>Share of a 20 mm wall</th></tr></thead><tbody><tr><td>0 degrees, in line</td><td>4.0 mm</td><td>20 percent</td></tr><tr><td>30 degrees, a common bevel</td><td>0.1 / sin 30 = 0.2 mm</td><td>1 percent</td></tr><tr><td>90 degrees, flat to the ray</td><td>0.1 mm</td><td>0.5 percent</td></tr><tr><td>Spherical pore, 1.5 mm across</td><td>1.5 mm</td><td>7.5 percent</td></tr></tbody></table><p>The pore wins easily, even though it matters less. At 30 degrees the fusion flaw changes the thickness by one percent, spread over a blurred strip. Film quality indicators may be perfectly visible on the same shot. Good image quality proves the exposure was good; it does not prove that a tilted flaw would appear.</p>"
+    },
+    {
+      "heading": "Why the scan plan decides the ultrasonic result",
+      "html": "<p>Phased array uses a probe with many small elements fired in sequence. The timing steers and focuses the beam, so one probe sweeps through a range of angles. The scan plan is a drawing that shows where those angles go inside the weld.</p><p>Beams reflect best from a surface they meet at right angles. A bevel face that leans 30 degrees from vertical is met squarely by a 60-degree beam. In a 20 mm wall, half a skip at 60 degrees covers 20 x tan 60 = 34.6 mm along the surface, and a full skip covers 69.3 mm. Those distances tell you how far back the probe must sit, and whether a nearby flange or elbow stops it.</p><p>Now narrow the bevel to 5 degrees, as on some mechanised pipeline joints. A square hit would need an 85-degree beam, which ordinary shear waves cannot give usefully. The answer is a tandem set-up, where one group of elements sends and another receives, or zoned probes built for that bevel. A standard sector scan copied from a 30-degree job may cross the weld, colour the screen and still miss the bevel.</p><h3>What to demand in a scan plan</h3><ul><li>Bevel drawing as welded, not only as designed.</li><li>Focal laws, angles, probe position and coverage from both sides.</li><li>Heat-affected zone included, with the width stated.</li><li>Treatment of the near-surface and cap region, where a blind area often sits.</li><li>A separate approach for flaws across the weld.</li><li>Reference reflectors and the block's thickness and curvature.</li></ul>"
+    },
+    {
+      "heading": "Time-of-flight diffraction fills some gaps",
+      "html": "<p>Time-of-flight diffraction, or TOFD, uses signals from the tips of a flaw. It is less sensitive to tilt than reflected-beam methods and measures height well. It has weak areas close to both surfaces. Pairing it with phased array is popular because each covers part of what the other lacks. Two methods also create two data sets, so the procedure must say what happens when they disagree.</p>"
+    },
+    {
+      "heading": "Compare the practical side",
+      "html": "<table><caption>Site conditions that push the choice one way</caption><thead><tr><th>Condition</th><th>Leans to phased array</th><th>Leans to radiography</th></tr></thead><tbody><tr><td>Radiation area cannot be cleared</td><td>Yes</td><td>No</td></tr><tr><td>Both faces of the weld need contact access</td><td>Needs probe room beside the weld</td><td>Needs access for source and film</td></tr><tr><td>Coarse-grained austenitic weld</td><td>Special technique and proof needed</td><td>Often simpler</td></tr><tr><td>Very thin wall</td><td>Near-field and geometry problems grow</td><td>Good</td></tr><tr><td>Heavy wall</td><td>Good, with depth information</td><td>Long exposure, lower contrast</td></tr><tr><td>Rough cap or spatter beside the weld</td><td>Poor coupling, lost data</td><td>Little effect</td></tr><tr><td>Liquid-filled pipe</td><td>Possible with care</td><td>Contrast drops sharply</td></tr><tr><td>Flaw height needed for an engineering decision</td><td>Yes</td><td>Not directly</td></tr><tr><td>Permanent image for a mixed audience</td><td>Data file needs trained readers</td><td>Image is easier to review</td></tr></tbody></table><p>Radiography brings licensing, exclusion zones and source control. Phased array brings examiner skill, data files and longer set-up. A crew that welds thirty identical joints a day suits phased array well. A shop with six different bevels, two alloys and one flange per spool may spend more time on calibration blocks than on scanning.</p>"
+    },
+    {
+      "heading": "Acceptance criteria can change the count",
+      "html": "<p>Suppose the same weld is examined both ways. Radiography reports one porosity cluster. Phased array reports two short fusion flaws. \"Which finds more\" now has no meaning until someone applies the rules.</p><p>Workmanship criteria usually judge length and type. Some codes also allow ultrasonic criteria based on height and length together, sometimes with limits drawn from fracture analysis. The same flaw might fail one table and pass the other. For that reason, a change of method is a contract matter. Before the switch, get written answers to four points.</p><ol><li>Does the construction code allow ultrasonic examination in place of radiography for this thickness and material?</li><li>Which acceptance table goes with it?</li><li>What demonstration on flawed samples is required, and who witnesses it?</li><li>What qualification must the examiner and the data analyst hold?</li></ol><p>The <a href=\"/guides/weld-acceptance-document-map\">acceptance document map</a> is a useful place to record those answers. Never apply a radiographic acceptance table to phased array signals because the numbers happen to be handy.</p>"
+    },
+    {
+      "heading": "Prove the technique on your own weld",
+      "html": "<p>A demonstration block should share the pipe's material, wall, curvature and bevel. Put flaws where the welding process would put them. For a gas metal arc weld, that means bevel face and inter-run fusion flaws. For a manual root, add missed penetration and a short crack.</p><p>Ask the examiner to scan the sample without knowing the flaw positions. Then compare calls, misses and false calls with the known list. Section one or two flaws if there is doubt over the true size. Keep the raw data, because it becomes the reference for judging production scans.</p><p>Example: a sample holds ten flaws. The scan reports eight of them and two signals where nothing exists. That is 8 out of 10 detected, plus two false calls. With so few flaws, this does not establish a probability of detection. It shows that the technique can work, and it points to which two flaws need a better angle.</p>"
+    },
+    {
+      "heading": "Use each method to check the other",
+      "html": "<p>A hybrid plan is often better than loyalty to one method. During the first production joints, examine a small group both ways and study the differences. If radiography shows pores that phased array ignored, decide whether they matter. If phased array finds bevel flaws that film did not show, look at the welding before you argue about the method.</p><p>Records should keep the comparison honest. Use the same zero point and direction for both, so that a flaw at 312 mm clockwise means the same place on film and on the scan. State the pipe surface used for the measurement, since outside and inside arc lengths differ. A flaw logged at 312 mm on one report and 288 mm on another may be a single flaw seen from two surfaces.</p>"
+    },
+    {
+      "heading": "What to do with a reported flaw",
+      "html": "<p>Hold the joint and check the call before the grinder starts. For an ultrasonic call, repeat the scan by hand from both sides and mark position, depth and length on the pipe. For a radiographic call, look at the pipe surface at that point, because a cap undercut or spatter mark can explain an image.</p><p>Excavate to the reported depth plus a small margin, then confirm the flaw is gone with a surface method. Write down what was seen in the groove: slag, a smooth unfused face, a pore or nothing at all. After the refill, use the same volumetric method and settings again. These notes turn each repair into evidence about how well the method is calling flaws.</p>"
+    },
+    {
+      "heading": "Honest limits on both sides",
+      "html": "<p>Phased array will not read well through loose paint, heavy scale or a rough cap edge. It can miss flaws in shadow behind a mismatch, and high-low at the root produces signals that look like missed penetration. Results lean heavily on the analyst.</p><p>Radiography cannot give flaw depth in a normal single shot. It struggles with laminar flaws and tight, tilted cracks. A clear film does not show that the weld is free from cracks.</p><p>Neither method reads toughness, hardness or residual stress. Neither replaces a visual check at fit-up, when misalignment and bevel errors can still be corrected with a grinder rather than a cut-out. If the line has already leaked or contains a known crack, sizing for a run-or-repair decision is a job for a specialist examiner and the owner's integrity engineer.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can phased array fully replace radiography on pipe welds?",
+      "a": "Sometimes, when the construction code and the owner allow it and a suitable procedure has been demonstrated. Permission often depends on thickness, material and recorded data. Check the edition in force for the project, because these rules have changed over the years."
+    },
+    {
+      "q": "Why does phased array report more rejects at the start of a project?",
+      "a": "It may be finding planar flaws that were not visible before, or the threshold may be set too sensitively. Compare a few calls by sectioning or careful excavation. The answer tells you whether to change the welding or the technique."
+    },
+    {
+      "q": "Is phased array better than ordinary angle-beam testing?",
+      "a": "It covers more angles in one pass and stores an image, which helps review. The physics is the same, so a badly planned array scan can be worse than a careful manual one with the right probe."
+    },
+    {
+      "q": "Which method suits thin small-bore pipe?",
+      "a": "Radiography is often simpler there. Low-profile array probes can work on small diameters, but the lower thickness limit must be shown on a matching block instead of taken from a brochure."
+    },
+    {
+      "q": "Does digital radiography fix the tilt problem?",
+      "a": "No. It may improve contrast, speed and viewing, but the ray still has to cross enough missing metal. Changing the beam angle helps more than changing the detector."
+    },
+    {
+      "q": "What should be kept in the final record?",
+      "a": "Keep the raw data or image, the procedure and revision, calibration, scan plan, zero point, coverage gaps, examiner identity, every relevant indication and the acceptance table used. A pass result without the coverage statement is incomplete."
+    }
+  ],
+  "related": [
+    "/guides/repair-reexamination-evidence-chronology",
+    "/methods/duplex-stainless-weld-inspection-watchouts",
+    "/guides/weld-acceptance-document-map"
+  ],
+  "references": [
+    {
+      "label": "US Nuclear Regulatory Commission, NUREG/CR-7204, ultrasonic testing in lieu of radiography for carbon steel piping",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/nuregs/contract/cr7204/index.html"
+    },
+    {
+      "label": "Pacific Northwest National Laboratory, phased array in lieu of radiography for acceptance of carbon steel piping welds",
+      "url": "https://www.pnnl.gov/publications/using-phased-array-ultrasonic-testing-lieu-radiography-acceptance-carbon-steel-piping"
+    },
+    {
+      "label": "OSTI, An empirical study on ultrasonic testing in lieu of radiography for nuclear power plants",
+      "url": "https://www.osti.gov/biblio/1111244"
+    },
+    {
+      "label": "TWI, evaluation of phased array and laser optical techniques for root and hot pass inspection",
+      "url": "https://twi-global.com/technical-knowledge/published-papers/evaluation-of-ultrasonic-phased-array-and-laser-optical-techniques-for-inspection-of-the-root-and-hot-pass-in-girth-welds"
+    }
+  ],
+  "queries": [
+    "phased array vs radiography girth welds",
+    "PAUT in lieu of RT",
+    "does phased array find more defects than radiography",
+    "lack of fusion radiography vs ultrasonic"
+  ]
+}

@@ -13,17 +13,17 @@ export default function FeaturedArticles() {
         <a href="/reviews" className="text-sm text-emerald-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/reviews/epoch-6lt-vs-epoch-650-real-world-comparison" className="block p-4 bg-white border border-gray-200 rounded hover:border-emerald-500 hover:shadow transition">
+        <a href="/reviews/calibration-blocks-buying-guide-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-emerald-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-emerald-600">2024-10-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Epoch 6LT vs Epoch 650: A Real-World Comparison for Field UT</div>
           <div className="mt-2 text-sm text-gray-600">Epoch 6LT vs Epoch 650: A Real-World Comparison for Field UT</div>
         </a>
-        <a href="/reviews/omniscan-x3-vs-x3-64-which-channel-count-fits" className="block p-4 bg-white border border-gray-200 rounded hover:border-emerald-500 hover:shadow transition">
+        <a href="/reviews/phased-array-probe-buying-guide-frequency-and-aperture" className="block p-4 bg-white border border-gray-200 rounded hover:border-emerald-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-emerald-600">2025-03-08</div>
           <div className="mt-1 text-base font-semibold text-gray-900">OmniScan X3 vs X3 64: Which Channel Count Actually Fits Your Work?</div>
           <div className="mt-2 text-sm text-gray-600">OmniScan X3 vs X3 64: Which Channel Count Actually Fits Your Work?</div>
         </a>
-        <a href="/reviews/crawler-vs-handheld-aut-for-pipeline-girths" className="block p-4 bg-white border border-gray-200 rounded hover:border-emerald-500 hover:shadow transition">
+        <a href="/reviews/phased-array-probe-buying-guide-frequency-and-aperture" className="block p-4 bg-white border border-gray-200 rounded hover:border-emerald-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-emerald-600">2025-08-12</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Crawler vs Handheld AUT for Pipeline Girth Welds</div>
           <div className="mt-2 text-sm text-gray-600">Crawler vs Handheld AUT for Pipeline Girth Welds</div>
@@ -38,7 +38,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Digital RT Detectors: Flat Panel vs Line Scan in 2026</div>
           <div className="mt-2 text-sm text-gray-600">Digital RT Detectors: Flat Panel vs Line Scan in 2026</div>
         </a>
-        <a href="/reviews/rt-source-projector-comparison-iridium-vs-selenium" className="block p-4 bg-white border border-gray-200 rounded hover:border-emerald-500 hover:shadow transition">
+        <a href="/reviews/digital-rt-detectors-flat-panel-vs-line-scan" className="block p-4 bg-white border border-gray-200 rounded hover:border-emerald-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-emerald-600">2025-05-25</div>
           <div className="mt-1 text-base font-semibold text-gray-900">RT Source Projector Comparison: Iridium-192 vs Selenium-75</div>
           <div className="mt-2 text-sm text-gray-600">RT Source Projector Comparison: Iridium-192 vs Selenium-75</div>
@@ -53,7 +53,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Magnetic Particle Yoke vs Prod vs Coil: Real-World Comparison</div>
           <div className="mt-2 text-sm text-gray-600">Magnetic Particle Yoke vs Prod vs Coil: Real-World Comparison</div>
         </a>
-        <a href="/reviews/thermal-imaging-cameras-for-industrial-ndt-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-emerald-500 hover:shadow transition">
+        <a href="/reviews" className="block p-4 bg-white border border-gray-200 rounded hover:border-emerald-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-emerald-600">2026-02-28</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Thermal Imaging Cameras for Industrial NDT in 2026</div>
           <div className="mt-2 text-sm text-gray-600">Thermal Imaging Cameras for Industrial NDT in 2026</div>

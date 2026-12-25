@@ -1,0 +1,111 @@
+{
+  "site": "construction-ndt-guide",
+  "path": "/practice/post-fire-concrete-inspection-strategy",
+  "title": "Post-Fire Concrete Inspection: Survey Order, Tests and Limits",
+  "description": "How to inspect concrete after a fire: making it safe, zoning the damage, reading colour, using hammer and velocity tests, and coring for depth.",
+  "h1": "Inspecting concrete after a fire: from first entry to repair depth",
+  "summary": "After a fire, make the structure safe, map the damage in zones before cleaning, then measure how deep the heat went. Colour change in cores, sounding, rebound hammer and ultrasonic pulse velocity each show part of that depth. Compare every heated member with an unheated twin. The structural engineer uses the depth and the steel condition to decide on repair, strengthening or removal.",
+  "offer": "consulting",
+  "handoff": "Outside assistance is worth arranging when several test firms work under different insurers, when the survey plan must be agreed before evidence is cleaned away, or when test reports need one consistent review.",
+  "sections": [
+    {
+      "heading": "First 48 hours: what may be done and what must wait",
+      "html": "<p>This plan is written for the person coordinating the survey: an owner’s engineer, a loss adjuster’s technical adviser or a contractor’s quality manager. The pressure is to clean up fast. Cleaning too soon destroys the best evidence of temperature.</p><ol><li>Wait for the fire service and the structural engineer to release each area. Concrete can shed pieces for days after cooling, and hot spots in debris can restart.</li><li>Prop or fence off members with large sags, open shear cracks, exposed main bars or crushed columns. Never test from beneath an unpropped slab in doubt.</li><li>Check for asbestos, lead paint and burnt plastics before disturbing soot. Burning PVC releases hydrogen chloride, which settles on concrete and steel as an acid residue.</li><li>Photograph everything where it lies: melted fittings, charred timber, warped steel, fallen ceiling tiles.</li><li>Take samples of soot-covered surfaces before washing if chloride contamination is possible.</li><li>Only then clean a trial strip on each member so that colour and cracking can be seen.</li></ol><p>Water is part of the damage. Hoses cool hot concrete suddenly, which adds cracking. Water also fills hollow-core units and ducts, and that load stays after the fire is out.</p>"
+    },
+    {
+      "heading": "Let the debris tell you the temperature",
+      "html": "<p>Fire surveys start with a rough temperature map. Everyday materials act as markers, because each softens or melts at a known point. Aluminium melts at about 660 °C and copper at about 1,085 °C. A melted aluminium window frame next to intact copper pipe therefore brackets the local gas temperature.</p><p>Three cautions apply. These are temperatures of the object, not of the concrete core. Alloys melt over a range that can sit well below the pure metal. And items fall, so a melted lamp on the floor may have been heated at ceiling level. Use at least two markers per zone and plot them on the floor plan.</p><table><caption>Zone the building before choosing tests</caption><thead><tr><th>Zone</th><th>What is visible</th><th>Purpose of testing there</th></tr></thead><tbody><tr><td>A: smoke only</td><td>Soot, paint intact</td><td>Provides the unheated reference for the rest</td></tr><tr><td>B: surface heating</td><td>Paint gone, fine cracking, little spalling</td><td>Confirm that heat stayed within the cover</td></tr><tr><td>C: deep heating</td><td>Spalling, colour change, some bars exposed</td><td>Measure depth of damage and test steel</td></tr><tr><td>D: distress</td><td>Sagging, buckled bars, wide cracks, crushed areas</td><td>Usually none until propped; the engineer decides whether to keep the member</td></tr></tbody></table>"
+    },
+    {
+      "heading": "Reading colour in heated concrete",
+      "html": "<p>Colour is the simplest depth gauge, because heat leaves a permanent change in many concretes. A paper by Hager in <em>Fire Technology</em> gives ranges that are widely quoted in surveys.</p><table><caption>Colour change reported for heated concrete (Hager, Fire Technology)</caption><thead><tr><th>Approximate temperature</th><th>What may be seen</th><th>Reason</th></tr></thead><tbody><tr><td>About 250 to 300 °C</td><td>First clear change in iron-bearing aggregate</td><td>Oxidation of iron minerals</td></tr><tr><td>300 to 600 °C</td><td>Pink to red in siliceous aggregate such as quartz or flint</td><td>Same reaction, developed</td></tr><tr><td>600 to 900 °C</td><td>Whitish grey cement paste</td><td>Breakdown of the paste</td></tr><tr><td>900 to 1,000 °C</td><td>Buff</td><td>Advanced alteration</td></tr><tr><td>Around 700 °C and above, limestone or dolomite</td><td>Whitening</td><td>Carbonate aggregate decomposes</td></tr></tbody></table><p>Pink is useful to engineers because it marks concrete that has reached roughly the level at which strength loss starts to matter. But the absence of pink proves nothing. Limestone, igneous and lightweight aggregates may show little red at any temperature. Some aggregates are naturally pink. Compare with a core from Zone A, from the same pour, under the same light.</p><p>The same paper makes the wider point that colour does not measure strength and should be used alongside other techniques.</p>"
+    },
+    {
+      "heading": "Surface tests: quick, comparative, easily misread",
+      "html": "<p>Hammer tapping comes first. A dull or hollow sound marks loose cover, and a ring marks sound concrete. It costs nothing and sets out where instruments should go.</p><ul><li><strong>Rebound hammer.</strong> A spring-driven mass strikes the surface and the rebound is recorded. It senses the outer few centimetres at most. On fire-damaged concrete use it only to compare like with like: same member type, same direction, same surface finish. Spalled faces give erratic numbers. Drying and carbonation can harden the skin while weaker material lies beneath.</li><li><strong>Drilling resistance.</strong> The effort needed to drill is logged against depth. Soft, heated concrete drills easily, then resistance climbs to a plateau. The start of the plateau estimates the damaged depth. Hitting aggregate makes the trace jagged, so average several holes.</li><li><strong>Pull-off test.</strong> A disc glued to the prepared surface is pulled until it breaks. Repeated after each stage of removal, it shows whether the surface left is strong enough to carry a repair.</li></ul><p>Do not convert any of these readings to compressive strength with the chart supplied with the instrument. Those charts were drawn from undamaged concrete. The reasons are set out in <a href=\"/practice/concrete-strength-with-rebound-hammer-vs-ut-velocity\">rebound hammer and pulse velocity for strength</a>.</p>"
+    },
+    {
+      "heading": "Ultrasonic velocity can estimate damaged depth",
+      "html": "<p>Ultrasonic pulse velocity, or UPV, times a sound pulse between two probes. Heating dries and micro-cracks the paste, and the pulse slows. Through a column the result is an average of poor skin and good core, so a modest drop may hide a badly heated face.</p><p>For a slab reached from one side, place both probes on the same face and increase the spacing step by step. At short spacing the pulse travels in the damaged layer. Beyond a certain distance it arrives sooner by diving into the faster concrete below. On a plot of time against distance the slope changes at that crossover.</p><table><caption>Example: depth of a slow layer from a surface velocity profile (illustrative)</caption><thead><tr><th>Quantity</th><th>Value</th></tr></thead><tbody><tr><td>Velocity in damaged layer</td><td>2.6 km/s</td></tr><tr><td>Velocity in sound concrete</td><td>4.3 km/s</td></tr><tr><td>Crossover distance from the plot</td><td>180 mm</td></tr><tr><td>Depth = half the crossover × √[(4.3 − 2.6) ÷ (4.3 + 2.6)]</td><td>90 × 0.496 = 45 mm</td></tr></tbody></table><p>Heat damage fades gradually, not in a neat layer, so 45 mm is a working figure to compare with cores. The method fails where loose skin breaks contact, where cracks cross the line and where bars run along it. Moisture from hoses also raises velocity and flatters the result. Wait for the surface to dry, or test reference areas that were wetted as well.</p>"
+    },
+    {
+      "heading": "Cores give depth; plan each one",
+      "html": "<p>Cores carry the weight of the decision. Take them full depth through the heated face where the engineer permits it, avoiding bars and all stressed steel.</p><ol><li>Photograph the core wet and dry against a scale and a colour card, heated face marked.</li><li>Measure the depth of each colour band and the depth of cracks lying parallel to the surface.</li><li>Cut slices for petrography. A petrographer looks at paste and aggregate under a microscope and can place the heat boundary much more closely than the eye.</li><li>Test compressive strength on the inner, unaffected length only, or state clearly that the sample included damaged concrete.</li><li>Where PVC burned, measure chloride in thin slices from the surface inward.</li><li>Repeat every step on at least one Zone A core.</li></ol><p>Strength tests on heated cores can mislead in the reassuring direction. The outer layer often breaks away during coring, and the piece that survives to be tested is the good part. Log the lost length.</p>"
+    },
+    {
+      "heading": "Reinforcement and prestressing steel",
+      "html": "<p>Steel loses strength while hot and recovers some or most of it when it cools. How much depends on how the steel was made and how hot it became. Hot-rolled bar usually recovers well from moderate heating. Cold-worked bar and prestressing wire owe their strength to processing that heat undoes, so their loss can be permanent at lower temperatures.</p><ul><li>Plot the bar depth on the same section as the pink boundary. A bar well behind it was probably protected; a bar in front of it, or exposed by spalling, needs testing.</li><li>Portable hardness testing on cleaned bars compares heated with unheated bars of the same type. It screens; it does not replace a tensile test.</li><li>Cut tensile samples only where the engineer selects them and after propping.</li><li>Look for bars that have buckled between links, and for loss of bond along the bar.</li><li>Treat any fire near prestressed units as an engineer’s matter from the first day. Besides strength, the prestress itself may have relaxed, and that leaves no colour.</li></ul><p>Position of the steel can be confirmed with a cover meter, though not through loose, delaminated cover. See <a href=\"/structural/rebar\">rebar detection</a>.</p>"
+    },
+    {
+      "heading": "From damaged depth to a repair sketch",
+      "html": "<p>Take a beam 300 mm wide and 600 mm deep, heated on both sides and the soffit. Cores and velocity work agree on a damaged depth of 22 mm. Design cover to the links is 40 mm.</p><table><caption>Example: section left after removing 22 mm (illustrative)</caption><thead><tr><th>Item</th><th>Calculation</th><th>Result</th></tr></thead><tbody><tr><td>Original area</td><td>300 × 600</td><td>180,000 mm²</td></tr><tr><td>Width left</td><td>300 − 2 × 22</td><td>256 mm</td></tr><tr><td>Depth left</td><td>600 − 22</td><td>578 mm</td></tr><tr><td>Area left</td><td>256 × 578</td><td>147,968 mm²</td></tr><tr><td>Share of original</td><td>147,968 ÷ 180,000</td><td>82%</td></tr><tr><td>Cover left before repair</td><td>40 − 22</td><td>18 mm</td></tr></tbody></table><p>The arithmetic scopes the work: how much to break out, how much cover to rebuild, how long the props stay. It is not a capacity check. Capacity depends on the steel, the position of the loss, bond and the load the member must carry during repair. That assessment is made by the structural engineer.</p><p>Fire resistance has to be restored too. Eighteen millimetres of remaining cover may carry load on the day, yet fall short for the next fire and for durability.</p>"
+    },
+    {
+      "heading": "Setting up the test schedule",
+      "html": "<table><caption>A survey schedule for one fire-affected floor (example quantities; adjust to size and variability)</caption><thead><tr><th>Step</th><th>Where</th><th>Example effort</th></tr></thead><tbody><tr><td>Visual and tapping survey</td><td>Every member, every face reachable</td><td>100% of the floor</td></tr><tr><td>Rebound and velocity comparison</td><td>Each member type in Zones A, B and C</td><td>Same grid on all, with at least one Zone A twin</td></tr><tr><td>Drilling resistance</td><td>Zones B and C</td><td>3 holes per tested face</td></tr><tr><td>Cores with petrography</td><td>Boundary of B and C, worst of C, reference in A</td><td>6 to 8</td></tr><tr><td>Steel hardness, then tensile</td><td>Exposed or shallow bars in C, reference in A</td><td>Chosen by the engineer</td></tr><tr><td>Pull-off</td><td>After breakout</td><td>Each prepared repair area</td></tr></tbody></table><p>Put the cores on the boundary between zones, where the answer is unknown. Coring only the blackest area confirms what everyone can already see. Agree the schedule in writing with every party that will rely on it before drilling starts, since locations are lost after repair.</p>"
+    },
+    {
+      "heading": "Limits to state in the report",
+      "html": "<p>Say what remains open. Tests at selected points cannot prove that every hidden face is sound. Restraint is another gap: a floor that expanded in the fire may have pushed columns or cracked walls well outside the burnt area, so walk the floors above, below and beside it. A level and plumb survey picks up movement that no concrete test will show.</p><p>File the zone plan, raw readings, core log, photographs and chain of custody together. The report should give measured depth, method, location and uncertainty, and leave the verdict on each member to the engineer. Basic methods are introduced under <a href=\"/structural/concrete\">concrete NDT</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does pink concrete always have to be removed?",
+      "a": "Not automatically. Pink suggests that the concrete reached roughly 300 °C or more, if the aggregate is one that turns pink. The engineer decides on removal from depth, strength, bond and the job the member does."
+    },
+    {
+      "q": "Can a rebound hammer prove that concrete survived a fire?",
+      "a": "No. It compares surface hardness. A similar reading to an unheated member is encouraging, but it says little about concrete deeper than the skin or about the steel."
+    },
+    {
+      "q": "How long after the fire should testing start?",
+      "a": "Documentation starts as soon as entry is safe. Instrument tests follow once surfaces are cleaned and dry. Some cracking and spalling develops over days, so repeat the visual survey after about a week."
+    },
+    {
+      "q": "What if the concrete never changes colour?",
+      "a": "Use petrography, drilling resistance and velocity profiles, and compare with unheated cores. Many aggregates show weak colour change, so lack of colour cannot be read as lack of heat."
+    },
+    {
+      "q": "Should steelwork in the building be inspected as well?",
+      "a": "Yes. Check straightness, connections, bolts and fire protection. High-strength bolts may have lost strength through heating even if they look intact, so the engineer may ask for samples."
+    },
+    {
+      "q": "Can radar map fire damage?",
+      "a": "It can show delamination and changes in moisture, and it helps to locate bars and tendons before coring. It is not a direct measure of strength loss."
+    },
+    {
+      "q": "Who signs off reuse of the building?",
+      "a": "The structural engineer and, where the law requires, the building authority. Test firms report measurements and their limits."
+    }
+  ],
+  "related": [
+    "/practice/concrete-strength-with-rebound-hammer-vs-ut-velocity",
+    "/structural/concrete",
+    "/methods/upv"
+  ],
+  "references": [
+    {
+      "label": "Hager, Colour Change in Heated Concrete, Fire Technology",
+      "url": "https://link.springer.com/article/10.1007/s10694-012-0320-7"
+    },
+    {
+      "label": "Commonwealth of Massachusetts: Post-Fire Damage Inspection of Concrete Structures, final report",
+      "url": "https://www.mass.gov/doc/post-fire-damage-inspection-of-concrete-structures-final-report/download"
+    },
+    {
+      "label": "Government of British Columbia: Post-Fire Bridge Assessment Procedures, April 2018",
+      "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/natural-resource-use/resource-roads/bridge-design-construction/guidelines-and-procedures/post-fire_bridge_assessment_procedures_april_2018.pdf"
+    },
+    {
+      "label": "Iowa DOT: Bridges Subjected to Fire, research summary",
+      "url": "https://publications.iowa.gov/45297/1/Iowa%20DOT%20Research%20Solutions%20-%2020-SPR2-003%20-%20Bridges%20Subjected%20to%20Fire.pdf"
+    }
+  ],
+  "queries": [
+    "post fire concrete inspection",
+    "fire damaged concrete assessment tests",
+    "concrete colour change after fire",
+    "how to test concrete after a fire"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+ "site": "power-generation-ndt",
+ "path": "/plant/hrsg-tube-inspection-for-combined-cycle-plants",
+ "title": "HRSG Tube Inspection: Access, Methods and What to Record",
+ "description": "How to inspect HRSG tubes you mostly cannot touch: where damage sits, what borescopes and ultrasonics can reach, tube sampling and deposit limits.",
+ "h1": "HRSG tube inspection when most of the tubes are out of reach",
+ "summary": "Most tubes in a heat recovery steam generator are finned, tightly packed and unreachable, so inspect the places that can be reached and that fail first. Look at the outer rows, tube-to-header welds and bowed tubes from the gas side. Send a borescope into the evaporators, measure wall at headers and risers, and cut a tube sample to weigh deposits.",
+ "offer": "inspection",
+ "handoff": "Bring in help before the outage if the plant has no borescope operator who has entered evaporator tubes through a drum or header, or no procedure for ultrasonic testing of Grade 91 welds. Send the general arrangement drawing and header sections with the request.",
+ "sections": [
+  {
+   "heading": "What a combined-cycle maintenance engineer can really inspect",
+   "html": "<p>A heat recovery steam generator (HRSG) takes exhaust from a gas turbine and makes steam in several pressure stages. Its tubes sit in harps: rows of vertical or horizontal finned tubes welded into headers at each end. Once the modules are assembled, only the first and last rows of each bundle are easy to see. The rows between them are behind fins.</p><p>That single fact shapes the inspection. The scope is a list of openings and what can be learned through each one. It is not a percentage of tubes. An honest report also says which bundles nobody has seen.</p><table><caption>What each access point gives you</caption><thead><tr><th>Way in</th><th>What you can check</th><th>What stays hidden</th></tr></thead><tbody><tr><td>Gas-side crawl spaces between modules</td><td>Bowed tubes, fin damage, baffles, tube ties, outer tube-to-header welds</td><td>Middle rows and the far side of every tube</td></tr><tr><td>Drums</td><td>Cyclones, baffles, riser and downcomer ends, first length of evaporator tubes by borescope</td><td>Tubes that enter lower headers only</td></tr><tr><td>Header hand-holes or cut caps</td><td>Header bore, tube holes, ligaments between holes, lower tube ends</td><td>Anything past a tight bend or a thermal sleeve</td></tr><tr><td>Cut tube</td><td>Full length of that tube and the header it opens into</td><td>All its neighbours</td></tr><tr><td>Outside the casing</td><td>Header stubs, link pipes, drains and risers for wall thickness</td><td>Tubes inside the gas path</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Which damage to expect in which section",
+   "html": "<p>A review by one engineering firm of about 24 years of failure investigations at more than 100 sites put fatigue first at 23 percent and corrosion of all kinds at 19 percent. Creep, tensile overload and fabrication defects were 12 percent each, and flow-accelerated corrosion 9 percent. Hot-end tubes made up nearly half of the failures. These are the cases that one firm was asked to study, so use them for order of importance and not as a prediction for your unit.</p><table><caption>Damage by HRSG section</caption><thead><tr><th>Section</th><th>Typical damage</th><th>Why it happens there</th></tr></thead><tbody><tr><td>Reheater and HP superheater</td><td>Bowed tubes, cracked tube-to-header welds, creep</td><td>Spray water or condensate cools some tubes while others stay hot</td></tr><tr><td>Rows just after duct burners</td><td>Overheating, scaled fins</td><td>Flame length or gas flow is uneven</td></tr><tr><td>HP evaporator</td><td>Under-deposit corrosion, hydrogen damage</td><td>Iron from the feedwater settles where heat input is highest</td></tr><tr><td>LP and IP evaporators, risers and drums</td><td>Flow-accelerated corrosion</td><td>Fast wet steam strips the protective oxide from carbon steel at turns</td></tr><tr><td>Economizer inlets</td><td>Thinning, thermal fatigue at start-up</td><td>Cold feedwater meets a hot header</td></tr><tr><td>Last cold rows</td><td>Gas-side corrosion under fins and deposits</td><td>Metal runs cool enough for moisture or salts to stay</td></tr></tbody></table><p>HP, IP and LP mean high, intermediate and low pressure. Duty matters as much as location. A unit that starts every day suffers more at welds and drains than one that runs for months.</p>"
+  },
+  {
+   "heading": "Gas-side walkdown: what the shape of the bundle tells you",
+   "html": "<p>Do this first, with good lights and before any cleaning. The tubes are evidence of how the unit has been run.</p><ul><li><strong>Bowed tubes.</strong> A tube that has been hotter than its neighbours, or that was cooled suddenly, takes a permanent bend. POWER magazine’s guidance points to reheater tubes below the attemperator sprays and the first pass downstream of duct burners. Count bowed tubes, note the direction and photograph from the same place each outage.</li><li><strong>Gaps and missing baffles.</strong> Hot gas goes round the end of a bundle and speeds up damage on the end tubes. The same article links thinning at the ends of tube panels to nearby gas-baffle openings.</li><li><strong>Drips and white marks.</strong> A salt trail on fins usually starts higher than where you see it.</li><li><strong>Fin colour and scale.</strong> Heavy scaling after a burner shows where the flame reaches.</li><li><strong>Drains and supports.</strong> A drain that slopes the wrong way holds condensate, and that condensate will hit a hot header on the next start.</li></ul><p>POWER suggests about two days for a three-person crew on a large HRSG in two-shift duty. Treat that as a starting point for the visual and borescope work. Cleaning, scaffolds and weld testing come on top.</p>"
+  },
+  {
+   "heading": "Welds between tubes and headers",
+   "html": "<p>A tube-to-header weld joins a thin, quick-heating tube to a thick, slow-heating header. Every start pulls on it. Cracks usually start at the toe of the weld on the tube side, and the first leak often appears at the end of a row.</p><p>Magnetic particle testing (MT) works on the ferritic steels used for most of these welds, provided the surface can be cleaned and the yoke or its small leg will fit. Where it will not fit, liquid penetrant is slower but needs less room. Austenitic tubes and stainless weld metal are not magnetic, so they need penetrant.</p><p>Typical locations are HP steam and reheater panels, link connections and header-to-drain welds. For Grade 91, a chromium steel used in the hottest sections, POWER also lists shear wave or phased array ultrasonic testing to look below the surface. Hardness readings on Grade 91 are a sensible addition, since wrong heat treatment can leave it soft. The <a href=\"/plant/steam-piping-creep-damage-monitoring-program\">steam piping creep page</a> explains why the outer edge of the heated zone matters.</p><p>Cracks can also grow from the inside of the header, between the tube holes. An EPRI collection of borescope cases shows these ligament cracks spreading from tube bores in a star shape, and notes that stub weld cracking often appears in the same headers. Surface testing outside will not see them.</p>"
+  },
+  {
+   "heading": "Flow-accelerated corrosion: thickness work that pays",
+   "html": "<p>Flow-accelerated corrosion (FAC) thins carbon steel from inside and gives no outside sign. The bore looks like orange peel or has shiny, scalloped patches. Two-phase FAC, where water and steam move together, shows mainly in LP and IP circuits.</p><p>Look in this order: drum end of the risers by eye, the first bends of the risers by thickness, header stubs and end tubes, then economizer inlet headers. Some plants measure drum baffles and cyclone cans as a substitute, because the same steam wears them and they are easy to reach.</p><ol><li>Mark a grid on the outer curve of the bend and carry it one pipe diameter downstream.</li><li>Keep grid squares small enough that a palm-sized thin patch cannot hide between points.</li><li>Write down the lowest value and its grid square, and keep the full grid.</li><li>Confirm the steel grade. A bend already replaced with chromium steel should lose far less than its carbon steel twin.</li></ol><table><caption>Example: riser bend with invented numbers</caption><thead><tr><th>Item</th><th>Working</th><th>Answer</th></tr></thead><tbody><tr><td>Lowest wall, first survey</td><td>measured</td><td>5.5 mm</td></tr><tr><td>Lowest wall, 16,000 h later, same square</td><td>measured</td><td>4.9 mm</td></tr><tr><td>Rate</td><td>0.6 mm ÷ 16</td><td>0.0375 mm per 1,000 h</td></tr><tr><td>Engineer’s flag thickness</td><td>supplied</td><td>3.6 mm</td></tr><tr><td>Hours to reach the flag</td><td>1.3 ÷ 0.0375 × 1,000</td><td>about 34,700 h</td></tr><tr><td>Re-check at half that time</td><td>34,700 ÷ 2</td><td>about 17,300 h</td></tr></tbody></table><p>Halving the time is this example’s safety choice, not a code rule. FAC does not run at a steady rate for ever, because it follows water chemistry, load and temperature. After a chemistry change, start the clock again.</p>"
+  },
+  {
+   "heading": "Look inside the HP evaporator and cut a sample",
+   "html": "<p>A borescope shows whether the HP evaporator bore is smooth and evenly coloured or rough with raised deposits. It cannot weigh them. EPRI’s case collection makes the same point about depth: remote visual inspection finds a pit or crack, and ultrasonic or another test has to size it.</p><p>The International Association for the Properties of Water and Steam (IAPWS) gives free guidance on where to cut. For units with horizontal gas flow, take the HP evaporator tube nearest the gas turbine, about 1 m down from the outlet header, at the end of a bundle or near a gap between modules. For vertical gas flow, take the first and last tubes in the bundle, with deeper tubes for comparison. The piece should be at least 0.5 m long and cut dry, with no torch and no lubricated saw.</p><table><caption>IAPWS deposit map for HP drums above about 7.6 MPa (1,100 psi)</caption><thead><tr><th>Deposit on the bore</th><th>Zone</th><th>Meaning</th></tr></thead><tbody><tr><td>Below about 12 mg/cm² (11 g/ft²)</td><td>Green</td><td>Keep the present chemistry and sampling plan</td></tr><tr><td>About 12 to 25 mg/cm²</td><td>Yellow</td><td>Look at feedwater iron and plan more checks</td></tr><tr><td>Above about 25 mg/cm²</td><td>Red</td><td>Consider chemical cleaning</td></tr></tbody></table><h3>Example: from the balance to the map</h3><p>A laboratory cuts a ring 50 mm long from a tube with a 38 mm bore and strips the hot half only. The area is half of π × 38 × 50, which is 2,985 mm², or 29.85 cm². The ring weighs 412.60 g before stripping and 412.03 g after, a loss of 0.57 g or 570 mg. Dividing 570 by 29.85 gives 19.1 mg/cm², in the yellow zone. If the laboratory had spread the same loss over the whole bore, the answer would be 9.5 and the tube would look green. Always ask which area was used. The figures are illustrative.</p><p>For timing, the same guidance suggests a first sample at 20,000 to 25,000 operating hours when chemistry has been good and starts are few. A unit past about 30,000 hours that has never been sampled, and has no iron monitoring, should be sampled at the next suitable outage.</p>"
+  },
+  {
+   "heading": "Acting on what you find",
+   "html": "<p>Sort findings by what happens if nothing is done before the next start.</p><ul><li><strong>Leak, or crack in a pressure weld:</strong> repair or plug now. Plugging a tube loads its neighbours, so keep a plug map and have the engineer set the limit.</li><li><strong>Bowed tubes without cracks:</strong> test the welds at both ends, then look at drains, spray valves and start-up temperatures. Straightening the tube does not remove the cause.</li><li><strong>Thin bend above the flag thickness:</strong> shorten the interval and order chromium steel replacements while there is time.</li><li><strong>Red-zone deposit or hydrogen damage:</strong> stop and get a water chemist and the boiler engineer into the same meeting before cleaning.</li><li><strong>Soft or cracked Grade 91:</strong> pass it to the owner’s engineer. A creep life answer needs the metal temperature and stress history.</li></ul><p>Temporary thermocouples on suspect tubes during the next few starts often explain more than another round of testing.</p>"
+  },
+  {
+   "heading": "What the inspection file should hold",
+   "html": "<p>Name every item by module, bundle, row, tube and end, and count from a fixed corner. State gas flow direction on each sketch. For borescope work, log the entry point, the insertion length and a still image of each finding. A video with no position is almost useless two years later.</p><p>Add the operating hours, the number of hot, warm and cold starts, and a list titled “not inspected”. That list is the most useful page for the person planning next time. If the work competes with turbine access, rank it with the <a href=\"/guides/outage-inspection-priority-work-pack\">outage priority guide</a>.</p><p>A digital model can hold these locations and show trends, but the thinning rate it draws still depends on correct readings, hours and limits entered by people.</p>"
+  },
+  {
+   "heading": "Where these methods stop",
+   "html": "<p>No outside method in common use will survey every finned tube in a bundle. Fins block probes and view. Internal rotary or remote-field probes exist, but they need an open tube end and a bend radius they can pass. A clear borescope run in ten tubes says something about those ten and something weaker about the rest.</p><p>Fired boilers allow a grid approach because the furnace walls are open, as the <a href=\"/plant/boiler-tube-inspection-program-for-fossil-plants\">boiler tube program</a> page shows. In an HRSG, choose fewer places, choose them for a reason, and return to the same ones.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the most useful single check on an ageing HRSG?",
+   "a": "For a unit that has never been sampled, it is an HP evaporator tube sample with a deposit weight. It shows a problem that no gas-side inspection can see."
+  },
+  {
+   "q": "Can ultrasonic thickness be measured on finned tubes?",
+   "a": "Only on bare lengths near headers, on bends and on spots where fins have been removed. Most thickness work is therefore done on stubs, risers and headers."
+  },
+  {
+   "q": "Why do reheater tubes bow?",
+   "a": "Some tubes run hotter or are cooled faster than those beside them, often from spray water that has not evaporated or condensate that has not drained. The metal yields and keeps the bend."
+  },
+  {
+   "q": "Does a borescope find flow-accelerated corrosion?",
+   "a": "It shows the surface pattern of the damage and the ends of risers well. It does not give wall thickness, so follow it with ultrasonic readings from outside."
+  },
+  {
+   "q": "How long should an HRSG tube sample be?",
+   "a": "IAPWS guidance asks for at least 0.5 m, cut dry. Mark the top, the gas side and the exact position before the tube is removed."
+  },
+  {
+   "q": "Is a chemical clean always needed when deposits are found?",
+   "a": "No. The decision depends on deposit weight, pressure, deposit make-up and signs of corrosion underneath. The IAPWS map treats cleaning as something to consider in its red zone."
+  }
+ ],
+ "related": [
+  "/plant/boiler-tube-inspection-program-for-fossil-plants",
+  "/plant/steam-piping-creep-damage-monitoring-program",
+  "/plant/gas-turbine-hot-section-inspection-borescope-and-fpi"
+ ],
+ "references": [
+  {
+   "label": "IAPWS: HRSG high pressure evaporator sampling and deposit guidance",
+   "url": "https://iapws.org/documents/techguide/Deposits"
+  },
+  {
+   "label": "POWER: Strategies for inspecting HRSGs in two-shift and low-load service",
+   "url": "https://www.powermag.com/strategies-for-inspecting-hrsgs-in-two-shift-and-low-load-service/"
+  },
+  {
+   "label": "EPRI 1014197: Case studies of remote visual inspection in HRSG plants",
+   "url": "https://restservice.epri.com/publicdownload/000000000001014197/0/Product"
+  },
+  {
+   "label": "EPRI 1012759: Guidelines for nondestructive examination of HRSGs",
+   "url": "https://restservice.epri.com/publicdownload/000000000001012759/0/Product"
+  },
+  {
+   "label": "NS Energy: Evolution, causes and prevention of HRSG tube failures",
+   "url": "https://www.nsenergybusiness.com/analysis/understanding-evolution-causes-prevention-hrsg-tube-failures/"
+  }
+ ],
+ "queries": [
+  "hrsg tube inspection",
+  "hrsg tube failure inspection",
+  "hrsg borescope inspection",
+  "hp evaporator deposit weight"
+ ],
+ "reviewed": "2026-12-25"
+}

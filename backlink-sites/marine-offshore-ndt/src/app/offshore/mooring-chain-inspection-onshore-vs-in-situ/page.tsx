@@ -116,8 +116,8 @@ export default function ArticlePage() {
 
 <h2>Related on Marine & Offshore NDT</h2>
 <ul>
-<li><a href="/offshore/class-survey-ndt-scope-abs-dnv-lloyd">Class Survey NDT Scope: ABS vs DNV vs Lloyd's Register Compared</a></li>
-<li><a href="/offshore/tanker-ballast-tank-inspection-coating-and-thickness">Tanker Ballast Tank Inspection: Coating, Thickness, and Step-Wash</a></li>
+<li><a href="/offshore/in-water-survey-vs-drydock-survey-ndt-coverage">Class Survey NDT Scope: ABS vs DNV vs Lloyd's Register Compared</a></li>
+<li><a href="/vessels">Tanker Ballast Tank Inspection: Coating, Thickness, and Step-Wash</a></li>
 </ul>
 ` }} />
     </article>

@@ -128,8 +128,8 @@ export default function ArticlePage() {
 
 <h2>Related on Renewable Energy NDT</h2>
 <ul>
-<li><a href="/renewables/green-hydrogen-pipeline-inspection-considerations">Green Hydrogen Pipeline Inspection: New Considerations</a></li>
-<li><a href="/renewables/csp-receiver-tube-inspection-concentrated-solar">CSP Receiver Tube Inspection for Concentrated Solar Plants</a></li>
+<li><a href="/renewables/hydrogen-storage-vessel-inspection-considerations">Green Hydrogen Pipeline Inspection: New Considerations</a></li>
+<li><a href="/solar">CSP Receiver Tube Inspection for Concentrated Solar Plants</a></li>
 </ul>
 ` }} />
     </article>

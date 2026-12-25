@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/reviews/crawler-vs-handheld-aut-for-pipeline-girths",
+      "destination": "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/epoch-6lt-vs-epoch-650-real-world-comparison",
+      "destination": "/reviews/calibration-blocks-buying-guide-2026",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/omniscan-x3-vs-x3-64-which-channel-count-fits",
+      "destination": "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/rt-source-projector-comparison-iridium-vs-selenium",
+      "destination": "/reviews/digital-rt-detectors-flat-panel-vs-line-scan",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/thermal-imaging-cameras-for-industrial-ndt-2026",
+      "destination": "/reviews",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

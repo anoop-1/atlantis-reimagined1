@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/thickness-campaign-comparability",
@@ -16,18 +16,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/management/building-corrosion-management-program-iso-55000",
-    "title": "Building a Corrosion Management Program Under ISO 55000",
+    "href": "/management",
+    "title": "Corrosion management guides",
     "group": "Subject resources"
   },
   {
     "href": "/industry",
     "title": "Corrosion by Industry — Refinery, Pipeline, Marine & Power Plant",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/management",
-    "title": "Corrosion Management Plans — RBI, CML & Remaining Life Assessment",
     "group": "Subject resources"
   },
   {
@@ -46,37 +41,17 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/types/cui",
+    "href": "/management/cui-inspection-strategy-when-to-strip-insulation",
     "title": "Corrosion Under Insulation (CUI) — Detection & Management Strategy",
     "group": "Subject resources"
   },
   {
-    "href": "/management/cui-inspection-strategy-when-to-strip-insulation",
-    "title": "CUI Inspection Strategy: When to Strip Insulation vs Use Pulsed Eddy Current",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/management/cui-strategy",
-    "title": "CUI Management Strategy — Inspection Prioritization & Prevention",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/types/erosion",
+    "href": "/management/erosion-corrosion-vs-flow-accelerated-corrosion",
     "title": "Erosion-Corrosion — Flow-Accelerated Corrosion NDT Methods",
     "group": "Subject resources"
   },
   {
-    "href": "/management/erosion-corrosion-vs-flow-accelerated-corrosion",
-    "title": "Erosion-Corrosion vs Flow-Accelerated Corrosion: How to Tell Them Apart",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/management/galvanic-corrosion-prevention-design-and-inspection",
-    "title": "Galvanic Corrosion Prevention: Design Choices and Inspection Strategy",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/ndt-methods/guided-wave",
+    "href": "/ndt-methods",
     "title": "Guided Wave Testing for Corrosion — Long-Range Pipe Screening",
     "group": "Subject resources"
   },
@@ -86,53 +61,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/management/inhibitor-injection-program-effectiveness-monitoring",
-    "title": "Inhibitor Injection Program Effectiveness: How to Actually Monitor It",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/ndt-methods/mfl",
-    "title": "MFL for Corrosion — Tank Floor & Pipeline Inspection",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/types/mic",
-    "title": "Microbiologically Influenced Corrosion (MIC) — Detection & Treatment",
-    "group": "Subject resources"
-  },
-  {
     "href": "/management/microbiologically-influenced-corrosion-mic-detection",
-    "title": "Microbiologically Influenced Corrosion (MIC): Detection That Actually Works",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/standards/nace",
-    "title": "NACE Certification Guide — Corrosion Technologist & Specialist",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/ndt-methods",
-    "title": "NDT for Corrosion Detection — UT, GWT, MFL, ECT & AE Methods",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/management/ph-monitoring-vs-corrosion-coupons-which-data-trust",
-    "title": "pH Monitoring vs Corrosion Coupons: Which Data Should You Trust?",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/industry/pipeline",
-    "title": "Pipeline Corrosion Control — External, Internal & CP Monitoring",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/types/pitting",
-    "title": "Pitting Corrosion Detection — UT Scanning, ECT & Visual Methods",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/industry/refinery",
-    "title": "Refinery Corrosion Management — High-Temperature & Acidic Environments",
+    "title": "Microbiologically Influenced Corrosion (MIC) — Detection & Treatment",
     "group": "Subject resources"
   },
   {
@@ -141,33 +71,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/management/remaining-life",
-    "title": "Remaining Life Assessment — Corrosion Rate & Retirement Calculations",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/management/rbi",
-    "title": "Risk-Based Inspection Implementation — API 580/581 Methodology",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/types/scc",
-    "title": "Stress Corrosion Cracking (SCC) — NDT Detection & Prevention",
-    "group": "Subject resources"
-  },
-  {
     "href": "/management/msl-stress-corrosion-cracking-austenitic-stainless",
-    "title": "Stress Corrosion Cracking in Austenitic Stainless: Detection and Mitigation",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/management/sweet-vs-sour-corrosion-inspection-program-design",
-    "title": "Sweet vs Sour Corrosion: Designing Two Different Inspection Programs",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/ndt-methods/ut-thickness",
-    "title": "UT Thickness Mapping — Corrosion Monitoring & Trend Analysis",
+    "title": "Stress Corrosion Cracking (SCC) — NDT Detection & Prevention",
     "group": "Subject resources"
   },
   {

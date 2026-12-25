@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/tube-inspection-scope-comparison",
@@ -16,11 +16,6 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/tubes/air-cooler-tube-bundle-inspection-program",
-    "title": "Air Cooler Tube Bundle Inspection Program: Building One That Works",
-    "group": "Subject resources"
-  },
-  {
     "href": "/atlantis-products-services",
     "title": "Atlantis products services",
     "group": "Subject resources"
@@ -31,18 +26,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/tubes/expansion-joint-inspection-on-shell-and-tube-exchangers",
-    "title": "Expansion Joint Inspection on Shell-and-Tube Exchangers",
+    "href": "/tubes",
+    "title": "Heat exchanger tube inspection guides",
     "group": "Subject resources"
   },
   {
     "href": "/tubes/fouling-vs-corrosion-tube-signal-interpretation",
     "title": "Fouling vs Corrosion in Tube Signals: How to Tell Them Apart",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tubes",
-    "title": "Heat Exchanger NDT — In-Depth Articles",
     "group": "Subject resources"
   },
   {
@@ -56,23 +46,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/tubes/plugging-vs-retubing-heat-exchanger-economics",
-    "title": "Plugging vs Retubing: The Economics of Tube Failure Response",
-    "group": "Subject resources"
-  },
-  {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tubes/shell-and-tube-vs-plate-frame-inspection-realities",
-    "title": "Shell-and-Tube vs Plate-Frame Heat Exchanger Inspection Realities",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tubes/tube-bundle-extraction-and-rebundling-decisions",
-    "title": "Tube Bundle Extraction and Rebundling: Decision Framework",
     "group": "Subject resources"
   },
   {

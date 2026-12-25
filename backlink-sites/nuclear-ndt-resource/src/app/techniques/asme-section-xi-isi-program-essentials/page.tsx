@@ -128,7 +128,7 @@ export default function ArticlePage() {
 <h2>Related on Nuclear NDT Resource</h2>
 <ul>
 <li><a href="/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification">Reactor Vessel Head Penetration Inspection: PDI Qualification Explained</a></li>
-<li><a href="/techniques/piping-weld-inspection-class-1-vs-class-2-rules">Piping Weld Inspection: ASME XI Class 1 vs Class 2 Rules</a></li>
+<li><a href="/techniques/asme-section-xi-isi-program-essentials">Piping Weld Inspection: ASME XI Class 1 vs Class 2 Rules</a></li>
 </ul>
 ` }} />
     </article>

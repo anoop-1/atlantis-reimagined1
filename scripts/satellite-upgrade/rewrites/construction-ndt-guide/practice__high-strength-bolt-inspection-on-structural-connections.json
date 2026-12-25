@@ -1,0 +1,111 @@
+{
+  "site": "construction-ndt-guide",
+  "path": "/practice/high-strength-bolt-inspection-on-structural-connections",
+  "title": "High-Strength Bolt Inspection for Structural Steel Connections",
+  "description": "What to check before, during and after tightening high-strength structural bolts, by joint type and tightening method, and what a torque check cannot prove.",
+  "h1": "Inspecting high-strength bolts in structural steel connections",
+  "summary": "Bolt inspection works mainly by watching the process. Confirm the joint type on the drawings, check that bolts, nuts and washers match, witness pre-installation verification, see that plies are snug before final tightening, and then observe the chosen tightening method. A torque wrench applied afterwards cannot show the tension in a bolt unless it was calibrated on the same assemblies in the same condition.",
+  "offer": "inspection",
+  "handoff": "Call for an independent inspector when the contract requires a separate quality assurance role, when tightening was not witnessed, or when bolts in service show cracking, corrosion or looseness.",
+  "sections": [
+    {
+      "heading": "Three joint types, three different inspections",
+      "html": "<p>The inspector’s first job is on paper. In North American practice the governing document is the RCSC <em>Specification for Structural Joints Using High-Strength Bolts</em>, which AISC publishes; the edition used here as the reference is dated 2020. The project may name an earlier one, and that one then applies. The specification sorts joints into three types.</p><table><caption>What inspection has to show for each joint type</caption><thead><tr><th>Joint type</th><th>How it carries load</th><th>What the inspector must be able to say</th></tr></thead><tbody><tr><td>Snug-tightened</td><td>Bolts bear on the sides of the holes</td><td>Right bolt, all holes filled, plies in firm contact</td></tr><tr><td>Pretensioned</td><td>Bearing, with tension locked into the bolt</td><td>All of the above, and the tightening method was carried out as verified</td></tr><tr><td>Slip-critical</td><td>Friction between clamped surfaces</td><td>All of the above, and the contact surfaces were prepared and kept as specified</td></tr></tbody></table><p>Treating every joint as slip-critical wastes effort and invites disputes. Treating a slip-critical joint as snug-tight can be dangerous. If the drawings do not say which type applies, send a question to the engineer before the first bolt goes in.</p>"
+    },
+    {
+      "heading": "Know the parts in your hand",
+      "html": "<p>Bolts, nuts and washers work as a set. The bolt head carries a grade mark and a maker’s mark. ASTM F3125 brings the common structural grades into one document: A325 and A490 as hex-head bolts, and F1852 and F2280 as twist-off types.</p><ul><li><strong>Grade.</strong> Compare the head mark with the drawing, then with the certificate for that lot.</li><li><strong>Nut.</strong> The nut grade must be one that the specification allows with that bolt and finish. Galvanised bolts need nuts tapped oversize and lubricated.</li><li><strong>Washer.</strong> Look for hardened washers where the method, hole type or bolt grade calls for them, and for plate washers over long slots where required.</li><li><strong>Length.</strong> The bolt end should be at least flush with the face of the nut. Too long is also wrong: the nut can run out of thread before the joint is tight.</li><li><strong>Lubrication.</strong> Black bolts should feel slightly oily. Dry or rusty threads mean more torque goes into friction and less into tension.</li></ul><p>Storage belongs to inspection. Take from protected storage only what will be used in the shift and return the rest. Kegs left open in the rain are a frequent cause of failed verification tests. Re-oiling twist-off bolts on site is not a cure, because their function depends on the lubrication applied by the manufacturer.</p>"
+    },
+    {
+      "heading": "Pre-installation verification: the test that counts most",
+      "html": "<p>Before pretensioned work starts, a sample of complete assemblies from each combination of diameter, length, grade and lot is tightened in a tension-measuring device on site. The crew uses its own tools and its own method. The device shows whether that method reaches the required tension with the margin stated in the specification.</p><p>The inspector should watch it, and look for four things: the assemblies came from the kegs going to the steel, the crew doing the work did the test, the snug condition was set first, and each result was written down with lot numbers.</p><table><caption>Example of a verification log (illustrative; required value taken as 100 units, target with margin as 105)</caption><thead><tr><th>Assembly</th><th>Tension reached</th><th>Result</th><th>Action</th></tr></thead><tbody><tr><td>1</td><td>112</td><td>Above target</td><td>Record</td></tr><tr><td>2</td><td>109</td><td>Above target</td><td>Record</td></tr><tr><td>3</td><td>101</td><td>Above required value, below target</td><td>Fail: stop, look for cause, do not average</td></tr></tbody></table><p>The average of those three is 107, which looks fine and means nothing. Each assembly has to pass. Look at lubrication, thread damage and the snug step, then repeat the test. Read the actual minimum tension, sample size and margin from the edition in the contract.</p><p>Bolts too short for the tension device can be checked with direct tension indicator washers that have themselves been verified.</p>"
+    },
+    {
+      "heading": "Why torque alone is a poor witness",
+      "html": "<p>Torque on the nut is shared between friction under the nut, friction in the threads and useful stretch in the bolt. Only a small share becomes tension. The usual shorthand is torque = K × diameter × tension, where K gathers up all the friction.</p><table><caption>Example: one torque, very different tensions (450 N·m on a 22 mm bolt, illustrative K values)</caption><thead><tr><th>Thread condition</th><th>K</th><th>Tension</th></tr></thead><tbody><tr><td>Clean, well lubricated</td><td>0.15</td><td>450 ÷ (0.15 × 0.022) = 136 kN</td></tr><tr><td>Average</td><td>0.20</td><td>450 ÷ (0.20 × 0.022) = 102 kN</td></tr><tr><td>Dry or lightly rusted</td><td>0.25</td><td>450 ÷ (0.25 × 0.022) = 82 kN</td></tr></tbody></table><p>A wrench would click at the same setting for all three. The driest bolt carries 40 per cent less than the best. That is why published torque tables are not accepted for structural bolting, and why the calibrated wrench method requires wrenches to be set from tests on the day’s assemblies, not from a chart.</p>"
+    },
+    {
+      "heading": "Snug first, always",
+      "html": "<p>Snug-tight means the plies have been drawn into firm contact. It is usually reached with a few impacts of an impact wrench or the full effort of a worker on an ordinary spud wrench. Every pretensioning method starts from there.</p><ol><li>Fill all the holes before tightening any bolt fully.</li><li>Begin at the stiffest part of the joint, normally the middle, and work towards the free edges.</li><li>Go round again. Tightening later bolts loosens the earlier ones as plates pull in.</li><li>Look at the edges for gaps and try to turn the nuts by hand.</li><li>Only then allow final tightening.</li></ol><p>Thick end plates and splice plates with some distortion are the hard cases. If contact is still poor after several passes, more torque is not the answer. The engineer may allow shims. Pretension put into bolts while the plates are apart is spent on bending the plates.</p>"
+    },
+    {
+      "heading": "What to observe for each tightening method",
+      "html": "<table><caption>Inspection points by method</caption><thead><tr><th>Method</th><th>What is seen when it is right</th><th>How it goes wrong</th></tr></thead><tbody><tr><td>Turn-of-nut</td><td>Match-marks placed after snugging show the required rotation, with the other side held</td><td>Marks added after turning; bolt head spinning with the nut</td></tr><tr><td>Calibrated wrench</td><td>Wrench set that day from tests of the same assemblies; hardened washer under the turned part</td><td>Hose length, air pressure or lot changed since setting</td></tr><tr><td>Twist-off bolt</td><td>Splined ends intact after snugging, sheared off after final pass</td><td>Splines sheared while snugging, so the plies were never drawn together</td></tr><tr><td>Direct tension indicator</td><td>Washer bumps flattened so that the feeler gauge is refused in the specified number of gaps</td><td>Washer reversed, wrong side turned, or bumps crushed during snugging</td></tr><tr><td>Combined method</td><td>Verified initial torque followed by specified rotation</td><td>Treated as turn-of-nut from an unchecked start</td></tr></tbody></table><p>Turn-of-nut depends on rotation, not torque. Consider an M20 bolt of 2.5 mm thread pitch. A third of a turn moves the nut 0.83 mm. Stretching a 100 mm grip elastically to 125 kN takes only about 0.20 mm, using a shank area of 300 mm² and a steel stiffness of 205,000 N/mm². The remaining movement closes the plies and takes the bolt into its plastic range. There the tension curve is nearly flat, so small errors in rotation change tension very little. That is the strength of the method. The figures are for illustration; take the rotation for each length and slope from the specification table.</p><p>A sheared spline shows that a torque was reached. It does not show that the plies were together. For twist-off bolts the inspection happens between the two passes, and nobody can repeat it later.</p>"
+    },
+    {
+      "heading": "Holes and contact surfaces",
+      "html": "<p>Check hole type against the detail: standard, oversize, short slot or long slot. Oversize and slotted holes bring extra washer rules and usually go with slip-critical design. Flame-cut or reamed corrections need approval, since torn edges can start cracks.</p><p>On slip-critical joints the contact face is part of the strength. Look before assembly, because nothing can be seen afterwards.</p><ul><li>The surface class on the drawing matches what was prepared: clean mill scale, blast-cleaned, a tested coating or galvanising.</li><li>No oil, overspray, loose rust, burrs or dirt within the bolted area.</li><li>Any coating on the contact face is one with a slip rating at the thickness applied, and it has cured.</li><li>Masking lines are where the drawing puts them.</li></ul><p>Paint on the contact face of a joint designed on bare steel is a defect even if every bolt is perfectly tight.</p>"
+    },
+    {
+      "heading": "When nobody watched: arbitration",
+      "html": "<p>Sometimes tightening is finished before an inspector arrives, or two parties disagree. RCSC describes an arbitration procedure for that dispute. In outline, bolts of the same lot and condition are tightened in a tension device to establish an inspection torque. A sample in each joint is then tested with a manual wrench set to it, and movement of the nut counts against the bolt.</p><p>It is a fallback with weak points. Weathered threads need more torque to move, so an old bolt can pass while under-tensioned. The procedure cannot restore evidence of faying surfaces or snugging. Twist-off bolts with sheared ends may need a different approach. Agree on the lots, sample and acceptance rule in writing first, and do not begin by checking random bolts with an uncalibrated wrench. A wrench that keeps turning the nut also changes the joint it was meant to judge.</p>"
+    },
+    {
+      "heading": "Bolts already in service",
+      "html": "<p>On an existing structure the questions change. The installation cannot be witnessed, so the inspector looks for symptoms.</p><table><caption>Signs on in-service bolts</caption><thead><tr><th>Sign</th><th>Possible meaning</th><th>Follow-up</th></tr></thead><tbody><tr><td>Rust bleeding from between plies</td><td>Water in the joint, or movement</td><td>Clean, look for fretting and slip marks</td></tr><tr><td>Cracked paint around the nut</td><td>Rotation or slip</td><td>Mark the nut and recheck; report to the engineer</td></tr><tr><td>Missing head or nut</td><td>Brittle fracture, fatigue or never installed</td><td>Keep the pieces; treat others of the lot as suspect</td></tr><tr><td>Bulged plates along an edge</td><td>Rust packed between the plies</td><td>Check bolt tension loss and bending</td></tr></tbody></table><p>Ultrasonic testing from the bolt end can find a crack across the shank, especially at the head fillet or the first engaged thread. It needs a flat end, a reference bolt with a notch, and care with thread echoes. Ultrasonic length measurement can give tension accurately, but only where the unloaded length was recorded before tightening or the bolt can be released. Neither method can look back and recover the installed tension of an ordinary bolt with no baseline.</p><p>Magnetic particle testing suits removed bolts. Highly hardened bolts can suffer delayed cracking when hydrogen is present, so fractures found days after tightening call for a laboratory, not just a replacement.</p>"
+    },
+    {
+      "heading": "Findings, reuse and the record",
+      "html": "<p>Decide in advance what happens after a rejection. One loose bolt in a pretensioned joint is a sign to check its neighbours, since tension is shared. Replace a bolt that was turned far beyond its limit or shows stripped threads. Do not simply back it off and turn again.</p><p>Reuse is limited because a pretensioned bolt has stretched. The specification sets which grades and finishes may never be used twice, and what approval the others need. Touching up a bolt loosened by work on the bolts beside it is not normally counted as reuse.</p><ul><li>Joint mark, joint type and drawing revision.</li><li>Bolt grade, diameter, length and lot; nut and washer lots.</li><li>Date and result of the verification test that covers those lots.</li><li>Tightening method, crew, and wrench or gauge identification.</li><li>Whether snugging and final tightening were observed, sampled or not seen.</li><li>Rejected bolts by position, with the action taken and the recheck.</li></ul><p>Write \"not observed\" where that is true. It is the most useful entry in the log if a question comes up years later. Bolting records usually sit with the weld file; see <a href=\"/practice/steel-structure-weld-inspection-aws-d1-5\">steel weld inspection under AWS D1.5</a> and <a href=\"/structural/steel-structures\">steel structure testing</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can bolts be checked with a torque wrench after installation?",
+      "a": "Only within a defined arbitration procedure, with the inspection torque set from the same lot in the same condition. A chart torque or an uncalibrated wrench does not show whether the bolt has the required tension."
+    },
+    {
+      "q": "Do snug-tight bolts need a torque test?",
+      "a": "No. The inspector confirms the correct components, filled holes and firm contact between plies. Snug-tight is a condition of the joint, not a tension or torque value."
+    },
+    {
+      "q": "Is a sheared spline proof that a twist-off bolt is tight?",
+      "a": "It proves the installation torque was reached. If the plies were not snug first, or the lubrication was poor, tension may still be low. Observe snugging and the verification test."
+    },
+    {
+      "q": "Which bolts can be reused?",
+      "a": "It depends on grade, finish and the governing specification. Some may not be reused at all after pretensioning. Others may be reused only with the approval of the engineer. Check before the joint is taken apart."
+    },
+    {
+      "q": "How many bolts should the inspector watch?",
+      "a": "The quality plan and the building code set the level of observation. Watch more at the beginning, with each new crew, lot or tool, and on slip-critical joints. Random sampling after the work is a weak substitute."
+    },
+    {
+      "q": "Can ultrasonic testing show bolt tension?",
+      "a": "Yes, if the length before tightening is known or the bolt can be released to measure it. Without that baseline, stretch of a fraction of a millimetre cannot be separated from normal length tolerance."
+    },
+    {
+      "q": "Do European projects follow the same rules?",
+      "a": "No. Projects under Eurocode use European bolt assemblies and execution standards, with their own tightening methods and inspection stages. The vocabulary is similar, but the values and tests are not interchangeable."
+    }
+  ],
+  "related": [
+    "/structural/steel-structures",
+    "/practice/steel-structure-weld-inspection-aws-d1-5",
+    "/guides/construction-weld-inspection-rfq"
+  ],
+  "references": [
+    {
+      "label": "RCSC / AISC 348-20: Specification for Structural Joints Using High-Strength Bolts",
+      "url": "https://www.aisc.org/globalassets/aisc/publications/standards/a348-20w.pdf"
+    },
+    {
+      "label": "AISC Steel Solutions Center: methods for pretensioning connections",
+      "url": "https://aisc.org/steel-solutions-center/engineering-faqs/methods-for-pretensioning-connections"
+    },
+    {
+      "label": "Modern Steel Construction, SteelWise, October 2012",
+      "url": "https://www.aisc.org/globalassets/modern-steel/steelwise/102012_steelwise.pdf"
+    },
+    {
+      "label": "Caltrans Bridge Construction Memo 55-103, attachment 2",
+      "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/bcrp-vol2/bcm55103att02a11y.pdf"
+    }
+  ],
+  "queries": [
+    "high strength bolt inspection",
+    "rcsc bolt inspection requirements",
+    "snug tight vs pretensioned inspection",
+    "turn of nut inspection"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "site": "heat-exchanger-ndt",
+  "path": "/tubes/tube-to-tubesheet-weld-inspection-techniques",
+  "title": "Tube-to-Tubesheet Weld Inspection: What Finds What",
+  "description": "How to inspect tube-to-tubesheet welds: joint types, crack and leak paths, dye penetrant, helium, bore probes, sampling arithmetic and what records must show.",
+  "h1": "Inspecting tube-to-tubesheet welds: matching the test to the joint",
+  "summary": "No single test proves a tube-to-tubesheet weld. Visual and penetrant testing find flaws open to the face. A leak test finds paths that already go through. Bore ultrasonics or fine-focus radiography can find buried flaws, but only on certain joint shapes. Decide first whether the weld carries load or only seals, then combine tests to cover both leakage and strength.",
+  "offer": "inspection",
+  "handoff": "Bring in a specialist when the weld carries load, the joint is an internal bore weld or cracks have been found behind the weld, since these need a proven technique and a mock-up made for that joint.",
+  "sections": [
+    {
+      "heading": "Seal weld or strength weld: settle this before choosing a test",
+      "html": "<p>Look at the exchanger drawing. If the rolled or expanded length holds the tube and the weld only stops leakage, it is a seal weld. If the weld carries the tube load, it is a strength weld. Some joints share the load. The construction code and the data report decide which one you have; the look of the weld does not.</p><p>This changes the inspection. For a seal weld the main question is whether a leak path exists or will soon open. For a strength weld you also need to know whether there is enough sound throat to hold the tube under pressure and differential expansion. A leak test answers the first question and says nothing about the second. A weld with half its throat missing can still be leak-tight on the day.</p>"
+    },
+    {
+      "heading": "Four joint shapes and what they let you see",
+      "html": "<table><caption>Access by joint geometry</caption><thead><tr><th>Joint</th><th>How it is made</th><th>Open to inspection</th><th>Hidden</th></tr></thead><tbody><tr><td>Projecting tube, fillet weld</td><td>Tube stands proud of the face; fillet runs around it</td><td>Weld face, both toes, tube end</td><td>Root at the tube-hole corner</td></tr><tr><td>Flush or recessed groove weld</td><td>Groove cut around the tube hole and filled</td><td>Weld face</td><td>Side wall fusion and root</td></tr><tr><td>Rolled joint with light face weld</td><td>Tube expanded, then or earlier sealed at the face</td><td>Face weld and expanded bore</td><td>Crevice behind the weld, end of the roll</td></tr><tr><td>Internal bore weld</td><td>Tube butted to a machined spigot on the back of the tubesheet, welded from inside</td><td>Bore surface, full weld thickness from the bore</td><td>Shell-side surface unless the bundle is out</td></tr></tbody></table><p>The internal bore weld is a true butt weld with no crevice. It is the one shape here that suits a full volumetric examination. The two face welds have a small, curved, partly fused section with a natural slit at the root. That slit reflects sound and casts a shadow on film even when the weld is good. Any technique that claims to grade the root of a face weld must show it can tell the design slit from missing fusion.</p>"
+    },
+    {
+      "heading": "How these welds fail in service",
+      "html": "<p>The damage usually starts in one of five places, and each needs a different look.</p><ul><li><strong>Weld root.</strong> Lack of fusion or a trapped gas pocket from fabrication, opened later by thermal cycling.</li><li><strong>Tube-side toe.</strong> Fatigue cracks where the stiff weld meets the thin tube, often in fixed tubesheet units that see fast temperature swings.</li><li><strong>Weld face.</strong> Inlet erosion, acid attack or preferential corrosion of the filler metal.</li><li><strong>Crevice between weld and roll.</strong> Deposits and salts collect here and can drive pitting or stress corrosion cracking from the outside of the tube.</li><li><strong>Roll transition.</strong> The point where the expanded tube returns to its normal size holds high residual stress.</li><li><strong>Tubesheet ligament.</strong> A crack can run from one hole to the next. This is a tubesheet problem, and replacing one tube will not cure it.</li></ul><p>The last three are not weld defects, yet they are often reported as “leaking weld”. Welding over them traps the crack and adds stress. Find the origin before anybody strikes an arc.</p>"
+    },
+    {
+      "heading": "Surface tests on the tube end",
+      "html": "<p>Start with direct visual examination under strong, angled light. Clean to bright metal first. Look for undercut, craters at the stop, pinholes, uneven leg length, burn-through into the bore and rust bleed. A small mirror or borescope shows the bore edge.</p><p>Penetrant testing is the normal next step for fine cracks and porosity. The joint makes it awkward. Penetrant runs into the root slit or tube bore and bleeds back for a long time, giving a full ring that looks alarming. Use little penetrant, remove it with a damp cloth and never by spraying solvent, and watch the bleed-out from the first minute. A crack shows as a sharp line early. A trapped reservoir grows into a broad, soft band.</p><p>Magnetic particle testing can work on carbon steel. The usual yoke barely fits, so specialist coils are used. TWI, a welding research organisation, describes a waste heat boiler job that paired an encircling coil magnetic particle test with a phased array scanner on tube-to-header welds. That joint had outside access; a tight tubesheet face often has none.</p>"
+    },
+    {
+      "heading": "Leak tests: rank them by what they can reveal",
+      "html": "<table><caption>Leak methods for tube ends</caption><thead><tr><th>Test</th><th>Set-up</th><th>Good at</th><th>Weak at</th></tr></thead><tbody><tr><td>Soap bubble</td><td>Low-pressure air or nitrogen on the shell side, solution on tube ends</td><td>Fast location of larger leaks</td><td>Fine leaks; wind and drying film</td></tr><tr><td>Shell-side hydrostatic test</td><td>Shell filled and pressurised, tube ends dry and visible</td><td>Shows leaks under real load</td><td>Small weeps can be hidden by water already in the crevice</td></tr><tr><td>Tracer gas, sniffer</td><td>Helium mixture on the shell side, probe moved over each end</td><td>Finds and locates fine leaks</td><td>Speed and distance of the probe; background helium</td></tr><tr><td>Tracer gas, vacuum hood</td><td>Vacuum over the tube ends, helium on the other side</td><td>Total leakage at high sensitivity</td><td>Does not say which tube leaks</td></tr></tbody></table><p>Order matters. Gas leak tests should come before water touches the joint, because water left in a fine path can seal it. If the hydrostatic test has to come first, dry the crevices and record how that was done. Gas under pressure stores far more energy than water at the same pressure, so pneumatic testing needs its own written safety plan.</p>"
+    },
+    {
+      "heading": "Seeing inside the weld",
+      "html": "<p>Volumetric examination is possible, though it is never a matter of ordering “UT of tubesheet welds”. On an internal bore weld, a rotating ultrasonic probe in the bore can scan the full thickness with angled and straight beams. Fine-focus radiography with a rod anode, or a small isotope source, placed in the bore can image the weld on film wrapped around the outside, provided there is space for it.</p><p>On face welds, small ultrasonic probes in the bore look outward towards the fusion line. They can show missing side wall fusion and some porosity. The rounded shape and changing leg limit sizing. In the published TWI work, a test block with six artificial lack-of-fusion flaws was made first, with through-wall sizes from 2 mm upward. The phased array technique was developed against that block. That is the pattern to ask for: known flaws in your joint, then site work.</p><p>Eddy current helps behind the weld. The American practice for installed nonmagnetic tubes, ASTM E690, warns that end effects can make results unreliable near tubesheet boundaries. A report by Argonne National Laboratory for the US nuclear regulator adds that bobbin probes cover the expansion transition poorly and are insensitive to circumferential cracks. Rotating or array probes are used there for that reason.</p>"
+    },
+    {
+      "heading": "Worked example: what a small sample misses",
+      "html": "<p>Sampling is common for volumetric tests. It is worth doing the arithmetic before relying on it. Take an illustrative exchanger with 1,200 welds, of which 6 have a serious buried flaw scattered at random.</p><table><caption>Example: chance that a random sample contains none of the 6 flawed welds</caption><thead><tr><th>Sample</th><th>Welds tested</th><th>Approximate working</th><th>Chance of missing all six</th></tr></thead><tbody><tr><td>5%</td><td>60</td><td>0.95 multiplied by itself 6 times</td><td>73%</td></tr><tr><td>10%</td><td>120</td><td>0.90 multiplied by itself 6 times</td><td>53%</td></tr><tr><td>25%</td><td>300</td><td>0.75 multiplied by itself 6 times</td><td>18%</td></tr><tr><td>50%</td><td>600</td><td>0.50 multiplied by itself 6 times</td><td>2%</td></tr></tbody></table><p>This assumes the test finds every flaw it passes over, which is generous. A 5 percent sample is therefore a check on welding quality, not proof that the bundle is free of bad joints. Its value rises when the sample is chosen: each welder, each machine set-up, first and last welds of a shift, repaired welds and hard-to-reach edge positions. Agree beforehand that one rejected weld expands the sample.</p>"
+    },
+    {
+      "heading": "New construction and in-service work need different plans",
+      "html": "<table><caption>Plan by stage</caption><thead><tr><th>Stage</th><th>Main aim</th><th>Typical combination</th></tr></thead><tbody><tr><td>Mock-up before welding</td><td>Prove the weld procedure and the tests</td><td>Cut and etch sections, measure throat, run every planned test on seeded flaws</td></tr><tr><td>After root or first pass</td><td>Catch flaws while repair is easy</td><td>Visual, penetrant, low-pressure gas test</td></tr><tr><td>After final pass and expansion</td><td>Accept the joints</td><td>Visual, penetrant, tracer gas, sampled volumetric test, pressure test</td></tr><tr><td>Turnaround, no known leak</td><td>Look for damage at likely spots</td><td>Clean, visual, penetrant on a chosen area, array eddy current at the roll</td></tr><tr><td>Turnaround, known leak</td><td>Find origin and spread</td><td>Leak location first, then neighbours, then tube removal</td></tr></tbody></table><p>Sectioning the mock-up is the most informative step in the list and the first to be cut from a tight schedule. It shows the actual throat, the root gap and how far the roll stops from the weld. Use the mock-up to qualify people too: let the welder who will do the job make some of the joints, and let the test crew find seeded flaws without being told where they are. Compare their calls with the cut sections, including false calls. Keep the sections. They become the evidence when a signal is questioned years later.</p>"
+    },
+    {
+      "heading": "Records and repair decisions",
+      "html": "<p>Number every joint from a marked origin on the tubesheet and state which face is being viewed. A mirrored tube map puts repairs in the wrong holes. For each joint record the weld type, cleaning, tests done, result, photograph where rejected, repair cycle and retest. Record welds that could not be tested too, and give the reason, such as a plug, a damaged tube end or no room for the probe.</p><p>For a finding, choose between four routes: accept as recorded, grind and reweld, plug the tube, or remove it for examination. Repeated weld repair on one joint is a warning sign, since each cycle heats the neighbours and may loosen their rolled length. Retest at least the ring of joints next to a repair. Before rewelding in service, remove oil, salts and water from the crevice, since gas from trapped contamination blows holes in the new bead. If porosity keeps returning after a proper clean, suspect a crack or an open path that is feeding fluid to the weld. Where the weld is a strength weld, reduced throat or a crack left in place is a matter for the owner’s pressure equipment engineer and, where required, the authorized inspector. Match the numbering to the <a href=\"/guides/tube-identity-plugging-history-campaign-reconciliation\">plugging history</a> before closing the file.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does a passed hydrostatic test prove the welds are good?",
+      "a": "It proves that no leak was visible at that pressure on that day. It does not show weld throat, buried lack of fusion or a crack that has not yet broken through."
+    },
+    {
+      "q": "Can phased array be used on every tubesheet weld?",
+      "a": "No. It depends on tube diameter, weld shape and probe access. Internal bore welds are the friendliest case. Small face welds need a trial on seeded samples before anyone relies on the results."
+    },
+    {
+      "q": "Why does penetrant bleed out as a complete ring?",
+      "a": "Often the liquid has collected in the root slit or at the tube bore edge. Clean, dry fully and repeat with less penetrant. A ring that returns at once as a sharp line deserves grinding and a closer look."
+    },
+    {
+      "q": "Is helium testing better than a bubble test?",
+      "a": "It can find much smaller leaks, and it takes more preparation. Many shops run a bubble test first to clear large leaks, because those would flood the area with helium and hide the fine ones."
+    },
+    {
+      "q": "Who sets the acceptance limits?",
+      "a": "The construction code, purchase specification and owner requirements for the exchanger. The test standard describes how to test. If the documents are silent on root flaws, settle the point in writing before welding starts."
+    },
+    {
+      "q": "Should a tube be re-rolled when its weld leaks?",
+      "a": "Only after the cause is known. Re-rolling can close a loose joint, but it work-hardens the tube, may crack the weld and can hide a leak that came from cracking in the crevice."
+    }
+  ],
+  "related": [
+    "/tubes/plugging-vs-retubing-heat-exchanger-economics",
+    "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision",
+    "/guides/tube-identity-plugging-history-campaign-reconciliation"
+  ],
+  "references": [
+    {
+      "label": "TWI: NDT procedures for tube-to-header welds in a waste heat boiler",
+      "url": "https://www.twi-global.com/media-and-events/insights/development-of-ndt-procedures-to-establish-the-integrity-of-tube-to-header-welds-in-a-waste-heat-boiler"
+    },
+    {
+      "label": "Argonne National Laboratory for the US NRC: eddy current characterization of steam generator tube degradation (2007)",
+      "url": "https://www.nrc.gov/docs/ML0900/ML090050406.pdf"
+    },
+    {
+      "label": "ASTM E690-25, in situ eddy current examination of nonmagnetic heat exchanger tubes",
+      "url": "https://store.astm.org/e0690-25.html"
+    },
+    {
+      "label": "AIChE Global Congress on Process Safety 2023: PAUT of tube-tubesheet welds in transfer line exchangers",
+      "url": "https://proceedings.aiche.org/conferences/aiche-spring-meeting-and-global-congress-on-process-safety/2023/proceeding/paper/26c-tube-tubesheet-weld-inspection-secondary-transfer-line-exchangers-stles-innovative-paut"
+    }
+  ],
+  "queries": [
+    "tube to tubesheet weld inspection",
+    "tube to tubesheet weld ndt",
+    "helium leak test tubesheet",
+    "internal bore weld inspection"
+  ]
+}

@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/study/api-570-piping-inspector-study-plan-2026",
+      "destination": "/study/api-510-vs-api-570-which-cert-first",
+      "permanent": true
+    },
+    {
+      "source": "/study/api-579-fitness-for-service-personnel-cert",
+      "destination": "/study/api-510-vs-api-570-which-cert-first",
+      "permanent": true
+    },
+    {
+      "source": "/study/api-580-rbi-prep-from-an-actual-exam-taker",
+      "destination": "/study/api-icp-recertification-2-cycle-cycle",
+      "permanent": true
+    },
+    {
+      "source": "/study/api-653-aboveground-tank-inspector-prep",
+      "destination": "/study/open-book-questions-api-510-test-strategy",
+      "permanent": true
+    },
+    {
+      "source": "/study/study-plan-for-passing-multiple-api-exams-in-12-months",
+      "destination": "/study/open-book-questions-api-510-test-strategy",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

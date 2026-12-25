@@ -1,0 +1,103 @@
+{
+  "site": "corrosion-management-ndt",
+  "path": "/management/erosion-corrosion-vs-flow-accelerated-corrosion",
+  "title": "Erosion-Corrosion vs Flow-Accelerated Corrosion",
+  "description": "How to tell erosion-corrosion from flow-accelerated corrosion by water chemistry, surface pattern and location, and how to grid and trend the wall.",
+  "h1": "Erosion-Corrosion vs Flow-Accelerated Corrosion: Telling Them Apart on a Thinned Pipe",
+  "summary": "Flow-accelerated corrosion dissolves the protective oxide on carbon steel in fast, low-oxygen water or wet steam. Erosion-corrosion adds mechanical damage from solids, droplets or bubbles that strip the film. Both thin elbows and tees. The difference matters because chemistry and chromium help with one, while slower flow, cleaner fluid and harder surfaces help with the other.",
+  "offer": "inspection",
+  "handoff": "Outside support is useful when a thinned fitting has to be mapped quickly and its neighbours checked in the same outage. Ask for the grid layout, operating hours and every reading, so that the next survey can be compared point for point.",
+  "sections": [
+    {
+      "heading": "Same thin elbow, two different causes",
+      "html": "<p>Picture the corrosion engineer who has just been handed a thickness sheet for an elbow downstream of a control valve. The outside radius has lost a third of its wall. The next question from operations will be \"where else?\" That answer depends on the cause.</p><p><strong>Flow-accelerated corrosion (FAC)</strong> is a chemical process. Hot water with very little oxygen forms a thin magnetite layer on carbon steel. Moving water carries dissolved iron away from that layer, so the layer keeps dissolving and the steel keeps feeding it. No particles are needed.</p><p><strong>Erosion-corrosion</strong> has a mechanical part. Sand, catalyst, droplets or collapsing bubbles remove the film or the metal, and fresh metal then corrodes. Take the impact away and most of the damage stops.</p><p>If the fluid is clean, deaerated boiler water or wet steam and the pipe is plain carbon steel, start with FAC. If the fluid carries solids or fast droplets, or if the metal is an alloy that should shrug off FAC, start with erosion-corrosion.</p>"
+    },
+    {
+      "heading": "Side by side",
+      "html": "<table><caption>Clues that separate the two</caption><thead><tr><th>Clue</th><th>Points to FAC</th><th>Points to erosion-corrosion</th></tr></thead><tbody><tr><td>Fluid</td><td>Deaerated feedwater, condensate, wet steam</td><td>Slurry, catalyst fines, sandy well fluids, droplet-laden gas, amine or acid at speed</td></tr><tr><td>Metal affected</td><td>Plain carbon steel; low-chromium steel much less</td><td>Carbon steel, copper alloys and sometimes stainless steel</td></tr><tr><td>Surface</td><td>Smooth or scalloped, like orange peel or fish scales; thin dark film</td><td>Grooves, waves, horseshoe or teardrop pits with a direction; often bright metal</td></tr><tr><td>Spread</td><td>Broad thinning over an area beyond a flow disturbance</td><td>Sharper boundary at the impact point</td></tr><tr><td>Effect of oxygen</td><td>Very low oxygen makes it worse</td><td>Oxygen usually makes the corrosion part worse</td></tr><tr><td>Chromium in the steel</td><td>Even a small amount slows it strongly</td><td>Helps less if impact is severe</td></tr><tr><td>Effect of removing solids</td><td>None</td><td>Large</td></tr></tbody></table><p>Surface pattern is a clue, not a verdict. Fine horseshoe marks appear in clean-water FAC as well. In one laboratory study of SA-106 Grade B in 290 °C water, horseshoe pits lined up with the flow with no solids present. Use at least three of the rows before naming the mechanism.</p>"
+    },
+    {
+      "heading": "What laboratory work says about speed",
+      "html": "<p>That same study, published in Materials in 2023 and retrieved through PubMed, tested carbon steel at pH 9.7 with less than 10 ppb of dissolved oxygen. The rate rose from 0.072 mm/year at 1.63 m/s to 0.123 mm/year at 4.34 m/s. The rise was close to a straight line, and moving water was far worse than still water.</p><p>The authors also describe a change at higher speeds. When the shear at the wall is strong enough to break or lift the oxide, erosion starts and mixes with FAC. They class that mixed state as erosion-corrosion. So the two names are ends of a range, and a pipe can move along it when throughput goes up.</p><p>Do not carry those rates into a plant calculation. They belong to one steel, one chemistry and one test loop. The useful part is the trend.</p>"
+    },
+    {
+      "heading": "A quick test when throughput has changed",
+      "html": "<p>Chemical dissolution limited by flow tends to rise roughly in step with velocity. Wear by impact rises much faster, often described by a power of velocity. That gives a simple check. The powers below are chosen for illustration.</p><table><caption>Example: a flow increase of 20% on a line losing 0.20 mm/year</caption><thead><tr><th>Assumed behaviour</th><th>Working</th><th>New rate</th></tr></thead><tbody><tr><td>In step with velocity</td><td>0.20 × 1.2</td><td>0.24 mm/year</td></tr><tr><td>Square of velocity</td><td>0.20 × 1.2 × 1.2</td><td>0.29 mm/year</td></tr><tr><td>Cube of velocity</td><td>0.20 × 1.2 × 1.2 × 1.2</td><td>0.35 mm/year</td></tr></tbody></table><p>Suppose the next survey shows about 0.35 mm/year. Velocity-controlled dissolution alone does not explain it. Look for solids, flashing or droplets. If the survey shows 0.24, FAC remains a fair explanation. Measurement scatter can easily hide the gap between these rows on a short interval, so check the reading quality first with the <a href=\"/management/corrosion-rate-vs-thickness-trends-what-the-data-says\">thickness trend guide</a>.</p>"
+    },
+    {
+      "heading": "Three mistakes that lead to the wrong name",
+      "html": "<p><strong>Calling every bright elbow erosion.</strong> A cut-out that has been grit blasted or cleaned in acid is always bright. Look at the surface before anyone cleans it, or ask how it was prepared.</p><p><strong>Trusting the alloy on the drawing.</strong> One plain carbon steel fitting in a chromium-bearing line will thin while its neighbours hold. Test the metal of the thin fitting and of the pieces on each side. A heat of carbon steel with a trace more chromium can also last longer than its twin, which makes sister fittings disagree.</p><p><strong>Blaming average speed.</strong> The line velocity on the data sheet is the average in straight pipe. Behind a half-open valve the local speed and turbulence are far higher. Ask for valve positions over the run, not only the design flow.</p>"
+    },
+    {
+      "heading": "Where each one sits in the plant",
+      "html": "<p>Both favour places where flow is disturbed. FAC needs the right water. Erosion-corrosion needs the right impact.</p><table><caption>Search list by location</caption><thead><tr><th>Location</th><th>Likely mechanism</th><th>Where on the fitting</th></tr></thead><tbody><tr><td>Feedwater elbow close behind a control valve or orifice</td><td>FAC</td><td>Outer bend and the pipe just downstream</td></tr><tr><td>Tee where a branch joins a header</td><td>FAC</td><td>Opposite the branch and at the branch edge</td></tr><tr><td>Expander after a valve</td><td>FAC, or cavitation if pressure recovers there</td><td>Large end and first length of pipe</td></tr><tr><td>Wet steam extraction or drain line</td><td>FAC with droplets</td><td>Outer bend; can be off-centre</td></tr><tr><td>Heater drain line after the level valve</td><td>Flashing plus FAC</td><td>Valve outlet and the first bend</td></tr><tr><td>Fluid catalytic cracking slurry line</td><td>Solids erosion</td><td>Outer bend, reducers, thermowells</td></tr><tr><td>Amine line after a pressure let-down</td><td>Erosion-corrosion as acid gas flashes</td><td>First fittings after the valve</td></tr><tr><td>Tube inlets in cooling water service</td><td>Inlet-end attack</td><td>First few tube diameters</td></tr><tr><td>Pump casing and impeller</td><td>Cavitation or solids</td><td>Impeller inlet and casing cutwater</td></tr></tbody></table><p>A backing ring, mismatch or weld root that sticks into the flow makes its own disturbance. The thin spot is then a band just beyond the weld, where a normal elbow grid has no points.</p>"
+    },
+    {
+      "heading": "Laying out a grid that will catch it",
+      "html": "<p>One reading on the outer bend is not an inspection for either mechanism. Damage can sit to one side, or in the straight pipe after the fitting. A marked grid makes the survey repeatable.</p><ol><li>Start the grid upstream of the fitting weld and carry it at least two pipe diameters downstream. Go further after a valve or orifice.</li><li>Choose a spacing smaller than the damage patch you need to find. Large pipe can take a wider grid than small pipe.</li><li>Mark a zero line and the flow direction with paint or low-stress marks that will survive insulation.</li><li>Scan inside each grid square and record the lowest reading in it, not only the reading at the crossing.</li><li>Add points within a few millimetres of each weld toe, on both sides.</li><li>If the lowest value is at the edge of the grid, extend the grid until the wall recovers.</li><li>On rough inner surfaces, save the waveform for the lowest points. Scalloped steel scatters the echo and can give a doubled or late reading.</li></ol><p>Pulsed eddy current can rank insulated bends, but it averages over its footprint. Radiographic profiles show a small-bore bend well. Guided waves struggle past bends, which is exactly where this damage sits.</p>"
+    },
+    {
+      "heading": "Worked example: wear per operating hour",
+      "html": "<p>FAC stops when flow stops. A calendar rate therefore mixes running time with shutdown time. Use hours on line. In this example no baseline exists, so wear is estimated from the thickest and thinnest readings in one ring around the bend. That assumes the ring began at even thickness, which a formed elbow never quite did.</p><ul><li>Thickest reading in the ring: 11.2 mm. Thinnest: 7.6 mm.</li><li>Estimated wear: 11.2 − 7.6 = 3.6 mm.</li><li>Hours on line since installation: 90,000.</li><li>Wear rate: 3.6 ÷ 90 = 0.040 mm per 1,000 hours.</li><li>Planned running before the next outage: 16,000 hours. Expected wear: 16 × 0.040 = 0.64 mm.</li><li>Expected thickness then: 7.6 − 0.64 = 6.96 mm.</li></ul><p>If the required thickness is 6.0 mm, the margin at the next outage is 0.96 mm. That is thin cover for an estimate built on one survey. Many engineers would add a safety factor to the wear. With a factor of 1.5, wear becomes 0.96 mm and the thickness 6.64 mm. The figures are illustrative; the required thickness and any factor come from the owner's programme.</p><p>Then ask the more useful question: which sister fittings have the same water, steel and geometry, and have never been measured?</p>"
+    },
+    {
+      "heading": "Fixes that work for one and not the other",
+      "html": "<table><caption>Matching the remedy to the cause</caption><thead><tr><th>Remedy</th><th>Effect on FAC</th><th>Effect on erosion-corrosion</th></tr></thead><tbody><tr><td>Raise pH within the water treatment limits</td><td>Strong</td><td>Little, unless the liquid is corrosive</td></tr><tr><td>Control oxygen and scavenger feed</td><td>Strong; feeding too much scavenger can hurt</td><td>Small</td></tr><tr><td>Replace with chromium-bearing steel</td><td>Strong</td><td>Partial</td></tr><tr><td>Hard facing or ceramic lining</td><td>Not usually needed</td><td>Strong against solids</td></tr><tr><td>Filter or settle solids</td><td>None</td><td>Strong</td></tr><tr><td>Longer radius bend, larger bore</td><td>Some</td><td>Strong</td></tr><tr><td>Move or resize the let-down valve</td><td>Moves the thin spot</td><td>Strong where flashing is the cause</td></tr><tr><td>Weld build-up in the same carbon steel</td><td>Buys time only</td><td>Buys time only</td></tr></tbody></table><p>Like-for-like replacement resets the clock and nothing else. The new elbow starts thinning on its first day. If the replacement is alloy, check the plain carbon steel pipe just downstream as well. It now receives the disturbed flow and has had none of the benefit.</p><p>Water chemistry belongs to the boiler or process chemist. Share the thickness map with that person. It shows whether last year's chemistry change did anything.</p>"
+    },
+    {
+      "heading": "What to write down before the insulation goes back",
+      "html": "<p>A good record lets someone else reach the same conclusion. It should hold:</p><ul><li>Line, fitting, heat or material check, and measured chromium content if a material test was done.</li><li>Grid drawing with zero line, flow direction and extent.</li><li>Every reading, the lowest value and its position, and the waveform for it.</li><li>Hours on line, and any change in flow, temperature, pH, oxygen or valve trim.</li><li>Photograph of the inside surface if the fitting was cut out, with flow direction marked.</li><li>Mechanism assigned, the clues used, and what would change that view.</li><li>Sister fittings listed for inspection, with the reason for each.</li></ul><p>Keep a cut-out section when one becomes available. A split elbow on a bench settles arguments that years of thickness data cannot. For related reading see <a href=\"/types/erosion\">erosion damage</a> and the <a href=\"/industry/refinery\">refinery corrosion page</a>. Where wall is close to its limit, the owner's engineer decides on repair, replacement or fitness-for-service.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is flow-accelerated corrosion a type of erosion?",
+      "a": "Not in the strict sense. FAC is dissolution of the oxide layer, sped up by flow. Erosion removes material by impact. Older documents use the names loosely, so check what a report means before comparing data."
+    },
+    {
+      "q": "Can stainless steel suffer flow-accelerated corrosion?",
+      "a": "The classic form affects plain carbon steel. Steels with enough chromium resist it strongly. Stainless steel can still be worn by solids, droplets or cavitation, which are different problems with different fixes."
+    },
+    {
+      "q": "Why did the straight pipe thin when the elbow looks fine?",
+      "a": "Disturbed flow carries on past the fitting. A protruding weld root, an orifice or a resistant alloy elbow can also shift the worst wear into the pipe after it. Carry the grid downstream for this reason."
+    },
+    {
+      "q": "Does adding oxygen stop FAC?",
+      "a": "A small controlled amount can make the oxide more protective in some water systems. It can cause pitting or other damage in others. It is a chemistry decision for the plant chemist, not a field fix."
+    },
+    {
+      "q": "How often should susceptible fittings be measured?",
+      "a": "Base it on wear per operating hour, the margin above required thickness and the length of the next run. Repeat sooner after a change in throughput, water chemistry or valve arrangement."
+    },
+    {
+      "q": "Is software enough to choose inspection points?",
+      "a": "Prediction software helps rank fittings when the inputs are right. It cannot see an unrecorded material change or a protruding weld. Use measured results to correct it and add points from field knowledge."
+    }
+  ],
+  "related": [
+    "/types/erosion",
+    "/management/corrosion-rate-vs-thickness-trends-what-the-data-says",
+    "/ndt-methods/ut-thickness",
+    "/industry/refinery"
+  ],
+  "references": [
+    {
+      "label": "Microstructural Understanding of Flow Accelerated Corrosion of SA106B Carbon Steel in High-Temperature Water, Materials 2023 (via PubMed)",
+      "url": "https://doi.org/10.3390/ma16113981"
+    },
+    {
+      "label": "White Rose Research Online: Flow Accelerated Corrosion in NPPs, a detailed review",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/234232/1/Flow%20Accelerated%20Corrosion%20in%20NPPs%20A%20Detailed%20Review.pdf"
+    },
+    {
+      "label": "VTT Technical Research Centre of Finland, report VTT-R-08125-10",
+      "url": "https://sarjaweb.vtt.fi/julkaisut/muut/2010/VTT-R-08125-10.pdf"
+    }
+  ],
+  "queries": [
+    "erosion corrosion vs flow accelerated corrosion",
+    "flow accelerated corrosion inspection",
+    "fac vs erosion corrosion"
+  ]
+}

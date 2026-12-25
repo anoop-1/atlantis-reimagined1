@@ -119,8 +119,8 @@ export default function ArticlePage() {
 
 <h2>Related on NDT Standards Library</h2>
 <ul>
-<li><a href="/library/asme-section-v-2025-edition-changes">ASME Section V 2025 Edition: What Changed and What It Means</a></li>
-<li><a href="/library/iso-9712-vs-en-iso-vs-asnt-cross-recognition">ISO 9712 vs EN-ISO vs ASNT: Cross-Recognition Realities</a></li>
+<li><a href="/asme">ASME Section V 2025 Edition: What Changed and What It Means</a></li>
+<li><a href="/international">ISO 9712 vs EN-ISO vs ASNT: Cross-Recognition Realities</a></li>
 </ul>
 ` }} />
     </article>

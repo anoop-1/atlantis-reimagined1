@@ -58,9 +58,9 @@ export default function Page() {
           <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
           <ul className="space-y-2">
               <li><a href="/vessels" className="text-blue-600 hover:underline">Marine Vessel NDT</a></li>
-              <li><a href="/vessels/tanker-hull" className="text-blue-600 hover:underline">Tanker Hull Inspection</a></li>
-              <li><a href="/vessels/container-ship" className="text-blue-600 hover:underline">Container Ship NDT</a></li>
-              <li><a href="/vessels/lng-carrier" className="text-blue-600 hover:underline">LNG Carrier Inspection</a></li>
+              <li><a href="/vessels" className="text-blue-600 hover:underline">Tanker Hull Inspection</a></li>
+              <li><a href="/vessels" className="text-blue-600 hover:underline">Container Ship NDT</a></li>
+              <li><a href="/vessels" className="text-blue-600 hover:underline">LNG Carrier Inspection</a></li>
               <li><a href="/components" className="text-blue-600 hover:underline">Marine Components NDT</a></li>
           </ul>
         </section>

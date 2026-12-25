@@ -1,0 +1,99 @@
+{
+  "site": "pipeline-integrity-guide",
+  "path": "/case-studies/ili-data-validation-workflow-anomaly-truth-table",
+  "title": "ILI Data Validation: Truth Table and Dig Comparison Workflow",
+  "description": "Validate an in-line inspection run with a truth table, a depth comparison against field measurements and a clear rule for accepting, regrading or rejecting it.",
+  "h1": "Validating in-line inspection data with a truth table and dig results",
+  "summary": "An in-line inspection (ILI) report is validated in three passes: confirm the run was good, match reported features to what is really on the pipe, and test whether sizing errors fit the stated tolerance. A truth table sorts each comparison into true, false or missed calls. Depth errors are then checked for scatter and bias before the results are used for response decisions.",
+  "offer": "reporting",
+  "handoff": "Outside support is useful when field measurements and tool calls disagree and the vendor is also the judge. Independent reviewers can check the exposure records, the matching and the statistics, and set up reports that keep both data sets together.",
+  "sections": [
+    {
+      "heading": "The three questions validation must answer",
+      "html": "<p>The reader for this page is the data analyst or integrity engineer who has just received a final ILI report. Before any feature list drives a dig plan, three questions need answers. Was the run itself sound? Did the tool find and name the right things? Are the sizes good enough to calculate with?</p><p>They must be taken in that order. Statistics on depth error are worthless if the features were matched to the wrong joints, and matching is wasted effort if a third of the line was run outside the speed window.</p><table><caption>Validation passes and their outputs</caption><thead><tr><th>Pass</th><th>Evidence used</th><th>Output</th></tr></thead><tbody><tr><td>1. Run quality</td><td>Speed plot, sensor loss, magnetisation or echo loss, odometer closure</td><td>List of pipe lengths with full, reduced or no data</td></tr><tr><td>2. Identity and detection</td><td>Dig records, earlier runs, known fittings, construction logs</td><td>Truth table with counts</td></tr><tr><td>3. Sizing</td><td>Paired tool and field measurements</td><td>Bias, scatter and share within tolerance</td></tr></tbody></table>"
+    },
+    {
+      "heading": "Pass one: decide which lengths of pipe were really inspected",
+      "html": "<p>Vendors normally issue a run-quality summary soon after the tool is received. Do not file it unread. Turn it into a table of pipe lengths, because integrity decisions are made by location.</p><ul><li>Mark every length where speed left the specified range and state what the vendor says about accuracy there.</li><li>Mark sensors that failed, their clock position, and whether two or more neighbours failed together.</li><li>For flux leakage tools, mark joints where magnetisation dropped, often in heavy wall at crossings and stations.</li><li>For ultrasonic tools, mark echo loss and look for a pattern at low points where wax or water gathers.</li><li>Compare tool distance with surveyed distance between above-ground markers and note the slip.</li></ul><p>If a degraded length includes a road crossing, a populated area or a known problem joint, ask for a rerun or plan another assessment there. Accepting the run as a whole while carving out named lengths is often a better answer than a simple pass or fail.</p>"
+    },
+    {
+      "heading": "Pass two: match features before you count them",
+      "html": "<p>A feature is matched only when several independent facts agree. Odometer distance alone is not enough, since wheels slip and pipelines are cut and rerouted. Work from the girth welds. Joint lengths form a pattern almost as distinctive as a barcode, and that pattern ties a dig site to the log.</p><ol><li>Confirm the upstream and downstream girth welds by the lengths of three or more neighbouring joints.</li><li>Measure the distance from the upstream weld to the feature along the pipe, at the depth of the excavation and not on the surface.</li><li>Record the clock position looking downstream, and write down that you did so.</li><li>Compare length, width and surface (internal or external).</li><li>Photograph the feature with a scale, the flow arrow and the weld distance visible.</li></ol><p>An offset that is the same for every feature on a joint points to a reference mistake, such as clock position read while facing upstream. An offset that changes at random points to poor measurement. For line-wide alignment, see the guide on <a href=\"/guides/reconcile-chainage-coordinates-feature-identity\">chainage and feature identity</a>.</p>"
+    },
+    {
+      "heading": "The anomaly truth table",
+      "html": "<p>A truth table compares what the tool said with what was found. For it to mean anything, fix the threshold first. A pit shallower than the stated detection limit is not a miss, because the vendor never promised to find it.</p><table><caption>How to classify each comparison</caption><thead><tr><th>Tool report</th><th>Found on the pipe</th><th>Class</th><th>What it tells you</th></tr></thead><tbody><tr><td>Metal loss</td><td>Metal loss above threshold</td><td>True positive</td><td>Detection and naming both worked</td></tr><tr><td>Metal loss</td><td>Nothing, or something else</td><td>False positive</td><td>Dig effort wasted; check for debris, scrape, lamination or fitting</td></tr><tr><td>Nothing</td><td>Metal loss above threshold</td><td>False negative</td><td>A miss; the most serious class</td></tr><tr><td>Nothing</td><td>Sound pipe, fully examined</td><td>True negative</td><td>Counts only if the bare pipe really was examined</td></tr><tr><td>Metal loss</td><td>Crack in or beside corrosion</td><td>Wrong identity</td><td>Treat as a miss for the cracking threat</td></tr><tr><td>Internal</td><td>External, or the reverse</td><td>Wrong surface</td><td>Sizing may stand, but the cause and growth rate do not</td></tr></tbody></table><p>The last two rows do not fit a four-box table, and that is why they are listed separately. A crack reported as corrosion would look like a success in a simple count. In practice it would send the wrong assessment method to a planar flaw.</p><p>To earn any true negatives or find any false negatives, the crew has to clean and examine pipe where the tool reported nothing. Extend each excavation to include some unreported surface, and record how many square metres were examined.</p>"
+    },
+    {
+      "heading": "Worked example: counts from a set of digs",
+      "html": "<p>This example is illustrative. Several excavations exposed 18 reported metal-loss features. Fifteen were real. Three were not: two surface scrapes with no measurable depth and one piece of steel lying against the pipe. The crews also found two unreported areas of metal loss that were above the detection threshold.</p><table><caption>Example: rates from the counts</caption><thead><tr><th>Measure</th><th>Sum</th><th>Result</th></tr></thead><tbody><tr><td>Share of real features that were reported</td><td>15 ÷ (15 + 2)</td><td>88%</td></tr><tr><td>Share of reports that were false</td><td>3 ÷ 18</td><td>17%</td></tr><tr><td>Features missed</td><td>2 of 17</td><td>12%</td></tr></tbody></table><p>Quote these with care. Digs are chosen because the tool reported something serious, so the sample leans toward features that are easy to find. The 88% applies to the exposed pipe. It is not a probability of detection for the whole line, and seventeen features are too few to prove a figure of 90%.</p><p>What the counts do support is a question. Were the two misses close to a weld, under a failed sensor, or long and narrow in a way the technology handles poorly? The reason decides whether the misses are local or likely to repeat along the line.</p>"
+    },
+    {
+      "heading": "Pass three: test the depth sizing",
+      "html": "<p>Now take the matched true positives that were measured with a sound field method. Subtract field depth from tool depth. A negative number means the tool called the feature too shallow, which is the unsafe direction. The set below is an invented example, with depths as a percentage of wall thickness.</p><table><caption>Example: tool depth against field depth, % of wall</caption><thead><tr><th>Feature</th><th>Tool</th><th>Field</th><th>Error</th></tr></thead><tbody><tr><td>1</td><td>32</td><td>38</td><td>−6</td></tr><tr><td>2</td><td>45</td><td>41</td><td>+4</td></tr><tr><td>3</td><td>28</td><td>40</td><td>−12</td></tr><tr><td>4</td><td>51</td><td>55</td><td>−4</td></tr><tr><td>5</td><td>22</td><td>25</td><td>−3</td></tr><tr><td>6</td><td>37</td><td>30</td><td>+7</td></tr><tr><td>7</td><td>60</td><td>66</td><td>−6</td></tr><tr><td>8</td><td>41</td><td>43</td><td>−2</td></tr><tr><td>9</td><td>35</td><td>47</td><td>−12</td></tr><tr><td>10</td><td>26</td><td>24</td><td>+2</td></tr><tr><td>11</td><td>48</td><td>53</td><td>−5</td></tr><tr><td>12</td><td>30</td><td>33</td><td>−3</td></tr></tbody></table><ul><li><strong>Within ±10%:</strong> 10 of 12, or 83%. A specification of ±10% of wall at 80% certainty looks satisfied.</li><li><strong>Average error:</strong> the errors add up to −40, so the mean is −3.3% of wall. The tool tends to undersize.</li><li><strong>Scatter:</strong> the sample standard deviation is 5.7% of wall.</li><li><strong>Outliers:</strong> features 3 and 9 were both undersized by 12%. Look at their shape before doing anything else.</li></ul><p>How strong is the evidence? If the true share within tolerance is 80%, a sample of twelve would show six or fewer inside only about 2% of the time. Seven or fewer would happen about 7% of the time. So a result of ten is consistent with the claim, but a tool that achieved only 70% could easily produce it as well. Twelve digs can expose a bad run. They cannot prove a good one.</p><p>Outlier 9 shows why direction matters. On 9.5 mm pipe, a depth of 35% leaves 6.2 mm of wall, while 47% leaves 5.0 mm. If both outliers are narrow axial features, the average error for the whole set hides a problem with one shape class.</p>"
+    },
+    {
+      "heading": "Do not forget that the field measurement has error too",
+      "html": "<p>A pit gauge, a laser scan and a manual ultrasonic probe give different answers on the same corrosion. If the original surface is gone, a pit gauge has nothing true to rest on. Blasting can remove product and open up depth that was hidden. Internal corrosion measured from outside depends on finding the thinnest point.</p><p>When both errors are independent and random, combine them as the square root of the sum of squares. With a tool tolerance of ±10% of wall and a field tolerance of ±3% at the same certainty, the comparison band is ±10.4%. In that case field error barely matters. With a careless field tolerance of ±8%, the band grows to ±12.8%, and the dig no longer tests the tool.</p><table><caption>Field method and its weak point</caption><thead><tr><th>Method</th><th>Suited to</th><th>Weak point</th></tr></thead><tbody><tr><td>Pit gauge or bridging bar</td><td>Isolated external pits</td><td>Needs sound surface on both sides</td></tr><tr><td>Laser or structured-light scan</td><td>Complex external corrosion</td><td>Sees only what is clean and visible</td></tr><tr><td>Manual ultrasonic grid</td><td>Internal loss</td><td>Grid spacing can step over the deepest point</td></tr><tr><td>Encoded ultrasonic scan</td><td>Internal loss and laminations</td><td>Needs smooth outer surface and access</td></tr><tr><td>Magnetic particle testing with ultrasonic crack sizing</td><td>Cracks found at the surface</td><td>Depth depends on crack orientation and operator skill</td></tr></tbody></table>"
+    },
+    {
+      "heading": "Levels of validation and what to do with the outcome",
+      "html": "<p>API Standard 1163 describes validation in three levels. In broad terms, the first relies on history with the same system on similar lines and suits low-risk populations. The second uses a limited set of field measurements to see whether the stated performance should be rejected. The third uses enough measurements to state the performance the run really achieved. Read the edition named in your procedure for the exact tests.</p><table><caption>Outcome and action</caption><thead><tr><th>Finding</th><th>Reasonable action</th></tr></thead><tbody><tr><td>Errors fit, no bias, no unexplained misses</td><td>Accept and use the stated tolerance in calculations</td></tr><tr><td>Errors fit but show steady undersizing</td><td>Accept with an allowance for bias, agreed with the integrity engineer</td></tr><tr><td>One shape class is wrong</td><td>Ask the vendor to regrade that class; review all similar features</td></tr><tr><td>Tolerance rejected for the run</td><td>Have data regraded, then compare again with digs not used in the regrade</td></tr><tr><td>Missed feature that threatens the pipe</td><td>Check similar locations at once and consider another technology or a rerun</td></tr></tbody></table><p>Never test a regraded data set on the same digs that were used to correct it. It will pass, and the pass will mean nothing.</p><p>Response timing does not wait for tidy statistics. Rules such as 49 CFR 192.933 start their clocks from discovery of a condition, so a feature that already meets a prompt-response criterion must be handled while validation continues. The US pipeline regulator proposed changes to its repair criteria in July 2026, so confirm the wording in force on the day you use it.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many validation digs are enough?",
+      "a": "There is no single number. It depends on how much risk rests on the run, how varied the features are and what history exists with the same tool. Cover each important shape class and the deepest calls, and state what the sample can and cannot show."
+    },
+    {
+      "q": "Is an earlier ILI run good evidence?",
+      "a": "Yes, when the features are matched and the comparison allows for growth between runs. Agreement between two runs of the same technology can also mean both share the same blind spot, so it does not replace field measurement."
+    },
+    {
+      "q": "What is a unity plot?",
+      "a": "A chart with field depth on one axis and tool depth on the other. Points on the diagonal are exact. Lines either side show the tolerance. It makes bias and outliers visible faster than a table does."
+    },
+    {
+      "q": "Should cut-outs and old dig records be used?",
+      "a": "They are valuable if the location is certain and the measurement method is known. Allow for corrosion since the record was made. Discard records that cannot be tied to a joint."
+    },
+    {
+      "q": "Who should carry out the comparison?",
+      "a": "Someone who understands both the tool and field measurement, and who is not under pressure to accept the run. Vendor analysts should see the results, since they can explain signals, but the acceptance decision belongs to the operator."
+    },
+    {
+      "q": "Can software do the matching?",
+      "a": "It can propose matches by weld pattern and flag conflicts. A person still has to review rerouted sections, replaced joints and clusters, where a close distance can pair the wrong pits."
+    }
+  ],
+  "related": [
+    "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
+    "/guides/reconcile-chainage-coordinates-feature-identity",
+    "/case-studies/pipeline-rehabilitation-options-composite-vs-steel-sleeve"
+  ],
+  "references": [
+    {
+      "label": "Inspectioneering: The third edition of API Standard 1163, in-line inspection systems qualification",
+      "url": "https://inspectioneering.com/journal/2022-12-29/10402/the-third-edition-of-api-standard-1163-in-line-inspection-systems-qualification"
+    },
+    {
+      "label": "American Statistical Association proceedings 2020, paper 1505317 on in-line inspection data",
+      "url": "https://ww2.amstat.org/meetings/proceedings/2020/data/assets/pdf/1505317.pdf"
+    },
+    {
+      "label": "49 CFR 192.933, What actions must be taken to address integrity issues? (Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.933"
+    },
+    {
+      "label": "Federal Register, 8 July 2026: Repair criteria for hazardous liquid and gas transmission pipelines (proposed rule)",
+      "url": "https://www.federalregister.gov/documents/2026/07/08/2026-13805/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines"
+    }
+  ],
+  "queries": [
+    "ili data validation",
+    "api 1163 validation levels",
+    "ili verification digs unity plot",
+    "in line inspection false positive"
+  ]
+}

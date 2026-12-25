@@ -23,15 +23,15 @@ export const site = {
       "label": "NDT Software Comparison 2026"
     },
     {
-      "href": "/comparisons/reporting-software",
+      "href": "/comparisons",
       "label": "Best NDT Reporting Software 2026"
     },
     {
-      "href": "/comparisons/erp-software",
+      "href": "/comparisons",
       "label": "NDT ERP Software Comparison"
     },
     {
-      "href": "/comparisons/digital-twin-platforms",
+      "href": "/comparisons",
       "label": "Digital Twin Platforms for NDT"
     },
     {

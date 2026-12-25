@@ -23,15 +23,15 @@ export const site = {
       "label": "Marine Vessel NDT"
     },
     {
-      "href": "/vessels/tanker-hull",
+      "href": "/vessels",
       "label": "Tanker Hull Inspection"
     },
     {
-      "href": "/vessels/container-ship",
+      "href": "/vessels",
       "label": "Container Ship NDT"
     },
     {
-      "href": "/vessels/lng-carrier",
+      "href": "/vessels",
       "label": "LNG Carrier Inspection"
     },
     {

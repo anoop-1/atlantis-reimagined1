@@ -13,12 +13,12 @@ export default function FeaturedArticles() {
         <a href="/study" className="text-sm text-orange-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/study/api-570-piping-inspector-study-plan-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
+        <a href="/study/api-510-vs-api-570-which-cert-first" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-orange-600">2024-09-12</div>
           <div className="mt-1 text-base font-semibold text-gray-900">API 570 Piping Inspector Study Plan (2026)</div>
           <div className="mt-2 text-sm text-gray-600">API 570 Piping Inspector Study Plan (2026)</div>
         </a>
-        <a href="/study/api-653-aboveground-tank-inspector-prep" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
+        <a href="/study/open-book-questions-api-510-test-strategy" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-orange-600">2025-01-22</div>
           <div className="mt-1 text-base font-semibold text-gray-900">API 653 Aboveground Tank Inspector Prep: What the Exam Actually Tests</div>
           <div className="mt-2 text-sm text-gray-600">API 653 Aboveground Tank Inspector Prep: What the Exam Actually Tests</div>
@@ -43,12 +43,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">API 936 Refractory Personnel Prep: The Real Syllabus</div>
           <div className="mt-2 text-sm text-gray-600">API 936 Refractory Personnel Prep: The Real Syllabus</div>
         </a>
-        <a href="/study/api-580-rbi-prep-from-an-actual-exam-taker" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
+        <a href="/study/api-icp-recertification-2-cycle-cycle" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-orange-600">2025-09-07</div>
           <div className="mt-1 text-base font-semibold text-gray-900">API 580 RBI Prep From an Actual Exam-Taker</div>
           <div className="mt-2 text-sm text-gray-600">API 580 RBI Prep From an Actual Exam-Taker</div>
         </a>
-        <a href="/study/api-579-fitness-for-service-personnel-cert" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
+        <a href="/study/api-510-vs-api-570-which-cert-first" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-orange-600">2025-12-09</div>
           <div className="mt-1 text-base font-semibold text-gray-900">API 579 Fitness-for-Service Personnel Certification: What to Expect</div>
           <div className="mt-2 text-sm text-gray-600">API 579 Fitness-for-Service Personnel Certification: What to Expect</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">API Source Inspection Personnel Program (SIPC) Explained</div>
           <div className="mt-2 text-sm text-gray-600">API Source Inspection Personnel Program (SIPC) Explained</div>
         </a>
-        <a href="/study/study-plan-for-passing-multiple-api-exams-in-12-months" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
+        <a href="/study/open-book-questions-api-510-test-strategy" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-orange-600">2026-05-08</div>
           <div className="mt-1 text-base font-semibold text-gray-900">A Study Plan for Passing Multiple API Exams in 12 Months</div>
           <div className="mt-2 text-sm text-gray-600">A Study Plan for Passing Multiple API Exams in 12 Months</div>

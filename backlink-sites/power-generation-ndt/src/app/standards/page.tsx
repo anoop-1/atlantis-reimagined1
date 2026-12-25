@@ -58,10 +58,10 @@ export default function Page() {
           <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
           <ul className="space-y-2">
               <li><a href="/plant-types" className="text-blue-600 hover:underline">Power Plant Types & NDT Requirements</a></li>
-              <li><a href="/plant-types/nuclear" className="text-blue-600 hover:underline">Nuclear Plant NDT</a></li>
-              <li><a href="/plant-types/gas-turbine" className="text-blue-600 hover:underline">Gas Turbine Inspection</a></li>
-              <li><a href="/plant-types/boiler" className="text-blue-600 hover:underline">Boiler Inspection Guide</a></li>
-              <li><a href="/plant-types/wind-turbine" className="text-blue-600 hover:underline">Wind Turbine NDT</a></li>
+              <li><a href="/plant-types" className="text-blue-600 hover:underline">Nuclear Plant NDT</a></li>
+              <li><a href="/plant-types" className="text-blue-600 hover:underline">Gas Turbine Inspection</a></li>
+              <li><a href="/plant-types" className="text-blue-600 hover:underline">Boiler Inspection Guide</a></li>
+              <li><a href="/plant-types" className="text-blue-600 hover:underline">Wind Turbine NDT</a></li>
           </ul>
         </section>
 

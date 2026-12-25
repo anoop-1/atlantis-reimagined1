@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/techniques/pdi-paut-procedure-qualification-deep-dive-2026",
+      "destination": "/techniques/phased-array-qualification-for-nuclear-applications",
+      "permanent": true
+    },
+    {
+      "source": "/techniques/piping-weld-inspection-class-1-vs-class-2-rules",
+      "destination": "/techniques/asme-section-xi-isi-program-essentials",
+      "permanent": true
+    },
+    {
+      "source": "/techniques/reactor-coolant-pump-inspection-asme-xi-rules",
+      "destination": "/techniques/asme-section-xi-isi-program-essentials",
+      "permanent": true
+    },
+    {
+      "source": "/techniques/small-modular-reactor-smr-ndt-emerging-considerations",
+      "destination": "/techniques",
+      "permanent": true
+    },
+    {
+      "source": "/techniques/spent-fuel-pool-liner-leak-detection-and-inspection",
+      "destination": "/techniques/asme-section-xi-iwe-iwl-containment-inspection",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

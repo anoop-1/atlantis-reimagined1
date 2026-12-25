@@ -115,8 +115,8 @@ export default function ArticlePage() {
 
 <h2>Related on Weld Quality Resource</h2>
 <ul>
-<li><a href="/methods/aws-d1-1-weld-acceptance-cracks-vs-incomplete-fusion">AWS D1.1 Weld Acceptance: Cracks vs Incomplete Fusion vs Slag</a></li>
-<li><a href="/methods/visual-weld-inspection-vt-pitfalls-cwi-experience">Visual Weld Inspection (VT) Pitfalls: A CWI Field Perspective</a></li>
+<li><a href="/defects">AWS D1.1 Weld Acceptance: Cracks vs Incomplete Fusion vs Slag</a></li>
+<li><a href="/methods">Visual Weld Inspection (VT) Pitfalls: A CWI Field Perspective</a></li>
 </ul>
 ` }} />
     </article>

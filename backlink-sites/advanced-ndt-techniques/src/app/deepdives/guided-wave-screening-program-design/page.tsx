@@ -107,8 +107,8 @@ export default function ArticlePage() {
 
 <h2>Related on Advanced NDT Techniques</h2>
 <ul>
-<li><a href="/deepdives/paut-vs-tofd-when-to-combine">PAUT vs TOFD: When to Combine vs When to Pick One</a></li>
-<li><a href="/deepdives/eddy-current-array-for-heat-exchanger-tubes">Eddy Current Array for Heat Exchanger Tubes: A Field Workflow</a></li>
+<li><a href="/deepdives/automated-ut-scanner-deployment-2026">PAUT vs TOFD: When to Combine vs When to Pick One</a></li>
+<li><a href="/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad">Eddy Current Array for Heat Exchanger Tubes: A Field Workflow</a></li>
 </ul>
 ` }} />
     </article>

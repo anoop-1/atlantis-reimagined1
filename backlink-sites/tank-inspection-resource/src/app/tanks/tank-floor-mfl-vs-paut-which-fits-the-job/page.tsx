@@ -127,8 +127,8 @@ export default function ArticlePage() {
 
 <h2>Related on Tank Inspection Resource</h2>
 <ul>
-<li><a href="/tanks/api-653-out-of-service-internal-inspection-checklist">API 653 Out-of-Service Internal Inspection Checklist</a></li>
-<li><a href="/tanks/tank-shell-thickness-program-with-out-of-service-inspection">Tank Shell Thickness Program With and Without Out-of-Service Inspection</a></li>
+<li><a href="/tanks/soil-side-corrosion-on-tank-floors-and-detection">API 653 Out-of-Service Internal Inspection Checklist</a></li>
+<li><a href="/above-ground">Tank Shell Thickness Program With and Without Out-of-Service Inspection</a></li>
 </ul>
 ` }} />
     </article>

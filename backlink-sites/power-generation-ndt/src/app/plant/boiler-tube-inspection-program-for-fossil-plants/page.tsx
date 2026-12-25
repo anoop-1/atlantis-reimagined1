@@ -1,116 +1,118 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "power-generation-ndt",
+  "path": "/plant/boiler-tube-inspection-program-for-fossil-plants",
+  "title": "Boiler Tube Inspection Program for a Fossil Plant Outage",
+  "description": "Plan boiler tube inspection zone by zone: which damage to expect, where to take thickness readings, what they miss, and how to use the results.",
+  "h1": "How to build a boiler tube inspection program around the way tubes fail",
+  "summary": "Build the program from damage mechanisms, not from a fixed grid. Split the boiler into zones, name the damage each zone can suffer, choose a technique that can see it, and compare every thickness reading with the last one. Thickness readings find erosion and fireside wastage. They do not find corrosion fatigue, hydrogen damage or creep, which need their own checks.",
+  "offer": "inspection",
+  "handoff": "Outside help is worth arranging when the outage needs more thickness readings than plant staff can take before scaffolds come down, or when attachment welds and steamside oxide need technicians with those procedures. Bring the zone list, tube drawings and the last set of readings.",
+  "sections": [
+    {
+      "heading": "Start with the zone list, then decide the readings",
+      "html": "\u003cp>This page is for the boiler engineer who has to hand an inspection scope to the outage planner. The useful starting document is a one-page zone list. Each line names a part of the boiler, the damage expected there, the check that finds it and the person who will act on the result.\u003c/p>\u003cp>A flat grid of thickness readings over every wall looks thorough, but it spends most of the outage measuring sound tube. It also gives false comfort, because several of the damage types that cause leaks leave the wall at full thickness until late in life.\u003c/p>\u003cp>An Electric Power Research Institute (EPRI) program run at 16 utilities found that most serious availability losses came from repeat failures, not random ones. The causes it named included weak failure analysis, poor choice of corrective action and no system for reporting and tracking failures. So the first input to the scope is your own leak history: tube, elevation, mechanism and what was done about it.\u003c/p>\u003ctable>\u003ccaption>Zone list for a drum boiler outage scope\u003c/caption>\u003cthead>\u003ctr>\u003cth>Zone\u003c/th>\u003cth>Damage to expect\u003c/th>\u003cth>First check\u003c/th>\u003cth>What that check misses\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Waterwalls near burners\u003c/td>\u003ctd>Fireside wastage, fire cracking\u003c/td>\u003ctd>Visual after cleaning, then ultrasonic thickness on the fire side\u003c/td>\u003ctd>Tight circumferential cracks in the crown\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Waterwalls at sootblowers\u003c/td>\u003ctd>Steam erosion in a ring around the wall box\u003c/td>\u003ctd>Thickness close to the blower opening\u003c/td>\u003ctd>Loss on tubes outside the ring if the blower is misaligned\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Buckstay, windbox and seal attachments\u003c/td>\u003ctd>Corrosion fatigue from the water side\u003c/td>\u003ctd>Shear wave ultrasonics or a tube sample\u003c/td>\u003ctd>Thickness readings show full wall until the crack is deep\u003c/td>\u003c/tr>\u003ctr>\u003ctd>High heat flux waterwall with deposits\u003c/td>\u003ctd>Under-deposit corrosion, hydrogen damage\u003c/td>\u003ctd>Internal borescope, tube sample, specialist ultrasonics\u003c/td>\u003ctd>Outside visual shows nothing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Superheater and reheater outlet legs\u003c/td>\u003ctd>Long-term overheating (creep), fireside corrosion\u003c/td>\u003ctd>Wall thickness plus steamside oxide thickness\u003c/td>\u003ctd>Hot tubes between the ones measured\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Economizer and primary superheater banks\u003c/td>\u003ctd>Fly ash erosion at gaps, bends and baffles\u003c/td>\u003ctd>Visual with a side light, touch, thickness on polished spots\u003c/td>\u003ctd>Inner rows that cannot be reached\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Dissimilar metal welds\u003c/td>\u003ctd>Cracking along the ferritic side of the weld\u003c/td>\u003ctd>Visual, surface test, specialist ultrasonics\u003c/td>\u003ctd>Early damage below the surface\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "How the tube is loaded and why damage shows up on one side",
+      "html": "\u003cp>A boiler tube is a small pressure vessel heated from one side. The fire side runs hotter than the casing side, so metal loss, overheating and deposits collect on the fire-side crown. A reading taken on the membrane side or the back of the tube can be perfectly good while the crown is thin.\u003c/p>\u003cp>Waterwall tubes are welded to each other through membrane bars and to the outside world through buckstay clips, scallop bars and seal boxes. Those attachments stop the tube from moving freely as the unit starts and stops. An EPRI survey of ten subcritical drum boilers reported that corrosion fatigue starts on the inner, water-touched surface where the fatigue stress is high, usually at attachments. The crack grows outward, so the outside surface looks sound.\u003c/p>\u003cp>Superheater and reheater tubes carry steam, which cools metal less well than boiling water. As the unit runs, oxide grows on the bore and slows heat transfer, and the tube metal gets hotter. The same oxide layer is useful evidence, because its thickness records the temperature the tube has lived at.\u003c/p>"
+    },
+    {
+      "heading": "Set up the thickness survey so it can be repeated",
+      "html": "\u003cp>Ultrasonic thickness testing (UT) times a sound pulse through the wall and back. The physics is simple. The program fails on location control: if this year’s reading is 50 mm away from the last one, the difference between them says little about wastage.\u003c/p>\u003col>\u003cli>Fix a numbering rule for tubes and elevations, written on the drawing and on the wall. State which side is tube 1.\u003c/li>\u003cli>Clean to bare, sound metal. Loose scale and slag give no reading or a wrong one. Do not grind away wall to get a signal.\u003c/li>\u003cli>Take three positions on a waterwall tube: crown, and about 45 degrees to each side. Report the lowest, and record all three.\u003c/li>\u003cli>Use a transducer small enough for the tube curvature, and check the gauge on a block of similar steel and thickness before, during and after the shift.\u003c/li>\u003cli>Repeat any reading that is lower than expected or higher than last time. A wall does not grow, so a gain means a location, scale or gauge error.\u003c/li>\u003cli>Mark the spots that need repair on the tube and photograph them with the number in view.\u003c/li>\u003c/ol>\u003cp>EPRI guidance on overlay repairs describes screening every fifth or tenth tube and measuring more fully where thin areas appear. That two-step pattern works well for waterwalls that have no known problem. Where last outage already found wastage, skip the screen and measure every tube in the patch.\u003c/p>\u003ctable>\u003ccaption>Example: reading count for one furnace wall (illustrative figures)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Part of the wall\u003c/th>\u003cth>Tubes\u003c/th>\u003cth>Elevations\u003c/th>\u003cth>Positions\u003c/th>\u003cth>Readings\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Screen: every fifth tube of 200\u003c/td>\u003ctd>40\u003c/td>\u003ctd>10\u003c/td>\u003ctd>1\u003c/td>\u003ctd>400\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Burner belt: every tube in the known patch\u003c/td>\u003ctd>60\u003c/td>\u003ctd>6\u003c/td>\u003ctd>3\u003c/td>\u003ctd>1,080\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Total\u003c/td>\u003ctd>\u003c/td>\u003ctd>\u003c/td>\u003ctd>\u003c/td>\u003ctd>1,480\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>If one team records 150 readings an hour in this example, the wall takes about ten hours of measuring, before cleaning, access moves and repeats. Put that number beside the scaffold dates early. The \u003ca href=\"/tools/outage-inspection-priority-work-pack\">outage inspection priority work pack\u003c/a> helps when the total is larger than the window.\u003c/p>"
+    },
+    {
+      "heading": "Checks for damage that keeps full wall thickness",
+      "html": "\u003ch3>Corrosion fatigue at attachments\u003c/h3>\u003cp>Choose locations by restraint and history: buckstay corners, windbox attachments, lower furnace seals and places with a past leak. Shear wave ultrasonics from the casing side or beside the attachment can detect cracks on the inner surface, but the technician needs a sample tube with a known notch to set the search. A tube cut from the worst location is still the clearest answer, because it shows crack depth and spacing directly.\u003c/p>\u003ch3>Hydrogen damage\u003c/h3>\u003cp>Hydrogen damage forms under heavy deposits on the water side. The steel loses strength while the wall may still measure thick, and EPRI warns that an ordinary thickness test cannot detect it. Specialist methods compare sound speed or scattering with good tube. If one tube in a panel fails this way, treat its neighbours in the same heat zone as suspect until they are checked.\u003c/p>\u003ch3>Overheated superheater and reheater tubes\u003c/h3>\u003cp>EPRI’s staged method for these tubes screens with two ultrasonic measurements: the thickest steamside oxide and the thinnest wall. The two numbers feed a life calculation. Where the calculation gives a short answer, sacrificial tube samples and laboratory rupture tests confirm it.\u003c/p>\u003cp>Oxide needs a high frequency. One patented method uses a 50 MHz contact transducer and reports measuring scale as thin as 5 mils, about 0.13 mm. A standard thickness gauge cannot do this. It also needs a clean, smooth outer surface, so allow preparation time.\u003c/p>"
+    },
+    {
+      "heading": "Turn two readings into a decision, with the error included",
+      "html": "\u003cp>The next calculation is the heart of the program. It is worth doing by hand for a few tubes before trusting a spreadsheet, because it shows how sensitive the answer is to small measuring errors.\u003c/p>\u003ctable>\u003ccaption>Example: one waterwall tube, illustrative figures only\u003c/caption>\u003cthead>\u003ctr>\u003cth>Step\u003c/th>\u003cth>Working\u003c/th>\u003cth>Result\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Loss between outages\u003c/td>\u003ctd>5.6 mm minus 5.0 mm\u003c/td>\u003ctd>0.6 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Rate over 24,000 operating hours\u003c/td>\u003ctd>0.6 ÷ 24\u003c/td>\u003ctd>0.025 mm per 1,000 h\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Expected loss to the next outage, 16,000 h\u003c/td>\u003ctd>0.025 × 16\u003c/td>\u003ctd>0.4 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Expected wall at the next outage\u003c/td>\u003ctd>5.0 minus 0.4\u003c/td>\u003ctd>4.6 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Owner’s action thickness for this tube\u003c/td>\u003ctd>Given by the engineer\u003c/td>\u003ctd>4.4 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Margin on the plain numbers\u003c/td>\u003ctd>4.6 minus 4.4\u003c/td>\u003ctd>0.2 mm\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Now allow for 0.15 mm of error in each reading. In the bad direction, the old wall was 5.75 mm and today’s is 4.85 mm. The loss is 0.9 mm in 24,000 hours, or 0.0375 mm per 1,000 hours. Over the next 16,000 hours that is 0.6 mm, leaving 4.25 mm. The same tube is now below the action thickness.\u003c/p>\u003cp>So the honest result is “repeat the reading, then plan to repair”, not “0.2 mm to spare”. A tube that passes on both calculations can wait. A tube that fails on both goes on the replacement list today.\u003c/p>\u003cp>The rate is only as good as the past. A change of coal, burner settings or sootblower pressure can alter it, so note such changes beside the numbers.\u003c/p>"
+    },
+    {
+      "heading": "Where the minimum wall figure comes from",
+      "html": "\u003cp>The inspector does not choose the rejection thickness. It comes from the construction code calculation for that tube’s diameter, material, pressure and metal temperature, adjusted by the owner’s engineer and any rule of the jurisdiction or insurer.\u003c/p>\u003cp>Rules of thumb do circulate. An EPRI report on weld overlays quotes one boiler manufacturer as recommending repair or replacement below 85 percent of minimum wall in supercritical waterwalls and below 70 percent in subcritical ones. Those are one maker’s figures for one tube type. They are not a general acceptance rule, and they should not be copied into your procedure without your own engineer’s agreement.\u003c/p>\u003cp>Ask for the action thickness by zone and tube specification in writing before the outage. Two numbers help: a flag thickness that triggers closer readings, and a lower one that triggers repair. Without them, technicians will be asked to judge at two in the morning, with the furnace scaffold booked to move.\u003c/p>"
+    },
+    {
+      "heading": "What to do with a bad tube",
+      "html": "\u003cul>\u003cli>\u003cstrong>Confirm it.\u003c/strong> A second technician repeats the reading, cleans again and checks the neighbours.\u003c/li>\u003cli>\u003cstrong>Find the edge.\u003c/strong> Measure up, down and sideways until the wall is back to normal. The repair length comes from the edge of the damage, not from the thinnest point.\u003c/li>\u003cli>\u003cstrong>Name the mechanism.\u003c/strong> A thin tube beside a sootblower and a thin tube at a burner need different fixes. If the cause is unclear, cut a sample and mark flow direction and fire side before it leaves the furnace.\u003c/li>\u003cli>\u003cstrong>Choose the repair.\u003c/strong> The same EPRI report treats pad welding as a temporary measure and says it should not be used for damage that starts inside the tube. Replacing a length of tube is the lasting repair.\u003c/li>\u003cli>\u003cstrong>Test the new welds.\u003c/strong> The repair procedure and the applicable code set the method and extent.\u003c/li>\u003cli>\u003cstrong>Fix the cause.\u003c/strong> Move the shield, reset the blower or correct the chemistry, or the same number will be on next outage’s list.\u003c/li>\u003c/ul>\u003cp>Cracks at attachments, creep damage or a tube that has lost strength are engineering questions, not repair-shop ones. The owner’s engineer decides whether the unit can run with them.\u003c/p>"
+    },
+    {
+      "heading": "The record that makes the next outage cheaper",
+      "html": "\u003cp>A useful tube record answers one question without a phone call: is this the same place as last time? Keep the raw readings, not only the lowest value on each wall.\u003c/p>\u003cul>\u003cli>Unit, zone, tube number, elevation and position around the tube.\u003c/li>\u003cli>Reading, date, operating hours and starts since the last outage.\u003c/li>\u003cli>Gauge, transducer, calibration block and check times.\u003c/li>\u003cli>Technician’s name and certification level.\u003c/li>\u003cli>Surface condition, plus any place that could not be reached and why.\u003c/li>\u003cli>Action taken: accepted, re-read, repaired or replaced, with the new tube’s material and thickness.\u003c/li>\u003c/ul>\u003cp>A tube that has been replaced must have its history reset, or the software will report negative wastage. Trend software only repeats the thicknesses, hours and limits typed into it. It cannot tell that the wrong tube was measured. For the shift-by-shift side of the paperwork, see the \u003ca href=\"/guides/rolling-report-handover-outage-dossier\">rolling report and handover guide\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Limits to state in the scope",
+      "html": "\u003cp>Write down what the program will not find. Thickness spots cover a tiny share of the surface, so a narrow groove between two spots can be missed. Inner rows of a tight bank may be out of reach. Shear wave results depend on the angle of the crack and on the skill of the operator.\u003c/p>\u003cp>Gas-touched tubes in a combined-cycle unit behave differently because most of them are finned and packed tightly. They are covered separately in the page on \u003ca href=\"/plant/hrsg-tube-inspection-for-combined-cycle-plants\">HRSG tube inspection\u003c/a>. Condenser tubing, which is thin and often nonmagnetic, suits \u003ca href=\"/components\">eddy current testing from the bore\u003c/a> instead.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How often should boiler tubes be inspected?",
+      "a": "There is no single interval that fits every boiler. Most plants tie it to planned outages and set the scope by leak history, measured wastage rates, fuel changes and the rules of the jurisdiction or insurer."
+    },
+    {
+      "q": "Can one thickness survey cover the whole boiler?",
+      "a": "No. It covers erosion and wastage at the spots measured. Corrosion fatigue, hydrogen damage and creep need other techniques or a tube sample."
+    },
+    {
+      "q": "Why is a new reading sometimes thicker than the old one?",
+      "a": "The spot has moved, scale has been included in the reading, the gauge was set up differently or the tube has been replaced. Clean the spot, check the gauge and repeat before using either number."
+    },
+    {
+      "q": "When is a tube sample worth cutting?",
+      "a": "Cut one when the mechanism is unclear, when deposits need weighing, when a life calculation gives a short answer, or when an inner-surface crack signal has to be confirmed. Mark the fire side and the top end first."
+    },
+    {
+      "q": "Who decides whether a thin tube stays in service?",
+      "a": "The owner’s engineer, working from the code calculation and any jurisdiction or insurer rules. The technician reports the thickness, its location and how sure the reading is."
+    },
+    {
+      "q": "Do superheater tubes need more than wall thickness?",
+      "a": "Yes. Steamside oxide thickness shows how hot the tube has run. Wall and oxide together give the engineer a much better basis for a life estimate than either alone."
+    }
+  ],
+  "related": [
+    "/plant/hrsg-tube-inspection-for-combined-cycle-plants",
+    "/plant/steam-piping-creep-damage-monitoring-program",
+    "/guides/outage-inspection-priority-work-pack"
+  ],
+  "references": [
+    {
+      "label": "OSTI: Boiler tube failure reduction program (EPRI GS-7454)",
+      "url": "https://www.osti.gov/biblio/5289829"
+    },
+    {
+      "label": "OSTI: Life assessment of superheater/reheater tubes in fossil boilers",
+      "url": "https://www.osti.gov/biblio/79834"
+    },
+    {
+      "label": "OSTI: Corrosion fatigue of water-touched boiler tubes, survey volume",
+      "url": "https://www.osti.gov/biblio/10154568"
+    },
+    {
+      "label": "EPRI 1009755: Application and Repair of Overlay Welds",
+      "url": "https://restservice.epri.com/publicdownload/000000000001009755/0/Product"
+    },
+    {
+      "label": "US patent 4669310: ultrasonic measurement of internal oxide scale",
+      "url": "https://patents.google.com/patent/US4669310"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Boiler Tube Inspection Program for Fossil Plants",
-  description: "Practical guide for power station inspection engineers: how to apply boiler tube in real inspection work, what auditors expect, and where most programs fal...",
-  keywords: ["boiler tube","EPRI boiler","fossil plant NDT","waterwall tube"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://power-generation-ndt.vercel.app/plant/boiler-tube-inspection-program-for-fossil-plants" },
-  openGraph: {
-    title: "Boiler Tube Inspection Program for Fossil Plants",
-    description: "Practical guide for power station inspection engineers: how to apply boiler tube in real inspection work, what auditors expect, and where most programs fal...",
-    type: 'article',
-    url: "https://power-generation-ndt.vercel.app/plant/boiler-tube-inspection-program-for-fossil-plants",
-    siteName: "Power Generation NDT",
-    locale: 'en_US',
-    publishedTime: "2024-09-30T00:00:00.000Z",
-    modifiedTime: "2024-09-30T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://power-generation-ndt.vercel.app/plant/boiler-tube-inspection-program-for-fossil-plants", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Boiler Tube Inspection Program for Fossil Plants",
-  "description": "Practical guide for power station inspection engineers: how to apply boiler tube in real inspection work, what auditors expect, and where most programs fal...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://power-generation-ndt.vercel.app"
-  },
-  "datePublished": "2024-09-30T00:00:00.000Z",
-  "dateModified": "2024-09-30T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://power-generation-ndt.vercel.app/plant/boiler-tube-inspection-program-for-fossil-plants"
-  },
-  "keywords": "boiler tube, EPRI boiler, fossil plant NDT, waterwall tube"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/plant" className="hover:underline">plant</a>
-        <span> / </span>
-        <span>Boiler Tube Inspection Program for Fossil Plants</span>
-      </nav>
-      <h1>Boiler Tube Inspection Program for Fossil Plants</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions power station inspection engineers, boiler/turbine NDT specialists need to make when working on power generation NDT (fossil, gas, nuclear, renewable). The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of boiler tube that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any power station inspection engineers how often boiler tube drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most boiler tube programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Component history</th><td>Does the current scope address the installed component and known history?</td></tr><tr><th>Access dependency</th><td>When must the report be reviewed to avoid closing an unresolved area?</td></tr><tr><th>Triggered work</th><td>Who can request added scope and who decides whether the evidence is sufficient?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to boiler tube usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible boiler tube report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of boiler tube should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize boiler tube in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How boiler tube fits into the bigger picture</h3>
-<p>It is easy to study boiler tube as an isolated subject — most courses do exactly that — but the engineering value only appears when you place boiler tube alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nadcap.com/" rel="noopener nofollow">the NADCAP audit programme overview</a> to align their practice with what is already published in the wider community. For most power station inspection engineers the question is not "what is boiler tube?" but "where does boiler tube sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in boiler tube, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on EPRI boiler</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-
-<h2>Related on Power Generation NDT</h2>
-<ul>
-<li><a href="/plant/turbine-blade-root-inspection-eddy-current-and-paut">Turbine Blade Root Inspection: Eddy Current and PAUT in Practice</a></li>
-<li><a href="/plant/gas-turbine-hot-section-inspection-borescope-and-fpi">Gas Turbine Hot Section Inspection: Borescope and FPI in Practice</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

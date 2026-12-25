@@ -114,7 +114,7 @@ export default function ArticlePage() {
 <h2>Related on Corrosion Management NDT</h2>
 <ul>
 <li><a href="/management/cui-inspection-strategy-when-to-strip-insulation">CUI Inspection Strategy: When to Strip Insulation vs Use Pulsed Eddy Current</a></li>
-<li><a href="/management/ph-monitoring-vs-corrosion-coupons-which-data-trust">pH Monitoring vs Corrosion Coupons: Which Data Should You Trust?</a></li>
+<li><a href="/management/corrosion-rate-vs-thickness-trends-what-the-data-says">pH Monitoring vs Corrosion Coupons: Which Data Should You Trust?</a></li>
 </ul>
 ` }} />
     </article>

@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     locale: 'en_US',
     publishedTime: "2026-01-22",
     modifiedTime: "2026-01-22",
-    authors: ["Priya Chandran, Structural Engineer, PE"],
   },
 };
 
@@ -24,8 +23,9 @@ const jsonLd = {
   "headline": "Digital Twin for Structural Integrity Monitoring in Construction",
   "description": "How structural engineers use asset digital twins to track weld condition, deflection, and inspection history across buildings, bridges, and civil structures.",
   "author": {
-    "@type": "Person",
-    "name": "Priya Chandran, Structural Engineer, PE"
+    "@type": "Organization",
+    "name": "Atlantis NDT",
+    "url": "https://atlantisndt.com"
   },
   "datePublished": "2026-01-22",
   "dateModified": "2026-01-22",
@@ -49,7 +49,7 @@ export default function ArticlePage() {
         <span>Digital Twin for Structural and Civil Integrity Monitoring</span>
       </nav>
       <h1>Digital Twin for Structural and Civil Integrity Monitoring</h1>
-      <p className="text-sm text-gray-500 mb-8">By Priya Chandran, Structural Engineer, PE &middot; Published 2026-01-22</p>
+      <p className="text-sm text-gray-500 mb-8">Published by Atlantis NDT &middot; Published 2026-01-22</p>
       <div dangerouslySetInnerHTML={{ __html: `<p>A structural integrity digital twin is a 3D model of a building, bridge, or civil structure that carries live and historical inspection data — weld condition, section loss, deflection, crack propagation, and load test results — mapped directly onto the physical geometry, so engineers can query the structure's condition spatially instead of reconciling separate inspection reports, drawings, and monitoring logs. For long-lived civil assets where degradation is gradual and inspection intervals span years, that persistent, queryable model is what turns periodic inspection data into a continuous integrity record.</p>
 
 <h2>Why Structural Assets Need More Than a BIM Model</h2>
