@@ -2103,6 +2103,17 @@
    "hub": "/inspection-services-california",
    "rt": false,
    "weekly": true
+  },
+  {
+   "slug": "kingsport",
+   "city": "Kingsport",
+   "st": "TN",
+   "state": "Tennessee",
+   "isNew": true,
+   "training": null,
+   "hub": null,
+   "rt": false,
+   "weekly": true
   }
  ]
 }

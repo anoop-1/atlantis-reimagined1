@@ -626,19 +626,7 @@
    "group": "C1"
   },
   {
-   "path": "/consulting/ndt-consulting-portland",
-   "product": "consulting",
-   "kind": "place",
-   "group": "C1"
-  },
-  {
    "path": "/consulting/ndt-consulting-boston",
-   "product": "consulting",
-   "kind": "place",
-   "group": "C1"
-  },
-  {
-   "path": "/consulting/ndt-consulting-richmond",
    "product": "consulting",
    "kind": "place",
    "group": "C1"
@@ -1256,27 +1244,27 @@
    "group": "N2"
   },
   {
-   "path": "/consulting/ndt-consulting-queensland",
+   "path": "/blog/ndt-level-iii-support-for-power-plants",
    "product": "consulting",
-   "kind": "place",
+   "kind": "blog",
    "group": "C4"
   },
   {
-   "path": "/consulting/ndt-consulting-western-australia",
+   "path": "/blog/ndt-level-iii-support-for-rail-maintenance-shops",
    "product": "consulting",
-   "kind": "place",
+   "kind": "blog",
    "group": "C4"
   },
   {
-   "path": "/consulting/ndt-consulting-new-south-wales",
+   "path": "/blog/ndt-level-iii-support-for-food-and-pharma-fabricators",
    "product": "consulting",
-   "kind": "place",
+   "kind": "blog",
    "group": "C4"
   },
   {
-   "path": "/consulting/ndt-consulting-victoria-australia",
+   "path": "/blog/ndt-level-iii-support-for-wind-energy-contractors",
    "product": "consulting",
-   "kind": "place",
+   "kind": "blog",
    "group": "C4"
   },
   {
