@@ -364,6 +364,43 @@ export async function crossProblems(records, focusPaths) {
   return { errs, maxSim };
 }
 
+// ── Weak-product wave (2026-12-25): new ERP, digital twin, reporting, consulting, inspection and training pages ──
+// Plan: scripts/weak-product-refine/new-pages.json. Each new page links others for the same product, and one or two
+// owner pages per product carry the full list, so no new page ships without inbound links. Only reviewed records count.
+const WAVE_PLAN = (() => { try { return JSON.parse(readFileSync(new URL('./weak-product-refine/new-pages.json', import.meta.url), 'utf8')).pages; } catch { return []; } })();
+const WAVE_HEAD = { erp: 'More on running an inspection company with ERP software', 'digital-twin': 'More on digital twins for inspection data', reporting: 'More on NDT reports and reporting software', consulting: 'More on NDT Level III consulting', inspection: 'More on planning and buying NDT inspection', training: 'More on NDT training for employers' };
+const WAVE_HUBS = { '/ndt-erp-usa': 'erp', '/erp/solutions': 'erp', '/digital-twin-reporting': 'digital-twin', '/digital-twins': 'digital-twin', '/ndt-inspection-software': 'reporting', '/best-ndt-reporting-software-2026': 'reporting', '/consulting/ndt-consulting-level-iii': 'consulting', '/consulting': 'consulting', '/inspection-services': 'inspection', '/training': 'training', '/ndt-training-usa': 'training' };
+let waveCache = null;
+function waveRecords() {
+  if (waveCache) return waveCache;
+  const recs = loadUpgradeRecords();
+  return (waveCache = WAVE_PLAN.map((r) => ({ ...r, rec: recs.get(r.path) })).filter((r) => r.rec && r.rec.create));
+}
+const waveList = (rows) => `<ul>${rows.map((r) => `<li><a href="${r.path}">${esc(r.rec.h1)}</a></li>`).join('')}</ul>`;
+function waveRelatedHtml(rec) {
+  const all = waveRecords();
+  const me = all.find((r) => r.path === rec.path);
+  if (!me) return '';
+  const same = all.filter((r) => r.product === me.product);
+  const i = same.findIndex((r) => r.path === rec.path);
+  const rows = [];
+  for (let k = 1; k < same.length && rows.length < 6; k++) rows.push(same[(i + k) % same.length]);
+  return rows.length ? `<section data-wave-links="2026-12"><h2>${WAVE_HEAD[me.product]}</h2>${waveList(rows)}</section>` : '';
+}
+export const waveLinkStats = { hubs: 0, links: 0 };
+export function applyWaveLinksRoute(route, built) {
+  const product = route && WAVE_HUBS[route.path];
+  if (!product || typeof route.bodyContent !== 'string' || !route.bodyContent.includes('</main>') || route.bodyContent.includes('data-wave-links=')) return route;
+  const rows = waveRecords().filter((r) => r.product === product && (!built || built.has(r.path)));
+  if (!rows.length) return route;
+  const places = rows.filter((r) => r.kind === 'place');
+  const rest = rows.filter((r) => r.kind !== 'place');
+  const block = `<section data-wave-links="2026-12" data-keep-on-rewrite="wave-links"><h2>${WAVE_HEAD[product]}</h2>${rest.length ? waveList(rest) : ''}${places.length ? `<h3>By state, province and country</h3>${waveList(places)}` : ''}</section>`;
+  route.bodyContent = route.bodyContent.replace('</main>', `${block}</main>`);
+  waveLinkStats.hubs++; waveLinkStats.links += rows.length;
+  return route;
+}
+
 export function upgradeMain(rec) {
   const faq = faqHtml(rec.faq);
   let cta = '';
@@ -394,6 +431,7 @@ export function upgradeMain(rec) {
     const subject = encodeURIComponent(`Inspection quote - ${rec.h1}`.slice(0, 120));
     cta = `<section data-page-upgrade-cta="2026-12"><h2>Request an inspection quote</h2><p>Atlantis NDT technicians perform UT, thickness gauging, corrosion mapping, MT, PT and VT on site across the United States and Canada, under procedures approved by an ASNT NDT Level III in UT, RT, MT, PT and VT. Send the asset list, the code you inspect to and the last report; we reply within one business day with the scope, the procedure and the next step.</p><p><a href="/contact?service=inspection&amp;subject=${subject}">Request an inspection quote</a> or email info@atlantisndt.com.</p></section>${relatedInspectionGuidesHtml(rec)}`;
   }
+  cta = waveRelatedHtml(rec) + cta;
   return `<h1>${esc(rec.h1)}</h1><div data-page-upgrade="2026-12">${rec.html}</div><h2>Frequently asked questions</h2>${faq}${cta}`;
 }
 

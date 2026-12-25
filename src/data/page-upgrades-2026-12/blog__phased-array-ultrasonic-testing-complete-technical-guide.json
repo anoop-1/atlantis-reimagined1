@@ -11,7 +11,7 @@
       "a": "A focal law is the set of transmit and receive time delays applied to the elements of a phased array probe to form one beam at a chosen angle and focus. A sectorial scan uses one focal law per angle step, and a linear scan uses one per aperture position."
     },
     {
-      "q": "What is the difference between a sectorial scan and a linear scan?",
+      "q": "How does a sectorial scan differ from a linear (electronic) scan?",
       "a": "A sectorial scan keeps the same group of elements and sweeps the beam through a range of angles, giving a fan-shaped cross-section. A linear scan steps the active group along the probe at one angle, giving parallel beams, and at zero degrees it is the usual setup for corrosion mapping."
     },
     {
