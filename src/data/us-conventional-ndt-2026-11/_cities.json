@@ -1795,6 +1795,105 @@
    "hub": null,
    "rt": false,
    "weekly": true
+  },
+  {
+   "slug": "hobbs",
+   "city": "Hobbs",
+   "st": "NM",
+   "state": "New Mexico",
+   "isNew": true,
+   "training": "/ndt-training-hobbs",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "farmington",
+   "city": "Farmington",
+   "st": "NM",
+   "state": "New Mexico",
+   "isNew": true,
+   "training": "/ndt-training-farmington",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "lake-jackson",
+   "city": "Lake Jackson",
+   "st": "TX",
+   "state": "Texas",
+   "isNew": true,
+   "training": null,
+   "hub": "/inspection-services-texas",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "duluth",
+   "city": "Duluth",
+   "st": "MN",
+   "state": "Minnesota",
+   "isNew": true,
+   "training": "/ndt-training-duluth",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "ashland-kentucky",
+   "city": "Ashland",
+   "st": "KY",
+   "state": "Kentucky",
+   "isNew": true,
+   "training": null,
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "paducah",
+   "city": "Paducah",
+   "st": "KY",
+   "state": "Kentucky",
+   "isNew": true,
+   "training": null,
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "huntington-west-virginia",
+   "city": "Huntington",
+   "st": "WV",
+   "state": "West Virginia",
+   "isNew": true,
+   "training": null,
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "kingsport",
+   "city": "Kingsport",
+   "st": "TN",
+   "state": "Tennessee",
+   "isNew": true,
+   "training": null,
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "beaver-pennsylvania",
+   "city": "Beaver",
+   "st": "PA",
+   "state": "Pennsylvania",
+   "isNew": true,
+   "training": null,
+   "hub": "/inspection-services-pennsylvania",
+   "rt": false,
+   "weekly": true
   }
  ]
 }

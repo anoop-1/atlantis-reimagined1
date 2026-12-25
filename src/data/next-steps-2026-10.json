@@ -796,6 +796,10 @@
         [
           "/standards/astm-e164",
           "ASTM E164 weld UT"
+        ],
+        [
+          "/inspection-guides",
+          "NDT inspection guides: UT thickness, corrosion mapping and weld UT in practice"
         ]
       ]
     },
@@ -846,6 +850,10 @@
         [
           "/blog/mt-vs-pt-comparison",
           "MT vs PT compared"
+        ],
+        [
+          "/inspection-guides",
+          "NDT inspection guides: yoke, prod and coil MT, wet vs dry particles"
         ]
       ]
     },
@@ -864,6 +872,10 @@
         [
           "/blog/mt-vs-pt-comparison",
           "MT vs PT compared"
+        ],
+        [
+          "/inspection-guides",
+          "NDT inspection guides: penetrant types, dwell time and surface prep"
         ]
       ]
     },
@@ -882,6 +894,10 @@
         [
           "/aws-cwi-training",
           "AWS CWI exam prep (6 days)"
+        ],
+        [
+          "/inspection-guides",
+          "NDT inspection guides for UT, MT and PT"
         ]
       ]
     },
@@ -1688,6 +1704,10 @@
         [
           "/blog/cwi-certification-requirements-cost-career-impact",
           "CWI certification requirements and career paths"
+        ],
+        [
+          "/inspection-guides/ut-weld-scan-plan-angles-and-coverage",
+          "UT weld scan plans: probe angles, skip distance and coverage"
         ]
       ]
     },
@@ -2688,6 +2708,10 @@
         [
           "/report-validation",
           "NDT report validation services"
+        ],
+        [
+          "/inspection-guides/corrosion-mapping-grid-spacing-and-scan-coverage",
+          "How to choose a corrosion mapping grid and scan coverage"
         ]
       ]
     },

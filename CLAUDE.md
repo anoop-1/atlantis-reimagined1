@@ -5102,3 +5102,29 @@ Build: 7,999 sitemap URLs, 0 failures; drift PASS; preflight 17/17; pricing, RBI
 
 ### 108.3 Checkpoint
 After go-live + 3 weeks: positions/CTR for asme b31.8 (p7.1, 0.9%), asme section v (p6.9), lamb waves (p8.4, 0 clicks), cswip full form (p6.9), couplant (p7.2), cwi certification (p10.0), heat exchanger inspection (p12.5), api 570 requirements, pipe wall thickness UT (p20.7).
+
+## 109. North American inspection push: 12 technique guides, 16 Canadian city pages, 9 US cities, 8 rewrites — 2026-12-25 (release branch, NOT on main)
+
+Owner, 2026-12-24: "add more technical SEO content high quality across North America … increase the inspection traffic … portraying us as one of the finest technical expertise … for UT, thickness, MT, PT". Answers (AskUserQuestion): **Atlantis technicians do perform on-site UT, thickness, MT and PT inspection in Canada** (settles the §86.4 open question); build technique guides + more US cities + upgrades; build first, publish together with the December release.
+
+### 109.1 Shipped (every page writer + independent fact reviewer, reviewed 2026-12-25)
+- **Inspection technique guides** at `/inspection-guides/{slug}` (page-upgrade topic `inspection-guide`, kind guide, create, Article schema, hub `/inspection-guides` generated from the records, related-guides block, inspection quote CTA): UT through coatings, high-temperature UT, corrosion mapping grid spacing, small-bore pipe and elbows, pitting limits of spot readings, UT weld scan plans, straight-beam lamination scanning, MT yoke/prod/coil, wet fluorescent vs dry visible MT, MT over coatings, penetrant types/methods/sensitivity, penetrant dwell/temperature/surface prep. Hub linked from next-step blocks on /ultrasonic-testing, /corrosion-mapping, /magnetic-particle-testing, /penetrant-testing, /visual-testing, /weld-inspection.
+- **Canadian city pages** (topic `ca-inspection-city`, kind asset-city): new `/ndt-inspection-{fort-mcmurray, red-deer, sarnia, hamilton, sudbury, regina, saskatoon, lloydminster, winnipeg, montreal, saint-john, halifax}` + upgraded `/ultrasonic-testing-{calgary, edmonton, toronto, vancouver}`. Service schema areaServed City, Canada. `applyCanadaLinksRoute` (write loop) puts a by-province block on all of them, the Canadian provincial hubs, the Canadian API pages and the 12 Canadian UT/MT/PT pages.
+- **US UT/MT/PT cities** (us-conventional records): hobbs, farmington, lake-jackson, duluth, ashland-kentucky, paducah, huntington-west-virginia, kingsport, beaver-pennsylvania (27 pages).
+- **Weak-page rewrites** (kind guide): PAUT technical guide, conventional UT vs PAUT, immersion UT (Atlantis has no lab, does no immersion testing), weld acceptance AWS vs ASME, MT procedure and interpretation, PT for surface cracks, PT chemical safety, nozzle inspection (retitled away from stress evaluation).
+- Removed `editorial-page-upgrades.json` entries for `/blog/weld-inspection-acceptance-criteria-aws-vs-asme` and `/ultrasonic-testing-vancouver` (superseded).
+- Build: 8,052 sitemap URLs, 0 failures; drift PASS; preflight 17/17; pricing, RBI/FFS, claims PASS (--dist).
+
+### 109.2 Rules this adds
+- **Canada:** no office in Canada; technicians certified under the Atlantis written practice to ASNT SNT-TC-1A; every Canadian page tells the customer to name CAN/CGSB-48.9712 (NRCan NDTCB / CWB) at quote stage if its specification requires it; never claim CGSB, NRCan, CWB or provincial (ABSA, TSSA, Technical Safety BC, RBQ, TSASK, ITSM) approval; no radiography (CNSC). Validator enforces CAN/CGSB-48.9712, SNT-TC-1A, CSA B51 and "has no office in {City}".
+- **Advanced methods:** MFL tank floor scanning, eddy current, TOFD and guided wave are "scoped and quoted separately" — never denied outright (the site sells them) and never part of a conventional scope. No TFM, drones or crawlers. (A first brief said "Atlantis offers no MFL/TOFD/eddy current"; that was wrong and was corrected on six records.)
+- No timing promises such as "the same shift"; findings are flagged "while the crew is still on site".
+- Briefs: `scripts/inspection-refine/` (guide-brief, canada-brief, upgrade-brief, review-brief). Writers must use their own `mktemp -d` scratch directory (parallel agents overwrote each other's /tmp scripts).
+- Before a build, scan new us-conventional records for 10+ word sentences shared with page-upgrade **and inspection-depth** records (two build failures this cycle: a thickness-page FAQ and the conventional-NDT depth page).
+
+### 109.3 Not done / open
+- `search-terms-places-2026-12.json` reads dist; the nine new US cities get their "Also searched as" block only after the next build regenerates it (`node scripts/build-search-terms-places-2026-12.mjs` after this build, then rebuild).
+- Owner: publish the release branch; Monday city task still collides with cities already on the branch.
+
+### 109.4 Checkpoint
+4–6 weeks after go-live: impressions for "ndt inspection {Canadian city}", "ultrasonic testing calgary/edmonton/toronto/vancouver", the guide queries (ut thickness through paint, high temperature ut thickness, corrosion mapping grid, yoke vs prod, penetrant dwell time); GA4 inspection_rfq_submit from Canada and from /inspection-guides/*.
