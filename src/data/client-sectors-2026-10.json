@@ -1,7 +1,7 @@
 {
-  "_note": "2026-10-12 (owner): client names and logos are not shown anywhere on the site. This anonymised sector list replaces the logo carousels on /, /consulting and the consulting location pages. One source for React (SectorsServed.tsx) and crawler HTML (scripts/money-pages-2026-10.mjs). Sectors are taken from the owner's former logo list; never add a company name here.",
+  "_note": "Sectors shown under the client strip (client-logos.json). Until 2026-12-25 this list stood in for the client names. One source for React (SectorsServed.tsx) and crawler HTML (scripts/money-pages-2026-10.mjs).",
   "heading": "Sectors we have supported",
-  "sub": "Client names stay confidential. The work has covered:",
+  "sub": "The work has covered:",
   "items": [
     "National oil companies and international oil and gas majors",
     "LNG producers",

@@ -1,0 +1,15 @@
+{
+  "_note": "2026-12-25 (owner, Anoop): show client names and logos again in a moving strip; this replaces the 2026-10-12 'sectors only' rule. Add a company only when the owner names it and its identity is confirmed. No quotes, results or project details here. A company without an official logo file shows its name as text. Read by SectorsServed.tsx and scripts/money-pages-2026-10.mjs; the CLIENT-LOGO gate allows only these files.",
+  "heading": "Clients we have worked with",
+  "sub": "Inspection, consulting, audit support and corporate training clients",
+  "items": [
+    { "name": "QatarEnergy", "logo": "/logos/clients/qatarenergy.png", "w": 154, "h": 160 },
+    { "name": "QatarEnergy LNG", "logo": "/logos/clients/qatarenergy-lng.png", "w": 301, "h": 160 },
+    { "name": "TÜV Rheinland", "logo": "/logos/clients/tuv-rheinland.png", "w": 139, "h": 160 },
+    { "name": "AST SpaceMobile", "logo": "/logos/clients/ast-spacemobile.png", "w": 336, "h": 160 },
+    { "name": "Metro Steel USA", "logo": "/logos/clients/metro-steel-usa.png", "w": 253, "h": 148 },
+    { "name": "Hytech-Pommec" },
+    { "name": "Wayne Brothers" },
+    { "name": "Zenha Group" }
+  ]
+}

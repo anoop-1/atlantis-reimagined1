@@ -241,8 +241,8 @@ export const RULES = [
   // the founder holds, and promised a fixed turnaround nobody had evidenced.
   ['LEVEL3-METHODS', /methods can (?:you|be|we) cover(?:ed)?\??(?:<[^>]*>|["\s:,]|"a"|text){0,40}[^<"]{0,80}\bVT,? and ET\b/i],
   ['TURNAROUND-PROMISE', /returned signed and stamped within (?:two|three|\d+)\s*(?:to|-|–)\s*(?:three|four|five|\d+) business days/i],
-  // 2026-10-12 (owner): no client names or logos anywhere on the site (sectors only).
-  ['CLIENT-LOGO', /\/logos\/clients\/|Trusted by (?:<[^>]*>)?Industry Leaders|NDT Consulting Client"/i],
+  // 2026-12-25 (owner): only the clients he named may be shown (src/data/client-logos.json).
+  ['CLIENT-LOGO', /\/logos\/clients\/(?!(?:qatarenergy|qatarenergy-lng|tuv-rheinland|ast-spacemobile|metro-steel-usa)\.png)|Trusted by (?:<[^>]*>)?Industry Leaders|NDT Consulting Client"/i],
   // 2026-10-18 (inspection release): removed from the inspection owners and their templates;
   // invented sizing figures, unverified equipment, invented shares and outcomes, cohorts, plural
   // Level III teams, qualified-team claims and the old 24-hour quote lines must not return.
@@ -418,6 +418,16 @@ SKIP_FILES.add('scripts/practical-ndt-claims.mjs');
     console.error('\n=== assert-no-fabricated-claims: PRACTICAL-FIRST-CLAIM self-test FAILED ===');
     broken.forEach((b) => console.error('  ' + b));
     process.exit(2);
+  }
+}
+
+// 2026-12-25: a client review is published only with the client's words, its source and a permission.
+{
+  const { items } = JSON.parse(readFileSync(new URL('../src/data/client-reviews.json', import.meta.url), 'utf8'));
+  const bad = items.filter((r) => ['quote', 'person', 'company', 'source', 'permission'].some((k) => !String(r[k] || '').trim()));
+  if (bad.length) {
+    console.error(`FAIL — client-reviews.json: ${bad.length} review(s) without quote, person, company, source or permission.`);
+    process.exit(1);
   }
 }
 

@@ -1,4 +1,5 @@
 import SectorsServed from "@/components/SectorsServed";
+import ClientReviews from "@/components/ClientReviews";
 import { Hero } from "@/components/Hero";
 import { SEOHead } from "@/components/SEOHead";
 import { motion } from "framer-motion";
@@ -105,7 +106,7 @@ export default function Index() {
 
    // 2026-10-11: the homepage "Client Reviews" carousel (six testimonials under generic
    // names) was removed — none could be attributed to a real customer. The client-logo
-   // carousel was replaced 2026-10-12 by an anonymised sector list (owner: no client names or logos).
+   // strip is back since 2026-12-25 (owner), see SectorsServed.tsx.
 
 
 
@@ -357,8 +358,9 @@ export default function Index() {
 
          <FeatureSection />
 
-         {/* Client logos removed 2026-10-12 (owner): sectors only, no client names. */}
+         {/* Client strip back since 2026-12-25 (owner); reviews show once client-reviews.json has real ones. */}
          <SectorsServed />
+         <ClientReviews />
 
          <HomeAbout />
 

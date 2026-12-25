@@ -1,0 +1,8 @@
+# Extra rules for the click-rate and ranking batches (weak-r2/ctr-*.json)
+These pages already appear in Google. "why" says what is wrong: clicks lost at the current position, a search close to page one, or a search shared with another of our pages.
+1. Read the current page and its title in /tmp/refdist. What already ranks must survive: keep every accurate table, definition and answer that serves the listed searches (reworded where shared with other pages), then deepen. Never make the page answer a different question.
+2. Clicks lost at position 1-8: the search page already shows a short answer, so give what it cannot: a full acceptance or comparison table, a worked calculation, a decision chart, a printable checklist. Name that thing in the title (<= 60 characters, searched words first) and in the description (140-158 characters).
+3. Position 8-20: answer the search in the first paragraph, cover the sub-questions people also ask, add the missing table, and name current editions only when a search result confirms them.
+4. Shared searches: "why" names the other page(s). Decide from the path which page should own the search (standards page = the document and its rules; blog = how to apply it; glossary = the term, defined and explained in depth; service/training page = buying it). Give your page its own angle and title, and link the owner once with the searched words as anchor. If your page is the owner, say so in your report.
+5. Glossary pages: definition in the first 40 words, then how it arises, how it is detected or used, limits, acceptance context, a worked example, related terms. 2,000+ words of real substance.
+Everything else follows /tmp/w/BRIEF.md.
