@@ -5150,3 +5150,32 @@ Owner, 2026-12-24: "add more technical SEO content high quality across North Ame
 
 ### 109.4 Checkpoint
 4–6 weeks after go-live: impressions for "ndt inspection {Canadian city}", "ultrasonic testing calgary/edmonton/toronto/vancouver", the guide queries (ut thickness through paint, high temperature ut thickness, corrosion mapping grid, yoke vs prod, penetrant dwell time); GA4 inspection_rfq_submit from Canada and from /inspection-guides/*.
+
+---
+
+## 110. December release live + weak-product wave 1: 223 new pages, forms on 250 pages that had none — 2026-12-25
+
+Owner, 2026-12-25: every product's weekly enquiries 25% above the week before; ERP, digital twin and reporting software to catch up with training and Practical NDT; "200 more pages, 2000+ words each"; US/Canada first, then Europe, ANZ, Singapore, China, then India, Middle East, Latin America, Africa; consulting, inspection and training share one priority; "Publish now, then weekly waves", then "do it immediately".
+
+### 110.1 Measured (GA4/GSC, 28 days to 2026-12-21)
+Training 44 enquiries, Practical NDT 30, inspection 26, Level III 10, digital twin 7 (incl. reporting software), ERP 3. About 80 users started an ERP form Oct-Dec and one was recorded.
+
+### 110.2 Conversion fixes
+- **250 pages had no enquiry form:** `leadVariantFor()` knew no digital-twin rule and missed the reporting blogs. 176 digital twin pages now show the `dt` form, 69 the `reporting` form, RBI blogs the `rbi` form; Level III *service* articles show the consulting form instead of the training form ("level-iii" in the URL matched training).
+- ERP form shorter; honeypot field renamed `atl_ref_check` (browsers autofilled `website` and the entry was silently dropped; probable, not proven, cause of the lost ERP enquiries). Blocked entries fire `enquiry_spam_blocked`.
+- `AfterDownloadOffer`: software demo card after a report or calibration template download (~490 downloads/28 days). Events `download_offer_view/close`, `cta_variant=after-download-*`.
+- Reporting software has its own key event `reporting_software_demo_request` (was inside digital_twin_demo_request).
+
+### 110.3 New pages (223; plan `scripts/weak-product-refine/new-pages.json`)
+ERP 79 (US states, Canada, Europe, China/Mexico/Chile/Peru, 24 guides, 12 app x country pages), digital twin 58, reporting 34 (`/ndt-reporting-{place}` + report-writing articles), consulting 38, inspection 8, training 6. Page-upgrade records with `create: true` (also under /blog). Each written by one agent and reviewed by another. **Limit: the shared WebFetch budget ran out, so many state and national rules were checked against search results, not opened primary pages; uncertain facts were generalised.** `scripts/weak-product-refine/BRIEF.md` and `REVIEW.md` are the procedures.
+- Links: every new page lists six others of its product; owner pages list all (`applyWaveLinksRoute` crawler, `WaveLinksBlock.tsx` React; run `node scripts/weak-product-refine/build-links.mjs` after reviewing pages).
+- A reviewed page-upgrade record now wins over `erpEditorialContent()` for /erp-industries and /erp/* pages.
+- Merged the §109 inspection push; for cities published by both runs the live version was kept.
+
+### 110.4 Watch
+- The December release added ~460 new URLs, not 927: refreshing `served-pages-90d.json` also made two thirds of the /consulting city family self-canonical again (about 280 of them with no measured impressions), because the family crossed SATURATION_THRESHOLD. Check their impressions on 2027-01-25 and re-consolidate if they stay silent.
+- Open owner decision: /digital-twin-reporting says corrosion rate and remaining life are calculated automatically; the new pages say the twin displays readings and the inspector decides.
+- `scripts/weak-product-refine/queue.json` holds 204 weak existing pages for rewrites (20 done).
+
+### 110.5 Checkpoints
+Weekly per product (GA4 key events). 2027-01-08: indexing of the 223 URLs. 2027-01-25: impressions and enquiries by product vs 110.1.
