@@ -113,7 +113,7 @@
     },
     {
      "q": "Will PT find a crack that has been ground over?",
-     "a": "Not reliably. Grinding and wire brushing can smear metal over a crack and close its opening, so penetrant cannot enter. Where mechanical cleaning has been used, light etching or careful re-preparation may be needed, as the procedure allows."
+     "a": "Not reliably. Both can smear metal across a crack mouth, which keeps the penetrant out. Where mechanical cleaning has been used, light etching or careful re-preparation may be needed, as the procedure allows."
     },
     {
      "q": "Should we use fluorescent or visible penetrant on our parts?",

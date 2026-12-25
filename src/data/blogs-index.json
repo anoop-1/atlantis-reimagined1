@@ -522,15 +522,15 @@
  },
  {
   "slug": "api-510-pressure-vessel-inspection-code",
-  "title": "API 510 Pressure Vessel Inspection Code [2026]",
+  "title": "API 510 Explained: Vessel Intervals, RBI and Repairs",
   "category": "Standards & Codes",
-  "metaDescription": "API 510 (11th ed., 2022) explained: 5-year external and half-remaining-life or 10-year internal limits, corrosion rate and remaining life ma"
+  "metaDescription": "API 510 explained: which vessels it covers, inspection types, interval arithmetic with a worked example, RBI, relief devices, repairs and re"
  },
  {
   "slug": "api-570-piping-inspection-code-requirements",
-  "title": "API 570 Piping Inspection Code: Requirements [2026]",
+  "title": "API 570 Requirements: Piping Classes, Intervals and CMLs",
   "category": "Standards & Codes",
-  "metaDescription": "API 570 (5th ed., 2024) explained: piping classes 1-4, thickness and external interval limits, half-remaining-life rule, buried piping, RBI,"
+  "metaDescription": "API 570 requirements explained: inspection program, piping classes, interval arithmetic with a worked example, CMLs, special locations, repa"
  },
  {
   "slug": "asme-b31-3-process-piping-requirements",
@@ -612,9 +612,9 @@
  },
  {
   "slug": "cwi-certification-requirements-cost-career-impact",
-  "title": "AWS CWI Certification 2026 — Requirements, Exam Parts, Career Impact",
+  "title": "AWS CWI Certification: Requirements, Exam and Renewal",
   "category": "Certification & Career",
-  "metaDescription": "AWS Certified Welding Inspector (CWI) 2026: eligibility by education, the three-part exam with 72% on each part, the nine-year renewal cycle"
+  "metaDescription": "AWS CWI certification requirements: experience by education, the vision test, Parts A, B and C at 72% each, fees on aws.org and the nine-yea"
  },
  {
   "slug": "asnt-snt-tc-1a-certification-requirements",
@@ -708,9 +708,9 @@
  },
  {
   "slug": "heat-exchanger-tube-inspection-methods-procedures",
-  "title": "Heat Exchanger Tube Inspection: Methods & Procedures [2026]",
+  "title": "Heat Exchanger Tube Inspection: ECT, RFT, NFT, IRIS Compared",
   "category": "Inspection Applications",
-  "metaDescription": "Heat exchanger tube inspection: eddy current per ASME Section V, corrosion and SCC mechanisms, acceptance thresholds, and API 579 life-exten"
+  "metaDescription": "Heat exchanger tube inspection methods by tube material and damage: ECT, RFT, NFT, MFL and IRIS, the procedure step by step and a worked tub"
  },
  {
   "slug": "storage-tank-floor-scanning-mfl-vs-ut-comparison",
@@ -726,9 +726,9 @@
  },
  {
   "slug": "pipe-wall-thickness-inspection-ut-procedures",
-  "title": "Pipe Wall Thickness Inspection: UT Procedures [2026]",
+  "title": "Pipe Wall Thickness UT: Step-by-Step Inspection Procedure",
   "category": "Inspection Applications",
-  "metaDescription": "Pipe wall UT inspection: the minimum-allowable-thickness formula, 3-point measurement method, remaining-life calculation, and where phased a"
+  "metaDescription": "How pipe wall thickness is measured with UT: probe choice, ASTM E797 calibration, CML grids, hot and coated lines, recording, and a worked c"
  },
  {
   "slug": "bolted-joint-integrity-assessment-techniques",
@@ -1098,13 +1098,13 @@
  },
  {
   "slug": "radiographic-testing-complete-guide",
-  "title": "Radiographic Testing (RT): The Complete 2026 Guide — Physics, Equipment, Procedure &amp; Codes",
-  "metaDescription": "Radiographic testing complete guide: X-ray vs gamma, Ir-192 / Se-75 / Co-60 sources, DR vs CR vs film, ASME V Article 2, ISO 17636, IQI, geo"
+  "title": "Radiographic Testing (RT): How It Works, Complete Guide",
+  "metaDescription": "Radiographic testing explained: X-ray vs gamma sources, film, CR and DR, weld techniques, IQIs and image quality, interpretation, codes and "
  },
  {
   "slug": "magnetic-particle-testing-complete-guide",
-  "title": "Magnetic Particle Testing (MT) — Complete Guide & MT Level II",
-  "metaDescription": "Magnetic particle testing MT — wet vs dry technique, AC vs DC, yoke vs prods, ASNT Level II exam prep. Crack detection examples + free MT pr"
+  "title": "Magnetic Particle Testing (MT): How It Works, Step by Step",
+  "metaDescription": "Magnetic particle testing explained: how MT finds cracks, yokes vs prods, wet, dry and fluorescent particles, the procedure, system checks a"
  },
  {
   "slug": "penetrant-testing-complete-guide",
@@ -1219,9 +1219,9 @@
  },
  {
   "slug": "asme-b31-3-process-piping-code-explained",
-  "title": "ASME B31.3 Process Piping Code 2026 — Inspection Requirements Explained",
+  "title": "ASME B31.3 Explained: Process Piping Code in Plain English",
   "category": "Standards & Codes",
-  "metaDescription": "ASME B31.3 Process Piping Code explained — fluid services (Normal, Category D, Category M, Severe Cyclic, High Pressure), examination extent"
+  "metaDescription": "ASME B31.3 process piping code explained: who is responsible, fluid services, a wall-thickness worked example, welding, examination and the "
  },
  {
   "slug": "digital-twin-for-tank-inspection-api-653-integration-guide",
@@ -1489,9 +1489,9 @@
  },
  {
   "slug": "asme-b31-8-gas-pipeline-code-2026-decoded",
-  "title": "ASME B31.8 Gas Pipeline 2026 — Inspection Requirements Decoded",
+  "title": "ASME B31.8 Explained: Class Locations, Welds and Testing",
   "category": "Standards & Codes",
-  "metaDescription": "ASME B31.8 Gas Pipeline 2026 — Inspection Requirements Decoded — inspection scope, NDE methods, weld acceptance, cross-references. Informati"
+  "metaDescription": "ASME B31.8 gas pipeline code explained: class locations and design factors, a worked example, weld NDT percentages, API 1104 acceptance and "
  },
  {
   "slug": "asme-b31-5-refrigeration-piping-code-2026-decoded",

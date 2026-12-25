@@ -10,7 +10,7 @@
    "isNew": false,
    "training": "/ndt-training-houston",
    "hub": "/inspection-services-houston",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "beaumont",
@@ -20,7 +20,7 @@
    "isNew": false,
    "training": "/ndt-training-beaumont",
    "hub": "/inspection-services-texas",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "corpus-christi",
@@ -30,7 +30,7 @@
    "isNew": false,
    "training": "/ndt-training-corpus-christi",
    "hub": "/inspection-services-texas",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "dallas",
@@ -40,7 +40,7 @@
    "isNew": false,
    "training": "/ndt-training-dallas",
    "hub": "/inspection-services-texas",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "los-angeles",
@@ -50,7 +50,7 @@
    "isNew": false,
    "training": "/ndt-training-los-angeles",
    "hub": "/inspection-services-california",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "san-francisco",
@@ -60,7 +60,7 @@
    "isNew": false,
    "training": "/ndt-training-san-francisco",
    "hub": "/inspection-services-california",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "san-diego",
@@ -70,7 +70,7 @@
    "isNew": false,
    "training": "/ndt-training-san-diego",
    "hub": "/inspection-services-california",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "new-orleans",
@@ -80,7 +80,7 @@
    "isNew": false,
    "training": "/ndt-training-new-orleans",
    "hub": "/inspection-services-louisiana",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "baton-rouge",
@@ -90,7 +90,7 @@
    "isNew": false,
    "training": "/ndt-training-baton-rouge",
    "hub": "/inspection-services-louisiana",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "denver",
@@ -100,7 +100,7 @@
    "isNew": false,
    "training": "/ndt-training-denver",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "chicago",
@@ -110,7 +110,7 @@
    "isNew": false,
    "training": "/ndt-training-chicago",
    "hub": "/inspection-services-illinois",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "seattle",
@@ -120,7 +120,7 @@
    "isNew": false,
    "training": "/ndt-training-seattle",
    "hub": "/inspection-services-washington",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "portland",
@@ -130,7 +130,7 @@
    "isNew": false,
    "training": "/ndt-training-portland",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "phoenix",
@@ -140,7 +140,7 @@
    "isNew": false,
    "training": "/ndt-training-phoenix",
    "hub": "/inspection-services-phoenix",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "salt-lake-city",
@@ -150,7 +150,7 @@
    "isNew": false,
    "training": "/ndt-training-salt-lake-city",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "philadelphia",
@@ -160,7 +160,7 @@
    "isNew": false,
    "training": "/ndt-training-philadelphia",
    "hub": "/inspection-services-pennsylvania",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "pittsburgh",
@@ -170,7 +170,7 @@
    "isNew": false,
    "training": "/ndt-training-pittsburgh",
    "hub": "/inspection-services-pennsylvania",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "detroit",
@@ -180,7 +180,7 @@
    "isNew": false,
    "training": "/ndt-training-detroit",
    "hub": "/inspection-services-michigan",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "new-york",
@@ -190,7 +190,7 @@
    "isNew": false,
    "training": "/ndt-training-new-york",
    "hub": "/inspection-services-new-york",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "boston",
@@ -200,7 +200,7 @@
    "isNew": false,
    "training": "/ndt-training-boston",
    "hub": "/inspection-services-massachusetts",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "atlanta",
@@ -210,7 +210,7 @@
    "isNew": false,
    "training": "/ndt-training-atlanta",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "miami",
@@ -220,7 +220,7 @@
    "isNew": false,
    "training": "/ndt-training-miami",
    "hub": "/inspection-services-florida",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "tampa",
@@ -230,7 +230,7 @@
    "isNew": false,
    "training": "/ndt-training-tampa",
    "hub": "/inspection-services-florida",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "jacksonville",
@@ -240,7 +240,7 @@
    "isNew": false,
    "training": "/ndt-training-jacksonville",
    "hub": "/inspection-services-florida",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "washington-dc",
@@ -250,7 +250,7 @@
    "isNew": false,
    "training": "/ndt-training-washington-dc",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "nashville",
@@ -260,7 +260,7 @@
    "isNew": false,
    "training": "/ndt-training-nashville",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "minneapolis",
@@ -270,7 +270,7 @@
    "isNew": false,
    "training": "/ndt-training-minneapolis",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "cleveland",
@@ -280,7 +280,7 @@
    "isNew": false,
    "training": "/ndt-training-cleveland",
    "hub": "/inspection-services-ohio",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "cincinnati",
@@ -290,7 +290,7 @@
    "isNew": false,
    "training": "/ndt-training-cincinnati",
    "hub": "/inspection-services-ohio",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "baltimore",
@@ -300,7 +300,7 @@
    "isNew": false,
    "training": "/ndt-training-baltimore",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "charlotte",
@@ -310,7 +310,7 @@
    "isNew": false,
    "training": "/ndt-training-charlotte",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "indianapolis",
@@ -320,7 +320,7 @@
    "isNew": false,
    "training": "/ndt-training-indianapolis",
    "hub": "/inspection-services-indiana",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "kansas-city",
@@ -330,7 +330,7 @@
    "isNew": false,
    "training": "/ndt-training-kansas-city",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "st-louis",
@@ -340,7 +340,7 @@
    "isNew": false,
    "training": "/ndt-training-st-louis",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "milwaukee",
@@ -350,7 +350,7 @@
    "isNew": false,
    "training": "/ndt-training-milwaukee",
    "hub": null,
-   "rt": true
+   "rt": false
   },
   {
    "slug": "tulsa",
@@ -360,7 +360,7 @@
    "isNew": false,
    "training": "/ndt-training-tulsa",
    "hub": "/inspection-services-oklahoma",
-   "rt": true
+   "rt": false
   },
   {
    "slug": "san-antonio",
@@ -1357,39 +1357,6 @@
    "weekly": true
   },
   {
-   "slug": "raleigh",
-   "city": "Raleigh",
-   "st": "NC",
-   "state": "North Carolina",
-   "isNew": true,
-   "training": "/ndt-training-raleigh",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "greensboro",
-   "city": "Greensboro",
-   "st": "NC",
-   "state": "North Carolina",
-   "isNew": true,
-   "training": "/ndt-training-greensboro",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "wilmington-north-carolina",
-   "city": "Wilmington",
-   "st": "NC",
-   "state": "North Carolina",
-   "isNew": true,
-   "training": "/ndt-training-wilmington-north-carolina",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
    "slug": "columbia-south-carolina",
    "city": "Columbia",
    "st": "SC",
@@ -1440,281 +1407,6 @@
    "state": "California",
    "isNew": true,
    "training": "/ndt-training-el-segundo",
-   "hub": "/inspection-services-california",
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "williston",
-   "city": "Williston",
-   "st": "ND",
-   "state": "North Dakota",
-   "isNew": true,
-   "training": "/ndt-training-williston",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "des-moines",
-   "city": "Des Moines",
-   "st": "IA",
-   "state": "Iowa",
-   "isNew": true,
-   "training": "/ndt-training-des-moines",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "cedar-rapids",
-   "city": "Cedar Rapids",
-   "st": "IA",
-   "state": "Iowa",
-   "isNew": true,
-   "training": "/ndt-training-cedar-rapids",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "green-bay",
-   "city": "Green Bay",
-   "st": "WI",
-   "state": "Wisconsin",
-   "isNew": true,
-   "training": "/ndt-training-green-bay",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "duluth",
-   "city": "Duluth",
-   "st": "MN",
-   "state": "Minnesota",
-   "isNew": true,
-   "training": "/ndt-training-duluth",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "farmington",
-   "city": "Farmington",
-   "st": "NM",
-   "state": "New Mexico",
-   "isNew": true,
-   "training": "/ndt-training-farmington",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "hobbs",
-   "city": "Hobbs",
-   "st": "NM",
-   "state": "New Mexico",
-   "isNew": true,
-   "training": "/ndt-training-hobbs",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "fairbanks",
-   "city": "Fairbanks",
-   "st": "AK",
-   "state": "Alaska",
-   "isNew": true,
-   "training": "/ndt-training-fairbanks",
-   "hub": "/inspection-services-alaska",
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "honolulu",
-   "city": "Honolulu",
-   "st": "HI",
-   "state": "Hawaii",
-   "isNew": true,
-   "training": "/ndt-training-honolulu",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "springfield",
-   "city": "Springfield",
-   "st": "IL",
-   "state": "Illinois",
-   "isNew": true,
-   "training": "/ndt-training-springfield",
-   "hub": "/inspection-services-illinois",
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "beaver-pennsylvania",
-   "city": "Beaver",
-   "st": "PA",
-   "state": "Pennsylvania",
-   "isNew": true,
-   "training": null,
-   "hub": "/inspection-services-pennsylvania",
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "kalamazoo",
-   "city": "Kalamazoo",
-   "st": "MI",
-   "state": "Michigan",
-   "isNew": true,
-   "training": "/ndt-training-kalamazoo",
-   "hub": "/inspection-services-michigan",
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "muskegon",
-   "city": "Muskegon",
-   "st": "MI",
-   "state": "Michigan",
-   "isNew": true,
-   "training": null,
-   "hub": "/inspection-services-michigan",
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "tyler",
-   "city": "Tyler",
-   "st": "TX",
-   "state": "Texas",
-   "isNew": true,
-   "training": null,
-   "hub": "/inspection-services-texas",
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "lake-jackson",
-   "city": "Lake Jackson",
-   "st": "TX",
-   "state": "Texas",
-   "isNew": true,
-   "training": null,
-   "hub": "/inspection-services-texas",
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "ashland-kentucky",
-   "city": "Ashland",
-   "st": "KY",
-   "state": "Kentucky",
-   "isNew": true,
-   "training": null,
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "paducah",
-   "city": "Paducah",
-   "st": "KY",
-   "state": "Kentucky",
-   "isNew": true,
-   "training": null,
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "huntington-west-virginia",
-   "city": "Huntington",
-   "st": "WV",
-   "state": "West Virginia",
-   "isNew": true,
-   "training": null,
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "roanoke",
-   "city": "Roanoke",
-   "st": "VA",
-   "state": "Virginia",
-   "isNew": true,
-   "training": "/ndt-training-roanoke",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "macon",
-   "city": "Macon",
-   "st": "GA",
-   "state": "Georgia",
-   "isNew": true,
-   "training": null,
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "brunswick-georgia",
-   "city": "Brunswick",
-   "st": "GA",
-   "state": "Georgia",
-   "isNew": true,
-   "training": null,
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "topeka",
-   "city": "Topeka",
-   "st": "KS",
-   "state": "Kansas",
-   "isNew": true,
-   "training": "/ndt-training-topeka",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "sioux-falls",
-   "city": "Sioux Falls",
-   "st": "SD",
-   "state": "South Dakota",
-   "isNew": true,
-   "training": "/ndt-training-sioux-falls",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "lincoln",
-   "city": "Lincoln",
-   "st": "NE",
-   "state": "Nebraska",
-   "isNew": true,
-   "training": "/ndt-training-lincoln-nebraska",
-   "hub": null,
-   "rt": false,
-   "weekly": true
-  },
-  {
-   "slug": "fresno",
-   "city": "Fresno",
-   "st": "CA",
-   "state": "California",
-   "isNew": true,
-   "training": "/ndt-training-fresno",
    "hub": "/inspection-services-california",
    "rt": false,
    "weekly": true
@@ -2101,6 +1793,314 @@
    "isNew": true,
    "training": "/ndt-training-elko",
    "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "raleigh",
+   "city": "Raleigh",
+   "st": "NC",
+   "state": "North Carolina",
+   "isNew": true,
+   "training": "/ndt-training-raleigh",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "greensboro",
+   "city": "Greensboro",
+   "st": "NC",
+   "state": "North Carolina",
+   "isNew": true,
+   "training": "/ndt-training-greensboro",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "wilmington-north-carolina",
+   "city": "Wilmington",
+   "st": "NC",
+   "state": "North Carolina",
+   "isNew": true,
+   "training": "/ndt-training-wilmington-north-carolina",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "williston",
+   "city": "Williston",
+   "st": "ND",
+   "state": "North Dakota",
+   "isNew": true,
+   "training": "/ndt-training-williston",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "des-moines",
+   "city": "Des Moines",
+   "st": "IA",
+   "state": "Iowa",
+   "isNew": true,
+   "training": "/ndt-training-des-moines",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "cedar-rapids",
+   "city": "Cedar Rapids",
+   "st": "IA",
+   "state": "Iowa",
+   "isNew": true,
+   "training": "/ndt-training-cedar-rapids",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "green-bay",
+   "city": "Green Bay",
+   "st": "WI",
+   "state": "Wisconsin",
+   "isNew": true,
+   "training": "/ndt-training-green-bay",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "duluth",
+   "city": "Duluth",
+   "st": "MN",
+   "state": "Minnesota",
+   "isNew": true,
+   "training": "/ndt-training-duluth",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "farmington",
+   "city": "Farmington",
+   "st": "NM",
+   "state": "New Mexico",
+   "isNew": true,
+   "training": "/ndt-training-farmington",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "hobbs",
+   "city": "Hobbs",
+   "st": "NM",
+   "state": "New Mexico",
+   "isNew": true,
+   "training": "/ndt-training-hobbs",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "fairbanks",
+   "city": "Fairbanks",
+   "st": "AK",
+   "state": "Alaska",
+   "isNew": true,
+   "training": "/ndt-training-fairbanks",
+   "hub": "/inspection-services-alaska",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "honolulu",
+   "city": "Honolulu",
+   "st": "HI",
+   "state": "Hawaii",
+   "isNew": true,
+   "training": "/ndt-training-honolulu",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "springfield",
+   "city": "Springfield",
+   "st": "IL",
+   "state": "Illinois",
+   "isNew": true,
+   "training": "/ndt-training-springfield",
+   "hub": "/inspection-services-illinois",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "beaver-pennsylvania",
+   "city": "Beaver",
+   "st": "PA",
+   "state": "Pennsylvania",
+   "isNew": true,
+   "training": null,
+   "hub": "/inspection-services-pennsylvania",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "kalamazoo",
+   "city": "Kalamazoo",
+   "st": "MI",
+   "state": "Michigan",
+   "isNew": true,
+   "training": "/ndt-training-kalamazoo",
+   "hub": "/inspection-services-michigan",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "muskegon",
+   "city": "Muskegon",
+   "st": "MI",
+   "state": "Michigan",
+   "isNew": true,
+   "training": null,
+   "hub": "/inspection-services-michigan",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "tyler",
+   "city": "Tyler",
+   "st": "TX",
+   "state": "Texas",
+   "isNew": true,
+   "training": null,
+   "hub": "/inspection-services-texas",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "lake-jackson",
+   "city": "Lake Jackson",
+   "st": "TX",
+   "state": "Texas",
+   "isNew": true,
+   "training": null,
+   "hub": "/inspection-services-texas",
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "ashland-kentucky",
+   "city": "Ashland",
+   "st": "KY",
+   "state": "Kentucky",
+   "isNew": true,
+   "training": null,
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "paducah",
+   "city": "Paducah",
+   "st": "KY",
+   "state": "Kentucky",
+   "isNew": true,
+   "training": null,
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "huntington-west-virginia",
+   "city": "Huntington",
+   "st": "WV",
+   "state": "West Virginia",
+   "isNew": true,
+   "training": null,
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "roanoke",
+   "city": "Roanoke",
+   "st": "VA",
+   "state": "Virginia",
+   "isNew": true,
+   "training": "/ndt-training-roanoke",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "macon",
+   "city": "Macon",
+   "st": "GA",
+   "state": "Georgia",
+   "isNew": true,
+   "training": null,
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "brunswick-georgia",
+   "city": "Brunswick",
+   "st": "GA",
+   "state": "Georgia",
+   "isNew": true,
+   "training": null,
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "topeka",
+   "city": "Topeka",
+   "st": "KS",
+   "state": "Kansas",
+   "isNew": true,
+   "training": "/ndt-training-topeka",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "sioux-falls",
+   "city": "Sioux Falls",
+   "st": "SD",
+   "state": "South Dakota",
+   "isNew": true,
+   "training": "/ndt-training-sioux-falls",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "lincoln",
+   "city": "Lincoln",
+   "st": "NE",
+   "state": "Nebraska",
+   "isNew": true,
+   "training": "/ndt-training-lincoln-nebraska",
+   "hub": null,
+   "rt": false,
+   "weekly": true
+  },
+  {
+   "slug": "fresno",
+   "city": "Fresno",
+   "st": "CA",
+   "state": "California",
+   "isNew": true,
+   "training": "/ndt-training-fresno",
+   "hub": "/inspection-services-california",
    "rt": false,
    "weekly": true
   }

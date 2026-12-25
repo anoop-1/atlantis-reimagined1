@@ -58,7 +58,7 @@ export default function DemoRequestForm(p: Props) {
     if (submitting.current) return;
     const f = new FormData(e.currentTarget);
     const get = (k: string) => String(f.get(k) ?? "").trim();
-    if (get("website")) { setStatus("sent"); return; } // honeypot
+    if (get("atl_ref_check")) { setStatus("sent"); return; } // honeypot
     submitting.current = true;
     setStatus("sending");
     const stage = get("stage");
@@ -133,8 +133,8 @@ export default function DemoRequestForm(p: Props) {
       </div>
       <input type="hidden" name="form_id" value={p.formId} />
       <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", width: 1, height: 1, overflow: "hidden" }}>
-        <label htmlFor={`${uid}-website`}>Website</label>
-        <input id={`${uid}-website`} name="website" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
+        <label htmlFor={`${uid}-website`}>Leave this field empty</label>
+        <input id={`${uid}-website`} name="atl_ref_check" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
       </div>
       {p.choice && (
         <fieldset>

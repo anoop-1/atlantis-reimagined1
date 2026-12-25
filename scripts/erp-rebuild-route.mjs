@@ -123,10 +123,10 @@ export function renderErpEnquiryHtml({ trial = false } = {}) {
         <input type="hidden" name="form_id" value="${formId}">
         <input type="hidden" name="business_line" value="erp">
         <p><label for="${formId}-name">Name</label> <input id="${formId}-name" name="name" type="text" required autocomplete="name"></p>
-        <p><label for="${formId}-company">Company</label> <input id="${formId}-company" name="company" type="text" required autocomplete="organization"></p>
+        <p><label for="${formId}-company">Company</label> <input id="${formId}-company" name="company" type="text" autocomplete="organization"></p>
         <p><label for="${formId}-email">Work email</label> <input id="${formId}-email" name="email" type="email" required autocomplete="email"></p>
         <p><label for="${formId}-need">What do you want to fix?</label> <select id="${formId}-need" name="need" required>${needOpts}</select></p>
-        <p><label for="${formId}-crew">Crew size</label> <select id="${formId}-crew" name="crew_size" required>${crewOpts}</select></p>
+        <p><label for="${formId}-crew">Crew size</label> <select id="${formId}-crew" name="crew_size">${crewOpts}</select></p>
         <p><button type="submit">${trial ? "Request my 14-day trial" : "Send my enquiry"}</button></p>
       </form>
       <p>After you send it you can <a href="${WALK}">book a guided walkthrough</a>, or reach us on the <a href="/contact?service=erp">contact page</a>.</p>

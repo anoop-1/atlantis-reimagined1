@@ -28,7 +28,7 @@ export default function ErpShortForm({ id = "erp-enquiry", trial = false }: { id
     if (submitting.current) return;
     const f = new FormData(e.currentTarget);
     const get = (k: string) => String(f.get(k) ?? "").trim();
-    if (get("website")) { setStatus("sent"); return; } // honeypot: send nothing
+    if (get("atl_ref_check")) { trackEngagement("enquiry_spam_blocked", { form_id: formId }); setStatus("sent"); return; } // honeypot: send nothing, but count it
     submitting.current = true;
     setStatus("sending");
     const needKey = get("need");
@@ -89,8 +89,8 @@ export default function ErpShortForm({ id = "erp-enquiry", trial = false }: { id
             <input type="hidden" name="form_id" value={formId} />
             <input type="hidden" name="business_line" value="erp" />
             <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", width: 1, height: 1, overflow: "hidden" }}>
-              <label htmlFor={`${uid}-website`}>Website</label>
-              <input id={`${uid}-website`} name="website" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
+              <label htmlFor={`${uid}-website`}>Leave this field empty</label>
+              <input id={`${uid}-website`} name="atl_ref_check" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
             </div>
             <div className="grid sm:grid-cols-2 gap-4">
               <div>
@@ -98,8 +98,8 @@ export default function ErpShortForm({ id = "erp-enquiry", trial = false }: { id
                 <input id={`${uid}-name`} name="name" type="text" required autoComplete="name" className={input} />
               </div>
               <div>
-                <label htmlFor={`${uid}-company`} className="block text-sm font-semibold mb-1">Company *</label>
-                <input id={`${uid}-company`} name="company" type="text" required autoComplete="organization" className={input} />
+                <label htmlFor={`${uid}-company`} className="block text-sm font-semibold mb-1">Company</label>
+                <input id={`${uid}-company`} name="company" type="text" autoComplete="organization" className={input} />
               </div>
             </div>
             <div>
@@ -117,9 +117,9 @@ export default function ErpShortForm({ id = "erp-enquiry", trial = false }: { id
                 </select>
               </div>
               <div>
-                <label htmlFor={`${uid}-crew`} className="block text-sm font-semibold mb-1">Crew size *</label>
-                <select id={`${uid}-crew`} name="crew_size" required defaultValue="" className={input}>
-                  <option value="" disabled>Choose one</option>
+                <label htmlFor={`${uid}-crew`} className="block text-sm font-semibold mb-1">Crew size</label>
+                <select id={`${uid}-crew`} name="crew_size" defaultValue="" className={input}>
+                  <option value="">Choose one (optional)</option>
                   {decision.form.crewOptions.map((c) => (
                     <option key={c} value={c}>{c}</option>
                   ))}

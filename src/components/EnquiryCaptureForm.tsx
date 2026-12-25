@@ -78,8 +78,8 @@ const COPY = {
     trustSignals: [
       "ASNT NDT Level III-led delivery",
       "Employer-based certification under SNT-TC-1A / CP-189",
-      "On-site cohorts mobilised from Houston or Hyderabad",
-      "Online + on-site + hybrid models supported",
+      "On-site practicals at your facility, arranged with you",
+      "Self-paced online theory with Level III Q&A",
       "Free consultation + tailored cert roadmap",
     ],
   },
@@ -298,9 +298,9 @@ export default function EnquiryCaptureForm({ variant }: Props) {
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     if (submitting.current) return;
-    // Honeypot: bots fill the hidden "website" field. Pretend success, send nothing.
-    const hp = (e.currentTarget.elements.namedItem("website") as HTMLInputElement | null)?.value;
-    if (hp) { setStatus("sent"); return; }
+    // Honeypot: bots fill the hidden "atl_ref_check" field (not "website": browser autofill fills that name and real enquiries were dropped). Pretend success, send nothing.
+    const hp = (e.currentTarget.elements.namedItem("atl_ref_check") as HTMLInputElement | null)?.value;
+    if (hp) { trackEngagement("enquiry_spam_blocked", { form_id: `enquiry-${variant}` }); setStatus("sent"); return; }
     submitting.current = true;
     setStatus("sending");
     try {
@@ -415,8 +415,8 @@ export default function EnquiryCaptureForm({ variant }: Props) {
               <input type="hidden" name="form_id" value={`enquiry-${variant}`} />
               <input type="hidden" name="business_line" value={BUSINESS_LINE[variant]} />
               <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", width: 1, height: 1, overflow: "hidden" }}>
-                <label htmlFor={`${uid}-website`}>Website</label>
-                <input id={`${uid}-website`} name="website" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
+                <label htmlFor={`${uid}-website`}>Leave this field empty</label>
+                <input id={`${uid}-website`} name="atl_ref_check" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
               </div>
               <div>
                 <label htmlFor={`${uid}-name`} className="block text-sm font-semibold mb-1">Your name *</label>

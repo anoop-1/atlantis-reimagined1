@@ -58,7 +58,7 @@
       "faq": [
         {
           "q": "Can magnetic particle testing be used on stainless steel in Ponca City?",
-          "a": "Not on austenitic stainless steel such as 304 or 316, because it is not ferromagnetic. Penetrant testing is the usual surface method for those parts. Some martensitic and ferritic stainless grades are magnetic and can be tested with MT."
+          "a": "No for austenitic grades such as 304 and 316, which cannot be magnetized; use PT there. Penetrant testing is the usual surface method for those parts. Some martensitic and ferritic stainless grades are magnetic and can be tested with MT."
         },
         {
           "q": "Do your MT technicians come from a Ponca City office?",
