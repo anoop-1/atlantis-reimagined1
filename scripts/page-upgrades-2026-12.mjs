@@ -368,10 +368,10 @@ export async function crossProblems(records, focusPaths) {
 // Plan: scripts/weak-product-refine/new-pages.json. Each new page links others for the same product, and one or two
 // owner pages per product carry the full list, so no new page ships without inbound links. Only reviewed records count.
 const WAVE_PLAN = (() => { try { return JSON.parse(readFileSync(new URL('./weak-product-refine/new-pages.json', import.meta.url), 'utf8')).pages; } catch { return []; } })();
-const WAVE_HEAD = { erp: 'More on running an inspection company with ERP software', 'digital-twin': 'More on digital twins for inspection data', reporting: 'More on NDT reports and reporting software', consulting: 'More on NDT Level III consulting', inspection: 'More on planning and buying NDT inspection', training: 'More on NDT training for employers' };
-const WAVE_HUBS = { '/ndt-erp-usa': 'erp', '/erp/solutions': 'erp', '/digital-twin-reporting': 'digital-twin', '/digital-twins': 'digital-twin', '/ndt-inspection-software': 'reporting', '/best-ndt-reporting-software-2026': 'reporting', '/consulting/ndt-consulting-level-iii': 'consulting', '/consulting': 'consulting', '/inspection-services': 'inspection', '/training': 'training', '/ndt-training-usa': 'training' };
+export const WAVE_HEAD = { erp: 'More on running an inspection company with ERP software', 'digital-twin': 'More on digital twins for inspection data', reporting: 'More on NDT reports and reporting software', consulting: 'More on NDT Level III consulting', inspection: 'More on planning and buying NDT inspection', training: 'More on NDT training for employers' };
+export const WAVE_HUBS = { '/ndt-erp-usa': 'erp', '/erp/solutions': 'erp', '/digital-twin-reporting': 'digital-twin', '/digital-twins': 'digital-twin', '/ndt-inspection-software': 'reporting', '/best-ndt-reporting-software-2026': 'reporting', '/consulting/ndt-consulting-level-iii': 'consulting', '/consulting': 'consulting', '/inspection-services': 'inspection', '/training': 'training', '/ndt-training-usa': 'training' };
 let waveCache = null;
-function waveRecords() {
+export function waveRecords() {
   if (waveCache) return waveCache;
   const recs = loadUpgradeRecords();
   return (waveCache = WAVE_PLAN.map((r) => ({ ...r, rec: recs.get(r.path) })).filter((r) => r.rec && r.rec.create));

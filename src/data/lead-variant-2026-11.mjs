@@ -20,9 +20,16 @@
 const P = (re) => (p) => re.test(p);
 const W = (alts) => new RegExp(`(^|[/-])(${alts})([/-]|$)`); // whole slug words only ("decoded" is not "code")
 const RULES = [
+  // 2026-12-25 (owner: ERP, digital twin and reporting software must catch up): digital twin pages, reporting
+  // place pages and the report-writing articles had no form at all, and Level III service articles showed the
+  // training form because their URL contains "level-iii".
+  ['consulting', P(/ndt-report-validation|level-iii-(support|provider|cover|monthly)|technique-sheet-vs|procedure-demonstration|audit-findings|written-practice-(gap|for)|exam-administration-service|specification-review|supplier-audit|equipment-control-program|ndt-program-setup/)],
+  ['rbi', P(/^\/blog\/(?!.*digital-twin)(.*-)?rbi(-|$)|^\/blog\/risk-based-inspection/)],
+  ['inspection', P(/^\/inspection-guides(\/|$)|^\/blog\/(how-to-write-an-ndt-scope-of-work|how-to-compare-ndt-inspection-bids|thickness-survey-planning|pre-shutdown-ndt-planning|inspection-access-and-surface)/)],
   // ERP family first: software pages must never get the training form.
-  ['reporting', P(/reporting-software|^\/ndt-software|inspection-software|inspection-management-software/)],
+  ['reporting', P(/reporting-software|^\/ndt-software|inspection-software|inspection-management-software|^\/ndt-reporting(-|$)|^\/blog\/(?!erp-).*(ndt-report|reporting|report-fields|report-contents|field-reports|turnover-package)/)],
   ['erp', (p) => /^\/(erp|ndt-erp)(\/|-|$)/.test(p) || W('erp|cmms|calibration').test(p) || /asset-integrity-management-software|^\/resources\/(business-software|spreadsheet-to-system|qualification-and-calibration|contract-margin|client-audit)/.test(p)],
+  ['dt', P(/digital-twin/)],
   // Consulting: the consulting tree, compliance pages, anything about consulting, written practice, audits.
   ['consulting', (p) => /^\/(consulting|compliance)(\/|-|$)/.test(p) || /consult|written-practice|procedure-(development|qualification)|audit-(preparation|documentation)|outsourced-(ndt-)?level/.test(p)],
   // Simulator pages keep their own demo form.
@@ -43,7 +50,7 @@ const RULES = [
   ['consulting', (p) => /^\/(standards|blog)\//.test(p) && W('asme|aws|b31|astm|nbic|code|codes|standard|standards|section-v|api-(5|6|1)\\d\\d').test(p)],
 ];
 
-/** @returns {'reporting'|'erp'|'consulting'|'practical-ndt'|'training'|'inspection'|null} */
+/** @returns {'dt'|'rbi'|'reporting'|'erp'|'consulting'|'practical-ndt'|'training'|'inspection'|null} */
 export function leadVariantFor(rawPath) {
   const p = (String(rawPath || '').toLowerCase().replace(/\/+$/, '') || '/').replace(/^\/(ar|es)(?=\/)/, '');
   if (p === '/' || p === '/contact' || p === '/privacy-policy' || p === '/careers' || p.startsWith('/careers/')) return null; // careers: 2026-11-20

@@ -10,6 +10,7 @@ const TrainingAvailabilityBlock = lazy(() => import("./components/TrainingAvaila
 const NextStepsBlock = lazy(() => import("./components/NextStepsBlock")); // §48
 const GeoDepthBlock = lazy(() => import("./components/GeoDepthBlock")); // 2026-10-24 researched local blocks on earning geo pages
 const Nas410CityBlock = lazy(() => import("./components/Nas410CityBlock")); // 2026-11-23 §85: SNT-TC-1A vs NAS 410 section on US aerospace training city pages
+const WaveLinksBlock = lazy(() => import("./components/WaveLinksBlock"));
 const IntentRouteBlock = lazy(() => import("./components/IntentRouteBlock"));
 const SearchTermsBlock = lazy(() => import("./components/SearchTermsBlock")); // 2026-12-12: "also searched as" section on US city/state pages
 const CwiTrainingBlock = lazy(() => import("./components/CwiTrainingBlock")); // 2026-11-20: AWS CWI section on US training pages + training hubs
@@ -69,6 +70,7 @@ const App = () => (
                   <Nas410CityBlock />
                   <ErpSolutionLinksBlock />
                   <IntentRouteBlock />
+                  <WaveLinksBlock />
                   <CwiTrainingBlock />
                   <SearchTermsBlock />
                   <FreeDownloadsBlock />
