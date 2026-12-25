@@ -109,7 +109,7 @@ export default function ArticlePage() {
 
 <h2>Related on NDT Knowledge Hub</h2>
 <ul>
-<li><a href="/guides/how-to-pass-asnt-level-iii-basic-exam-study-plan">How to Pass the ASNT Level III Basic Exam: 90-Day Study Plan</a></li>
+<li><a href="/certifications/asnt-level-iii">How to Pass the ASNT Level III Basic Exam: 90-Day Study Plan</a></li>
 <li><a href="/guides/reading-ndt-procedures-asme-section-v-walkthrough">Reading NDT Procedures: A Practical Walkthrough of ASME Section V</a></li>
 </ul>
 ` }} />

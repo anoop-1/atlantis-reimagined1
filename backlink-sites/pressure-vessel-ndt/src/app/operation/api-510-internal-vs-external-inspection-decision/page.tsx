@@ -115,8 +115,8 @@ export default function ArticlePage() {
 
 <h2>Related on Pressure Vessel NDT</h2>
 <ul>
-<li><a href="/operation/asme-section-viii-fabrication-ndt-requirements-walkthrough">ASME Section VIII Fabrication NDT Requirements: A Walkthrough</a></li>
-<li><a href="/operation/reformer-tubes-creep-damage-monitoring-strategies">Reformer Tubes Creep Damage Monitoring: Strategies That Work</a></li>
+<li><a href="/fabrication">ASME Section VIII Fabrication NDT Requirements: A Walkthrough</a></li>
+<li><a href="/operation">Reformer Tubes Creep Damage Monitoring: Strategies That Work</a></li>
 </ul>
 ` }} />
     </article>

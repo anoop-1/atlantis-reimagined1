@@ -1,0 +1,107 @@
+{
+  "site": "heat-exchanger-ndt",
+  "path": "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision",
+  "title": "IRIS vs ECT vs RFT: Choosing a Tube Inspection Method",
+  "description": "Choose between IRIS, eddy current and remote field testing by tube material, wall, damage type and cleaning time, with worked speed and wall-limit figures.",
+  "h1": "IRIS, eddy current or remote field: which method for which tube bundle",
+  "summary": "Start with the tube metal. Use eddy current testing (ECT) on nonmagnetic tubes such as brass, copper-nickel, titanium and austenitic stainless steel. Use remote field testing (RFT) or another ferromagnetic technique to screen carbon steel. Use the internal rotary inspection system (IRIS) to measure wall on tubes that are clean and flooded. If cracking is suspected, IRIS is the wrong tool.",
+  "offer": "inspection",
+  "handoff": "Outside help makes sense when the bundle has mixed materials, suspected cracking or finned carbon steel tubes, because the probe, reference tubes and second method need to be settled before the shutdown starts.",
+  "sections": [
+    {
+      "heading": "The short answer for a turnaround engineer",
+      "html": "<p>Three questions settle most cases. Is the tube magnetic? What damage do you expect? How clean will the bore be on the day? The first question rules methods out. The second decides whether a method can see the problem. The third decides whether the data will be any use.</p><p>The abbreviations cause trouble because suppliers use them loosely. ECT here means conventional eddy current with an internal bobbin or array probe. RFT, sometimes written RFET, means remote field testing with the detector placed well away from the exciter. IRIS is an ultrasonic method, not an electromagnetic one.</p><table><caption>First choice by tube material and question</caption><thead><tr><th>Tube</th><th>Question to answer</th><th>Start with</th><th>Confirm with</th></tr></thead><tbody><tr><td>Admiralty brass, copper-nickel, titanium</td><td>Pitting, wear, general loss</td><td>ECT bobbin</td><td>IRIS or borescope on selected tubes</td></tr><tr><td>Austenitic stainless</td><td>Pitting and stress corrosion cracking</td><td>ECT array, or bobbin plus a rotating probe at the tubesheet</td><td>Tube pull where the cause matters</td></tr><tr><td>Plain carbon steel</td><td>General loss and baffle wear</td><td>RFT screening, or IRIS if cleaned</td><td>IRIS on the worst tubes</td></tr><tr><td>Carbon steel with aluminium fins</td><td>Internal corrosion</td><td>Near field testing or IRIS</td><td>Borescope</td></tr><tr><td>Duplex or ferritic stainless</td><td>Any</td><td>Ask for a trial on a reference tube first</td><td>IRIS for wall</td></tr></tbody></table>"
+    },
+    {
+      "heading": "What each probe is really measuring",
+      "html": "<p>An ECT coil sets up currents in the tube wall and reads how the wall changes the coil. Loss of metal, a crack, a dent and a support plate all change it. The analyst separates them by signal shape, phase and frequency. In a magnetic tube the permeability of the steel swamps this response, so standard ECT is not a wall-loss method for carbon steel.</p><p>RFT gets round that. ASTM E2096 describes energy passing from the exciter out through the wall, along the outside of the tube and back in to a detector. The standard says the detector is typically two to three tube diameters from the exciter. Because the field crosses the wall twice, sensitivity to inside and outside loss is roughly equal. The price is that basic RFT cannot readily tell you which side the loss is on.</p><p>IRIS spins an ultrasonic beam around the bore with a small water turbine and mirror. It times the echo from the inside surface and the echo from the outside surface. The gap between the two is the wall. That gives a dimension with a position around the tube, which is what an engineer usually wants.</p>"
+    },
+    {
+      "heading": "Where each method goes blind",
+      "html": "<table><caption>Damage against method</caption><thead><tr><th>Damage</th><th>ECT on nonmagnetic tube</th><th>RFT on carbon steel</th><th>IRIS</th></tr></thead><tbody><tr><td>Small isolated pit</td><td>Good, but sizing depends on pit shape</td><td>Weak</td><td>Seen if the beam lands on it and enough echo returns</td></tr><tr><td>Gradual thinning over a long length</td><td>Easy to miss on a differential channel; use absolute</td><td>Good</td><td>Good</td></tr><tr><td>Wear under a baffle or support</td><td>Good after frequency mixing</td><td>Difficult; the plate signal hides it</td><td>Good</td></tr><tr><td>Axial crack</td><td>Good</td><td>Not reliable</td><td>Not detected</td></tr><tr><td>Circumferential crack</td><td>Bobbin is insensitive; use array or rotating probe</td><td>Not reliable</td><td>Not detected</td></tr><tr><td>Loss right at the tubesheet edge</td><td>Reduced by end effect</td><td>Reduced by end effect</td><td>Good, if the turbine runs there</td></tr><tr><td>Through-wall hole</td><td>Strong signal</td><td>Can be masked at a support plate</td><td>Looks like missing data</td></tr></tbody></table><p>Two entries deserve attention. An American Welding Society article shows a machined through-wall hole at a support plate producing no major deviation from the normal plate signal on conventional RFT charts. Eddyfi, which makes IRIS equipment, says plainly that IRIS cannot detect cracking. Neither point is a fault in the operator. Both are limits of the physics.</p>"
+    },
+    {
+      "heading": "Worked example: the thinnest wall IRIS can report",
+      "html": "<p>IRIS needs two separate echoes. When the wall gets thin, the echoes merge. The Eddyfi note puts the conventional limit at about 1 mm of remaining wall. It gives about 0.8 mm for an improved instrument. That limit matters more on thin tubes than on thick ones.</p><table><caption>Example: deepest loss that can still be sized (illustrative, using the published 1.0 mm and 0.8 mm limits)</caption><thead><tr><th>Nominal wall</th><th>Deepest sizable loss at 1.0 mm limit</th><th>Deepest sizable loss at 0.8 mm limit</th></tr></thead><tbody><tr><td>3.00 mm</td><td>2.00 / 3.00 = 67%</td><td>2.20 / 3.00 = 73%</td></tr><tr><td>2.11 mm</td><td>1.11 / 2.11 = 53%</td><td>1.31 / 2.11 = 62%</td></tr><tr><td>1.65 mm</td><td>0.65 / 1.65 = 39%</td><td>0.85 / 1.65 = 52%</td></tr></tbody></table><p>If your plugging limit is 60 percent loss and the nominal wall is 1.65 mm, IRIS will lose the reading before the tube reaches the limit. The report must then say how unreadable areas are treated. Do not let them appear as sound wall or as blank cells with no comment. The figures assume the tube started at nominal; real mill tolerance shifts them.</p>"
+    },
+    {
+      "heading": "Worked example: what pull speed does to the schedule",
+      "html": "<p>Published speeds vary by maker, tube size and probe. Evident gives up to 2 m/s for ECT and limits IRIS to 50 mm/s. The welding society article quotes up to 300 mm/s for RFT and about 100 mm/s for IRIS. Take the slower IRIS figure for planning.</p><table><caption>Example bundle: 600 straight tubes, 6.0 m long, pull time only</caption><thead><tr><th>Method</th><th>Speed used</th><th>Time per tube</th><th>600 tubes</th></tr></thead><tbody><tr><td>ECT</td><td>1.0 m/s (half the quoted maximum)</td><td>6 s</td><td>1.0 hour</td></tr><tr><td>RFT</td><td>300 mm/s</td><td>20 s</td><td>3.3 hours</td></tr><tr><td>IRIS</td><td>50 mm/s</td><td>120 s</td><td>20.0 hours</td></tr></tbody></table><p>Pull time is only part of the shift. Add loading, moving between tubes, repeat scans, reference checks and flooding for IRIS. The ratio is the useful part: on this bundle IRIS takes six times the RFT pull time. That is why so many carbon steel jobs screen everything with one method and measure a chosen group with the other.</p>"
+    },
+    {
+      "heading": "Near field, magnetic flux leakage and partial saturation",
+      "html": "<p>Carbon steel has other options, and a good scope names them so that nobody substitutes one on site without agreement.</p><ul><li><strong>Near field testing (NFT)</strong> uses an exciter close to the detector coils and mainly reads the inside surface. It suits finned air cooler tubes, where outside fins upset a remote field. It does not see outside loss.</li><li><strong>Magnetic flux leakage (MFL)</strong> magnetises the wall and senses leakage at sharp loss. It finds pits well but under-reads smooth, gradual thinning. The probe must fit closely.</li><li><strong>Partial saturation eddy current</strong> uses a magnet to reduce the permeability effect. It suits thinner or weakly magnetic tubes and needs proof on a matching reference tube.</li><li><strong>Remote field array</strong> adds coils around the circumference, which improves small pits and areas near plates compared with a single bobbin channel.</li></ul><p>Each of these needs its own reference tube and its own sizing curve. A quote that lists “electromagnetic testing” without naming the technique leaves the choice to whichever probe happens to be in the van. For finned coolers, plan the technique together with the <a href=\"/tubes/air-cooler-tube-bundle-inspection-program\">air cooler bundle program</a>, because header access and the plug layout control which tubes can be reached.</p>"
+    },
+    {
+      "heading": "Reference tubes and limits to write into the scope",
+      "html": "<p>ASTM E690 covers installed nonmagnetic tubes examined from the bore. ASTM E2096 covers installed ferromagnetic tubes by remote field, for outside diameters from 0.500 to 2.000 in. and walls from 0.028 to 0.134 in. Neither sets acceptance limits. Each leaves that to the parties using it, so the plugging limit has to come from the owner.</p><ol><li>Give tube material, outside diameter, wall, length, support plate count and fin type.</li><li>Ask for reference tubes of the same material and size, with flaws that look like the damage you expect.</li><li>State what is to be found: pits, baffle wear, inlet erosion, cracks.</li><li>State the sample, the rule for expanding it and who approves the change.</li><li>State the reporting threshold and the treatment of tubes that block the probe or lose signal.</li><li>Name the confirmation method and the number of tubes it will cover.</li></ol><p>E2096 also warns about the baseline. The nominal reference should be a length of tube free of damage. If the whole bundle has thinned evenly and the analyst sets nominal on it, uniform loss can vanish from the report. An IRIS reading on two or three tubes will expose this.</p><p>Name the people as well as the equipment. Ask who will analyse the data, what certification they hold in that method, and whether a second person will review calls near the plugging limit. Operators who collect good data are not always the ones who should size it. If analysis happens off site, agree how quickly doubtful tubes will come back for a repeat scan, because the tubes are only open and wet for a short time.</p>"
+    },
+    {
+      "heading": "Pairing methods so the results can be trusted",
+      "html": "<p>A two-stage plan works on most carbon steel bundles. Screen all accessible tubes, rank them, then measure a group. Include tubes from three classes: worst calls, borderline calls and calls of no loss. Checking only the worst tubes proves the method finds big damage. It says nothing about what was missed.</p><p>Compare the two results tube by tube. If RFT says 30 percent and IRIS says 55 percent at the same baffle, the RFT sizing curve does not fit this damage. Apply the finding to the other baffle calls before the plugging list is issued. If the screen missed loss on clean-call tubes, widen the second method. Hold a short review with both data sets on screen before the contractor packs up; it takes an hour and prevents arguments after the bundle is closed. Use the <a href=\"/guides/tube-inspection-scope-comparison\">scope comparison guide</a> to keep both parties working from the same sample.</p>"
+    },
+    {
+      "heading": "What the report should hand back",
+      "html": "<ul><li>A tube map with the numbering origin, viewing end and pass shown.</li><li>For each tested tube: method, length reached, worst loss, axial position and nearest support.</li><li>A list of tubes not tested, with the reason for each.</li><li>Calibration records before, during and after the work, with probe size.</li><li>Sizing uncertainty as shown on the reference tubes and on the confirmation sample.</li><li>Raw data in a format the owner can keep.</li></ul><p>The plugging decision belongs to the owner. It should rest on the design basis, the damage rate and the time to the next opening. A loss percentage from one campaign is only an input. Where a tube stays in service beyond the normal limit, the owner’s engineer has to do that assessment.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can one method cover every tube in the plant?",
+      "a": "No. Standard eddy current does not suit carbon steel wall loss, remote field is made for magnetic tubes, and IRIS does not find cracks. A plant with brass condensers, stainless coolers and carbon steel exchangers needs at least two."
+    },
+    {
+      "q": "Is IRIS more accurate than remote field testing?",
+      "a": "For wall thickness at a clean, readable point, usually yes, because it measures a dimension. It is slower and has gaps where echoes are lost. Accuracy at a point is a separate matter from finding every defect."
+    },
+    {
+      "q": "Can these probes pass a U-bend?",
+      "a": "Many eddy current probes can, on flexible shafts, if the bend radius allows. Rigid IRIS heads usually stop at the bend tangent. Ask for the smallest bend row that the proposed probe has actually passed."
+    },
+    {
+      "q": "Does remote field testing need clean tubes?",
+      "a": "It tolerates thin nonmagnetic residue better than IRIS, but the probe must pass freely and at steady speed. Magnetic scale and loose iron still disturb it."
+    },
+    {
+      "q": "How many tubes should be inspected?",
+      "a": "There is no single number that fits all services. Use damage history, consequence of a leak and variation across the bundle. Cover inlet rows, dead zones and tubes next to earlier plugs, then add a random group."
+    },
+    {
+      "q": "Should reference tubes come from the old bundle?",
+      "a": "An old tube of the correct alloy helps check permeability and real corrosion shapes. It cannot replace a machined reference with known flaw sizes. The two answer different questions."
+    }
+  ],
+  "related": [
+    "/tubes/cleaning-tubes-before-ndt-why-it-decides-everything",
+    "/tubes/fouling-vs-corrosion-tube-signal-interpretation",
+    "/guides/tube-inspection-scope-comparison"
+  ],
+  "references": [
+    {
+      "label": "ASTM E690-25, in situ eddy current examination of nonmagnetic heat exchanger tubes",
+      "url": "https://store.astm.org/e0690-25.html"
+    },
+    {
+      "label": "ASTM E2096/E2096M-22, remote field testing of ferromagnetic heat exchanger tubes",
+      "url": "https://store.astm.org/e2096_e2096m-22.html"
+    },
+    {
+      "label": "Eddyfi application note: IRIS testing of heat exchanger tubes",
+      "url": "https://eddyfi.com/en/appnote/high-performance-iris-testing-of-heat-exchanger-tubes"
+    },
+    {
+      "label": "American Welding Society, Inspection Trends: ferrous heat exchanger inspection",
+      "url": "https://www.aws.org/magazines-and-media/inspection-trends/it-aug-feat-01/"
+    },
+    {
+      "label": "Evident: methods to inspect heat exchanger tubes",
+      "url": "https://ims.evidentscientific.com/en/insights/a-faster-way-to-inspect-heat-exchanger-tubes"
+    }
+  ],
+  "queries": [
+    "iris vs eddy current tube inspection",
+    "rft vs iris heat exchanger",
+    "carbon steel heat exchanger tube inspection method",
+    "remote field testing vs eddy current"
+  ]
+}

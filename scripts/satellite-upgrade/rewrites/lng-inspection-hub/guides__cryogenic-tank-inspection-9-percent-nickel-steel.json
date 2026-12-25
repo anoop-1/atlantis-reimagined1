@@ -1,0 +1,109 @@
+{
+ "site": "lng-inspection-hub",
+ "path": "/guides/cryogenic-tank-inspection-9-percent-nickel-steel",
+ "title": "9% Nickel LNG Tank Inspection: Welds, UT Limits and Service",
+ "description": "How to inspect 9% nickel steel LNG tanks: weld defects, why ultrasonic beams bend in nickel filler, a worked signal-loss sum, and in-service checks.",
+ "h1": "Cryogenic tank inspection for 9% nickel steel",
+ "summary": "Most of the inspection value in a 9% nickel LNG tank is spent before first cooldown, when both sides of every inner-tank weld can still be reached. After that, the inner tank is watched indirectly through temperature, pressure, settlement and gas readings. Opening a sound tank for a routine look can do more harm than good, so an entry needs a specific reason.",
+ "offer": "consulting",
+ "handoff": "Independent review is useful when an ultrasonic procedure for nickel-alloy welds needs to be proved before production, or when service data suggest an inner-tank problem. Provide weld maps, the qualification blocks, scan plans and the temperature history.",
+ "faq": [
+  {
+   "q": "Should a 9% nickel LNG tank be opened at fixed intervals?",
+   "a": "A 2024 PHMSA-published report found no justification for routine scheduled internal inspection of typical tanks. Entry is better tied to an event, a confirmed abnormal reading or a fatigue study. Local law or a licence may still set its own requirement."
+  },
+  {
+   "q": "Can magnetic particle testing be used on the welds?",
+   "a": "It works on the ferritic plate but not on the nickel-alloy weld metal, and the change at the fusion line gives misleading lines. Dye penetrant is the usual surface method for the weld and its edges."
+  },
+  {
+   "q": "Why are longitudinal waves used instead of shear waves?",
+   "a": "The long, aligned grains in nickel weld metal scatter and bend shear waves strongly. Angled longitudinal waves pass through with less disturbance, although they still need a matching test block and a careful check of position error."
+  },
+  {
+   "q": "Does the inner tank corrode in service?",
+   "a": "Corrosion of the inner tank is regarded as negligible while it is cold and sealed. The more realistic corrosion risks are standing water during the hydrotest, wet conditions before commissioning, and the outer steelwork."
+  },
+  {
+   "q": "What is the most valuable record to keep from construction?",
+   "a": "The weld map linked to raw scan data, repair history, plate heat numbers and proof of the ultrasonic demonstration. With that file, a later engineer can tell an old, accepted indication from a new one."
+  },
+  {
+   "q": "What does a cold spot on the outer wall prove?",
+   "a": "It proves only that heat flow has changed. Settled insulation is a common cause, but leakage has to be ruled out by gas sampling, repeat imaging and comparison with the tank level."
+  }
+ ],
+ "related": [
+  "/guides/lng-storage-tank-roof-inspection-from-inside-and-outside",
+  "/guides/gravity-base-structure-gbs-lng-inspection-considerations",
+  "/guides/fabrication-in-service-evidence-lng-handover",
+  "/guides/lng-piping-weld-acceptance-criteria"
+ ],
+ "references": [
+  {
+   "label": "PHMSA: LNG tank inspection research, public final report",
+   "url": "https://primis.phmsa.dot.gov/rd/FileGet/19267/LNG_Inspection_Public_Final_Report_240207.pdf"
+  },
+  {
+   "label": "Materials 2020: welding process and ultrasonic inspection of 9% nickel steel pipe welds",
+   "url": "https://mdpi.com/1996-1944/13/4/961"
+  },
+  {
+   "label": "49 CFR Part 193 Subpart G, maintenance of LNG facilities",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193/subpart-G"
+  },
+  {
+   "label": "TWI: welding of ferritic cryogenic steels",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/welding-of-ferritic-cryogenic-steels-100"
+  }
+ ],
+ "queries": [
+  "9% nickel steel lng tank inspection",
+  "cryogenic tank inspection",
+  "phased array 9% nickel weld",
+  "lng tank internal inspection interval"
+ ],
+ "sections": [
+  {
+   "heading": "The decision: inspect hard once, then monitor",
+   "html": "<p>If you are the owner’s tank engineer, two questions sit on your desk. During construction, is the weld examination able to find the flaws that matter? In service, is there any reason to empty, warm and enter the tank? This guide answers both, and keeps them apart, because the methods have little in common.</p>\n<p>A report prepared for the US pipeline regulator, PHMSA, and released in 2024, describes 9% nickel steel as the predominant inner shell material. It treats corrosion of the inner tank as negligible, since the space is sealed and very cold. The main remaining concern is fatigue from filling and emptying. The report finds no case for routine, scheduled internal inspection of typical tanks, and prefers entry only when an event or an engineering study calls for it.</p>\n<p>That places a heavy load on the fabrication record. Whatever was missed then will be cold, insulated and out of reach for decades.</p>"
+  },
+  {
+   "heading": "How the inner tank is put together",
+   "html": "<p>A full containment tank has an open-topped or suspended-deck inner tank of 9% nickel steel, an insulated gap, and an outer container that may be concrete or steel. The shell plates are thickest at the bottom and step down with height. Under them sits an annular plate ring, which carries the shell load onto load-bearing insulation. The centre of the floor uses thinner lapped plates.</p>\n<p>The plate is a ferritic steel that keeps its toughness at LNG temperature through heat treatment. The welds are something else. Fabricators use nickel-based filler because it stays tough without heat treatment after welding. A 2020 study of 9% nickel pipe joints, in the journal Materials, used alloy 625 type filler, classed as ERNiCrMo-3 for bare wire and ENiCrMo-3 for coated electrodes.</p>\n<p>So each seam joins two metals with different magnetic, acoustic and strength properties. Nearly every inspection difficulty on these tanks comes from that one fact.</p>\n<table><caption>Where to put the attention, by joint</caption><thead><tr><th>Joint</th><th>What tends to go wrong</th><th>Useful examination</th></tr></thead><tbody>\n<tr><td>Vertical shell seams</td><td>Lack of side-wall fusion, hot cracks in the last or first pass, porosity</td><td>Full volumetric examination plus dye penetrant at repairs</td></tr>\n<tr><td>Horizontal shell seams</td><td>Lack of fusion on the upper bevel, slag at starts and stops</td><td>Volumetric examination with beams aimed at each bevel</td></tr>\n<tr><td>Shell-to-annular fillet</td><td>Toe cracks, undersize legs, undercut</td><td>Visual, gauge, dye penetrant, vacuum box or other leak test</td></tr>\n<tr><td>Annular plate butt welds</td><td>Root faults over the backing strip, distortion</td><td>Volumetric examination, flatness check under the shell line</td></tr>\n<tr><td>Floor laps</td><td>Pinholes, corner leaks where three plates meet</td><td>Vacuum box, visual, dye penetrant on corners</td></tr>\n<tr><td>Temporary attachment areas</td><td>Arc strikes, tears from removed cleats</td><td>Grind flush, dye penetrant, thickness check after grinding</td></tr>\n</tbody></table>"
+  },
+  {
+   "heading": "Plate arriving on site: magnetism and handling",
+   "html": "<p>Nine percent nickel plate can hold magnetism picked up from lifting magnets, magnetic clamps or long cable runs. The welding arc then wanders, and side-wall fusion suffers. Measure residual field at the plate edges with a gaussmeter before fit-up, note the reading by plate number, and demagnetise above the project limit. That limit belongs in the welding procedure or plate order; do not borrow one from another job.</p>\n<p>Ban magnetic lifting gear and magnetic back clamps in writing. Then check that the rule reaches the laydown yard, where the damage is normally done.</p>\n<p>Plate identity needs the same care. The mill certificate, heat number and impact test results must stay tied to the shell position. Once the tank is insulated there is no easy way to confirm which plate sits at course three.</p>"
+  },
+  {
+   "heading": "Why ordinary ultrasonic testing struggles in the weld",
+   "html": "<p>Sound travels through the plate much as it does in carbon steel. The nickel weld metal is different. Its grains grow long and lie in line with the cooling direction, so sound speed changes with direction, the beam bends and energy scatters. A shear wave that works well on carbon steel may never reach the far bevel in usable form.</p>\n<p>For that reason, procedures for these welds rely on longitudinal waves sent in at an angle. In the 2020 study, a phased array probe at 2.25 MHz gave good results with 16 active elements and a 48-degree longitudinal beam. Three through-drilled holes of 2.5 mm, lined up on the fusion line, were found. The authors also needed at least three probe positions from the weld to cover the full volume. Those are results from one laboratory set-up on pipe welds, not settings to copy to tank plate.</p>\n<h3>Example: loss of signal through different weld metal</h3>\n<p>The same study, using a 4 MHz probe, measured attenuation of about 0.098 dB per mm in base plate, 0.146 in one weld type made by gas tungsten arc and coated electrode, and 0.225 in another made by gas tungsten arc and gas metal arc. Suppose, for illustration, a total path of 40 mm lies in each material.</p>\n<table><caption>Signal loss over an illustrative 40 mm path</caption><thead><tr><th>Material</th><th>Rate</th><th>Loss over 40 mm</th><th>Extra compared with plate</th></tr></thead><tbody>\n<tr><td>Base plate</td><td>0.098 dB/mm</td><td>3.9 dB</td><td>0</td></tr>\n<tr><td>Weld with coated electrode fill</td><td>0.146 dB/mm</td><td>5.8 dB</td><td>1.9 dB</td></tr>\n<tr><td>Weld with gas metal arc fill</td><td>0.225 dB/mm</td><td>9.0 dB</td><td>5.1 dB</td></tr>\n</tbody></table>\n<p>A 5.1 dB drop leaves about 56% of the signal height. An operator who set sensitivity on a plain plate block would see a reflector in that weld at little more than half its expected height, and may write it off. A block welded with the production filler and process, in the production position, removes that error.</p>"
+  },
+  {
+   "heading": "Position errors caused by a bent beam",
+   "html": "<p>Amplitude is only half of the problem. The screen calculates position from an assumed angle. Take an illustrative sound path of 30 mm. At 48 degrees, depth is 30 × cos 48° = 20.1 mm and the sideways distance is 30 × sin 48° = 22.3 mm. If the grain structure turns the beam to 51 degrees, the true depth is 18.9 mm and the true distance 23.3 mm.</p>\n<p>That is a shift of 1.2 mm in depth and 1.0 mm sideways from only three degrees. It can move an indication from the fusion line into the weld body, and change its name from lack of fusion to slag. Ask for the position error to be measured on the demonstration block, and have it stated in the procedure.</p>\n<h3>What a proper demonstration contains</h3>\n<ul>\n<li>A block for each welding process, position and thickness range used on the tank.</li>\n<li>Planar flaws on both bevels, at the root, mid-wall and close to the cap, not just drilled holes.</li>\n<li>Scans from both sides, and a separate result for each side if only one is available on site.</li>\n<li>Sizing results compared with cut sections or another independent measurement.</li>\n<li>A written list of missed flaws and areas not covered.</li>\n</ul>"
+  },
+  {
+   "heading": "Comparing the other examination methods",
+   "html": "<table><caption>Method choice for 9% nickel plate and nickel-alloy welds</caption><thead><tr><th>Method</th><th>Strong at</th><th>Weak at</th><th>Point to watch</th></tr></thead><tbody>\n<tr><td>Radiography</td><td>Porosity, slag, thickness changes</td><td>Tight lack of fusion lying across the beam</td><td>Weld metal and plate absorb differently; judge contrast in the weld area</td></tr>\n<tr><td>Phased array, angled longitudinal waves</td><td>Planar flaws on the bevel</td><td>Near-surface zone, coarse grain areas</td><td>Skip off the back wall is unreliable for these waves</td></tr>\n<tr><td>Time-of-flight diffraction</td><td>Through-wall sizing in mid-wall</td><td>Zones near both surfaces</td><td>Grain noise may hide faint tip signals</td></tr>\n<tr><td>Dye penetrant</td><td>Surface cracks in weld and heat-affected zone</td><td>Anything below the surface or smeared shut</td><td>Clean after grinding; confirm the consumables suit nickel alloys</td></tr>\n<tr><td>Magnetic particle</td><td>Surface cracks in bare 9% nickel plate</td><td>Nickel weld metal, which is not magnetic</td><td>Leaves false lines at the fusion boundary and residual field in the plate</td></tr>\n<tr><td>Vacuum box</td><td>Through-wall leaks in floor and fillets</td><td>Cracks that do not pass through</td><td>Light level and bubble solution temperature</td></tr>\n</tbody></table>\n<p>API 620 has a separate annex for refrigerated product tanks and rules for using ultrasonic examination in place of radiography. Read the edition named in the contract for extent and limits. Projects built to European or company rules may set different values.</p>"
+  },
+  {
+   "heading": "Hydrotest, drying and first cooldown",
+   "html": "<p>The water test loads the shell and foundation. Survey settlement around the perimeter at several fill levels, and once more after emptying. Uneven settlement along the shell is of more concern than uniform movement, because it bends the annular plate. Check the water quality and drain promptly, since stagnant water can pit the plate and weld edges before the tank ever sees LNG.</p>\n<p>After the test, look again. Dye penetrant on a sample of shell-to-annular fillet toes after the water load tells you more than the same test before it. Close out all repairs with their own examination record, and keep the “before” image next to the “after”.</p>\n<p>During cooldown, temperature sensors on the floor and shell show whether the metal is cooling evenly. Save the full data set. It is the first cold baseline and cannot be repeated without emptying the tank.</p>"
+  },
+  {
+   "heading": "In service: indirect signs and what they mean",
+   "html": "<p>US rules in 49 CFR 193.2623 call for LNG tanks to be checked for foundation and tank movement, inner tank leakage, insulation effectiveness and frost heave. None of those needs an entry.</p>\n<table><caption>Reading the outside of a cold tank</caption><thead><tr><th>Sign</th><th>Possible cause</th><th>First check</th></tr></thead><tbody>\n<tr><td>Cold patch on the outer wall</td><td>Settled perlite, wet insulation, or inner-tank leakage</td><td>Repeat thermal image at night, compare fill level, sample gas in the annular space</td></tr>\n<tr><td>Rising methane in the annular space</td><td>Leak, or vapour from a roof penetration</td><td>Trend with pressure and level; review nozzle seals</td></tr>\n<tr><td>Boil-off above the usual band</td><td>Insulation loss, warmer cargo, recirculation change</td><td>Correct for barometric pressure and cargo composition</td></tr>\n<tr><td>Uneven base temperature</td><td>Failed heating circuit, water in base insulation</td><td>Electrical check, compare with neighbouring sensors</td></tr>\n<tr><td>Tilt or settlement change</td><td>Ground movement or frost heave</td><td>Resurvey from an independent benchmark</td></tr>\n</tbody></table>\n<p>One odd reading is a question. Two independent signs that agree in place and time are a reason for engineering review. The roof needs its own plan, covered in the <a href=\"/guides/lng-storage-tank-roof-inspection-from-inside-and-outside\">LNG tank roof inspection guide</a>.</p>"
+  },
+  {
+   "heading": "Fatigue: a quick screen for hard-working tanks",
+   "html": "<p>The PHMSA report refers to a design basis of 1,000 cycles in API 620 and advises a desk study for tanks expected to go beyond it. It also reports that fatigue was generally not a concern up to around 20,000 cycles for the two tank cases it analysed, provided the welds met their quality criteria. Unusual designs, aluminium and stainless tanks were not covered by that result.</p>\n<p>For illustration, a peak-shaving tank that sees two meaningful fill cycles a week will reach 2 × 52 × 30 = 3,120 cycles in 30 years. That passes 1,000 in the tenth year, so a study should be on file before then. An import tank with one deep cycle every five days reaches about 2,190 in the same 30 years, and crosses the line in the fourteenth.</p>\n<p>The study is the work of the owner’s engineer. Inspection supplies weld records, known flaws with their sizes, actual plate thickness and the true cycle history, which can be pulled from level data.</p>"
+  },
+  {
+   "heading": "If the tank must be opened",
+   "html": "<p>Good triggers are confirmed inner-tank leakage, an earthquake or fire, an overfill or underpressure event, or a fatigue study that needs a specific weld measured. Warm slowly, purge fully, and treat perlite, nitrogen and residual hydrocarbon as separate entry hazards.</p>\n<p>Agree on a short list of places before the manway opens: shell-to-annular toe, annular butt welds near the shell, pump column supports, corners of floor laps, and any weld with a recorded fabrication repair. Bring the original scan data, so that old harmless indications are recognised. Then record locations by plate and seam number, not by scaffold bay.</p>\n<p>A crack or leak goes to the tank designer and the owner’s engineer. Repair welding on 9% nickel needs a qualified procedure, field control and the same examination standard as new work. Do not cool the tank again until the repaired area has a new baseline record.</p>"
+  }
+ ],
+ "reviewed": "2026-12-25"
+}

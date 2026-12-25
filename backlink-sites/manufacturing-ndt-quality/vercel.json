@@ -1,5 +1,98 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/automation/ai-defect-detection",
+      "destination": "/automation",
+      "permanent": true
+    },
+    {
+      "source": "/automation/inline-testing",
+      "destination": "/automation",
+      "permanent": true
+    },
+    {
+      "source": "/automation/robotic-inspection",
+      "destination": "/automation",
+      "permanent": true
+    },
+    {
+      "source": "/career",
+      "destination": "/practices",
+      "permanent": true
+    },
+    {
+      "source": "/career/qc-inspector",
+      "destination": "/practices",
+      "permanent": true
+    },
+    {
+      "source": "/industries/automotive",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industries/electronics",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industries/heavy-equipment",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industries/semiconductor",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/practices/casting-radiography-acceptance-by-grade",
+      "destination": "/practices/magnetic-particle-on-castings-fluorescent-vs-dry",
+      "permanent": true
+    },
+    {
+      "source": "/practices/forging-ndt-acceptance-criteria-by-grade",
+      "destination": "/practices/phased-array-ut-on-thick-wall-monobloc-forgings",
+      "permanent": true
+    },
+    {
+      "source": "/practices/in-process-quality-control-vs-final-ndt-trade-offs",
+      "destination": "/practices/inline-ut-on-tube-mills-defect-detection",
+      "permanent": true
+    },
+    {
+      "source": "/practices/plate-mill-ndt-screening-during-rolling",
+      "destination": "/practices/inline-ut-on-tube-mills-defect-detection",
+      "permanent": true
+    },
+    {
+      "source": "/practices/supplier-quality-audit-ndt-shop",
+      "destination": "/practices/first-article-inspection-fai-with-ndt-integration",
+      "permanent": true
+    },
+    {
+      "source": "/processes/additive-manufacturing",
+      "destination": "/practices/additive-manufactured-parts-ndt-cap-cct-vs-ut",
+      "permanent": true
+    },
+    {
+      "source": "/processes/casting-inspection",
+      "destination": "/practices/magnetic-particle-on-castings-fluorescent-vs-dry",
+      "permanent": true
+    },
+    {
+      "source": "/processes/forging-ndt",
+      "destination": "/practices/phased-array-ut-on-thick-wall-monobloc-forgings",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

@@ -120,7 +120,7 @@ export default function ArticlePage() {
 <h2>Related on Manufacturing NDT Quality</h2>
 <ul>
 <li><a href="/practices/inline-ut-on-tube-mills-defect-detection">Inline UT on Tube Mills: What Production Defect Detection Actually Catches</a></li>
-<li><a href="/practices/casting-radiography-acceptance-by-grade">Casting Radiography Acceptance by Grade: ASTM E446 vs E186 vs E280</a></li>
+<li><a href="/practices/magnetic-particle-on-castings-fluorescent-vs-dry">Casting Radiography Acceptance by Grade: ASTM E446 vs E186 vs E280</a></li>
 </ul>
 ` }} />
     </article>

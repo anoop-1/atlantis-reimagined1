@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/blog/crossing-from-industrial-ndt-into-aerospace",
@@ -41,7 +41,7 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/standards/aerospace-ndt-data-record-retention-2026",
+    "href": "/standards/nadcap-audit-readiness-aerospace-ndt-shop",
     "title": "Aerospace NDT Data Record Retention: What 2026 Audits Actually Demand",
     "group": "Subject resources"
   },
@@ -51,13 +51,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/career/salary-guide",
-    "title": "Aerospace NDT Salary Guide 2026 — By Role, Location & Certification",
-    "group": "Subject resources"
-  },
-  {
     "href": "/standards",
-    "title": "Aerospace NDT Standards Overview — NAS 410, AMS, EN 4179",
+    "title": "Aerospace NDT standards and process control",
     "group": "Subject resources"
   },
   {
@@ -71,38 +66,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/standards/composite-aircraft-structure-ndt-cfrp-inspection",
-    "title": "Composite Aircraft Structure NDT: CFRP Inspection Methods",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/applications/composite-inspection",
-    "title": "Composite Material NDT — CFRP, GFRP Inspection Methods",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/digital-radiography-aviation",
-    "title": "Digital Radiography in Aviation — CR, DR & CT Scanning",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/eddy-current-aircraft",
-    "title": "Eddy Current Testing for Aircraft — Surface & Subsurface Cracks",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/standards/engine-blade-tip-inspection-eddy-current-vs-fpi",
-    "title": "Engine Blade Tip Inspection: Eddy Current vs FPI Comparison",
-    "group": "Subject resources"
-  },
-  {
     "href": "/standards/engine-disk-bore-inspection-eddy-current-array",
-    "title": "Engine Disk Bore Inspection: Eddy Current Array in Aero Engines",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/applications/engine-overhaul",
-    "title": "Engine Overhaul NDT — Complete Inspection Requirements",
+    "title": "Engine Blade Tip Inspection: Eddy Current vs FPI Comparison",
     "group": "Subject resources"
   },
   {
@@ -111,18 +76,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/applications/fuselage-fatigue",
-    "title": "Fuselage Fatigue Testing — Crack Detection & Life Extension",
-    "group": "Subject resources"
-  },
-  {
     "href": "/industries-and-applications",
     "title": "Industries and applications",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/applications/landing-gear",
-    "title": "Landing Gear NDT — Magnetic Particle & Ultrasonic Inspection",
     "group": "Subject resources"
   },
   {
@@ -131,58 +86,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/career/mro-vs-oem",
-    "title": "MRO vs OEM NDT Careers — Which Path Is Right for You?",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/standards/nadcap",
-    "title": "NADCAP Accreditation Guide — NDT Audit Preparation & Requirements",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/standards/nadcap-audit-readiness-aerospace-ndt-shop",
-    "title": "NADCAP Audit Readiness: A Checklist for the Aerospace NDT Shop",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/standards/nas-410",
-    "title": "NAS 410 Certification Guide — Aerospace NDT Qualification Requirements",
-    "group": "Subject resources"
-  },
-  {
     "href": "/standards/nas-410-vs-en-4179-aerospace-certification-paths",
-    "title": "NAS 410 vs EN 4179: Two Aerospace NDT Certification Paths Compared",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/standards/ndt-on-titanium-airframe-structure-considerations",
-    "title": "NDT on Titanium Airframe Structure: Method Considerations",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/phased-array-aerospace",
-    "title": "Phased Array UT for Aerospace — Composite & Metal Inspection",
+    "title": "NAS 410 Certification Guide — Aerospace NDT Qualification Requirements",
     "group": "Subject resources"
   },
   {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/standards/shot-peening-inspection-and-coverage-verification",
-    "title": "Shot Peening Inspection and Coverage Verification on Aero Parts",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/thermography-composites",
-    "title": "Thermography for Composite NDT — Flash, Lock-In & Pulse Methods",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/applications/turbine-blade",
-    "title": "Turbine Blade Testing — FPI, ECT & Phased Array Methods",
     "group": "Subject resources"
   },
   {

@@ -1,5 +1,143 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/api-codes/api-510-pressure-vessels",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/api-codes/api-570-piping",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/api-codes/api-571-damage-mechanisms",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/api-codes/api-579-fitness-for-service",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/api-codes/api-580-rbi",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/api-codes/api-653-complete-guide",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/downstream/boiler-inspection",
+      "destination": "/downstream",
+      "permanent": true
+    },
+    {
+      "source": "/downstream/heat-exchanger-tubes",
+      "destination": "/downstream",
+      "permanent": true
+    },
+    {
+      "source": "/downstream/refinery-turnaround",
+      "destination": "/downstream",
+      "permanent": true
+    },
+    {
+      "source": "/downstream/storage-tank-inspection",
+      "destination": "/sectors/lease-tank-battery-inspection-program",
+      "permanent": true
+    },
+    {
+      "source": "/resources/api-code-comparison",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/resources/glossary",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/sectors/crude-oil-storage-tank-inspection-api-653-walkthrough",
+      "destination": "/sectors/lease-tank-battery-inspection-program",
+      "permanent": true
+    },
+    {
+      "source": "/sectors/gathering-system-pipeline-inspection-cost-effective",
+      "destination": "/upstream",
+      "permanent": true
+    },
+    {
+      "source": "/sectors/midstream-station-yard-inspection-pump-compressor",
+      "destination": "/sectors/lact-skid-and-meter-prover-inspection",
+      "permanent": true
+    },
+    {
+      "source": "/sectors/subsurface-safety-valve-inspection-essentials",
+      "destination": "/sectors/wellhead-inspection-and-pressure-testing",
+      "permanent": true
+    },
+    {
+      "source": "/sectors/upstream-midstream-downstream-inspection-budget-allocation",
+      "destination": "/sectors",
+      "permanent": true
+    },
+    {
+      "source": "/standards",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/standards/asme-section-v",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/standards/aws-d1-1",
+      "destination": "/api-codes",
+      "permanent": true
+    },
+    {
+      "source": "/technology/automated-ut-pipelines",
+      "destination": "/technology",
+      "permanent": true
+    },
+    {
+      "source": "/technology/digital-twins-oil-gas",
+      "destination": "/technology",
+      "permanent": true
+    },
+    {
+      "source": "/technology/drone-inspection",
+      "destination": "/technology",
+      "permanent": true
+    },
+    {
+      "source": "/upstream/fpso-inspection",
+      "destination": "/upstream",
+      "permanent": true
+    },
+    {
+      "source": "/upstream/offshore-platform-ndt",
+      "destination": "/upstream",
+      "permanent": true
+    },
+    {
+      "source": "/upstream/subsea-pipeline",
+      "destination": "/upstream",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

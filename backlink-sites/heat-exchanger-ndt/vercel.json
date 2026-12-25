@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/tubes/air-cooler-tube-bundle-inspection-program",
+      "destination": "/tubes/air-cooler-header-box-inspection-for-cracks",
+      "permanent": true
+    },
+    {
+      "source": "/tubes/expansion-joint-inspection-on-shell-and-tube-exchangers",
+      "destination": "/tubes",
+      "permanent": true
+    },
+    {
+      "source": "/tubes/plugging-vs-retubing-heat-exchanger-economics",
+      "destination": "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision",
+      "permanent": true
+    },
+    {
+      "source": "/tubes/shell-and-tube-vs-plate-frame-inspection-realities",
+      "destination": "/tubes",
+      "permanent": true
+    },
+    {
+      "source": "/tubes/tube-bundle-extraction-and-rebundling-decisions",
+      "destination": "/tubes/cleaning-tubes-before-ndt-why-it-decides-everything",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

@@ -1,5 +1,103 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/applications/composite-inspection",
+      "destination": "/applications",
+      "permanent": true
+    },
+    {
+      "source": "/applications/engine-overhaul",
+      "destination": "/applications",
+      "permanent": true
+    },
+    {
+      "source": "/applications/fuselage-fatigue",
+      "destination": "/applications",
+      "permanent": true
+    },
+    {
+      "source": "/applications/landing-gear",
+      "destination": "/applications",
+      "permanent": true
+    },
+    {
+      "source": "/applications/turbine-blade",
+      "destination": "/applications",
+      "permanent": true
+    },
+    {
+      "source": "/career/mro-vs-oem",
+      "destination": "/career",
+      "permanent": true
+    },
+    {
+      "source": "/career/salary-guide",
+      "destination": "/career",
+      "permanent": true
+    },
+    {
+      "source": "/methods/digital-radiography-aviation",
+      "destination": "/methods",
+      "permanent": true
+    },
+    {
+      "source": "/methods/eddy-current-aircraft",
+      "destination": "/methods",
+      "permanent": true
+    },
+    {
+      "source": "/methods/phased-array-aerospace",
+      "destination": "/methods",
+      "permanent": true
+    },
+    {
+      "source": "/methods/thermography-composites",
+      "destination": "/methods",
+      "permanent": true
+    },
+    {
+      "source": "/standards/aerospace-ndt-data-record-retention-2026",
+      "destination": "/standards/nadcap-audit-readiness-aerospace-ndt-shop",
+      "permanent": true
+    },
+    {
+      "source": "/standards/composite-aircraft-structure-ndt-cfrp-inspection",
+      "destination": "/applications",
+      "permanent": true
+    },
+    {
+      "source": "/standards/engine-blade-tip-inspection-eddy-current-vs-fpi",
+      "destination": "/standards/engine-disk-bore-inspection-eddy-current-array",
+      "permanent": true
+    },
+    {
+      "source": "/standards/nadcap",
+      "destination": "/standards/nadcap-audit-readiness-aerospace-ndt-shop",
+      "permanent": true
+    },
+    {
+      "source": "/standards/nas-410",
+      "destination": "/standards/nas-410-vs-en-4179-aerospace-certification-paths",
+      "permanent": true
+    },
+    {
+      "source": "/standards/ndt-on-titanium-airframe-structure-considerations",
+      "destination": "/standards/fluorescent-penetrant-inspection-fpi-aerospace-process-control",
+      "permanent": true
+    },
+    {
+      "source": "/standards/shot-peening-inspection-and-coverage-verification",
+      "destination": "/standards",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

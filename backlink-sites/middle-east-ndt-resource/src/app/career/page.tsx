@@ -58,10 +58,10 @@ export default function Page() {
           <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
           <ul className="space-y-2">
               <li><a href="/countries" className="text-blue-600 hover:underline">NDT by Country</a></li>
-              <li><a href="/countries/uae" className="text-blue-600 hover:underline">NDT in UAE</a></li>
-              <li><a href="/countries/saudi-arabia" className="text-blue-600 hover:underline">NDT in Saudi Arabia</a></li>
-              <li><a href="/countries/qatar" className="text-blue-600 hover:underline">NDT in Qatar</a></li>
-              <li><a href="/countries/kuwait" className="text-blue-600 hover:underline">NDT in Kuwait</a></li>
+              <li><a href="/countries" className="text-blue-600 hover:underline">NDT in UAE</a></li>
+              <li><a href="/countries" className="text-blue-600 hover:underline">NDT in Saudi Arabia</a></li>
+              <li><a href="/countries" className="text-blue-600 hover:underline">NDT in Qatar</a></li>
+              <li><a href="/countries" className="text-blue-600 hover:underline">NDT in Kuwait</a></li>
           </ul>
         </section>
 

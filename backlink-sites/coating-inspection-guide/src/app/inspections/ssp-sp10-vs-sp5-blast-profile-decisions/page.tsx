@@ -118,7 +118,7 @@ export default function ArticlePage() {
 
 <h2>Related on Coating Inspection Guide</h2>
 <ul>
-<li><a href="/inspections/wet-film-thickness-vs-dry-film-thickness-when-each-fails">Wet Film Thickness vs Dry Film Thickness: When Each Fails You</a></li>
+<li><a href="/inspections/tsa-thermal-spray-aluminum-inspection-cui">Wet Film Thickness vs Dry Film Thickness: When Each Fails You</a></li>
 <li><a href="/inspections/holiday-detection-low-voltage-vs-high-voltage">Holiday Detection: Low Voltage vs High Voltage Methods Compared</a></li>
 </ul>
 ` }} />

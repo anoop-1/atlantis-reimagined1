@@ -1,0 +1,103 @@
+{
+  "site": "pipeline-integrity-guide",
+  "path": "/case-studies/pipeline-coating-disbondment-detection-tools",
+  "title": "Detecting Disbonded Pipeline Coating: Surveys, EMAT and Digs",
+  "description": "Learn why DCVG and close-interval surveys can miss disbonded pipeline coating, what EMAT adds, and how to record a dig so that shielding is proved, not guessed.",
+  "h1": "How to detect disbonded pipeline coating, and why surveys can miss it",
+  "summary": "Disbonded coating has lost its grip on the steel but may still be in one piece. Above-ground electrical surveys find holes, not lost adhesion, so they can pass over it. Electromagnetic acoustic (EMAT) in-line tools can indicate disbonded areas. Excavation confirms them. Metal-loss runs and records of coating type show where to look when no such tool can be run.",
+  "offer": "inspection",
+  "handoff": "Field support is worth arranging when exposed pipe needs wall thickness mapping or crack testing at the same visit, since a trench is open only once and the evidence under loose coating is lost as soon as it is cleaned.",
+  "sections": [
+    {
+      "heading": "A hole and a loose coating are different faults",
+      "html": "<p>Corrosion technicians use the word fault for two conditions that behave in opposite ways. A holiday is a hole. It exposes steel to soil, draws cathodic protection (CP) current and leaves an electrical trace at the surface. Disbondment is lost adhesion. The film may be whole, with a thin gap behind it that fills with water.</p><p>The risk depends on whether current can follow the water. If the loose film lets current through, or cracks open as it fails, the steel behind it may stay protected. If the film is a good insulator, it shields the steel, and corrosion or cracking can go on behind a survey that looks perfect.</p><table><caption>Coating type and usual behaviour when adhesion is lost</caption><thead><tr><th>Coating</th><th>How it tends to fail</th><th>Shielding concern</th></tr></thead><tbody><tr><td>Polyethylene tape, field applied</td><td>Wrinkles, tents over seam welds, slides under soil load</td><td>High</td></tr><tr><td>Heat-shrink sleeves at girth welds</td><td>Edges lift where preheat or cleaning was poor</td><td>High</td></tr><tr><td>Extruded or multi-layer polyolefin</td><td>Separates at an interface, often from a cut end</td><td>High if the outer layer stays whole</td></tr><tr><td>Coal tar and asphalt enamel</td><td>Becomes brittle, cracks and may absorb water</td><td>Varies with condition</td></tr><tr><td>Fusion-bonded epoxy</td><td>Blisters or loses adhesion while often still passing some current</td><td>Usually lower</td></tr></tbody></table>"
+    },
+    {
+      "heading": "What each above-ground survey responds to",
+      "html": "<p>All surface surveys need current to leave or enter the pipe through the coating. That single fact explains most missed disbondment.</p><table><caption>Survey response to three coating conditions</caption><thead><tr><th>Survey</th><th>Open holiday</th><th>Loose coating with an opening</th><th>Loose coating, intact film</th></tr></thead><tbody><tr><td>Direct current voltage gradient (DCVG)</td><td>Good response</td><td>Responds to the opening only</td><td>No response expected</td></tr><tr><td>Alternating current voltage gradient (ACVG)</td><td>Good response</td><td>Responds to the opening only</td><td>No response expected</td></tr><tr><td>Close-interval potential survey</td><td>Shows weak protection if the fault is large</td><td>May look normal</td><td>Looks normal</td></tr><tr><td>AC current attenuation</td><td>Shows sections with high loss</td><td>Partial</td><td>Little or none</td></tr><tr><td>Soil resistivity and pH</td><td>No direct response</td><td>No direct response</td><td>No direct response; shows ground conditions</td></tr></tbody></table><p>The middle column is the trap. A crew finds a small opening, grades it as minor and moves on. The opening may be the edge of a sheet that has come loose for half a joint. The electrical signal describes the size of the hole and says nothing about the area behind it.</p><p>So a good survey result supports only a limited statement: few openings were found and measured potentials met the criterion. It does not support the statement that the coating is bonded. US gas rules now call for certain coating surveys after construction backfill and as part of external corrosion control, in 49 CFR 192.319 and 192.461. Those surveys look for coating damage. Check the current text for when they apply and what must be repaired.</p>"
+    },
+    {
+      "heading": "Worked example: grading a DCVG indication and what it leaves out",
+      "html": "<p>DCVG technicians often express a fault as a percentage of the total voltage shift on the pipe, written %IR. The pipe signal at the fault is interpolated between test stations on each side. The numbers here are an illustrative example.</p><table><caption>Example: %IR calculation</caption><thead><tr><th>Quantity</th><th>Value</th></tr></thead><tbody><tr><td>Signal at station A, 0 m</td><td>300 mV</td></tr><tr><td>Signal at station B, 1,000 m</td><td>240 mV</td></tr><tr><td>Fault position</td><td>400 m</td></tr><tr><td>Pipe signal at the fault</td><td>300 − (400 ÷ 1,000) × 60 = 276 mV</td></tr><tr><td>Total soil signal, fault centre to remote earth</td><td>69 mV</td></tr><tr><td>%IR</td><td>69 ÷ 276 × 100 = 25%</td></tr></tbody></table><p>Many procedures would put 25% in a middle band. Take the band limits from your own procedure. The value ranks the opening against others found with the same current settings. It gives no depth of corrosion, no area of lost adhesion and no warning of cracks.</p><p>Now add a record that says this joint has tape coating from the 1960s and lies on a wet slope. The rank should rise, though the electrical reading has not changed. Coating history belongs in the ranking rule, not in a footnote.</p>"
+    },
+    {
+      "heading": "Finding loose coating from inside the pipe",
+      "html": "<p>EMAT in-line tools make sound in the steel without liquid. Bonded coating absorbs part of that sound as it travels around the wall. Where the coating is loose, less is absorbed and the received signal is stronger. Mapped along the line, this gives a picture of probable disbondment on every joint. The technique is described in more detail in the <a href=\"/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat\">tool selection guide</a>.</p><ul><li>Ask which coating types the vendor has verified, since damping differs between thick enamel and thin epoxy.</li><li>Ask for the smallest reportable patch, and whether partial adhesion is reported or ignored.</li><li>Give the vendor the as-built coating record, joint by joint, because a coating change can look like a fault.</li><li>Request results as an area per joint as well as a feature list.</li></ul><p>Example: a joint of 610 mm pipe is 12 m long, so its outside surface is π × 0.610 × 12 = 23.0 m². If the tool reports loose patches adding up to 3.4 m², then 14.8% of the joint is affected. Ranking joints by percentage, then overlaying wall loss and crack signals, is more useful than a list of several thousand patches.</p><p>A standard metal-loss tool helps in another way. External corrosion that keeps returning at the same clock position, spirals along a tape overlap or sits beside every girth weld is the footprint of a coating failure mode. The tool found the result, not the loose coating, but the pattern tells you where similar coating is likely to be failing.</p><p>Check the result against at least two exposures before trusting the map: one joint reported as heavily loose and one reported as sound. If both agree with the tool, the ranking of the remaining joints gains weight. If the sound joint proves loose, ask for the signal threshold to be reviewed before more digs are planned.</p>"
+    },
+    {
+      "heading": "Reading the trench before it is cleaned",
+      "html": "<p>Confirmation happens in the excavation, and most of the evidence is gone within minutes of the coating coming off. Agree the sequence with the crew in advance.</p><ol><li>Photograph the coating as found, with station, clock position and flow direction in view.</li><li>Map wrinkles, blisters, tears and soil packed under the film before touching anything.</li><li>Take soil and groundwater samples beside the pipe, away from spoil that has dried.</li><li>Make a small cut at a blister or wrinkle and test the liquid with pH paper straight away.</li><li>Note the colour and texture of deposits and take a sealed sample if cause matters.</li><li>Test adhesion by knife or peel method at bonded and suspect areas.</li><li>Remove the coating in stages, marking the limit of lost adhesion on the steel.</li><li>Clean, then measure wall loss and test for cracks before recoating.</li></ol><p>Liquid pH is a strong clue. Clearly alkaline liquid suggests protection current has been reaching the steel. Liquid close to neutral, under an intact film with good potentials outside, suggests the current is being blocked. Neither result stands alone, because fresh groundwater entering during excavation can dilute the sample.</p>"
+    },
+    {
+      "heading": "What the deposits and damage pattern suggest",
+      "html": "<p>The next table helps a field engineer turn observations into a working theory. Laboratory work may be needed to settle it.</p><table><caption>Field clues under loose coating</caption><thead><tr><th>Observation</th><th>Likely meaning</th><th>Next step</th></tr></thead><tbody><tr><td>White deposit, alkaline liquid, clean dark steel</td><td>Protection is reaching the surface</td><td>Record extent; low corrosion concern at this spot</td></tr><tr><td>Near-neutral liquid, pale deposit that darkens or turns orange in air</td><td>Little protection behind the film</td><td>Measure wall and test for cracks</td></tr><tr><td>Black deposit with a sulphur smell</td><td>Bacterial activity is possible</td><td>Sample before cleaning; follow gas safety precautions</td></tr><tr><td>Fine axial cracks in groups on lightly corroded steel</td><td>Stress corrosion cracking</td><td>Stop, protect the area, call the crack specialist</td></tr><tr><td>Metal loss along a tape spiral or sleeve edge</td><td>Water track at an overlap</td><td>Check the same detail on nearby joints</td></tr><tr><td>Bare, dry steel with no deposit</td><td>Loose coating but little water</td><td>Look at drainage and seasonal water level</td></tr></tbody></table><p>If cracks appear, treat the pipe as more than a coating problem. Pressure may have to come down before work continues, which is a decision for the operator’s integrity engineer. The page on <a href=\"/case-studies/crack-management-program-pipeline-asme-b31-8s\">pipeline crack management</a> covers what follows.</p>"
+    },
+    {
+      "heading": "Building a search plan when EMAT is not possible",
+      "html": "<p>Small diameters, tight bends and missing traps rule out many lines. The search then relies on records and planned exposures. Score each joint group with facts you can prove.</p><table><caption>Example scoring for a line with no EMAT access</caption><thead><tr><th>Factor</th><th>Score 0</th><th>Score 1</th><th>Score 2</th></tr></thead><tbody><tr><td>Coating</td><td>Fusion-bonded epoxy</td><td>Enamel in good condition</td><td>Tape or shrink sleeves</td></tr><tr><td>Ground</td><td>Dry sand</td><td>Seasonally wet</td><td>Wet clay or slope</td></tr><tr><td>Pipe temperature</td><td>Ambient</td><td>Warm at times</td><td>Continuously warm</td></tr><tr><td>History</td><td>Clean exposures</td><td>No exposures</td><td>Loose coating found before</td></tr><tr><td>Metal-loss pattern</td><td>None</td><td>Scattered external loss</td><td>Loss that follows a coating detail</td></tr></tbody></table><p>A tape-coated group (2) in wet clay (2), at ambient temperature (0), with no exposures (1) and scattered loss (1) scores 6 out of 10. An epoxy-coated group in the same clay with clean exposures and no loss scores 2. These scores set the order of digs. They do not measure corrosion rate or safety.</p><p>Dig a few low-scoring joints as well. If one shows loose coating with near-neutral liquid behind it, the scoring is missing something. Direct assessment plans should take account of this too, as explained in <a href=\"/case-studies/direct-assessment-eca-dca-ica-which-when\">ECDA, ICDA and SCCDA compared</a>.</p>"
+    },
+    {
+      "heading": "After disbondment is confirmed",
+      "html": "<p>Turning up the rectifier is a tempting response and often the wrong one. Current that cannot pass through an insulating film will not pass because the voltage is higher. Extra current goes to the nearest opening and can drive further loss of adhesion around it, and it may add a hydrogen risk in some steels.</p><ul><li>Recoat short exposed lengths with a system compatible with the old coating and the line temperature.</li><li>Prepare the surface to the coating maker’s written limits, and test for holidays before backfill.</li><li>Tie the new coating onto sound old coating, never onto a loose edge.</li><li>For long lengths, compare recoating in the trench with replacement.</li><li>Shorten the interval between metal-loss runs if a shielding coating remains in service.</li><li>Enter the coating condition in the asset record so that the next survey is read correctly.</li></ul><p>That last entry prevents a repeat of the original mistake. A joint known to have shielding coating should carry a warning beside every future good potential reading.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can DCVG detect disbonded coating?",
+      "a": "Only where the loose coating has an opening that lets current flow. It then reports the opening. Intact film that has lost adhesion gives no useful signal, and the survey cannot show how far the loose area extends."
+    },
+    {
+      "q": "What does cathodic protection shielding mean?",
+      "a": "It means that something stops protection current from reaching the steel. With coatings, the cause is an electrically insulating film that has come loose but not broken. The steel behind it is wet and unprotected while readings outside look normal."
+    },
+    {
+      "q": "Is fusion-bonded epoxy free from this problem?",
+      "a": "It can lose adhesion and blister. It is generally regarded as less likely to shield, since damaged film tends to let some current pass. Epoxy pipe may still have shrink sleeves or tape at field joints, and those need separate attention."
+    },
+    {
+      "q": "Will a pressure test find it?",
+      "a": "No. A pressure test shows that no flaw was large enough to fail at the test pressure. It says nothing about coating adhesion and leaves smaller corrosion or cracks in place."
+    },
+    {
+      "q": "Can guided wave testing find loose coating?",
+      "a": "Guided wave testing is used to find changes in pipe cross-section over a length of pipe. Coating affects how far the sound travels, so a change in range may be a clue. It should not be treated as a disbondment measurement."
+    },
+    {
+      "q": "How large should the excavation be?",
+      "a": "Large enough to reach sound, bonded coating on both sides. If the loose area runs under the trench wall, record it as open-ended and extend the dig if safe access allows."
+    }
+  ],
+  "related": [
+    "/case-studies/direct-assessment-eca-dca-ica-which-when",
+    "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
+    "/case-studies/crack-management-program-pipeline-asme-b31-8s"
+  ],
+  "references": [
+    {
+      "label": "PHMSA research report: Dissecting coating disbondments, final report",
+      "url": "https://primis.phmsa.dot.gov/rd/FileGet/6337/dissecting_coating_disbondment_final_report_rev1.pdf"
+    },
+    {
+      "label": "Materials Performance: Coatings and linings, proof is integrity (2024)",
+      "url": "https://materialsperformance.com/articles/coating-linings/2024/09/coatings-linings-proof-is-integrity"
+    },
+    {
+      "label": "NACE TM0109-2009 preview: aboveground survey techniques for underground pipeline coating condition",
+      "url": "https://webstore.ansi.org/preview-pages/NACE/preview_NACE+TM0109-2009.pdf"
+    },
+    {
+      "label": "49 CFR 192.461, External corrosion control: protective coating (Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.461"
+    },
+    {
+      "label": "49 CFR 192.319, Installation of pipe in a ditch (Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.319"
+    }
+  ],
+  "queries": [
+    "pipeline coating disbondment detection",
+    "can dcvg detect disbonded coating",
+    "cathodic protection shielding coating",
+    "emat coating disbondment"
+  ]
+}

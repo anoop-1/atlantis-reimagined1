@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/blog/managing-coating-inspection-data-with-erp",
@@ -42,27 +42,17 @@ export const resources = [
   },
   {
     "href": "/inspections",
-    "title": "Coating Inspection Guide — In-Depth Articles",
+    "title": "Coating inspection guides",
     "group": "Subject resources"
   },
   {
-    "href": "/inspections/ndt-coating-inspector-day-one-jobsite-kit",
+    "href": "/inspections/dew-point-vs-substrate-temp-painting-decision-rule",
     "title": "Coating Inspector Day-One Jobsite Kit: What Belongs and What Does Not",
     "group": "Subject resources"
   },
   {
     "href": "/defects",
     "title": "Defect Detection Guide",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/inspections/dew-point-vs-substrate-temp-painting-decision-rule",
-    "title": "Dew Point vs Substrate Temperature: The Painting Decision Rule Every Inspector Should Know",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/inspections/fiber-glass-and-frp-coating-inspection-considerations",
-    "title": "Fiberglass and FRP Coating Inspection Considerations",
     "group": "Subject resources"
   },
   {
@@ -86,11 +76,6 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/inspections/pipe-coating-fbe-vs-3lpe-vs-3lpp-when-each-fits",
-    "title": "Pipe Coating: FBE vs 3LPE vs 3LPP — When Each Fits",
-    "group": "Subject resources"
-  },
-  {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
     "group": "Subject resources"
@@ -101,18 +86,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/inspections/tank-internal-lining-inspection-acceptance-criteria",
-    "title": "Tank Internal Lining Inspection: Acceptance Criteria That Hold Up",
-    "group": "Subject resources"
-  },
-  {
     "href": "/inspections/tsa-thermal-spray-aluminum-inspection-cui",
     "title": "TSA (Thermal Spray Aluminum) Inspection for CUI-Critical Service",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/inspections/wet-film-thickness-vs-dry-film-thickness-when-each-fails",
-    "title": "Wet Film Thickness vs Dry Film Thickness: When Each Fails You",
     "group": "Subject resources"
   },
   {

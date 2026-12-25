@@ -13,7 +13,7 @@ export default function FeaturedArticles() {
         <a href="/tanks" className="text-sm text-cyan-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/tanks/api-653-out-of-service-internal-inspection-checklist" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
+        <a href="/tanks/soil-side-corrosion-on-tank-floors-and-detection" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-cyan-600">2024-09-06</div>
           <div className="mt-1 text-base font-semibold text-gray-900">API 653 Out-of-Service Internal Inspection Checklist</div>
           <div className="mt-2 text-sm text-gray-600">API 653 Out-of-Service Internal Inspection Checklist</div>
@@ -23,7 +23,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Tank Floor MFL vs PAUT: Which Method Fits the Job?</div>
           <div className="mt-2 text-sm text-gray-600">Tank Floor MFL vs PAUT: Which Method Fits the Job?</div>
         </a>
-        <a href="/tanks/tank-shell-thickness-program-with-out-of-service-inspection" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
+        <a href="/above-ground" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-cyan-600">2025-06-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Tank Shell Thickness Program With and Without Out-of-Service Inspection</div>
           <div className="mt-2 text-sm text-gray-600">Tank Shell Thickness Program With and Without Out-of-Service Inspection</div>
@@ -38,7 +38,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Soil-Side Corrosion on Tank Floors and How to Detect It</div>
           <div className="mt-2 text-sm text-gray-600">Soil-Side Corrosion on Tank Floors and How to Detect It</div>
         </a>
-        <a href="/tanks/tank-roof-pontoon-leak-detection-vacuum-box" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
+        <a href="/tanks/floating-roof-seal-inspection-and-leak-detection" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-cyan-600">2025-05-30</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Tank Roof Pontoon Leak Detection With Vacuum Box and Tracer Gas</div>
           <div className="mt-2 text-sm text-gray-600">Tank Roof Pontoon Leak Detection With Vacuum Box and Tracer Gas</div>
@@ -48,12 +48,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Tank Secondary Containment Inspection and Integrity</div>
           <div className="mt-2 text-sm text-gray-600">Tank Secondary Containment Inspection and Integrity</div>
         </a>
-        <a href="/tanks/api-650-construction-ndt-acceptance-walkthrough" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
+        <a href="/tanks/tank-relocation-and-reerection-ndt-rules" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-cyan-600">2025-12-15</div>
           <div className="mt-1 text-base font-semibold text-gray-900">API 650 Construction NDT Acceptance: A Walkthrough</div>
           <div className="mt-2 text-sm text-gray-600">API 650 Construction NDT Acceptance: A Walkthrough</div>
         </a>
-        <a href="/tanks/asphalt-and-fuel-oil-tank-inspection-considerations" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
+        <a href="/tanks" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-cyan-600">2026-03-17</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Asphalt and Fuel Oil Tank Inspection Considerations</div>
           <div className="mt-2 text-sm text-gray-600">Asphalt and Fuel Oil Tank Inspection Considerations</div>

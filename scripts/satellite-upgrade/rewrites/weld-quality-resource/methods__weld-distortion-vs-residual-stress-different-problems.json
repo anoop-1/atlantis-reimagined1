@@ -1,0 +1,111 @@
+{
+  "site": "weld-quality-resource",
+  "path": "/methods/weld-distortion-vs-residual-stress-different-problems",
+  "title": "Weld Distortion vs Residual Stress: Two Different Problems",
+  "description": "Weld distortion is movement you can measure; residual stress is locked in and invisible. How to tell which one you have, control it and record the evidence.",
+  "h1": "Weld distortion and residual stress: why fixing one can worsen the other",
+  "summary": "Distortion is a change of shape. Residual stress is force locked inside a part that may look perfectly straight. Both come from the same heating and shrinkage, but they trade against each other: hold the part rigid and it moves less but keeps more stress. Decide first whether your risk is fit and tolerance, or cracking and service behaviour.",
+  "offer": "consulting",
+  "handoff": "Ask for independent support when a tolerance failure, a cracking problem and a proposed heat treatment are all being argued as one issue, or when measured stress values will be used in an engineering decision.",
+  "sections": [
+    {
+      "heading": "Tell the two problems apart in five minutes",
+      "html": "<p>A fabrication engineer usually meets both on the same day: a frame has pulled out of square, and somebody suggests stress relieving it. That suggestion mixes two problems. Heat treatment after the fact lowers stored stress. It does not push a bent flange back into place.</p><table><caption>Quick separation of the two conditions</caption><thead><tr><th>Question</th><th>Distortion</th><th>Residual stress</th></tr></thead><tbody><tr><td>Can you see it?</td><td>Yes, with a straightedge, level or laser</td><td>No</td></tr><tr><td>What is it measured in?</td><td>Millimetres or degrees</td><td>Megapascals</td></tr><tr><td>When does it cause trouble?</td><td>Fit-up, machining, alignment, appearance, buckling</td><td>Cracking, fatigue, brittle fracture, movement during machining</td></tr><tr><td>Does clamping help?</td><td>Yes, while clamps are on, and partly after</td><td>No, it usually raises it</td></tr><tr><td>Does furnace stress relief help?</td><td>No, and parts can sag</td><td>Yes, it lowers it</td></tr><tr><td>Who sets the limit?</td><td>Drawing tolerance or fabrication standard</td><td>Rarely a direct number; controlled by procedure and thickness rules</td></tr></tbody></table><p>Ask one question before you choose a remedy: \"Would the part be acceptable if it had this exact shape but no locked-in force?\" If the answer is no, you have a shape problem. Then reverse it: \"Would the part be acceptable if it were perfectly straight and still carried this force?\" If that answer is no, you have a stress problem. Sometimes both answers are no, and you need two plans.</p>"
+    },
+    {
+      "heading": "One cause, two outcomes",
+      "html": "<p>Weld metal shrinks as it cools. The hot metal next to it wants to shrink as well, but the cold plate further away resists. Something has to give. If the plate is free, it moves. If the plate is stiff or clamped, the hot zone stretches and stays in tension.</p><p>A short calculation shows how little temperature it takes. The figures are illustrative for a carbon steel with a stiffness of 200 GPa, expansion of 12 millionths per kelvin and yield strength of 350 MPa.</p><table><caption>Example: fully restrained heating</caption><thead><tr><th>Quantity</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Stress for each kelvin of blocked expansion</td><td>200,000 x 0.000012</td><td>2.4 MPa</td></tr><tr><td>Temperature change that reaches yield</td><td>350 / 2.4</td><td>About 146 K</td></tr></tbody></table><p>A weld runs far beyond that. Metal close to the bead therefore yields during heating and again during cooling. Tension near yield strength in the weld is a normal assumption for a thick joint that has not been heat treated. It is balanced by compression further out. The total has to balance, which explains why cutting into a welded part can make it spring.</p>"
+    },
+    {
+      "heading": "Recognise the forms of distortion",
+      "html": "<p>Different shapes have different causes. Name the shape before you pick the cure.</p><p><strong>Transverse shrinkage</strong> pulls plates together across the weld. It grows with weld volume and root gap.</p><p><strong>Longitudinal shrinkage</strong> shortens the part along the weld. On a long beam it may also bow the member if the weld sits away from the centre of the section.</p><p><strong>Angular distortion</strong> tilts one plate toward the welded side, because the cap is wider than the root and shrinks more.</p><p><strong>Buckling</strong> ripples thin plate. Compression from the welds exceeds what the sheet can carry, and it pops out of plane. Extra clamping often delays this until the clamps come off.</p><p>Angular movement looks small at the weld and large at the edge. Example: 2 degrees of tilt on a 300 mm wide flange outstand gives 300 x tan 2 = 10.5 mm at the tip. A 1 mm check beside the weld would never reveal it. Measure where the tolerance applies.</p>"
+    },
+    {
+      "heading": "Control shape before the first arc",
+      "html": "<p>Most distortion is decided by the drawing and the sequence. Heat straightening afterwards is a correction, not a control.</p><ol><li><strong>Cut the weld volume.</strong> An oversized fillet is the most common waste. A leg of 10 mm where 8 mm is required has (10 x 10) / (8 x 8) = 1.56 times the metal, so 56 percent more shrinkage volume.</li><li><strong>Balance about the neutral axis.</strong> Alternate sides and split long runs between them.</li><li><strong>Choose double-sided preparation</strong> on thicker plate, where access allows.</li><li><strong>Offset the parts.</strong> Set them out of position by the amount they are expected to pull.</li><li><strong>Use back-step or skip welding</strong> on long seams in thin plate.</li><li><strong>Tack for the load.</strong> Small tacks crack and let the gap close.</li><li><strong>Record movement early.</strong> Measure after the first few passes, while there is still a second side to correct it.</li></ol><p>Example: a trial frame is measured at four stages: fit-up 0 mm, after side one 4.0 mm, after side two 1.5 mm, after release 2.5 mm. The final figure alone looks fine against a 3 mm tolerance. The stage readings tell you more. Side one moves the frame beyond tolerance and side two only partly recovers it. If work stops after side one, the frame cools out of tolerance.</p>"
+    },
+    {
+      "heading": "Control stress through the procedure",
+      "html": "<p>You cannot see stress, so you control what creates it and what makes it dangerous.</p><p>Preheat slows cooling and widens the hot zone. Its main purpose in steel is usually to avoid hard microstructure and let hydrogen escape. Low-hydrogen consumables tackle the second ingredient of cold cracking. Good detailing lowers restraint: avoid three thick plates meeting at one point, and avoid closing the last weld in a stiff box if an earlier joint could be the last instead.</p><p>Post-weld heat treatment heats steel until its yield strength falls, so locked-in stress relaxes through small plastic flow. Construction codes set when it is required according to material, thickness and service. It also tempers hard zones. It can damage some materials, and quenched and tempered steels have an upper temperature that must be respected. Read the material certificate before approving a furnace cycle.</p><p>Local heat treatment has its own trap. A narrow heated band creates new thermal gradients at its edges. Band width, insulation and thermocouple positions should be drawn, not left to the operator.</p>"
+    },
+    {
+      "heading": "Methods that measure stored stress",
+      "html": "<p>No common site method simply reads \"the stress in the weld\". Each samples a certain depth and assumes something about the metal.</p><table><caption>What each method actually samples</caption><thead><tr><th>Method</th><th>Leaves a mark?</th><th>Depth sampled</th><th>Watch for</th></tr></thead><tbody><tr><td>X-ray diffraction</td><td>No, unless layers are removed</td><td>Thin surface layer</td><td>Grinding changes the surface; coarse grain scatters readings</td></tr><tr><td>Hole drilling with a strain gauge</td><td>Small hole</td><td>Roughly the hole depth</td><td>Yielding around the hole when stress is high; careful alignment</td></tr><tr><td>Contour or sectioning</td><td>Destroys the part</td><td>Full cross-section map</td><td>Used on mock-ups, needs a clean cut</td></tr><tr><td>Neutron diffraction</td><td>No</td><td>Through thickness</td><td>Needs a research facility</td></tr><tr><td>Ultrasonic velocity</td><td>No</td><td>Depends on wave</td><td>Texture and grain affect speed as well as stress</td></tr><tr><td>Magnetic methods</td><td>No</td><td>Near surface</td><td>Hardness and microstructure affect the signal</td></tr></tbody></table><p>Ask for direction as well as value. Stress along the weld and stress across it can differ widely, and they matter for different cracks. A report should give location, depth, direction, sign, uncertainty and surface preparation. \"Residual stress: 210 MPa\" cannot be used on its own.</p><p>Research laboratories have published many comparisons of measured and predicted weld stress. The common message is caution: even careful methods scatter. Take several readings and compare patterns rather than single points.</p>"
+    },
+    {
+      "heading": "When one remedy harms the other",
+      "html": "<table><caption>Trade-offs to settle before approving a remedy</caption><thead><tr><th>Proposed action</th><th>Effect on shape</th><th>Effect on stress</th><th>Check before approval</th></tr></thead><tbody><tr><td>Stronger clamps</td><td>Less movement</td><td>Higher</td><td>Cracking risk, release sequence</td></tr><tr><td>Flame straightening</td><td>Corrects locally</td><td>Adds new local tension</td><td>Maximum temperature, material type</td></tr><tr><td>Press straightening</td><td>Corrects</td><td>Redistributes; may strain weld toes</td><td>Surface examination after pressing</td></tr><tr><td>Furnace stress relief</td><td>May sag without supports</td><td>Lower</td><td>Supports, temperature, material limits</td></tr><tr><td>Peening</td><td>Slight change</td><td>Compression near the surface if controlled</td><td>Coverage control, code permission</td></tr><tr><td>Cutting and rewelding</td><td>May over-correct</td><td>New cycle</td><td>Repair limits and procedure</td></tr></tbody></table><p>Flame straightening is the usual shortcut. It works by upsetting a small hot area, which means it relies on creating new shrinkage. On quenched and tempered steel, stainless steel or duplex, uncontrolled flame heating can ruin properties. Require a written temperature limit, a crayon or thermometer, and a named person to stop the work.</p>"
+    },
+    {
+      "heading": "What to inspect and when",
+      "html": "<p>Inspect for the consequence, not just the condition. If restraint is high, examine for cracks after the waiting period set by the procedure, because hydrogen cracks can appear late. If a part was pressed straight, examine weld toes by a surface method. If it was heat treated, check dimensions again and compare them with the pre-furnace sheet.</p><p>Keep dimensional and examination records separate but linked. The <a href=\"/guides/repair-reexamination-evidence-chronology\">repair evidence chronology</a> shows why order matters: an examination performed before straightening does not cover damage from the straightening.</p><h3>Minimum record for a distortion decision</h3><ul><li>Datum points marked on the part and shown on a sketch.</li><li>Readings at fit-up, mid-sequence, clamps off, and after correction.</li><li>Support condition, because a long beam sags under its own weight.</li><li>Part temperature, since warm steel reads long. A 10 m member grows about 1.2 mm for every 10 K.</li><li>The tolerance and its source.</li></ul><h3>Minimum record for a stress decision</h3><ul><li>Material, thickness, restraint and preheat.</li><li>Heat treatment chart with thermocouple positions.</li><li>Measurement method, depth, direction and uncertainty, if values were taken.</li><li>The name of the engineer who accepted the result.</li></ul>"
+    },
+    {
+      "heading": "Two situations worked through",
+      "html": "<p><strong>A machined face moves after the first cut.</strong> The welded base plate was flat before machining. Removing 3 mm from one side released tension, and the plate bowed. The welding shop is blamed for distortion, yet its dimensional report was correct. The remedy is about stress: relieve before finish machining, take equal cuts from both faces, or rough machine, rest and finish.</p><p><strong>A thin panel ripples after stiffeners are welded.</strong> Someone suggests a furnace cycle. The ripples come from compression in thin plate, so heating the whole panel may let it sag further. Smaller or intermittent fillets, where design permits, and a better sequence deal with the source on the next panel. The present one may accept careful local shrinkage by a skilled straightener.</p>"
+    },
+    {
+      "heading": "Limits of this comparison",
+      "html": "<p>Simple formulas for shrinkage give trends, not predictions for your exact part. Computer models can help when they are tuned against a mock-up. The calculation at full restraint above is a teaching case; real joints yield, move and share load.</p><p>Do not use a residual stress reading to judge whether a cracked item can remain in service. That is a fitness-for-service assessment, which belongs to the owner's engineer with fracture data, loads and qualified sizing. Likewise, a part being within tolerance says nothing about cracks. Shape, stress and soundness are three separate questions and deserve three separate answers.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does a straight part have low residual stress?",
+      "a": "Not at all. A part welded in a strong fixture can come out straight because it was prevented from moving. The blocked movement remains as stress, and may show itself only when the part is cut, loaded or heated."
+    },
+    {
+      "q": "Will vibration treatment replace furnace stress relief?",
+      "a": "It should not be treated as a substitute where a code requires heat treatment. Vibration is sometimes used to help dimensional stability, but it does not temper hard zones. Any use needs the engineer's agreement and evidence for that part."
+    },
+    {
+      "q": "Can ultrasonic flaw detection find residual stress?",
+      "a": "Ordinary flaw detection cannot. Special velocity methods can estimate stress, though grain texture also affects the reading. They need reference material and an experienced operator."
+    },
+    {
+      "q": "Why did distortion get worse after a change of welder?",
+      "a": "Check bead size, travel speed, number of passes and sequence. Two welders can both produce acceptable welds, yet one may deposit far more metal. Compare arc energy and leg size before blaming skill."
+    },
+    {
+      "q": "Is residual stress always harmful?",
+      "a": "No. Compression at a surface can slow fatigue crack growth, and peening uses this on purpose. Tension is usually the concern, mainly where notches, hydrogen, corrosion or low temperature are present."
+    },
+    {
+      "q": "Should dimensional checks be done before or after heat treatment?",
+      "a": "Do both. The first reading shows what welding caused. The second shows what the furnace and supports caused. Without the first, there is no way to assign the movement."
+    }
+  ],
+  "related": [
+    "/guides/repair-reexamination-evidence-chronology",
+    "/guides/weld-acceptance-document-map",
+    "/methods/duplex-stainless-weld-inspection-watchouts"
+  ],
+  "references": [
+    {
+      "label": "TWI, Distortion: types and causes",
+      "url": "https://twi-global.com/technical-knowledge/job-knowledge/distortion-types-and-causes-033"
+    },
+    {
+      "label": "TWI, What is residual stress?",
+      "url": "https://www.twi-global.com/technical-knowledge/faqs/residual-stress"
+    },
+    {
+      "label": "TWI, What are the factors affecting distortion?",
+      "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-factors-affecting-distortion"
+    },
+    {
+      "label": "TWI, Heat treatment of welded joints, part 1",
+      "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/heat-treatment-of-welded-joints-part-1-114"
+    },
+    {
+      "label": "Los Alamos National Laboratory, weld residual stress paper (preprint)",
+      "url": "https://public.lanl.gov/prime/WRS_jpvt_preprint.pdf"
+    }
+  ],
+  "queries": [
+    "weld distortion vs residual stress",
+    "does stress relief remove distortion",
+    "how to measure residual stress in welds",
+    "angular distortion fillet weld"
+  ]
+}

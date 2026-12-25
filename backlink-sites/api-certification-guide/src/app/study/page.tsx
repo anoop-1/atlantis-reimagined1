@@ -1,43 +1,46 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export const metadata: Metadata = {
-  alternates: { canonical: "https://api-certification-guide.vercel.app/study" },
-  title: 'API Certification Guide — In-Depth Articles',
-  description: 'Long-form practical articles on API ICP certification preparation for API 510/570/653 candidates, fixed-equipment inspectors.',
+const hub = {
+  "path": "/study",
+  "h1": "API inspector exam study guides",
+  "intro": "Choose the right API exam, plan the open-book part and keep the certificate valid. The guides explain how the programmes differ and what kind of work each one suits. API sets the rules and runs the exams, so check its current pages before you apply.",
+  "items": [
+    {
+      "href": "/study/api-510-vs-api-570-which-cert-first",
+      "title": "API 510 vs API 570: Which Certification Should You Take First?",
+      "description": "API 510 vs API 570 explained for API 510/570/653 candidates — covering API 510 vs API 570, common pitfalls, and the data your audit packet needs."
+    },
+    {
+      "href": "/study/api-936-refractory-personnel-prep-real-syllabus",
+      "title": "API 936 Refractory Personnel Prep: The Real Syllabus",
+      "description": "Practical guide for API 510/570/653 candidates: how to apply API 936 in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/study/api-icp-recertification-2-cycle-cycle",
+      "title": "API ICP Recertification: Surviving the 3-Year Cycle",
+      "description": "API ICP Recertification explained for API 510/570/653 candidates — covering API ICP recertification, common pitfalls, and the data your audit packet needs."
+    },
+    {
+      "href": "/study/api-source-inspection-personnel-program-explained",
+      "title": "API Source Inspection Personnel Program (SIPC) Explained",
+      "description": "Working notes for API 510/570/653 candidates on SIPC: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/study/open-book-questions-api-510-test-strategy",
+      "title": "Open-Book Questions in API 510: A Test-Day Strategy",
+      "description": "A field-oriented walkthrough of API 510 open book for API 510/570/653 candidates, with decision matrices, code references, and the documentation auditors a..."
+    }
+  ]
 };
 
-export default function ContainerIndex() {
-  return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">API Certification Guide — In-Depth Articles</h1>
-      <p className="text-gray-600 mt-3">Practical long-form guides on API ICP certification preparation, written for API 510/570/653 candidates, fixed-equipment inspectors.</p>
-      <ul className="mt-8">
-        <li className="border-b border-gray-200 py-6">
-          <a href="/study/api-570-piping-inspector-study-plan-2026" className="text-xl font-semibold text-gray-900 hover:text-orange-600">API 570 Piping Inspector Study Plan (2026)</a>
-          <p className="text-sm text-gray-500 mt-2">By Reza Karimi, API 570 &middot; 2024-09-12</p>
-          <p className="text-gray-700 mt-3">API 570 Piping Inspector Study Plan (2026)</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/study/api-653-aboveground-tank-inspector-prep" className="text-xl font-semibold text-gray-900 hover:text-orange-600">API 653 Aboveground Tank Inspector Prep: What the Exam Actually Tests</a>
-          <p className="text-sm text-gray-500 mt-2">By Reza Karimi, API 653 &middot; 2025-01-22</p>
-          <p className="text-gray-700 mt-3">API 653 Aboveground Tank Inspector Prep: What the Exam Actually Tests</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/study/api-510-vs-api-570-which-cert-first" className="text-xl font-semibold text-gray-900 hover:text-orange-600">API 510 vs API 570: Which Certification Should You Take First?</a>
-          <p className="text-sm text-gray-500 mt-2">By Eve Mitchell, API ICP Coach &middot; 2025-05-14</p>
-          <p className="text-gray-700 mt-3">API 510 vs API 570: Which Certification Should You Take First?</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/study/api-icp-recertification-2-cycle-cycle" className="text-xl font-semibold text-gray-900 hover:text-orange-600">API ICP Recertification: Surviving the 3-Year Cycle</a>
-          <p className="text-sm text-gray-500 mt-2">By Reza Karimi, API 510/570/653 &middot; 2025-10-30</p>
-          <p className="text-gray-700 mt-3">API ICP Recertification: Surviving the 3-Year Cycle</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/study/open-book-questions-api-510-test-strategy" className="text-xl font-semibold text-gray-900 hover:text-orange-600">Open-Book Questions in API 510: A Test-Day Strategy</a>
-          <p className="text-sm text-gray-500 mt-2">By Eve Mitchell, API ICP Coach &middot; 2026-03-25</p>
-          <p className="text-gray-700 mt-3">Open-Book Questions in API 510: A Test-Day Strategy</p>
-        </li>
-      </ul>
-    </div>
-  );
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "API Inspection and Certification Context" },
+  description: "Choose the right API exam, plan the open-book part and keep the certificate valid. The guides explain how the programmes differ and what kind of work each.",
+  alternates: { canonical: "https://api-certification-guide.vercel.app/study" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

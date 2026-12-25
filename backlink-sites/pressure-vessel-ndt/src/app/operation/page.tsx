@@ -1,23 +1,46 @@
-export const metadata = { title: "In-Service Operation and Inspection", alternates: { canonical: "https://pressure-vessel-ndt.vercel.app/operation" } };
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export default function Operation() {
-  return (
-    <div>
-      <h1 className="text-4xl font-bold text-red-800 mb-8">In-Service Operation and Inspection</h1>
-      <article className="prose prose-lg max-w-none">
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Pressure vessels in service experience multiple degradation mechanisms. Internal corrosion from tank contents, external corrosion from atmospheric exposure or soil contact, fatigue from pressure cycling, and creep at elevated temperatures all contribute to material loss and property degradation. Effective in-service inspection programs establish baseline conditions and detect degradation before failures occur.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Phased array ultrasonic examination establishes wall thickness baselines and identifies areas of metal loss requiring closer evaluation. Radiographic examination of critical welds confirms continued weld integrity. Wall thickness trending over multiple inspection campaigns establishes metal loss rates and enables prediction of remaining useful life. <a href="https://atlantisndt.com/digital-twin-reporting" rel="noopener" className="text-red-600 hover:text-red-800 font-semibold">Digital twin solutions</a> integrate inspection data with operating history and environmental factors to predict degradation progression.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Risk-based inspection approaches prioritize inspection efforts on highest-consequence vessels. Vessels with potential for large product release or environmental impact receive intensive inspection while lower-consequence equipment operates under relaxed inspection frequency. This optimization enables economically efficient inspection programs while maintaining safety standards. <a href="https://ndt-connect.com" rel="noopener" className="text-red-600 hover:text-red-800 font-semibold">NDTConnect platform</a> systematizes inspection documentation and supports trending of vessel condition across facility networks.
-        </p>
-        <p className="text-gray-700 leading-relaxed">
-          Fitness-for-service analysis using API 579 methodology enables continued operation of vessels with detected defects where engineering analysis demonstrates adequate safety margins. This approach optimizes capital efficiency by deferring replacement of viable equipment while planning strategic replacement when degradation reaches limits of acceptable operation.
-        </p>
-      </article>
-    </div>
-  );
+const hub = {
+  "path": "/operation",
+  "h1": "In-service pressure vessel inspection",
+  "intro": "Where to measure, when to open the vessel, how to examine nozzles and what can be done on stream. The guides are for owners and inspection engineers working under a pressure vessel code.",
+  "items": [
+    {
+      "href": "/operation/api-510-internal-vs-external-inspection-decision",
+      "title": "API 510 Internal vs External Inspection: Choosing the Right Approach",
+      "description": "API 510 Internal vs External Inspection explained for API 510 inspectors — covering API 510 internal inspection, common pitfalls, and the data your audit p..."
+    },
+    {
+      "href": "/operation/corrosion-monitoring-locations-cml-selection-guide",
+      "title": "Corrosion Monitoring Locations (CMLs): A Selection Guide for Pressure Vessels",
+      "description": "Working notes for API 510 inspectors on CML selection: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/operation/low-temperature-vessel-impact-test-requirements",
+      "title": "Low-Temperature Vessel Impact Test Requirements: ASME UCS-66 Walkthrough",
+      "description": "Low-Temperature Vessel Impact Test Requirements explained for API 510 inspectors — covering UCS-66, common pitfalls, and the data your audit packet needs."
+    },
+    {
+      "href": "/operation/on-stream-inspection-with-pulsed-eddy-current",
+      "title": "On-Stream Vessel Inspection With Pulsed Eddy Current: Where It Actually Works",
+      "description": "On-Stream Vessel Inspection With Pulsed Eddy Current explained for API 510 inspectors — covering pulsed eddy current, common pitfalls, and the data your au..."
+    },
+    {
+      "href": "/operation/pressure-vessel-nozzle-weld-inspection-deep-dive",
+      "title": "Pressure Vessel Nozzle Weld Inspection: A Practical Deep Dive",
+      "description": "Working notes for API 510 inspectors on nozzle weld: how to choose the technique, document the decision, and survive the next audit."
+    }
+  ]
+};
+
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Pressure Vessel NDT" },
+  description: "Where to measure, when to open the vessel, how to examine nozzles and what can be done on stream. The guides are for owners and inspection engineers working.",
+  alternates: { canonical: "https://pressure-vessel-ndt.vercel.app/operation" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

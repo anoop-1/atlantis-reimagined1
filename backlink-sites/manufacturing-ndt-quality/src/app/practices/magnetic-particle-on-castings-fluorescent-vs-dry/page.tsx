@@ -91,7 +91,7 @@ export default function ArticlePage() {
 <h3>What changes when the asset is in a regulated environment?</h3>
 <p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
 <p>If we had to summarize mt castings in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp" rel="noopener">the Atlantis NDT ERP overview (Odoo apps, $18,000/yr all-in)</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-erp-jurong-island" rel="noopener">the affordable NDT ERP option for jurong island</a> to align their practice with what is already published in the wider community.</p><h3>How MT castings fits into the bigger picture</h3>
+<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp" rel="noopener">the Atlantis NDT ERP overview</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-erp-jurong-island" rel="noopener">the affordable NDT ERP option for jurong island</a> to align their practice with what is already published in the wider community.</p><h3>How MT castings fits into the bigger picture</h3>
 <p>It is easy to study MT castings as an isolated subject — most courses do exactly that — but the engineering value only appears when you place MT castings alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/digital-twins-ndt-reporting-oil-gas-asset-integrity" rel="noopener">integrity KPI dashboards built on NDT reporting data</a> to align their practice with what is already published in the wider community. For most manufacturing QA the question is not "what is MT castings?" but "where does MT castings sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
 <p>If your team is being asked to justify investment in MT castings, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
 <h3>Operator behaviours that actually move the needle on fluorescent MT</h3>
@@ -133,7 +133,7 @@ export default function ArticlePage() {
 <h2>Related on Manufacturing NDT Quality</h2>
 <ul>
 <li><a href="/practices/inline-ut-on-tube-mills-defect-detection">Inline UT on Tube Mills: What Production Defect Detection Actually Catches</a></li>
-<li><a href="/practices/casting-radiography-acceptance-by-grade">Casting Radiography Acceptance by Grade: ASTM E446 vs E186 vs E280</a></li>
+<li><a href="/practices/magnetic-particle-on-castings-fluorescent-vs-dry">Casting Radiography Acceptance by Grade: ASTM E446 vs E186 vs E280</a></li>
 </ul>
 ` }} />
     </article>

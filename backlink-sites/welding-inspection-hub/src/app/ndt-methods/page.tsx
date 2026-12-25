@@ -57,11 +57,11 @@ export default function Page() {
         <section className="mt-12 border-t pt-8">
           <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
           <ul className="space-y-2">
-              <li><a href="/ndt-methods/rt-weld" className="text-blue-600 hover:underline">Radiographic Testing for Welds</a></li>
-              <li><a href="/ndt-methods/ut-weld" className="text-blue-600 hover:underline">Ultrasonic Weld Testing</a></li>
-              <li><a href="/ndt-methods/mt-weld" className="text-blue-600 hover:underline">Magnetic Particle Weld Testing</a></li>
-              <li><a href="/ndt-methods/paut-weld" className="text-blue-600 hover:underline">Phased Array Weld Scanning</a></li>
-              <li><a href="/ndt-methods/tofd-weld" className="text-blue-600 hover:underline">TOFD Weld Inspection</a></li>
+              <li><a href="/ndt-methods" className="text-blue-600 hover:underline">Radiographic Testing for Welds</a></li>
+              <li><a href="/ndt-methods" className="text-blue-600 hover:underline">Ultrasonic Weld Testing</a></li>
+              <li><a href="/ndt-methods" className="text-blue-600 hover:underline">Magnetic Particle Weld Testing</a></li>
+              <li><a href="/ndt-methods" className="text-blue-600 hover:underline">Phased Array Weld Scanning</a></li>
+              <li><a href="/ndt-methods" className="text-blue-600 hover:underline">TOFD Weld Inspection</a></li>
           </ul>
         </section>
 

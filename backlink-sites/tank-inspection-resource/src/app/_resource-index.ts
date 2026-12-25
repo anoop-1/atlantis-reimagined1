@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/blog/tank-programme-evidence-chain-what-auditors-read",
@@ -21,18 +21,18 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/tanks/api-650-construction-ndt-acceptance-walkthrough",
+    "href": "/tanks/tank-relocation-and-reerection-ndt-rules",
     "title": "API 650 Construction NDT Acceptance: A Walkthrough",
     "group": "Subject resources"
   },
   {
-    "href": "/tanks/api-653-out-of-service-internal-inspection-checklist",
+    "href": "/tanks/soil-side-corrosion-on-tank-floors-and-detection",
     "title": "API 653 Out-of-Service Internal Inspection Checklist",
     "group": "Subject resources"
   },
   {
-    "href": "/tanks/asphalt-and-fuel-oil-tank-inspection-considerations",
-    "title": "Asphalt and Fuel Oil Tank Inspection Considerations",
+    "href": "/tanks",
+    "title": "Storage tank inspection guides",
     "group": "Subject resources"
   },
   {
@@ -61,18 +61,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/tanks/soil-side-corrosion-on-tank-floors-and-detection",
-    "title": "Soil-Side Corrosion on Tank Floors and How to Detect It",
-    "group": "Subject resources"
-  },
-  {
     "href": "/tanks/tank-floor-mfl-vs-paut-which-fits-the-job",
     "title": "Tank Floor MFL vs PAUT: Which Method Fits the Job?",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tanks",
-    "title": "Tank Inspection Resource — In-Depth Articles",
     "group": "Subject resources"
   },
   {
@@ -81,23 +71,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/tanks/tank-relocation-and-reerection-ndt-rules",
-    "title": "Tank Relocation and Re-Erection NDT Rules",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tanks/tank-roof-pontoon-leak-detection-vacuum-box",
-    "title": "Tank Roof Pontoon Leak Detection With Vacuum Box and Tracer Gas",
-    "group": "Subject resources"
-  },
-  {
     "href": "/tanks/tank-secondary-containment-inspection-and-integrity",
     "title": "Tank Secondary Containment Inspection and Integrity",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tanks/tank-shell-thickness-program-with-out-of-service-inspection",
-    "title": "Tank Shell Thickness Program With and Without Out-of-Service Inspection",
     "group": "Subject resources"
   },
   {

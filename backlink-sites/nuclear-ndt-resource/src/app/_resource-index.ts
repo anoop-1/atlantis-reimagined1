@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/nuclear-inspection-package-manifest-approval-status",
@@ -12,7 +12,7 @@ export const resources = [
   },
   {
     "href": "/techniques",
-    "title": "Advanced Nuclear NDT Techniques",
+    "title": "Nuclear in-service inspection guides",
     "group": "Subject resources"
   },
   {
@@ -41,23 +41,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/techniques/pdi-paut-procedure-qualification-deep-dive-2026",
-    "title": "PDI PAUT Procedure Qualification: A Deep Dive for 2026 Programs",
-    "group": "Subject resources"
-  },
-  {
     "href": "/techniques/phased-array-qualification-for-nuclear-applications",
-    "title": "Phased Array Qualification for Nuclear Applications: Building a Demonstration Block",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/techniques/piping-weld-inspection-class-1-vs-class-2-rules",
-    "title": "Piping Weld Inspection: ASME XI Class 1 vs Class 2 Rules",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/techniques/reactor-coolant-pump-inspection-asme-xi-rules",
-    "title": "Reactor Coolant Pump Inspection: Where ASME XI Rules End and Vendor Rules Begin",
+    "title": "PDI PAUT Procedure Qualification: A Deep Dive for 2026 Programs",
     "group": "Subject resources"
   },
   {
@@ -73,16 +58,6 @@ export const resources = [
   {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/techniques/small-modular-reactor-smr-ndt-emerging-considerations",
-    "title": "Small Modular Reactor (SMR) NDT: Emerging Considerations",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/techniques/spent-fuel-pool-liner-leak-detection-and-inspection",
-    "title": "Spent Fuel Pool Liner Leak Detection and Inspection",
     "group": "Subject resources"
   },
   {

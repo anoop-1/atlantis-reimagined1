@@ -1,124 +1,114 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "mining-ndt-hub",
+  "path": "/mining/mill-shell-girth-weld-inspection-sag-ball",
+  "title": "Mill Shell Girth Weld Inspection for SAG and Ball Mills",
+  "description": "How to inspect SAG and ball mill shell girth welds: where fatigue cracks start, outside and inside access, UT probe angles, wash checks and what to record.",
+  "h1": "Mill Shell Girth Weld Inspection on SAG and Ball Mills",
+  "summary": "Inspect the shell-to-head and shell-to-flange girth welds first, because bending and stiffness changes meet there. Use magnetic particle testing on the outside weld toes, angle-beam ultrasonics from outside for cracks starting under the liners, and straight-beam readings beside the weld for slurry wash. Mark every result by angle around the shell so it can be found again.",
+  "offer": "inspection",
+  "handoff": "Call in an ultrasonic weld team when cracks may start on the liner side, or when a known crack needs its height for an engineer. Ask for a written scan plan and a calibration block of matching thickness before the shutdown date is fixed.",
+  "sections": [
+    {
+      "heading": "Which welds to test, and with what",
+      "html": "\u003cp>You are the reliability engineer with a mill stopping for a reline. You have a few shifts, one side of the shell in reach, and a question from the plant manager: is the shell cracked? Put the time here, in this order.\u003c/p> \u003ctable>\u003ccaption>Weld priority for a fabricated mill shell\u003c/caption>\u003cthead>\u003ctr>\u003cth>Order\u003c/th>\u003cth>Weld or area\u003c/th>\u003cth>First test\u003c/th>\u003cth>Second test\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody> \u003ctr>\u003ctd>1\u003c/td>\u003ctd>Shell to end plate or end flange, feed and discharge\u003c/td>\u003ctd>MT on the outside toe, full circle\u003c/td>\u003ctd>Angle-beam UT for the inside toe and root\u003c/td>\u003c/tr> \u003ctr>\u003ctd>2\u003c/td>\u003ctd>Any girth weld already repaired\u003c/td>\u003ctd>MT plus UT over the repair and 300 mm beyond each end\u003c/td>\u003ctd>Compare with the repair map\u003c/td>\u003c/tr> \u003ctr>\u003ctd>3\u003c/td>\u003ctd>Mid-shell girth welds and their crossings with long seams\u003c/td>\u003ctd>MT at crossings\u003c/td>\u003ctd>UT sample, then extend if anything is found\u003c/td>\u003c/tr> \u003ctr>\u003ctd>4\u003c/td>\u003ctd>Shell plate beside welds and around bolt holes\u003c/td>\u003ctd>Straight-beam UT for wash\u003c/td>\u003ctd>Close visual when liners are off\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table> \u003cp>The reason for order one is not only tradition. A Brazilian conference paper modelled an industrial ball mill, checked the model with strain gauges on the running shell, and found the two shell-to-end-plate welds to be the critical ones. The cracks had been expected at the weld toe. Your mill may differ, so ask the manufacturer for its stress plot and adjust the order.\u003c/p>"
+    },
+    {
+      "heading": "What a girth weld goes through on each turn",
+      "html": "\u003cp>A mill shell is a rotating beam. It hangs between two bearings, carries liners, ore, balls and water, and turns under that load. A point on the shell is pulled when it is at the bottom and squeezed when it is at the top. Each full turn is therefore at least one stress cycle, and the shape of the cycle is made more uneven by the charge lying to one side.\u003c/p> \u003cp>The number of turns is what makes small flaws matter. Take a mill at 10 revolutions per minute, running 92 per cent of the year. These numbers are an example only.\u003c/p> \u003cul>\u003cli>10 × 60 = 600 turns an hour\u003c/li>\u003cli>600 × 24 = 14,400 turns a day\u003c/li>\u003cli>14,400 × 365 × 0.92 = 4,835,520 turns a year\u003c/li>\u003c/ul> \u003cp>Nearly five million cycles a year puts the shell in the long-life part of the fatigue curve. A technical review of large mill shells explains that nominal stress is the right input for weld fatigue curves, that cast heads and trunnions need their own curves, and that mean stress matters at long life. It also points to ultrasonics for discontinuities between weld passes and to radiography for shrinkage in castings.\u003c/p> \u003cp>Changes in duty count too. In the Brazilian study a change from overflow to grate discharge, together with new rubber liners, raised the calculated stress range at one end weld from 66 to 87 megapascals. If your mill has a new liner design, a higher ball charge or a faster drive, last decade's clean report was written for a different load.\u003c/p>"
+    },
+    {
+      "heading": "How girth welds crack in service",
+      "html": "\u003cp>Three patterns cover most of what an inspector meets.\u003c/p> \u003cp>\u003cstrong>Toe crack on the outside.\u003c/strong> It starts where the weld cap meets the plate, runs round the shell, and may appear as several short cracks on slightly different levels that later join. It is open to MT.\u003c/p> \u003cp>\u003cstrong>Crack from the liner side.\u003c/strong> It begins at the inside toe or at a wash groove beside the weld. Nothing shows outside until it is deep or until slurry weeps. Only UT from outside, or a direct look with liners off, will find it early.\u003c/p> \u003cp>\u003cstrong>Growth from a welding flaw.\u003c/strong> Lack of fusion or trapped slag inside the joint can grow in both directions. Old records from the fabricator help here, since a flaw that was accepted at build is a different case from one that is new.\u003c/p> \u003cp>The end stage is quick. The same Brazilian paper concluded that cracks which had gone through the wall grow fast and that brittle fracture then becomes the likely failure, while part-depth cracks were more likely to end in plastic collapse. The practical meaning is that a slurry weep on a girth weld is a reason to stop and test, not a housekeeping note.\u003c/p>"
+    },
+    {
+      "heading": "Outside access: what can be done with the liners in",
+      "html": "\u003cp>A good part of the job needs no reline. With the mill isolated and the guards off, the outside of most girth welds can be reached by turning the shell in steps.\u003c/p> \u003col>\u003cli>Agree the isolation with operations. The mill must not move while people touch it, and the charge must be at rest at the bottom. An off-centre charge can roll the shell back when the brake is released.\u003c/li>\u003cli>Divide the circle into sectors. Twelve sectors of 30 degrees are common. Use the liner bolt rows as permanent landmarks.\u003c/li>\u003cli>Inch the mill so that the work area is at a comfortable height, then isolate again. Repeat this each time. The inching plan is often the longest task of the shift.\u003c/li>\u003cli>Clean the weld and a band on each side wide enough for the ultrasonic probe to travel.\u003c/li>\u003cli>Test MT first, then UT, so that any grinding of the cap is finished before the probe goes on.\u003c/li>\u003c/ol> \u003cp>The ring gear, its flange and the guard hide part of one end weld. Write that length down as untested instead of leaving it out of the report. Lagging, sound covers and old lifting lugs cause the same problem in a smaller way.\u003c/p>"
+    },
+    {
+      "heading": "Ultrasonic scan set-up on thick shell plate",
+      "html": "\u003cp>Angle-beam shear waves are sent from the plate beside the weld. The first leg reaches the inside surface; the second leg comes back up through the weld. The distance the probe needs depends on plate thickness and angle.\u003c/p> \u003ctable>\u003ccaption>Example: probe distance for 75 mm plate, flat-plate geometry\u003c/caption>\u003cthead>\u003ctr>\u003cth>Beam angle\u003c/th>\u003cth>Surface distance to reach the inside face\u003c/th>\u003cth>Sound path, one leg\u003c/th>\u003cth>Surface distance for two legs\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody> \u003ctr>\u003ctd>45°\u003c/td>\u003ctd>75 mm\u003c/td>\u003ctd>106 mm\u003c/td>\u003ctd>150 mm\u003c/td>\u003c/tr> \u003ctr>\u003ctd>60°\u003c/td>\u003ctd>130 mm\u003c/td>\u003ctd>150 mm\u003c/td>\u003ctd>260 mm\u003c/td>\u003c/tr> \u003ctr>\u003ctd>70°\u003c/td>\u003ctd>206 mm\u003c/td>\u003ctd>219 mm\u003c/td>\u003ctd>412 mm\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table> \u003cp>The table is thickness multiplied by the tangent of the angle, and thickness divided by its cosine. It shows why a liner bolt head or a flange 150 mm from the weld can block a 60 degree scan of the whole joint. Draw the scan on a full-size section first. If one side is blocked, the drawing will show how much of the weld is only seen from the other side.\u003c/p> \u003cp>A few points are peculiar to mills:\u003c/p> \u003cul>\u003cli>Rubber backing and slurry packed behind the plate change the back-wall echo strength but not its position.\u003c/li>\u003cli>Bolt holes give strong corner echoes. Mark their rows on the shell before scanning.\u003c/li>\u003cli>The inside weld cap was often left as welded. Its shape gives an echo close to where a toe crack would be, so compare several positions along the weld and look for the signal that stands out.\u003c/li>\u003cli>Cast heads may scatter sound. Try the probe on the casting itself before promising a result there.\u003c/li>\u003c/ul> \u003cp>Phased array lets one probe cover many angles and stores the picture for next year. Time-of-flight diffraction, which measures the arrival of signals from crack tips, is used to size crack height, though it is weak close to the surfaces. Either needs a procedure proved on a block that represents the plate and weld.\u003c/p>"
+    },
+    {
+      "heading": "Inside work and slurry wash",
+      "html": "\u003cp>When liners come off, use the chance. Look at the liner-side toe, the plate under joints between liners, and the area round every bolt hole. Slurry that gets behind a liner scours the shell. A Canadian Mining Journal article on wet mills says this wash often goes unseen for long periods, that missing or damaged rubber backing is a common reason, and that wall thickness of head, trunnion or shell can be measured from outside without removing liners.\u003c/p> \u003cp>Take straight-beam readings on a grid in the plate next to each girth weld. A coarse grid finds broad thinning. A narrow groove at the weld toe can slip between points, so scan continuously along the toe on both sides wherever the first readings drop.\u003c/p> \u003cp>Wash and cracking feed each other. A groove beside the weld reduces section and concentrates stress at the exact place where cracks start. If both are found in the same sector, tell the engineer in one drawing, not in two separate reports.\u003c/p> \u003cp>Entry into the mill is confined space work under a suspended or stuck charge hazard, with liners that can fall. The site's entry permit and the reline contractor's method control it. The inspector waits until the area overhead has been declared safe.\u003c/p>"
+    },
+    {
+      "heading": "Reading the result and choosing the next step",
+      "html": "\u003cp>Fabrication acceptance tables were written for new welds. They help to describe a flaw, yet they do not say how long a cracked rotating shell can run. That is a fracture and fatigue calculation, and it belongs to the mill's designer or the owner's engineer.\u003c/p> \u003cp>What the engineer needs from the inspector is specific: crack length, height, depth below the surface, which toe, angle round the shell, and the measured thickness beside it. With these the options are usually:\u003c/p> \u003cul>\u003cli>\u003cstrong>Grind and blend\u003c/strong> a shallow toe crack, then prove by MT that it is gone and by UT how much thickness is left.\u003c/li>\u003cli>\u003cstrong>Monitor\u003c/strong> a small flaw with a set recheck date and a written stop size.\u003c/li>\u003cli>\u003cstrong>Reduce load\u003c/strong>, for example ball charge, until the repair window. Finite element work is used to check this.\u003c/li>\u003cli>\u003cstrong>Gouge and reweld\u003c/strong> to a qualified procedure. The Brazilian mill was repaired by removing the failed welds, laying a new multi-pass weld and applying post-weld heat treatment. Shell distortion and gear alignment have to be controlled during such work.\u003c/li>\u003c/ul> \u003cp>After any weld repair, test on completion and again after a short period back in service. An early second look tells you if the cause is still there.\u003c/p>"
+    },
+    {
+      "heading": "The report page that lets you compare years",
+      "html": "\u003cp>Unroll the shell on paper. The horizontal scale is degrees from a punched zero mark; the vertical scale is distance along the mill axis from the feed flange. Draw girth welds, long seams, bolt rows and the manhole. Put each finding on that map.\u003c/p> \u003cp>Give positions in millimetres as well. On an example shell of 10.4 m outside diameter, the circumference is 3.1416 × 10.4 = 32.67 m, so one degree is about 91 mm. \"At about four o'clock\" can hide a crack that has grown by half a metre.\u003c/p> \u003cp>The rest of the page should hold:\u003c/p> \u003cul>\u003cli>mill hours, speed, and tonnes since the last test\u003c/li>\u003cli>liner type and ball charge at the time\u003c/li>\u003cli>procedure number, probe, angle, frequency, and calibration block\u003c/li>\u003cli>lengths of weld not tested, with the reason\u003c/li>\u003cli>each flaw: start angle, end angle, height, depth, side\u003c/li>\u003cli>raw phased array files, named by weld and sector\u003c/li>\u003c/ul> \u003cp>If the mill is one of several, use the same map layout for all of them. The bolt side of the shell deserves its own sheet; see \u003ca href=\"/mining/crusher-and-mill-liner-bolt-inspection-strategies\">liner bolt inspection strategies\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "When to look again",
+      "html": "\u003cp>There is no interval in this article because no single number suits a small rubber-lined ball mill and a large SAG mill alike. Build your own from the manufacturer's manual, the calculated stress at the critical welds, the last result and the changes in duty since then.\u003c/p> \u003cp>Some events should trigger a test outside the calendar: a slurry weep, a drive trip with a hard restart on a settled charge, a dropped or missing liner that left bare plate, a bearing failure that changed support, or a run above the design charge. Trunnion and gear inspection can share the same stop, since the guards are off and the isolation is in place.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can girth welds be tested without removing the mill liners?",
+      "a": "Largely, yes. Magnetic particle testing covers the outside toes, and angle-beam ultrasonics from the outside plate can look for cracks starting on the liner side. Areas behind the ring gear or blocked by bolts may remain untested and should be listed."
+    },
+    {
+      "q": "Which is more likely to crack, a SAG mill or a ball mill?",
+      "a": "Neither can be ruled out. Cracking depends on stress range, weld detail, wash and load history for the individual shell. Use the designer stress data and your own findings, not the mill type, to set priority."
+    },
+    {
+      "q": "Is radiography useful on a mill shell?",
+      "a": "It can show slag, porosity and some lack of fusion in new or repaired welds. It needs access to both sides, thick plate means long exposures, and people must be kept clear. Tight fatigue cracks can be missed if the beam is not lined up with them, so ultrasonics is the usual choice in service."
+    },
+    {
+      "q": "What does a slurry leak at a weld mean?",
+      "a": "Treat it as a possible through-wall crack until testing shows otherwise. Stop the mill under your site procedure, find the source, and test beyond both ends of the wet area. Slurry can also travel from a loose liner bolt."
+    },
+    {
+      "q": "Do weld acceptance codes decide if a cracked mill can run?",
+      "a": "No. Construction codes judge new workmanship. Continued operation with a crack needs a fracture and fatigue assessment by the mill designer or a qualified engineer using measured flaw size and actual load."
+    },
+    {
+      "q": "How long after a weld repair should the shell be retested?",
+      "a": "Test after the weld has cooled and any delay set in the welding procedure. Then plan an early check at the next suitable stop, because a repair that did not remove the cause can crack again."
+    }
+  ],
+  "related": [
+    "/mining/crusher-and-mill-liner-bolt-inspection-strategies",
+    "/mining",
+    "/guides/mining-component-inspection-priorities"
+  ],
+  "references": [
+    {
+      "label": "COBEM 2003 paper COB03-0709: fatigue and fracture analysis of a ball mill shell",
+      "url": "https://archive.abcm.org.br/anais/cobem/2003/html/pdf/COB03-0709.pdf"
+    },
+    {
+      "label": "911Metallurgist: Structural analysis of large grinding mill shells",
+      "url": "https://www.911metallurgist.com/blog/structural-analysis-large-grinding-mill-shells/"
+    },
+    {
+      "label": "Canadian Mining Journal: What you don't see can hurt your mill",
+      "url": "https://canadianminingjournal.com/features/what-you-dont-see-can-hurt-your-mill"
+    },
+    {
+      "label": "Metso: What you do not see can hurt your mill",
+      "url": "https://www.metso.com/insights/blog/mining-and-metals/blog-what-you-do-not-see-can-hurt-your-mill/"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Mill Shell Girth Weld Inspection on SAG and Ball Mills",
-  description: "A field-oriented walkthrough of SAG mill for mining mechanical engineers, with decision matrices, code references, and the documentation auditors actually ...",
-  keywords: ["SAG mill","ball mill shell","mill girth weld","mining mill NDT"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://mining-ndt-hub.vercel.app/mining/mill-shell-girth-weld-inspection-sag-ball" },
-  openGraph: {
-    title: "Mill Shell Girth Weld Inspection on SAG and Ball Mills",
-    description: "A field-oriented walkthrough of SAG mill for mining mechanical engineers, with decision matrices, code references, and the documentation auditors actually ...",
-    type: 'article',
-    url: "https://mining-ndt-hub.vercel.app/mining/mill-shell-girth-weld-inspection-sag-ball",
-    siteName: "Mining NDT Hub",
-    locale: 'en_US',
-    publishedTime: "2025-02-28T00:00:00.000Z",
-    modifiedTime: "2025-02-28T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://mining-ndt-hub.vercel.app/mining/mill-shell-girth-weld-inspection-sag-ball", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Mill Shell Girth Weld Inspection on SAG and Ball Mills",
-  "description": "A field-oriented walkthrough of SAG mill for mining mechanical engineers, with decision matrices, code references, and the documentation auditors actually ...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://mining-ndt-hub.vercel.app"
-  },
-  "datePublished": "2025-02-28T00:00:00.000Z",
-  "dateModified": "2025-02-28T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://mining-ndt-hub.vercel.app/mining/mill-shell-girth-weld-inspection-sag-ball"
-  },
-  "keywords": "SAG mill, ball mill shell, mill girth weld, mining mill NDT"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/mining" className="hover:underline">mining</a>
-        <span> / </span>
-        <span>Mill Shell Girth Weld Inspection on SAG and Ball Mills</span>
-      </nav>
-      <h1>Mill Shell Girth Weld Inspection on SAG and Ball Mills</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions mining mechanical engineers, haul-truck and mill reliability leads need to make when working on mining equipment NDT. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of sag mill that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any mining mechanical engineers how often sag mill drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most sag mill programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Component identity</th><td>Does the historical report belong to the installed component?</td></tr><tr><th>Condition and history</th><td>What question does the engineer need the examination to answer?</td></tr><tr><th>Access and return to service</th><td>Who reviews the findings before operational decisions are made?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to sag mill usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible sag mill report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of sag mill should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize sag mill in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How SAG mill fits into the bigger picture</h3>
-<p>It is easy to study SAG mill as an isolated subject — most courses do exactly that — but the engineering value only appears when you place SAG mill alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.api.org/products-and-services/individual-certification-programs" rel="noopener nofollow">the API ICP individual certification program</a> to align their practice with what is already published in the wider community. For most mining mechanical engineers the question is not "what is SAG mill?" but "where does SAG mill sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in SAG mill, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on ball mill shell</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>mining mill NDT engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in SAG mill usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How ball mill shell fits into the bigger picture</h3>
-<p>It is easy to study ball mill shell as an isolated subject — most courses do exactly that — but the engineering value only appears when you place ball mill shell alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.api.org/products-and-services/individual-certification-programs" rel="noopener nofollow">the API ICP individual certification program</a> to align their practice with what is already published in the wider community. For most mining mechanical engineers the question is not "what is ball mill shell?" but "where does ball mill shell sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in ball mill shell, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on Mining NDT Hub</h2>
-<ul>
-<li><a href="/mining/haul-truck-frame-crack-inspection-program">Haul Truck Frame Crack Inspection Program: MT + UT Workflow</a></li>
-<li><a href="/mining/conveyor-pulley-inspection-mt-ut-vt">Conveyor Pulley Inspection: MT, UT, and VT in Sequence</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

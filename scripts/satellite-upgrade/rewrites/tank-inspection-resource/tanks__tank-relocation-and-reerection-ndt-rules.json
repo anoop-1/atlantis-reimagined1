@@ -1,0 +1,98 @@
+{
+  "site": "tank-inspection-resource",
+  "path": "/tanks/tank-relocation-and-reerection-ndt-rules",
+  "title": "Tank Relocation and Re-Erection: NDT Hold Points",
+  "description": "Moving a used storage tank: what to measure before cutting, how to plan the cuts, a shell thickness example, weld examination and hydrotest hold points.",
+  "h1": "Tank relocation and re-erection: inspection rules from survey to refill",
+  "summary": "A tank that is cut up, moved and rebuilt is a reconstructed tank, and API 653 has a chapter for it. Measure the plates and check the design for the new site before anyone cuts. Then control the cut lines, examine the new welds in stages and test with water before filling. Many costly surprises come from skipping the first step.",
+  "offer": "inspection",
+  "handoff": "You will probably need outside help at two points: a thickness and weld survey before the purchase or first cut, and staged weld examination during re-erection by people independent of the erector.",
+  "sections": [
+    {
+      "heading": "Decide first: is this tank worth moving?",
+      "html": "<p>This guide is for the project engineer who has found a used tank and wants it standing somewhere else. API 653 defines reconstruction as the work needed to reassemble a tank that has been dismantled and relocated to a new site. The definition matters, because it brings in design checks, welding rules, examination and testing that a simple repair may not.</p><p>Before talking about cranes, answer four questions. Is the steel thick enough for the new product and height? Is its toughness suitable for the new climate? Do the soil, wind and earthquake loads suit the old shape? Are there papers that show what the plates are? A bad answer to any one can end the project cheaply. The same answer found after transport ends it expensively.</p><p>Moving a small tank in one piece is a different job. It avoids shell cuts, but lifting stresses, foundation work and floor examination remain. Ask the engineer and the local regulator which rules apply to that case.</p>"
+    },
+    {
+      "heading": "Stage map from old site to first fill",
+      "html": "<table><caption>Hold points for a cut-and-move project</caption><thead><tr><th>Stage</th><th>Do not proceed until</th><th>Evidence</th></tr></thead><tbody><tr><td>1. Survey in place</td><td>Thickness, weld and dimension data cover every course</td><td>Survey maps and photographs</td></tr><tr><td>2. Design check</td><td>Engineer has set product, level, loads and required plate</td><td>Signed calculation</td></tr><tr><td>3. Cutting plan</td><td>Cut lines, marks and lifting points are agreed</td><td>Marked-up shell development</td></tr><tr><td>4. Dismantling</td><td>Tank is gas-free and marks have been checked</td><td>Permit and plate list</td></tr><tr><td>5. Receipt</td><td>Plates are matched, flat and undamaged</td><td>Receipt sheet with rejects</td></tr><tr><td>6. Erection</td><td>Foundation levels and fit-up are accepted</td><td>Level survey, fit-up record</td></tr><tr><td>7. Weld examination</td><td>Each weld type has been examined and repairs closed</td><td>Reports tied to the weld map</td></tr><tr><td>8. Water test</td><td>Shell, roof, floor and foundation are ready</td><td>Test log and settlement readings</td></tr></tbody></table><p>Put these in the contract as hold points with a named person to release each one. Without that, stage 5 happens on a Saturday and stage 7 starts on Monday.</p>"
+    },
+    {
+      "heading": "Survey in place: the cheapest days on the project",
+      "html": "<p>Measure while the tank stands. Access is known, course numbers are clear and the old owner can still answer questions. The 2003 text of API 653 bases design checks for a relocated tank on thickness measured within 180 days before relocation. Confirm that figure in the edition named in your contract.</p><ul><li><strong>Shell:</strong> ultrasonic thickness by course and quadrant, with extra readings at the liquid line, behind insulation and in the lowest strip.</li><li><strong>Floor:</strong> usually replaced. Scan it only if someone proposes to reuse plates, and then examine both faces.</li><li><strong>Roof and structure:</strong> thin plates, rafters, column bases and the shell-to-roof joint.</li><li><strong>Welds:</strong> visual examination of all seams, and closer work where peaking, undercut or old repairs show.</li><li><strong>Nozzles:</strong> neck and reinforcing plate thickness, and distance to neighbouring welds.</li><li><strong>Shape:</strong> roundness, plumbness and edge settlement, to know whether plates have taken a permanent set.</li><li><strong>Identity:</strong> nameplate, drawings, material certificates. If missing, plan for samples and tests.</li></ul>"
+    },
+    {
+      "heading": "Worked example: the same shell with a heavier product",
+      "html": "<p>The one-foot method estimates the thickness a course needs: t = 2.6 × D × (H − 1) × G ÷ (S × E). D is diameter in feet, H is the height in feet from the bottom of the course to the liquid level, G is specific gravity, S is allowable stress in psi and E is joint efficiency. The result is in inches.</p><p>Example, with illustrative figures. D is 100 ft, liquid height is 40 ft, courses are 8 ft high, S is taken as 23,000 psi and E as 0.85. No corrosion allowance is included. The governing standard sets the real S and E, and may call for another method.</p><table><caption>Example: required and measured thickness by course (illustrative)</caption><thead><tr><th>Course</th><th>H, ft</th><th>Needed at G = 0.85, in</th><th>Needed at G = 1.00, in</th><th>Measured, in</th></tr></thead><tbody><tr><td>1 (bottom)</td><td>40</td><td>0.441</td><td>0.519</td><td>0.480</td></tr><tr><td>2</td><td>32</td><td>0.350</td><td>0.412</td><td>0.395</td></tr><tr><td>3</td><td>24</td><td>0.260</td><td>0.306</td><td>0.300</td></tr></tbody></table><p>For the light product all three courses have about 0.04 inch in hand. For a water-weight product none of them does. Solving the formula for H gives a limit of about 37.1 ft at course 1, 38.7 ft above the floor from course 2 and 39.6 ft from course 3. The lowest governs, so the tank could hold the heavier liquid only to about 37 ft before any corrosion allowance.</p><p>That single table changes the purchase decision. It also shows why the water test must be calculated separately: water is often heavier than the product the shell was sized for.</p>"
+    },
+    {
+      "heading": "Brittle fracture and the move to a colder site",
+      "html": "<p>Old plate may have no toughness data. A tank that ran safely in a warm port can be at risk on a cold plain, particularly during the water test or the first winter. API 653 has an assessment path that looks at thickness, temperature, stress and service history. In the 2003 text, shell plate no thicker than 1/2 inch is treated as low risk, and so is a tank that has already held its maximum level at its lowest operating temperature.</p><p>That history was earned at the old site. A new minimum temperature, a heavier product or a higher fill needs a fresh look. In the United States, the SPCC rule also calls for a brittle fracture evaluation when a field-constructed container is repaired, altered, reconstructed or changed in service, where that could affect the risk. The engineer makes this call. The examiner supplies thickness, material identity and flaw data.</p>"
+    },
+    {
+      "heading": "Cutting and marking so that it goes back together",
+      "html": "<p>A shell can be cut through its plates or by removing the old weld metal. Either way the new joint must not leave a crowded pattern of old and new seams. The standard sets minimum distances from cuts to existing welds. Take them from the dismantling and reconstruction sections of the governing edition, and draw them on the shell development.</p><p>Mark every piece twice, inside and out, with course, position, top edge and a match line crossing each cut. Paint alone can disappear in blasting, so add low-stress metal tags or a method your engineer accepts. Photograph the marks before the first cut.</p><p>Weight is easy to underestimate. Example: a piece 30 ft long and 8 ft high in 0.48 inch steel has an area of 240 ft². Steel weighs about 40.8 lb per square foot for each inch, so the piece weighs 240 × 40.8 × 0.48, or about 4,700 lb. Temporary lugs welded for that lift must later be removed, the spots ground smooth and then examined for cracks and torn metal.</p>"
+    },
+    {
+      "heading": "Weld examination at the new site",
+      "html": "<p>New shell joints have to be butt welds with complete penetration and fusion. Welders and procedures need qualification for the plate as it is, which may mean testing old steel of uncertain chemistry. The extent of examination comes from the reconstruction chapter and API 650. The table shows what each step is looking for, not how much of it to do.</p><table><caption>Which method finds what on a re-erected tank</caption><thead><tr><th>Weld or area</th><th>Useful method</th><th>Looks for</th><th>Blind spot</th></tr></thead><tbody><tr><td>Prepared plate edges</td><td>Visual, then penetrant or magnetic particle if in doubt</td><td>Laminations, cut notches</td><td>Deep laminations parallel to the surface</td></tr><tr><td>Shell butt welds</td><td>Radiography or ultrasonic testing, as the code allows</td><td>Lack of fusion, porosity, cracks</td><td>Film can miss tight flaws at a poor angle; ultrasonics depends on set-up</td></tr><tr><td>Junctions of old and new seams</td><td>Magnetic particle and volumetric testing</td><td>Cracks at the crossing</td><td>Rough old caps</td></tr><tr><td>Shell-to-floor weld</td><td>Visual, surface method, leak test</td><td>Cracks, leak paths</td><td>Does not measure strength</td></tr><tr><td>Floor lap welds</td><td>Vacuum box or tracer gas</td><td>Through-thickness leaks</td><td>Flaws that do not leak</td></tr><tr><td>Nozzle reinforcing pads</td><td>Air test through the tell-tale hole</td><td>Leaks in pad welds</td><td>Lack of fusion that is still tight</td></tr><tr><td>Removed lug areas</td><td>Magnetic particle or penetrant</td><td>Surface cracks and tears</td><td>Depth of any crack</td></tr></tbody></table><p>Ask for examination early in each course. If the first vertical seams show repeated lack of fusion, the cause can be corrected before the other seams repeat it. Join the weld map to the old plate numbers, because a crack at a new weld in one old plate may be a warning about its sister plates.</p>"
+    },
+    {
+      "heading": "Receiving plates: reject before you weld",
+      "html": "<p>Transport damage is found at the laydown yard or at fit-up, and the yard is cheaper. Lay each plate on level supports and compare its number with the dispatch list. Check the curve with a template cut to the shell radius. Flat spots near the edges turn into peaking at the vertical seams later.</p><p>Blast or clean the edges that will be welded, then look for lamination lines, gouges and hardened cut surfaces. Ultrasonic testing along the edge strip can show laminations that would open under welding heat. Measure any grinding at old lug positions, because a smooth hollow still removes thickness.</p><p>Sort plates into three piles: accept, repair with an agreed method, and replace. Record new plates by heat number at the same time. Mixing them into the old stack without marks destroys the material history that made the tank worth buying.</p>"
+    },
+    {
+      "heading": "Water test, settlement and the new file",
+      "html": "<p>A reconstructed tank should be planned with a full water test. The testing chapter of the standard states the level, hold period and any exemption that could apply. The test proves strength and foundation together. Check water quality, water temperature against plate toughness, disposal permit and venting before the hose is connected.</p><p>Read shell settlement at evenly spaced points before filling, at stages during filling, at full level and after emptying. Stop if readings diverge between neighbouring points, or if a weld weeps. A leak found at quarter height is a minor repair, and it is a very good reason not to jump to full.</p><ul><li>Old and new nameplate data, with the reconstruction details the standard requires.</li><li>Plate map showing reused, replaced and rejected pieces.</li><li>Thickness survey, design calculation and toughness assessment.</li><li>Welding procedures, welder records and examination reports by weld number.</li><li>Repairs and repeat examinations.</li><li>Water test log and settlement table.</li><li>A new baseline thickness set, because the next inspection interval starts here.</li></ul><p>The baseline is often forgotten. Shell readings taken at the old site still count as history, but the pad, coating, product and climate have changed. Do not carry the old corrosion rate forward without a reason written beside it.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a relocated tank treated as a new tank?",
+      "a": "Not quite. API 653 has its own reconstruction requirements and calls on API 650 for much of the new work. Used plates are judged on measured thickness and known properties, while new parts follow current construction rules."
+    },
+    {
+      "q": "Can the old floor be reused?",
+      "a": "It is possible in principle, but floors carry underside pitting, lap welds and cutting damage. Many projects fit a new one. If reuse is proposed, scan the plates, examine both faces and compare the cost with new steel."
+    },
+    {
+      "q": "Is a hydrostatic test always needed?",
+      "a": "Plan for one after reconstruction. If anyone proposes an exemption, ask for the clause in the governing edition and the engineer's written reasoning."
+    },
+    {
+      "q": "What if there are no material certificates?",
+      "a": "The standard has routes for unknown materials, normally using conservative stress values or samples and tests. Find out before purchase, since it can reduce the permitted fill height."
+    },
+    {
+      "q": "Who approves the reconstruction?",
+      "a": "The owner, a storage tank engineer and an authorized tank inspector each have a part, and the local authority may add a permit. Fix the names and hold points before dismantling."
+    },
+    {
+      "q": "Can ultrasonic testing replace radiography on shell welds?",
+      "a": "Current construction rules allow it under set conditions, including a qualified procedure and recorded data. Confirm that the contract edition and the owner accept it before the crew arrives."
+    }
+  ],
+  "related": [
+    "/tanks/api-650-construction-ndt-acceptance-walkthrough",
+    "/tanks/tank-shell-thickness-program-with-out-of-service-inspection",
+    "/tanks/api-653-out-of-service-internal-inspection-checklist"
+  ],
+  "references": [
+    {
+      "label": "API Standard 653, public 2003 copy incorporated by reference in US federal rules (check the current edition before use)",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf"
+    },
+    {
+      "label": "US EPA: what is a field-constructed container",
+      "url": "https://www.epa.gov/oil-spills-prevention-and-preparedness-regulations/what-field-constructed-container"
+    },
+    {
+      "label": "US EPA: SPCC guidance, chapter 7, inspection, evaluation and testing (PDF)",
+      "url": "https://www.epa.gov/sites/default/files/2014-04/documents/7_inspectionsevaluation_testing_2014.pdf"
+    }
+  ],
+  "queries": [
+    "tank relocation API 653",
+    "reconstructed tank inspection requirements",
+    "used storage tank re-erection NDT"
+  ]
+}

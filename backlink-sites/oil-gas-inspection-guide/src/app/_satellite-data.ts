@@ -23,19 +23,19 @@ export const site = {
       "label": "API Inspection Codes Explained"
     },
     {
-      "href": "/api-codes/api-653-complete-guide",
+      "href": "/api-codes",
       "label": "API 653 Tank Inspection"
     },
     {
-      "href": "/api-codes/api-570-piping",
+      "href": "/api-codes",
       "label": "API 570 Piping Inspection"
     },
     {
-      "href": "/api-codes/api-510-pressure-vessels",
+      "href": "/api-codes",
       "label": "API 510 Pressure Vessel Inspection"
     },
     {
-      "href": "/api-codes/api-580-rbi",
+      "href": "/api-codes",
       "label": "API 580 Risk-Based Inspection"
     }
   ],

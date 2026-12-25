@@ -109,8 +109,8 @@ export default function ArticlePage() {
 
 <h2>Related on API Certification Guide</h2>
 <ul>
-<li><a href="/study/api-570-piping-inspector-study-plan-2026">API 570 Piping Inspector Study Plan (2026)</a></li>
-<li><a href="/study/api-653-aboveground-tank-inspector-prep">API 653 Aboveground Tank Inspector Prep: What the Exam Actually Tests</a></li>
+<li><a href="/study/api-510-vs-api-570-which-cert-first">API 570 Piping Inspector Study Plan (2026)</a></li>
+<li><a href="/study/open-book-questions-api-510-test-strategy">API 653 Aboveground Tank Inspector Prep: What the Exam Actually Tests</a></li>
 </ul>
 ` }} />
     </article>

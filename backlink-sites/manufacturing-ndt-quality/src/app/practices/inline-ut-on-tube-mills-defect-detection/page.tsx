@@ -127,8 +127,8 @@ export default function ArticlePage() {
 
 <h2>Related on Manufacturing NDT Quality</h2>
 <ul>
-<li><a href="/practices/casting-radiography-acceptance-by-grade">Casting Radiography Acceptance by Grade: ASTM E446 vs E186 vs E280</a></li>
-<li><a href="/practices/supplier-quality-audit-ndt-shop">Supplier Quality Audit of an NDT Shop: A 50-Item Checklist</a></li>
+<li><a href="/practices/magnetic-particle-on-castings-fluorescent-vs-dry">Casting Radiography Acceptance by Grade: ASTM E446 vs E186 vs E280</a></li>
+<li><a href="/practices/first-article-inspection-fai-with-ndt-integration">Supplier Quality Audit of an NDT Shop: A 50-Item Checklist</a></li>
 </ul>
 ` }} />
     </article>

@@ -1,0 +1,97 @@
+{
+ "site": "lng-inspection-hub",
+ "path": "/guides/lng-piping-weld-acceptance-criteria",
+ "title": "LNG Piping Weld Acceptance Criteria Under ASME B31.3 Explained",
+ "description": "Which weld limits apply to LNG piping: fluid service, extent of examination, a dated reinforcement table, progressive sampling sums and cold-service checks.",
+ "h1": "LNG piping weld acceptance criteria: ASME B31.3 in cold service",
+ "summary": "LNG process piping is usually judged to ASME B31.3, using the column of its acceptance table that matches the fluid service and the examination method. Low temperature adds toughness proof for the plate, weld and welding procedure. It does not automatically tighten the flaw limits. Extra limits come from the LNG code named in the contract, the owner’s specification or an engineering assessment.",
+ "offer": "consulting",
+ "handoff": "A Level III review helps when radiographs and ultrasonic results disagree, when an ultrasonic procedure must be written for austenitic welds, or when the project documents give two limits for one weld. Send the line list, specification and examples.",
+ "faq": [
+  {
+   "q": "Does ASME B31.3 have a separate acceptance table for LNG?",
+   "a": "There is no table headed LNG. The limits follow fluid service, weld type and method. LNG codes and owner specifications may then add examination extent, toughness needs or tighter limits."
+  },
+  {
+   "q": "Are flaw limits stricter because the pipe is cold?",
+   "a": "Not automatically. Cold service mainly adds proof of toughness for pipe, filler and procedure. A project may still set lower flaw limits, and those apply if they are in the contract."
+  },
+  {
+   "q": "Can ultrasonic testing replace radiography on LNG pipe welds?",
+   "a": "B31.3 allows ultrasonic examination as an alternative in defined conditions, but the contract must accept it. The procedure should be proved on austenitic weld blocks of the same thickness, with the known blind zones reported."
+  },
+  {
+   "q": "What happens when one weld in a sample fails?",
+   "a": "The code requires more welds from the same lot to be examined, in steps that can end in full examination. The number at each step comes from the edition in the contract."
+  },
+  {
+   "q": "Is lack of fusion ever accepted?",
+   "a": "The rules vary by service group and weld type, so check the table before answering. Many owner specifications do not accept it at all in cryogenic lines. A confirmed plane of any size should be sized and reviewed, not renamed as slag."
+  },
+  {
+   "q": "Who may accept a weld outside the limits?",
+   "a": "Not the examiner. Workmanship rejects are repaired or replaced, unless the owner’s engineer accepts them by a documented assessment that the code and contract allow."
+  }
+ ],
+ "related": [
+  "/guides/fabrication-in-service-evidence-lng-handover",
+  "/guides/cryogenic-tank-inspection-9-percent-nickel-steel",
+  "/guides/lng-loading-arm-inspection-program",
+  "/tools/lng-inspection-package-boundaries"
+ ],
+ "references": [
+  {
+   "label": "Los Alamos National Laboratory welding standard: ASME B31.3 examination and acceptance (2006)",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol2/WFP%202-01-Att-2-R1.pdf"
+  },
+  {
+   "label": "49 CFR Part 193, federal safety standards for LNG facilities",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193"
+  }
+ ],
+ "queries": [
+  "lng piping weld acceptance criteria",
+  "asme b31.3 weld acceptance criteria",
+  "cryogenic piping weld inspection",
+  "b31.3 progressive sampling"
+ ],
+ "sections": [
+  {
+   "heading": "Find the right limit in five steps",
+   "html": "<p>This is written for the welding or NDT coordinator who has a stack of reports for stainless LNG lines and has been asked a plain question: accept or repair? The answer depends on paperwork as much as on the image. Work through these steps in order.</p>\n<ol>\n<li><strong>Contract edition.</strong> Find the exact edition of ASME B31.3 in the contract. A later edition on someone’s desk does not apply unless it has been adopted.</li>\n<li><strong>Fluid service.</strong> Read the service category from the line list. The designer and owner set it; the inspector does not.</li>\n<li><strong>Weld type.</strong> Decide whether the joint is a girth butt weld, longitudinal weld, fillet, socket weld or branch connection.</li>\n<li><strong>Examination method.</strong> Visual limits and radiographic limits are listed separately. Some flaws appear in both, others in only one.</li>\n<li><strong>Overlay.</strong> Check the LNG code, such as NFPA 59A or EN 1473 with its supporting piping rules, and the owner’s specification for anything tighter. For US facilities, 49 CFR Part 193 brings NFPA 59A into the rules by reference.</li>\n</ol>\n<p>Write the results of the five steps at the top of the weld inspection plan. Most disputes over a film turn out to be disputes over step two or step five.</p>"
+  },
+  {
+   "heading": "Fluid service decides the column",
+   "html": "<p>B31.3 groups piping by the hazard of the contents and how hard the pipe is worked. The acceptance table has separate columns because a small cooling water line and a cyclic hydrocarbon line do not carry the same risk.</p>\n<table><caption>How the B31.3 service groups relate to LNG lines</caption><thead><tr><th>Group</th><th>Plain meaning</th><th>Typical LNG plant use</th></tr></thead><tbody>\n<tr><td>Normal fluid service</td><td>The default for process lines</td><td>Most LNG rundown, send-out, boil-off and vapour return lines</td></tr>\n<tr><td>Severe cyclic conditions</td><td>Lines where repeated bending or thermal strain governs the design</td><td>Only where the stress engineer says so, for instance some lines with frequent cooldown</td></tr>\n<tr><td>Category D</td><td>Low-hazard fluid, limited pressure and temperature</td><td>Utility water or air, never the LNG itself</td></tr>\n<tr><td>Category M</td><td>Highly toxic fluid with exposure risk</td><td>Not normal for LNG; may appear for some feed gas treatment streams</td></tr>\n<tr><td>High pressure</td><td>Designed to a separate chapter by owner’s choice</td><td>Rare; confirm on the line list</td></tr>\n</tbody></table>\n<p>A loading line that is cooled for each ship and then left to warm deserves a direct question to the stress engineer: has the cycle count been checked, and is this line “severe cyclic”? If the answer changes after welding, the examination extent and limits can change with it, and completed joints may need more work.</p>"
+  },
+  {
+   "heading": "Flaw types and how they are judged",
+   "html": "<p>The table below explains the logic without repeating numbers that vary by service column and edition. Take the figures from the contract copy.</p>\n<table><caption>Reading a weld flaw in an austenitic LNG line</caption><thead><tr><th>Flaw</th><th>How the code treats it in general</th><th>Best seen by</th><th>Cold-service comment</th></tr></thead><tbody>\n<tr><td>Crack</td><td>Not accepted</td><td>Penetrant if open to the surface; ultrasonic if buried</td><td>Find the cause before repair; crater cracks are common in stainless welds</td></tr>\n<tr><td>Lack of fusion</td><td>Tightly restricted; rules differ by service and weld type</td><td>Ultrasonic on the bevel</td><td>Radiography can miss it when the plane lies across the beam</td></tr>\n<tr><td>Incomplete penetration</td><td>Limited by depth and length, or not accepted</td><td>Radiography, internal visual</td><td>Creates a crevice and a stress raiser at the root</td></tr>\n<tr><td>Porosity and slag</td><td>Limited by size, spacing and total within a length</td><td>Radiography</td><td>Often reveals poor gas cover or cleaning, which also affects toughness</td></tr>\n<tr><td>Undercut</td><td>Limited by depth</td><td>Visual with a depth gauge</td><td>Matters more on thin schedule 10S pipe</td></tr>\n<tr><td>Root concavity</td><td>Accepted if total joint thickness is kept</td><td>Radiography, internal camera</td><td>Compare film density with adjacent pipe</td></tr>\n<tr><td>Excess root or cap metal</td><td>Limited by height for the wall thickness</td><td>Visual, profile gauge</td><td>Internal excess can disturb flow near pumps and meters</td></tr>\n</tbody></table>\n<p>A report that says “linear indication, reject” is not finished. It should name the flaw, give length and location, and quote the table column used.</p>"
+  },
+  {
+   "heading": "A worked check on wall, reinforcement and undercut",
+   "html": "<p>A welding standard published by Los Alamos National Laboratory in 2006 sets out B31.3 visual limits of that time. It is useful as an example because the figures can be read freely. Confirm each one against your own edition.</p>\n<table><caption>Weld reinforcement height in the 2006 laboratory standard</caption><thead><tr><th>Nominal wall</th><th>Limit, inch</th><th>Limit, mm</th></tr></thead><tbody>\n<tr><td>Up to 1/4 in (6.4 mm)</td><td>1/16</td><td>1.6</td></tr>\n<tr><td>Over 1/4 to 1/2 in (12.7 mm)</td><td>1/8</td><td>3.2</td></tr>\n<tr><td>Over 1/2 to 1 in (25.4 mm)</td><td>5/32</td><td>4.0</td></tr>\n<tr><td>Over 1 in</td><td>3/16</td><td>4.8</td></tr>\n</tbody></table>\n<h3>Example: 10-inch schedule 10S line</h3>\n<p>The nominal wall is 4.19 mm, so the first row applies and the cap may stand no more than 1.6 mm above the pipe. The inspector measures 1.4 mm on the cap and 0.5 mm of undercut on one side.</p>\n<p>The same document limits undercut to 1/32 inch, or 0.79 mm, and adds that it must not cut into the minimum required wall. The measured 0.5 mm is below the depth figure. But on this thin pipe, 0.5 mm is 0.5 ÷ 4.19 = 12% of the wall. On a 12.7 mm wall it would be only 4%. Acceptance tables and specifications often cap undercut as a share of wall thickness as well, and the smaller of the two values rules. The report should show both sums.</p>\n<p>Now add the mill tolerance. If the pipe can be 12.5% under nominal, the wall could be 4.19 × 0.875 = 3.67 mm before any undercut. Less 0.5 mm, that leaves 3.17 mm. The designer’s minimum wall is then the number to compare with, not the nominal size on the drawing.</p>"
+  },
+  {
+   "heading": "Extent of examination and progressive sampling",
+   "html": "<p>Accepting one weld is not the same as accepting a lot. For normal fluid service, B31.3 has long used random examination of a small share of welds, with more examined if a fault appears. The 2006 laboratory document describes a 5% sample of each welder’s welds in a lot, with two more examined after a reject.</p>\n<h3>Example: one reject in a lot of 60</h3>\n<p>Assume 60 girth welds by one welder, treated as one lot. The example uses a 5% start and two further welds for each failure. Check the number at every step in the contract edition, because project rules can differ.</p>\n<ul>\n<li>First sample: 60 × 0.05 = 3 welds. One fails.</li>\n<li>Second step: two more welds of the same kind, by the same welder, are examined for that failure.</li>\n<li>If both pass, repair and re-examine the failed weld, and accept the lot. Total looked at: 5 of 60, or 8.3%.</li>\n<li>If one of the two fails, two more are examined for it. The total becomes 7 of 60, or 11.7%.</li>\n<li>If either of those fails, the whole lot is examined or replaced as the rule requires.</li>\n</ul>\n<p>Define the lot before welding starts. A lot formed after the results are known can be drawn to dilute a poor welder. Also decide who picks the samples. If the fabricator chooses, tie-ins and awkward positions tend to be left out.</p>\n<p>Flammable cryogenic service commonly has a higher examination percentage than this base level, set by the LNG code or by the owner. Many projects ask for every LNG butt weld to be volumetrically examined. Treat the B31.3 percentage as a floor and read the overlay.</p>"
+  },
+  {
+   "heading": "What cold service really adds",
+   "html": "<p>Austenitic stainless steels such as 304L and 316L stay ductile at LNG temperature. The weld metal is usually the weaker partner in toughness, since it contains some ferrite and more oxygen than the pipe. The B31.3 rules therefore look at base metal, weld metal and heat-affected zone, and call for impact tests in defined cases. Those tests belong to the procedure qualification and filler batch, before the first production weld.</p>\n<p>At the weld, the inspector should confirm:</p>\n<ul>\n<li>the welding procedure is qualified for the minimum design metal temperature on the line list;</li>\n<li>the filler heat or batch matches the tested one, where the project requires batch tests;</li>\n<li>ferrite readings fall inside the project’s range, with neither too little to resist hot cracking nor so much that toughness suffers;</li>\n<li>interpass temperature and heat input were recorded for each welder;</li>\n<li>back purge oxygen was low enough to avoid a coarse, oxidised root.</li>\n</ul>\n<p>Shrinkage matters as well. Stainless pipe contracts by roughly 3 mm for each metre when cooled from room temperature to LNG temperature. A 40 m straight run shortens by about 120 mm. If a loop or bellows does not take that movement, the welds next to anchors see the strain. A weld that passed its film can still leak after cooldown because of a support error.</p>"
+  },
+  {
+   "heading": "Choosing between radiography and ultrasonic testing",
+   "html": "<p>Thin stainless pipe is an awkward case for both methods. Radiography gives a clear picture of porosity, slag and root shape on a 4 mm wall. Ultrasonic testing has very little wall to work with, and coarse weld grains scatter the beam. On thicker headers the balance shifts, and ultrasonic testing becomes the better way to find lack of fusion and to measure flaw height.</p>\n<table><caption>Method choice by joint</caption><thead><tr><th>Joint</th><th>First choice</th><th>Second look</th><th>Known blind spot</th></tr></thead><tbody>\n<tr><td>Thin girth weld, both sides free</td><td>Radiography</td><td>Penetrant on the cap, camera on the root</td><td>Fine lack of side-wall fusion</td></tr>\n<tr><td>Thicker girth weld</td><td>Phased array with angled longitudinal waves, on a proven procedure</td><td>Radiography on selected welds</td><td>Zone just under the probe surface</td></tr>\n<tr><td>Pipe to valve or cast fitting</td><td>Radiography</td><td>One-sided ultrasonic scan from the pipe</td><td>Cast side is noisy and geometry limits angles</td></tr>\n<tr><td>Socket and fillet welds</td><td>Visual plus penetrant</td><td>Leak test</td><td>Root fusion is not seen by either method</td></tr>\n<tr><td>Set-on branch</td><td>Visual and penetrant, by layer if specified</td><td>Special ultrasonic scan</td><td>Changing weld shape around the saddle</td></tr>\n</tbody></table>\n<p>Do not transfer limits between methods. Radiographic length limits assume a shadow with unknown height. Ultrasonic acceptance may rest on signal level, or on measured height and length. The code or an approved case must say which set applies. A report using one method’s results with the other’s limits is not valid evidence.</p>"
+  },
+  {
+   "heading": "Borderline results: a decision path",
+   "html": "<p>Take a 9 mm slag line on a film where the calculated limit is 8 mm. The film measurement may carry an error of 1 mm or so. The temptation is to measure again until it reads 8. A sounder path is this:</p>\n<ol>\n<li>Confirm the film meets its own quality needs: image quality indicator visible, density in range, weld fully covered.</li>\n<li>Have a second qualified interpreter read it without seeing the first result.</li>\n<li>If they differ, use the stricter reading or examine by another accepted method. Record both opinions.</li>\n<li>If it fails, repair. Do not ask the inspector to waive it.</li>\n<li>If repair would do more harm, for example a third repair in the same spot, the owner’s engineer may consider an engineering assessment outside the workmanship limits.</li>\n</ol>\n<p>Workmanship limits are quality limits. A weld slightly over them is not certain to fail, and a weld just under them has not been shown to last for ever. Only an assessment with loads, toughness and flaw height can speak to that, and it belongs to the owner’s engineer.</p>"
+  },
+  {
+   "heading": "Repairs and the record to keep",
+   "html": "<p>Repair of stainless LNG pipe costs more than time. Each cycle adds heat, distortion and a higher chance of cracking. Limit the number of attempts in the specification, remove the flaw fully, prove removal with penetrant, weld with a qualified repair procedure, and repeat the original examination over the repair plus a margin each side.</p>\n<p>The weld history sheet should hold:</p>\n<ul>\n<li>line, spool and weld number, with position marked from a fixed zero point;</li>\n<li>pipe heat numbers, filler batch and welder identity;</li>\n<li>service group, code edition and acceptance column;</li>\n<li>every examination with date, procedure revision and coverage limits;</li>\n<li>original flaw description, repair length and the new result;</li>\n<li>pressure and leak test package number.</li>\n</ul>\n<p>Once insulation goes on, that sheet is the weld. Take the surface photographs before cladding, and note support positions. The <a href=\"/guides/fabrication-in-service-evidence-lng-handover\">fabrication-to-service evidence guide</a> covers the transfer to operations, and the <a href=\"/guides/cryogenic-tank-inspection-9-percent-nickel-steel\">9% nickel tank guide</a> deals with the different rules for tank seams.</p>"
+  }
+ ],
+ "reviewed": "2026-12-25"
+}

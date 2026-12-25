@@ -23,19 +23,19 @@ export const site = {
       "label": "Manufacturing NDT by Industry"
     },
     {
-      "href": "/industries/automotive",
+      "href": "/industries",
       "label": "Automotive NDT"
     },
     {
-      "href": "/industries/semiconductor",
+      "href": "/industries",
       "label": "Semiconductor Inspection"
     },
     {
-      "href": "/industries/electronics",
+      "href": "/industries",
       "label": "Electronics Manufacturing Testing"
     },
     {
-      "href": "/industries/heavy-equipment",
+      "href": "/industries",
       "label": "Heavy Equipment NDT"
     }
   ],

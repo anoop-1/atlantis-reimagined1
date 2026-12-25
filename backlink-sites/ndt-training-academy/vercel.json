@@ -1,4 +1,37 @@
 {
   "framework": "nextjs",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/curriculum/building-an-ndt-school-business-model",
+      "destination": "/curriculum",
+      "permanent": true
+    },
+    {
+      "source": "/curriculum/designing-a-paut-level-ii-practical-program",
+      "destination": "/curriculum/designing-a-level-ii-ut-course-syllabus",
+      "permanent": true
+    },
+    {
+      "source": "/curriculum/how-to-write-an-snt-tc-1a-employer-written-practice",
+      "destination": "/curriculum",
+      "permanent": true
+    },
+    {
+      "source": "/curriculum/pcn-vs-cswip-vs-asnt-for-european-students",
+      "destination": "/curriculum",
+      "permanent": true
+    },
+    {
+      "source": "/curriculum/practical-vs-theory-hours-snt-tc-1a-vs-cp-189",
+      "destination": "/curriculum/scheduling-and-tracking-on-the-job-training-hours",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

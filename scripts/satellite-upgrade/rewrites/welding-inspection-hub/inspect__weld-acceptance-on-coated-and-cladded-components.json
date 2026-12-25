@@ -1,0 +1,112 @@
+{
+  "site": "welding-inspection-hub",
+  "path": "/inspect/weld-acceptance-on-coated-and-cladded-components",
+  "title": "Weld Acceptance on Coated, Clad and Overlaid Components",
+  "description": "Inspect welds under paint, metallic coating, cladding or overlay: what to remove, which test works, thickness and chemistry checks, and acceptance pitfalls.",
+  "h1": "Weld acceptance on coated, clad and overlaid components",
+  "summary": "First find out what the layer is. Paint hides a weld and is usually removed or allowed for. Zinc contaminates a weld and must be kept out of it. Cladding and weld overlay are part of the component, so their bond, thickness, chemistry and surface cracks need their own acceptance limits. One set of weld limits rarely covers all three.",
+  "offer": "inspection",
+  "handoff": "Call in a qualified ultrasonic or surface examiner when the layer cannot be removed, when disbonding must be mapped, or when the required overlay thickness has to be proven after machining.",
+  "sections": [
+    {
+      "heading": "Identify the layer before you pick a test",
+      "html": "<p>\"Coated\" can mean a 0.1 mm film of zinc, 0.3 mm of paint, 1 mm of thermal spray or 6 mm of welded nickel alloy. An inspector who treats them the same will reject sound work and pass bad work. This page is for the inspector asked to accept a weld that has one of these layers on it, beside it or under it.</p><table><caption>Four layers and what they mean for the weld</caption><thead><tr><th>Layer</th><th>Role</th><th>Effect on inspection</th><th>Usual approach</th></tr></thead><tbody><tr><td>Paint or epoxy</td><td>Barrier</td><td>Hides surface-breaking flaws</td><td>Inspect before painting; strip locally later</td></tr><tr><td>Zinc from galvanizing</td><td>Barrier and sacrificial</td><td>Can cause porosity and cracking if welded over</td><td>Remove before welding, restore after</td></tr><tr><td>Roll-bonded or explosion-bonded cladding</td><td>Corrosion-resistant face, sometimes strength</td><td>Bond line reflects sound</td><td>Test bond and use a layered weld procedure</td></tr><tr><td>Weld overlay</td><td>Corrosion or wear face</td><td>Coarse grain, rough face, diluted chemistry</td><td>Test surface, bond, thickness and chemistry</td></tr></tbody></table><p>Ask three questions for each one. Is the layer counted in the design thickness? Does the service fluid touch it? May it be removed and restored? The answers decide what is an acceptable flaw.</p>"
+    },
+    {
+      "heading": "Best timing: test the weld before the layer goes on",
+      "html": "<p>The easiest coated weld to inspect is one that has no coating yet. Put a hold point in the plan after welding and any heat treatment, and before blasting or painting. Shot blasting can smear metal over a fine crack. If blasting has already happened, a penetrant test needs a light etch or careful grinding to reopen the surface, where the material and procedure allow that.</p><p>Fabricators often paint to within 50 to 100 mm of a joint and leave the strip bare. Make sure that the strip is wide enough for the ultrasonic probe path, not only for the welder's torch. A 60-degree probe on 20 mm plate needs about 70 mm for a full skip, plus the length of the probe itself.</p>"
+    },
+    {
+      "heading": "Paint in place: what can be done through it",
+      "html": "<p>Sometimes the coating cannot come off, perhaps on a tank in service. Each method then has a price.</p><p><strong>Visual</strong> examination through paint can show rust bleed, a straight crack in the film or poor profile. It cannot accept the metal beneath.</p><p><strong>Penetrant</strong> testing does not work through paint. Removal must expose metal without closing the flaw.</p><p><strong>Magnetic particle</strong> testing may work through a thin, even, tightly bonded, non-magnetic layer if the procedure allows it and has been proven at that thickness. Sensitivity drops as the layer gets thicker. Confirm it on a test piece with the same coating and a known crack.</p><p><strong>Eddy current and alternating current field measurement</strong> can find surface cracks through some non-conducting layers. They need trained examiners and reference flaws. TWI has published material on using the field measurement method on storage tank welds.</p><p><strong>Ultrasonic</strong> flaw detection needs even coupling. Loose or uneven paint gives lost signal that looks like a clean weld.</p><p>Thickness readings suffer from a quieter error. Sound travels more slowly in paint than in steel, but the gauge assumes steel.</p><table><caption>Example: paint error on an ordinary single-echo thickness reading (illustrative speeds)</caption><thead><tr><th>Item</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>True paint thickness</td><td>Measured separately</td><td>0.30 mm</td></tr><tr><td>Sound speed in paint and steel</td><td>Assumed</td><td>2,400 and 5,900 m/s</td></tr><tr><td>Paint as the gauge reads it</td><td>0.30 x 5,900 / 2,400</td><td>0.74 mm</td></tr><tr><td>True steel</td><td>Given</td><td>9.60 mm</td></tr><tr><td>Displayed value</td><td>9.60 + 0.74</td><td>10.34 mm</td></tr></tbody></table><p>The reading is high by 0.74 mm, on the unsafe side. Subtracting the paint's own 0.30 mm still leaves 0.44 mm of error. Echo-to-echo mode avoids much of this if the gauge can lock on two back-wall echoes. Bare metal at the point is the simplest answer when permitted.</p>"
+    },
+    {
+      "heading": "Zinc and other metallic coatings",
+      "html": "<p>Galvanized steel must be cleaned back before welding. Zinc boils far below the melting point of steel, so vapour passes through the pool and leaves holes. It can also penetrate grain boundaries and crack some restrained joints. The fumes are a health hazard and need ventilation and respiratory protection.</p><p>At fit-up, check that zinc has been removed from both faces, the root area and the back side, over the width stated in the procedure. After welding, look at the toes for cracks as well as at the cap for pores. A <a href=\"/ndt-methods/mt-weld\">magnetic particle test</a> on cleaned carbon steel suits this. Then record coating repair separately. A cold-spray silver finish can hide a poor weld as well as a good one.</p>"
+    },
+    {
+      "heading": "Clad plate: two materials, one joint",
+      "html": "<p>Clad plate has a structural backing, often carbon or low-alloy steel, and a thin corrosion-resistant face. The butt weld is normally built in stages: steel filler for the backing, a buffer layer, then corrosion-resistant filler on the clad side. Steel filler that touches the clad face dilutes it and may form a hard, crack-prone band. For that reason the clad face is often stripped back beside the groove before welding.</p><p>Inspect in the same order.</p><ol><li>Plate certificate for both materials, and for the bond test.</li><li>Strip-back width and proof that no cladding remains in the steel weld path. A copper sulphate check is a common shop method on steel, used under a written instruction and cleaned off after.</li><li>Volumetric examination of the backing weld before the clad layers cover it, if the plan allows.</li><li>Penetrant test of the finished clad side.</li><li>Chemistry check of the last layer.</li></ol><p>Misalignment has a sharper effect here than on plain plate. If the clad face is 3 mm thick and the plates are offset by 1.5 mm, half the clad thickness is out of line. Measure the offset on the clad side, not only on the outside.</p>"
+    },
+    {
+      "heading": "Overlay thickness: do the subtraction",
+      "html": "<p>Buying \"6 mm of overlay\" is not the same as having 6 mm of useful alloy. The rough cap must be machined, and the first layer contains melted base steel.</p><table><caption>Example: useful overlay after machining (illustrative)</caption><thead><tr><th>Step</th><th>mm</th></tr></thead><tbody><tr><td>Deposited height above the original surface</td><td>6.2</td></tr><tr><td>Removed to clean up the face</td><td>1.1</td></tr><tr><td>Lower zone with chemistry outside the limit</td><td>0.8</td></tr><tr><td>Useful thickness remaining</td><td>6.2 - 1.1 - 0.8 = 4.3</td></tr><tr><td>Required useful thickness</td><td>3.0</td></tr><tr><td>Margin</td><td>1.3</td></tr></tbody></table><p>The original surface must be known. Record a datum before overlay, or machine a step in a test piece. A magnetic coating gauge may help measure non-magnetic overlay on steel, within its range and with matching reference pieces. It is unreliable if the overlay itself is slightly magnetic, as some stainless overlays are.</p>"
+    },
+    {
+      "heading": "Dilution and chemistry",
+      "html": "<p>Iron from the base steel weakens the corrosion resistance of a nickel alloy overlay. The first layer picks up the most, and the second much less. The sums show why. Take 12 percent dilution per layer, a filler with 0.4 percent iron and a base with 98 percent iron.</p><p>Layer one holds 0.12 x 98 + 0.88 x 0.4 = 12.1 percent iron. Layer two melts into layer one, so it holds 0.12 x 12.1 + 0.88 x 0.4 = 1.8 percent. These are ideal averages. A real bead overlap varies, so a specification sets the limit and says at what depth it applies.</p><p>Portable X-ray fluorescence reads a shallow layer. Measure at the finished surface, after machining, on clean metal. A pass before machining is not proof, because cutting deeper moves the surface toward the diluted zone. The instrument does not measure carbon in the usual way, so low-carbon grades need another method if carbon has to be verified.</p>"
+    },
+    {
+      "heading": "Bond and buried flaws",
+      "html": "<p>For bond quality, a straight-beam probe looks for reflection from the bond line. A sound bond returns little; a separated area reflects strongly and the back-wall signal drops. ISO 17405 deals with ultrasonic testing of claddings applied by welding, rolling or explosion. ASTM A578 is a plate examination standard that covers plain and clad plate. Check scope and current edition, and agree which acceptance level applies, because the test method alone does not make that choice.</p><p>Overlay grain is coarse, so noise rises. Probes with two elements angled together can improve results near the surface. The reference block should carry the same overlay process and thickness, with flat-bottom holes at the bond. For <a href=\"/ndt-methods/ut-weld\">angle-beam ultrasonic testing</a> of a weld through cladding, show that the sound really reaches the root. A beam can bend or scatter at the interface, so the plotted position may be wrong. A published US laboratory study of dissimilar metal overlay specimens shows how much effort goes into proving such techniques.</p>"
+    },
+    {
+      "heading": "Accept, repair or refer",
+      "html": "<table><caption>What to do with common findings</caption><thead><tr><th>Finding</th><th>Immediate step</th><th>Referral</th></tr></thead><tbody><tr><td>Crack that stops within overlay</td><td>Mark; do not grind through blindly</td><td>Welding engineer; find out whether base metal is involved</td></tr><tr><td>Crack that reaches backing steel</td><td>Hold; size with a suitable method</td><td>Owner's engineer</td></tr><tr><td>Small rounded pore on clad face</td><td>Compare with the clad limit, not the general weld limit</td><td>Corrosion engineer if no limit exists</td></tr><tr><td>Disbond area</td><td>Map edges on a grid</td><td>Purchaser, against plate or overlay specification</td></tr><tr><td>Overlay too thin after machining</td><td>Grid thickness and chemistry</td><td>Designer; decide on another layer</td></tr><tr><td>Paint removed for testing</td><td>Tag as open</td><td>Coating inspector for restoration</td></tr></tbody></table><p>A pore that a structural weld table would allow may be unacceptable where a corrosive fluid can sit in it. The reverse also happens. Fine cracks across a hard-facing layer are normal for some wear alloys and may be allowed by the specification, while the same <a href=\"/defects/cracks\">cracks</a> in a corrosion-resistant overlay are not.</p><p>Repairs on overlay over low-alloy steel can create a hard zone in the backing. Ask whether the repair cavity reached the steel, what thickness remains, and whether preheat or heat treatment applies. After refilling, repeat surface, thickness and chemistry checks in that area.</p>"
+    },
+    {
+      "heading": "Record the layers as well as the weld",
+      "html": "<ul><li>Material and thickness of backing and layer, with certificates.</li><li>Datum used for overlay thickness.</li><li>Stage of each test: before coating, after machining, after heat treatment.</li><li>Coating condition and thickness if a test was done through it, with the proof piece.</li><li>Reference block details.</li><li>Chemistry locations, instrument and depth relative to the original surface.</li><li>Map of disbonded or thin areas.</li><li>Coating repair and holiday test results, where needed.</li></ul><p>Write \"examined through coating\" on the report in plain words. A reader ten years from now may otherwise assume bare metal and compare results that are not alike.</p>"
+    },
+    {
+      "heading": "What these checks cannot promise",
+      "html": "<p>A good bond scan does not prove corrosion resistance. Correct surface chemistry does not prove freedom from cracks beneath. A clean result through paint covers only the flaw size shown on the trial piece. When removal is refused, the report should state the limitation and its reason, so the owner can decide whether the remaining uncertainty is acceptable.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I accept a painted weld by visual inspection?",
+      "a": "You can report the condition of the painted surface. You cannot confirm that fine cracks, undercut or pores are absent below it. If acceptance of the metal is required, remove the paint or use a method proven through that coating."
+    },
+    {
+      "q": "Is overlay part of the pressure-bearing thickness?",
+      "a": "That is a design decision under the applicable code. Some designs count bonded cladding under stated conditions; others treat it purely as corrosion protection. Check the drawing or ask the designer before using a combined thickness."
+    },
+    {
+      "q": "Do I need to remove galvanizing after welding to inspect?",
+      "a": "The weld zone should already be free of zinc if it was cleaned correctly. Inspect before the zinc repair is applied. If repair paint is already there, remove it locally."
+    },
+    {
+      "q": "Why does stainless overlay attract a magnet?",
+      "a": "Many stainless weld fillers leave a small amount of ferrite to resist hot cracking, and ferrite is magnetic. A weak pull is not proof of wrong material. Use chemistry and, if specified, a ferrite check."
+    },
+    {
+      "q": "How many overlay layers are enough?",
+      "a": "Enough to meet useful thickness and chemistry at the finished surface. Two layers are common for low iron limits, but a low-dilution process may do it in one. The procedure test should decide."
+    },
+    {
+      "q": "Should the test be repeated after heat treatment?",
+      "a": "Often yes, if the specification requires it or if the materials can crack during heating. Record which result is the final one, because an earlier clean report does not cover later thermal cycles."
+    }
+  ],
+  "related": [
+    "/ndt-methods/ut-weld",
+    "/ndt-methods/mt-weld",
+    "/defects/cracks",
+    "/inspect/macro-etch-test-on-welds-what-it-actually-shows"
+  ],
+  "references": [
+    {
+      "label": "ISO 17405:2022 standard page, ultrasonic testing of claddings",
+      "url": "https://www.iso.org/standard/83006.html"
+    },
+    {
+      "label": "ASTM A578/A578M (historical edition), ultrasonic examination of plain and clad steel plates",
+      "url": "https://store.astm.org/a0578_a0578m-96r01.html"
+    },
+    {
+      "label": "Pacific Northwest National Laboratory, ultrasonic evaluation of two dissimilar metal weld overlay specimens",
+      "url": "https://www.pnnl.gov/publications/ultrasonic-evaluation-two-dissimilar-metal-weld-overlay-specimens"
+    },
+    {
+      "label": "TWI, ACFM for storage tank weld inspection",
+      "url": "https://twi-global.com/media-and-events/insights/acfm-storage-tank-weld-inspection"
+    }
+  ],
+  "queries": [
+    "inspecting welds through paint",
+    "weld overlay inspection acceptance",
+    "clad steel weld inspection",
+    "ultrasonic testing cladding disbond"
+  ]
+}

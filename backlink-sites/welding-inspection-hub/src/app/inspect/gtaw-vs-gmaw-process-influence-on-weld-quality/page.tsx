@@ -116,8 +116,8 @@ export default function ArticlePage() {
 
 <h2>Related on Welding Inspection Hub</h2>
 <ul>
-<li><a href="/inspect/cwi-vs-cswip-vs-iwi-which-cert-for-which-market">CWI vs CSWIP vs IWI: Which Cert Fits Which Market?</a></li>
-<li><a href="/inspect/visual-weld-acceptance-by-code-asme-vs-aws">Visual Weld Acceptance by Code: ASME Section IX vs AWS D1.1</a></li>
+<li><a href="/career">CWI vs CSWIP vs IWI: Which Cert Fits Which Market?</a></li>
+<li><a href="/defects">Visual Weld Acceptance by Code: ASME Section IX vs AWS D1.1</a></li>
 </ul>
 ` }} />
     </article>

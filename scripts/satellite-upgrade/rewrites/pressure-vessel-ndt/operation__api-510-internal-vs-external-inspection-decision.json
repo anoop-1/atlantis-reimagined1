@@ -1,0 +1,103 @@
+{
+ "site": "pressure-vessel-ndt",
+ "path": "/operation/api-510-internal-vs-external-inspection-decision",
+ "title": "API 510 Internal vs External Inspection: How to Decide",
+ "description": "When API 510 calls for an internal inspection, when an on-stream inspection can replace it, and how to record the decision, with two worked interval examples.",
+ "h1": "Internal, on-stream or external: the API 510 decision",
+ "summary": "An external inspection never replaces an internal one. Under API 510 the external visual and the internal inspection are separate duties with separate intervals. What can replace the internal is an on-stream inspection: a planned set of examinations made from outside that gives the same information. It is allowed when entry is physically impossible, or when a list of conditions is met in full.",
+ "offer": "inspection",
+ "handoff": "Planning help is worth having when the case rests on thickness mapping from outside, or when a risk-based assessment is proposed in place of the condition list. The inspector still approves the interval.",
+ "sections": [
+  {
+   "heading": "Three inspections that are often mixed up",
+   "html": "<p>Picture an inspector planning next year’s shutdown with twenty vessels on the list and time to open eight. The question for each one is whether it must be opened, whether it can be examined while running, or whether only the routine walk-round is due. The three terms have different meanings.</p><table><caption>What each inspection is for</caption><thead><tr><th>Inspection</th><th>Carried out from</th><th>Main question</th><th>Vessel state</th></tr></thead><tbody><tr><td>External</td><td>Outside, mostly by eye</td><td>Are the shell, supports, insulation, connections and foundations sound?</td><td>Preferably running</td></tr><tr><td>On-stream</td><td>Outside, using thickness and other examinations</td><td>Is the pressure boundary still thick enough and free of the damage expected from the inside?</td><td>Running, or idle but closed</td></tr><tr><td>Internal</td><td>Inside the vessel</td><td>What has the process done to the wall, welds, lining and internals?</td><td>Isolated, cleaned and opened</td></tr></tbody></table><p>The confusion usually starts with “external UT”. A few thickness readings taken during the walk-round do not turn it into an on-stream inspection. That name applies only when the examinations have been planned to stand in for the internal and the inspector has accepted them on that basis.</p>"
+  },
+  {
+   "heading": "Two clocks run at the same time",
+   "html": "<p>The figures here come from the public 2006 edition of API 510. The current document is the 11th edition of October 2022 with later errata. Check your copy before setting a date, because the wording has been revised since.</p><ul><li><strong>External clock.</strong> Each above-ground vessel gets a visual external inspection at an interval not longer than the lesser of five years or the required internal or on-stream interval, unless a risk-based inspection assessment supports something else.</li><li><strong>Internal or on-stream clock.</strong> The interval may not exceed one half of the remaining life or ten years, whichever is less.</li><li><strong>Short life rule.</strong> With less than four years of remaining life, the interval may be the full remaining life, up to a maximum of two years.</li><li><strong>Idle time.</strong> For a vessel in non-continuous service that is isolated and protected from corrosion while idle, the count is in years of actual operation. Its external inspection still follows the calendar.</li></ul><p>Local law or the insurer may be stricter. A state or provincial rule on operating certificates comes before the code interval.</p>"
+  },
+  {
+   "heading": "The conditions for staying outside",
+   "html": "<p>If a person cannot physically get in, on-stream inspection is the only choice and the code accepts it. If entry is possible, every condition below has to be true. One failure sends the vessel back to an internal at the next inspection, unless a risk-based assessment provides another route.</p><table><caption>Conditions in the 2006 text, and the evidence that proves each</caption><thead><tr><th>Condition</th><th>Evidence to have in hand</th></tr></thead><tbody><tr><td>General corrosion rate known to be under 0.005 in. (0.125 mm) per year</td><td>Two or more comparable surveys, with rates point by point</td></tr><tr><td>Remaining life over ten years</td><td>Calculation using required thickness, not nominal</td></tr><tr><td>Corrosive character of the contents, including trace components, established by at least five years of the same or similar service</td><td>Process history and sample data; signed review of changes</td></tr><tr><td>No questionable condition found in the external inspection</td><td>The report itself, with items closed</td></tr><tr><td>Operating temperature below the lower limit of the creep range for the material</td><td>Actual metal temperature, including hot spots and upsets</td></tr><tr><td>Not subject to environmental cracking or hydrogen damage from the fluid</td><td>Damage review by a corrosion specialist</td></tr><tr><td>No liner that is not integrally bonded, such as strip lining or plate lining</td><td>Fabrication drawing and data report</td></tr></tbody></table><p>The third row is where many cases fail. A new crude, a changed amine or a different water wash can restart the five-year period even though the vessel is unchanged.</p>"
+  },
+  {
+   "heading": "Two vessels worked through",
+   "html": "<p>Both vessels are examples with made-up readings. Remaining life is the present thickness minus the required thickness, divided by the corrosion rate.</p><table><caption>Example: same list, opposite answers (illustrative)</caption><thead><tr><th>Item</th><th>Vessel A: dry gas filter shell</th><th>Vessel B: sour water flash drum</th></tr></thead><tbody><tr><td>Present thickness</td><td>0.500 in.</td><td>0.620 in.</td></tr><tr><td>Required thickness</td><td>0.380 in.</td><td>0.500 in.</td></tr><tr><td>Corrosion rate</td><td>0.004 in./year</td><td>0.012 in./year</td></tr><tr><td>Remaining life</td><td>0.120 ÷ 0.004 = 30 years</td><td>0.120 ÷ 0.012 = 10 years</td></tr><tr><td>Half life</td><td>15 years</td><td>5 years</td></tr><tr><td>Longest interval</td><td>10 years (the cap)</td><td>5 years</td></tr><tr><td>Rate under 0.005 in./year?</td><td>Yes</td><td>No</td></tr><tr><td>Life over ten years?</td><td>Yes</td><td>No, it equals ten</td></tr><tr><td>Cracking service?</td><td>No</td><td>Possible, wet hydrogen sulfide</td></tr><tr><td>Result</td><td>On-stream can be considered once the other conditions are proved</td><td>Internal inspection</td></tr></tbody></table><p>Both vessels have the same margin, 0.120 in. of spare metal. Rate and service separate them, not thickness. Vessel B would also need an examination for cracks on its inside welds, which no thickness survey can provide.</p>"
+  },
+  {
+   "heading": "What only an internal inspection shows",
+   "html": "<p>Going inside costs days of cleaning, isolation and gas testing, and it exposes people to a confined space. It also reveals things that an outside probe either cannot see or can see only by luck.</p><ul><li>Isolated pits, grooving at a liquid level and attack under deposits, seen across the whole surface instead of at chosen points.</li><li>Cracks that start on the process side, using wet fluorescent magnetic particle or penetrant testing on cleaned welds.</li><li>Blisters, bulged or leaking linings, disbonded cladding and damaged coating.</li><li>Loose trays, broken distributors, plugged drains and missing impingement plates. These often explain why one area corrodes faster.</li><li>Deposits that can be sampled and tell the corrosion specialist what is really happening.</li></ul><p>Opening has its own drawbacks. Wet air on sulfide scale can form acids that crack sensitised stainless steel, and a dry clean vessel may rust once exposed. Some hydrogen-charged steels need care in cooling and depressurising. Those are reasons to plan the opening well, not reasons to skip an internal that is due.</p>"
+  },
+  {
+   "heading": "Judging the borderline vessel",
+   "html": "<p>Clear cases take five minutes. The hard ones meet the condition list on paper but leave the inspector uneasy. Test the evidence with a few direct questions before agreeing to stay outside.</p><ul><li>Was the corrosion rate measured where the damage is worst, or where the ladder happened to reach?</li><li>Does the last internal report describe pitting or cracking that the thickness data does not show?</li><li>Has any repair been made inside, such as weld overlay or a patch, that needs to be looked at directly?</li><li>Have the feed, water wash, inhibitor or operating temperature changed since the rate was worked out?</li><li>Is the required thickness a real calculation for each component, including heads and nozzles?</li></ul><p>Two or more weak answers are a good reason to open the vessel, even if every box could be ticked. The opposite also happens. A vessel may be on the shutdown list only because it was opened last time. If its rate is low, its service is clean and well understood, and the previous internals found nothing, the time may be better spent on a drum with a cracking history.</p><p>Cost should enter the discussion openly. Write down what the opening would involve, including cleaning, scaffolding, entry and drying, and what question it would answer. A decision to stay outside that is based only on saving days will not survive an audit.</p>"
+  },
+  {
+   "heading": "Building an on-stream plan that earns the name",
+   "html": "<p>An on-stream inspection should answer the questions that the last internal answered. Start with that report and list each finding. Then name the outside examination that would show the same thing today.</p><table><caption>Matching outside techniques to inside questions</caption><thead><tr><th>Inside question</th><th>Outside option</th><th>Remaining gap</th></tr></thead><tbody><tr><td>General thinning</td><td>Ultrasonic readings at fixed locations</td><td>Areas between the locations</td></tr><tr><td>Local thinning at a known spot</td><td>Encoded corrosion mapping</td><td>Loss beyond the mapped boundary</td></tr><tr><td>Weld cracks from the inside</td><td>Angle-beam or phased array ultrasonics on selected welds</td><td>Shallow or tight cracks; welds with poor access</td></tr><tr><td>Lining or coating condition</td><td>Thermography on hot vessels, process indicators</td><td>Early disbonding</td></tr><tr><td>Tray or internals damage</td><td>Gamma scan by a licensed contractor, pressure drop trend</td><td>Cause and exact extent</td></tr></tbody></table><p>Where the gap column matters to safe operation, the on-stream route is not a true substitute. The guide to <a href=\"/operation/corrosion-monitoring-locations-cml-selection-guide\">choosing monitoring locations</a> covers the thickness part of the plan.</p>"
+  },
+  {
+   "heading": "Sister vessels and risk-based intervals",
+   "html": "<p>Similar vessels in the same service are often used to support each other. That argument holds only when construction, material, conditions and feed truly match. Inspect the one expected to be worst, usually the first in the flow path, and check the claim with thickness data from the others.</p><p>A risk-based inspection (RBI) assessment can replace the fixed limits for the internal or on-stream interval, and can decide whether an internal is needed at all. It has to follow a recognised method, be documented, and be reviewed again when conditions change. RBI does not make missing data harmless. A vessel with unknown corrosion should come out with a higher ranking and an earlier inspection.</p>"
+  },
+  {
+   "heading": "Writing the decision down",
+   "html": "<p>A later auditor should be able to follow the choice without a phone call. One page is enough if it holds the following.</p><ol><li>Vessel number, service, material, design conditions and actual operating conditions.</li><li>Edition of API 510 used, and any local legal requirement.</li><li>Date and main findings of the last internal, on-stream and external inspections.</li><li>Governing location, corrosion rate chosen, required thickness and remaining life.</li><li>A yes or no against every substitution condition, each with its source document.</li><li>Expected damage mechanisms and the examination assigned to each.</li><li>Known gaps and how they are to be managed.</li><li>Next due dates for the external and for the internal or on-stream inspection.</li><li>Inspector’s approval, plus the corrosion specialist’s name where consulted.</li></ol><p>Deferral is a separate act. If the shutdown moves past the due date, do not rewrite the decision sheet to make the date fit. Raise a deferral with its own risk review and approval. State the new date, any extra examination before it, and the condition that would cancel the extension.</p>"
+  },
+  {
+   "heading": "What to do when the outside check finds something",
+   "html": "<p>A low reading during an on-stream inspection changes the case. Confirm it, extend the survey around it, and work out remaining life again with the new rate. If the rate passes 0.005 in. per year or the life drops to ten years or less, the conditions no longer hold and the next inspection should be internal.</p><p>Crack signals are more urgent. The owner’s engineer decides whether the vessel may stay in service, and the pressure or temperature may need lowering while that is studied. Rate changes that threaten the pressure rating are discussed in the article on <a href=\"/operation/rerating-pressure-vessels-when-it-is-worth-it\">rerating</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can an external inspection replace an internal inspection?",
+   "a": "No. They are separate requirements. An on-stream inspection can replace the internal when the code conditions are met or entry is physically impossible."
+  },
+  {
+   "q": "What is the maximum internal inspection interval in API 510?",
+   "a": "In the 2006 edition it is the lesser of half the remaining life or ten years, unless a risk-based assessment supports another interval. Check the current edition and local law before using the figure."
+  },
+  {
+   "q": "Does an on-stream inspection have to be done with the vessel running?",
+   "a": "No. The name means the vessel is not entered. It may be in operation or shut down when the examinations are made from outside."
+  },
+  {
+   "q": "Who approves an on-stream inspection in place of an internal?",
+   "a": "The authorized pressure vessel inspector, working within the owner’s inspection organisation, with a corrosion specialist consulted on damage and corrosion rates."
+  },
+  {
+   "q": "What if there are no earlier thickness records?",
+   "a": "Then the corrosion rate is not known and the substitution conditions cannot be shown to hold. Take a baseline, use the code’s provisions for vessels with no history, and plan an internal or an early repeat survey."
+  },
+  {
+   "q": "Does a small vessel with only a handhole need an internal?",
+   "a": "If a person cannot enter, the on-stream route applies. A camera through the handhole is still useful evidence and should be included when the vessel is open."
+  }
+ ],
+ "related": [
+  "/operation/corrosion-monitoring-locations-cml-selection-guide",
+  "/operation/rerating-pressure-vessels-when-it-is-worth-it",
+  "/operation/on-stream-inspection-with-pulsed-eddy-current"
+ ],
+ "references": [
+  {
+   "label": "API 510, Pressure Vessel Inspection Code, 9th edition 2006 (public copy)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+  },
+  {
+   "label": "ReliaMag, API 510, 570 and 653 inspection intervals",
+   "url": "https://reliamag.com/guides/api-510-570-653-inspection-intervals/"
+  },
+  {
+   "label": "American Petroleum Institute, API 510 body of knowledge, September 2026 examinations",
+   "url": "https://www.api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/510/2026/Sept%202026%20510%20BOK_final.pdf"
+  }
+ ],
+ "queries": [
+  "api 510 internal inspection interval",
+  "on-stream inspection in lieu of internal",
+  "api 510 external inspection",
+  "internal vs external vessel inspection"
+ ]
+}

@@ -23,17 +23,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Turbine Blade Root Inspection: Eddy Current and PAUT in Practice</div>
           <div className="mt-2 text-sm text-gray-600">Turbine Blade Root Inspection: Eddy Current and PAUT in Practice</div>
         </a>
-        <a href="/plant/gas-turbine-hot-section-inspection-borescope-and-fpi" className="block p-4 bg-white border border-gray-200 rounded hover:border-yellow-500 hover:shadow transition">
+        <a href="/plant/turbine-blade-root-inspection-eddy-current-and-paut" className="block p-4 bg-white border border-gray-200 rounded hover:border-yellow-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-yellow-600">2025-08-18</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Gas Turbine Hot Section Inspection: Borescope and FPI in Practice</div>
           <div className="mt-2 text-sm text-gray-600">Gas Turbine Hot Section Inspection: Borescope and FPI in Practice</div>
         </a>
-        <a href="/plant/condenser-tube-inspection-for-power-plants" className="block p-4 bg-white border border-gray-200 rounded hover:border-yellow-500 hover:shadow transition">
+        <a href="/components" className="block p-4 bg-white border border-gray-200 rounded hover:border-yellow-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-yellow-600">2025-12-21</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Condenser Tube Inspection for Power Plants: A Practical Workflow</div>
           <div className="mt-2 text-sm text-gray-600">Condenser Tube Inspection for Power Plants: A Practical Workflow</div>
         </a>
-        <a href="/plant/inspection-of-wind-turbine-tower-flange-bolts" className="block p-4 bg-white border border-gray-200 rounded hover:border-yellow-500 hover:shadow transition">
+        <a href="/plant-types" className="block p-4 bg-white border border-gray-200 rounded hover:border-yellow-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-yellow-600">2026-04-17</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Inspection of Wind Turbine Tower Flange Bolts: Why It Keeps Surprising People</div>
           <div className="mt-2 text-sm text-gray-600">Inspection of Wind Turbine Tower Flange Bolts: Why It Keeps Surprising People</div>
@@ -48,7 +48,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Steam Piping Creep Damage Monitoring Program</div>
           <div className="mt-2 text-sm text-gray-600">Steam Piping Creep Damage Monitoring Program</div>
         </a>
-        <a href="/plant/cooling-tower-structural-inspection-fiberglass-and-concrete" className="block p-4 bg-white border border-gray-200 rounded hover:border-yellow-500 hover:shadow transition">
+        <a href="/plant" className="block p-4 bg-white border border-gray-200 rounded hover:border-yellow-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-yellow-600">2025-12-01</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Cooling Tower Structural Inspection: Fiberglass and Concrete Components</div>
           <div className="mt-2 text-sm text-gray-600">Cooling Tower Structural Inspection: Fiberglass and Concrete Components</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Generator Stator and Rotor NDT Techniques</div>
           <div className="mt-2 text-sm text-gray-600">Generator Stator and Rotor NDT Techniques</div>
         </a>
-        <a href="/plant/solar-pv-tracker-and-mounting-structure-inspection" className="block p-4 bg-white border border-gray-200 rounded hover:border-yellow-500 hover:shadow transition">
+        <a href="/plant-types" className="block p-4 bg-white border border-gray-200 rounded hover:border-yellow-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-yellow-600">2026-05-10</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Solar PV Tracker and Mounting Structure Inspection</div>
           <div className="mt-2 text-sm text-gray-600">Solar PV Tracker and Mounting Structure Inspection</div>

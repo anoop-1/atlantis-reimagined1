@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/inspection-quotation-comparison",
@@ -31,13 +31,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/topics/benchmarking-cost-per-weld-inspected-2026",
+    "href": "/topics/inspection-contract-clauses-that-protect-the-owner",
     "title": "Benchmarking Cost Per Weld Inspected: A 2026 Reference",
     "group": "Subject resources"
   },
   {
-    "href": "/topics/cross-sector-ndt-program-benchmarks-2026",
-    "title": "Cross-Sector NDT Program Benchmarks (2026)",
+    "href": "/topics",
+    "title": "Running an inspection programme",
     "group": "Subject resources"
   },
   {
@@ -66,11 +66,6 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/topics",
-    "title": "Industrial Inspection Resources — In-Depth Articles",
-    "group": "Subject resources"
-  },
-  {
     "href": "/standards",
     "title": "Industrial Inspection Standards | API, ASME, ASTM & NDT Codes",
     "group": "Subject resources"
@@ -86,23 +81,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/topics/inspection-contract-clauses-that-protect-the-owner",
-    "title": "Inspection Contract Clauses That Quietly Protect the Owner",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/topics/integrity-data-management-platforms-buyer-guide",
-    "title": "Integrity Data Management Platforms: A Buyer Guide for 2026",
-    "group": "Subject resources"
-  },
-  {
     "href": "/topics/iso-9712-vs-asnt-snt-tc-1a-multi-region-teams",
     "title": "ISO 9712 vs ASNT SNT-TC-1A for Multi-Region Teams",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/topics/mobilization-demobilization-cost-discipline",
-    "title": "Mobilization and Demobilization Cost Discipline on NDT Projects",
     "group": "Subject resources"
   },
   {
@@ -133,11 +113,6 @@ export const resources = [
   {
     "href": "/topics/standard-operating-procedures-for-cross-discipline-teams",
     "title": "Standard Operating Procedures for Cross-Discipline Inspection Teams",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/topics/training-budget-allocation-ndt-team",
-    "title": "Training Budget Allocation for a Multi-Method NDT Team",
     "group": "Subject resources"
   },
   {

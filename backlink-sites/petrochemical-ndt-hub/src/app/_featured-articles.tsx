@@ -18,7 +18,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">High Temperature Hydrogen Attack (HTHA): Inspection Strategy for Refineries</div>
           <div className="mt-2 text-sm text-gray-600">High Temperature Hydrogen Attack (HTHA): Inspection Strategy for Refineries</div>
         </a>
-        <a href="/processes/fcc-unit-inspection-priority-equipment-and-damage-mechanisms" className="block p-4 bg-white border border-gray-200 rounded hover:border-green-500 hover:shadow transition">
+        <a href="/processes/coker-drum-inspection-program-bulge-and-crack" className="block p-4 bg-white border border-gray-200 rounded hover:border-green-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-green-600">2025-03-11</div>
           <div className="mt-1 text-base font-semibold text-gray-900">FCC Unit Inspection: Priority Equipment and Damage Mechanisms</div>
           <div className="mt-2 text-sm text-gray-600">FCC Unit Inspection: Priority Equipment and Damage Mechanisms</div>
@@ -33,12 +33,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Sulfidation Corrosion in Crude Units: Building a Monitoring Program</div>
           <div className="mt-2 text-sm text-gray-600">Sulfidation Corrosion in Crude Units: Building a Monitoring Program</div>
         </a>
-        <a href="/processes/turnaround-inspection-planning-petrochemical-shutdown" className="block p-4 bg-white border border-gray-200 rounded hover:border-green-500 hover:shadow transition">
+        <a href="/processes" className="block p-4 bg-white border border-gray-200 rounded hover:border-green-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-green-600">2026-04-12</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Turnaround Inspection Planning: A Field Guide for Petrochemical Shutdowns</div>
           <div className="mt-2 text-sm text-gray-600">Turnaround Inspection Planning: A Field Guide for Petrochemical Shutdowns</div>
         </a>
-        <a href="/processes/naphthenic-acid-corrosion-inspection-strategy" className="block p-4 bg-white border border-gray-200 rounded hover:border-green-500 hover:shadow transition">
+        <a href="/processes/sulfidation-corrosion-crude-units-monitoring-program" className="block p-4 bg-white border border-gray-200 rounded hover:border-green-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-green-600">2025-05-19</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Naphthenic Acid Corrosion Inspection Strategy for Crude Towers</div>
           <div className="mt-2 text-sm text-gray-600">Naphthenic Acid Corrosion Inspection Strategy for Crude Towers</div>
@@ -53,12 +53,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Coker Drum Inspection Program: Bulge Tracking and Crack Mapping</div>
           <div className="mt-2 text-sm text-gray-600">Coker Drum Inspection Program: Bulge Tracking and Crack Mapping</div>
         </a>
-        <a href="/processes/crude-furnace-tube-inspection-laser-and-paut" className="block p-4 bg-white border border-gray-200 rounded hover:border-green-500 hover:shadow transition">
+        <a href="/processes/coker-drum-inspection-program-bulge-and-crack" className="block p-4 bg-white border border-gray-200 rounded hover:border-green-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-green-600">2026-02-22</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Crude Furnace Tube Inspection With Laser Profilometry and PAUT</div>
           <div className="mt-2 text-sm text-gray-600">Crude Furnace Tube Inspection With Laser Profilometry and PAUT</div>
         </a>
-        <a href="/processes/sru-and-tail-gas-unit-inspection-corrosion-realities" className="block p-4 bg-white border border-gray-200 rounded hover:border-green-500 hover:shadow transition">
+        <a href="/processes/amine-unit-corrosion-monitoring-and-ut-strategies" className="block p-4 bg-white border border-gray-200 rounded hover:border-green-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-green-600">2026-05-06</div>
           <div className="mt-1 text-base font-semibold text-gray-900">SRU and Tail Gas Unit Inspection: Corrosion Realities Most Plans Miss</div>
           <div className="mt-2 text-sm text-gray-600">SRU and Tail Gas Unit Inspection: Corrosion Realities Most Plans Miss</div>

@@ -1,4 +1,37 @@
 {
   "framework": "nextjs",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/paths/building-a-level-iii-consulting-practice",
+      "destination": "/careers/level-iii-consultant",
+      "permanent": true
+    },
+    {
+      "source": "/paths/mid-career-pivot-from-field-ndt-to-software",
+      "destination": "/paths/ndt-resume-templates-that-actually-pass-screening",
+      "permanent": true
+    },
+    {
+      "source": "/paths/ndt-salary-by-method-and-region-2026",
+      "destination": "/salary/by-method",
+      "permanent": true
+    },
+    {
+      "source": "/paths/remote-ndt-jobs-are-they-real",
+      "destination": "/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle",
+      "permanent": true
+    },
+    {
+      "source": "/paths/side-income-options-for-a-working-ndt-inspector",
+      "destination": "/paths",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

@@ -108,7 +108,7 @@ export default function ArticlePage() {
 
 <h2>Related on Middle East NDT Resource</h2>
 <ul>
-<li><a href="/region/aramco-cssp-vs-adnoc-mp-getting-approved-vendor">Aramco CSSP vs ADNOC MP: Getting on the Approved-Vendor List</a></li>
+<li><a href="/industry">Aramco CSSP vs ADNOC MP: Getting on the Approved-Vendor List</a></li>
 <li><a href="/region/desert-pipeline-cui-aramco-saes-l">Desert Pipeline CUI: Aramco SAES-L Practical Inspection Guide</a></li>
 </ul>
 ` }} />

@@ -112,8 +112,8 @@ export default function ArticlePage() {
 
 <h2>Related on NDT Software Solutions</h2>
 <ul>
-<li><a href="/solutions/ndt-reporting-software-buyer-checklist-2026">NDT Reporting Software Buyer Checklist (2026)</a></li>
-<li><a href="/solutions/on-prem-vs-saas-ndt-platforms-trade-offs">On-Prem vs SaaS NDT Platforms: Real Trade-Offs</a></li>
+<li><a href="/buyer-guide">NDT Reporting Software Buyer Checklist (2026)</a></li>
+<li><a href="/buyer-guide">On-Prem vs SaaS NDT Platforms: Real Trade-Offs</a></li>
 </ul>
 ` }} />
     </article>

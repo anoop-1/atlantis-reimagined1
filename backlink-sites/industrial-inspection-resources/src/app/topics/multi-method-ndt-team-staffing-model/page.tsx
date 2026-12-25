@@ -116,7 +116,7 @@ export default function ArticlePage() {
 
 <h2>Related on Industrial Inspection Resources</h2>
 <ul>
-<li><a href="/topics/cross-sector-ndt-program-benchmarks-2026">Cross-Sector NDT Program Benchmarks (2026)</a></li>
+<li><a href="/topics">Cross-Sector NDT Program Benchmarks (2026)</a></li>
 <li><a href="/topics/building-an-in-house-vs-outsourced-ndt-program">In-House vs Outsourced NDT Program: A Total-Cost View</a></li>
 </ul>
 ` }} />

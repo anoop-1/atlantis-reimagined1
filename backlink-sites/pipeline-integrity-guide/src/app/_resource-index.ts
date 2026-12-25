@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/pipeline-inspection-scope-boundaries",
@@ -21,8 +21,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/case-studies/class-location-changes-mop-and-the-inspector-implications",
-    "title": "Class Location Changes, MOP, and the Inspector Implications",
+    "href": "/case-studies",
+    "title": "Pipeline integrity guides",
     "group": "Subject resources"
   },
   {
@@ -51,38 +51,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/case-studies/integrity-verification-process-post-spike-hydrotest",
-    "title": "Integrity Verification Process: Post-Spike Hydrotest Strategy",
-    "group": "Subject resources"
-  },
-  {
     "href": "/case-studies/pipeline-coating-disbondment-detection-tools",
     "title": "Pipeline Coating Disbondment: Detection Tools and Field Workflow",
     "group": "Subject resources"
   },
   {
-    "href": "/case-studies/crack-management-program-pipeline-asme-b31-8s",
-    "title": "Pipeline Crack Management Program: Aligning with ASME B31.8S",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/case-studies/pipeline-girth-weld-quality-management-eca-strain",
-    "title": "Pipeline Girth Weld Quality Management: ECA, Strain, and Construction Reality",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/case-studies/pipeline-leak-detection-program-design-cpm-vs-extended",
-    "title": "Pipeline Leak Detection Program Design: CPM vs Extended Sensor Approaches",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/case-studies",
-    "title": "Pipeline NDT Case Studies",
-    "group": "Subject resources"
-  },
-  {
     "href": "/case-studies/pipeline-rehabilitation-options-composite-vs-steel-sleeve",
-    "title": "Pipeline Rehabilitation Options: Composite Sleeves vs Steel Sleeves",
+    "title": "Pipeline Girth Weld Quality Management: ECA, Strain, and Construction Reality",
     "group": "Subject resources"
   },
   {

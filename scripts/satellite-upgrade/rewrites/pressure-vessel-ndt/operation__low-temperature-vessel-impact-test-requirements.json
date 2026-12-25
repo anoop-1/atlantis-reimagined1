@@ -1,0 +1,103 @@
+{
+ "site": "pressure-vessel-ndt",
+ "path": "/operation/low-temperature-vessel-impact-test-requirements",
+ "title": "Low-Temperature Pressure Vessels: When Impact Tests Apply",
+ "description": "How to tell whether a carbon steel pressure vessel needs Charpy impact tests: MDMT, UCS-66 curves, exemptions, thickness, test plates and checks in service.",
+ "h1": "Impact test requirements for low-temperature pressure vessels",
+ "summary": "A carbon steel vessel needs Charpy impact tests when its minimum design metal temperature (MDMT) is colder than the code allows for that steel, at that thickness, without tests. In ASME Section VIII Division 1 the check runs through UG-20(f), then the UCS-66 curves, then the permitted reductions. If none of them clears the vessel, test the plate, the weld metal and the heat-affected zone.",
+ "offer": "consulting",
+ "handoff": "Outside help makes sense when an old vessel has no impact records and the process can chill it. Any brittle fracture assessment for continued service belongs to the owner’s engineer.",
+ "sections": [
+  {
+   "heading": "Why cold steel is a separate design case",
+   "html": "<p>Carbon steel does not simply become a little weaker in the cold. It becomes stronger and loses toughness. Above a transition range a crack tears slowly and the steel stretches. Below that range the same crack can run at high speed with almost no warning.</p><p>Three things have to come together for a brittle fracture: steel at a temperature where it has low toughness, a crack-like flaw, and enough tensile stress. Residual stress from welding can supply much of the third. Thickness makes matters worse, because thick plate holds the crack tip in a state that prevents yielding.</p><p>The reader for this article is the engineer checking a vendor’s calculation, or the inspector asked if an existing vessel can take a colder service. Both need to know which test applies, and also what the test result does not prove.</p>"
+  },
+  {
+   "heading": "Setting the MDMT honestly",
+   "html": "<p>The MDMT is the lowest metal temperature expected in service at the pressure that goes with it. It is stamped on the nameplate beside that pressure. Most errors are made here, before anyone opens a curve.</p><p>Normal operation is rarely the coldest case. Ask what happens at start-up in winter, during a cold restart, and when liquid is depressurised. A liquefied gas boils as pressure falls and chills itself and the steel holding it. This is called autorefrigeration.</p><table><caption>Approximate boiling points at atmospheric pressure</caption><thead><tr><th>Fluid</th><th>Boiling point</th><th>What it means on a sudden blowdown to flare</th></tr></thead><tbody><tr><td>Normal butane</td><td>About 0 °C (31 °F)</td><td>Mild chilling; winter ambient may govern</td></tr><tr><td>Ammonia</td><td>About −33 °C (−28 °F)</td><td>Colder than the common −29 °C nameplate</td></tr><tr><td>Propane</td><td>About −42 °C (−44 °F)</td><td>Well below the reach of many as-rolled carbon steels</td></tr><tr><td>Ethylene</td><td>About −104 °C (−155 °F)</td><td>Beyond ordinary carbon steel</td></tr></tbody></table><p>The wall may not reach these temperatures, since heat flows in from outside and pressure is low by the time the liquid is coldest. That is a calculation to be made, not an assumption. Record pairs of temperature and pressure for each case, because the code gives credit for low stress.</p>"
+  },
+  {
+   "heading": "The order of checks in Division 1",
+   "html": "<p>Work through the questions in this sequence and stop as soon as the component is exempt. Do it for each component: shell, heads, nozzles, reinforcing plates, flanges and any attachment welded to the pressure boundary. One thick flange or an unlisted plate can govern the whole vessel.</p><ol><li><strong>UG-20(f).</strong> A general exemption for thinner carbon steels of the more weldable groups in vessels that are hydrostatically tested, used within a limited temperature range, and not governed by shock or cyclic loading. Read every condition in the edition named on the order.</li><li><strong>UCS-66(a).</strong> Find the material’s curve, A to D, and read the lowest temperature allowed for the governing thickness.</li><li><strong>UCS-66(b).</strong> If the component is stressed below its limit at the cold condition, the permitted temperature may be lowered using the coincident ratio and its figure.</li><li><strong>UCS-68(c).</strong> A further 30 °F (17 °C) credit may apply to P-No. 1 material that receives postweld heat treatment when the code did not require it.</li><li><strong>UG-84.</strong> If the component is still not exempt, impact test it.</li></ol><p>Material specifications offer another route. Some plate and pipe grades are supplied with impact tests as part of the specification, and those results may satisfy the requirement if temperature and energy match.</p>"
+  },
+  {
+   "heading": "What puts a steel on Curve A, B, C or D",
+   "html": "<p>The curves rank steels by expected notch toughness. Curve A is the most limited, Curve D the most tolerant. Heat treatment moves the same grade from one curve to another, so the grade name alone is not enough.</p><table><caption>Selected entries, summarised from a UCS-66 software reference</caption><thead><tr><th>Curve</th><th>Typical entries</th><th>Point to check on the certificate</th></tr></thead><tbody><tr><td>A</td><td>Carbon and low-alloy plate, shapes and bar not listed elsewhere</td><td>Default when the condition is unknown</td></tr><tr><td>B</td><td>SA-516 Grades 65 and 70 not normalized; SA-285 A and B; most pipe, fittings and forgings not listed under C or D</td><td>“As-rolled” or no heat treatment stated</td></tr><tr><td>C</td><td>SA-516 Grades 55 and 60 not normalized; some chromium-molybdenum grades in specified conditions</td><td>Exact grade; 60 and 70 differ here</td></tr><tr><td>D</td><td>SA-516 all grades if normalized or quenched and tempered; SA-537 Classes 1, 2 and 3</td><td>Heat treatment line on the mill certificate</td></tr></tbody></table><p>A normalized SA-516 Grade 70 plate and an as-rolled one look the same in the yard. If the paper does not state normalizing, treat the plate as Curve B. An assumption in the kinder direction cannot be recovered later without cutting samples.</p>"
+  },
+  {
+   "heading": "A worked check: 22 mm shell plate at −29 °C",
+   "html": "<p>The example uses a non-normalized SA-516 Grade 70 plate, 22.2 mm (0.875 in.) thick, with a required MDMT of −29 °C (−20 °F). Assume that UG-20(f) does not apply, because the vessel sees controlling cyclic loads.</p><table><caption>Example: following the UCS-66 route (illustrative vessel)</caption><thead><tr><th>Step</th><th>Result</th><th>Exempt at −29 °C?</th></tr></thead><tbody><tr><td>Curve for this condition</td><td>Curve B</td><td>Not yet known</td></tr><tr><td>Curve B at 22.2 mm</td><td>About −5 °C</td><td>No, short by 24 °C</td></tr><tr><td>Voluntary postweld heat treatment credit of 17 °C</td><td>−5 − 17 = −22 °C</td><td>No, short by 7 °C</td></tr><tr><td>Coincident ratio credit</td><td>Only if stress at −29 °C is below the full allowable</td><td>Possible; needs calculation</td></tr><tr><td>Normalized plate instead</td><td>Moves to Curve D</td><td>Read Curve D at 22.2 mm</td></tr><tr><td>Impact test</td><td>UG-84 at −29 °C or colder</td><td>Yes, if all results pass</td></tr></tbody></table><p>The table shows why the choice should be made before plate is ordered. Buying normalized material is a line on the purchase order. Finding the shortfall after rolling means extra test plates, heat treatment or a warmer nameplate.</p><p>If the vessel holds full pressure at the coldest temperature, the ratio is 1 and there is no credit at all. The ratio helps in cases such as a blowdown, where the steel is cold only after pressure has dropped.</p>"
+  },
+  {
+   "heading": "What the Charpy test involves",
+   "html": "<p>A standard specimen is a 10 × 10 × 55 mm bar with a small V-notch. It is cooled, placed on an anvil and struck once by a pendulum. The energy absorbed is the result. Three specimens make a set, since scatter is normal, and the code judges both the average and the lowest single value.</p><table><caption>Where the specimens come from</caption><thead><tr><th>Location</th><th>Why it is tested</th><th>Common mistake</th></tr></thead><tbody><tr><td>Base metal</td><td>Shows the heat of plate, pipe or forging is tough enough</td><td>Wrong specimen direction compared with the rolling direction</td></tr><tr><td>Weld metal</td><td>Depends on filler, flux, heat input and position</td><td>Relying on the filler maker’s certificate where a procedure test is needed</td></tr><tr><td>Heat-affected zone</td><td>Grain growth near the fusion line can lower toughness</td><td>Notch placed in base metal because the zone was not etched first</td></tr><tr><td>Production test plate</td><td>Shows the shop repeated the qualified conditions</td><td>Plate welded separately with different heat input</td></tr></tbody></table><p>Subsize specimens are used when material is too thin for a full bar. They absorb less energy and their test temperature may need adjusting, so a subsize result must never be compared directly with a full-size requirement. The energy needed also varies with strength and thickness. Read it from the code figure for the actual plate.</p><p>Welding procedures have to be qualified with impact tests when the vessel requires them. That adds supplementary limits, heat input above all. A welder who raises the current to save time can take a joint outside its qualified toughness with no visible sign.</p>"
+  },
+  {
+   "heading": "Reading the vendor’s documents",
+   "html": "<p>Ask for a short table with one row per pressure component. It should let a reviewer repeat the check in minutes. The columns worth having are these.</p><ul><li>Component, material specification, grade and heat treatment condition as delivered.</li><li>Nominal and governing thickness at each weld, with the rule used to define it.</li><li>Exemption paragraph claimed, or curve and temperature read.</li><li>Ratio and stress at the cold case, if a reduction is claimed.</li><li>Resulting lowest temperature, compared with the nameplate MDMT.</li><li>For tested parts: test temperature, three energy values, average, specimen size and laboratory report number.</li><li>Welding procedure numbers with impact qualification, and heat input limits on the shop floor sheet.</li></ul><p>The general pattern of fabrication examinations is covered in the <a href=\"/operation/asme-section-viii-fabrication-ndt-requirements-walkthrough\">Section VIII examination walkthrough</a>.</p>"
+  },
+  {
+   "heading": "Vessels already in service",
+   "html": "<p>Many older vessels have no MDMT on the nameplate, because the rule came later than the vessel. Lack of a figure is not proof of a defect. It does mean that nobody has shown the limit, so changes that make the vessel colder should be stopped until someone does.</p><ul><li>Do not pressure test a thick or old vessel with cold water. Warm the metal and record its temperature, not the air temperature.</li><li>Keep start-up and shutdown curves that limit pressure while the steel is cold, and train operators on the reason.</li><li>After an upset that chilled the vessel, let it warm slowly and hold off full pressure until the engineer has reviewed the event.</li><li>Examine cold-service vessels for surface cracks at nozzles, supports and attachment welds. Remove arc strikes and old temporary welds.</li></ul><p>Records are often the quickest win. A mill certificate, an old data report or a repair file may show normalized plate or impact values that nobody carried forward to the inspection file. Search the fabricator’s and insurer’s archives before planning to cut samples.</p><p>Finding and removing cracks reduces one of the three ingredients. It does not raise toughness. A vessel with clean welds can still be operated too cold. The recognised in-service method is the brittle fracture part of API 579-1/ASME FFS-1, applied by the owner’s engineer.</p><p>Longford in Australia is a public example. The IChemE summary describes a heat exchanger that became very cold after warm oil flow was lost in 1998, then failed in a brittle way when hot oil was brought back. Two people died. The equipment had been satisfactory at its normal temperature.</p>"
+  },
+  {
+   "heading": "Where the rules differ",
+   "html": "<p>Everything above concerns carbon and low-alloy steel in Division 1. Austenitic stainless steels keep good toughness at far lower temperatures and have their own section of the code, though weld metal and sensitised material still need attention. Division 2 uses a different toughness approach with its own curves. European practice under EN 13445 has separate methods again.</p><p>Do not mix them. A curve reading from one code cannot support an exemption in another, and results tested to one energy requirement may not meet the next. State code, division, edition and addenda at the top of the calculation.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does every vessel with an MDMT of −20 °F need impact testing?",
+   "a": "No. Many thin carbon steel vessels are exempt at −20 °F through UG-20(f) or because of material curve and thickness. The exemption must be shown for each component."
+  },
+  {
+   "q": "Is SA-516 Grade 70 on Curve B or Curve D?",
+   "a": "It depends on heat treatment. Not normalized, it is Curve B. Normalized or quenched and tempered, it is Curve D. Look at the mill certificate."
+  },
+  {
+   "q": "Does postweld heat treatment remove the need for impact tests?",
+   "a": "Not by itself. UCS-68(c) gives a limited temperature credit for P-No. 1 material when the heat treatment was not already required by the code. The credit may or may not be enough."
+  },
+  {
+   "q": "Can ultrasonic testing show that a vessel is safe in the cold?",
+   "a": "No. It can find flaws, which is useful, but it does not measure toughness. Toughness comes from impact data or from a conservative assumption based on grade and heat treatment."
+  },
+  {
+   "q": "What should be done if a vessel was cooled below its MDMT?",
+   "a": "Do not raise pressure. Let the metal warm, record the temperatures and pressures reached, and have the owner’s engineer review the event and set any examinations before return to service."
+  },
+  {
+   "q": "Why are three Charpy specimens tested instead of one?",
+   "a": "Results scatter, especially in the transition range and in heat-affected zones. The code checks the average of the set and also sets a floor for the lowest single specimen."
+  }
+ ],
+ "related": [
+  "/operation/asme-section-viii-fabrication-ndt-requirements-walkthrough",
+  "/operation/rerating-pressure-vessels-when-it-is-worth-it",
+  "/operation/pressure-vessel-nozzle-weld-inspection-deep-dive"
+ ],
+ "references": [
+  {
+   "label": "Hexagon, PV Elite and CodeCalc help: UCS-66 material curves",
+   "url": "https://docs.hexagonppm.com/r/en-US/CodeCalc-Help/25/310163"
+  },
+  {
+   "label": "IChemE, Longford incident summary, 25 September 1998",
+   "url": "https://www.icheme.org/media/14214/longford-incident-summary-25-sep-98.pdf"
+  },
+  {
+   "label": "AIChE Center for Chemical Process Safety, Process Safety Beacon, November 2007",
+   "url": "https://www.aiche.org/sites/default/files/2007-11-Beacon-English_0.pdf"
+  },
+  {
+   "label": "Eng-Tips forum, impact test requirements of UG-20(f) and UCS-66 (engineers’ discussion)",
+   "url": "https://eng-tips.com/threads/asme-viii-1-impact-test-requirements-of-ug-20-f-and-ucs-66.429812"
+  }
+ ],
+ "queries": [
+  "ucs-66 impact test exemption",
+  "mdmt pressure vessel",
+  "impact test requirements asme section viii",
+  "sa-516-70 curve b or d"
+ ]
+}

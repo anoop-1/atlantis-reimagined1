@@ -110,7 +110,7 @@ export default function ArticlePage() {
 <h2>Related on NDT Automation Future</h2>
 <ul>
 <li><a href="/future/ai-defect-detection-on-rt-films-state-of-art">AI Defect Detection on RT Films: State of the Art in 2026</a></li>
-<li><a href="/future/robotic-crawler-pipeline-inspection-trends">Robotic Crawler Pipeline Inspection: Where the Industry Is Trending</a></li>
+<li><a href="/future/crawler-localization-without-gps-underground">Robotic Crawler Pipeline Inspection: Where the Industry Is Trending</a></li>
 </ul>
 ` }} />
     </article>

@@ -1,0 +1,107 @@
+{
+  "site": "heat-exchanger-ndt",
+  "path": "/tubes/fouling-vs-corrosion-tube-signal-interpretation",
+  "title": "Fouling or Corrosion? Reading Heat Exchanger Tube Signals",
+  "description": "Separate deposit signals from real wall loss in eddy current, remote field and IRIS data using frequency checks, mixes, skin depth and a confirmation ladder.",
+  "h1": "Fouling or metal loss: how to tell tube signals apart",
+  "summary": "A deposit adds material beside the tube; corrosion takes metal out of the wall. The two behave differently when frequency, probe type or cleaning changes. Compare the signal across frequencies, check its length and position, then re-clean and rescan the tube. If the signal remains, treat it as metal loss until a second method or a pulled tube shows otherwise.",
+  "offer": "consulting",
+  "handoff": "A second reader is worth having when a plugging list depends on borderline calls, when deposits contain copper or iron, or when this campaign disagrees sharply with the last one.",
+  "sections": [
+    {
+      "heading": "Five checks for the analyst with a doubtful call",
+      "html": "<ol><li><strong>Location.</strong> Is it at a support, on top of the tubesheet, at the inlet or in a random place?</li><li><strong>Length.</strong> Is it a sharp, short event or a slow drift over many centimetres?</li><li><strong>Frequency.</strong> Does it keep a consistent flaw pattern across the channels, or appear strongly on just one?</li><li><strong>History.</strong> Was it there last time, at the same size?</li><li><strong>Cleaning.</strong> Does it change after the bore is cleaned again?</li></ol><p>Work through them in that order, because the first four need no extra site work. The fifth settles most inside deposits. Outside deposits need more thought, since cleaning the bore does nothing to them.</p><p>One warning before going on. Fouling and corrosion are not rivals. Under-deposit attack means the deposit and the pit sit in the same place. Finding a deposit explains part of a signal. It never clears the tube by itself.</p>"
+    },
+    {
+      "heading": "What a deposit does to an eddy current coil",
+      "html": "<p>Eddy currents respond to conductivity, permeability and distance. Each kind of deposit pulls on a different one of these.</p><table><caption>Deposit type and usual effect on a bobbin probe</caption><thead><tr><th>Deposit</th><th>Property</th><th>Effect on the signal</th></tr></thead><tbody><tr><td>Mud, silt, biofilm, calcium scale</td><td>Neither conductive nor magnetic</td><td>Little direct signal; causes probe wobble and forces a smaller probe</td></tr><tr><td>Magnetite or rust scale</td><td>Magnetic</td><td>Shift of the low-frequency absolute channel; can look like a long baseline change</td></tr><tr><td>Loose iron fines or weld spatter</td><td>Magnetic, in small pieces</td><td>Sharp local signal that may move between runs</td></tr><tr><td>Copper film or copper-rich sludge</td><td>Highly conductive</td><td>Strong response that can imitate or hide loss</td></tr><tr><td>Carbon or coke</td><td>Weakly conductive</td><td>Usually small, though it blocks the probe</td></tr></tbody></table><p>A 2007 Argonne National Laboratory report for the US Nuclear Regulatory Commission deals with this in steam generators. It says magnetite sludge above the tubesheet is followed with a low-frequency absolute bobbin channel, roughly 20 to 50 kHz, and shows as a long, even change in baseline. The report also says conducting deposits inside a flaw can shrink the flaw’s signal. It adds that heavy copper could make an inspection unreliable. Those tubes are thin nickel alloy, so borrow the logic and not the frequencies.</p>"
+    },
+    {
+      "heading": "Use skin depth to choose the telling channels",
+      "html": "<p>Current density falls with depth into the wall. Skin depth is the depth where it has dropped to about 37 percent. In a nonmagnetic tube it is roughly 503 × √(resistivity ÷ frequency), with resistivity in ohm-metres, frequency in hertz and the answer in metres when 503 is used directly.</p><table><caption>Example: approximate skin depth, using typical handbook resistivities</caption><thead><tr><th>Tube metal (resistivity)</th><th>10 kHz</th><th>100 kHz</th><th>400 kHz</th></tr></thead><tbody><tr><td>Admiralty brass (6.9 × 10<sup>−8</sup>)</td><td>1.32 mm</td><td>0.42 mm</td><td>0.21 mm</td></tr><tr><td>90/10 copper-nickel (19 × 10<sup>−8</sup>)</td><td>2.19 mm</td><td>0.69 mm</td><td>0.35 mm</td></tr><tr><td>304 stainless (72 × 10<sup>−8</sup>)</td><td>4.27 mm</td><td>1.35 mm</td><td>0.67 mm</td></tr></tbody></table><p>Consider a brass tube with a 1.65 mm wall. At 400 kHz the current barely leaves the inside skin. A signal strong there is at or near the bore: an inside pit, a dent or an inside deposit. At 10 kHz a useful part of the field reaches through the wall and beyond, so outside deposits, baffles and outside loss all appear. An outside deposit should therefore fade as frequency rises. An inside pit should not.</p><p>The numbers are guides for choosing channels, not calibration. The probe, the wall and the actual alloy all move the result, and the reference tube has the last word.</p>"
+    },
+    {
+      "heading": "Phase, amplitude and the mixing trap",
+      "html": "<p>On a properly set-up differential channel, inside and outside flaws rotate differently as frequency changes. Study that rotation on the reference tube before opening the site data, because its direction depends on how the display has been set. Analysts in the Argonne work judged amplitude, phase, signal shape and agreement between frequencies together, with the tube’s history alongside. No single one of them was enough.</p><p>Amplitude is a poor guide to depth. A wide, shallow area may give more volts than a narrow, deep pit. Deposits can add to or subtract from the flaw signal and bend its phase, which makes the depth curve read wrong in either direction.</p><p>Mixing two frequencies removes an unwanted signal, usually the support plate. The mix is tuned on a clean plate. A plate packed with magnetite, corroded thin or cracked no longer matches, so the mix leaves a residue. That leftover may be deposit, plate damage or real wear. Do not size a mix residue as wall loss without checking the raw channels. Likewise, never dismiss it just because it sits at a plate. Baffle wear lives in exactly that spot.</p>"
+    },
+    {
+      "heading": "Pattern table for common lookalikes",
+      "html": "<table><caption>Lookalike pairs and the test that splits them</caption><thead><tr><th>What you see</th><th>Harmless reading</th><th>Damage reading</th><th>Deciding test</th></tr></thead><tbody><tr><td>Slow drift on the absolute channel</td><td>Outside magnetite or temperature drift</td><td>Even thinning over a long length</td><td>Compare with reference; one IRIS pass</td></tr><tr><td>Short spike at mid-span</td><td>Iron fragment in the bore</td><td>Pit</td><td>Flush, rescan, compare position</td></tr><tr><td>Residue at a baffle after mixing</td><td>Packed or worn baffle</td><td>Fretting wear of the tube</td><td>Raw channels, then array probe or IRIS</td></tr><tr><td>Large signal just above the lower tubesheet</td><td>Sludge pile</td><td>Pitting or cracking beneath the sludge</td><td>Rotating or array probe</td></tr><tr><td>Noisy band along the tube</td><td>Rough inside scale, wobble</td><td>General pitting</td><td>Re-clean, correct probe size, borescope</td></tr><tr><td>Signal in the same clock position in many tubes</td><td>Manufacturing mark or seam</td><td>Grooving from settled water</td><td>Baseline data; array or borescope</td></tr></tbody></table><p>Read the table both ways. For every entry in the harmless column, there is a damage twin at the same location. That is why a note saying “deposit signal, no action” is weak unless it names the test used to decide.</p>"
+    },
+    {
+      "heading": "Remote field and IRIS have their own false friends",
+      "html": "<p>Remote field testing works on carbon steel, where magnetic material is the tube itself. Magnetic scale, iron fines and stray magnetism shift both phase and log amplitude. A local gain in magnetic material can look like thicker wall and cancel real loss next to it. Changes in the steel’s permeability from tube to tube do something similar. ASTM E2096 tells users to take care that the nominal reference is a length free of damage. Add to that: free of deposit as well.</p><p>IRIS shows a cross-section, which makes it feel certain. Yet lumps of scale give an extra echo, bonded scale may be counted as wall, and lost echoes leave blank patches. Eddyfi lists deposits and fins among the causes of false signals and says a through-wall defect looks like missing data. So a blank patch may be dirt, a steep pit side or a hole. Repeat the pass at lower speed after flushing. If the blank stays at the same axial and clock position, treat it as damage until viewed another way.</p>"
+    },
+    {
+      "heading": "Worked example: one call taken through the steps",
+      "html": "<p>Example: the figures are illustrative and invented to show the reasoning. The tube is 19.05 mm outside diameter, 1.65 mm wall, admiralty brass, with cooling water inside.</p><ol><li>First pass: a 40 mm long signal, 1.9 m from the inlet, 60 mm away from the nearest baffle. The depth curve gives 45 percent, outside origin.</li><li>Channel check: clear at low frequency, very weak at the highest one. This fits something outside, either loss or a conductive deposit.</li><li>History: nothing at this place four years ago.</li><li>Neighbours: seven tubes in the same corner show similar signals. A shared deposit is possible, as is shared steam-side attack.</li><li>Bore re-cleaned and rescanned: no change, which rules out inside dirt.</li><li>IRIS on three of the eight: wall 1.63 mm, 1.60 mm and 1.10 mm.</li></ol><p>Now do the sums. The first two lost (1.65 − 1.63) ÷ 1.65 = 1 percent and 3 percent, within normal tolerance. The third lost (1.65 − 1.10) ÷ 1.65 = 33 percent. So the deposit is real and there is attack under it on at least one tube. The eddy current depth is wrong for all three, and the group cannot be sorted by signal alone. The sound response is to measure the other five with IRIS and scan the next ring of tubes. Clearing all eight as “deposit” would have left a damaged tube in service.</p>"
+    },
+    {
+      "heading": "When to pull a tube",
+      "html": "<p>Pull a tube when the same doubtful signal affects many tubes, when cracking is possible or when the cause decides the repair. One good specimen can calibrate hundreds of calls. Choose a tube with a clear example, mark its orientation before cutting and protect the deposit from being knocked off. Ask the laboratory for deposit analysis, measured depth at the signal position and the shape of the attack.</p><p>Published work shows why physical checks matter. In the US Steam Generator Group Project, reported as NUREG/CR-5185, tubes from a retired unit were compared with their eddy current calls. Detection of pitting and wastage at the top of the tubesheet approached about 0.9 for defects deeper than 40 percent of the wall, and depth tended to be undersized. That is a study of one retired generator with the equipment of its day. The lesson carries over: call depth and true depth are two separate numbers.</p>"
+    },
+    {
+      "heading": "How to word the report",
+      "html": "<table><caption>Reporting codes that keep the doubt visible</caption><thead><tr><th>Code</th><th>Meaning</th><th>Next action</th></tr></thead><tbody><tr><td>Wall loss, confirmed</td><td>Two methods agree, or specimen measured</td><td>Owner applies plugging limit</td></tr><tr><td>Wall loss, single method</td><td>Flaw behaviour on all relevant channels</td><td>Size with stated uncertainty</td></tr><tr><td>Deposit, confirmed</td><td>Signal gone after cleaning, or wall measured sound</td><td>Track fouling; no plug for this call</td></tr><tr><td>Undetermined</td><td>Tests do not separate the two</td><td>Second method, or owner decides on risk</td></tr><tr><td>Not inspected</td><td>Blocked, unreadable or out of reach</td><td>Show on the map</td></tr></tbody></table><p>Allow “undetermined” to exist. Analysts under time pressure tend to push doubtful calls into one of the tidy boxes, and the reader never learns that there was a question. ASTM E690 takes the cautious line for nonmagnetic tubes: an unexplained indication above the reject level is unacceptable until shown to be nonrelevant.</p><p>Store the raw data, channel list, mix settings and reference scans with the report. At the next opening, an analyst can then replay both campaigns with the same settings. Tie the calls to tube identity using the <a href=\"/guides/tube-identity-plugging-history-campaign-reconciliation\">campaign reconciliation guide</a>, since comparing the wrong tube is another way to invent growth.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can software separate fouling from corrosion automatically?",
+      "a": "It can sort signals by rules and flag patterns. The result depends on the set-up, the reference tubes and the training data. A qualified analyst still has to make the call and be able to explain it."
+    },
+    {
+      "q": "Will a deposit always make loss look worse?",
+      "a": "No. It can enlarge, shrink or hide the flaw signal. Conductive material sitting inside a pit is a known way to reduce its response. That is why a deposit is a reason for more checking."
+    },
+    {
+      "q": "Does a signal that disappears after cleaning mean the tube is sound?",
+      "a": "It means that signal came from what was removed. Check the clean scan at the same position for a smaller signal that the deposit was covering, then report the cleaned result."
+    },
+    {
+      "q": "Why do low-frequency channels show deposits so clearly?",
+      "a": "The field at low frequency reaches through the wall and into the space outside it. Magnetic sludge and support plates there change the coil response, while small inside pits have less influence."
+    },
+    {
+      "q": "Can a borescope settle the question?",
+      "a": "For inside deposits and inside pits, often. It cannot see the outside of the tube or show how much wall is left. Pair it with IRIS where depth matters."
+    },
+    {
+      "q": "How should growth between campaigns be judged?",
+      "a": "Replay the old data with the same channels and sizing curve, confirm the tube number, and allow for probe size and cleaning. A change smaller than the combined sizing uncertainty is not proof of growth."
+    }
+  ],
+  "related": [
+    "/tubes/cleaning-tubes-before-ndt-why-it-decides-everything",
+    "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision",
+    "/guides/tube-identity-plugging-history-campaign-reconciliation"
+  ],
+  "references": [
+    {
+      "label": "Argonne National Laboratory for the US NRC: eddy current characterization of steam generator tube degradation (2007)",
+      "url": "https://www.nrc.gov/docs/ML0900/ML090050406.pdf"
+    },
+    {
+      "label": "NUREG/CR-5185, Steam Generator Group Project, NDE validation",
+      "url": "https://www.osti.gov/servlets/purl/6815145"
+    },
+    {
+      "label": "ASTM E690-25, in situ eddy current examination of nonmagnetic heat exchanger tubes",
+      "url": "https://store.astm.org/e0690-25.html"
+    },
+    {
+      "label": "ASTM E2096/E2096M-22, remote field testing of ferromagnetic heat exchanger tubes",
+      "url": "https://store.astm.org/e2096_e2096m-22.html"
+    },
+    {
+      "label": "Eddyfi application note: IRIS testing of heat exchanger tubes",
+      "url": "https://eddyfi.com/en/appnote/high-performance-iris-testing-of-heat-exchanger-tubes"
+    }
+  ],
+  "queries": [
+    "eddy current deposit signal vs wall loss",
+    "magnetite signal eddy current tube",
+    "false calls heat exchanger tube inspection",
+    "under deposit corrosion eddy current"
+  ]
+}

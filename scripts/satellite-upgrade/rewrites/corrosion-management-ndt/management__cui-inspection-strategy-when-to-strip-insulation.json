@@ -1,0 +1,103 @@
+{
+  "site": "corrosion-management-ndt",
+  "path": "/management/cui-inspection-strategy-when-to-strip-insulation",
+  "title": "CUI Inspection: When to Strip Insulation, When to Screen",
+  "description": "A strip, window or screen decision guide for corrosion under insulation: what each method misses, worked sampling sums, and what to record at the end.",
+  "h1": "CUI Inspection Strategy: When to Strip the Insulation and When to Leave It On",
+  "summary": "Strip insulation where water is known to get in, where the steel has already shown corrosion, or where the pipe is stainless and the worry is cracking. Screen through the jacket where you need to rank long runs of similar pipe. Leave it alone only when the temperature, jacket and coating history all support that choice, and write the reason down.",
+  "offer": "inspection",
+  "handoff": "Bring in an outside crew when scaffold time is short and screening, stripping and thickness work must follow each other on the same access. Agree the strip points, the coating repair and the re-insulation hold point before the first jacket comes off.",
+  "sections": [
+    {
+      "heading": "The decision in one table",
+      "html": "<p>This guide is for the area inspector with a list of insulated lines, a few weeks of scaffold and not enough time to strip everything. Corrosion under insulation (CUI) is outside corrosion of steel, or outside cracking of stainless steel, caused by water held against the metal by insulation. Nobody can see it from the walkway. The job is to decide, point by point, how much jacket has to come off.</p><table><caption>Strip, open a window, screen or defer</caption><thead><tr><th>What is known about the point</th><th>First action</th><th>Why</th></tr></thead><tbody><tr><td>Rust staining, dripping, swollen or sagging jacket</td><td>Strip fully to sound coating on both sides</td><td>The evidence is already there; screening only delays the answer</td></tr><tr><td>Leak history on the same line at a similar detail</td><td>Strip every matching detail</td><td>The same detail will usually have the same water path</td></tr><tr><td>Austenitic stainless steel in a warm, wet service</td><td>Strip and examine the surface for cracks</td><td>Wall-loss screening does not find fine cracks</td></tr><tr><td>Long straight run, jacket sound, no history</td><td>Screen, then strip the worst indications</td><td>Stripping at random wastes access</td></tr><tr><td>Dead leg, vent, drain or support under insulation</td><td>Strip or open a large window</td><td>Small parts and complex shapes defeat most screening tools</td></tr><tr><td>Always hot and dry, sound jacket, known coating</td><td>Defer with a written reason and a review date</td><td>Risk is low today, but the conditions can change</td></tr></tbody></table><p>The table is a starting order. Site rules and the owner's inspection plan come first.</p>"
+    },
+    {
+      "heading": "Water first, temperature second",
+      "html": "<p>Three things must be present: bare or poorly coated metal, water, and oxygen. Temperature sets the speed and decides whether the water stays. A line that is too cold corrodes slowly. A line that is hot enough all the time boils the water off. The bad middle is warm steel under wet insulation.</p><p>API RP 583 is the recommended practice for corrosion under insulation and fireproofing, and API 570 covers when insulated piping should be considered for it. Both give temperature ranges for carbon steel and for stainless steel. Take the numbers from the edition your site has adopted, because ranges quoted second hand often drop the conditions attached to them.</p><p>The line list temperature is the least reliable input. Check these before a line is ruled out:</p><ul><li><strong>Cycling.</strong> A line that runs at 250 °C for a week and stands idle for a week spends hours in the wet, warm range at every change.</li><li><strong>Dead ends.</strong> A capped branch on a hot header cools along its length. Some part of it is at the wrong temperature.</li><li><strong>Attachments.</strong> A lifting lug or support trunnion on hot pipe acts as a cooling fin. The pipe may be dry while the lug is wet.</li><li><strong>Idle or mothballed plant.</strong> Heat no longer drives the water out.</li><li><strong>Steam or electric tracing.</strong> A tracer leak supplies both water and warmth.</li></ul>"
+    },
+    {
+      "heading": "Where the water gets in, and where it ends up",
+      "html": "<p>These are usually two different places. Water enters at a broken seal high up. It runs down inside the jacket, meets a ring or a low point, and stays. Stripping at the entry point can show clean metal while the damage sits a floor lower.</p><table><caption>Entry points and the matching strip points</caption><thead><tr><th>Entry point</th><th>Where the water travels</th><th>Where to look</th></tr></thead><tbody><tr><td>Failed sealant at a nozzle on a vertical vessel</td><td>Down the shell to the next stiffener or support ring</td><td>Upper side of the ring and the shell just above it</td></tr><tr><td>Jacket seam facing up on a horizontal line</td><td>Round the pipe to the bottom</td><td>Bottom quarter of the pipe, and the low end if the line slopes</td></tr><tr><td>Pipe hanger or clamp cutting through the jacket</td><td>Along the pipe to the nearest sag or elbow</td><td>Under the clamp and at the first low point each side</td></tr><tr><td>Damaged end cap at a flange</td><td>Under the first section of insulation</td><td>First half metre from the flange</td></tr><tr><td>Foot traffic crushing the jacket</td><td>Straight down at the crushed length</td><td>Under and beside the dent, plus the bottom of the pipe</td></tr><tr><td>Old thickness window with a lost plug</td><td>Into the hole itself</td><td>Around the window, which is the inspection's own leak path</td></tr></tbody></table><p>Walk each line with the drawing and a camera before choosing methods. Mark breaks in the jacket, the direction of fall and every ring. An hour here moves more strip points to the right place than any tool does.</p>"
+    },
+    {
+      "heading": "What each screening method sees and misses",
+      "html": "<p>Screening answers \"where should the jacket come off?\" It does not answer \"how much wall is left?\" Keep the two questions apart in the plan and in the report.</p><table><caption>Methods used with insulation in place</caption><thead><tr><th>Method</th><th>What it responds to</th><th>What it can miss</th></tr></thead><tbody><tr><td>Visual walkdown</td><td>Jacket damage, staining, missing seals</td><td>Everything under a sound-looking jacket</td></tr><tr><td>Infrared thermography</td><td>Temperature differences from wet insulation</td><td>Dry insulation over old corrosion; results shift with sun, wind and rain</td></tr><tr><td>Neutron backscatter</td><td>Hydrogen, so mostly water</td><td>Corrosion itself; it finds wet insulation only, and needs source controls</td></tr><tr><td>Pulsed eddy current</td><td>Average wall over a footprint, through jacket and insulation</td><td>Small deep pits; areas next to supports, flanges and nozzles</td></tr><tr><td>Guided wave testing</td><td>Changes in cross-section along a length of pipe</td><td>Small pits, and anything beyond flanges or many fittings; it does not give a thickness</td></tr><tr><td>Profile radiography</td><td>Wall edge and scale on small pipe</td><td>Areas not on the edge of the image; it needs a licensed crew and an exclusion area</td></tr><tr><td>Ultrasonic thickness at windows</td><td>True wall at the probe</td><td>Everything that is not under the window</td></tr></tbody></table><p>No row in that table finds cracks in stainless steel. For that the metal has to be uncovered and cleaned. See the pages on <a href=\"/ndt-methods/guided-wave\">guided wave testing</a> and <a href=\"/ndt-methods/ut-thickness\">ultrasonic thickness measurement</a> for the set-up each one needs.</p>"
+    },
+    {
+      "heading": "Worked example: why an averaged reading looks harmless",
+      "html": "<p>Pulsed eddy current reports one number for a patch of steel under the probe. The patch grows as the insulation gets thicker. Take a simple area average to see the effect. Real tools weight the centre of the patch more, so this is a rough guide only.</p><ul><li>Pipe wall: 9.0 mm. Footprint: a circle 100 mm across.</li><li>Defect: a pit area 40 mm across, with 5.0 mm of wall gone.</li><li>Share of the footprint that is corroded: (40 ÷ 100) squared = 0.16.</li><li>Average loss: 0.16 × 5.0 = 0.8 mm.</li><li>Average wall reported: 9.0 − 0.8 = 8.2 mm, a loss of about 9%.</li></ul><p>The true remaining wall at the pit is 4.0 mm. The screen shows 8.2 mm. A strip rule set at \"20% average loss\" would walk past this point. The figures are illustrative, but the lesson holds: set the trigger low, compare each reading with its neighbours, and treat any dip as a reason to look.</p><p>Ask for a trial on a pipe of your own size with a known defect under the same insulation and jacket. Galvanised jackets, wire mesh and thick insulation can all change what the tool sees.</p>"
+    },
+    {
+      "heading": "Worked example: how many points must come off?",
+      "html": "<p>Suppose a unit has 40 similar support points under insulation. Unknown to anyone, 4 of them are badly corroded. The table shows the chance that a random strip campaign finds none of the four.</p><table><caption>Example: 40 points, 4 corroded, chosen at random</caption><thead><tr><th>Points stripped</th><th>Share of the total</th><th>Chance of finding none of the four</th></tr></thead><tbody><tr><td>4</td><td>10%</td><td>64%</td></tr><tr><td>8</td><td>20%</td><td>39%</td></tr><tr><td>16</td><td>40%</td><td>12%</td></tr></tbody></table><p>Stripping one point in five and finding clean steel sounds comforting. In this example it happens about four times in ten even though damage is there. Random sampling is weak evidence when damage is rare.</p><p>Two changes help more than extra stripping. First, choose points by water path and jacket condition, not by easy access. Second, set an expansion rule before work starts. For example: one point with coating failure and measurable loss means the remaining points of that detail type on that line are opened. Without the rule, the first bad finding becomes a debate on the scaffold.</p>"
+    },
+    {
+      "heading": "Stripping it properly: access, surface and coverage",
+      "html": "<ol><li><strong>Check for asbestos and other hazards.</strong> Old insulation needs a material check and the site's controls before anyone cuts it.</li><li><strong>Agree what is live.</strong> Removing insulation from a hot or cold line changes burn risk, icing and process heat loss. Scale can also be the only thing holding a leak. Heavy scale on a live line is a reason to stop and ask, not to scrape.</li><li><strong>Open enough.</strong> Take off jacket until at least one insulation length of sound coating shows on both sides of the damage.</li><li><strong>Photograph before cleaning.</strong> The wet line, scale and coating tell you where the water sat.</li><li><strong>Clean to the metal.</strong> Scale takes up several times the space of the steel it came from. Judge nothing by its thickness.</li><li><strong>Measure two ways.</strong> Use a pit gauge from sound metal, and ultrasonic thickness from the cleaned surface. A small-tip probe helps on rough steel.</li><li><strong>Scan, do not spot.</strong> Cover the full corroded area and mark the lowest point with its position from a fixed feature.</li></ol><p>On stainless steel, use liquid penetrant or a suitable eddy current method after gentle cleaning. Hard grinding can smear metal over a tight crack. The page on <a href=\"/management/msl-stress-corrosion-cracking-austenitic-stainless\">stress corrosion cracking of stainless steel</a> covers that work.</p>"
+    },
+    {
+      "heading": "From finding to action",
+      "html": "<table><caption>What to do with what was found</caption><thead><tr><th>Finding</th><th>Same-day action</th><th>Follow-up</th></tr></thead><tbody><tr><td>Sound coating, dry insulation</td><td>Restore jacket and seals</td><td>Record as evidence for similar points</td></tr><tr><td>Coating failed, light rust, no measurable loss</td><td>Clean, repair the coating</td><td>Find and close the water path</td></tr><tr><td>Wall loss above the site's reporting limit</td><td>Tell the inspector; protect the area</td><td>Compare with required thickness; expand to matching details</td></tr><tr><td>Loss near or below required thickness</td><td>Stop work on the line and escalate</td><td>Owner's engineer decides on repair, derating or fitness-for-service</td></tr><tr><td>Crack indication on stainless steel</td><td>Do not grind; escalate</td><td>Confirm extent, find the chloride source, engineer decides</td></tr><tr><td>Wet insulation, sound steel</td><td>Remove wet material</td><td>Do not re-cover wet; correct the seal</td></tr></tbody></table><p>Fitness-for-service work to API 579-1 belongs to the owner's engineer. The inspector's part is a clean map of thickness and position that the engineer can use.</p>"
+    },
+    {
+      "heading": "The record that saves the next campaign",
+      "html": "<p>Most CUI programmes lose value here. The strip is done, the pipe is painted and the only record is \"CUI inspection complete\". Five years later no one knows which support was opened.</p><ul><li>Line number, drawing mark and distance from a fixed feature, with a photo that shows both.</li><li>Length and clock position uncovered, and what stayed covered.</li><li>Jacket, sealant, insulation type and whether it was wet.</li><li>Coating type if known, and its condition.</li><li>Lowest thickness, the grid around it, and pit depths.</li><li>Water path found, and how it was closed.</li><li>New coating, new insulation, and who accepted them before the jacket went back.</li><li>Reason for any planned point that was not opened.</li></ul><p>That last item matters most. A skipped point should show as skipped, not vanish into a completed job. The <a href=\"/management/cui-strategy\">CUI strategy page</a> and the <a href=\"/types/cui\">CUI damage page</a> show where this record fits in the wider plan.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does all insulation have to be removed to inspect for CUI?",
+      "a": "No. Screening and small openings can rank long runs of pipe. Full removal is still needed at details that defeat screening, where damage is already suspected, and where cracking of stainless steel is the concern."
+    },
+    {
+      "q": "Is a dry reading from a moisture survey proof that there is no CUI?",
+      "a": "No. It shows the insulation was dry on that day. Old corrosion can sit under insulation that has since dried out, and a survey after a dry month says little about the wet season."
+    },
+    {
+      "q": "Which points should be opened first?",
+      "a": "Start with visible jacket damage, low points, support rings, dead legs, clamps and lines that cycle in temperature. Add any detail type that has already leaked or lost wall elsewhere on the site."
+    },
+    {
+      "q": "Can insulation be stripped while the line is running?",
+      "a": "Often, but only under the site's own controls. Heat, cold, burn hazard, asbestos and the chance that scale is holding back a leak all need checking first. Heavy scale on a live line calls for an engineer's view."
+    },
+    {
+      "q": "Do inspection windows help or harm?",
+      "a": "Both. They give a repeatable place for thickness readings. They also let water in when a plug is lost, and they only show the wall at the window. Check the plugs on every walkdown."
+    },
+    {
+      "q": "What should be done if stripped points are all clean?",
+      "a": "Look at how they were chosen. Clean results at the likeliest wet points are useful evidence. Clean results at easy-to-reach points say little about the rest of the line."
+    }
+  ],
+  "related": [
+    "/management/cui-strategy",
+    "/types/cui",
+    "/ndt-methods/guided-wave",
+    "/management/msl-stress-corrosion-cracking-austenitic-stainless"
+  ],
+  "references": [
+    {
+      "label": "HSE: Corrosion under insulation of plant and pipework (SPC/Technical/General/18)",
+      "url": "https://www.hse.gov.uk/foi/internalops/hid_circs/technical_general/spc_tech_gen_18.htm"
+    },
+    {
+      "label": "API RP 583, Corrosion Under Insulation and Fireproofing: publication notice",
+      "url": "https://www.api.org/~/media/files/publications/whats%20new/583%20e1%20pa.pdf"
+    },
+    {
+      "label": "HOIS-G-023: Guidance for CUI inspection, issue 2",
+      "url": "https://esrtechnology.com/wp-content/uploads/2023/12/HOIS-G-023-HOIS-OGTC-Guidance-for-CUI-inspection-Issue-2.pdf"
+    },
+    {
+      "label": "Purdue University P2SAC: Corrosion under insulation research report",
+      "url": "https://engineering.purdue.edu/P2SAC/presentations/documents/Corrosion%20under%20insulation%20-%20597%20reearch%20report.pdf"
+    }
+  ],
+  "queries": [
+    "when to strip insulation for cui inspection",
+    "cui inspection strategy",
+    "corrosion under insulation screening methods"
+  ]
+}

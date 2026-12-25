@@ -18,12 +18,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Inline UT on Tube Mills: What Production Defect Detection Actually Catches</div>
           <div className="mt-2 text-sm text-gray-600">Inline UT on Tube Mills: What Production Defect Detection Actually Catches</div>
         </a>
-        <a href="/practices/casting-radiography-acceptance-by-grade" className="block p-4 bg-white border border-gray-200 rounded hover:border-zinc-500 hover:shadow transition">
+        <a href="/practices/magnetic-particle-on-castings-fluorescent-vs-dry" className="block p-4 bg-white border border-gray-200 rounded hover:border-zinc-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-zinc-600">2025-02-15</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Casting Radiography Acceptance by Grade: ASTM E446 vs E186 vs E280</div>
           <div className="mt-2 text-sm text-gray-600">Casting Radiography Acceptance by Grade: ASTM E446 vs E186 vs E280</div>
         </a>
-        <a href="/practices/supplier-quality-audit-ndt-shop" className="block p-4 bg-white border border-gray-200 rounded hover:border-zinc-500 hover:shadow transition">
+        <a href="/practices/first-article-inspection-fai-with-ndt-integration" className="block p-4 bg-white border border-gray-200 rounded hover:border-zinc-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-zinc-600">2025-07-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Supplier Quality Audit of an NDT Shop: A 50-Item Checklist</div>
           <div className="mt-2 text-sm text-gray-600">Supplier Quality Audit of an NDT Shop: A 50-Item Checklist</div>
@@ -33,12 +33,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Additive Manufactured Parts NDT: CT vs UT vs PAUT for AM Inspection</div>
           <div className="mt-2 text-sm text-gray-600">Additive Manufactured Parts NDT: CT vs UT vs PAUT for AM Inspection</div>
         </a>
-        <a href="/practices/in-process-quality-control-vs-final-ndt-trade-offs" className="block p-4 bg-white border border-gray-200 rounded hover:border-zinc-500 hover:shadow transition">
+        <a href="/practices/inline-ut-on-tube-mills-defect-detection" className="block p-4 bg-white border border-gray-200 rounded hover:border-zinc-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-zinc-600">2026-04-23</div>
           <div className="mt-1 text-base font-semibold text-gray-900">In-Process Quality Control vs Final NDT: Where to Spend the Budget</div>
           <div className="mt-2 text-sm text-gray-600">In-Process Quality Control vs Final NDT: Where to Spend the Budget</div>
         </a>
-        <a href="/practices/forging-ndt-acceptance-criteria-by-grade" className="block p-4 bg-white border border-gray-200 rounded hover:border-zinc-500 hover:shadow transition">
+        <a href="/practices/phased-array-ut-on-thick-wall-monobloc-forgings" className="block p-4 bg-white border border-gray-200 rounded hover:border-zinc-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-zinc-600">2025-05-28</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Forging NDT Acceptance Criteria by Grade and Service</div>
           <div className="mt-2 text-sm text-gray-600">Forging NDT Acceptance Criteria by Grade and Service</div>
@@ -48,7 +48,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Phased Array UT on Thick-Wall Monobloc Forgings</div>
           <div className="mt-2 text-sm text-gray-600">Phased Array UT on Thick-Wall Monobloc Forgings</div>
         </a>
-        <a href="/practices/plate-mill-ndt-screening-during-rolling" className="block p-4 bg-white border border-gray-200 rounded hover:border-zinc-500 hover:shadow transition">
+        <a href="/practices/inline-ut-on-tube-mills-defect-detection" className="block p-4 bg-white border border-gray-200 rounded hover:border-zinc-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-zinc-600">2025-12-06</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Plate Mill NDT Screening During Hot Rolling</div>
           <div className="mt-2 text-sm text-gray-600">Plate Mill NDT Screening During Hot Rolling</div>

@@ -28,17 +28,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">LNG Piping Weld Acceptance Criteria: ASME B31.3 in Cold Service</div>
           <div className="mt-2 text-sm text-gray-600">LNG Piping Weld Acceptance Criteria: ASME B31.3 in Cold Service</div>
         </a>
-        <a href="/guides/small-scale-lng-asset-integrity-program" className="block p-4 bg-white border border-gray-200 rounded hover:border-sky-500 hover:shadow transition">
+        <a href="/guides" className="block p-4 bg-white border border-gray-200 rounded hover:border-sky-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-sky-600">2025-11-21</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Small-Scale LNG Asset Integrity: Building a Program Without Refinery Resources</div>
           <div className="mt-2 text-sm text-gray-600">Small-Scale LNG Asset Integrity: Building a Program Without Refinery Resources</div>
         </a>
-        <a href="/guides/bog-compressor-inspection-and-monitoring" className="block p-4 bg-white border border-gray-200 rounded hover:border-sky-500 hover:shadow transition">
+        <a href="/guides" className="block p-4 bg-white border border-gray-200 rounded hover:border-sky-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-sky-600">2026-04-09</div>
           <div className="mt-1 text-base font-semibold text-gray-900">BOG Compressor Inspection and Vibration Monitoring on LNG Trains</div>
           <div className="mt-2 text-sm text-gray-600">BOG Compressor Inspection and Vibration Monitoring on LNG Trains</div>
         </a>
-        <a href="/guides/lng-storage-tank-roof-inspection-from-inside-and-outside" className="block p-4 bg-white border border-gray-200 rounded hover:border-sky-500 hover:shadow transition">
+        <a href="/guides/cryogenic-tank-inspection-9-percent-nickel-steel" className="block p-4 bg-white border border-gray-200 rounded hover:border-sky-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-sky-600">2025-05-19</div>
           <div className="mt-1 text-base font-semibold text-gray-900">LNG Storage Tank Roof Inspection From Inside and Outside</div>
           <div className="mt-2 text-sm text-gray-600">LNG Storage Tank Roof Inspection From Inside and Outside</div>
@@ -53,12 +53,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">LNG Trailer and ISO-Tainer Inspection Checklist</div>
           <div className="mt-2 text-sm text-gray-600">LNG Trailer and ISO-Tainer Inspection Checklist</div>
         </a>
-        <a href="/guides/gravity-base-structure-gbs-lng-inspection-considerations" className="block p-4 bg-white border border-gray-200 rounded hover:border-sky-500 hover:shadow transition">
+        <a href="/guides/cryogenic-tank-inspection-9-percent-nickel-steel" className="block p-4 bg-white border border-gray-200 rounded hover:border-sky-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-sky-600">2026-03-13</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Gravity-Based Structure (GBS) LNG Inspection Considerations</div>
           <div className="mt-2 text-sm text-gray-600">Gravity-Based Structure (GBS) LNG Inspection Considerations</div>
         </a>
-        <a href="/guides/lng-spill-protection-systems-inspection-and-test" className="block p-4 bg-white border border-gray-200 rounded hover:border-sky-500 hover:shadow transition">
+        <a href="/guides" className="block p-4 bg-white border border-gray-200 rounded hover:border-sky-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-sky-600">2026-05-11</div>
           <div className="mt-1 text-base font-semibold text-gray-900">LNG Spill Protection Systems: Inspection and Testing Practice</div>
           <div className="mt-2 text-sm text-gray-600">LNG Spill Protection Systems: Inspection and Testing Practice</div>

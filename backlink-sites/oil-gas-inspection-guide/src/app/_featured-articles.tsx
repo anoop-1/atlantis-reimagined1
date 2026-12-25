@@ -13,17 +13,17 @@ export default function FeaturedArticles() {
         <a href="/sectors" className="text-sm text-amber-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/sectors/upstream-midstream-downstream-inspection-budget-allocation" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/sectors" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2024-10-02</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Upstream vs Midstream vs Downstream: Where Inspection Budget Actually Goes</div>
           <div className="mt-2 text-sm text-gray-600">Upstream vs Midstream vs Downstream: Where Inspection Budget Actually Goes</div>
         </a>
-        <a href="/sectors/crude-oil-storage-tank-inspection-api-653-walkthrough" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/sectors/lease-tank-battery-inspection-program" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-02-25</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Crude Oil Storage Tank Inspection: API 653 Walkthrough</div>
           <div className="mt-2 text-sm text-gray-600">Crude Oil Storage Tank Inspection: API 653 Walkthrough</div>
         </a>
-        <a href="/sectors/gathering-system-pipeline-inspection-cost-effective" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/upstream" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-07-09</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Gathering-System Pipeline Inspection: Cost-Effective Methods</div>
           <div className="mt-2 text-sm text-gray-600">Gathering-System Pipeline Inspection: Cost-Effective Methods</div>
@@ -43,7 +43,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Gas Processing Plant Inspection: Priority Units and Risk-Ranked NDT</div>
           <div className="mt-2 text-sm text-gray-600">Gas Processing Plant Inspection: Priority Units and Risk-Ranked NDT</div>
         </a>
-        <a href="/sectors/subsurface-safety-valve-inspection-essentials" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/sectors/wellhead-inspection-and-pressure-testing" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-08-24</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Subsurface Safety Valve (SSSV) Inspection Essentials</div>
           <div className="mt-2 text-sm text-gray-600">Subsurface Safety Valve (SSSV) Inspection Essentials</div>
@@ -53,7 +53,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Separator and Knock-Out Drum Inspection: Damage Mechanisms to Hunt For</div>
           <div className="mt-2 text-sm text-gray-600">Separator and Knock-Out Drum Inspection: Damage Mechanisms to Hunt For</div>
         </a>
-        <a href="/sectors/midstream-station-yard-inspection-pump-compressor" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/sectors/lact-skid-and-meter-prover-inspection" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2026-03-15</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Midstream Station Yard Inspection: Pumps, Compressors, and Yard Piping</div>
           <div className="mt-2 text-sm text-gray-600">Midstream Station Yard Inspection: Pumps, Compressors, and Yard Piping</div>

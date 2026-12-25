@@ -1,5 +1,108 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/industry/pipeline",
+      "destination": "/industry",
+      "permanent": true
+    },
+    {
+      "source": "/industry/refinery",
+      "destination": "/industry",
+      "permanent": true
+    },
+    {
+      "source": "/management/building-corrosion-management-program-iso-55000",
+      "destination": "/management",
+      "permanent": true
+    },
+    {
+      "source": "/management/cui-strategy",
+      "destination": "/management/cui-inspection-strategy-when-to-strip-insulation",
+      "permanent": true
+    },
+    {
+      "source": "/management/galvanic-corrosion-prevention-design-and-inspection",
+      "destination": "/management",
+      "permanent": true
+    },
+    {
+      "source": "/management/inhibitor-injection-program-effectiveness-monitoring",
+      "destination": "/management/corrosion-rate-vs-thickness-trends-what-the-data-says",
+      "permanent": true
+    },
+    {
+      "source": "/management/ph-monitoring-vs-corrosion-coupons-which-data-trust",
+      "destination": "/management/corrosion-rate-vs-thickness-trends-what-the-data-says",
+      "permanent": true
+    },
+    {
+      "source": "/management/rbi",
+      "destination": "/management",
+      "permanent": true
+    },
+    {
+      "source": "/management/remaining-life",
+      "destination": "/management/corrosion-rate-vs-thickness-trends-what-the-data-says",
+      "permanent": true
+    },
+    {
+      "source": "/management/sweet-vs-sour-corrosion-inspection-program-design",
+      "destination": "/management/microbiologically-influenced-corrosion-mic-detection",
+      "permanent": true
+    },
+    {
+      "source": "/ndt-methods/guided-wave",
+      "destination": "/ndt-methods",
+      "permanent": true
+    },
+    {
+      "source": "/ndt-methods/mfl",
+      "destination": "/ndt-methods",
+      "permanent": true
+    },
+    {
+      "source": "/ndt-methods/ut-thickness",
+      "destination": "/management/corrosion-rate-vs-thickness-trends-what-the-data-says",
+      "permanent": true
+    },
+    {
+      "source": "/standards/nace",
+      "destination": "/standards",
+      "permanent": true
+    },
+    {
+      "source": "/types/cui",
+      "destination": "/management/cui-inspection-strategy-when-to-strip-insulation",
+      "permanent": true
+    },
+    {
+      "source": "/types/erosion",
+      "destination": "/management/erosion-corrosion-vs-flow-accelerated-corrosion",
+      "permanent": true
+    },
+    {
+      "source": "/types/mic",
+      "destination": "/management/microbiologically-influenced-corrosion-mic-detection",
+      "permanent": true
+    },
+    {
+      "source": "/types/pitting",
+      "destination": "/types",
+      "permanent": true
+    },
+    {
+      "source": "/types/scc",
+      "destination": "/management/msl-stress-corrosion-cracking-austenitic-stainless",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

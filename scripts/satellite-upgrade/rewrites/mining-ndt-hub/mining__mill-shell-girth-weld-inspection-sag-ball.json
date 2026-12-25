@@ -1,0 +1,103 @@
+{
+ "site": "mining-ndt-hub",
+ "path": "/mining/mill-shell-girth-weld-inspection-sag-ball",
+ "title": "Mill Shell Girth Weld Inspection for SAG and Ball Mills",
+ "description": "How to inspect SAG and ball mill shell girth welds: where fatigue cracks start, outside and inside access, UT probe angles, wash checks and what to record.",
+ "h1": "Mill Shell Girth Weld Inspection on SAG and Ball Mills",
+ "summary": "Inspect the shell-to-head and shell-to-flange girth welds first, because bending and stiffness changes meet there. Use magnetic particle testing on the outside weld toes, angle-beam ultrasonics from outside for cracks starting under the liners, and straight-beam readings beside the weld for slurry wash. Mark every result by angle around the shell so it can be found again.",
+ "offer": "inspection",
+ "handoff": "Call in an ultrasonic weld team when cracks may start on the liner side, or when a known crack needs its height for an engineer. Ask for a written scan plan and a calibration block of matching thickness before the shutdown date is fixed.",
+ "sections": [
+  {
+   "heading": "Which welds to test, and with what",
+   "html": "<p>You are the reliability engineer with a mill stopping for a reline. You have a few shifts, one side of the shell in reach, and a question from the plant manager: is the shell cracked? Put the time here, in this order.</p> <table><caption>Weld priority for a fabricated mill shell</caption><thead><tr><th>Order</th><th>Weld or area</th><th>First test</th><th>Second test</th></tr></thead><tbody> <tr><td>1</td><td>Shell to end plate or end flange, feed and discharge</td><td>MT on the outside toe, full circle</td><td>Angle-beam UT for the inside toe and root</td></tr> <tr><td>2</td><td>Any girth weld already repaired</td><td>MT plus UT over the repair and 300 mm beyond each end</td><td>Compare with the repair map</td></tr> <tr><td>3</td><td>Mid-shell girth welds and their crossings with long seams</td><td>MT at crossings</td><td>UT sample, then extend if anything is found</td></tr> <tr><td>4</td><td>Shell plate beside welds and around bolt holes</td><td>Straight-beam UT for wash</td><td>Close visual when liners are off</td></tr></tbody></table> <p>The reason for order one is not only tradition. A Brazilian conference paper modelled an industrial ball mill, checked the model with strain gauges on the running shell, and found the two shell-to-end-plate welds to be the critical ones. The cracks had been expected at the weld toe. Your mill may differ, so ask the manufacturer for its stress plot and adjust the order.</p>"
+  },
+  {
+   "heading": "What a girth weld goes through on each turn",
+   "html": "<p>A mill shell is a rotating beam. It hangs between two bearings, carries liners, ore, balls and water, and turns under that load. A point on the shell is pulled when it is at the bottom and squeezed when it is at the top. Each full turn is therefore at least one stress cycle, and the shape of the cycle is made more uneven by the charge lying to one side.</p> <p>The number of turns is what makes small flaws matter. Take a mill at 10 revolutions per minute, running 92 per cent of the year. These numbers are an example only.</p> <ul><li>10 × 60 = 600 turns an hour</li><li>600 × 24 = 14,400 turns a day</li><li>14,400 × 365 × 0.92 = 4,835,520 turns a year</li></ul> <p>Nearly five million cycles a year puts the shell in the long-life part of the fatigue curve. A technical review of large mill shells explains that nominal stress is the right input for weld fatigue curves, that cast heads and trunnions need their own curves, and that mean stress matters at long life. It also points to ultrasonics for discontinuities between weld passes and to radiography for shrinkage in castings.</p> <p>Changes in duty count too. In the Brazilian study a change from overflow to grate discharge, together with new rubber liners, raised the calculated stress range at one end weld from 66 to 87 megapascals. If your mill has a new liner design, a higher ball charge or a faster drive, last decade's clean report was written for a different load.</p>"
+  },
+  {
+   "heading": "How girth welds crack in service",
+   "html": "<p>Three patterns cover most of what an inspector meets.</p> <p><strong>Toe crack on the outside.</strong> It starts where the weld cap meets the plate, runs round the shell, and may appear as several short cracks on slightly different levels that later join. It is open to MT.</p> <p><strong>Crack from the liner side.</strong> It begins at the inside toe or at a wash groove beside the weld. Nothing shows outside until it is deep or until slurry weeps. Only UT from outside, or a direct look with liners off, will find it early.</p> <p><strong>Growth from a welding flaw.</strong> Lack of fusion or trapped slag inside the joint can grow in both directions. Old records from the fabricator help here, since a flaw that was accepted at build is a different case from one that is new.</p> <p>The end stage is quick. The same Brazilian paper concluded that cracks which had gone through the wall grow fast and that brittle fracture then becomes the likely failure, while part-depth cracks were more likely to end in plastic collapse. The practical meaning is that a slurry weep on a girth weld is a reason to stop and test, not a housekeeping note.</p>"
+  },
+  {
+   "heading": "Outside access: what can be done with the liners in",
+   "html": "<p>A good part of the job needs no reline. With the mill isolated and the guards off, the outside of most girth welds can be reached by turning the shell in steps.</p> <ol><li>Agree the isolation with operations. The mill must not move while people touch it, and the charge must be at rest at the bottom. An off-centre charge can roll the shell back when the brake is released.</li><li>Divide the circle into sectors. Twelve sectors of 30 degrees are common. Use the liner bolt rows as permanent landmarks.</li><li>Inch the mill so that the work area is at a comfortable height, then isolate again. Repeat this each time. The inching plan is often the longest task of the shift.</li><li>Clean the weld and a band on each side wide enough for the ultrasonic probe to travel.</li><li>Test MT first, then UT, so that any grinding of the cap is finished before the probe goes on.</li></ol> <p>The ring gear, its flange and the guard hide part of one end weld. Write that length down as untested instead of leaving it out of the report. Lagging, sound covers and old lifting lugs cause the same problem in a smaller way.</p>"
+  },
+  {
+   "heading": "Ultrasonic scan set-up on thick shell plate",
+   "html": "<p>Angle-beam shear waves are sent from the plate beside the weld. The first leg reaches the inside surface; the second leg comes back up through the weld. The distance the probe needs depends on plate thickness and angle.</p> <table><caption>Example: probe distance for 75 mm plate, flat-plate geometry</caption><thead><tr><th>Beam angle</th><th>Surface distance to reach the inside face</th><th>Sound path, one leg</th><th>Surface distance for two legs</th></tr></thead><tbody> <tr><td>45°</td><td>75 mm</td><td>106 mm</td><td>150 mm</td></tr> <tr><td>60°</td><td>130 mm</td><td>150 mm</td><td>260 mm</td></tr> <tr><td>70°</td><td>206 mm</td><td>219 mm</td><td>412 mm</td></tr></tbody></table> <p>The table is thickness multiplied by the tangent of the angle, and thickness divided by its cosine. It shows why a liner bolt head or a flange 150 mm from the weld can block a 60 degree scan of the whole joint. Draw the scan on a full-size section first. If one side is blocked, the drawing will show how much of the weld is only seen from the other side.</p> <p>A few points are peculiar to mills:</p> <ul><li>Rubber backing and slurry packed behind the plate change the back-wall echo strength but not its position.</li><li>Bolt holes give strong corner echoes. Mark their rows on the shell before scanning.</li><li>The inside weld cap was often left as welded. Its shape gives an echo close to where a toe crack would be, so compare several positions along the weld and look for the signal that stands out.</li><li>Cast heads may scatter sound. Try the probe on the casting itself before promising a result there.</li></ul> <p>Phased array lets one probe cover many angles and stores the picture for next year. Time-of-flight diffraction, which measures the arrival of signals from crack tips, is used to size crack height, though it is weak close to the surfaces. Either needs a procedure proved on a block that represents the plate and weld.</p>"
+  },
+  {
+   "heading": "Inside work and slurry wash",
+   "html": "<p>When liners come off, use the chance. Look at the liner-side toe, the plate under joints between liners, and the area round every bolt hole. Slurry that gets behind a liner scours the shell. A Canadian Mining Journal article on wet mills says this wash often goes unseen for long periods, that missing or damaged rubber backing is a common reason, and that wall thickness of head, trunnion or shell can be measured from outside without removing liners.</p> <p>Take straight-beam readings on a grid in the plate next to each girth weld. A coarse grid finds broad thinning. A narrow groove at the weld toe can slip between points, so scan continuously along the toe on both sides wherever the first readings drop.</p> <p>Wash and cracking feed each other. A groove beside the weld reduces section and concentrates stress at the exact place where cracks start. If both are found in the same sector, tell the engineer in one drawing, not in two separate reports.</p> <p>Entry into the mill is confined space work under a suspended or stuck charge hazard, with liners that can fall. The site's entry permit and the reline contractor's method control it. The inspector waits until the area overhead has been declared safe.</p>"
+  },
+  {
+   "heading": "Reading the result and choosing the next step",
+   "html": "<p>Fabrication acceptance tables were written for new welds. They help to describe a flaw, yet they do not say how long a cracked rotating shell can run. That is a fracture and fatigue calculation, and it belongs to the mill's designer or the owner's engineer.</p> <p>What the engineer needs from the inspector is specific: crack length, height, depth below the surface, which toe, angle round the shell, and the measured thickness beside it. With these the options are usually:</p> <ul><li><strong>Grind and blend</strong> a shallow toe crack, then prove by MT that it is gone and by UT how much thickness is left.</li><li><strong>Monitor</strong> a small flaw with a set recheck date and a written stop size.</li><li><strong>Reduce load</strong>, for example ball charge, until the repair window. Finite element work is used to check this.</li><li><strong>Gouge and reweld</strong> to a qualified procedure. The Brazilian mill was repaired by removing the failed welds, laying a new multi-pass weld and applying post-weld heat treatment. Shell distortion and gear alignment have to be controlled during such work.</li></ul> <p>After any weld repair, test on completion and again after a short period back in service. An early second look tells you if the cause is still there.</p>"
+  },
+  {
+   "heading": "The report page that lets you compare years",
+   "html": "<p>Unroll the shell on paper. The horizontal scale is degrees from a punched zero mark; the vertical scale is distance along the mill axis from the feed flange. Draw girth welds, long seams, bolt rows and the manhole. Put each finding on that map.</p> <p>Give positions in millimetres as well. On an example shell of 10.4 m outside diameter, the circumference is 3.1416 × 10.4 = 32.67 m, so one degree is about 91 mm. \"At about four o'clock\" can hide a crack that has grown by half a metre.</p> <p>The rest of the page should hold:</p> <ul><li>mill hours, speed, and tonnes since the last test</li><li>liner type and ball charge at the time</li><li>procedure number, probe, angle, frequency, and calibration block</li><li>lengths of weld not tested, with the reason</li><li>each flaw: start angle, end angle, height, depth, side</li><li>raw phased array files, named by weld and sector</li></ul> <p>If the mill is one of several, use the same map layout for all of them. The bolt side of the shell deserves its own sheet; see <a href=\"/mining/crusher-and-mill-liner-bolt-inspection-strategies\">liner bolt inspection strategies</a>.</p>"
+  },
+  {
+   "heading": "When to look again",
+   "html": "<p>There is no interval in this article because no single number suits a small rubber-lined ball mill and a large SAG mill alike. Build your own from the manufacturer's manual, the calculated stress at the critical welds, the last result and the changes in duty since then.</p> <p>Some events should trigger a test outside the calendar: a slurry weep, a drive trip with a hard restart on a settled charge, a dropped or missing liner that left bare plate, a bearing failure that changed support, or a run above the design charge. Trunnion and gear inspection can share the same stop, since the guards are off and the isolation is in place.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can girth welds be tested without removing the mill liners?",
+   "a": "Largely, yes. Magnetic particle testing covers the outside toes, and angle-beam ultrasonics from the outside plate can look for cracks starting on the liner side. Areas behind the ring gear or blocked by bolts may remain untested and should be listed."
+  },
+  {
+   "q": "Which is more likely to crack, a SAG mill or a ball mill?",
+   "a": "Neither can be ruled out. Cracking depends on stress range, weld detail, wash and load history for the individual shell. Use the designer stress data and your own findings, not the mill type, to set priority."
+  },
+  {
+   "q": "Is radiography useful on a mill shell?",
+   "a": "It can show slag, porosity and some lack of fusion in new or repaired welds. It needs access to both sides, thick plate means long exposures, and people must be kept clear. Tight fatigue cracks can be missed if the beam is not lined up with them, so ultrasonics is the usual choice in service."
+  },
+  {
+   "q": "What does a slurry leak at a weld mean?",
+   "a": "Treat it as a possible through-wall crack until testing shows otherwise. Stop the mill under your site procedure, find the source, and test beyond both ends of the wet area. Slurry can also travel from a loose liner bolt."
+  },
+  {
+   "q": "Do weld acceptance codes decide if a cracked mill can run?",
+   "a": "No. Construction codes judge new workmanship. Continued operation with a crack needs a fracture and fatigue assessment by the mill designer or a qualified engineer using measured flaw size and actual load."
+  },
+  {
+   "q": "How long after a weld repair should the shell be retested?",
+   "a": "Test after the weld has cooled and any delay set in the welding procedure. Then plan an early check at the next suitable stop, because a repair that did not remove the cause can crack again."
+  }
+ ],
+ "related": [
+  "/mining/crusher-and-mill-liner-bolt-inspection-strategies",
+  "/mining/conveyor-pulley-inspection-mt-ut-vt",
+  "/guides/mining-component-inspection-priorities"
+ ],
+ "references": [
+  {
+   "label": "COBEM 2003 paper COB03-0709: fatigue and fracture analysis of a ball mill shell",
+   "url": "https://archive.abcm.org.br/anais/cobem/2003/html/pdf/COB03-0709.pdf"
+  },
+  {
+   "label": "911Metallurgist: Structural analysis of large grinding mill shells",
+   "url": "https://www.911metallurgist.com/blog/structural-analysis-large-grinding-mill-shells/"
+  },
+  {
+   "label": "Canadian Mining Journal: What you don't see can hurt your mill",
+   "url": "https://canadianminingjournal.com/features/what-you-dont-see-can-hurt-your-mill"
+  },
+  {
+   "label": "Metso: What you do not see can hurt your mill",
+   "url": "https://www.metso.com/insights/blog/mining-and-metals/blog-what-you-do-not-see-can-hurt-your-mill/"
+  }
+ ],
+ "queries": [
+  "mill shell girth weld inspection",
+  "sag mill shell cracks",
+  "ball mill shell ultrasonic testing"
+ ],
+ "reviewed": "2026-12-25"
+}

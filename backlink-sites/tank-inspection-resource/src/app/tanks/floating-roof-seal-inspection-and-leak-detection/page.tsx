@@ -119,7 +119,7 @@ export default function ArticlePage() {
 
 <h2>Related on Tank Inspection Resource</h2>
 <ul>
-<li><a href="/tanks/api-653-out-of-service-internal-inspection-checklist">API 653 Out-of-Service Internal Inspection Checklist</a></li>
+<li><a href="/tanks/soil-side-corrosion-on-tank-floors-and-detection">API 653 Out-of-Service Internal Inspection Checklist</a></li>
 <li><a href="/tanks/tank-floor-mfl-vs-paut-which-fits-the-job">Tank Floor MFL vs PAUT: Which Method Fits the Job?</a></li>
 </ul>
 ` }} />

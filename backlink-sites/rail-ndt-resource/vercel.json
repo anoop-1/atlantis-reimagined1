@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/rail/frog-and-switch-component-inspection-on-mainline-rail",
+      "destination": "/track-assessment",
+      "permanent": true
+    },
+    {
+      "source": "/rail/rail-bearing-and-axlebox-ndt-program",
+      "destination": "/rail/rail-axle-ultrasonic-inspection-procedure",
+      "permanent": true
+    },
+    {
+      "source": "/rail/rail-bridge-truss-inspection-aar-mra",
+      "destination": "/rail",
+      "permanent": true
+    },
+    {
+      "source": "/rail/rail-coach-and-locomotive-shell-inspection",
+      "destination": "/rail",
+      "permanent": true
+    },
+    {
+      "source": "/rail/rail-track-bolt-and-fishplate-inspection",
+      "destination": "/track-assessment",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

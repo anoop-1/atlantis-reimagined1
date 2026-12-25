@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/case-studies/class-location-changes-mop-and-the-inspector-implications",
+      "destination": "/case-studies",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/crack-management-program-pipeline-asme-b31-8s",
+      "destination": "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/integrity-verification-process-post-spike-hydrotest",
+      "destination": "/case-studies/ili-data-validation-workflow-anomaly-truth-table",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/pipeline-girth-weld-quality-management-eca-strain",
+      "destination": "/case-studies/pipeline-rehabilitation-options-composite-vs-steel-sleeve",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/pipeline-leak-detection-program-design-cpm-vs-extended",
+      "destination": "/case-studies",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/techniques/cfrp-phased-array-vs-thermography-which-finds-disbonds",
+      "destination": "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
+      "permanent": true
+    },
+    {
+      "source": "/techniques/composite-repair-patch-inspection-and-validation",
+      "destination": "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
+      "permanent": true
+    },
+    {
+      "source": "/techniques/pulse-thermography-vs-lock-in-thermography-quick-decision-guide",
+      "destination": "/techniques/shearography-on-composite-pressure-vessels",
+      "permanent": true
+    },
+    {
+      "source": "/techniques/visual-inspection-of-composite-tooling-cure-defects",
+      "destination": "/techniques",
+      "permanent": true
+    },
+    {
+      "source": "/techniques/wind-blade-inspection-from-rope-access-to-drones",
+      "destination": "/techniques/wind-blade-trailing-edge-bond-line-inspection",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

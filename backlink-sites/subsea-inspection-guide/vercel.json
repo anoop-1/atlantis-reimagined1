@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/deepwater/fpso-hull-inspection-program-class-survey-coordination",
+      "destination": "/deepwater",
+      "permanent": true
+    },
+    {
+      "source": "/deepwater/mattress-and-stabilization-cover-inspection-pipelines",
+      "destination": "/deepwater/cathodic-protection-survey-deepwater-cp-monitoring",
+      "permanent": true
+    },
+    {
+      "source": "/deepwater/rov-pilot-handoff-from-vessel-to-onshore-team",
+      "destination": "/deepwater/rov-inspection-class-iii-vs-class-iv-which-tooling",
+      "permanent": true
+    },
+    {
+      "source": "/deepwater/subsea-manifold-anode-program-design",
+      "destination": "/deepwater/cathodic-protection-survey-deepwater-cp-monitoring",
+      "permanent": true
+    },
+    {
+      "source": "/deepwater/subsea-weld-flaw-sizing-with-paut-and-tofd",
+      "destination": "/deepwater/subsea-pipeline-fjellsiganger-inspection-flooded-member",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

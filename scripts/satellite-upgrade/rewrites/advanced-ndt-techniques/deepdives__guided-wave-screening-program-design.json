@@ -1,0 +1,107 @@
+{
+  "site": "advanced-ndt-techniques",
+  "path": "/deepdives/guided-wave-screening-program-design",
+  "title": "Guided Wave Screening Program Design for Pipelines",
+  "description": "Design a guided wave screening program for pipelines: pick suitable segments, space collars, set call levels, verify by direct examination and write the record.",
+  "h1": "Designing a guided wave screening program for long pipelines",
+  "summary": "Build the program around verification, not range. Guided wave testing points to places where pipe cross-section changes; it does not measure remaining wall. Rank segments by threat and suitability, space collars from the achieved range at the required sensitivity, set dead zones aside for another method, and commit in advance to exposing and measuring a planned share of indications.",
+  "offer": "inspection",
+  "handoff": "Ask for specialist support when segments are cased, buried under heavy coating or fall under a pipeline safety rule, and when follow-up wall measurements are needed at called locations. Provide alignment sheets, coating type, wall schedule and past dig results.",
+  "sections": [
+    {
+      "heading": "Begin with the question the screening must answer",
+      "html": "<p>Guided wave testing (GWT) wraps a collar of transducers around a pipe and sends low-frequency sound along the wall in both directions. Anything that alters the amount of steel, or its stiffness, sends part of the wave back. One set-up can look at tens of metres that nobody can touch. That is its value to an integrity engineer planning work on pipe racks, road crossings, wall penetrations and buried sections.</p><p>A sound program question reads like this: where on these 14 crossings is external corrosion likely to be deep enough to need exposing this year? A poor one reads: what is the wall thickness of this line? The first can be answered by screening plus digs. The second needs direct ultrasonic measurement or an in-line tool.</p><p>Decide what a clean result will allow. If it only sets priority, modest sensitivity may do. If it will count as a regulatory assessment, the rule's own requirements govern everything that follows.</p>"
+    },
+    {
+      "heading": "Sort segments by suitability before booking a crew",
+      "html": "<p>Range depends far more on what surrounds the pipe than on the instrument. Sound leaks into soil, concrete and sticky coatings.</p><table><caption>Suitability sort for typical segments</caption><thead><tr><th>Segment</th><th>Prospect</th><th>Planning note</th></tr></thead><tbody><tr><td>Bare or painted pipe on a rack</td><td>Good</td><td>Welded supports and branches will shorten the view</td></tr><tr><td>Insulated line, dry</td><td>Good</td><td>Remove only a short band for the collar</td></tr><tr><td>Fusion-bonded epoxy, buried</td><td>Moderate</td><td>Soil still draws energy out; test one location first</td></tr><tr><td>Coal tar or bitumen wrap</td><td>Poor to moderate</td><td>High loss, and it changes with temperature and age</td></tr><tr><td>Concrete-encased or concrete-coated</td><td>Poor</td><td>Use only for the first stretch at a wall entry</td></tr><tr><td>Cased crossing</td><td>Moderate</td><td>Spacers, end seals and any contact with the casing reflect sound</td></tr><tr><td>Section with many bends and tees</td><td>Poor</td><td>Wave shape distorts at bends; do not interpret past a tee or flange</td></tr></tbody></table><p>Add the threat column yourself. Give priority to segments where external corrosion is plausible and access is hard. GWT has little to say about narrow axial cracks, so drop segments where stress corrosion cracking is the main threat and pick another method.</p>"
+    },
+    {
+      "heading": "Work out how big a five percent call really is",
+      "html": "<p>Sensitivity is quoted as a share of cross-sectional area (CSA), the ring of steel seen when the pipe is cut. Translate that into a defect shape and share it with everyone who will use the results.</p><p><strong>Example.</strong> A pipe of 219.1 mm outside diameter with an 8.18 mm wall has a steel area of π × (219.1 − 8.18) × 8.18 = 5,420 mm². Five percent of it is 271 mm².</p><table><caption>Example: defects on that pipe and their share of CSA</caption><thead><tr><th>Defect</th><th>Area lost</th><th>Share of CSA</th></tr></thead><tbody><tr><td>Patch at half wall depth, 66 mm around the pipe</td><td>270 mm²</td><td>5.0%</td></tr><tr><td>Shallow band, 1 mm deep, 270 mm around</td><td>270 mm²</td><td>5.0%</td></tr><tr><td>Through-wall pit 33 mm wide</td><td>270 mm²</td><td>5.0%</td></tr><tr><td>Through-wall pit 10 mm wide</td><td>82 mm²</td><td>1.5%</td></tr></tbody></table><p>The same sum should be repeated for every pipe size in the program. On a larger pipe the ring of steel is bigger, so a five percent call stands for a much larger absolute loss. A single sensitivity figure across all sizes therefore gives uneven protection, and small lines are screened more finely than large ones.</p><p>The first three send back echoes of broadly similar size. One is trivial, one is serious and one is leaking. The fourth is also a leak and could be missed. No amount of data review will change this; it follows from what the wave responds to.</p><p>Defect length along the pipe also affects the echo, and so does the steepness of its edges. Gradual, smooth thinning reflects weakly. Say in the program document that isolated pitting is a known gap and name the method that covers it.</p>"
+    },
+    {
+      "heading": "Turn attenuation into collar spacing",
+      "html": "<p>Plan spacing from a decibel budget. Take how far the noise lies below a full reflector at the collar, subtract the size of the echo you want, then subtract a margin above noise. What remains is spent on travel, out and back.</p><p><strong>Example (illustrative).</strong> Noise lies 60 dB below a full reflector. A 5 percent change is treated as roughly 26 dB down, which is a simplification; real calibration uses known welds. The margin is 6 dB. That leaves 60 − 26 − 6 = 28 dB.</p><table><caption>Example: one-way reach for a 28 dB budget</caption><thead><tr><th>One-way loss</th><th>Out-and-back loss per metre</th><th>Reach before the budget is used</th></tr></thead><tbody><tr><td>0.1 dB/m</td><td>0.2 dB</td><td>140 m</td></tr><tr><td>0.5 dB/m</td><td>1.0 dB</td><td>28 m</td></tr><tr><td>1.0 dB/m</td><td>2.0 dB</td><td>14 m</td></tr><tr><td>2.0 dB/m</td><td>4.0 dB</td><td>7 m</td></tr></tbody></table><p>Girth welds, bends and supports each use up more. For a 120 m buried run at 0.5 dB/m, one collar covers up to 56 m, 28 each way. After allowing 6 m of overlap, useful coverage is about 50 m, so three positions are needed, not one. A proposal that promises the whole run from a single dig should show its loss figure.</p><p>Let the first location decide the rest. Measure loss from the decay of girth-weld echoes, calculate spacing again, and write a stop rule: if the reach falls below an agreed length, the crew reports back before digging more pits.</p>"
+    },
+    {
+      "heading": "Give the dead zone and the ends to another method",
+      "html": "<p>Close to the collar the receivers are still ringing from the outgoing pulse, and the wave has not settled into its pattern. Nothing there can be read normally. The length depends on frequency, pulse length and equipment, so take it from the actual record.</p><p>Because the pipe is already exposed at the collar, cover that zone with ultrasonic thickness scanning around the full circumference plus visual examination. Where two collars face each other, each can view the other's dead zone if the overlap is long enough.</p><p>There is a similar shadow beyond large reflectors. A flange returns almost everything, which marks the end of the test in that direction. A girth weld hides a small defect that lies directly beside it. List such places with start and end distances, as not assessed.</p><ul><li>Collar zone: hands-on ultrasonic grid.</li><li>Soil-to-air interface: strip the coating and inspect directly, since corrosion favours this line and the coating change itself causes an echo.</li><li>Beyond a tee, flange or second elbow: new collar position.</li><li>Under touching supports: guided wave result plus a close-range method from the side.</li></ul>"
+    },
+    {
+      "heading": "Collect data that can be defended",
+      "html": "<p>Most systems use a torsional wave, which twists the pipe and is little affected by liquid inside. Its basic mode travels near 3,260 m/s at every frequency, so distance is straightforward. At 30 kHz the wavelength is about 109 mm. Compare that with the few millimetres used in weld inspection and the coarse resolution makes sense.</p><ol><li>Run a sweep of several frequencies. Real features persist, while interference patterns come and go.</li><li>Check transducer coupling and balance around the ring before accepting a record.</li><li>Identify known features first: welds, supports, drains, branches. Check their spacing against drawings.</li><li>Set the distance-amplitude curves from girth welds, and record the assumed weld reflection value.</li><li>Look at the symmetrical and non-symmetrical parts of each echo. A weld is mostly symmetrical; a corrosion patch on one side is not.</li><li>Repeat the shot if noise is above the limit written in the procedure.</li></ol><p>Weld caps vary, so a curve based on assumed weld size may be off by several decibels. Where one weld is exposed, measure its cap. When the instrument allows focusing on a suspected distance, use it to estimate how far around the pipe the feature extends.</p>"
+    },
+    {
+      "heading": "Set a call system that leads to action",
+      "html": "<table><caption>Example call categories and responses</caption><thead><tr><th>Category</th><th>Typical evidence</th><th>Planned response</th></tr></thead><tbody><tr><td>A: likely severe</td><td>Strong, clearly one-sided echo at several frequencies</td><td>Expose first; measure the wall fully</td></tr><tr><td>B: probable</td><td>Echo above the call level, one-sided</td><td>Expose within the program period</td></tr><tr><td>C: possible</td><td>Close to noise, or seen at some frequencies only</td><td>Second collar position or sample dig</td></tr><tr><td>Feature</td><td>Matches a drawing item</td><td>Confirm identity; no dig</td></tr><tr><td>Not assessed</td><td>Noise too high, shadow or dead zone</td><td>Assign another method</td></tr></tbody></table><p>These categories are a planning aid, not a severity rating by wall thickness. Do not let a spreadsheet convert category B into a percentage of wall lost.</p><h3>Verify, including places called clean</h3><p>Dig-only-at-calls programs never learn what they miss. Include some locations reported as clear, chosen before results are known. At every dig, record the measured CSA loss, maximum depth, length and position. Compare those with the call.</p><p><strong>Example (invented).</strong> Twelve calls exposed: nine show corrosion, two are clamps and one shows nothing. Four clear locations exposed: three clean, one with a 12 mm wide deep pit. The false-call count is acceptable. The pit is the important result, because it confirms the known blind spot and argues for adding a pitting-sensitive method on that coating type.</p>"
+    },
+    {
+      "heading": "Rules, records and reassessment",
+      "html": "<p>For US gas transmission lines, 49 CFR Part 192 Appendix F sets criteria for integrity assessments that use guided wave ultrasonics. Read the current text for sensitivity, equipment, training, dead zones and follow-up before writing the scope; federal pipeline rules are amended from time to time. Cased crossings have further PHMSA guidance. Elsewhere, the operator's integrity plan and the national regulator decide what the test may count toward.</p><p>The report for each shot should give the collar position from a permanent marker, pipe size and wall, coating, temperature, frequencies, achieved range in each direction at the stated sensitivity, noise level, all features identified, and lengths not assessed. Keep the raw file. Photographs of the collar and pit help the next crew find the same spot.</p><p>Repeating a test at the same place can show change, yet only if coating, temperature and collar placement are similar. Permanently fitted rings remove one of those variables on critical, hard-to-reach pipe. Set the repeat interval from corrosion rate, consequence and direct measurements, with the owner's integrity engineer making that decision.</p><p>When a call is confirmed, measure the damage properly. An encoded scan, as described in the <a href=\"/deepdives/automated-ut-scanner-deployment-2026\">automated scanner site plan</a>, gives the engineer a wall map. For short lengths under pipe supports, compare against <a href=\"/deepdives/electromagnetic-acoustic-transducer-emat-realistic-uses\">shear horizontal wave probes</a>. Then update the segment ranking with what the pit showed, because a program that never changes its ranking is only collecting plots.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How far can guided waves test from one location?",
+      "a": "Tens of metres each way on clean above-ground pipe is common. Heavy bitumen coating or concrete can cut it to a few metres. Use the range achieved on the first shot, at the sensitivity you need."
+    },
+    {
+      "q": "Does it measure wall thickness?",
+      "a": "No. It shows where cross-section changes and gives a rough share of area lost. Depth has to be measured directly at the location, normally with ultrasonic testing."
+    },
+    {
+      "q": "Can it find small deep pits?",
+      "a": "Often not. A 10 mm through-wall hole in a 219 mm pipe with an 8.2 mm wall removes only 1.5 percent of the cross-section, well below a five percent target."
+    },
+    {
+      "q": "Must the line be shut down?",
+      "a": "Usually not. Torsional waves travel in full liquid lines and gas lines. Very hot surfaces, flow noise and vibration can still prevent a good record."
+    },
+    {
+      "q": "How many digs should verify the results?",
+      "a": "There is no universal count. Cover all severe calls, a share of the lesser ones and several clear locations, then increase the number if the first digs disagree with the calls."
+    },
+    {
+      "q": "Is it accepted for regulated pipelines?",
+      "a": "In some cases, under conditions. In the US, check Appendix F to 49 CFR Part 192 for gas transmission lines and confirm any notification duty with the operator's compliance staff."
+    },
+    {
+      "q": "Can the wave pass an elbow?",
+      "a": "One long-radius bend may be passable with reduced confidence beyond it. Treat data after a second bend, a tee or a flange as unsuitable for a clean statement."
+    }
+  ],
+  "related": [
+    "/deepdives/automated-ut-scanner-deployment-2026",
+    "/deepdives/electromagnetic-acoustic-transducer-emat-realistic-uses",
+    "/regions-and-project-planning"
+  ],
+  "references": [
+    {
+      "label": "49 CFR Part 192 Appendix F: criteria for integrity assessments using guided wave ultrasonic testing",
+      "url": "https://www.law.cornell.edu/cfr/text/49/appendix-F_to_part_192"
+    },
+    {
+      "label": "PHMSA: guided wave checklist for cased crossings",
+      "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/docs/technical-resources/pipeline/cased-crossings-and-gwut/59031/guidedwavechecklist110107.pdf"
+    },
+    {
+      "label": "PHMSA: White paper on guided wave",
+      "url": "https://primis-meetings.phmsa.dot.gov/archive/PHMSA_White_Paper_on_Guided_Wave.pdf"
+    },
+    {
+      "label": "TWI: Technical insight on guided wave long range ultrasonic testing",
+      "url": "https://www.twi-global.com/media-and-events/insights/technical-insight-guided-wave-long-range-ultrasonic-testing"
+    },
+    {
+      "label": "Imperial College London: improved guided wave inspection of buried and coated structures",
+      "url": "https://www.imperial.ac.uk/non-destructive-evaluation/research/monitoring/archived-projects/improved-guided-wave-inspection-of-buried-and-coated-structures-/"
+    }
+  ],
+  "queries": [
+    "guided wave testing pipeline program",
+    "guided wave cross sectional area sensitivity",
+    "lrut range coating attenuation",
+    "guided wave dead zone"
+  ]
+}

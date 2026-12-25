@@ -1,0 +1,107 @@
+{
+  "site": "construction-ndt-guide",
+  "path": "/practice/bridge-deck-deterioration-mapping-methods",
+  "title": "Bridge Deck Deterioration Mapping: Which Test Finds What",
+  "description": "How to map delamination, corrosion activity and poor concrete on a bridge deck, set the grid, overlay the maps and turn them into repair areas.",
+  "h1": "Mapping bridge deck deterioration: methods, grids and repair areas",
+  "summary": "No single test maps every kind of bridge deck damage. Sounding, impact-echo and infrared find delamination. Half-cell potential shows where corrosion is likely. Radar shows zones where moisture, chloride or cover makes corrosion more probable. Survey on one shared grid, overlay the layers, core the places where they disagree, and only then draw the repair boundary.",
+  "offer": "reporting",
+  "handoff": "Bring in support when several contractors deliver maps on different grids, or when the owner needs survey layers, cores and repair quantities held in one report that can be compared with the next survey.",
+  "sections": [
+    {
+      "heading": "Match each layer of damage to a test that responds to it",
+      "html": "<p>A bridge engineer planning a deck survey is usually trying to decide between patching, an overlay and replacement. That choice depends on three separate conditions. The steel may be corroding. The concrete above it may have split away from the slab along the plane of the bars, which is delamination. The concrete itself may be weak or cracked. A deck can have one without the others.</p><table><caption>What each deck survey responds to</caption><thead><tr><th>Method</th><th>Responds to</th><th>Does not show</th></tr></thead><tbody><tr><td>Chain drag and hammer sounding</td><td>Shallow separations that ring hollow</td><td>Early or deep delamination; anything under a thick asphalt overlay</td></tr><tr><td>Impact-echo</td><td>Depth of a separation or of the slab bottom</td><td>Corrosion that has not yet cracked the concrete</td></tr><tr><td>Infrared thermography</td><td>Shallow delamination that heats or cools faster than sound deck</td><td>Depth of the defect; anything on a dull, windy or wet day</td></tr><tr><td>Half-cell potential</td><td>Probability that steel is corroding at the time of test</td><td>Rate of corrosion or steel lost</td></tr><tr><td>Electrical resistivity</td><td>How easily corrosion current can flow in the concrete</td><td>Whether corrosion has started</td></tr><tr><td>Ground penetrating radar</td><td>Signal loss at the top bars, cover depth, slab layout</td><td>Delamination as such, unless it is open or water-filled</td></tr><tr><td>Ultrasonic surface waves</td><td>Stiffness of the near-surface concrete</td><td>Bar condition</td></tr></tbody></table><p>The Strategic Highway Research Program compared these techniques in project R06A. Its report, <em>Nondestructive Testing to Identify Concrete Bridge Deck Deterioration</em>, is the reference to read before writing a survey scope.</p>"
+    },
+    {
+      "heading": "How a deck gets from salt to spall",
+      "html": "<p>Chlorides from de-icing salt or sea spray work down through the cover and arrive first at cracks, joints and low-cover areas. Once enough reaches the top mat, the protective film on the steel breaks down. Rust takes up more room than the steel it replaces, so the concrete splits. The split often links bar to bar as a flat sheet. Traffic then breaks the sheet out as a spall.</p><p>This sequence explains why the maps do not match each other. Radar and half-cell can flag an area before there is any separation. Sounding only reacts once the split exists. A repair boundary drawn from sounding alone leaves salty, actively corroding concrete beside the new patch, and that edge often becomes the next failure.</p><ul><li>Look first along expansion joints, drains, kerb lines, construction joints and wheel paths.</li><li>On continuous spans, look at the negative-moment zone over piers, where the top surface is in tension and cracks run across the deck.</li><li>On decks with stay-in-place metal forms, the soffit is hidden, so topside data carries the whole decision.</li></ul>"
+    },
+    {
+      "heading": "Set one grid before anybody unloads equipment",
+      "html": "<p>The most common reason a set of deck maps cannot be used is that each crew chose its own origin. Paint one grid, tie it to a joint and a kerb, and make every method report to it.</p><table><caption>Example: test effort on a deck 30 m long with a 9 m surveyed width (270 m², illustrative)</caption><thead><tr><th>Method</th><th>Spacing</th><th>Count</th></tr></thead><tbody><tr><td>Half-cell potential</td><td>1.5 m × 1.5 m</td><td>21 × 7 = 147 points</td></tr><tr><td>Impact-echo</td><td>0.6 m × 0.6 m</td><td>51 × 16 = 816 points</td></tr><tr><td>Radar, lines along the deck</td><td>0.6 m between lines</td><td>16 lines × 30 m = 480 m of scan</td></tr><tr><td>Chain drag</td><td>Continuous</td><td>270 m² swept, boundaries marked</td></tr></tbody></table><p>Halving the impact-echo spacing to 0.3 m would take the count to 101 × 31, or 3,131 points. Close spacing is best kept for the areas the first pass flags. A delaminated patch smaller than the grid can sit between points and never be tested, so write the smallest patch the survey is meant to find into the scope.</p><p>Radar lines should cross the top bars at close to a right angle. On many decks the top steel is transverse, so lines run with traffic. Check the drawings, because skewed decks differ.</p>"
+    },
+    {
+      "heading": "Impact-echo: turn a frequency into a depth",
+      "html": "<p>A small steel ball or automated tapper strikes the surface. The stress wave bounces between the surface and the first reflector and sets up a resonance. For a plate, thickness is roughly 0.96 times the wave speed divided by twice the peak frequency.</p><table><caption>Example: reading peaks on a 200 mm deck with a measured wave speed of 4,000 m/s</caption><thead><tr><th>Peak frequency</th><th>Calculated depth</th><th>Reading</th></tr></thead><tbody><tr><td>9.6 kHz</td><td>200 mm</td><td>Slab bottom, no split detected</td></tr><tr><td>24 kHz</td><td>80 mm</td><td>Separation near the level of the top bars</td></tr><tr><td>Both peaks present</td><td>200 mm and 80 mm</td><td>Partial separation or edge of a delamination</td></tr><tr><td>Low, 2 to 3 kHz, drum-like</td><td>Formula does not apply</td><td>Shallow, wide delamination flexing like a drum skin</td></tr></tbody></table><p>The last row catches people out. A severe shallow delamination vibrates as a thin plate, and putting its low frequency into the formula returns a depth far greater than the deck. Measure wave speed at a place where the thickness is known from a core or an edge, and repeat it on each pour.</p><p>Impact-echo is slower than sounding, but it does not depend on the ear of the operator, and traffic noise affects it less. Background is on the <a href=\"/methods/impact-echo\">impact-echo method page</a>.</p>"
+    },
+    {
+      "heading": "Half-cell, resistivity and radar: read them as likelihood",
+      "html": "<p>A half-cell survey measures the voltage between the reinforcement and a reference electrode placed on the surface. ASTM C876 sets out the test and how the readings are commonly grouped by likelihood of active corrosion. Take the bands from the edition named in the contract, together with its notes on where they do not apply.</p><ul><li>It needs a wired connection to the steel and proof that the mat is electrically continuous.</li><li>Epoxy-coated bars break that continuity, and the usual interpretation does not hold for them. Galvanised bars shift the readings.</li><li>Asphalt overlays, membranes and sealers insulate the surface.</li><li>Very wet concrete can give strongly negative values because oxygen is short, not because corrosion is fast. Gradients over a short distance say more than one low number.</li></ul><p>Radar is treated the same way. Software picks the strength of the reflection at each top bar, corrects it for bar depth, and contours the result. Weak reflections point to conductive, salty, moist concrete. But deep bars also reflect weakly. A map without depth correction can simply be a cover map in disguise. Ask to see both plots side by side.</p><p>Surface moisture changes radar attenuation from one visit to the next. Survey after a dry spell, note the weather, and compare years with care.</p>"
+    },
+    {
+      "heading": "Infrared works in a window of hours",
+      "html": "<p>Delaminated concrete is separated from the mass of the slab by a thin gap. In morning sun the thin top layer warms faster and shows as a hot patch. After sunset it cools faster and shows cold. Between the two there is a period when the patch and the deck read the same temperature and the defect disappears.</p><table><caption>Conditions to record with every infrared pass</caption><thead><tr><th>Condition</th><th>Why it matters</th></tr></thead><tbody><tr><td>Sun and cloud over the previous hours</td><td>No heating means no contrast</td></tr><tr><td>Wind</td><td>Strips heat from the surface and flattens the difference</td></tr><tr><td>Standing water or damp</td><td>Evaporation cools the deck and hides the pattern</td></tr><tr><td>Shade from barriers, signs, parked plant</td><td>Leaves false cold shapes that move with the sun</td></tr><tr><td>Oil, paint, patches, debris</td><td>Changes how the surface emits heat</td></tr></tbody></table><p>Take ordinary photographs at the same time as the thermal images. Many odd shapes on a thermal map turn out to be a visible stain or a patch of different concrete. The strength of the method is speed: a vehicle-mounted camera can screen a deck with far less lane closure than point tests.</p>"
+    },
+    {
+      "heading": "Overlay the layers and count the areas honestly",
+      "html": "<p>Do not add percentages from different maps. The same square metre may be on both. Work out the overlap first.</p><table><caption>Example: combining two maps on the 270 m² deck (illustrative)</caption><thead><tr><th>Area</th><th>m²</th><th>Share</th></tr></thead><tbody><tr><td>Delaminated by impact-echo</td><td>21.6</td><td>8.0%</td></tr><tr><td>High attenuation by radar</td><td>51.3</td><td>19.0%</td></tr><tr><td>Flagged by both</td><td>14.0</td><td>5.2%</td></tr><tr><td>Delaminated only</td><td>7.6</td><td>2.8%</td></tr><tr><td>Attenuated only</td><td>37.3</td><td>13.8%</td></tr><tr><td>Flagged by either</td><td>58.9</td><td>21.8%</td></tr></tbody></table><p>Adding the first two rows would have claimed 72.9 m². The true footprint is 58.9 m². It is the 37.3 m² of attenuated but still intact deck that shapes the decision. It is not spalling now, yet it may be where patches placed today will fail at the edges.</p><p>Repair quantities are larger again. Contractors cut square boxes, not contour lines, and each box runs past the edge of the unsound concrete. Give the owner both numbers: the measured damage and the squared-off repair area.</p>"
+    },
+    {
+      "heading": "Use cores to settle arguments, not to decorate the report",
+      "html": "<p>Place each core to answer a question. Four kinds of location earn their hole.</p><ol><li>Where all methods agree the deck is bad. It confirms the depth of separation and lets you see the bar.</li><li>Where all methods agree it is good. It provides wave speed, thickness and a background chloride value.</li><li>Where radar is poor and impact-echo is sound. Chloride content by depth shows whether trouble is on its way.</li><li>Where impact-echo is poor and radar looks fine. The split may be from an old overlay bond failure, not corrosion.</li></ol><p>Scan before coring so that the drill misses the bars, the tendons and any conduit. The choice of scanner is covered in <a href=\"/practice/gpr-vs-rebar-locator-when-which\">radar or rebar locator</a>. Log every core against the grid, photograph it wet and dry, and list the agreements and the misses. A map that disagreed with three cores out of ten can still be used, provided the report says so.</p>"
+    },
+    {
+      "heading": "Deliverables that will still be useful in five years",
+      "html": "<ul><li>Raw files for each method, with the grid origin and direction described in words.</li><li>Contour maps at one scale, one north arrow and one colour logic, where the same colour always means worse.</li><li>Threshold values used for each map and the reason they were chosen.</li><li>Weather, surface state and traffic arrangement for each shift.</li><li>A table of cores: position, prediction, finding.</li><li>A list of zones not tested, such as shoulders under stored material.</li></ul><p>Thresholds deserve the most attention. Moving a radar cut-off by a small amount can double the \"poor\" area on the same data. If the next survey uses a different cut-off, the owner will see deterioration that did not happen. Keep the numbers with the map. For the wider inspection setting, see <a href=\"/structural/bridges\">bridge inspection</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is chain dragging still acceptable for bridge decks?",
+      "a": "Yes, for finding developed delamination on bare concrete. It is quick and needs little equipment. It depends on the operator and misses early or deep separation, so pair it with another method when the result drives a rehabilitation choice."
+    },
+    {
+      "q": "Can a deck be mapped through an asphalt overlay?",
+      "a": "Partly. Radar passes through asphalt. Sounding, half-cell and most point tests do not work well unless holes are made or the overlay is removed. Overlay debonding can also be mistaken for deck delamination."
+    },
+    {
+      "q": "Which method predicts future deterioration?",
+      "a": "None predicts it alone. Half-cell, resistivity, chloride profiles and radar attenuation describe conditions that favour corrosion. Repeating the same survey at the same grid gives a trend, which is more useful than a single map."
+    },
+    {
+      "q": "How many cores does a deck survey need?",
+      "a": "There is no universal number. Take enough to test each category on the map: agreed bad, agreed good, and each type of disagreement. The owner’s specification may set a minimum."
+    },
+    {
+      "q": "Why do radar and sounding maps look so different?",
+      "a": "They measure different things. Radar reacts to moisture, chloride and cover depth. Sounding reacts to a physical gap. Early in a deck’s decline radar may show wide areas while sounding shows almost nothing."
+    },
+    {
+      "q": "Can the survey be done without closing the bridge?",
+      "a": "Vehicle-mounted radar and infrared can run at reduced or traffic speed on many decks. Contact tests need lane closures. A common plan is a fast screening pass followed by short closures over flagged areas."
+    }
+  ],
+  "related": [
+    "/structural/bridges",
+    "/methods/impact-echo",
+    "/practice/gpr-vs-rebar-locator-when-which"
+  ],
+  "references": [
+    {
+      "label": "Transportation Research Board: Nondestructive Testing to Identify Concrete Bridge Deck Deterioration",
+      "url": "https://www.trb.org/Main/Blurbs/167278.aspx"
+    },
+    {
+      "label": "National Academies Press: SHRP 2 bridge deck report, online edition",
+      "url": "https://www.nap.edu/read/22771/chapter/1"
+    },
+    {
+      "label": "AASHTO SHRP2: R06A fact sheet",
+      "url": "https://shrp2.transportation.org/Documents/Renewal/R06A_SHRP2_Factsheet.pdf"
+    },
+    {
+      "label": "FHWA InfoTechnology: GPR for delamination and corrosion in bridges",
+      "url": "https://infotechnology.fhwa.dot.gov/?p=94"
+    },
+    {
+      "label": "ASTM C876 half-cell potential test, 1991 (R1999) edition, teaching copy at KFUPM",
+      "url": "https://faculty.kfupm.edu.sa/ce/sud/Teaching/CE%20401-112/C%20876%20-%2091%20R99.pdf"
+    }
+  ],
+  "queries": [
+    "bridge deck delamination survey methods",
+    "bridge deck ndt mapping",
+    "impact echo vs gpr bridge deck",
+    "half cell potential bridge deck survey"
+  ]
+}

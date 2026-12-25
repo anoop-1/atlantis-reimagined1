@@ -115,7 +115,7 @@ export default function ArticlePage() {
 
 <h2>Related on Aerospace NDT Standards</h2>
 <ul>
-<li><a href="/standards/composite-aircraft-structure-ndt-cfrp-inspection">Composite Aircraft Structure NDT: CFRP Inspection Methods</a></li>
+<li><a href="/applications">Composite Aircraft Structure NDT: CFRP Inspection Methods</a></li>
 <li><a href="/standards/engine-disk-bore-inspection-eddy-current-array">Engine Disk Bore Inspection: Eddy Current Array in Aero Engines</a></li>
 </ul>
 ` }} />

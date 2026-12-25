@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     locale: 'en_US',
     publishedTime: "2025-06-19",
     modifiedTime: "2025-06-19",
-    authors: ["Marcus Ibe, Materials & Corrosion Engineer"],
   },
 };
 
@@ -24,8 +23,9 @@ const jsonLd = {
   "headline": "Visualizing Corrosion & Coating Condition in a Digital Twin",
   "description": "How 3D digital twins turn DFT, holiday testing, and CP survey data into a color-mapped, RBI-linked visual model of asset corrosion risk.",
   "author": {
-    "@type": "Person",
-    "name": "Marcus Ibe, Materials & Corrosion Engineer"
+    "@type": "Organization",
+    "name": "Atlantis NDT",
+    "url": "https://atlantisndt.com"
   },
   "datePublished": "2025-06-19",
   "dateModified": "2025-06-19",
@@ -49,7 +49,7 @@ export default function ArticlePage() {
         <span>Corrosion and Coating Condition in an Asset Digital Twin</span>
       </nav>
       <h1>Corrosion and Coating Condition in an Asset Digital Twin</h1>
-      <p className="text-sm text-gray-500 mb-8">By Marcus Ibe, Materials & Corrosion Engineer &middot; Published 2025-06-19</p>
+      <p className="text-sm text-gray-500 mb-8">Published by Atlantis NDT &middot; Published 2025-06-19</p>
       <div dangerouslySetInnerHTML={{ __html: `<p>Visualizing corrosion and coating condition in a digital twin means overlaying dry film thickness, holiday testing, wall thickness, and cathodic protection survey data directly onto a 3D model of the asset, so an engineer can see at a glance where coating breakdown, corrosion under insulation, or falling CP potentials are concentrated, rather than reading the same information from a stack of tabular inspection reports. For tank farms, pipeline networks, and process units where corrosion is the dominant degradation mechanism, that spatial context turns raw inspection data into an intuitive risk picture.</p>
 
 <h2>Why Tables Fail to Communicate Corrosion Risk</h2>

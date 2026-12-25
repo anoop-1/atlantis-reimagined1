@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/damage-question-to-examination-scope",
@@ -31,16 +31,6 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/processes/crude-furnace-tube-inspection-laser-and-paut",
-    "title": "Crude Furnace Tube Inspection With Laser Profilometry and PAUT",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/processes/fcc-unit-inspection-priority-equipment-and-damage-mechanisms",
-    "title": "FCC Unit Inspection: Priority Equipment and Damage Mechanisms",
-    "group": "Subject resources"
-  },
-  {
     "href": "/processes/high-temperature-hydrogen-attack-htha-inspection-strategy",
     "title": "High Temperature Hydrogen Attack (HTHA): Inspection Strategy for Refineries",
     "group": "Subject resources"
@@ -56,13 +46,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/processes/naphthenic-acid-corrosion-inspection-strategy",
+    "href": "/processes/sulfidation-corrosion-crude-units-monitoring-program",
     "title": "Naphthenic Acid Corrosion Inspection Strategy for Crude Towers",
     "group": "Subject resources"
   },
   {
     "href": "/processes",
-    "title": "Processing Unit Assessment",
+    "title": "Process unit inspection guides",
     "group": "Subject resources"
   },
   {
@@ -73,21 +63,6 @@ export const resources = [
   {
     "href": "/safety",
     "title": "Safety and Risk Management",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/processes/sru-and-tail-gas-unit-inspection-corrosion-realities",
-    "title": "SRU and Tail Gas Unit Inspection: Corrosion Realities Most Plans Miss",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/processes/sulfidation-corrosion-crude-units-monitoring-program",
-    "title": "Sulfidation Corrosion in Crude Units: Building a Monitoring Program",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/processes/turnaround-inspection-planning-petrochemical-shutdown",
-    "title": "Turnaround Inspection Planning: A Field Guide for Petrochemical Shutdowns",
     "group": "Subject resources"
   },
   {
