@@ -126,9 +126,9 @@
  },
  {
   "slug": "phased-array-ultrasonic-testing-complete-technical-guide",
-  "title": "Phased Array Ultrasonic Testing: Complete Technical Guide [2026]",
+  "title": "Phased Array UT (PAUT): Focal Laws, Scans and Codes",
   "category": "NDT Methods",
-  "metaDescription": "How phased array ultrasonic testing electronically steers beams, its 1-3mm defect-sizing accuracy, equipment needs, and the ASME/API/ASTM st"
+  "metaDescription": "How phased array ultrasonic testing works: focal laws, S-scans and linear scans, encoding, calibration, sizing limits, ASME V Article 4 and "
  },
  {
   "slug": "tofd-inspection-time-of-flight-diffraction-explained",
@@ -150,15 +150,15 @@
  },
  {
   "slug": "magnetic-particle-inspection-procedure-interpretation",
-  "title": "Magnetic Particle Inspection: Procedure & Interpretation [2026]",
+  "title": "MT Procedure and Indication Interpretation Guide",
   "category": "NDT Methods",
-  "metaDescription": "How magnetic particle inspection uses field distortion at discontinuities to reveal cracks in ferromagnetic parts, plus procedure, equipment"
+  "metaDescription": "How an MT procedure is written and followed, and how to interpret indications: relevant, non-relevant and false, linear vs rounded, and code"
  },
  {
   "slug": "liquid-penetrant-inspection-surface-crack-detection-methods",
-  "title": "Liquid Penetrant Inspection: Surface Crack Detection Methods [2026]",
+  "title": "Penetrant Inspection for Surface Cracks: Reading Bleed-Out",
   "category": "NDT Methods",
-  "metaDescription": "How liquid penetrant inspection uses capillary action and developer powder to reveal surface-opening defects on almost any non-porous metal "
+  "metaDescription": "How liquid penetrant finds surface cracks in practice: which cracks it shows, how to read bleed-out, false and non-relevant indications, and"
  },
  {
   "slug": "visual-inspection-and-borescopy-best-practices",
@@ -186,15 +186,15 @@
  },
  {
   "slug": "conventional-ut-vs-phased-array-which-method-to-choose",
-  "title": "Conventional UT vs Phased Array: Which Method to Choose [2026]",
+  "title": "Conventional UT vs Phased Array: Which Should You Use?",
   "category": "NDT Methods",
-  "metaDescription": "Conventional UT versus phased array compared on speed, versatility, data quality, and cost, with clear guidance on routine work versus compl"
+  "metaDescription": "A decision guide to conventional shear-wave UT versus PAUT: code routes, data records, geometry, scan volume, sizing and the cost drivers be"
  },
  {
   "slug": "immersion-ultrasonic-testing-for-complex-components",
-  "title": "Immersion Ultrasonic Testing for Complex Components [2026]",
+  "title": "Immersion Ultrasonic Testing: Water Path and C-Scans",
   "category": "NDT Methods",
-  "metaDescription": "How immersion ultrasonic testing uses a water couplant to inspect rough surfaces, complex geometries, and small parts that resist convention"
+  "metaDescription": "How immersion and squirter ultrasonic testing work: water path, focused probes, C-scans, ASTM E1001 and AMS-STD-2154, and field options for "
  },
  {
   "slug": "high-frequency-eddy-current-for-thin-wall-inspection",
@@ -720,9 +720,9 @@
  },
  {
   "slug": "weld-inspection-acceptance-criteria-aws-vs-asme",
-  "title": "AWS and ASME Weld Acceptance: Find the Governing Requirement",
+  "title": "AWS D1.1 vs ASME Weld Acceptance Criteria Compared",
   "category": "Inspection Applications",
-  "metaDescription": "Choose weld acceptance criteria from the applicable construction or product requirements, then align the examination procedure and reporting"
+  "metaDescription": "How AWS D1.1 and ASME Section VIII and B31.3 judge weld indications for VT, MT, PT and UT, where each code puts its limits, and how to avoid"
  },
  {
   "slug": "pipe-wall-thickness-inspection-ut-procedures",
@@ -738,9 +738,9 @@
  },
  {
   "slug": "nozzle-inspection-and-stress-concentration-evaluation",
-  "title": "Nozzle Inspection and Stress Concentration Evaluation [2026]",
+  "title": "Nozzle Inspection: NDE of Nozzles, Pads and Welds",
   "category": "Inspection Applications",
-  "metaDescription": "Nozzle inspection guide: stress-concentration risk at nozzle welds, applicable NDE methods per ASME Section V, and when API 579 fitness-for-"
+  "metaDescription": "How nozzles and attachments on vessels and piping are inspected: UT thickness, reinforcing pads and telltale holes, MT and PT of nozzle weld"
  },
  {
   "slug": "flange-face-inspection-and-leakage-assessment",
@@ -984,9 +984,9 @@
  },
  {
   "slug": "chemical-safety-in-penetrant-testing-operations",
-  "title": "Chemical Safety in Penetrant Testing Operations [2026]",
+  "title": "Penetrant Testing Chemical Safety: SDS, Aerosols, UV-A",
   "category": "Safety & Compliance",
-  "metaDescription": "Chemical hazard controls for penetrant testing: ventilation, SDS review, and a respiratory protection program with medical evaluation and fi"
+  "metaDescription": "Chemical safety for penetrant testing: SDS and HazCom, flammable aerosols, ventilation, UV-A eye and skin care, confined spaces, and waste a"
  },
  {
   "slug": "high-temperature-material-handling-safety",

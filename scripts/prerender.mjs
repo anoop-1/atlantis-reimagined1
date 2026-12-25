@@ -106,7 +106,7 @@ import { applyNaKeywordDepth, assertNaKeywordDepthClean, naKeywordStats } from '
 import { applyUsConventionalRoutes, applyUsConventionalHubRoute, assertUsConventionalClean } from './us-conventional-ndt-2026-11.mjs'; // 2026-11-14 owner: 2,000+ word MT/PT/UT city pages across the US + reworded US RT pages (no RT performed in the US)
 import { applyUsIndustryRoutes, applyUsIndustryHubRoute, applyUsIndustryStateHubRoute, assertUsIndustryClean } from './us-industry-ndt-2026-11.mjs'; // 2026-11-17 owner: US MT/PT/UT pages by industry and by job (39 rewritten, 17 new industry, 11 job)
 import { applyApiTrainingRoutes, assertApiTrainingClean } from './api-training-2026-11.mjs'; // 2026-11-28 owner: API 510/570/580/653 self-paced exam-prep course pages (national, USA hub, regions, cities)
-import { applyPageUpgradeRoutes, assertPageUpgradesClean, applyThicknessLinksRoute, thicknessLinkStats, applyFloridaLinksRoute, floridaLinkStats, applyNationalInspectionLinksRoute, nationalInspectionLinkStats } from './page-upgrades-2026-12.mjs'; // 2026-11-30 §91: weak-page + US asset x city rewrites (reviewed records only)
+import { applyPageUpgradeRoutes, assertPageUpgradesClean, applyThicknessLinksRoute, thicknessLinkStats, applyFloridaLinksRoute, floridaLinkStats, applyNationalInspectionLinksRoute, nationalInspectionLinkStats, applyCanadaLinksRoute, canadaLinkStats } from './page-upgrades-2026-12.mjs'; // 2026-11-30 §91: weak-page + US asset x city rewrites (reviewed records only)
 import { applyAuditCwiRoutes, assertAuditCwiClean } from './audit-cwi-2026-11.mjs'; // 2026-11-18 owner: Level III audit-support pages (ASME, NBIC R, maritime class approval, NAS 410 documentation) + 6-day AWS CWI exam-prep pages
 import { applyGeoDepth, assertGeoDepthClean } from './geo-depth-2026-10.mjs'; // 2026-10-24: researched local blocks on earning geo pages
 import { applyNas410City, assertNas410CityClean } from './nas410-city-2026-11.mjs'; // 2026-11-23 §85: SNT-TC-1A vs NAS 410 sections on US aerospace training city pages
@@ -14529,6 +14529,7 @@ routes.forEach(route => {
     }
     route = applyUsConventionalHubRoute(route); // 2026-11-14: MT/PT/UT city directory on state hubs + UT/MT service pages; US radiography note on /radiographic-testing
     route = applyFloridaLinksRoute(route, BUILT_PATHS); // 2026-12-14 §99: Florida pages and hubs link each other
+    route = applyCanadaLinksRoute(route, BUILT_PATHS); // 2026-12-25 §109: Canadian inspection city pages and Canadian hubs link each other
     route = applyNationalInspectionLinksRoute(route, BUILT_PATHS); // 2026-12-18 §101: state API/inspection hubs link their national owner page
     route = applyThicknessLinksRoute(route); // 2026-12-14 §98: UT thickness / corrosion mapping city pages get links from the owner pages, the city's UT/MT/PT pages and the state hub
     route = applyUsIndustryHubRoute(route); // 2026-11-17: UT/MT by industry and job on /ultrasonic-testing and /magnetic-particle-testing
