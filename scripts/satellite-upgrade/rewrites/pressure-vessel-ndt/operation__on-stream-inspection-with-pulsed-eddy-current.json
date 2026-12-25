@@ -22,7 +22,7 @@
   },
   {
    "heading": "What changes the reading apart from corrosion",
-   "html": "<p>Many shapes on a PEC map have nothing to do with metal loss. Mark them on the drawing before the survey so that nobody chases them later.</p><table><caption>False patterns and how to separate them</caption><thead><tr><th>Source</th><th>Effect on the map</th><th>How to check</th></tr></thead><tbody><tr><td>Nozzle, flange or manway close by</td><td>Thicker or unstable readings in a ring</td><td>Stay clear by about a footprint width; use another method there</td></tr><tr><td>Insulation support ring or stiffener</td><td>Straight band of apparent extra thickness</td><td>Compare with the fabrication drawing</td></tr><tr><td>Plate change at a seam</td><td>Step along the weld line</td><td>Measure each plate against its own reference</td></tr><tr><td>Galvanised or steel jacket</td><td>Weaker or distorted signal</td><td>Trial with the same jacket; ask for a suitable probe</td></tr><tr><td>Uneven or crushed insulation</td><td>Footprint changes from point to point</td><td>Record lift-off at each location</td></tr><tr><td>Wire mesh in the insulation</td><td>Extra noise, sometimes a constant offset</td><td>Check the insulation specification</td></tr><tr><td>Probe movement or plant vibration</td><td>Scattered repeat readings</td><td>Hold still, repeat, reject poor signals</td></tr><tr><td>Corrosion product under the jacket</td><td>Lifts the jacket and adds distance</td><td>Open a window at the bulge</td></tr></tbody></table><p>Thick scale does not count as sound steel for PEC in the way that a careless visual check might suggest. It does still disturb lift-off, and magnetic scale can change the signal. Confirm heavy scabbing with the insulation off.</p>"
+   "html": "<p>Many shapes on a PEC map have nothing to do with metal loss. Mark them on the drawing before the survey so that nobody chases them later.</p><table><caption>False patterns and how to separate them</caption><thead><tr><th>Source</th><th>Effect on the map</th><th>How to check</th></tr></thead><tbody><tr><td>Nozzle, flange or manway close by</td><td>Thicker or unstable readings in a ring</td><td>Stay clear by about a footprint width; use another method there</td></tr><tr><td>Insulation support ring or stiffener</td><td>Straight band of apparent extra thickness</td><td>Compare with the fabrication drawing</td></tr><tr><td>Plate change at a seam</td><td>Step along the weld line</td><td>Measure each plate against its own reference</td></tr><tr><td>Galvanised or steel jacket</td><td>Weaker or distorted signal</td><td>Trial with the same jacket; ask for a suitable probe</td></tr><tr><td>Uneven or crushed insulation</td><td>Footprint changes from point to point</td><td>Record lift-off at each location</td></tr><tr><td>Wire mesh in the insulation</td><td>Extra noise, sometimes a constant offset</td><td>Check the insulation specification</td></tr><tr><td>Probe movement or plant vibration</td><td>Scattered repeat readings</td><td>Hold still, repeat, reject poor signals</td></tr><tr><td>Corrosion product under the jacket</td><td>Lifts the jacket and adds distance</td><td>Open a window at the bulge</td></tr></tbody></table><p>Thick rust can look like sound metal to the eye, but it is not read as full steel wall by PEC. It still adds lift-off, and scale that is magnetic can distort the signal. Confirm heavy scabbing with the insulation off.</p>"
   },
   {
    "heading": "Laying out the survey",
@@ -30,7 +30,7 @@
   },
   {
    "heading": "Proving it before relying on it",
-   "html": "<p>ISO 20669 covers pulsed eddy current testing of ferromagnetic metallic components. Name the edition in the scope and ask how the operator’s procedure meets it. A certificate for conventional eddy current testing of tubes does not by itself show experience with this technique.</p><p>Operators should be qualified for this method under the employer’s or a recognised certification scheme, with practice on insulated steel. Review a sample report from an earlier insulated vessel and look for the footprint statement, the rejected signals and the ultrasonic comparison.</p><p>A short site trial settles most doubts. Use a plate of similar steel with machined areas of known depth, placed under the same insulation and jacket. Then open one window on the vessel at a sound area and one at the lowest PEC reading, and compare both with ultrasonic values.</p><ul><li>Write down the smallest damage that was reliably seen, giving diameter and depth together.</li><li>Write down the spread of ten repeat readings on one spot.</li><li>Agree what drop from the reference triggers insulation removal. The number should be larger than the spread and smaller than the loss that worries the inspector.</li></ul>"
+   "html": "<p>ISO 20669 covers pulsed eddy current testing of ferromagnetic metallic components. Its published scope is in-service carbon and low-alloy steel, 3 mm to 65 mm thick, under coatings or insulation up to 200 mm. It excludes cracks and local pitting, and it sets no acceptance criteria. Name the edition in the scope and ask how the operator’s procedure meets it. A certificate for conventional eddy current testing of tubes does not by itself show experience with this technique.</p><p>Operators should be qualified for this method under the employer’s or a recognised certification scheme, with practice on insulated steel. Review a sample report from an earlier insulated vessel and look for the footprint statement, the rejected signals and the ultrasonic comparison.</p><p>A short site trial settles most doubts. Use a plate of similar steel with machined areas of known depth, placed under the same insulation and jacket. Then open one window on the vessel at a sound area and one at the lowest PEC reading, and compare both with ultrasonic values.</p><ul><li>Write down the smallest damage that was reliably seen, giving diameter and depth together.</li><li>Write down the spread of ten repeat readings on one spot.</li><li>Agree what drop from the reference triggers insulation removal. The number should be larger than the spread and smaller than the loss that worries the inspector.</li></ul>"
   },
   {
    "heading": "From PEC result to action",
@@ -90,7 +90,7 @@
    "url": "https://blog.eddyfi.com/en/mitigating-defect-undersizing-in-pulsed-eddy-current-inspection"
   },
   {
-   "label": "University of Strathclyde, Morozov, Dobie and Gachagan (2017), pulsed eddy current study",
+   "label": "Morozov, Dobie and Gachagan (2017), Assessment of corrosion under insulation and engineered temporary wraps using pulsed eddy-current techniques",
    "url": "https://strathprints.strath.ac.uk/id/eprint/65173"
   },
   {
@@ -103,5 +103,6 @@
   "pec corrosion under insulation",
   "pulsed eddy current limitations",
   "on-stream inspection pressure vessel"
- ]
+ ],
+ "reviewed": "2026-12-25"
 }

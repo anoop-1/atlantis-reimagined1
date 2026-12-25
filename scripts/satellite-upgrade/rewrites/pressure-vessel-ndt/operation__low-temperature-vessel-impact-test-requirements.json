@@ -26,7 +26,7 @@
   },
   {
    "heading": "A worked check: 22 mm shell plate at −29 °C",
-   "html": "<p>The example uses a non-normalized SA-516 Grade 70 plate, 22.2 mm (0.875 in.) thick, with a required MDMT of −29 °C (−20 °F). Assume that UG-20(f) does not apply, because the vessel sees controlling cyclic loads.</p><table><caption>Example: following the UCS-66 route (illustrative vessel)</caption><thead><tr><th>Step</th><th>Result</th><th>Exempt at −29 °C?</th></tr></thead><tbody><tr><td>Curve for this condition</td><td>Curve B</td><td>Not yet known</td></tr><tr><td>Curve B at 22.2 mm</td><td>About −5 °C</td><td>No, short by 24 °C</td></tr><tr><td>Voluntary postweld heat treatment credit of 17 °C</td><td>−5 − 17 = −22 °C</td><td>No, short by 7 °C</td></tr><tr><td>Coincident ratio credit</td><td>Only if stress at −29 °C is below the full allowable</td><td>Possible; needs calculation</td></tr><tr><td>Normalized plate instead</td><td>Moves to Curve D</td><td>Read Curve D at 22.2 mm</td></tr><tr><td>Impact test</td><td>UG-84 at −29 °C or colder</td><td>Yes, if all results pass</td></tr></tbody></table><p>The table shows why the choice should be made before plate is ordered. Buying normalized material is a line on the purchase order. Finding the shortfall after rolling means extra test plates, heat treatment or a warmer nameplate.</p><p>If the vessel holds full pressure at the coldest temperature, the ratio is 1 and there is no credit at all. The ratio helps in cases such as a blowdown, where the steel is cold only after pressure has dropped.</p>"
+   "html": "<p>The example uses a non-normalized SA-516 Grade 70 plate, 22.2 mm (0.875 in.) thick, with a required MDMT of −29 °C (−20 °F). Assume that UG-20(f) does not apply, because the vessel sees controlling cyclic loads.</p><table><caption>Example: following the UCS-66 route (illustrative vessel)</caption><thead><tr><th>Step</th><th>Result</th><th>Exempt at −29 °C?</th></tr></thead><tbody><tr><td>Curve for this condition</td><td>Curve B</td><td>Not yet known</td></tr><tr><td>Curve B at 22.2 mm</td><td>Read the figure or table in the edition on the order; at this thickness it is warmer than −29 °C</td><td>No; write down the shortfall in degrees</td></tr><tr><td>Voluntary postweld heat treatment credit of 17 °C</td><td>Curve B temperature minus 17 °C</td><td>Only if the shortfall is 17 °C or less</td></tr><tr><td>Coincident ratio credit</td><td>Only if stress at −29 °C is below the full allowable</td><td>Possible; needs calculation</td></tr><tr><td>Normalized plate instead</td><td>Moves to Curve D, which allows a colder temperature</td><td>Compare the Curve D reading with −29 °C</td></tr><tr><td>Impact test</td><td>UG-84 at −29 °C or colder</td><td>Yes, if all results pass</td></tr></tbody></table><p>No curve temperatures are printed here on purpose. They must come from the code edition that governs the vessel, not from an article. The table shows why the choice should be made before plate is ordered. Buying normalized material is a line on the purchase order. Finding the shortfall after rolling means extra test plates, heat treatment or a warmer nameplate.</p><p>If the vessel holds full pressure at the coldest temperature, the ratio is 1 and there is no credit at all. The ratio helps in cases such as a blowdown, where the steel is cold only after pressure has dropped.</p>"
   },
   {
    "heading": "What the Charpy test involves",
@@ -88,10 +88,6 @@
   {
    "label": "AIChE Center for Chemical Process Safety, Process Safety Beacon, November 2007",
    "url": "https://www.aiche.org/sites/default/files/2007-11-Beacon-English_0.pdf"
-  },
-  {
-   "label": "Eng-Tips forum, impact test requirements of UG-20(f) and UCS-66 (engineers’ discussion)",
-   "url": "https://eng-tips.com/threads/asme-viii-1-impact-test-requirements-of-ug-20-f-and-ucs-66.429812"
   }
  ],
  "queries": [
@@ -99,5 +95,6 @@
   "mdmt pressure vessel",
   "impact test requirements asme section viii",
   "sa-516-70 curve b or d"
- ]
+ ],
+ "reviewed": "2026-12-25"
 }
