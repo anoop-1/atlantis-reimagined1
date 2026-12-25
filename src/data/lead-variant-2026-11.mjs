@@ -54,7 +54,7 @@ const RULES = [
   ['inspection', P(/^\/ndt-inspection-(?!software|management)[a-z-]+$|^\/[a-z-]+-inspection-services$|^\/services\/|^\/industry\/|^\/api-\d+-[a-z]+-inspection-|^\/visual-inspection-|^\/blog\/(?!.*(asme|astm|aws|iso|iacs)-).*(ndt-inspection-cost|corrosion-mapping|pipe-wall-thickness|storage-tank|tank-external|tank-floor|heat-exchanger-tube|heater-tube|pipeline-integrity-inspection|weld-inspection|crack-detection|nozzle-inspection|forging-defect|offshore-platform-inspection|chemical-plant|lng-plant|phased-array|mt-vs-pt|rt-vs-ut|magnetic-particle|penetrant|ultrasonic|eddy-current|tofd|mfl-pipeline)/)],
   ['consulting', P(/^\/api-inspection\//)],
   // Codes and standards guides: readers who need a procedure written or qualified to the code.
-  ['consulting', (p) => /^\/(standards|blog)\//.test(p) && W('asme|aws|b31|astm|nbic|code|codes|standard|standards|section-v|api-(5|6|1)\\d\\d').test(p)],
+  ['consulting', (p) => /^\/(standards|blog)\//.test(p) && W('asme|aws|b31|astm|nbic|code|codes|standard|standards|section-v|api-(5|6|1)\\d\\d|api-1104').test(p)],
 ];
 
 /** @returns {'dt'|'rbi'|'reporting'|'erp'|'consulting'|'practical-ndt'|'training'|'inspection'|null} */
