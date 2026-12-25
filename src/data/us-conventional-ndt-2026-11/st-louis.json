@@ -139,34 +139,6 @@
      "a": "Use the <a href=\"/contact?service=inspection&subject=PT%20inspection%20-%20St.%20Louis%2C%20MO\">quote form</a> with the part list, material, surface condition, governing code and preferred dates. We reply within one business day with a scope and a written quotation."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing St. Louis, MO | UT Alternatives",
-   "description": "Atlantis does not perform radiography in the US. In St. Louis, MO we offer UT as a volumetric alternative, Level III image review and RT theory training.",
-   "h1": "Radiographic Testing (RT) in St. Louis, Missouri",
-   "html": "<p>Radiographic testing is not a service Atlantis performs in the United States. Industrial radiography is licensed: the Nuclear Regulatory Commission governs it under 10 CFR Part 34, and Agreement States apply equivalent rules. Atlantis does not perform radiographic testing in St. Louis or anywhere else in this country. If you came to this page looking for RT, here is what Atlantis can do for you.</p>\n\n<h2>Ultrasonic testing where the code allows a volumetric substitute</h2>\n<p>For some weld examinations, ultrasonic testing is an accepted route to the same answer radiography gives, which is whether the inside of the weld is sound. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 sets ultrasonic acceptance for groove welds, and ASME Section VIII allows ultrasonic examination in place of radiography only where specific conditions are met. That is a decision for the owner, the engineer and, on code work, the authorized inspector, made before the job.</p>\n<p>Atlantis technicians are mobilized to St. Louis sites for ultrasonic weld and thickness examination; read about <a href=\"/ultrasonic-testing-st-louis\">ultrasonic testing in St. Louis</a> or <a href=\"/contact?service=inspection&subject=UT%20inspection%20-%20St.%20Louis%2C%20MO\">ask for a UT quote</a> to find out whether it fits the welds you have.</p>\n\n<h2>Reviewing radiographs and radiography procedures</h2>\n<p>A radiography contractor produces images; somebody has to judge them. Atlantis's ASNT Level III can examine radiographs, whether film or digital files, together with technique sheets and image quality indicator results against Article 2 of ASME Section V and the governing construction code. Owners ask for this when two readers disagree about an indication, when a weld repair is under dispute, or when they want a check on a contractor's procedure and written practice before accepting its work.</p>\n<p>The review is led by our founder, Anoop Rayavarapu, who holds ASNT NDT Level III in UT, RT, MT, PT and VT. No radiation source is involved, so no licence is needed for the review itself. We do not recommend or name radiography contractors. The opinion is written for the owner who asked for it. For the broader service, see <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting</a> and <a href=\"/ndt-written-practice-development\">written practice development</a>.</p>\n\n<h2>Radiography theory instruction</h2>\n<p>An employer building its own radiography capability can use Atlantis for the classroom part of the program. The <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a> covers the theory behind the method. Practical exposure work, radiation safety training and licensing stay with the licensee and the regulator, and the employer certifies its own technicians under its written practice. The <a href=\"/ndt-training-st-louis\">St. Louis training page</a> has more on formats.</p>\n\n<h2>Other options for St. Louis owners</h2>\n<p>If the real need behind the search is a surface crack or a wall measurement, other methods fit more directly: <a href=\"/magnetic-particle-testing-st-louis\">magnetic particle inspection in St. Louis</a> for carbon steel and <a href=\"/penetrant-testing-st-louis\">liquid penetrant testing in St. Louis</a> for non-magnetic metals. Atlantis has no office in St. Louis, so technicians travel to your site. Tell us what you need to learn about the weld or casting, and we will say which method answers it, including when a licensed radiography contractor is the right choice. If an owner or engineer has specified radiography in the contract, we will say so plainly and not try to stretch another method to fit, because the decision to substitute belongs to the people who own the risk.</p>",
-   "faq": [
-    {
-     "q": "Can Atlantis do X-ray inspection of welds in St. Louis?",
-     "a": "No. Atlantis does not perform radiographic testing in the United States, because industrial radiography requires a licence under NRC rules or an Agreement State's equivalent. We offer ultrasonic examination and Level III review of images instead."
-    },
-    {
-     "q": "When can ultrasonic testing be used in place of radiography?",
-     "a": "Only when the construction code and the owner allow it. ASME B31.3, API 1104 and AWS D1.1 have ultrasonic provisions, and ASME Section VIII allows it under set conditions. Agree it with the owner, engineer and authorized inspector first."
-    },
-    {
-     "q": "Can I get a second opinion on radiographs from another company?",
-     "a": "Yes. Our Level III can read film or digital images with the technique sheets against ASME Section V Article 2 and the construction code, and give an independent opinion on disputed indications."
-    },
-    {
-     "q": "Do you recommend radiography contractors in the St. Louis area?",
-     "a": "No. We do not name or recommend radiography contractors. If you need radiography, choose a licensed contractor of your own; we can review its procedure or images independently."
-    },
-    {
-     "q": "Is there radiography training available through Atlantis?",
-     "a": "Yes, theory instruction is available through the radiographic testing Level 2 course. Practical exposure, radiation safety and licensing remain with the licensee, and the employer certifies technicians under its written practice."
-    }
-   ]
   }
  }
 }

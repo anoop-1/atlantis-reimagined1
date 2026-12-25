@@ -1,0 +1,42 @@
+{
+  "path": "/magnetic-flux-leakage-testing",
+  "h2": "Planning a magnetic flux leakage tank inspection: preparation, double bottoms and what follows the scan",
+  "html": "<p>A magnetic flux leakage tank inspection is only as good as the outage it sits in. Competitors selling MFL tank floor inspection services talk about scanner speed; owners who have run several outages talk about cleaning, access and what happens after the last plate is scanned. This is the planning side of a tank bottom inspection.</p>\n<h3>Floor preparation before the scanner arrives</h3>\n<p>Scanners need steel they can sit on. Sludge, scale, wax and loose coating lift the sensor head, and a floor that is wet or still carrying product residue is also unsafe to work on. Ask the cleaning contractor for a floor that is scraped and washed down to a firm surface, with the sump and drain lines clear. Abrasive blasting is not normally needed for the scan itself, but if the owner plans to recoat the product side, blasting after the scan and prove-up keeps the marks and readings on the plates until the inspector has seen them. Agree the order of work in the outage plan, because cleaning, scanning, prove-up, repair and coating all compete for the same days.</p>\n<h3>Release prevention barriers and double bottoms</h3>\n<p>Many tanks no longer sit directly on soil. A release prevention barrier, such as a liner under the floor, changes how soil-side corrosion develops and how leaks are detected. A double bottom goes further: a new floor is laid over the old one, with a liner or fill and a leak detection space between them. An MFL scan reads only the top floor. The old floor underneath is not examined, and the interstitial space is watched by leak detection, not by the scanner. Tell the bidder which design you have, because it changes what the report can say and what the inspector will ask for.</p>\n<h3>Out-of-service inspection timing</h3>\n<p>Floor scanning happens only during an out-of-service inspection. The days needed depend on floor area, plate condition and, above all, how many indications need ultrasonic prove-up. A badly corroded floor takes longer to prove up than to scan. Build in time for the owner's inspector to walk the marked floor before repairs start.</p>\n<h3>From scan results to repair plan</h3>\n<p>The owner's API 653 inspector turns the plate map and the prove-up readings into a repair plan: patch plates, plate replacement, welding of product-side pits or coating, depending on what the bottom evaluation allows. A tank repair contractor does the welding. Atlantis does not repair tanks, but our technicians examine repair welds with visual and vacuum box testing and, where the inspector asks, MT or PT. Our <a href=\"/consulting/api-653-tank-inspector-services\">API 653 inspection support</a> page shows how that work divides.</p>\n<h3>Keeping the data for the next rescan</h3>\n<p>The value of an MFL scan grows at the second outage. Keep the plate numbering, the reporting threshold and the raw scan files, and ask for the same threshold at the rescan so the two maps can be compared plate by plate. Records of scan and prove-up also feed a remote <a href=\"/inspection/risk-based-inspection\">risk-based inspection</a> study when an owner commissions one for a tank farm.</p>\n<h3>Learning the method</h3>\n<p>Scanning lanes, edge coverage and indication marking can be rehearsed in the <a href=\"/practical-ndt/storage-tank\">storage tank scenario of Practical NDT</a>, and the prove-up skills come from <a href=\"/ultrasonic-testing-training\">ultrasonic testing training</a>. Simulator time is training, not field experience; the employer's written practice decides how it counts.</p>",
+  "keywords": [
+    "magnetic flux leakage tank inspection",
+    "MFL tank floor inspection services",
+    "tank bottom inspection",
+    "floor preparation",
+    "release prevention barrier",
+    "double bottom",
+    "out-of-service inspection",
+    "repair plan",
+    "rescan",
+    "vacuum box"
+  ],
+  "product": "inspection",
+  "competitors": [
+    {
+      "query": "mfl tank floor inspection",
+      "outranking": [
+        "atslab.com — MFL tank floor inspection",
+        "mistrasgroup.com — Magnetic Flux Leakage Inspection",
+        "intertek.com — Magnetic flux leakage",
+        "teaminc.com — Tank inspection",
+        "eddyfi.com — Next generation of tank floor inspection / critical zone blog",
+        "mfeenterprises.com — Tank floor MFL testing guide"
+      ]
+    },
+    {
+      "query": "magnetic flux leakage tank inspection",
+      "outranking": [
+        "eddyfi.com — Magnetic flux leakage (MFL) tank inspection",
+        "hse.gov.uk — RR481 Recommended practice for MFL inspection of atmospheric storage tank floors",
+        "intertek.com — Magnetic flux leakage",
+        "osti.gov — MFL tank bottom research",
+        "en.wikipedia.org — Magnetic flux leakage"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

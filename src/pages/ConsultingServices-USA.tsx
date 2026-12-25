@@ -47,9 +47,9 @@ export default function ConsultingServicesUSA() {
     const ndtMethods = [
         { name: 'Phased Array Ultrasonic (PAUT)', link: '/ultrasonic-testing' },
         { name: 'Time of Flight Diffraction (TOFD)', link: '/ultrasonic-testing' },
-        { name: 'Digital Radiography (DR/CR)', link: '/radiographic-testing' },
+        { name: 'Digital Radiography (DR/CR)', link: '/blog/radiographic-testing-complete-guide' },
         { name: 'Ultrasonic Testing (UT)', link: '/ultrasonic-testing' },
-        { name: 'Radiographic Testing (RT)', link: '/radiographic-testing' },
+        { name: 'Radiographic Testing (RT)', link: '/blog/radiographic-testing-complete-guide' },
         { name: 'Magnetic Particle Testing (MT)', link: '/magnetic-particle-testing' },
         { name: 'Liquid Penetrant Testing (PT)', link: '/penetrant-testing' },
         { name: 'Eddy Current Testing (ET)', link: '/eddy-current-testing' }

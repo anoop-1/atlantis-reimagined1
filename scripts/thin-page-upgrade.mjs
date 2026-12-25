@@ -324,7 +324,7 @@ export function upgradeCorporateTraining(routes) {
     append(r, `
     <section aria-label="Corporate NDT training in ${esc(place)}">
       <h2>Why companies in ${esc(place)} run training in-house</h2>
-      <p>Sending technicians away to outside courses one at a time is slow, expensive in travel, and produces inconsistent practical experience. On-site corporate training solves all three: the whole crew is qualified together, on your own equipment and specimens, against the written practice they will actually work to. For inspection contractors, the more important effect is on client audits — a cohort trained against one written practice, with documented training hours and on-the-job experience recorded consistently, produces a personnel record that survives scrutiny.</p>
+      <p>Sending technicians away to outside courses one at a time is slow, expensive in travel, and produces inconsistent practical experience. On-site corporate training solves all three: the whole crew is qualified together, on your own equipment and specimens, against the written practice they will actually work to. For inspection contractors, the more important effect is on client audits — a crew trained against one written practice, with documented training hours and on-the-job experience recorded consistently, produces a personnel record that survives scrutiny.</p>
 
       ${c?.anchorIndustries?.length ? `<h2>The ${esc(place)} industrial base</h2><p>Training in ${esc(place)} is scoped around the work that exists locally: ${esc(c.anchorIndustries.join(', '))}.${c.namedEmployers?.length ? ` Employers and asset owners in the area include ${esc(c.namedEmployers.slice(0, 6).join(', '))}.` : ''}</p>` : ''}
       ${ctx ? `<p>${esc(ctx)}</p>` : ''}
@@ -339,7 +339,7 @@ export function upgradeCorporateTraining(routes) {
       ])}
 
       <h2>How delivery works</h2>
-      <p>Programmes run on site at your facility using your own equipment, specimens and procedures, so what is taught matches what the crew will do the following week. Theory can be delivered ahead of the practical block through <a href="/lms">Atlantis LMS</a> to compress the on-site time, and practical assessment is supervised by an ASNT NDT Level III. Cohort size, sequence and shift pattern are set around your operation rather than a fixed public calendar — including split cohorts for crews on rotation.</p>
+      <p>Programmes run on site at your facility using your own equipment, specimens and procedures, so what is taught matches what the crew will do the following week. Theory can be delivered ahead of the practical block through <a href="/lms">Atlantis LMS</a> to compress the on-site time, and practical assessment is supervised by an ASNT NDT Level III. The number of trainees, the sequence and the shift pattern are set around your operation rather than a fixed public calendar, including split groups for crews on rotation.</p>
 
       <h2>What you get at the end</h2>
       ${ul([
@@ -349,7 +349,7 @@ export function upgradeCorporateTraining(routes) {
         'Recommendations on the written practice itself where the training exposes gaps between what it says and what the crew does',
       ])}
 
-      <p>Related: <a href="/corporate-ndt-training">corporate NDT training</a> · <a href="/training">NDT training and certification</a> · <a href="/asnt-certification">ASNT certification pathways</a> · <a href="/consulting">ASNT Level III consulting</a> · <a href="/erp-modules/certification-tracking">certification tracking</a>. <a href="/contact">Discuss a cohort in ${esc(place)}</a>.</p>
+      <p>Related: <a href="/corporate-ndt-training">corporate NDT training</a> · <a href="/training">NDT training and certification</a> · <a href="/asnt-certification">ASNT certification pathways</a> · <a href="/consulting">ASNT Level III consulting</a> · <a href="/erp-modules/certification-tracking">certification tracking</a>. <a href="/contact">Discuss training in ${esc(place)}</a>.</p>
     </section>`);
     n++;
   }
@@ -555,7 +555,7 @@ const HUB_INTRO = {
   },
   '/corporate-ndt-training': {
     h: 'About corporate NDT training',
-    p: 'On-site cohort training run at your facility, on your equipment and specimens, against your written practice. It qualifies a whole crew consistently, produces a personnel record that survives a client audit, and avoids the travel cost and scheduling drag of sending technicians to public courses one at a time.',
+    p: 'On-site training run at your facility, on your equipment and specimens, against your written practice. It qualifies a whole crew consistently, produces a personnel record that survives a client audit, and avoids the travel cost and scheduling drag of sending technicians to public courses one at a time.',
   },
   '/tools': {
     h: 'About these tools',

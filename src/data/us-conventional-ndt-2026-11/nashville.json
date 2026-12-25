@@ -138,34 +138,6 @@
      "a": "Yes. PT Level 1 and Level 2 courses combine online theory, a simulator and hands-on practice at your facility. Your company certifies its own personnel under its written practice, and Atlantis can help you develop it."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing (RT) in Nashville, TN: Alternatives",
-   "description": "Atlantis does not perform radiography in the US. For Nashville welds, our options are UT as a volumetric method, Level III radiograph review and RT theory.",
-   "h1": "Radiographic Testing (RT) in Nashville, Tennessee: What Atlantis Offers",
-   "html": "<p>Atlantis does not perform radiography anywhere in the United States, Nashville included. Industrial radiography is a licensed activity: radiation sources and X-ray equipment are regulated under NRC rules, 10 CFR Part 34, or by the equivalent rules of an Agreement State, and Tennessee operates its own radioactive materials program as an Agreement State. If you searched for RT in Nashville, this page sets out what Atlantis can do for the same weld-quality question without a radiation source.</p>\n<h2>Ultrasonic testing as a volumetric option in Nashville</h2>\n<p>Owners choose radiography to learn what is inside a weld. For many Nashville projects, ultrasonic examination answers the same question with sound. It needs no evacuation of nearby workers, which suits busy plants, hospitals and venues where clearing an exposure area is disruptive. Atlantis technicians are mobilized to your site to scan welds with angle-beam methods and to survey thickness on tanks, vessels and piping. See <a href=\"/ultrasonic-testing-nashville\">ultrasonic testing in Nashville</a> for the technique and the report.</p>\n<p>Whether UT may replace RT depends on the code. B31.3 and API 1104 include ultrasonic provisions for production welds, AWS D1.1 sets its own groove-weld UT criteria, and ASME Section VIII permits UT instead of RT only in defined circumstances. The owner, the engineer and, on code work, the authorized inspector must agree to the substitution before the job. To discuss a specific joint, use the <a href=\"/contact?service=inspection&subject=UT%20in%20place%20of%20RT%20-%20Nashville%2C%20TN\">Nashville inspection request</a>; we reply within one business day.</p>\n<h2>ASNT Level III review of radiographs, with no radiation licence needed</h2>\n<p>Reviewing images needs no source, so it sits outside the licensing that governs exposures. The Atlantis ASNT Level III examines radiographs from another contractor, in film or digital form, together with technique sheets and sensitivity records, against ASME Section V Article 2 and the construction code. Owners and general contractors in Middle Tennessee ask for a second read on a disputed indication, a check of image quality indicators and density, or a review of a radiography contractor's procedure and written practice before the project starts.</p>\n<p>Anoop Rayavarapu, who founded Atlantis, is the Level III and holds ASNT NDT Level III in UT, RT, MT, PT and VT. The review is limited to the records and images you supply, and Atlantis does not recommend or select a radiography contractor. Describe your project through <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting</a> to arrange a review.</p>\n<h2>Surface methods that complement your weld program</h2>\n<p>When the worry is a surface crack, <a href=\"/magnetic-particle-testing-nashville\">magnetic particle inspection in Nashville</a> handles carbon and low-alloy steel, and <a href=\"/penetrant-testing-nashville\">dye penetrant inspection in Nashville</a> handles stainless steel, aluminum and nickel alloys. Atlantis technicians carry out both at your site, qualified under a written practice built on ASNT SNT-TC-1A. Many weld programs pair a surface method with ultrasonic examination of the weld volume.</p>\n<h2>Radiographic testing theory training</h2>\n<p>Some Nashville owners and contractors want their own staff to understand radiographic technique, film interpretation and acceptance criteria, even when exposures are made by a licensed contractor. For theory instruction, see the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a>. Practical exposure work and radiation safety qualification stay with a licensed organization and the regulator. The <a href=\"/ndt-training-nashville\">Nashville training page</a> explains how courses run when no classroom exists in the city.</p>",
-   "faq": [
-    {
-     "q": "Is radiography part of the Atlantis service list in Nashville?",
-     "a": "No. Atlantis does not perform radiography here, because US industrial radiography needs a license under NRC rules in 10 CFR Part 34 or an Agreement State's equivalent. For Nashville welds our alternatives are UT, Level III radiograph review and RT theory training."
-    },
-    {
-     "q": "Can ultrasonic testing be used instead of radiography?",
-     "a": "Sometimes. Certain codes, including ASME B31.3, API 1104 and AWS D1.1, include ultrasonic provisions for some welds, and Section VIII allows it under specific conditions. The owner, engineer and authorized inspector must agree before work begins."
-    },
-    {
-     "q": "Can your Level III review radiographs from another contractor?",
-     "a": "Yes. The review covers film or digital images, technique sheets and sensitivity records against ASME Section V Article 2 and the construction code, including a second read on disputed indications. No radiation source is involved."
-    },
-    {
-     "q": "Do you recommend radiography contractors near Nashville?",
-     "a": "No. Atlantis does not recommend or name radiography contractors. Our Level III can review a contractor's procedure and written practice, but licensing remains between that contractor and the regulator."
-    },
-    {
-     "q": "Is radiographic testing theory training available?",
-     "a": "Yes. A radiographic testing Level 2 theory course is available, covering technique, film interpretation and acceptance criteria. Practical exposures and radiation safety qualification remain with a licensed organization and the regulator in your jurisdiction."
-    }
-   ]
   }
  }
 }

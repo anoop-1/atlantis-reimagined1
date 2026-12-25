@@ -655,6 +655,11 @@
   "springfield-missouri": ["Springfield","missouri"],
   "elko": ["Elko","nevada"],
   "gulfport-mississippi": ["Gulfport","mississippi"],
+  "fort-walton-beach": ["Fort Walton Beach","florida"],
+  "tallahassee": ["Tallahassee","florida"],
+  "fort-lauderdale": ["Fort Lauderdale","florida"],
+  "fort-myers": ["Fort Myers","florida"],
+  "lakeland": ["Lakeland","florida"],
   "gillette": ["Gillette","wyoming"],
   "manchester-new-hampshire": ["Manchester","new-hampshire"]
  },

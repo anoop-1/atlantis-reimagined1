@@ -61,7 +61,7 @@ export const PLACEMENTS = [
   [["/corrosion-mapping"], ["xlsx:ut-thickness", "pdf:ut-general"]],
   [["/magnetic-particle-testing", "/magnetic-particle-testing-training", "/blog/mt-level-2-practice-questions-2026-free-mock-exam", "/ndt-report-templates/mt-magnetic-particle-report"], MT],
   [["/penetrant-testing", "/penetrant-testing-training", "/blog/pt-level-2-practice-questions-2026-free-mock-exam", "/ndt-report-templates/pt-liquid-penetrant-report"], PT],
-  [["/radiographic-testing", "/radiographic-testing-training", "/blog/rt-level-2-practice-questions-2026-free-mock-exam", "/ndt-report-templates/rt-radiography-report", "/inspection/ndt-inspection-services/advanced-ndt/digital-radiography"], RT],
+  [["/radiographic-testing-training", "/blog/rt-level-2-practice-questions-2026-free-mock-exam", "/ndt-report-templates/rt-radiography-report"], RT],
   [["/visual-testing", "/visual-testing-training", "/blog/vt-level-2-practice-questions-2026-free-mock-exam", "/ndt-report-templates/vt-visual-inspection-report"], ["xlsx:vt", "xlsx:mt", "xlsx:pt"]],
   [["/inspection/ndt-inspection-services/conventional-ndt"], ["xlsx:ut-weld", "xlsx:ut-thickness", "xlsx:mt", "xlsx:pt", "xlsx:rt", "xlsx:vt"]],
   [["/inspection/ndt-inspection-services/advanced-ndt"], ["xlsx:paut", "xlsx:tofd", "xlsx:ut-thickness"]],

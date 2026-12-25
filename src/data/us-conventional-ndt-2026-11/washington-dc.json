@@ -138,34 +138,6 @@
      "a": "Yes. Atlantis offers PT Level 1 and Level 2 training with online theory, a simulator and hands-on practice at your facility. The employer certifies personnel under its written practice, and we can help you build that practice."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing (RT) in Washington, DC: Alternatives",
-   "description": "Atlantis does not perform radiography in the US. For Washington, DC welds we offer UT as a volumetric option, Level III film review and RT theory training.",
-   "h1": "Radiographic Testing (RT) in Washington, DC: What Atlantis Offers",
-   "html": "<p>Atlantis does not perform radiographic testing anywhere in the United States, and that includes Washington, DC. Industrial radiography is a licensed activity: sources and X-ray equipment are regulated by the Nuclear Regulatory Commission under 10 CFR Part 34 or by the equivalent rules of an Agreement State, and the District of Columbia, Maryland and Virginia each have their own licensing arrangements. If you searched for RT in Washington, DC, this page explains what Atlantis can do for the same weld-quality question without a radiation source.</p>\n<h2>Ultrasonic testing as a volumetric alternative in Washington, DC</h2>\n<p>Radiography is chosen because owners want to know what is inside a weld. Ultrasonic testing answers the same question with sound instead of radiation, and for many Washington projects it is practical: occupied buildings, hospitals and campuses often cannot clear an area for a radiation exposure, while an angle-beam ultrasonic examination needs no exclusion zone. Atlantis mobilizes technicians to your site to examine welds by shear-wave ultrasonic methods and to survey thickness on piping and vessels. See <a href=\"/ultrasonic-testing-washington-dc\">ultrasonic testing in Washington, DC</a> for the technique and the report.</p>\n<p>The substitution has to be allowed. Some codes do allow it: B31.3 and API 1104 include ultrasonic provisions for production welds, AWS D1.1 carries its own groove-weld UT criteria, and Section VIII of the ASME code accepts UT instead of RT only under defined conditions. Whether UT can stand in for RT on your weld is agreed with the owner, the engineer and, for code work, the authorized inspector before the job begins. To discuss a specific joint, use the <a href=\"/contact?service=inspection&subject=UT%20in%20place%20of%20RT%20-%20Washington%2C%20DC\">Washington, DC inspection request</a>; we reply within one business day.</p>\n<h2>ASNT Level III review of radiographs, with no radiation licence needed</h2>\n<p>Reading images does not involve a source, so it falls outside the licensing that governs exposure. The Atlantis ASNT Level III reviews radiographs from another contractor, in film or digital form, together with technique sheets and sensitivity records, against ASME Section V Article 2 and the construction code. Typical requests in the capital region include a second read on a disputed indication, a check that an image quality indicator and density meet the requirement, and a review of a radiography contractor's procedure and written practice before work starts on your project.</p>\n<p>This service suits owners and general contractors who receive radiographic reports and need an independent opinion on whether the images support the accept or reject calls. The reviewer is the company's founder, Anoop Rayavarapu, ASNT NDT Level III in UT, RT, MT, PT and VT. Atlantis does not recommend or select a radiography contractor for you, and the review is limited to the records and images you provide. To request a review, describe the project and the code in the <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting</a> request.</p>\n<h2>Surface methods that complement your weld program</h2>\n<p>Where the concern is a surface crack and not an internal flaw, <a href=\"/magnetic-particle-testing-washington-dc\">magnetic particle inspection in Washington, DC</a> works on carbon and low-alloy steel, and <a href=\"/penetrant-testing-washington-dc\">dye penetrant inspection in Washington, DC</a> works on stainless steel, aluminum and nickel alloys. Both are performed at your site by Atlantis technicians qualified under a written practice built on ASNT SNT-TC-1A. Many weld programs pair a surface method with ultrasonic examination of the volume.</p>\n<h2>Radiographic testing theory training</h2>\n<p>Some owners and contractors want their own staff to understand radiographic technique, film interpretation and acceptance criteria, even when the exposures are carried out by a licensed contractor. Theory instruction is available through the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a>. Practical exposure work and any radiation safety qualification remain with a licensed organization and the regulator in your jurisdiction. The <a href=\"/ndt-training-washington-dc\">Washington, DC training page</a> describes how courses are delivered when no classroom exists in the city.</p>",
-   "faq": [
-    {
-     "q": "Is radiography part of the Atlantis service list in Washington, DC?",
-     "a": "No. Atlantis does not perform radiographic testing in the United States, because industrial radiography is licensed under NRC rules, 10 CFR Part 34, or the equivalent rules of Agreement States. Our alternatives are UT, Level III film review and RT theory training."
-    },
-    {
-     "q": "Can ultrasonic testing replace radiography on my weld?",
-     "a": "Sometimes. ASME B31.3, API 1104 and AWS D1.1 contain ultrasonic provisions for certain welds, and ASME Section VIII allows UT in place of RT only under specific conditions. The owner, engineer and authorized inspector must agree before the job."
-    },
-    {
-     "q": "Can Atlantis review radiographs taken by another contractor?",
-     "a": "Yes. Our Level III checks film or digital radiographs, along with technique sheets, against Article 2 of ASME Section V and the construction code, and can give a second opinion on a disputed call. The review involves no radiation source."
-    },
-    {
-     "q": "Do you recommend a radiography contractor in the capital region?",
-     "a": "No. We do not recommend or name radiography contractors. You can ask the Level III to review a contractor's procedure and written practice, and the licensing of the contractor remains between that firm and its regulator."
-    },
-    {
-     "q": "Is radiographic testing theory training available?",
-     "a": "Yes. A radiographic testing Level 2 theory course is available, covering technique, film interpretation and acceptance. Practical exposure work and radiation safety qualification remain with a licensed organization and the regulator in your jurisdiction."
-    }
-   ]
   }
  }
 }

@@ -58,8 +58,8 @@ const methods = [
     pitch: "Volumetric film and digital radiography for weld quality — demands radiation safety, exposure math, and IQI reading skills.",
     hrs: "40 / 40",
     levelLinks: {
-      L1: "/radiographic-testing",
-      L2: "/radiographic-testing",
+      L1: "/blog/radiographic-testing-complete-guide",
+      L2: "/blog/radiographic-testing-complete-guide",
       L3: "/asnt-level-iii-training"
     }
   },
@@ -112,7 +112,7 @@ const methods = [
 const specialties = [
   { name: "Phased Array UT (PAUT)", slug: "/phased-array-training", pitch: "Electronic beam steering for faster, image-based UT." },
   { name: "TOFD", slug: "/tofd-testing", pitch: "Time-of-Flight Diffraction — the gold standard for weld sizing." },
-  { name: "Digital/Computed Radiography", slug: "/radiographic-testing", pitch: "DR/CR replaces film for faster turnaround." }
+  { name: "Digital/Computed Radiography", slug: "/blog/radiographic-testing-complete-guide", pitch: "DR/CR replaces film for faster turnaround." }
 ];
 
 const cities = [

@@ -1,0 +1,9 @@
+{
+  "slug": "fort-lauderdale",
+  "lat": 26.12,
+  "lng": -80.14,
+  "localContext": "Fort Lauderdale's NDT work centers on Port Everglades, where fuel terminals store much of South Florida's petroleum and FPL runs the gas-fired Port Everglades Clean Energy Center. Broward also has a large yacht refit and marine repair trade along the New River and Dania Beach waterfront, aircraft component repair shops around Miramar and the county's airports, and steady structural steel construction. Tanks and piping follow API standards, structural welds AWS D1.1, and aircraft parts the manufacturer's maintenance data, so VT, MT, PT and UT thickness gauging dominate.",
+  "certPathwayNote": "Broward employers certify technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets hours, runs the examinations and signs the certification. Terminal operators and power plants add contractor qualification rules, and aircraft component shops work to the customer's and manufacturer's requirements. ASNT central certification is an option for technicians who move between employers.",
+  "salaryFrom": "miami",
+  "siblings": ["miami", "west-palm-beach", "orlando", "tampa", "florida"]
+}

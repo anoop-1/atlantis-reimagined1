@@ -203,7 +203,7 @@ export default function NDTTrainingSingapore() {
             <Link to="/ndt-consulting-singapore" className="text-blue-600 hover:underline">NDT Consulting in Singapore →</Link>
             <Link to="/ndt-reporting-singapore" className="text-blue-600 hover:underline">NDT Reporting Software — Singapore →</Link>
             <Link to="/ultrasonic-testing-singapore" className="text-blue-600 hover:underline">Ultrasonic Testing — Singapore →</Link>
-            <Link to="/radiographic-testing-singapore" className="text-blue-600 hover:underline">Radiographic Testing — Singapore →</Link>
+            <Link to="/ultrasonic-testing-singapore" className="text-blue-600 hover:underline">Radiographic Testing — Singapore →</Link>
             <Link to="/training-me" className="text-blue-600 hover:underline">NDT Training — Middle East Region →</Link>
           </div>
         </div>

@@ -21,8 +21,8 @@
  },
  {
   "slug": "weld-inspection-ndt-methods-guide",
-  "title": "Weld Inspection Guide: NDT Methods, Acceptance Criteria & Common Defects [2026]",
-  "metaDescription": "Weld inspection: NDT method selection, ASME IX vs V criteria, AWS D1.1, defects, and acceptance standards."
+  "title": "Weld Inspection Methods: NDT Compared by Defect Type",
+  "metaDescription": "Weld inspection methods compared: VT, PT, MT, UT, PAUT, TOFD and RT by defect and joint type, which code sets extent and acceptance, and a h"
  },
  {
   "slug": "ndt-level-iii-certification-requirements-guide",
@@ -61,8 +61,8 @@
  },
  {
   "slug": "visual-testing",
-  "title": "Visual Testing (VT) — ASNT Level II Guide & VT Procedures",
-  "metaDescription": "Visual testing VT methodology — equipment, lighting, distance/angle, magnification, ASNT Level II prep. Direct & remote VT. Free downloadabl"
+  "title": "Visual Testing (VT) Procedure: Lighting, Distance, Aids",
+  "metaDescription": "How a visual testing (VT) examination is run: direct vs remote VT, Article 9 light, distance and angle, equipment, what VT finds, acceptance"
  },
  {
   "slug": "100-questions-answers-ndt-atlantis-global-guide",
@@ -132,9 +132,9 @@
  },
  {
   "slug": "tofd-inspection-time-of-flight-diffraction-explained",
-  "title": "TOFD Inspection: Time of Flight Diffraction Explained [2026]",
+  "title": "TOFD Inspection: Time-of-Flight Diffraction Explained",
   "category": "NDT Methods",
-  "metaDescription": "Why Time-of-Flight Diffraction is the gold standard for weld inspection: crack-tip diffraction timing delivers reproducible, audit-defensibl"
+  "metaDescription": "How TOFD works: the lateral wave, tip diffraction, phase, a worked depth calculation, dead zones, D-scans and B-scans, sizing accuracy and t"
  },
  {
   "slug": "guided-wave-testing-for-pipeline-inspection",
@@ -144,9 +144,9 @@
  },
  {
   "slug": "acoustic-emission-testing-principles-industrial-applications",
-  "title": "Acoustic Emission Testing: Principles & Industrial Applications [2026]",
+  "title": "Acoustic Emission Testing: Principles and Applications",
   "category": "NDT Methods",
-  "metaDescription": "Acoustic emission testing explained: how passive sensors capture elastic waves released by growing defects under stress, enabling real-time "
+  "metaDescription": "How acoustic emission testing works: emission sources, wave travel, sensors, hit features, Kaiser effect, Felicity ratio, source location, c"
  },
  {
   "slug": "magnetic-particle-inspection-procedure-interpretation",
@@ -174,9 +174,9 @@
  },
  {
   "slug": "thermography-and-infrared-inspection-techniques",
-  "title": "Thermography and Infrared Inspection Techniques [2026]",
+  "title": "Infrared Thermography Inspection: Techniques Explained",
   "category": "NDT Methods",
-  "metaDescription": "Active versus passive infrared thermography explained, including how each detects composite delaminations and failing electrical connections"
+  "metaDescription": "How infrared thermography inspection works: emissivity, passive and active techniques, electrical, refractory and CUI surveys, standards, re"
  },
  {
   "slug": "ultrasonic-thickness-measurement-corrosion-monitoring-guide",
@@ -204,9 +204,9 @@
  },
  {
   "slug": "surface-breaking-crack-detection-comprehensive-methods",
-  "title": "Surface Breaking Crack Detection: Comprehensive Methods [2026]",
+  "title": "Surface Crack Detection: VT, PT, MT, Eddy Current, ACFM",
   "category": "NDT Methods",
-  "metaDescription": "Comparing penetrant, magnetic particle, and eddy current methods for surface-breaking crack detection, and why combining methods raises dete"
+  "metaDescription": "Surface crack detection explained: how VT, PT, MT, eddy current and ACFM find cracks, what limits sensitivity, a selection table and how cra"
  },
  {
   "slug": "subsurface-defect-detection-with-advanced-ut",
@@ -216,15 +216,15 @@
  },
  {
   "slug": "shear-wave-ut-for-thick-section-inspection",
-  "title": "Shear Wave NDT: Angle Beam UT Explained for Weld Inspection",
+  "title": "Shear Wave UT: Angle Beam Ultrasonic Testing of Welds",
   "category": "NDT Methods",
-  "metaDescription": "Shear wave NDT explained: how angle beam UT turns sound into a transverse wave, angle and skip distance, calibration blocks, and where shear"
+  "metaDescription": "Shear wave UT explained: angle selection by thickness, skip distance and flaw location math, DAC calibration, weld scanning and thick-sectio"
  },
  {
   "slug": "compression-wave-vs-shear-wave-technical-differences",
-  "title": "Compression vs Shear Wave UT: Differences That Matter",
+  "title": "Compression vs Shear Waves in UT: Key Differences",
   "category": "NDT Methods",
-  "metaDescription": "Compression vs shear waves in UT: particle motion, velocity and wavelength in steel, mode conversion, critical angles, and which mode a proc"
+  "metaDescription": "Compression vs shear waves: particle motion, velocity and wavelength tables, mode conversion, critical angles worked out, and which mode sui"
  },
  {
   "slug": "multi-group-phased-array-scanning-techniques",
@@ -270,9 +270,9 @@
  },
  {
   "slug": "reference-standards-and-block-calibration-in-ut",
-  "title": "UT Calibration Blocks and Reference Standards Explained",
+  "title": "UT Reference Blocks and Calibration Blocks: Types and Uses",
   "category": "NDT Methods",
-  "metaDescription": "UT calibration and reference blocks: IIW-type, ASME Section V side-drilled-hole and ASTM E127/E428 blocks, DAC, transfer correction and the "
+  "metaDescription": "UT reference and calibration blocks explained: IIW (ISO 2400), V2, ASME side-drilled-hole, FBH and step wedge blocks, what each calibrates, "
  },
  {
   "slug": "probe-selection-and-frequency-optimization",
@@ -288,9 +288,9 @@
  },
  {
   "slug": "defect-sizing-techniques-in-ultrasonic-inspection",
-  "title": "Defect Sizing Techniques in Ultrasonic Inspection [2026]",
+  "title": "UT Defect Sizing: 6 dB Drop, Tip Diffraction and TOFD",
   "category": "NDT Methods",
-  "metaDescription": "Amplitude-based, time-based, and imaging methods for sizing ultrasonic indications, why the right technique and calibration matter as much a"
+  "metaDescription": "Ultrasonic defect sizing explained: 6 dB and 20 dB drop, DAC length, DGS, crack tip diffraction and TOFD, with worked examples and where eac"
  },
  {
   "slug": "three-dimensional-ndt-mapping-techniques",
@@ -384,9 +384,9 @@
  },
  {
   "slug": "wind-turbine-blade-inspection-and-monitoring",
-  "title": "Wind Turbine Blade Inspection and Monitoring [2026]",
+  "title": "Wind Turbine Blade Inspection: Damage, Methods, Intervals",
   "category": "Industry-Specific",
-  "metaDescription": "Wind blades over 100 meters spin their tips at up to 90 m/s, hiding delamination and root fatigue cracks from a visual check. How UT and IEC"
+  "metaDescription": "Wind turbine blade inspection explained: damage types, drone, rope access, UT and thermography methods, monitoring, US requirements and how "
  },
  {
   "slug": "underwater-infrastructure-inspection-techniques",
@@ -432,9 +432,9 @@
  },
  {
   "slug": "forging-defect-detection-and-assessment",
-  "title": "Forging Seam Defects — Detection, Sizing & Assessment Guide",
+  "title": "Forging Lap Defects, Seams and Bursts: Detection Guide",
   "category": "Industry-Specific",
-  "metaDescription": "Lap defects, seams, and segregation in forgings get sized by UT down to fractions of a millimeter — ASME Section V Art. 23 and ASTM A388 set"
+  "metaDescription": "What forging laps, seams, bursts and flakes are, how each forms, which NDT method finds it (UT, MT, PT) and how indications are judged again"
  },
  {
   "slug": "fiber-optic-cable-integrity-testing",
@@ -474,9 +474,9 @@
  },
  {
   "slug": "asme-section-viii-division-1-pressure-vessel-ndt",
-  "title": "ASME Section VIII Div 1 NDT Requirements — Plain English Guide",
+  "title": "ASME VIII Div 1 NDT: RT, UT, MT and PT Requirements",
   "category": "Standards & Codes",
-  "metaDescription": "Joint efficiency drives radiography scope under ASME Section VIII Division 1 — E=1.0 means 100% RT, E=0.85 gets spot checks, and E=0.7 needs"
+  "metaDescription": "ASME Section VIII Division 1 NDT in plain English: joint categories, full vs spot RT, UT in lieu of RT, MT and PT, pressure tests and the la"
  },
  {
   "slug": "api-579-fitness-for-service-assessment-procedures",
@@ -540,15 +540,15 @@
  },
  {
   "slug": "iso-3452-penetrant-testing-specification",
-  "title": "ISO 3452 Penetrant Testing Specification [2026]",
+  "title": "ISO 3452 Penetrant Testing: Parts 1 to 6 Explained",
   "category": "Standards & Codes",
-  "metaDescription": "ISO 3452 penetrant testing methods and acceptance criteria: surface-defect sensitivity, HAZ-specific rejection rules, and inspector qualific"
+  "metaDescription": "ISO 3452 explained part by part: general principles, penetrant materials, reference blocks, equipment, hot and cold testing, and where accep"
  },
  {
   "slug": "iso-9934-magnetic-particle-testing-standards",
-  "title": "ISO 9934 Magnetic Particle Testing Standards [2026]",
+  "title": "ISO 9934 Magnetic Particle Testing: Parts 1, 2 and 3",
   "category": "Standards & Codes",
-  "metaDescription": "ISO 9934 magnetic particle testing standards: method selection for ferromagnetic materials, evaluation criteria, and where acceptance limits"
+  "metaDescription": "ISO 9934 explained: general principles, detection media and equipment, how ISO 17638 and ISO 23278 apply MT to welds, and how it compares wi"
  },
  {
   "slug": "astm-e1444-radiographic-interpretation-guide",
@@ -582,9 +582,9 @@
  },
  {
   "slug": "api-617-centrifugal-compressor-inspection",
-  "title": "API 617 Centrifugal Compressor Inspection [2026]",
+  "title": "API 617: Centrifugal Compressor Standard and Inspection",
   "category": "Standards & Codes",
-  "metaDescription": "API 617 inspection requirements for centrifugal compressors: which NDE methods apply to rotating equipment and how acceptance criteria diffe"
+  "metaDescription": "API 617 explained: scope and parts of the 9th edition, shop tests, impeller overspeed, run test, NDE of impellers, shafts and casings, and o"
  },
  {
   "slug": "asme-nb-5000-in-service-inspection-requirements",
@@ -606,9 +606,9 @@
  },
  {
   "slug": "ndt-level-iii-career-path-complete-guide",
-  "title": "NDT Level III Career Path: Complete Guide [2026]",
+  "title": "NDT Level III Career Path: Requirements, Exams, Roles",
   "category": "Certification & Career",
-  "metaDescription": "ASNT Level III: 5-7 years, $90K-enterprise tier+ salary, 10,000+ OJT hours, procedure authority. Career progression, exam costs ($2,500-$5K)"
+  "metaDescription": "How to become an ASNT NDT Level III: eligibility by education and experience, the Basic and Method exams, ASNT 9712, five-year renewal and L"
  },
  {
   "slug": "cwi-certification-requirements-cost-career-impact",
@@ -630,9 +630,9 @@
  },
  {
   "slug": "api-570-piping-inspector-exam-requirements",
-  "title": "API 570 Piping Inspector: Exam & Requirements [2026]",
+  "title": "API 570 Exam: Body of Knowledge, Format and Retake Rules",
   "category": "Certification & Career",
-  "metaDescription": "API 570 piping inspector exam: education-plus-experience eligibility (no NDT Level III needed), 170-question Prometric format, BOK reference"
+  "metaDescription": "API 570 exam requirements: the 170-question format, what each body of knowledge document covers, worked calculations, pacing, and what to do"
  },
  {
   "slug": "ndt-career-progression-from-technician-to-manager",
@@ -930,9 +930,9 @@
  },
  {
   "slug": "total-focusing-method-tfm-in-ut",
-  "title": "Total Focusing Method (TFM) in UT [2026]",
+  "title": "Total Focusing Method (TFM) in UT: How FMC/TFM Works",
   "category": "Technology & Innovation",
-  "metaDescription": "TFM reconstruction let BAE Systems resolve 1.5mm cracks and gave Siemens a 40% detection gain on nuclear steam generator tubes. The physics "
+  "metaDescription": "How the total focusing method works: full matrix capture, delay-and-sum imaging, wave sets, a worked data budget, TFM vs phased array, limit"
  },
  {
   "slug": "mobile-ndt-applications-software-hardware",
@@ -1148,13 +1148,13 @@
  },
  {
   "slug": "pcn-level-2-exam-guide",
-  "title": "PCN Level 2 Exam Guide 2026: Format, 25 Practice MCQs, ISO 9712",
-  "metaDescription": "PCN Level 2 exam guide 2026: ISO 9712 structure, 25 practice MCQs, sectors, training hours, recertification, comparison with ASNT. Atlantis "
+  "title": "PCN Level 2 Exam: General, Specific and Practical Parts",
+  "metaDescription": "How the PCN Level 2 exam works: the general, specific and practical parts, training and experience rules, how to prepare, and how PCN compar"
  },
  {
   "slug": "mt-vs-pt-comparison",
-  "title": "MT vs PT: Magnetic Particle vs Penetrant Testing",
-  "metaDescription": "MT vs PT side by side: materials, surface vs near-surface flaws, ASTM and ASME Section V references, prep and dwell, speed, and when a code "
+  "title": "MT vs PT: Magnetic Particle vs Dye Penetrant Testing",
+  "metaDescription": "MT vs PT compared: materials, flaw depth, surface prep, sensitivity, speed and coatings, which codes call for each, a decision flow and comm"
  },
  {
   "slug": "paut-vs-tofd-comparison",
@@ -1178,8 +1178,8 @@
  },
  {
   "slug": "ndt-level-2-vs-level-3-comparison",
-  "title": "NDT Level 2 vs Level 3 2026: Authority, Salary, Career Comparison",
-  "metaDescription": "NDT Level 2 vs Level 3 2026: authority, salary, exam structure, career paths, multi-method strategy. Free Atlantis NDT certification decisio"
+  "title": "NDT Level 2 vs Level 3: Duties, Exams and Authority",
+  "metaDescription": "NDT Level 2 vs Level 3 under SNT-TC-1A: what each may do, how each is examined, experience routes, responsibility, typical jobs and where to"
  },
  {
   "slug": "asme-section-v-article-2-radiographic-testing-rt-requirements-explained",
@@ -1207,15 +1207,15 @@
  },
  {
   "slug": "aws-d1-1-structural-welding-code-2026-explained",
-  "title": "AWS D1.1 Explained: Steel Structural Welding Requirements",
+  "title": "AWS D1.1 Explained: What the Structural Welding Code Covers",
   "category": "Standards & Codes",
-  "metaDescription": "AWS D1.1 explained: joint design, WPS and PQR, welder qualification, visual and NDT acceptance, prequalified joints and cyclic loading for s"
+  "metaDescription": "What AWS D1.1 is, what the 2025 edition covers and leaves to D1.2–D1.8, how its clauses run, WPS and welder rules, inspectors and the D1.1 e"
  },
  {
   "slug": "asme-b31-1-power-piping-code-explained",
-  "title": "ASME B31.1 Power Piping Code 2026 — Inspection Requirements Explained",
+  "title": "ASME B31.1 Power Piping Code Explained",
   "category": "Standards & Codes",
-  "metaDescription": "ASME B31.1 Power Piping Code explained — boiler external piping, design, welding, examination by weld type and service (Table 136.4), Grade "
+  "metaDescription": "ASME B31.1 explained: what power piping it covers, boiler external piping vs non-BEP, design, welding, examination by weld type, and the pre"
  },
  {
   "slug": "asme-b31-3-process-piping-code-explained",
@@ -1249,9 +1249,9 @@
  },
  {
   "slug": "api-653-body-of-knowledge-2026-changes-explained",
-  "title": "API 653 Body of Knowledge 2026 — Topics + Code Mapping + What Changed",
+  "title": "API 653 Body of Knowledge 2026: Topics and Calculations",
   "category": "Standards & Codes",
-  "metaDescription": "API 653 Body of Knowledge for the March, July and November 2026 windows: the exact editions (API 653 5th ed. through Addendum 3, API 650 13t"
+  "metaDescription": "The API 653 body of knowledge and effectivity sheet for 2026 and , mapped onto a tank: topics, calculation types, changes between sets and a"
  },
  {
   "slug": "api-510-body-of-knowledge-2026-changes-explained",
@@ -1261,9 +1261,9 @@
  },
  {
   "slug": "api-570-body-of-knowledge-2026-changes-explained",
-  "title": "API 570 Body of Knowledge 2026 — Topics + Code Mapping + What Changed",
+  "title": "API 570 Body of Knowledge 2026– : How to Read It",
   "category": "Standards & Codes",
-  "metaDescription": "API 570 Body of Knowledge for 2026: the exact reference editions (API 570 5th ed., RP 574 5th ed., B31.3-2024), the 15 RP 571 mechanisms on "
+  "metaDescription": "API 570 body of knowledge and effectivity sheet for 2026 and : what each file covers, the calculations, how to find changes, and a study pla"
  },
  {
   "slug": "api-510-certification-cost-2026-what-affects-your-quote",
@@ -1495,15 +1495,15 @@
  },
  {
   "slug": "asme-b31-5-refrigeration-piping-code-2026-decoded",
-  "title": "ASME B31.5 Refrigeration Piping 2026 — Inspection Requirements Decoded",
+  "title": "ASME B31.5 Refrigeration Piping Code Explained",
   "category": "Standards & Codes",
-  "metaDescription": "ASME B31.5 Refrigeration Piping 2026 — Inspection Requirements Decoded — inspection scope, NDE methods, weld acceptance, cross-references. A"
+  "metaDescription": "ASME B31.5 explained: latest edition, scope and exclusions, materials for ammonia vs halocarbon, welding and brazing, examination, pressure "
  },
  {
   "slug": "asme-b31-9-building-services-piping-code-2026-decoded",
-  "title": "ASME B31.9 Building Services Piping 2026 — Inspection Decoded",
+  "title": "ASME B31.9 Building Services Piping Code Explained",
   "category": "Standards & Codes",
-  "metaDescription": "ASME B31.9 Building Services Piping 2026 — Inspection Decoded — inspection scope, NDE methods, weld acceptance, cross-references. ASNT NDT L"
+  "metaDescription": "ASME B31.9 explained: latest edition, scope limits, exclusions, Section IX welding, visual examination, pressure testing, and B31.1/B31.3 co"
  },
  {
   "slug": "asme-b31-11-slurry-pipeline-code-2026-decoded",
@@ -3701,23 +3701,23 @@
  },
  {
   "slug": "what-is-ndt-beginners-guide",
-  "title": "What Is NDT? A Complete Beginner's Guide to Non-Destructive Testing",
-  "metaDescription": "What is NDT? A beginner's guide to non-destructive testing methods, why it exists, who uses it, and how to start a career in the field."
+  "title": "What Is NDT? Nondestructive Testing for Beginners",
+  "metaDescription": "NDT stands for nondestructive testing. A plain-English guide to what it is, why it is used, the five main methods, a method comparison table"
  },
  {
   "slug": "how-to-become-ndt-technician",
-  "title": "How to Become an NDT Technician: Step-by-Step Career Guide",
-  "metaDescription": "How to become an NDT technician: no degree required, SNT-TC-1A vision test, Level I-III path, timelines, and how to land your first inspecti"
+  "title": "How to Become an NDT Technician: Step-by-Step US Route",
+  "metaDescription": "How to become an NDT technician in the US: pick a method, classroom hours, trainee job, experience log, vision test, Level I and II exams, o"
  },
  {
   "slug": "how-long-does-ndt-training-take",
-  "title": "How Long Does NDT Training Take? Level I, II & III Timelines Explained",
-  "metaDescription": "How long does NDT training take? Real Level I, II, III classroom hours plus SNT-TC-1A on-the-job experience-hour timelines explained honestl"
+  "title": "How Long Does NDT Training Take? Hours by Level & Method",
+  "metaDescription": "NDT course duration explained: SNT-TC-1A classroom and experience hours for Level 1, 2 and 3 in UT, RT, MT, PT and VT, with worked timelines"
  },
  {
   "slug": "is-ndt-a-good-career",
-  "title": "Is NDT a Good Career in 2026? Salary, Outlook & What to Expect",
-  "metaDescription": "Is NDT a good career in 2026? Real salary data, job stability, physical demands, and who thrives as an NDT technician &mdash; an honest brea"
+  "title": "Is NDT a Good Career? Pay, Pros, Cons and Where Jobs Are",
+  "metaDescription": "Is NDT a good career? An honest answer: O*NET pay figures, where NDT jobs are, shifts and travel, radiation safety for RT, and the Level I t"
  },
  {
   "slug": "ndt-technician-vs-welding-inspector",

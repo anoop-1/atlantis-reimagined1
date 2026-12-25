@@ -12,7 +12,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { setUsPlaces, isUsInspectionPath, stripUsRtOffer } from '../src/data/us-no-radiography-2026-11.mjs';
+import { setUsPlaces, isUsInspectionPath, stripUsRtOffer, FORCE_RT_PATHS } from '../src/data/us-no-radiography-2026-11.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FILE = join(ROOT, 'src/data/depth-pages.json');
@@ -34,7 +34,7 @@ const paths = [];
 let edits = 0, missing = 0;
 for (const r of recs) {
   const path = '/' + String(r.slug).replace(/^\//, '');
-  if (!/^\/inspection\/third-party-inspection-/.test(path) || !isUsInspectionPath(path)) continue;
+  if (!/^\/inspection\/third-party-inspection-/.test(path) && !FORCE_RT_PATHS.has(path)) continue; // 2026-12-14 §98: every country
   // The record's span in the raw text: the top-level object ("\n  {" … "\n  }") holding its slug key.
   const key = `"slug": ${JSON.stringify(r.slug)}`;
   const at = raw.indexOf(key);

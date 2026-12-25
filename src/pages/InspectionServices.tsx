@@ -47,7 +47,7 @@ const SERVICES = [
       icon: Wrench,
       name: "Weld Inspection",
       code: "AWS D1.1 / ASME IX",
-      description: "Weld integrity assessment across butt, fillet, socket and overlay welds — RT, UT, PAUT, TOFD, MT, PT and VT coverage.",
+      description: "Weld integrity assessment across butt, fillet, socket and overlay welds — UT, PAUT, TOFD, MT, PT and VT coverage (radiography is not offered).",
    },
    {
       slug: "pipeline-inspection-services",

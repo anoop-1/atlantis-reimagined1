@@ -338,7 +338,7 @@ export const methodInfo: Record<string, MethodInfoEntry> = {
     name: 'Radiographic Testing (RT)',
     description:
       'Employs X-rays or gamma rays to produce an image of the internal structure of a component. Provides a permanent record and excels at detecting volumetric defects such as porosity, inclusions, and incomplete fusion in welds.',
-    link: '/radiographic-testing',
+    link: '/blog/radiographic-testing-complete-guide',
     color: '#dc2626',
   },
   'magnetic-particle-testing': {

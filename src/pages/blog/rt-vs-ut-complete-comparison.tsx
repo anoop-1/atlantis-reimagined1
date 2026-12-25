@@ -107,7 +107,7 @@ export default function RTvsUTCompleteComparison() {
                                 <h3 className="font-bold group-hover:text-cyan-600 transition">Ultrasonic Testing Guide</h3>
                                 <p className="text-slate-600 text-sm mt-2">Comprehensive UT principles, PAUT, TOFD, and weld inspection</p>
                             </Link>
-                            <Link to="/radiographic-testing" className="block bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group">
+                            <Link to="/blog/radiographic-testing-complete-guide" className="block bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group">
                                 <h3 className="font-bold group-hover:text-cyan-600 transition">Radiographic Testing</h3>
                                 <p className="text-slate-600 text-sm mt-2">RT methods, film interpretation, and defect acceptance</p>
                             </Link>

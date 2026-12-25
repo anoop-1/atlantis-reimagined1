@@ -1,0 +1,43 @@
+{
+  "path": "/storage-tank-inspection-services",
+  "h2": "NDT tank inspection for terminals, tank farms and water tanks, including Arizona",
+  "html": "<p>Most companies offering tank inspection services split the work the same way: in-service inspection with the tank full, and out-of-service inspection when it is drained and opened. The words matter because they decide what can be measured, how long the tank is lost to operations and who has to be on site. Below are the questions terminal operators, utilities and plant owners ask most before an NDT tank inspection, plus notes for sites in Arizona.</p>\n<h3>In-service inspection versus out-of-service inspection</h3>\n<p>An in-service inspection is mostly external: walkdown, shell and nozzle UT, foundation and appurtenance condition, roof access where the operator allows it. It keeps product moving and it is the routine visit between internal inspections. An out-of-service inspection needs the tank emptied, cleaned, gas-freed and released for entry, and it is the only time the floor can be examined from inside. Plan the two together. Shell readings taken during the in-service visit help the inspector decide where internal work should focus when the tank comes down. For the floor itself, see our <a href=\"/tank-floor-inspection-services\">tank floor inspection services</a>.</p>\n<h3>What \"API tank inspection\" really refers to</h3>\n<p>Buyers often ask for an API tank inspection when they mean an API 653 inspection signed by a certified API 653 inspector. That signature belongs to the owner's inspector, not to the NDE crew. Our part is the measurement; the <a href=\"/consulting/api-653-tank-inspector-services\">API 653 tank inspection support</a> page explains the split. If your own staff want the certification, our self-paced <a href=\"/api-653-training\">API 653 exam preparation course</a> covers the body of knowledge; API administers the exam and certifies.</p>\n<h3>Drone and robotic tank inspection</h3>\n<p>Some contractors now offer drone flights over roofs and shells and robotic crawlers that inspect a floor while the tank is still full. Atlantis does not offer either. Both can be useful screening, and both raise the same question: will the owner's inspector accept the data under the standard the plan names? Ask that before buying, and expect conventional UT to confirm anything a screening tool flags.</p>\n<h3>Water storage tank inspection</h3>\n<p>Welded steel tanks for water are built to AWWA D100 and are usually inspected following the guidance in AWWA Manual M42. The concerns differ from fuel tanks: coating failure at the waterline and on the roof underside, corrosion of the roof structure, and sediment on the floor. Interior work is done after draining or, in some programs, by divers or remotely operated vehicles, which Atlantis does not provide. When a drained potable tank is entered, the utility's disinfection procedure, often based on AWWA C652, applies before the tank goes back into service. We provide UT thickness, <a href=\"/visual-testing\">visual examination</a> and weld checks on the steel.</p>\n<h3>NDT tank inspections in Arizona</h3>\n<p>Arizona's environmental agency runs a program for underground storage tanks. Aboveground tanks are reached through other routes: the EPA SPCC rule for oil storage, and local fire departments that permit tanks under the fire code. Check both before you write a scope. Fuel terminals around Phoenix and Tucson, mines, power plants and municipal water systems all hold steel tanks. Desert heat matters on site: shell surfaces in direct sun can run hot enough to affect couplant and readings, so shell work is often scheduled for the cooler part of the day and the procedure states the temperature limits. Local detail is on our <a href=\"/inspection-services-arizona\">Arizona inspection services</a> page, and thickness work near Phoenix on <a href=\"/ultrasonic-thickness-testing-phoenix\">ultrasonic thickness gauging in Phoenix</a>. Technicians travel to Arizona sites; there is no Atlantis office in the state.</p>",
+  "keywords": [
+    "tank inspection services",
+    "NDT tank inspection",
+    "API tank inspection",
+    "in-service inspection",
+    "out-of-service inspection",
+    "terminal operators",
+    "water storage tank inspection",
+    "AWWA D100",
+    "AWWA Manual M42",
+    "drone",
+    "robotic",
+    "Arizona"
+  ],
+  "product": "inspection",
+  "competitors": [
+    {
+      "query": "tank inspection services",
+      "outranking": [
+        "intertek.com — Above ground storage tanks: services to tank farms and terminal operators",
+        "atslab.com — API tank inspection / Tank inspection services / Tank integrity inspection services",
+        "tuv.com — Storage tank assessment (USA)",
+        "teaminc.com — Tank inspection",
+        "atslab.com — STI tank inspections / SP001 tank inspection"
+      ]
+    },
+    {
+      "query": "ndt tank inspections arizona",
+      "outranking": [
+        "ndtintel.pages.dev — NDT inspection firms in Phoenix / Tucson, AZ",
+        "bbb.org — Tank inspection, Arizona",
+        "atslab.com — NDT tank inspection",
+        "kiwa.com — AI-powered tank inspection",
+        "globalspec.com — NDT services information"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

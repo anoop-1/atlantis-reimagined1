@@ -139,34 +139,6 @@
      "a": "Use the contact form or the quote link in the opening paragraph. Give the alloy, item list, surface condition, acceptance document and access limits, and we reply within one business day."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiography Alternatives in San Francisco, CA | UT",
-   "description": "Atlantis does not perform radiography in the US. For San Francisco welds, UT is available where codes allow it, along with ASNT Level III radiograph review.",
-   "h1": "Radiographic Testing (RT) Alternatives in San Francisco, California",
-   "html": "\n<p>Atlantis does not perform radiography on any San Francisco project, or anywhere else in the United States. Industrial radiography is a licensed activity, governed by the Nuclear Regulatory Commission's rules in 10 CFR Part 34 or by the equivalent rules of an Agreement State; California is an Agreement State, so the state's radiation control program issues the licences. The company holds no such licence, and exposure work is outside the scope of what it sells here. This page explains what is available when a search for radiography is really a question about weld quality.</p>\n\n<h2>Ultrasonic examination in place of radiography</h2>\n<p>On many San Francisco jobs, the owner wants to know whether a groove weld contains a planar or volumetric flaw. Ultrasonic examination with angled probes answers that on thicker sections and needs no radiation boundary. That is a real advantage in dense urban construction, on piers shared with other trades and on shipyard blocks where cordoning a work area is disruptive. Our <a href=\"/ultrasonic-testing-san-francisco\">ultrasonic testing page for San Francisco</a> describes the technique and the report.</p>\n<p>Whether UT may stand in for RT is a code and contract matter. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 has its own ultrasonic acceptance criteria for groove welds, and ASME Section VIII allows UT in place of radiography only under specific conditions. The substitution is agreed with the owner, the engineer of record and, for code work, the authorized inspector before work is planned. In the city's special inspection process, the engineer's testing requirements and the special inspector's role must also be respected. If the answer is no, a licensed radiography contractor has to do the work, and Atlantis does not recommend or name one.</p>\n<p>Where UT is accepted, the procedure is written to the named code and carried out by technicians qualified under the company's written practice following ASNT SNT-TC-1A. The company has no office in San Francisco, so technicians are mobilized to the site.</p>\n\n<h2>Level III review of radiographs, without a radiation licence</h2>\n<p>Interpreting an image needs no source and no licence. An ASNT NDT Level III can review film or digital radiographs and their technique sheets against ASME Section V Article 2 and the construction code. Typical requests include a second opinion on a disputed indication, a check of image quality indicators, density and coverage, and review of a radiography contractor's procedure and written practice before work begins on a building frame or a pressure system.</p>\n<p>Anoop Rayavarapu, the founder, is ASNT NDT Level III in UT, RT, MT, PT and VT, and this review is the use of that qualification on radiographic work. The review concerns what you supply. It does not replace the contractor's own qualified interpretation and does not make Atlantis the radiographer of record.</p>\n<p>Owners of older San Francisco buildings and structures sometimes hold radiographs made decades ago, taken during an earlier retrofit or alteration. A Level III reading can say whether those images meet the original technique and whether they can be relied on for records.</p>\n\n<h2>Radiography theory and training</h2>\n<p>For teams that need to understand the method, the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a> covers principles, exposure technique, image quality and interpretation under an employer's written practice. Hands-on work with sources must be done under the licence of the employer or a licensed training provider; Atlantis does not hold or arrange one. The <a href=\"/ndt-training-san-francisco\">San Francisco training page</a> explains how courses and employer practical hours fit together, and the <a href=\"/ndt-practice-tests\">practice tests</a> help with exam preparation.</p>\n\n<h2>Surface methods and related services</h2>\n<p>Atlantis also performs <a href=\"/magnetic-particle-testing-san-francisco\">magnetic particle inspection</a> and <a href=\"/penetrant-testing-san-francisco\">liquid penetrant testing</a> in San Francisco for surface-breaking flaws, and statewide scope is on the <a href=\"/inspection-services-california\">California inspection services page</a>. To discuss a weld question and how to answer it without radiography, <a href=\"/contact?service=inspection&subject=UT%20inspection%20-%20San%20Francisco%2C%20CA\">request a quote</a> or ask about Level III support through the <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting page</a>.</p>\n",
-   "faq": [
-    {
-     "q": "Is radiography on my San Francisco project something Atlantis can take on?",
-     "a": "No. Industrial radiography requires a radiation licence under NRC or Agreement State rules, and Atlantis does not perform it in the United States, so exposure work in San Francisco is outside what we sell."
-    },
-    {
-     "q": "Is ultrasonic testing accepted instead of radiography on welds?",
-     "a": "Sometimes. ASME B31.3, API 1104 and AWS D1.1 have ultrasonic provisions, and Section VIII permits it under conditions. The owner, engineer and authorized inspector must approve the substitution first."
-    },
-    {
-     "q": "Can a Level III review radiographs that another contractor produced?",
-     "a": "Yes. An ASNT Level III can review film or digital images and technique sheets against ASME Section V Article 2 and the construction code, including a second read of disputed indications, with no radiation licence needed."
-    },
-    {
-     "q": "Will Atlantis point me to a radiography contractor in San Francisco?",
-     "a": "No. We do not recommend or name radiography contractors. Choose one licensed by the state radiation control program who meets your contract and written practice requirements."
-    },
-    {
-     "q": "Where can my staff learn radiography theory?",
-     "a": "The radiographic testing Level 2 course teaches principles, technique and interpretation. Practical work with radiation sources must be carried out under a licence held by the employer or a licensed provider."
-    }
-   ]
   }
  }
 }

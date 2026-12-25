@@ -1,0 +1,33 @@
+{
+  "path": "/visual-testing-offshore",
+  "h2": "Offshore visual inspection on US platforms: what an above-water survey records",
+  "html": "<p>Most offshore visual inspection work on fixed platforms is above-water: the topsides, the deck legs and the splash zone that can be reached from the platform. Competitors sell it as topside visual corrosion inspection, structural surveys or fabric maintenance surveys. All three describe the same field activity with different outputs, so state which output you want.</p>\n<h3>Why operators in the US Gulf run these surveys</h3>\n<p>Under 30 CFR 250.919, operators of platforms on the US outer continental shelf must run an in-service inspection program for their structures and report on it to BSEE. The program follows the API recommended practice the rule names, and API RP 2A describes survey levels. The Level I survey is the above-water visual survey: it checks for coating breakdown, corrosion, damaged members and the condition of the splash zone, and it decides whether deeper levels of survey are needed. After a hurricane, BSEE notices ask operators to inspect affected platforms and report what they find, and visual surveys are usually the first step.</p>\n<h3>What a topside corrosion survey records</h3>\n<p>A useful survey grades coating condition and rust consistently, for example against the rust grades in ASTM D610, and photographs each area with a location reference. It records deck plate and grating condition, handrails, stairs and ladders, pipe supports, clamps and bolting, and the splash zone at the deck legs. Each finding gets a priority so the operator can turn it into a fabric maintenance scope. Where the finding needs a number rather than a grade, <a href=\"/ultrasonic-testing-offshore\">UT thickness readings offshore</a> follow, and insulated lines may need a <a href=\"/corrosion-under-insulation\">corrosion under insulation</a> check.</p>\n<h3>General visual versus close visual inspection</h3>\n<p>General visual inspection covers wide areas from a practical distance to find obvious damage. Close visual inspection is done within arm's reach, with cleaning where needed, to see weld toes, small cracks and pitting. Write which one each item needs in the scope; close visual on every node is slow and rarely what the operator intends.</p>\n<h3>Dropped object surveys</h3>\n<p>Fixtures at height, such as lights, brackets, signs, cable trays and their fasteners, can fall if corroded or loose. A dropped object survey lists them, checks securing and secondary retention, and flags items for repair. Atlantis does not run dropped object surveys; operators commission them from specialist contractors, often in the same campaign. Where our visual examination finds a corroded or loose fixture, it goes into the findings for the operator to act on.</p>\n<h3>Access and what is outside this scope</h3>\n<p>The operator arranges access at height, whether scaffold, man-lifts or rope access, under its own permit system. Where an operator wants IRATA rope-access NDT technicians, they are supplied through our <a href=\"/inspection/technical-staffing-services\">technical staffing services</a>. Technicians also need the offshore safety training the operator requires before travel. Underwater surveys by divers or remotely operated vehicles are specialist work that Atlantis does not provide. Visual findings that suggest cracking are passed to the operator for <a href=\"/magnetic-particle-testing-offshore\">magnetic particle testing</a> or another method chosen for cracks.</p>\n<h3>Building the team</h3>\n<p>Inspectors new to platform work can build skills through <a href=\"/visual-testing-training\">visual testing training</a> and practise on the <a href=\"/practical-ndt/visual-testing-simulator\">visual testing simulator</a>; the employer certifies under its written practice. Operators writing or auditing an offshore inspection program can use <a href=\"/consulting/oil-gas-ndt-consulting\">oil and gas NDT consulting</a>.</p>",
+  "keywords": [
+    "offshore visual inspection",
+    "above-water",
+    "topside visual corrosion inspection",
+    "fabric maintenance",
+    "30 CFR 250.919",
+    "API RP 2A",
+    "Level I survey",
+    "ASTM D610",
+    "close visual inspection",
+    "dropped object survey",
+    "rope access",
+    "splash zone"
+  ],
+  "product": "inspection",
+  "competitors": [
+    {
+      "query": "offshore visual inspection",
+      "outranking": [
+        "acteon.com — Topside visual corrosion inspection / Offshore inspection",
+        "oceaneering.com — Offshore Structural Inspection",
+        "bsee.gov — TAP 464 Integrity methodologies for topsides of offshore production facilities",
+        "rigzone.com — How to conduct integrity checks for offshore platforms",
+        "eddyfi.com — Offshore applications"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

@@ -95,7 +95,7 @@ const stages = [
     ],
     resources: [
       { name: "Ultrasonic Testing Guide", link: "/ultrasonic-testing", type: "Atlantis NDT" },
-      { name: "Radiographic Testing Guide", link: "/radiographic-testing", type: "Atlantis NDT" },
+      { name: "Radiographic Testing Guide", link: "/blog/radiographic-testing-complete-guide", type: "Atlantis NDT" },
       { name: "NDT Technician Salary", link: "/ndt-technician-salary", type: "Atlantis NDT" },
     ],
     tips: "The optimal multi-method Level II combination for oil & gas: UT + MT + PT + VT. Add RT if your employer requires it. For aerospace: UT + ET + PT. Level II is where your earning potential increases significantly — a multi-method Level II earns $60K-$85K in the USA.",

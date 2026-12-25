@@ -77,12 +77,6 @@ const METHODS = {
     // What the commercial page uniquely offers, so the link has a reason.
     buy: 'thickness surveys, weld examination, corrosion mapping and phased array performed to a qualified procedure',
   },
-  'radiographic-testing': {
-    term: 'radiographic testing', short: 'RT', money: '/radiographic-testing',
-    glossary: null, // 2026-12-07: retired, 301 to the RT complete guide (CLAUDE.md §94)
-    guide: '/blog/radiographic-testing-complete-guide',
-    buy: 'film and digital radiography with the source logistics, exclusion zones and permanent image records a contract requires',
-  },
   'magnetic-particle-testing': {
     term: 'magnetic particle testing', short: 'MT', money: '/magnetic-particle-testing',
     glossary: null, // 2026-11-30: retired, 301 to the MT complete guide (CLAUDE.md §91)
@@ -217,7 +211,6 @@ const ENGINE_LINKS = [
     label: 'Section VIII vessels',
     sources: [
       ['/api-510-certification', 'the ASME Section VIII construction rules behind API 510', 'In-service inspection inherits its acceptance criteria from the construction code.'],
-      ['/radiographic-testing', 'ASME Section VIII radiography requirements', 'Vessel radiography scope is set by the construction code, not by preference.'],
       ['/consulting/ndt-consulting-level-iii', 'Section VIII NDT requirements', 'Procedure approval starts from the construction code the vessel was built to.'],
     ],
   },
@@ -226,7 +219,6 @@ const ENGINE_LINKS = [
     label: 'B31.3 piping',
     sources: [
       ['/api-570-certification', 'the ASME B31.3 requirements API 570 relies on', 'Piping inspection is judged against the code the system was built to.'],
-      ['/radiographic-testing', 'B31.3 radiography and examination extent', 'Process piping examination extent is a code decision.'],
       ['/blog/weld-inspection-acceptance-criteria-aws-vs-asme', 'B31.3 process piping requirements', 'The two code families treat the same indication differently.'],
     ],
   },
@@ -262,13 +254,6 @@ const ENGINE_LINKS = [
     sources: [
       ['/eddy-current-testing', 'how eddy current testing works in detail', 'The physics behind the service is worth understanding before scoping it.'],
       ['/blog/heat-exchanger-tube-inspection-methods-procedures', 'eddy current testing explained end to end', 'Tube inspection is where the method does most of its work.'],
-    ],
-  },
-  {
-    to: '/blog/radiographic-testing-complete-guide',
-    label: 'RT guide',
-    sources: [
-      ['/radiographic-testing', 'radiography explained in full', 'The service page covers scope; the guide covers the method.'],
     ],
   },
   {

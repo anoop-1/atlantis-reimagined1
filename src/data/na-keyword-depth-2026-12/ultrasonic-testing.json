@@ -1,0 +1,33 @@
+{
+  "path": "/ultrasonic-testing",
+  "h2": "Comparing ultrasonic testing companies: how to tell a field UT contractor from a lab or an instrument maker",
+  "html": "<p>A search for <strong>ultrasonic testing companies</strong> returns three different kinds of business on one page. Instrument makers build flaw detectors, probes and phased array units. Laboratories test parts and samples that customers ship to them. Field service contractors send UT technicians to plants, yards and construction sites. Market reports and supplier directories mix all three together. If you need welds or wall thickness checked where the equipment stands, only the third kind can help. Atlantis NDT is a field contractor: UT inspection on site, plus UT training and Level III consulting.</p><h3>Questions to ask any UT contractor</h3><ul><li><strong>Who certifies the technicians, and to what?</strong> In the US most UT technicians are certified by their employer under a written practice based on ASNT SNT-TC-1A. Ask to see the written practice and the certification records for the people who will come.</li><li><strong>Who wrote and approved the procedure?</strong> A UT procedure should name the code, the technique, the probes, the calibration blocks and the scanning sensitivity. A Level III approves it. Ask whether it has had a procedure demonstration where the code or your client requires one.</li><li><strong>What evidence comes back?</strong> Manual ultrasonic flaw detection leaves no image. Ask whether the report will include calibration records, scan coverage sketches and screenshots of reportable signals. Where you need a record that can be re-read later, ask for encoded scanning.</li><li><strong>Who reviews the data before it reaches you?</strong> A second qualified reviewer catches sizing and coverage errors that a single technician can miss.</li><li><strong>Where do the technicians come from?</strong> A firm with branches near you can mobilize quickly. A firm without them should say how travel is planned.</li></ul><h3>How Atlantis answers those questions</h3><p>Atlantis technicians hold certification under an SNT-TC-1A written practice. A Level III signs off each procedure and technique sheet, and a Level III reads every report before you see it. We work on site only. Atlantis has offices only in Houston and Hyderabad and no branches, so each job's travel is planned with the quote, and we reply within one business day. For wall loss that needs a full picture rather than spot readings, see <a href=\"/corrosion-mapping\">corrosion mapping</a>. For an imaged weld record, see <a href=\"/inspection/phased-array-inspection-services\">phased array inspection services</a> and <a href=\"/tofd-testing\">TOFD testing</a>.</p><h3>When a second opinion is the better buy</h3><p>Sometimes the UT contractor is already chosen, and the question is whether its work holds up. An independent review of the procedure, calibration and reported signals can answer that without another site visit. See <a href=\"/report-validation\">NDT report validation</a>. Owners who prefer to qualify their own staff can use <a href=\"/ut-level-2-training\">UT Level 2 training</a>, with certification by the employer.</p><h3>What no UT contractor should promise</h3><p>Be wary of a firm that offers to size every flaw exactly, to decide fitness-for-service from a thickness survey, or to sign off a vessel as the inspector of record. Atlantis does none of these. UT finds, locates and sizes indications within the limits of the technique. Acceptance follows the code you name, and run-or-repair decisions stay with your authorized inspector and engineer.</p>",
+  "keywords": [
+    "ultrasonic testing companies",
+    "UT contractor",
+    "instrument makers",
+    "ultrasonic flaw detection",
+    "procedure demonstration",
+    "encoded scanning",
+    "supplier directories",
+    "second qualified reviewer",
+    "run-or-repair"
+  ],
+  "product": "inspection",
+  "competitors": [
+    {
+      "query": "ultrasonic testing companies",
+      "outranking": [
+        "element.com — Ultrasonic Testing (UT) Services",
+        "acuren.com — Ultrasonic Testing (UT)",
+        "atslab.com — Ultrasonic testing",
+        "mistrasgroup.com — Advanced Flaw Detection",
+        "swri.org — Ultrasonic Inspection Services",
+        "globalspec.com — Ultrasonic Nondestructive Testing (NDT) Services",
+        "onestopndt.com — Top NDT inspection companies USA",
+        "marketsandmarkets.com — Ultrasonic Testing Market"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

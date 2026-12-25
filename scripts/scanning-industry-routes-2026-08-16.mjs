@@ -89,7 +89,7 @@ export const SCAN_INDUSTRIES = {
     why: `A module that does not fit at site is the most expensive defect in construction, and it is discovered thousands of miles from the shop that made it. Scanning before load-out turns interface conformance from a hope into a record.`,
     uses: `Spool and skid dimensional control against model; module interface verification between packages and vendors; as-shipped geometric records for handover; weld distortion and flatness assessment on large weldments; and first-article verification on repeat fabrication.`,
     pairing: `Fabrication runs construction-code examination — RT or UT for volumetric acceptance, MT and VT for surface and profile — under AWS D1.1 or ASME depending on the product.`,
-    links: [['/radiographic-testing-fabrication', 'RT in fabrication'], ['/manufacturing-ndt-training', 'manufacturing NDT training'], ['/visual-testing-fabrication', 'VT in fabrication']],
+    links: [['/ultrasonic-testing-fabrication', 'UT in fabrication'], ['/manufacturing-ndt-training', 'manufacturing NDT training'], ['/visual-testing-fabrication', 'VT in fabrication']],
   },
   mining: {
     name: 'Mining & Bulk Handling',

@@ -139,34 +139,6 @@
      "a": "Yes. Courses cover PT Level 1 and Level 2, and trainees can rehearse on a simulator. Your company then certifies its technicians under its written practice, because the employer issues the qualification under SNT-TC-1A."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiography Alternatives: UT & Level III | Indianapolis, IN",
-   "description": "Atlantis does not perform radiography in the US. For Indianapolis, IN we offer UT where codes allow, plus ASNT Level III review of radiographs and procedures.",
-   "h1": "Radiographic Testing (RT) Alternatives in Indianapolis, Indiana",
-   "html": "<p>Atlantis does not perform radiographic testing anywhere in the United States, including Indianapolis. Industrial radiography is a licensed activity under Nuclear Regulatory Commission rules in 10 CFR Part 34, or the equivalent rules of an Agreement State, and it is not a service Atlantis offers here. The sections below describe the alternatives available to an Indianapolis owner who searched for RT.</p>\n\n<h2>Why industrial radiography is licensed</h2>\n<p>Radiography exposes film or a detector with a gamma source or an X-ray tube. The companies and individuals who do it must hold a license or registration for the place where the work is carried out, must follow radiation safety rules and must clear work areas around the exposure. The licensing rules differ from state to state, so an owner in Indiana should confirm that any radiography contractor holds the authorization that applies at its site. Atlantis does not take on this work, and does not recommend or refer a particular radiography contractor.</p>\n\n<h2>Ultrasonic testing as a volumetric alternative</h2>\n<p>Where the construction code and the owner allow it, ultrasonic examination can take the place of radiography for weld quality. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 has its own ultrasonic acceptance criteria for groove welds, and ASME Section VIII permits ultrasonic examination instead of radiography only under specific conditions. The substitution is never automatic. It must be agreed with the owner, the design engineer and, for code work, the authorized inspector before the job begins, and the agreement belongs in the procedure and quality plan. Where it exists, Atlantis technicians travel to your site for <a href=\"/ultrasonic-testing-indianapolis\">ultrasonic weld inspection in Indianapolis</a>. Because no radiation boundary is needed, nearby trades can keep working, which matters in a busy plant or a shop with several crews.</p>\n\n<h2>ASNT Level III review of radiographs, with no radiation license</h2>\n<p>Judging radiographs does not require a radiation license, because no source is handled. An Atlantis ASNT Level III can review film or digital images and technique sheets against ASME Section V Article 2 and the construction code. Typical requests from Indiana owners are a second read on disputed indications, a check that image quality indicators and density met the technique, and a review of an RT contractor's procedure and written practice. The founder, Anoop Rayavarapu, is ASNT NDT Level III in UT, RT, MT, PT and VT. These reviews are done from the documents and images you send. See <a href=\"/consulting/ndt-consulting-level-iii\">ASNT Level III consulting</a> and <a href=\"/ndt-written-practice-development\">written practice development</a> for how such engagements are set up.</p>\n\n<h2>RT training theory</h2>\n<p>Technicians who want to understand radiographic interpretation can study through the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a>. Source handling and the practical examination belong to a licensed employer, which then certifies its own personnel under a written practice based on SNT-TC-1A.</p>\n\n<h2>Other conventional methods in Indianapolis</h2>\n<p>For surface cracks, Atlantis performs <a href=\"/magnetic-particle-testing-indianapolis\">magnetic particle inspection in Indianapolis</a> on steel and iron and <a href=\"/penetrant-testing-indianapolis\">liquid penetrant testing in Indianapolis</a> on aluminum, stainless and other non-magnetic metals. Atlantis has no office in Indianapolis, so technicians are mobilized to your site. <a href=\"/contact?service=inspection&subject=UT%20inspection%20-%20Indianapolis%2C%20IN\">Request a quote for ultrasonic work in Indianapolis</a> with your drawings and the code your weld must meet, or see the <a href=\"/inspection-services-indiana\">NDT inspection services in Indiana</a> hub.</p>",
-   "faq": [
-    {
-     "q": "Is radiography available from Atlantis in Indianapolis?",
-     "a": "No. Atlantis does not carry out radiography anywhere in the United States, because industrial radiography is licensed. Atlantis offers ultrasonic, magnetic particle and penetrant work, plus ASNT Level III review."
-    },
-    {
-     "q": "Can ultrasonic testing replace RT on my Indiana weld job?",
-     "a": "Only if your construction code and owner allow it. ASME B31.3, API 1104, AWS D1.1 and ASME Section VIII each handle UT differently, so agree the substitution with the engineer and inspector first."
-    },
-    {
-     "q": "Can Atlantis review radiographs from another contractor?",
-     "a": "Yes. An ASNT Level III can review film or digital images and technique sheets against ASME Section V Article 2 and the code, and give a second opinion on disputed indications without any radiation license."
-    },
-    {
-     "q": "Where can my team learn radiographic interpretation theory?",
-     "a": "Through the radiographic testing Level 2 course from Atlantis for theory. Source handling and practical examination are done by a licensed employer that certifies its own staff under SNT-TC-1A."
-    },
-    {
-     "q": "Does Atlantis recommend an RT contractor near Indianapolis?",
-     "a": "No. Atlantis does not name or recommend radiography contractors. We can review the procedure and images you already hold, or provide ultrasonic, magnetic particle and penetrant inspection."
-    }
-   ]
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "_note": "2026-11-18 audit-support consulting + AWS CWI exam-prep pages (CLAUDE.md §80). One record per page in this folder: {slug}.json. Built by scripts/audit-cwi-2026-11.mjs.",
+ "_note": "2026-11-18 audit-support consulting + AWS CWI exam-prep pages (CLAUDE.md \u00a780). One record per page in this folder: {slug}.json. Built by scripts/audit-cwi-2026-11.mjs.",
  "pages": [
   {
    "family": "audit",
@@ -1235,6 +1235,28 @@
    "st": "CA",
    "citySlug": "sacramento",
    "region": "West"
+  },
+  {
+   "family": "cwi",
+   "kind": "city",
+   "mode": "new",
+   "path": "/training/cwi-training-pensacola",
+   "slug": "cwi-training-pensacola",
+   "city": "Pensacola",
+   "st": "FL",
+   "citySlug": "pensacola",
+   "region": "Southeast"
+  },
+  {
+   "family": "cwi",
+   "kind": "city",
+   "mode": "new",
+   "path": "/training/cwi-training-orlando",
+   "slug": "cwi-training-orlando",
+   "city": "Orlando",
+   "st": "FL",
+   "citySlug": "orlando",
+   "region": "Southeast"
   }
  ]
 }

@@ -34,9 +34,10 @@ import { fileURLToPath } from 'url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = join(ROOT, 'src/data/na-keyword-depth-2026-10');
+// 2026-12-20 (§105): a second wave of competitor-keyword sections, one more section per page at most.
+const WAVES = [['2026-10', DIR], ['2026-12', join(ROOT, 'src/data/na-keyword-depth-2026-12')]];
 export const naKeywordKey = (p) => p.replace(/^\//, '').replace(/\//g, '__');
-const MARK = 'data-na-keywords="2026-10"';
-const BLOCK_RE = /<section data-na-keywords="2026-10"[\s\S]*?<\/section>/g;
+const BLOCK_RE = /<section data-na-keywords="2026-1[02]"[\s\S]*?<\/section>/g;
 export const naKeywordStats = { blocks: 0, h1: 0 };
 
 /** H1s that add the US/Canadian synonym the owning page lacked. Applied by the last body writer. */
@@ -46,7 +47,6 @@ export const NA_KEYWORD_H1 = {
   '/eddy-current-tube-inspection': 'Heat Exchanger Tube Inspection Services: Eddy Current, RFT and IRIS',
   '/magnetic-particle-testing': 'Magnetic Particle Testing and Magnetic Particle Inspection (MT / MPI)',
   '/penetrant-testing': 'Liquid Penetrant Testing and Dye Penetrant Inspection (PT and FPI)',
-  '/radiographic-testing': 'Radiographic Testing (RT): Industrial X-Ray, Gamma and Digital Radiography',
   '/magnetic-flux-leakage-testing': 'MFL Inspection: Magnetic Flux Leakage Testing for Tank Floors and Pipelines',
   '/services/mfl-pipeline-inspection': 'MFL Corrosion Inspection for Pipelines: In-Line Tools and Dig Verification',
   '/pipeline-inspection-services': 'Pipeline Integrity Inspection and Piping NDT: ILI Verification, UT, PAUT and CUI',
@@ -60,18 +60,23 @@ let cache = null;
 function load() {
   if (cache) return cache;
   cache = new Map();
-  if (!existsSync(DIR)) return cache;
-  for (const f of readdirSync(DIR).filter((n) => n.endsWith('.json')).sort()) {
-    const d = JSON.parse(readFileSync(join(DIR, f), 'utf8'));
-    if (cache.has(d.path)) throw new Error(`na-keyword-depth: ${d.path} defined twice`);
-    cache.set(d.path, d);
+  for (const [wave, dir] of WAVES) {
+    if (!existsSync(dir)) continue;
+    for (const f of readdirSync(dir).filter((n) => n.endsWith('.json')).sort()) {
+      const d = { ...JSON.parse(readFileSync(join(dir, f), 'utf8')), wave };
+      if (wave !== '2026-10' && !d.reviewed) continue; // 2026-12 wave: built only after an independent fact review
+      const list = cache.get(d.path) || [];
+      if (list.some((x) => x.wave === wave)) throw new Error(`na-keyword-depth: ${d.path} defined twice in ${wave}`);
+      list.push(d);
+      cache.set(d.path, list);
+    }
   }
   return cache;
 }
 export const naKeywordBlocks = () => load();
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-export const naKeywordHtml = (d) => `<section ${MARK} data-keep-on-rewrite="1" class="container mx-auto px-6 py-10 max-w-4xl"><div class="prose prose-lg max-w-none prose-headings:font-bold prose-a:text-primary"><h2>${esc(d.h2)}</h2>${d.html}</div></section>`;
+export const naKeywordHtml = (d) => `<section data-na-keywords="${d.wave || '2026-10'}" data-keep-on-rewrite="1" class="container mx-auto px-6 py-10 max-w-4xl"><div class="prose prose-lg max-w-none prose-headings:font-bold prose-a:text-primary"><h2>${esc(d.h2)}</h2>${d.html}</div></section>`;
 
 function replaceH1(body, text) {
   return body.replace(/<h1([^>]*)>[\s\S]*?<\/h1>/i, (_m, attrs) => `<h1${attrs}>${esc(text)}</h1>`);
@@ -81,21 +86,21 @@ function replaceH1(body, text) {
 export function applyNaKeywordDepth(route) {
   if (!route || typeof route.bodyContent !== 'string') return route;
   const p = (route.path || '').replace(/\/+$/, '') || '/';
-  const d = load().get(p);
+  const list = load().get(p);
   const h1 = NA_KEYWORD_H1[p];
-  if (!d && !h1) return route;
+  if (!list && !h1) return route;
   let body = route.bodyContent;
   if (h1) {
     const before = body;
     body = replaceH1(body, h1);
     if (body !== before) naKeywordStats.h1++;
   }
-  if (d) {
+  if (list) {
     body = body.replace(BLOCK_RE, '');
     const i = body.lastIndexOf('</main>');
-    const html = naKeywordHtml(d);
+    const html = list.map(naKeywordHtml).join('');
     body = i >= 0 ? body.slice(0, i) + html + body.slice(i) : body + html;
-    naKeywordStats.blocks++;
+    naKeywordStats.blocks += list.length;
   }
   return { ...route, bodyContent: body };
 }
@@ -145,9 +150,9 @@ export function naKeywordProblems(d, knownPaths) {
 /** Build guard: blocks pass the content rules and point only at built pages; H1 targets are built. */
 export function assertNaKeywordDepthClean(knownPaths) {
   const problems = [];
-  for (const [p, d] of load()) {
+  for (const [p, list] of load()) {
     if (knownPaths && !knownPaths.has(p)) problems.push(`${p}: page not built`);
-    for (const x of naKeywordProblems(d, knownPaths)) problems.push(`${p}: ${x}`);
+    for (const d of list) for (const x of naKeywordProblems(d, knownPaths)) problems.push(`${p} [${d.wave}]: ${x}`);
   }
   for (const [p, h] of Object.entries(NA_KEYWORD_H1)) {
     if (knownPaths && !knownPaths.has(p)) problems.push(`${p}: H1 target not built`);
@@ -155,17 +160,21 @@ export function assertNaKeywordDepthClean(knownPaths) {
     if (softwarePath(p) && /\d/.test(h.replace(STANDARD, ''))) problems.push(`${p}: numeral in software H1`);
   }
   if (problems.length) throw new Error(`na-keyword-depth: ${problems.length} problem(s):\n  ${problems.join('\n  ')}`);
-  const kw = [...load().values()].reduce((n, d) => n + d.keywords.length, 0);
-  console.log(`🔑 NA keyword depth 2026-10-26: ${load().size} sections carrying ${kw} competitor phrases + ${Object.keys(NA_KEYWORD_H1).length} H1 synonyms, guard PASS`);
+  const all = [...load().values()].flat();
+  const kw = all.reduce((n, d) => n + d.keywords.length, 0);
+  console.log(`🔑 NA keyword depth (2026-10 + 2026-12): ${all.length} sections carrying ${kw} competitor phrases + ${Object.keys(NA_KEYWORD_H1).length} H1 synonyms, guard PASS`);
 }
 
 // CLI: node scripts/na-keyword-depth-2026-10.mjs --check  (rules only, no built-path check)
 if (process.argv[1] && process.argv[1].endsWith('na-keyword-depth-2026-10.mjs') && process.argv.includes('--check')) {
   let bad = 0;
-  for (const [p, d] of load()) {
+  const only = process.argv.slice(2).filter((a) => a.startsWith('/'));
+  for (const d of [...load().values()].flat()) {
+    const p = d.path;
+    if (only.length && !only.includes(p)) continue;
     const probs = naKeywordProblems(d, null);
     const w = text(d.html).split(' ').filter(Boolean).length;
-    console.log(`${probs.length ? 'FAIL' : 'ok  '} ${p} (${w}w, ${d.keywords.length} kw)${probs.length ? '\n     ' + probs.join('\n     ') : ''}`);
+    console.log(`${probs.length ? 'FAIL' : 'ok  '} ${p} [${d.wave}] (${w}w, ${d.keywords.length} kw)${probs.length ? '\n     ' + probs.join('\n     ') : ''}`);
     bad += probs.length ? 1 : 0;
   }
   process.exit(bad ? 1 : 0);

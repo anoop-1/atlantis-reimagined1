@@ -21,7 +21,7 @@ const quote = (subject) => `/contact?service=inspection&amp;subject=${q(subject)
 // Offer templates (each returns inner HTML for one <p>).
 const T = {
   code: (code, svc, svcAnchor) => `<strong>Need this examination done in the US?</strong> Atlantis technicians perform on-site UT, MT and PT to ${code}, and our ASNT Level III writes and reviews the procedures. See <a href="${svc}">${svcAnchor}</a> or <a href="${quote(`Inspection quote - ${code}`)}">request an inspection quote</a>.`,
-  rt: (code) => `<strong>Working to ${code}?</strong> Atlantis does not perform radiography in the US, but our ASNT Level III reviews radiographs, digital images and RT procedures through <a href="/report-validation">independent NDT report validation</a>, and the <a href="/rt-level-2-training">RT Level 2 training course</a> covers the method end to end.`,
+  rt: (code) => `<strong>Working to ${code}?</strong> Atlantis does not perform radiography, but our ASNT Level III reviews radiographs, digital images and RT procedures through <a href="/report-validation">independent NDT report validation</a>, and the <a href="/rt-level-2-training">RT Level 2 training course</a> covers the method end to end.`,
   practice: (method, course, courseAnchor, sim, simAnchor) => `<strong>Preparing for a ${method} Level 2 examination?</strong> The <a href="${course}">${courseAnchor}</a> takes you through the theory with Level III answers to your questions, and the <a href="${sim}">${simAnchor}</a> lets you practise real jobs before the practical.`,
   template: (what) => `<strong>Filling in ${what} by hand?</strong> The Atlantis ERP produces <a href="/erp/apps/ndt-reports">NDT reports</a> and <a href="/erp/apps/certificates">certificates</a> from the field data, and we build <a href="/contact?service=templates&amp;subject=Custom%20report%20templates">custom report templates</a> on request.`,
 };
@@ -29,7 +29,7 @@ const T = {
 const PIPING = (code) => T.code(code, '/ultrasonic-pipe-thickness-testing', 'ultrasonic pipe thickness testing');
 const LINES = {
   // ── Tools ──
-  '/tools/ultrasonic-a-scan-simulator': `<strong>Want to practise complete UT jobs, not just the A-scan?</strong> The <a href="/practical-ndt/ultrasonic-testing-simulator">Practical NDT ultrasonic testing simulator</a> runs calibration, scanning and sizing on real workpieces, and the <a href="/ut-level-1-training">UT Level 1 training course</a> teaches the method from the start.`,
+  '/tools/ultrasonic-a-scan-simulator': `<strong>Want to practise complete UT jobs, not just the A-scan?</strong> The <a href="/practical-ndt/ultrasonic-testing-simulator">Practical NDT ultrasonic testing simulator</a> runs calibration, scanning and recording of indications on simulated specimens, and the <a href="/ut-level-1-training">UT Level 1 training course</a> teaches the method from the start.`,
   '/tools/ut-angle-beam-calculator': `<strong>Need angle-beam UT on welds?</strong> Atlantis technicians perform <a href="/ultrasonic-weld-inspection">ultrasonic weld inspection</a> on site in the US, and the <a href="/ut-level-2-training">UT Level 2 training course</a> covers angle-beam calibration and sizing in depth.`,
   // ── Templates and resources ──
   '/resources/calibration-certificate-template': T.template('calibration certificates'),
@@ -100,6 +100,13 @@ const LINES = {
   '/blog/asme-section-v-article-2-radiographic-testing-rt-requirements-explained': T.rt('ASME Section V Article 2'),
   '/blog/asme-section-v-article-2-radiography-requirements': T.rt('ASME Section V Article 2'),
   '/standards/rt-acceptance-criteria-by-code': T.rt('RT acceptance criteria'),
+  // ── Product pages getting the wrong intent (2026-12-12, §97; GSC 28d to 2026-12-09) ──
+  // "ndt level 3 requirements" (18 impressions, p14) lands on the Level III consulting page.
+  '/consulting/ndt-consulting-level-iii': `<strong>Want to become a Level III yourself?</strong> The <a href="/asnt-level-iii-training">ASNT Level III exam prep course</a> covers the Basic and Method examinations, and the <a href="/asnt-certification">ASNT certification guide</a> sets out the eligibility rules.`,
+  // "arizona ndt inspection company" (16, p21), "ndt inspection companies in az" (15, p11) land on the consulting page.
+  '/ndt-consulting-arizona': `<strong>Looking for on-site NDT inspection in Arizona?</strong> Atlantis technicians perform UT, MT and PT at your site: see <a href="/inspection-services-arizona">NDT inspection services in Arizona</a> or <a href="${quote('Inspection quote - Arizona')}">request an inspection quote</a>.`,
+  // "tofd pcs calculator" (25, p15) lands on the TOFD simulator.
+  '/practical-ndt/tofd-simulator': `<strong>Working out probe centre separation?</strong> The free <a href="/tools/tofd-calculator">TOFD calculator</a> gives the PCS for a target depth, the lateral wave and backwall arrival times and flaw tip depth; the simulator below is for practising the scan itself.`,
 };
 
 // Old UT Level I city pages: hand the national course search to the course page (action 8).

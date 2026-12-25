@@ -2435,8 +2435,8 @@ export const CITATION_LAYERS_GENERATED = {
   },
 
   "/visual-testing-training": {
-      "answer": "VT is a certified NDT method, not an informal look. ASNT SNT-TC-1A recommends 8 training hours and 70 VT experience hours for Level I, and 16 further training hours with 140 cumulative VT hours for Level II — more classroom time at Level II than any other surface method. ASME BPVC Section V Article 9 governs the examination.",
-      "expansion": "Visual testing is the method every other method depends on, and the one US employers most often assume needs no certificate. The codes disagree. ASME BPVC Section V Article 9 requires a written procedure, and direct visual examination performed with the eye within 24 inches of the surface at an angle no less than 30 degrees, under a minimum of 100 foot-candles — roughly 1,000 lux — measured at the surface. SNT-TC-1A's recommended table lists VT Level I at 8 training hours, 70 VT hours and 130 total NDT hours, and VT Level II at 16 further training hours, 140 cumulative VT hours and 270 total NDT hours. Every level requires a documented near-vision acuity examination, Jaeger No. 1 at not less than 12 inches or an equivalent, repeated annually, plus colour-contrast differentiation. For structural steel, AWS D1.1 Clause 8 supplies the acceptance criteria a VT Level II applies.",
+      "answer": "VT is a certified NDT method, not an informal look. ASNT SNT-TC-1A recommends 8 training hours and 70 VT experience hours for Level I, and 16 further training hours with 140 further VT experience hours for Level II — more classroom time at Level II than any other surface method. ASME BPVC Section V Article 9 governs the examination.",
+      "expansion": "Visual testing is the method every other method depends on, and the one US employers most often assume needs no certificate. The codes disagree. ASME BPVC Section V Article 9 requires a written procedure, and direct visual examination performed with the eye within 24 inches of the surface at an angle no less than 30 degrees, under a minimum of 100 foot-candles — roughly 1,000 lux — measured at the surface. SNT-TC-1A's recommended table lists VT Level I at 8 training hours, 70 VT hours and 130 total NDT hours, and VT Level II at 16 further training hours, 140 further VT hours and 270 further NDT hours (a candidate going straight to Level II adds both rows). Every level requires a documented near-vision acuity examination, Jaeger No. 2 at not less than 12 inches or an equivalent, repeated at the interval the written practice sets, plus colour-contrast differentiation. For structural steel, AWS D1.1 Clause 8 supplies the acceptance criteria a VT Level II applies.",
       "source": "ASME BPVC Section V, Article 9; AWS D1.1/D1.1M Structural Welding Code — Steel, Clause 8 visual inspection acceptance criteria; ASNT SNT-TC-1A (2020 edition), vision examination and recommended training requirements; API 510, API 570 and API 653 in-service visual requirements.",
       "table": {
           "caption": "What US codes require of a visual examination — the parameters a VT Level II must be able to measure",
@@ -2467,8 +2467,8 @@ export const CITATION_LAYERS_GENERATED = {
               ],
               [
                   "Examiner near-vision acuity",
-                  "Jaeger No. 1 type at not less than 12 inches, or an equivalent, one eye or both, natural or corrected",
-                  "ASNT SNT-TC-1A, examined annually",
+                  "Jaeger No. 2 type at not less than 12 inches, or an equivalent, one eye or both, natural or corrected",
+                  "ASNT SNT-TC-1A; the written practice sets the interval",
                   "Employer, documented per person on the certification file"
               ],
               [
@@ -2497,7 +2497,7 @@ export const CITATION_LAYERS_GENERATED = {
           },
           {
               "q": "How often is an NDT examiner's vision tested, and to what standard?",
-              "a": "Near-vision acuity is examined annually under SNT-TC-1A: the candidate reads Jaeger No. 1 type at not less than twelve inches, or an equivalent such as Times Roman N-4.5, with one eye or both, natural or corrected. Colour-contrast differentiation is documented separately. Failing the vision examination suspends the certification regardless of how many experience hours are logged."
+              "a": "Under SNT-TC-1A the candidate must read Jaeger No. 2 type at not less than twelve inches, or an equivalent, with one eye or both, natural or corrected; the written practice sets how often the examination is repeated. Colour-contrast differentiation is documented separately. Failing the vision examination suspends the certification regardless of how many experience hours are logged."
           },
           {
               "q": "Is visual inspection alone enough to accept a weld under AWS D1.1?",

@@ -1,0 +1,33 @@
+{
+  "path": "/ndt-certification-guide",
+  "h2": "How NDT personnel certification works: employer-based, central and third-party routes to becoming a certified NDT technician",
+  "product": "training",
+  "keywords": [
+    "NDT personnel certification",
+    "employer-based certification",
+    "central certification",
+    "ASNT 9712",
+    "third-party certification",
+    "NDT technician",
+    "become a certified NDT technician",
+    "non destructive testing certification",
+    "nondestructive testing certification",
+    "recertification"
+  ],
+  "html": "<p>Ask five people what non destructive testing certification is and you can get five answers, because three different models are in use. Which one applies to you depends on who signs your card, not on which course you took.</p>\n<h3>Employer-based certification</h3>\n<p>In the United States, most NDT personnel certification is employer-based. The company writes a written practice that follows ASNT SNT-TC-1A or the stricter CP-189 standard. It sets training and experience hours, the vision checks and the exams. When an NDT technician meets those rules, the employer certifies them for that company's work. Change employers and the new company decides whether to recertify you, usually after reviewing your records and giving its own exams. This model suits buyers because the employer stays accountable for the people it sends.</p>\n<h3>Central certification</h3>\n<p>Under central certification an independent body examines and certifies the person, and the certificate follows the individual. ASNT runs central programs, including ASNT 9712, which follows the international ISO 9712 standard, and its NDT Level III certification. Canada certifies to CAN/CGSB-48.9712 through NRCan and the CWB Group. Europe, the UK and much of Asia use ISO 9712 schemes run by national bodies. Even with a central card, an employer usually still issues a written authorization before you work, and in the US that step often still follows SNT-TC-1A.</p>\n<h3>Third-party certification by an outside agency</h3>\n<p>Smaller companies without their own Level III often use an outside agency Level III to write the written practice and give the exams. The employer still issues the certification. Third-party certification in this sense means outside help with the process, not a certificate the agency owns. Check that the agency's Level III holds the method you need.</p>\n<h3>How to become a certified NDT technician, step by step</h3>\n<ol>\n<li>Pick a method your target employers use, usually UT, MT, PT or VT first.</li>\n<li>Complete the classroom training hours for Level I, then log supervised experience.</li>\n<li>Pass the general, specific and practical exams under the written practice, plus the vision exam.</li>\n<li>Repeat for Level II, with more hours and experience.</li>\n<li>Plan for recertification: most written practices set a fixed period, and ASNT renews its Level III certificate every five years.</li>\n</ol>\n<p>For the nondestructive testing certification that most US employers recognize, Atlantis offers <a href=\"/ndt-level-1-training\">NDT Level 1 training</a> and <a href=\"/ndt-level-2-training\">NDT Level 2 training</a> to SNT-TC-1A, online with practicals at the employer's facility. Atlantis does not train for ISO 9712, PCN or CGSB schemes. Employers who need a written practice or an outside Level III can use <a href=\"/consulting/snt-tc-1a-training-program-setup\">SNT-TC-1A program setup</a> or <a href=\"/ndt-written-practice-development\">written practice development</a>. Check your own hours with the <a href=\"/snt-tc-1a-eligibility\">eligibility checker</a>, and we reply within one business day.</p>",
+  "competitors": [
+    {
+      "query": "ndt certification / non destructive testing certification",
+      "outranking": [
+        "natural-resources.canada.ca — Learn About Becoming Certified in NDT",
+        "uti.edu — The 2025 Guide to Becoming a Certified NDT Technician",
+        "qualitymag.com — NDT Personnel Certification 101",
+        "onetonline.org — National Certifications 17-3029.01",
+        "asnt.org — Certification",
+        "pearsonvue.com — The American Society for Nondestructive Testing (ASNT)",
+        "cwbgroup.org — Non-Destructive Testing (NDT) Personnel Certification"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

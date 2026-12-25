@@ -227,7 +227,7 @@ export const STRAGGLER_CONTENT = {
       <p>Encoded phased array is now routinely accepted in lieu of radiography, which removes the exclusion zone entirely. The substitution is a code question rather than a preference: ASME Section V Article 4 Mandatory Appendices and ASME Code Case 2235 set out the framework, and the justification rests on a documented scan plan demonstrating coverage of the required weld volume — not on an assertion that the method is equivalent.</p>
       <h2>What the code actually requires</h2>
       <p>Acceptance criteria come from the construction code governing the item — ASME Section VIII, ASME B31.3, AWS D1.1 or API 1104 — and they differ by examination method, so a weld can legitimately pass one and fail the other. Establish the governing code and edition before the examination is specified, and record both against the result so the disposition can be reconstructed later.</p>
-      <p>Related: <a href="/blog/rt-vs-ut-complete-comparison">the full RT vs UT comparison</a> · <a href="/ultrasonic-testing">ultrasonic testing</a> · <a href="/radiographic-testing">radiographic testing</a> · <a href="/phased-array-ut">phased array</a> · <a href="/consulting">ASNT Level III consulting</a>. <a href="/contact">Ask which to specify for your scope</a>.</p>`,
+      <p>Related: <a href="/blog/rt-vs-ut-complete-comparison">the full RT vs UT comparison</a> · <a href="/ultrasonic-testing">ultrasonic testing</a> · <a href="/blog/radiographic-testing-complete-guide">radiographic testing</a> · <a href="/phased-array-ut">phased array</a> · <a href="/consulting">ASNT Level III consulting</a>. <a href="/contact">Ask which to specify for your scope</a>.</p>`,
   },
 };
 

@@ -458,7 +458,7 @@ export default function NDTForAerospace() {
                                 { label: "Ultrasonic Testing (UT/PAUT)", link: "/ultrasonic-testing" },
                                 { label: "Penetrant Testing (FPI)", link: "/penetrant-testing" },
                                 { label: "Magnetic Particle Testing", link: "/magnetic-particle-testing" },
-                                { label: "Radiographic Testing", link: "/radiographic-testing" },
+                                { label: "Radiographic Testing", link: "/blog/radiographic-testing-complete-guide" },
                             ].map(({ label, link }) => (
                                 <Link
                                     key={link}

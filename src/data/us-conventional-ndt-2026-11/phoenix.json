@@ -138,34 +138,6 @@
      "a": "Yes, as long as the procedure, the material compatibility and the acceptance criteria are agreed in advance. Aluminum smears easily, so cleaning and sometimes light etching are specified before penetrant is applied."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing Phoenix, AZ | UT & Level III Review",
-   "description": "Looking for radiographic testing in Phoenix, AZ? Atlantis does not perform RT in the US. Explore UT as an alternative and Level III radiograph review.",
-   "h1": "Radiographic Testing (RT) in Phoenix, Arizona: What Atlantis Does and Does Not Do",
-   "html": "<p>Atlantis NDT does not perform industrial radiography anywhere in the United States, with film or with digital detectors. Industrial radiography uses sealed gamma sources or X-ray machines, and in this country it is licensed activity governed by the Nuclear Regulatory Commission under 10 CFR Part 34 or by the equivalent rules of an Agreement State. Arizona is an Agreement State, so radiography there is licensed through the state's own radiation regulatory agency. Atlantis does not hold a radiography licence for work in Phoenix and does not offer the service, so we do not shoot or expose radiographs for any weld, casting or pipe.</p><h2>What you can do instead</h2><p>If your Phoenix project specification calls for radiography, you may still have useful options with us. They keep your acceptance decisions, procedures and records on a solid footing, whichever contractor handles any required exposures.</p><h2>Ultrasonic testing as a volumetric alternative</h2><p>For many welds in piping, vessels and structural steel, ultrasonic examination can serve as the volumetric method in place of radiography. Both ASME B31.3 and API 1104 permit ultrasonic examination of production welds under their own provisions, and AWS D1.1 gives acceptance criteria of its own for ultrasonic examination of groove welds. ASME Section VIII Division 1 allows ultrasonic examination to replace radiography only under specific conditions in the Code, and not every joint qualifies. Ultrasonic examination detects planar flaws such as lack of fusion and cracks with good reliability, and it needs no exclusion zone, which in busy Phoenix construction sites, with many trades working at once, can save considerable disruption.</p><p>The substitution must be agreed beforehand with the owner, the engineer and, for code work, the authorized inspector, and written into the procedure. See <a href=\"/ultrasonic-testing-phoenix\">ultrasonic testing in Phoenix</a> for how weld examination and thickness surveys are carried out, including how technicians handle summer heat.</p><h2>Independent Level III review of radiographs</h2><p>Reviewing existing radiographic work needs no radiation licence, because it relies on images and records. Anoop Rayavarapu, an ASNT NDT Level III with qualifications in UT, RT, MT, PT and VT, can review radiographs in film or digital image form against ASME Section V Article 2 and your construction code. That covers a second read of borderline or disputed indications, a check of the technique sheet, image quality indicators, density and sensitivity, and review of an RT contractor's procedure and written practice before work starts. The purpose is to tell the owner whether the images support the accept or reject decision.</p><p>This forms part of our <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting</a>. It helps when a fabricator and an owner disagree about a weld, when records are inherited from an earlier contractor, or when a quality manager wants an independent opinion before releasing a package.</p><h2>Radiography theory training and other methods</h2><p>For teams that want to understand radiography, the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a> covers principles, techniques, interpretation and code acceptance. Radiation safety training and licensing are separate matters between the employer and the regulator. For Phoenix teams, the <a href=\"/ndt-training-phoenix\">NDT training page for Phoenix</a> explains the pieces together. For surface work on steel, see <a href=\"/magnetic-particle-testing-phoenix\">magnetic particle inspection in Phoenix</a>, and for stainless steel and aluminum see <a href=\"/penetrant-testing-phoenix\">penetrant testing in Phoenix</a>. The wider picture is at <a href=\"/inspection-services-phoenix\">NDT inspection services in Phoenix</a>. Atlantis has no office in Phoenix and technicians are mobilized to your site. <a href=\"/contact?service=inspection&subject=RT%20alternatives%20-%20Phoenix%2C%20AZ\">Describe your weld and code</a> and we will say honestly whether UT or a Level III review can help.</p>",
-   "faq": [
-    {
-     "q": "Is radiography available from Atlantis in Phoenix, Arizona?",
-     "a": "No. Atlantis does not perform radiographic testing in the United States, because industrial radiography is licensed under NRC rules or those of an Agreement State such as Arizona, and Atlantis does not offer it."
-    },
-    {
-     "q": "Can ultrasonic testing replace radiography on my Phoenix weld?",
-     "a": "Sometimes, when the construction code allows it and the owner, engineer and authorized inspector agree beforehand. Substitution under Section VIII is limited to specific conditions, while other codes have their own ultrasonic provisions."
-    },
-    {
-     "q": "Can Atlantis review radiographs from another contractor?",
-     "a": "Yes. An ASNT NDT Level III can review film or digital images and technique records against ASME Section V Article 2 and your code. This is a records review and needs no radiation licence."
-    },
-    {
-     "q": "Do you name or recommend radiography contractors in Phoenix?",
-     "a": "No. If your scope needs exposures, select a licensed provider through your own procurement. We can review that provider's procedure and images independently if you want a second opinion."
-    },
-    {
-     "q": "Do you teach radiographic testing?",
-     "a": "Our Level 2 radiographic testing course covers theory, how to read images and how codes judge them. Radiation safety licensing stays separate, and certification belongs to the employer under its written practice."
-    }
-   ]
   }
  }
 }

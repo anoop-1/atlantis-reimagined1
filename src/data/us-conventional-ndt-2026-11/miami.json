@@ -138,34 +138,6 @@
           "a": "Yes. Atlantis offers PT Level 1 and Level 2 courses supported by practice questions and a simulator. Certification is the employer's responsibility under its written practice, and the course supplies the training element of that record."
         }
       ]
-    },
-    "rt": {
-      "title": "Radiographic Testing (RT) Alternatives in Miami, FL",
-      "description": "Radiography is not an Atlantis service in the US. Miami options: UT as a volumetric alternative, Level III radiograph review and RT training. Get a quote.",
-      "h1": "Radiographic Testing (RT) Options in Miami, Florida",
-      "html": "<p>Anyone searching for radiographic testing in Miami should know the position up front. Atlantis does not perform radiographic testing for any customer in the United States. Industrial radiography is licensed work, regulated under the Nuclear Regulatory Commission's rules in 10 CFR Part 34 or the equivalent rules of an Agreement State, and it is not part of our service. The rest of this page sets out the help available to a Miami owner whose specification asks for radiographic examination.</p>\n\n<h2>Ultrasonic testing as a volumetric alternative</h2>\n<p>Ultrasonic examination looks through the weld volume without radiation, so there are no exclusion zones to clear on a busy dock, in an occupied building or beside a vessel under repair. <a href=\"/ultrasonic-testing-miami\">Ultrasonic testing in Miami</a> covers shear-wave weld examination and thickness work. Substitution has conditions. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 sets its own ultrasonic acceptance criteria for groove welds, and ASME Section VIII permits ultrasonic examination in place of radiography only in specific circumstances.</p>\n<p>Because of that, the change is settled with the owner, the engineer and, for code work, the authorized inspector before the job. We can prepare the technical justification, setting out joint geometry, material, thickness and the code clause relied on, so that the decision is recorded and not left to the field.</p>\n\n<h2>Level III review of radiographs, no radiation licence needed</h2>\n<p>Checking a radiograph does not involve a source, so it needs no radiation licence. An ASNT Level III from Atlantis reviews film or digital images and the technique sheet against ASME Section V Article 2 and the construction code, gives a second opinion on disputed indications, and checks image quality indicators, density and coverage. The same Level III can review an RT contractor's procedure and written practice. The reviewer is Anoop Rayavarapu, ASNT NDT Level III in UT, RT, MT, PT and VT. Most of this is desk work from the records, so travel is seldom required.</p>\n<p>Owners use this when a contractor hands over radiographs and they want an independent view before accepting a weld, and contractors use it to have a procedure checked before bidding. The <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting page</a> explains how an engagement is arranged.</p>\n\n<h2>Surface methods that sit alongside UT</h2>\n<p>Radiography and UT both examine the volume. Surface-breaking flaws and weld toe cracks are better found by <a href=\"/magnetic-particle-testing-miami\">magnetic particle testing in Miami</a> on steel and by <a href=\"/penetrant-testing-miami\">penetrant testing in Miami</a> on aluminum, stainless steel and bronze. A package that pairs UT for the weld volume with MT or PT for the surface can cover the ground that radiography and visual examination would together.</p>\n\n<h2>RT training and written practice</h2>\n<p>Technicians who need the theory of radiography can study it in our <a href=\"/radiographic-testing-level-2-course\">RT Level 2 course</a>, which covers physics, film and image quality, and interpretation to code. Practical exposure work and radiation safety qualification are arranged by the employer under its own licence, and the employer certifies its personnel under its written practice. See the <a href=\"/ndt-training-miami\">NDT training page for Miami</a> for the course structure, and <a href=\"/ndt-written-practice-development\">written practice development</a> for help building the program.</p>\n\n<h2>How to request what you need</h2>\n<p>Tell us the weld type, material, thickness, code and edition, and whether the contract demands radiography itself or only a volumetric method. We will tell you whether UT is credible, whether a radiograph review is what you need, or whether you must go to a licensed radiography contractor. <a href=\"/contact?service=inspection&amp;subject=RT%20alternatives%20-%20Miami%2C%20FL\">Request a quote for Miami</a> and we reply within one business day. For any field work, technicians are mobilized to your site, as we keep no office in Miami.</p>",
-      "faq": [
-        {
-          "q": "Is radiographic testing available from Atlantis in Miami?",
-          "a": "No. Atlantis does not carry out radiography at any US site, Miami included, because it is licensed work under 10 CFR Part 34 or an Agreement State program. The services on offer are UT, Level III radiograph review and RT training."
-        },
-        {
-          "q": "Can UT replace radiography on a Florida weld?",
-          "a": "Sometimes, if the construction code and the owner allow it. ASME B31.3, API 1104, AWS D1.1 and, under conditions, ASME Section VIII address ultrasonic examination. Agree the substitution with the owner, engineer and authorized inspector first."
-        },
-        {
-          "q": "Can someone independent review radiographs from my contractor?",
-          "a": "Yes. An ASNT Level III can review film or digital images and technique sheets against ASME Section V Article 2 and the code, give a second read on disputed indications, and review the contractor's procedure and written practice."
-        },
-        {
-          "q": "Can my team study radiographic testing theory with Atlantis?",
-          "a": "Yes, through the RT Level 2 course covering theory and interpretation. Practical exposure and radiation safety qualification are arranged by the employer under its licence, and the employer certifies personnel under its written practice."
-        },
-        {
-          "q": "Will Atlantis refer me to a radiography contractor in Miami?",
-          "a": "No, we do not name or recommend radiography contractors. If your contract requires radiography, select a contractor holding the right licence for the state, and check their credentials and procedure before work begins."
-        }
-      ]
     }
   }
 }

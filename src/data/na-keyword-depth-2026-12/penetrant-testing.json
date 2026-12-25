@@ -1,0 +1,31 @@
+{
+  "path": "/penetrant-testing",
+  "h2": "Penetrant testing services and penetrant inspection services: what a field visit covers and what it does not",
+  "html": "<p>Companies that sell <strong>penetrant testing services</strong> fall into two groups. Laboratories run fluorescent lines with wash stations, drying ovens and darkened booths for production parts. Field contractors bring aerosol cans, rags and lights to welds and components that cannot leave the plant. Atlantis NDT is a field contractor. Knowing which kind of supplier you need saves a wasted request for quote.</p><h3>What field penetrant inspection services include</h3><p>A field PT job uses a solvent-removable system in most cases. The technician checks the surface temperature against the range the procedure allows, cleans the area, applies the penetrant and waits the full dwell, wipes off the excess with a cloth lightly dampened with remover, and applies a thin, even coat of developer. Indications are read during the development window the procedure states, then measured, marked and photographed. The area is cleaned again at the end so residue does not interfere with painting, welding or service. On stainless and nickel-alloy welds the technician uses materials certified for low halogen and sulfur content and records the batch numbers. See <a href=\"/penetrant-testing-stainless-steel\">PT of stainless steel</a>, <a href=\"/penetrant-testing-welds\">PT of welds</a> and <a href=\"/penetrant-testing-castings\">PT of castings</a> for the details by job.</p><h3>Color contrast PT or fluorescent in the field?</h3><p>Color contrast (red dye) PT is read in ordinary white light, so it works in daylight, inside vessels with portable lighting and on scaffolds. Fluorescent PT in the field is possible where the area can be darkened, for example inside a vessel or under a blackout tent, and where the procedure names the UV-A intensity and the allowed ambient light. Ask for it when the code or the client requires it. Fine fatigue cracks on machined parts are the usual reason.</p><h3>What Atlantis does not offer</h3><p>Some buyers search for an LPI line, pre-penetrant etch or FPI processing of aircraft parts to a prime's specification. Etching removes smeared metal left by machining so that penetrant can enter a crack. It belongs to a shop process with its own approvals and chemistry. Atlantis does not etch parts, does not run penetrant lines and does not process flight hardware. For aviation parts that need shop FPI, a line approved by your customer is the right supplier. Field PT on ground equipment, structures and plant components is covered on <a href=\"/penetrant-testing-aviation\">PT in aviation</a>.</p><h3>How to ask for a quote</h3><p>Penetrant inspection services suppliers quote most accurately when the request names:</p><ul><li>the material and how the surface was prepared, for example as-welded, ground or machined;</li><li>the code and acceptance standard, such as ASME Section VIII, B31.3 or AWS D1.1;</li><li>the number of welds or the area to cover, and access (scaffold, confined space, height);</li><li>whether the work is cold or close to operating temperature;</li><li>any limit on chemistry set by the owner.</li></ul><p>A PT visit can share the trip with <a href=\"/magnetic-particle-weld-inspection\">MT of welds</a> on carbon steel or <a href=\"/ultrasonic-weld-inspection\">UT of welds</a> where volumetric examination is needed. Reports are reviewed by an ASNT NDT Level III before they are issued, and we reply within one business day. To check a PT report someone else wrote, see <a href=\"/report-validation\">NDT report validation</a>.</p>",
+  "keywords": [
+    "penetrant inspection services",
+    "color contrast",
+    "LPI",
+    "pre-penetrant etch",
+    "FPI processing",
+    "blackout tent",
+    "low halogen",
+    "development window"
+  ],
+  "product": "inspection",
+  "competitors": [
+    {
+      "query": "penetrant testing services",
+      "outranking": [
+        "acuren.com — Penetrant Testing (PT)",
+        "tuv.com — Liquid Penetrant Testing Services (USA)",
+        "atslab.com — Liquid penetrant testing",
+        "labtesting.com — Liquid penetrant testing (LTI)",
+        "element.com — Liquid penetrant inspection services",
+        "thomasnet.com — Penetrant inspection services suppliers, USA",
+        "infinitalab.com — ASTM E1417 Liquid Penetrant Testing (PT)"
+      ]
+    }
+  ],
+  "reviewed": "2026-12-20"
+}

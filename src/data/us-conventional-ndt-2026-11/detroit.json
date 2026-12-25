@@ -167,34 +167,6 @@
      "a": "Yes, when the scope says so. A common sequence is PT of the excavation after the crack is ground out, then PT of the finished repair weld, with both results recorded so the complete repair history appears in the report."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing in Detroit, MI | UT & Level III",
-   "description": "Atlantis does not perform radiography in the US. Detroit options: UT as a volumetric alternative, Level III review of radiographs and RT theory training.",
-   "h1": "Radiographic Testing in Detroit, Michigan: What Atlantis Offers",
-   "html": "<p>If you were searching for radiographic testing in Detroit, the direct answer is that Atlantis NDT does not perform radiographic testing in the United States. Industrial radiography is a licensed activity under Nuclear Regulatory Commission rules in 10 CFR Part 34 or the equivalent rules of an Agreement State, and it is not a service Atlantis provides here. This page explains what Atlantis does provide to Detroit customers who would otherwise reach for radiography.</p>\n<h2>UT as a volumetric alternative in Detroit</h2>\n<p>For many weld questions the real need is to see inside the weld, and ultrasonic examination can do that where the construction code and the owner permit it. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds. AWS D1.1 sets its own acceptance criteria for ultrasonic examination of groove welds on structural steel. ASME Section VIII allows ultrasonic examination in place of radiography only under specific conditions. Because substitution is never automatic, it is settled with the owner, the engineer and, for code work, the authorized inspector before the job begins, and the procedure is written to the governing code.</p>\n<p>Technicians are mobilized to Detroit sites, and Atlantis has no office in the city. Read about <a href=\"/ultrasonic-testing-detroit\">ultrasonic testing in Detroit</a>, or <a href=\"/contact?service=inspection&subject=UT%20weld%20inspection%20-%20Detroit%2C%20MI\">send your weld details</a> and we will tell you whether UT is likely to satisfy your specification.</p>\n<h2>ASNT Level III radiography services without a radiation licence</h2>\n<p>Looking at radiographic evidence does not need a source license, because no exposure is made. Atlantis can review radiographs, film or digital images, and the technique sheets behind them, against ASME Section V Article 2 and the construction code. A second read on a disputed indication is a typical Detroit request, especially on castings, fabricated weldments and plant piping where a supplier and a buyer disagree about an image. Atlantis can also review an RT contractor's procedure and written practice before work starts, checking technique, sensitivity, image quality indicators and personnel qualification records.</p>\n<ul><li>Independent interpretation of radiographs and digital images against the acceptance criteria</li><li>Review of technique sheets, density, sensitivity and image quality indicators</li><li>Second opinion on borderline or disputed indications</li><li>Review of an RT contractor's procedure, qualification records and written practice</li></ul>\n<p>This work is led by ASNT NDT Level III personnel, including our founder Anoop Rayavarapu, ASNT NDT Level III in UT, RT, MT, PT and VT. Atlantis does not name or recommend radiography contractors, because the owner selects and contracts the licensed company directly.</p>\n<h2>Where the question arises in Detroit</h2>\n<p>Radiography questions in metro Detroit come up on cast and fabricated automotive tooling, steel mill weld repairs, refinery and utility piping, and pressure equipment shipped in from fabricators. The owner holds the code, and the acceptance decision stays with the owner or the inspector of record. Michigan boilers and pressure vessels are regulated by the Boiler Division within the state licensing department, so image records and procedures that are complete and consistent help at review. A second Level III reading can catch an interpretation problem early.</p>\n<h2>Training in radiography theory</h2>\n<p>Atlantis teaches a theory course for staff who want to read and judge radiographs: <a href=\"/radiographic-testing-level-2-course\">RT Level 2 course</a>. It covers principles, image quality and interpretation following the SNT-TC-1A recommended practice. It is not radiation safety training and does not replace a radiographer license, which is a separate legal requirement. The <a href=\"/ndt-training-detroit\">Detroit NDT training page</a> explains enrollment.</p>\n<h2>Other Atlantis inspection in Detroit</h2>\n<p>For cracks and wall loss, Atlantis supplies <a href=\"/magnetic-particle-testing-detroit\">magnetic particle testing</a>, <a href=\"/penetrant-testing-detroit\">liquid penetrant testing</a> and <a href=\"/ultrasonic-testing-detroit\">ultrasonic thickness testing</a>. See the <a href=\"/inspection-services-michigan\">Michigan inspection hub</a> for the full range, and <a href=\"/consulting/ndt-consulting-level-iii\">Level III consulting</a> for procedure and report review.</p>",
-   "faq": [
-    {
-     "q": "Is radiographic testing available from Atlantis in Detroit?",
-     "a": "No. Atlantis does not perform radiographic testing in the United States because industrial radiography is a licensed activity. What Detroit customers can get is ultrasonic testing, an ASNT Level III second read of existing radiographs, and RT theory teaching."
-    },
-    {
-     "q": "Can ultrasonic testing replace radiography on a Detroit weld?",
-     "a": "Sometimes, where the construction code and the owner allow it. ASME B31.3, API 1104 and AWS D1.1 contain ultrasonic provisions, and ASME Section VIII allows it only under specific conditions. Approval comes from the owner, engineer and authorized inspector."
-    },
-    {
-     "q": "Can you give a second opinion on radiographs from another company?",
-     "a": "Yes. An ASNT Level III can review film or digital images and technique sheets against ASME Section V Article 2 and the construction code, and give an independent read on any disputed indication."
-    },
-    {
-     "q": "Can you review a radiography contractor's written practice?",
-     "a": "Yes. A Level III review checks the procedure, the technique sheets and the written practice for personnel qualification against the code, so gaps are found before the contractor starts work."
-    },
-    {
-     "q": "Do you teach radiographic interpretation?",
-     "a": "Atlantis teaches a Level 2 RT theory course under SNT-TC-1A. It is separate from radiation safety training and from radiographer licensing, which are handled by the licensed radiography employer."
-    }
-   ]
   }
  }
 }

@@ -139,34 +139,6 @@
      "a": "Send the component list, the code or specification, the materials and the site dates through the quote link on this page. We answer within one business day and confirm the scope, the materials and how the crew will reach you."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing Alternatives in Minneapolis, MN | RT",
-   "description": "Atlantis does not perform radiography in the US. For Minneapolis, UT, ASNT Level III review of radiographs and RT training are available. Ask for a quote.",
-   "h1": "Radiographic Testing (RT) in Minneapolis, Minnesota: What Atlantis Offers",
-   "html": "<p>Atlantis NDT does not perform radiographic testing in the United States, and that includes Minneapolis. Industrial radiography here is a licensed activity: sources and X-ray equipment fall under Nuclear Regulatory Commission rules (10 CFR Part 34) or the equivalent rules of an Agreement State, and it is not a service Atlantis offers. If you searched for radiography in the Twin Cities, this page explains what Atlantis can do for the same inspection problem and where to go for the rest.</p>\n<h2>Ultrasonic testing as the volumetric alternative</h2>\n<p>For many weld and wall-loss questions that people first assume need radiography, ultrasonic testing gives an answer that the code accepts. ASME B31.3 and API 1104 contain provisions for ultrasonic examination of production welds, AWS D1.1 has its own acceptance criteria for ultrasonic examination of groove welds, and ASME Section VIII permits UT in place of RT only under specific conditions. Whether UT can stand in for radiography on your job is a decision for the owner, the engineer and, for code work, the authorized inspector, and it is made before the work begins and written into the procedure. Atlantis mobilizes technicians to Minneapolis sites for <a href=\"/ultrasonic-testing-minneapolis\">ultrasonic testing in Minneapolis</a>, covering both weld examination and thickness surveys.</p>\n<p>UT also has practical advantages on a busy site. It needs no exclusion zone, so adjacent trades keep working, and it finds planar flaws such as lack of fusion and cracks that radiography can miss when they lie across the beam. Surface methods complete the picture, and the same crew can add <a href=\"/magnetic-particle-testing-minneapolis\">magnetic particle inspection in Minneapolis</a> or <a href=\"/penetrant-testing-minneapolis\">liquid penetrant testing in Minneapolis</a> on the surface of the same welds.</p>\n<h2>ASNT Level III radiography services that need no radiation license</h2>\n<p>Some of the most useful radiography work does not involve exposing anything. Atlantis reviews radiographs, film or digital images, and the technique sheets behind them, against ASME Section V Article 2 and the construction code that applies. A second independent read on disputed indications, a check on whether image quality and coverage meet the requirements, and a review of an RT contractor's procedure and written practice are all work that an ASNT Level III can do without handling a source. The review comes from Anoop Rayavarapu, ASNT NDT Level III in UT, RT, MT, PT and VT.</p>\n<p>This kind of review suits owners in the Minneapolis area who receive radiographs from a contractor and want a qualified second opinion before accepting a weld, or who are preparing for an audit and need to confirm that records and procedures are consistent. Arrange it through <a href=\"/consulting/ndt-consulting-level-iii\">outsourced Level III consulting</a>, or ask about <a href=\"/ndt-written-practice-development\">written practice development</a> if the issue is the contractor's qualification program.</p>\n<h2>Learning radiography theory</h2>\n<p>Technicians who want to understand radiographic testing, from film and image quality to interpretation, can study the theory with Atlantis online. See the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a>. Hands-on exposure work is a separate matter and depends on licensing, radiation safety training and your employer, so training here covers the subject matter rather than source handling. The <a href=\"/ndt-training-minneapolis\">Minneapolis NDT training page</a> shows how the course path fits together, and employers certify their own staff under SNT-TC-1A.</p>\n<h2>How to scope your Minneapolis job</h2>\n<p>Send the weld list, the code and the reason radiography was requested, through the <a href=\"/contact?service=inspection&subject=RT%20alternatives%20-%20Minneapolis%2C%20MN\">Minneapolis inspection quote request</a>. We reply within one business day and will say plainly which parts of the job we can do, which depend on a licensed radiography contractor, and where UT or Level III review can close the gap. Atlantis has no office in Minneapolis, so crews are mobilized to your site for the scope agreed.</p>",
-   "faq": [
-    {
-     "q": "Is radiography part of what Atlantis does in Minneapolis?",
-     "a": "No. Atlantis does not perform radiography in the United States. Industrial radiography is licensed under NRC rules (10 CFR Part 34) or Agreement State equivalents, and it is not a service we offer in Minneapolis or elsewhere here."
-    },
-    {
-     "q": "Can ultrasonic testing replace radiography on my Minneapolis welds?",
-     "a": "Sometimes. ASME B31.3, API 1104 and AWS D1.1 all provide for ultrasonic examination, but substitution is agreed in advance with the owner, the engineer and, for code work, the authorized inspector, and it must be written into the procedure."
-    },
-    {
-     "q": "What radiography-related work can Atlantis do without a license?",
-     "a": "An ASNT Level III can review radiographs and technique sheets against ASME Section V Article 2 and the construction code, give a second read on disputed indications, and review an RT contractor's procedure and written practice."
-    },
-    {
-     "q": "Can Atlantis recommend a radiography contractor?",
-     "a": "No. We do not name or recommend radiography contractors. If your job needs radiography, check the contractor's license with your state radiation control program and ask to see their written practice."
-    },
-    {
-     "q": "Can my technicians learn radiographic testing theory with Atlantis?",
-     "a": "Yes. The radiographic testing Level 2 course covers the theory online. Hands-on exposure depends on licensing and radiation safety training through your employer, and the employer certifies technicians under SNT-TC-1A."
-    }
-   ]
   }
  }
 }

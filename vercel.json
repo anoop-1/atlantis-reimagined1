@@ -2272,22 +2272,22 @@
     },
     {
       "source": "/radiographic-testing-al-zour",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
       "source": "/radiographic-testing-port-arthur",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
       "source": "/radiographic-testing-shanghai",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
       "source": "/radiographic-testing-shaybah",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
@@ -2857,7 +2857,7 @@
     },
     {
       "source": "/radiographic-testing-argentina",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
@@ -3322,32 +3322,32 @@
     },
     {
       "source": "/radiographic-testing-indonesia",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
       "source": "/radiographic-testing-johannesburg",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
       "source": "/radiographic-testing-malaysia",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
       "source": "/radiographic-testing-south-africa",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
       "source": "/radiographic-testing-thailand",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
       "source": "/radiographic-testing-vietnam",
-      "destination": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
       "statusCode": 301
     },
     {
@@ -3623,6 +3623,541 @@
     {
       "source": "/glossary/asme-b31-4",
       "destination": "/standards/asme-b31-4",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-aberdeen",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-abu-dhabi",
+      "destination": "/ultrasonic-testing-abu-dhabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-ahmedabad",
+      "destination": "/ultrasonic-testing-ahmedabad",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-antwerp",
+      "destination": "/ultrasonic-testing-antwerp",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-atlanta",
+      "destination": "/ultrasonic-testing-atlanta",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-australia",
+      "destination": "/ultrasonic-testing-australia",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-automotive",
+      "destination": "/ultrasonic-testing-automotive",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-aviation",
+      "destination": "/ultrasonic-testing-aviation",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-bahrain",
+      "destination": "/ultrasonic-testing-bahrain",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-baltimore",
+      "destination": "/ultrasonic-testing-baltimore",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-bangalore",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-barcelona",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-baton-rouge",
+      "destination": "/ultrasonic-testing-baton-rouge",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-beaumont",
+      "destination": "/ultrasonic-testing-beaumont",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-boston",
+      "destination": "/ultrasonic-testing-boston",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-brazil",
+      "destination": "/ultrasonic-testing-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-brisbane",
+      "destination": "/ultrasonic-testing-brisbane",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-calgary",
+      "destination": "/ultrasonic-testing-calgary",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-charlotte",
+      "destination": "/ultrasonic-testing-charlotte",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-chennai",
+      "destination": "/ultrasonic-testing-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-chicago",
+      "destination": "/ultrasonic-testing-chicago",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-cincinnati",
+      "destination": "/ultrasonic-testing-cincinnati",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-cleveland",
+      "destination": "/ultrasonic-testing-cleveland",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-colombia",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-corpus-christi",
+      "destination": "/ultrasonic-testing-corpus-christi",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-dallas",
+      "destination": "/ultrasonic-testing-dallas",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-dammam",
+      "destination": "/ultrasonic-testing-dammam",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-delhi",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-denver",
+      "destination": "/ultrasonic-testing-denver",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-detroit",
+      "destination": "/ultrasonic-testing-detroit",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-dubai",
+      "destination": "/ultrasonic-testing-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-edinburgh",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-edmonton",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-fabrication",
+      "destination": "/ultrasonic-testing-fabrication",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-france",
+      "destination": "/ultrasonic-testing-france",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-gdansk",
+      "destination": "/ultrasonic-testing-gdansk",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-germany",
+      "destination": "/ultrasonic-testing-germany",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-hamburg",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-houston",
+      "destination": "/ultrasonic-testing-houston",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-indianapolis",
+      "destination": "/ultrasonic-testing-indianapolis",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-italy",
+      "destination": "/ultrasonic-testing-italy",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-jacksonville",
+      "destination": "/ultrasonic-testing-jacksonville",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-jamnagar",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-japan",
+      "destination": "/ultrasonic-testing-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-jubail",
+      "destination": "/ultrasonic-testing-jubail",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-kansas-city",
+      "destination": "/ultrasonic-testing-kansas-city",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-kochi",
+      "destination": "/ultrasonic-testing-kochi",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-kolkata",
+      "destination": "/ultrasonic-testing-kolkata",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-kuwait",
+      "destination": "/ultrasonic-testing-kuwait",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-lagos",
+      "destination": "/ultrasonic-testing-lagos",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-lng",
+      "destination": "/ultrasonic-testing-lng",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-london",
+      "destination": "/ultrasonic-testing-london",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-los-angeles",
+      "destination": "/ultrasonic-testing-los-angeles",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-marine",
+      "destination": "/ultrasonic-testing-marine",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-marseille",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-melbourne",
+      "destination": "/ultrasonic-testing-melbourne",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-mexico-city",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-miami",
+      "destination": "/ultrasonic-testing-miami",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-milan",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-milwaukee",
+      "destination": "/ultrasonic-testing-milwaukee",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-mining",
+      "destination": "/ultrasonic-testing-mining",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-minneapolis",
+      "destination": "/ultrasonic-testing-minneapolis",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-mumbai",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-nashville",
+      "destination": "/ultrasonic-testing-nashville",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-netherlands",
+      "destination": "/ultrasonic-testing-netherlands",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-new-orleans",
+      "destination": "/ultrasonic-testing-new-orleans",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-new-york",
+      "destination": "/ultrasonic-testing-new-york",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-nigeria",
+      "destination": "/ultrasonic-testing-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-norway",
+      "destination": "/ultrasonic-testing-norway",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-offshore",
+      "destination": "/ultrasonic-testing-offshore",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-oman",
+      "destination": "/ultrasonic-testing-oman",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-perth",
+      "destination": "/ultrasonic-testing-perth",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-petrochemical",
+      "destination": "/ultrasonic-testing-petrochemical",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-philadelphia",
+      "destination": "/ultrasonic-testing-philadelphia",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-phoenix",
+      "destination": "/ultrasonic-testing-phoenix",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-pipeline",
+      "destination": "/ultrasonic-testing-pipeline",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-pittsburgh",
+      "destination": "/ultrasonic-testing-pittsburgh",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-portland",
+      "destination": "/ultrasonic-testing-portland",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-power",
+      "destination": "/ultrasonic-testing-power",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-qatar",
+      "destination": "/ultrasonic-testing-qatar",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-rail",
+      "destination": "/ultrasonic-testing-rail",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-refining",
+      "destination": "/ultrasonic-testing-refining",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-rotterdam",
+      "destination": "/ultrasonic-testing-rotterdam",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-salt-lake-city",
+      "destination": "/ultrasonic-testing-salt-lake-city",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-san-diego",
+      "destination": "/ultrasonic-testing-san-diego",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-san-francisco",
+      "destination": "/ultrasonic-testing-san-francisco",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-saudi-arabia",
+      "destination": "/ultrasonic-testing-saudi-arabia",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-seattle",
+      "destination": "/ultrasonic-testing-seattle",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-singapore",
+      "destination": "/ultrasonic-testing-singapore",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-south-korea",
+      "destination": "/ultrasonic-testing-south-korea",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-spain",
+      "destination": "/ultrasonic-testing",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-st-louis",
+      "destination": "/ultrasonic-testing-st-louis",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-stavanger",
+      "destination": "/ultrasonic-testing-stavanger",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-steel",
+      "destination": "/ultrasonic-testing-steel",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-sydney",
+      "destination": "/ultrasonic-testing-sydney",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-taiwan",
+      "destination": "/ultrasonic-testing-taiwan",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-tampa",
+      "destination": "/ultrasonic-testing-tampa",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-toronto",
+      "destination": "/ultrasonic-testing-toronto",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-tulsa",
+      "destination": "/ultrasonic-testing-tulsa",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-uk",
+      "destination": "/ultrasonic-testing-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-vancouver",
+      "destination": "/ultrasonic-testing-vancouver",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-vizag",
+      "destination": "/ultrasonic-testing-vizag",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-washington-dc",
+      "destination": "/ultrasonic-testing-washington-dc",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing-yanbu",
+      "destination": "/ultrasonic-testing-yanbu",
+      "statusCode": 301
+    },
+    {
+      "source": "/radiographic-testing",
+      "destination": "/blog/radiographic-testing-complete-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/inspection/ndt-inspection-services/advanced-ndt/digital-radiography",
+      "destination": "/inspection/ndt-inspection-services/advanced-ndt",
+      "statusCode": 301
+    },
+    {
+      "source": "/digital-radiography",
+      "destination": "/inspection/ndt-inspection-services/advanced-ndt",
       "statusCode": 301
     }
   ],

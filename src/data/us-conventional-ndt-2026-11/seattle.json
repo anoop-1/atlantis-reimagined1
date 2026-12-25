@@ -127,34 +127,6 @@
      "a": "For repairs on registered boilers and pressure vessels, yes. The commissioned inspector or owner-user inspection agency reviews the records under the Department of Labor and Industries program and the National Board Inspection Code."
     }
    ]
-  },
-  "rt": {
-   "title": "Radiographic Testing in Seattle, WA: UT and RT Review",
-   "description": "Atlantis does not perform radiography in the United States. For Seattle welds, ask about UT or Level III review of radiographs. Request a quote today.",
-   "h1": "Radiographic Testing (RT) in Seattle: What Atlantis Offers Instead",
-   "html": "\n<p>Atlantis does not carry out radiographic testing anywhere in the United States, and that includes Seattle and Puget Sound. If you came here for radiography on a pipeline weld, a shipyard butt weld or a fabricated vessel, this page explains why we do not do it and what we can do: ultrasonic examination where the code and the owner permit it, and independent ASNT Level III review of radiographs made by a licensed contractor. <a href=\"/contact?service=inspection&subject=RT%20alternatives%20-%20Seattle%2C%20WA\">Describe your Seattle scope</a> and we reply within one business day.</p>\n\n<h2>Why radiography is not part of our United States services</h2>\n<p>Industrial radiography uses gamma sources or X-ray equipment, and in the United States it is a licensed activity. The Nuclear Regulatory Commission sets the base rules in 10 CFR Part 34, and Agreement States run their own equivalent programs. Washington is an Agreement State, with radioactive materials licensing handled by the state Department of Health. A company needs a license, certified radiographers, source security and exposure controls before it may expose a weld. Atlantis does not provide that service here. Seattle owners and contractors deserve a clear statement, so that nobody plans a job around a service we cannot lawfully deliver.</p>\n\n<h2>Ultrasonic testing as the volumetric alternative in Seattle</h2>\n<p>Behind most radiography requests is a simple question: does the weld have flaws inside? Ultrasonic testing answers it without a controlled exclusion area, which is a real advantage on crowded waterfront yards, in occupied refinery units and on terminal structures where clearing an area for exposure stops other trades. Production welds can be examined ultrasonically under provisions in ASME B31.3 and API 1104, groove welds under AWS D1.1 acceptance criteria, and ASME Section VIII Division 1 accepts UT in place of RT only under specific conditions.</p>\n<p>The substitution has to be agreed with the owner, the engineer of record and, for code work, the authorized inspector before the job and written into the examination plan. Where it is agreed, <a href=\"/ultrasonic-testing-seattle\">ultrasonic testing in Seattle</a> from Atlantis covers shear-wave weld examination to a written procedure, with the reference level and indication log in the report. Surface-breaking questions on carbon steel suit <a href=\"/magnetic-particle-testing-seattle\">magnetic particle testing</a>, and on aluminum or stainless <a href=\"/penetrant-testing-seattle\">penetrant testing</a>.</p>\n\n<h2>ASNT Level III radiograph review, no radiation license needed</h2>\n<p>Looking at an image uses no source, so it needs no radiation license. A Seattle owner can have an ASNT Level III read radiographs, whether film or digital, alongside their technique sheets, measured against ASME Section V Article 2 and the construction code. The scope can add a second opinion on disputed indications, a check of image quality indicators and film density against the requirement, and a look at an RT contractor's procedure and written practice. The work is directed by Anoop Rayavarapu, ASNT NDT Level III in UT, RT, MT, PT and VT. Images stay with the contractor who produced them; we review what is sent and report our findings back to you.</p>\n<p>It suits Seattle projects where an owner, a general contractor or a surveyor wants an independent opinion on radiography they did not witness, or where an acceptance call is contested. It does not replace the contractor's Level II interpretation. For help setting requirements for a radiography subcontractor, see <a href=\"/consulting/ndt-consulting-level-iii\">outsourced Level III consulting</a>.</p>\n\n<h2>Radiography training and written practice</h2>\n<p>If your Seattle team needs to understand radiography, the theory side is covered by the <a href=\"/radiographic-testing-level-2-course\">radiographic testing Level 2 course</a>. Hands-on work with sources must still sit inside a licensed program run by the employer. We can also help you write or review the radiography section of an SNT-TC-1A written practice through <a href=\"/ndt-written-practice-development\">written practice development</a>. Seattle employers can read about <a href=\"/ndt-training-seattle\">NDT training in Seattle</a>, and statewide inspection services are on the <a href=\"/inspection-services-washington\">Washington inspection services</a> page.</p>\n",
-   "faq": [
-    {
-     "q": "Is radiographic testing available from Atlantis in Seattle?",
-     "a": "No. Atlantis does not perform radiographic testing in the United States, because industrial radiography is licensed under NRC rules and Agreement State programs such as the one run in Washington. Ultrasonic testing and radiograph review are available instead."
-    },
-    {
-     "q": "Can ultrasonic testing replace radiography on my welds?",
-     "a": "In some cases. Ultrasonic provisions sit in ASME B31.3, API 1104 and AWS D1.1, while Section VIII permits it in place of RT only under stated conditions. Owner, engineer and authorized inspector agree before work."
-    },
-    {
-     "q": "Can you review radiographs made by another contractor?",
-     "a": "Yes. Film or digital images and technique sheets are read by an ASNT Level III against ASME Section V Article 2 and the construction code, including a second opinion on disputed indications. Images remain with the contractor."
-    },
-    {
-     "q": "Do you recommend a radiography contractor in Seattle?",
-     "a": "No, radiography contractors are not named or recommended by us. What we can do is read the contractor procedure and the finished images, giving your acceptance decision an independent technical basis."
-    },
-    {
-     "q": "Where can my team learn radiography theory?",
-     "a": "Theory is covered in the radiographic testing Level 2 course from Atlantis. Source work belongs inside a licensed program, and the employer written practice under SNT-TC-1A decides who is qualified."
-    }
-   ]
   }
  }
 }

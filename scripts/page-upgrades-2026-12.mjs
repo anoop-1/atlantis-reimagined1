@@ -87,6 +87,9 @@ const NEGATED_ONLY = [
 // Advanced methods: asset-city and service pages are conventional (UT, MT, PT, VT); a mention must be negated or
 // say the work is quoted separately. Guides may explain them.
 const ADVANCED = /\b(PAUT|phased[- ]array|TOFD|time[- ]of[- ]flight|guided[- ]wave|LRUT|automated ultrasonic|AUT|MFL|magnetic flux leakage|eddy[- ]current|ACFM|acoustic emission|pulsed eddy|PEC|IRIS|digital radiography|computed radiography|thermograph\w*|TFM|full matrix)\b/i;
+// UT thickness / corrosion mapping city pages (2026-12-14, CLAUDE.md §98): corrosion mapping by encoded or phased-array
+// ultrasonic scanning is the page's own service, so those terms are allowed there; the other advanced methods are not.
+const THK_ADVANCED = /\b(TOFD|time[- ]of[- ]flight|guided[- ]wave|LRUT|MFL|magnetic flux leakage|eddy[- ]current|ACFM|acoustic emission|pulsed eddy|PEC|IRIS|digital radiography|computed radiography|thermograph\w*|TFM|full matrix|drones?|crawlers?|robot\w*)\b/i;
 const CODE_RE = /ISO 9712|EN 4179|NAS 410|ASNT 9712|ASME Section (I|III|V|VIII|IX)\b|ASME (B31\.\d+|BPVC)|Article \d+|ASTM [AE]\s?\d{2,4}|AWS D\d\.\d+|API (RP |Std |Spec )?\d{1,4}[A-Z]?|B31\.\d+|NBIC|NB-\d+|\d{1,2} CFR (Part )?\d+(\.\d+)?|STI SP\d+|SNT-TC-1A|CP-189|PHMSA|OSHA|EPA|NRC|CNSC|IRRSP|Agreement State|\d+ TAC|Adm\. Code|NUREG-\d+|SOR\/\d+-\d+/g;
 
 let _nas = null;
@@ -168,7 +171,8 @@ export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
     }
     if (rec.topic === 'radiation-safety' && /\b(accredit\w*|approv\w*|authori[sz]\w*|recogni[sz]\w*|endors\w*|licensed|certified)\b[^.]{0,40}\b(by|from)\b[^.]{0,40}\b(NRC|Nuclear Regulatory|Agreement State|state|CNSC|Canadian Nuclear|ASNT|department|commission|regulator)\b/i.test(s) && /\b(Atlantis|we|our|this course|the course)\b/i.test(s) && !NEG.test(s)) errs.push(`${w}: regulator approval claim (Atlantis is not accredited, approved or authorized): "${s.slice(0, 130)}"`);
     if (rec.topic === 'radiation-safety' && /\b(NRC|state|CNSC|regulator)[- ](approved|accepted|recogni[sz]ed)\b/i.test(s) && !NEG.test(s)) errs.push(`${w}: "…-approved" wording: "${s.slice(0, 130)}"`);
-    if (rec.kind !== 'guide' && rec.kind !== 'course' && ADVANCED.test(s) && !NEG.test(s)) errs.push(`${w}: advanced method on a conventional page (negate it or say it is quoted separately): "${s.slice(0, 130)}"`);
+    if (rec.topic === 'ut-thickness-city') { if (THK_ADVANCED.test(s) && !NEG.test(s)) errs.push(`${w}: advanced method other than corrosion mapping (negate it or say it is quoted separately): "${s.slice(0, 130)}"`); }
+    else if (rec.kind !== 'guide' && rec.kind !== 'course' && ADVANCED.test(s) && !NEG.test(s)) errs.push(`${w}: advanced method on a conventional page (negate it or say it is quoted separately): "${s.slice(0, 130)}"`);
   }
   if (/NAS\s?410|NANDTB/i.test(all) && !isNas(rec.path)) errs.push(`${w}: NAS 410 named outside the clarification/documentation allowlist`);
   const codes = new Set((all.match(CODE_RE) || []).map((x) => x.replace(/\s+/g, ' ')));
@@ -185,6 +189,23 @@ export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
     if (built && !built.has(p) && !(createdPaths && createdPaths.has(p))) errs.push(`${w}: link target not built: ${href}`);
   }
   if (internal.size < 6) errs.push(`${w}: ${internal.size} internal link targets (6+)`);
+  // ERP guides (2026-12-12, CLAUDE.md §98): buyer guides around the ERP product pages at /erp/guides/{slug}.
+  // US ERP demand is national and on software terms; no city pages. ERP copy carries no numerals except in
+  // standards designations (§20.10), and states only features the product pages state.
+  if (rec.topic === 'erp-guide') {
+    if (!/^\/erp\/guides\/[a-z0-9-]+$/.test(rec.path || '')) errs.push(`${w}: ERP guides live at /erp/guides/{slug}`);
+    if (rec.kind !== 'guide' || !rec.create) errs.push(`${w}: ERP guides are kind "guide" with "create": true`);
+    if (!Array.isArray(rec.queries) || rec.queries.length < 3) errs.push(`${w}: list 3+ target search queries in "queries"`);
+    const ERP_STD = /\b(?:API|ASNT|ASME|ASTM|AWS|ISO(?:\/IEC)?|IEC|EN|SNT-TC-|CP-|B31\.|NACE|AMPP|CFR|NBIC|QW-|Section|Article|Part|Clause|Form|AS)\s?[-A-Z0-9./]*\d[-A-Z0-9./:]*/g;
+    const plain = `${rec.title} ${rec.description} ${rec.h1} ${all}`.replace(/&[a-z#0-9]+;/g, ' ').replace(ERP_STD, ' ');
+    const dm = plain.match(/.{0,40}\d.{0,30}/);
+    if (dm) errs.push(`${w}: numeral in ERP copy (only standards designations may carry digits): "${dm[0].trim()}"`);
+    const erpLinks = [...internal].filter((p) => /^\/(erp(\/|$)|ndt-inspection-software|inspection-management-software|best-ndt-reporting-software-2026|asset-integrity-management-software|ndt-erp-solution|resources\/)/.test(p));
+    if (erpLinks.length < 5) errs.push(`${w}: link 5+ ERP product, app, problem-guide or resource pages (found ${erpLinks.length})`);
+    if (![...internal].some((p) => /^\/erp\/apps\//.test(p))) errs.push(`${w}: link at least one /erp/apps/ page`);
+    if (/\b(SOC ?2|27001|AES-256|uptime|99\.\d|encrypt\w*|offline|Odoo|iOS|Android|native app|AI[- ]powered|blocks? (the )?(dispatch|assignment))\b/i.test(all)) errs.push(`${w}: unverified product claim (security, offline/mobile app, AI, dispatch blocking)`);
+    for (const s of sents(all)) if (/\b(Atlantis|the platform|the software|the system|the ERP)\b/i.test(s) && /\b(calculat\w+|comput\w+)\b[^.]{0,60}\b(corrosion rate|remaining life|risk|RBI|interval|fitness)/i.test(s) && !NEG.test(s)) errs.push(`${w}: calculation claim: "${s.slice(0, 120)}"`);
+  }
   // Training guides (2026-12-12, CLAUDE.md §96): new reference pages at /training-guides/{slug}.
   if (rec.topic === 'training-guide') {
     if (!/^\/training-guides\/[a-z0-9-]+$/.test(rec.path || '')) errs.push(`${w}: training guides live at /training-guides/{slug}`);
@@ -198,12 +219,69 @@ export async function recordProblems(rec, { built, owned, createdPaths } = {}) {
     if (consultingLinks.length < 1) errs.push(`${w}: link at least one consulting page (written practice, Level III, programme set-up)`);
     if (/written practice/i.test(all) && !internal.has('/ndt-written-practice-development')) errs.push(`${w}: a guide that discusses the written practice links /ndt-written-practice-development`);
   }
+  if (rec.topic === 'ut-thickness-city') {
+    if (!/^\/ultrasonic-thickness-testing-[a-z0-9-]+$/.test(rec.path || '')) errs.push(`${w}: thickness city pages live at /ultrasonic-thickness-testing-{city}`);
+    if (rec.kind !== 'asset-city' || !rec.create) errs.push(`${w}: thickness city pages are kind "asset-city" with "create": true`);
+    if (!rec.service || !rec.service.area || !rec.service.state) errs.push(`${w}: needs service: { area: "City", state: "ST" }`);
+    if (!Array.isArray(rec.industries) || rec.industries.length < 2) errs.push(`${w}: needs industries: [..] (2+ local industries the page is written for)`);
+    if (!Array.isArray(rec.sources) || rec.sources.length < 4) errs.push(`${w}: needs sources: 4+ URLs read for the local and code facts`);
+    if (!Array.isArray(rec.queries) || rec.queries.length < 4) errs.push(`${w}: needs queries: 4+ search phrases the page answers`);
+    for (const [label, re] of [['ultrasonic thickness testing', /ultrasonic thickness (testing|measurement)/i], ['thickness gauging', /thickness gaug(ing|e)/i], ['thickness monitoring', /thickness monitoring|condition monitoring locations?|\bCMLs?\b/i],
+      ['corrosion mapping', /corrosion mapping/i], ['corrosion scanning or C-scan', /corrosion scan(ning)?|C-scan/i], ['wall thickness', /wall thickness|remaining wall/i], ['ASTM E797', /ASTM E797/], ['the city name', new RegExp(String(rec.service?.area || 'x').replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))]])
+      if (!re.test(all)) errs.push(`${w}: must mention ${label}`);
+    if (!/\bhas no (office|branch|shop|lab)[^.]{0,40}\bin\b/i.test(all)) errs.push(`${w}: say plainly "Atlantis has no office in {City}" (technicians travel to the site)`);
+    if (/remaining[- ]life|retirement (date|thickness is)|next inspection (date|interval)/i.test(all) && !/(owner|inspector|engineer)[^.]{0,80}(calculat|decid|set|determin)|(calculat|decid|set|determin)[^.]{0,80}(owner|inspector|engineer)/i.test(all)) errs.push(`${w}: remaining life, retirement and intervals belong to the owner's inspector or engineer (say so)`);
+    for (const need of ['/corrosion-mapping', '/ultrasonic-testing']) if (!internal.has(need)) errs.push(`${w}: link ${need}`);
+    if (/radiograph|\bRT\b/i.test(all.replace(/Level III in UT, RT, MT, PT and VT/g, ''))) errs.push(`${w}: do not mention radiography on thickness pages (Atlantis does not offer it anywhere)`);
+    if (/North Carolina/.test(all)) errs.push(`${w}: no North Carolina pages or mentions`);
+  }
+  // Florida inspection service pages (2026-12-14, CLAUDE.md §99): state-level pages for API 510/570/653 inspection support,
+  // visual inspection, UT thickness / corrosion scanning and shipyard NDT. Navy, military and NASA sites are context only.
+  if (rec.topic === 'fl-inspection') {
+    const FL_PATHS = ['/ultrasonic-thickness-testing-florida', '/visual-inspection-florida', '/inspection/api-653-tank-inspection-florida', '/inspection/api-510-pressure-vessel-inspection-florida', '/inspection/api-570-piping-inspection-florida', '/inspection/shipyard-ndt-florida'];
+    if (!FL_PATHS.includes(rec.path)) errs.push(`${w}: Florida inspection pages are ${FL_PATHS.join(', ')}`);
+    if (rec.kind !== 'asset-city' || !rec.create) errs.push(`${w}: Florida inspection pages are kind "asset-city" with "create": true`);
+    if (!rec.service || !rec.service.name || rec.service.area !== 'Florida') errs.push(`${w}: needs service: { name, area: "Florida", state: "FL" }`);
+    if (!Array.isArray(rec.breadcrumb) || !rec.breadcrumb.length) errs.push(`${w}: needs a breadcrumb, e.g. [["Inspection", "/inspection"], ["Florida", "/inspection-services-florida"]]`);
+    if (!Array.isArray(rec.sources) || rec.sources.length < 4) errs.push(`${w}: needs sources: 4+ URLs read for the local and code facts`);
+    if (!Array.isArray(rec.queries) || rec.queries.length < 4) errs.push(`${w}: needs queries: 4+ search phrases the page answers`);
+    if (!/Florida/.test(rec.title) || !/Florida/.test(rec.h1)) errs.push(`${w}: title and h1 name Florida`);
+    const flCities = [...internal].filter((p) => /-(jacksonville|tampa|miami|orlando|pensacola|melbourne-florida|panama-city|fort-myers|fort-lauderdale|cape-canaveral|lakeland|daytona-beach|fort-walton-beach|west-palm-beach|fernandina-beach|bradenton|crystal-river)$/.test(p));
+    if (flCities.length < 6) errs.push(`${w}: link 6+ Florida city pages (found ${flCities.length})`);
+    if (/^\/inspection\/api-/.test(rec.path)) {
+      if (!/authori[sz]ed inspector/i.test(all)) errs.push(`${w}: API pages name the owner's authorized inspector`);
+      if (!/inspector of record/i.test(all)) errs.push(`${w}: API pages say the owner's authorized inspector stays inspector of record (Atlantis does the NDE)`);
+    }
+    if (rec.path === '/inspection/shipyard-ndt-florida' && !/\bdoes not\b[^.]{0,120}\bNavy\b/i.test(all)) errs.push(`${w}: say plainly that Atlantis does no Navy work and offers no Navy personnel qualifications or Navy-approved procedures`);
+    for (const s of sents(all)) if (/radiograph|\bRT\b/.test(s) && !/Level III in UT, RT, MT, PT and VT/.test(s) && !NEG.test(s)) errs.push(`${w}: radiography only as something Atlantis does not perform: "${s.slice(0, 120)}"`);
+    if (/North Carolina/.test(all)) errs.push(`${w}: no North Carolina mentions`);
+  }
+  // National US inspection owner pages (2026-12-18): one owner per national head term that had none
+  // (GSC 28d to 2026-12-15: "pressure vessel inspection services/companies" 285 impr best on state pages,
+  // "tank floor inspection" 214 + equipment 215, "external nde inspections" 337, no national page existed).
+  if (rec.topic === 'us-inspection-national') {
+    const NAT = { '/pressure-vessel-inspection-services': /^\/api-510-pressure-vessel-inspection-/, '/piping-inspection-services': /^\/api-570-piping-inspection-/,
+      '/storage-tank-inspection-services': /^\/api-653-tank-inspection-/, '/tank-floor-inspection-services': /^\/api-653-tank-inspection-/, '/external-nde-inspection-services': /^\/api-(510-pressure-vessel|570-piping|653-tank)-inspection-/ };
+    if (!NAT[rec.path]) errs.push(`${w}: national inspection pages are ${Object.keys(NAT).join(', ')}`);
+    if (rec.kind !== 'asset-city' || !rec.create) errs.push(`${w}: national inspection pages are kind "asset-city" with "create": true`);
+    if (!rec.service || !rec.service.name || rec.service.area !== 'United States') errs.push(`${w}: needs service: { name, area: "United States" }`);
+    if (!Array.isArray(rec.breadcrumb) || !rec.breadcrumb.length) errs.push(`${w}: needs a breadcrumb, e.g. [["Inspection", "/inspection"]]`);
+    if (!Array.isArray(rec.sources) || rec.sources.length < 4) errs.push(`${w}: needs sources: 4+ URLs read for the code and regulatory facts`);
+    if (!Array.isArray(rec.queries) || rec.queries.length < 4) errs.push(`${w}: needs queries: 4+ search phrases the page answers`);
+    if (NAT[rec.path]) { const st = [...internal].filter((x) => NAT[rec.path].test(x)); if (st.length < 6) errs.push(`${w}: link 6+ state pages of this family (found ${st.length})`); }
+    if (!/authori[sz]ed inspector/i.test(all)) errs.push(`${w}: name the owner's authorized inspector`);
+    if (!/inspector of record/i.test(all)) errs.push(`${w}: say the owner's authorized inspector stays inspector of record (Atlantis does the NDE)`);
+    for (const s of sents(all)) if (/radiograph|\bRT\b/.test(s) && !/Level III in UT, RT, MT, PT and VT/.test(s) && !NEG.test(s)) errs.push(`${w}: radiography only as something Atlantis does not perform: "${s.slice(0, 120)}"`);
+    if (/North Carolina/.test(all)) errs.push(`${w}: no North Carolina mentions`);
+  }
+  // Guide on ASME Authorized Inspection Agencies (2026-12-18): "asme authorized inspection agency" 132 impr p23, no owner.
+  if (rec.path === '/asme-authorized-inspection-agency-vs-ndt-contractor' && !/Atlantis (is not|isn['’]t) an? (ASME )?(Authorized Inspection Agency|AIA)/i.test(all)) errs.push(`${w}: say plainly that Atlantis is not an Authorized Inspection Agency`);
   if (rec.kind === 'asset-city') {
     if (!/mobili[sz]|travel(s|ling)? to (your|the) (site|plant|facility|yard|shop|mill|terminal|refinery|unit)/i.test(all)) errs.push(`${w}: state the delivery model (technicians mobilized / travel to your site)`);
     if (!/\bon[- ]site\b|\bat your (site|plant|facility)\b/i.test(all)) errs.push(`${w}: say the inspection is done on site`);
     if (!/\b(United States|U\.S\.|US)\b/.test(all)) errs.push(`${w}: name the United States`);
     if (!internal.has('/contact')) errs.push(`${w}: include one in-text quote link to /contact?service=inspection&subject=…`);
-    if (!/inspection-services-[a-z-]+/.test([...internal].join(' '))) errs.push(`${w}: link the state or city inspection hub (/inspection-services-…)`);
+    if (!/inspection-services-[a-z-]+/.test([...internal].join(' ')) && !(rec.topic === 'ut-thickness-city' && internal.has('/inspection-services'))) errs.push(`${w}: link the state or city inspection hub (/inspection-services-…)`);
     const method = [...internal].filter((p) => /^\/(ultrasonic|magnetic-particle|penetrant)-testing-[a-z-]+$/.test(p));
     if (method.length < 2) errs.push(`${w}: link 2+ US UT/MT/PT city or industry pages (found ${method.length})`);
   } else if (rec.kind === 'service' && rec.create) {
@@ -271,6 +349,12 @@ export function upgradeMain(rec) {
     const subject = encodeURIComponent(`Level III consulting - ${rec.service?.area || rec.h1}`.slice(0, 120));
     cta = `<section data-page-upgrade-cta="2026-12"><h2>Talk to a Level III about your program</h2><p>Send your written practice, the procedures in use, the codes and customer specifications you work to, and what prompted the review (an audit, a new contract, a finding). The work is remote, with a site visit only where it is needed; we reply within one business day with a scope and the next step.</p><p><a href="/contact?service=consulting&amp;subject=${subject}">Ask for a Level III consulting quote</a> or email info@atlantisndt.com.</p></section>`;
   }
+  if (rec.topic === 'erp-guide') {
+    const subject = encodeURIComponent(`ERP demo - ${rec.h1}`.slice(0, 120));
+    const others = [...loadUpgradeRecords().values()].filter((r) => r.topic === 'erp-guide' && r.path !== rec.path).sort((x, y) => x.path.localeCompare(y.path));
+    const more = others.length ? `<section data-erp-guides="2026-12"><h2>More guides for inspection and testing companies</h2><ul>${others.map((r) => `<li><a href="${r.path}">${esc(r.h1)}</a></li>`).join('')}<li><a href="/erp/solutions">Problems the Atlantis ERP solves</a></li></ul></section>` : '';
+    cta = `<section data-page-upgrade-cta="2026-12"><h2>See it with your own records</h2><p>Atlantis ERP is business software for inspection, testing and field service companies, configured to the way your company already works. Tell us how you track this today and what goes wrong; we reply within one business day and show the workflow on a demo. Demo and quote on request.</p><p><a href="/contact?service=erp&amp;subject=${subject}">Request an ERP demo</a> or email info@atlantisndt.com.</p></section>${more}`;
+  }
   if (rec.topic === 'training-guide') {
     const subject = encodeURIComponent(`Training enquiry - ${rec.h1}`.slice(0, 120));
     cta = `<section data-page-upgrade-cta="2026-12"><h2>Train with an ASNT Level III</h2><p>Atlantis NDT theory is self-paced online with ASNT NDT Level III question-and-answer support, and practicals run in the Practical NDT simulator and in person at the employer's facility under a written practice built on ASNT SNT-TC-1A. Tell us who the training is for and which methods and levels you need; we reply within one business day.</p><p><a href="/contact?service=training&amp;subject=${subject}">Ask about NDT training</a> or email info@atlantisndt.com.</p></section>${relatedGuidesHtml(rec)}`;
@@ -321,15 +405,27 @@ function schemaFor(rec) {
     description: rec.description, url, inLanguage: 'en', provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
     offers: { '@type': 'Offer', category: 'Paid', availability: 'https://schema.org/InStock' },
     hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'Online', courseWorkload: `PT${rec.course.hours}H` } });
+  if (rec.topic === 'ut-thickness-city' && rec.service) out.push({ '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
+    name: rec.h1, serviceType: 'Ultrasonic thickness testing and corrosion mapping', description: rec.description, url,
+    provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
+    areaServed: { '@type': 'City', name: `${rec.service.area}, ${rec.service.state}` } });
+  if (rec.topic === 'fl-inspection' && rec.service) out.push({ '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
+    name: rec.service.name, serviceType: rec.service.name, description: rec.description, url,
+    provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
+    areaServed: { '@type': 'State', name: 'Florida' } });
+  if (rec.topic === 'us-inspection-national' && rec.service) out.push({ '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
+    name: rec.service.name, serviceType: rec.service.name, description: rec.description, url,
+    provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
+    areaServed: { '@type': 'Country', name: 'United States' } });
   if (rec.kind === 'service' && rec.create && rec.service) out.push({ '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
     name: rec.service.name || rec.h1, serviceType: 'NDT Level III consulting', description: rec.description, url,
     provider: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
     ...(rec.service.area ? { areaServed: { '@type': 'City', name: rec.service.area } } : {}) });
-  if (rec.topic === 'training-guide') out.push({ '@context': 'https://schema.org', '@type': 'Article', '@id': `${url}#article`, headline: rec.title,
+  if (rec.topic === 'training-guide' || rec.topic === 'erp-guide') out.push({ '@context': 'https://schema.org', '@type': 'Article', '@id': `${url}#article`, headline: rec.title,
     description: rec.description, url, inLanguage: 'en', datePublished: rec.reviewed, dateModified: rec.reviewed,
     author: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' },
     publisher: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Atlantis NDT' }, mainEntityOfPage: url });
-  const crumbs = Array.isArray(rec.breadcrumb) && rec.breadcrumb.length ? rec.breadcrumb : [['Training', '/training']];
+  const crumbs = Array.isArray(rec.breadcrumb) && rec.breadcrumb.length ? rec.breadcrumb : rec.topic === 'ut-thickness-city' ? [['Inspection', '/inspection'], ['Corrosion mapping', '/corrosion-mapping']] : [['Training', '/training']];
   out.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
     ...crumbs.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 2, name, item: SITE + p })),
@@ -364,6 +460,54 @@ export function applyPageUpgradeRoutes(routes) {
   return pageUpgradeStats;
 }
 
+/**
+ * UT thickness / corrosion mapping city pages (2026-12-14, CLAUDE.md §98): inbound links, applied in the write loop.
+ *   - /corrosion-mapping and /ultrasonic-pipe-thickness-testing carry the by-city directory (grouped by state);
+ *   - the city's UT, MT and PT pages and the state inspection hub link the city's thickness page.
+ * Sections carry data-keep-on-rewrite so the editorial main rewrite keeps them (React shows the same main).
+ */
+const US_STATE = { AL: 'Alabama', AK: 'Alaska', AZ: 'Arizona', AR: 'Arkansas', CA: 'California', CO: 'Colorado', CT: 'Connecticut', DE: 'Delaware', FL: 'Florida', GA: 'Georgia', HI: 'Hawaii', ID: 'Idaho', IL: 'Illinois', IN: 'Indiana', IA: 'Iowa', KS: 'Kansas', KY: 'Kentucky', LA: 'Louisiana', ME: 'Maine', MD: 'Maryland', MA: 'Massachusetts', MI: 'Michigan', MN: 'Minnesota', MS: 'Mississippi', MO: 'Missouri', MT: 'Montana', NE: 'Nebraska', NV: 'Nevada', NH: 'New Hampshire', NJ: 'New Jersey', NM: 'New Mexico', NY: 'New York', ND: 'North Dakota', OH: 'Ohio', OK: 'Oklahoma', OR: 'Oregon', PA: 'Pennsylvania', RI: 'Rhode Island', SC: 'South Carolina', SD: 'South Dakota', TN: 'Tennessee', TX: 'Texas', UT: 'Utah', VT: 'Vermont', VA: 'Virginia', WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming', DC: 'District of Columbia' };
+const THK_PREFIX = '/ultrasonic-thickness-testing-';
+let thkCache = null;
+function thicknessPages() {
+  if (thkCache) return thkCache;
+  const recs = [...loadUpgradeRecords().values()].filter((r) => r.topic === 'ut-thickness-city' && r.service);
+  recs.sort((a, b) => (US_STATE[a.service.state] || '').localeCompare(US_STATE[b.service.state] || '') || a.service.area.localeCompare(b.service.area));
+  const bySlug = new Map(recs.map((r) => [r.path.slice(THK_PREFIX.length), r]));
+  const byState = new Map();
+  for (const r of recs) { const k = US_STATE[r.service.state] || r.service.state; if (!byState.has(k)) byState.set(k, []); byState.get(k).push(r); }
+  return (thkCache = { recs, bySlug, byState });
+}
+export const thicknessLinkStats = { directory: 0, city: 0, hub: 0 };
+export function applyThicknessLinksRoute(route) {
+  if (!route || !route.path || !route.bodyContent || !route.bodyContent.includes('</main>')) return route;
+  const { recs, bySlug, byState } = thicknessPages();
+  if (!recs.length || route.bodyContent.includes('data-thk-')) return route;
+  let block = '';
+  if (route.path === '/corrosion-mapping' || route.path === '/ultrasonic-pipe-thickness-testing') {
+    const groups = [...byState].map(([st, list]) => `<h3>${esc(st)}</h3><ul>${list.map((r) => `<li><a href="${r.path}">${esc(r.service.area)}</a></li>`).join('')}</ul>`).join('');
+    block = `<section data-keep-on-rewrite data-thk-directory="2026-12"><h2>Ultrasonic thickness testing and corrosion mapping by US city</h2><p>Thickness gauging, thickness monitoring surveys and corrosion mapping are done on site by technicians who travel to the plant, terminal, yard or vessel. Each city page covers the local assets, the codes that apply and what a quote needs.</p>${groups}</section>`;
+    thicknessLinkStats.directory++;
+  } else {
+    const m = /^\/(?:ultrasonic|magnetic-particle|penetrant)-testing-([a-z0-9-]+)$/.exec(route.path);
+    const hub = /^\/inspection-services-([a-z-]+)$/.exec(route.path);
+    if (m && bySlug.has(m[1])) {
+      const r = bySlug.get(m[1]);
+      block = `<section data-keep-on-rewrite data-thk-link="2026-12"><h2>Thickness surveys and corrosion mapping in ${esc(r.service.area)}</h2><p>For condition monitoring location (CML) gauging, repeat thickness monitoring and corrosion scans on piping, vessels, tanks and hull or dock steel, see <a href="${r.path}">ultrasonic thickness testing and corrosion mapping in ${esc(r.service.area)}, ${esc(r.service.state)}</a>.</p></section>`;
+      thicknessLinkStats.city++;
+    } else if (hub) {
+      const st = Object.values(US_STATE).find((n) => n.toLowerCase().replace(/ /g, '-') === hub[1]);
+      const list = st && byState.get(st);
+      if (list && list.length) {
+        block = `<section data-keep-on-rewrite data-thk-link="2026-12"><h2>Ultrasonic thickness testing and corrosion mapping in ${esc(st)} by city</h2><ul>${list.map((r) => `<li><a href="${r.path}">Ultrasonic thickness testing in ${esc(r.service.area)}</a></li>`).join('')}</ul></section>`;
+        thicknessLinkStats.hub++;
+      }
+    }
+  }
+  if (block) route.bodyContent = route.bodyContent.replace('</main>', `${block}</main>`);
+  return route;
+}
+
 /** Build guard. */
 export async function assertPageUpgradesClean(builtPaths) {
   const recs = [...loadUpgradeRecords().values()];
@@ -396,4 +540,43 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   for (const rec of focus) console.log(`${rec.path}: ${wordCount(rec.html) + wordCount(faqHtml(rec.faq))} words, ${(rec.faq || []).length} FAQ, reviewed=${rec.reviewed || 'no'}`);
   if (errs.length) { console.error(errs.join('\n')); console.error(`\n✗ ${errs.length} problem(s)`); process.exit(1); }
   console.log(`✓ ${focus.length} record(s) pass · max 8-word similarity ${maxSim.toFixed(3)}`);
+}
+
+// ── Florida link block (2026-12-14, CLAUDE.md §99) ─────────────────────────
+// Every Florida page and the Florida hubs list each other (src/data/florida-2026-12.mjs); unbuilt paths are skipped.
+const { floridaPaths, floridaBlockHtml } = await import('../src/data/florida-2026-12.mjs');
+export const floridaLinkStats = { pages: 0 };
+let flCache = null;
+export function applyFloridaLinksRoute(route, built) {
+  if (!route || !route.path || typeof route.bodyContent !== 'string' || !route.bodyContent.includes('</main>') || route.bodyContent.includes('data-florida-links=')) return route;
+  if (!flCache) { const thk = thicknessPages().byState.get('Florida') || []; flCache = { thk, paths: floridaPaths(thk) }; }
+  if (!flCache.paths.has(route.path)) return route;
+  const block = floridaBlockHtml(route.path, built, flCache.thk, esc);
+  if (!block) return route;
+  route.bodyContent = route.bodyContent.replace('</main>', `${block}</main>`);
+  floridaLinkStats.pages++;
+  return route;
+}
+
+// ── National US inspection owner pages: up-links from the state pages (2026-12-18) ─────────────────
+// The 61 API 510/570/653 state pages had no national parent; Google was serving state pages for national
+// head terms ("pressure vessel inspection companies" best p1 on /api-510-pressure-vessel-inspection-texas).
+// Each state page now names its national owner with an exact anchor, so the national page can take the head term.
+export const nationalInspectionLinkStats = { pages: 0 };
+const NATIONAL_UPLINKS = [
+  [/^\/api-510-pressure-vessel-inspection-/, [['/pressure-vessel-inspection-services', 'Pressure vessel inspection services across the United States'], ['/external-nde-inspection-services', 'External and on-stream NDE inspection']]],
+  [/^\/api-570-piping-inspection-/, [['/piping-inspection-services', 'Piping inspection services across the United States'], ['/external-nde-inspection-services', 'External and on-stream NDE inspection']]],
+  [/^\/api-653-tank-inspection-/, [['/storage-tank-inspection-services', 'Storage tank inspection services across the United States'], ['/tank-floor-inspection-services', 'Tank floor inspection services']]],
+  [/^\/inspection-services-[a-z-]+$/, [['/pressure-vessel-inspection-services', 'Pressure vessel inspection services'], ['/piping-inspection-services', 'Piping inspection services'], ['/storage-tank-inspection-services', 'Storage tank inspection services'], ['/tank-floor-inspection-services', 'Tank floor inspection services']]],
+];
+export function applyNationalInspectionLinksRoute(route, built) {
+  if (!route || !route.path || typeof route.bodyContent !== 'string' || !route.bodyContent.includes('</main>') || route.bodyContent.includes('data-national-inspection-links=')) return route;
+  const hit = NATIONAL_UPLINKS.find(([re]) => re.test(route.path));
+  if (!hit) return route;
+  const links = hit[1].filter(([p]) => p !== route.path && (!built || built.has(p) || loadUpgradeRecords().has(p)));
+  if (!links.length) return route;
+  const block = `<section data-national-inspection-links="2026-12" data-keep-on-rewrite="national-inspection"><h2>National inspection services</h2><ul>${links.map(([p, t]) => `<li><a href="${p}">${esc(t)}</a></li>`).join('')}</ul></section>`;
+  route.bodyContent = route.bodyContent.replace('</main>', `${block}</main>`);
+  nationalInspectionLinkStats.pages++;
+  return route;
 }

@@ -7912,17 +7912,198 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
   },
   // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
   {
+    slug: "panama-city",
+    city: "Panama City",
+    country: "USA",
+    lat: 30.16, lng: -85.66,
+    localContext:
+      "Bay County inspection work is built on welding. Eastern Shipbuilding Group builds and repairs vessels in Panama City and has contracts for structural units of Navy destroyers assembled at another yard. Port Panama City, marine contractors on St. Andrew Bay, utilities and coastal construction add more. The planned Birdon module shipyard at the Port of Pensacola could bring further structural and pipe welding to the Panhandle. Commercial work runs to AWS D1.1, ASME and the customer's specification, which makes visual, magnetic particle and ultrasonic weld skills the core of local training.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Panama City employers certify their technicians under written practices built on ASNT SNT-TC-1A, with shipyard customers often adding their own specifications. Navy work brings separate NAVSEA personnel requirements, which Atlantis does not offer. Candidates without a sponsor can pursue ASNT central certification, which Atlantis prepares candidates for.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 43,000–56,000/year",
+      levelII: "USD 58,000–82,000/year",
+      levelIII: "USD 98,000–140,000/year",
+      usdReference: "USD 58,000–82,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "pensacola", label: "Pensacola" },
+      { slug: "fort-walton-beach", label: "Fort Walton Beach" },
+      { slug: "tallahassee", label: "Tallahassee" },
+      { slug: "mobile", label: "Mobile" },
+      { slug: "montgomery", label: "Montgomery" },
+    ],
+  },
+  {
+    slug: "fort-walton-beach",
+    city: "Fort Walton Beach",
+    country: "USA",
+    lat: 30.42, lng: -86.62,
+    localContext:
+      "Okaloosa County inspection work centers on aerospace and defense manufacturing that grew up around Eglin Air Force Base and Hurlburt Field. Lockheed Martin Missiles and Fire Control has a Fort Walton Beach site, and Williams International broke ground on a large gas turbine engine plant in the county. Machine shops, finishing houses, aircraft component maintenance, utilities and coastal construction also use penetrant, magnetic particle, visual and ultrasonic testing, with the shipyards in Panama City and the planned Pensacola module yard within commuting reach.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Fort Walton Beach manufacturers certify technicians under written practices built on ASNT SNT-TC-1A, aligned with whatever NDT personnel requirements their customers flow down. Military and NAVSEA qualifications are outside what Atlantis offers. Technicians without a sponsoring employer can pursue ASNT central certification, which Atlantis prepares candidates for.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 43,000–56,000/year",
+      levelII: "USD 58,000–82,000/year",
+      levelIII: "USD 98,000–140,000/year",
+      usdReference: "USD 58,000–82,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "pensacola", label: "Pensacola" },
+      { slug: "panama-city", label: "Panama City" },
+      { slug: "tallahassee", label: "Tallahassee" },
+      { slug: "mobile", label: "Mobile" },
+      { slug: "montgomery", label: "Montgomery" },
+    ],
+  },
+  {
+    slug: "tallahassee",
+    city: "Tallahassee",
+    country: "USA",
+    lat: 30.44, lng: -84.28,
+    localContext:
+      "Tallahassee's NDT work is spread across utilities, construction and fabrication rather than heavy industry. City of Tallahassee Utilities runs its own generating plants, Hopkins west of the city and Purdom in St. Marks, which are inspected during outages. Bridge, road and public building contractors, steel fabricators and mechanical contractors use visual, magnetic particle and ultrasonic weld inspection, and research facilities such as the National High Magnetic Field Laboratory add context. Many local technicians also travel to Panhandle shipyards and plants.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Tallahassee employers certify technicians under written practices built on ASNT SNT-TC-1A; utility owners and project specifications add contractor qualification and code requirements on top. Candidates without a sponsoring employer can pursue ASNT central certification, which Atlantis prepares candidates for.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 43,000–56,000/year",
+      levelII: "USD 58,000–82,000/year",
+      levelIII: "USD 98,000–140,000/year",
+      usdReference: "USD 58,000–82,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "panama-city", label: "Panama City" },
+      { slug: "fort-walton-beach", label: "Fort Walton Beach" },
+      { slug: "pensacola", label: "Pensacola" },
+      { slug: "jacksonville", label: "Jacksonville" },
+      { slug: "savannah", label: "Savannah" },
+    ],
+  },
+  {
+    slug: "fort-lauderdale",
+    city: "Fort Lauderdale",
+    country: "USA",
+    lat: 26.12, lng: -80.14,
+    localContext:
+      "Fort Lauderdale's NDT work centers on Port Everglades, where fuel terminals store much of South Florida's petroleum and FPL runs the gas-fired Port Everglades Clean Energy Center. Broward also has a large yacht refit and marine repair trade along the New River and Dania Beach waterfront, aircraft component repair shops around Miramar and the county's airports, and steady structural steel construction. Tanks and piping follow API standards, structural welds AWS D1.1, and aircraft parts the manufacturer's maintenance data, so VT, MT, PT and UT thickness gauging dominate.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Broward employers certify technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets hours, runs the examinations and signs the certification. Terminal operators and power plants add contractor qualification rules, and aircraft component shops work to the customer's and manufacturer's requirements. ASNT central certification is an option for technicians who move between employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–82,000/year",
+      levelIII: "USD 98,000–140,000/year",
+      usdReference: "USD 60,000–82,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "miami", label: "Miami" },
+      { slug: "west-palm-beach", label: "West Palm Beach" },
+      { slug: "orlando", label: "Orlando" },
+      { slug: "tampa", label: "Tampa" },
+      { slug: "florida", label: "florida" },
+    ],
+  },
+  {
+    slug: "fort-myers",
+    city: "Fort Myers",
+    country: "USA",
+    lat: 26.64, lng: -81.87,
+    localContext:
+      "Fort Myers and Lee County inspection work comes from power generation, including FPL's natural-gas combined-cycle Fort Myers Power Plant, from city and county water and wastewater plants, and from the bridges, causeways and steel-framed buildings of a fast-growing region. Marine services along the Caloosahatchee and aviation maintenance at Southwest Florida International Airport and Page Field add more. Structural welds follow AWS codes, plant piping ASME and owner specifications, and aircraft parts the manufacturer's data, so VT, MT, PT and UT thickness gauging see the most use.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Lee County employers certify technicians under a written practice based on ASNT SNT-TC-1A, with the employer setting hours, examining candidates and signing certifications. Many construction and utility contractors here have no in-house Level III and use an outside agency Level III for procedures and examinations. ASNT central certification is an alternative for technicians who change employers often.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 42,000–56,000/year",
+      levelII: "USD 58,000–80,000/year",
+      levelIII: "USD 96,000–138,000/year",
+      usdReference: "USD 58,000–80,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "tampa", label: "Tampa" },
+      { slug: "miami", label: "Miami" },
+      { slug: "orlando", label: "Orlando" },
+      { slug: "west-palm-beach", label: "West Palm Beach" },
+      { slug: "florida", label: "florida" },
+    ],
+  },
+  {
+    slug: "lakeland",
+    city: "Lakeland",
+    country: "USA",
+    lat: 28.04, lng: -81.95,
+    localContext:
+      "Lakeland sits in Polk County's phosphate district on the I-4 corridor. Mosaic's phosphate mining and fertilizer processing, with acid service, slurry piping and large tanks, drives much of the local inspection work. Lakeland Electric's C.D. McIntosh Power Plant and Tampa Electric's Polk Power Station add outage work, Lakeland Linder International Airport hosts the NOAA Aircraft Operations Center and maintenance providers, and food processing and cold-storage distribution bring pressure vessels and refrigeration systems. UT thickness gauging, VT, MT and PT are the core methods.",
+    primaryCert: "ASNT",
+    secondaryCert: "ISO 9712",
+    otherCerts: [],
+    certPathwayNote:
+      "Polk County employers certify technicians under their own written practice based on ASNT SNT-TC-1A: the employer defines hours, examines and certifies. Plant owners add contractor qualification and safety requirements, and aircraft maintenance providers work to the manufacturer's and operator's requirements. Many operators rely on an outside agency Level III, and ASNT central certification suits technicians who move between employers.",
+    salary: {
+      currency: "USD",
+      levelI: "USD 42,000–56,000/year",
+      levelII: "USD 58,000–80,000/year",
+      levelIII: "USD 96,000–138,000/year",
+      usdReference: "USD 58,000–80,000",
+    },
+    examCenters: [
+      { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
+    ],
+    siblings: [
+      { slug: "tampa", label: "Tampa" },
+      { slug: "orlando", label: "Orlando" },
+      { slug: "daytona-beach", label: "Daytona Beach" },
+      { slug: "melbourne-florida", label: "Melbourne" },
+      { slug: "florida", label: "florida" },
+    ],
+  },
+  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
+  {
     slug: "cheyenne",
     city: "Cheyenne",
     country: "USA",
     lat: 41.14, lng: -104.82,
     localContext:
-      "Cheyenne's inspection work comes from a mixed base. HF Sinclair converted its Cheyenne refinery into a renewable diesel unit, so process piping, vessels and tanks still run on inspection plans. Microsoft runs datacenters in the city and has announced a large expansion, and Meta is developing a campus, which keeps structural steel, piping and electrical construction moving. F.E. Warren Air Force Base hosts the Sentinel ICBM task force, and Union Pacific's main line crosses town. ASME, API and AWS D1.1 govern most of the work, so VT, MT, UT and PT lead.",
+      "Cheyenne's inspection work comes from a mix few Wyoming towns share. HF Sinclair runs a petroleum refinery in the city, Dyno Nobel has made ammonia and ammonium nitrate here for decades, and Microsoft and Meta operate data center campuses while much larger campuses are planned on the city's edges. Natural gas pipelines meet at the Cheyenne Hub, Union Pacific runs rail operations through the city, and Black Hills Energy runs a gas-fired generating station. Piping, vessels and tanks follow ASME and API codes; structural and tower steel follows AWS D1.1.",
     primaryCert: "ASNT",
     secondaryCert: "ISO 9712",
     otherCerts: [],
     certPathwayNote:
-      "Cheyenne employers certify NDT technicians under a written practice based on ASNT SNT-TC-1A: the employer sets classroom and experience hours, gives the general, specific and practical examinations and a vision test, then signs the certification. Defense and plant owners can add contractor qualification and quality requirements of their own. ASNT central certification is the alternative for technicians who move between employers.",
+      "Cheyenne employers certify technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the examinations and signs the certification. Refinery, chemical and pipeline operators add contractor qualification rules, and construction owners pass down code and customer requirements. ASNT central certification suits technicians who move between Front Range employers.",
     salary: {
       currency: "USD",
       levelI: "USD 44,000–58,000/year",
@@ -7934,26 +8115,25 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
     ],
     siblings: [
-      { slug: "denver", label: "Denver" },
       { slug: "casper", label: "Casper" },
+      { slug: "denver", label: "Denver" },
       { slug: "colorado-springs", label: "Colorado Springs" },
       { slug: "pueblo", label: "Pueblo" },
-      { slug: "salt-lake-city", label: "Salt Lake City" },
+      { slug: "wyoming", label: "wyoming" },
     ],
   },
-  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
   {
     slug: "gillette",
     city: "Gillette",
     country: "USA",
     lat: 44.29, lng: -105.5,
     localContext:
-      "Gillette is the hub of the Powder River Basin's surface coal mines, including Peabody's North Antelope Rochelle Mine to the south and the Black Thunder Mine near Wright, run for Core Natural Resources. Draglines, shovels, haul trucks and conveyors need constant weld repair and crack checks. Basin Electric's Dry Fork Station and the PacifiCorp-operated Wyodak plant add boiler and piping outages, and basin oilfield work adds more. AWS D1.1 and owner specifications drive most of it, so VT, MT and UT lead.",
+      "Gillette sits in the middle of the Powder River Basin, where large surface coal mines such as North Antelope Rochelle, Black Thunder, Eagle Butte and Belle Ayr run fleets of haul trucks, shovels, draglines, crushers and conveyors. Mine-mouth coal-fired generating stations, oil and gas production and the shops that rebuild heavy equipment add more inspection work. Most of it is visual, magnetic particle and ultrasonic testing on welded frames, booms, shafts, pressure parts and boiler tubes, done under owner specifications and AWS, ASME and API codes.",
     primaryCert: "ASNT",
     secondaryCert: "ISO 9712",
     otherCerts: [],
     certPathwayNote:
-      "Gillette employers certify NDT technicians under their own written practice based on ASNT SNT-TC-1A: they set training and experience hours, give the general, specific and practical examinations and the vision tests, and sign the certification. Mine operators and utilities often audit contractor records against their own specifications. ASNT central certification suits technicians who move between employers across the region.",
+      "Mine operators, power producers and repair shops around Gillette normally certify NDT technicians under their own written practice based on ASNT SNT-TC-1A: the employer sets the training and experience hours, gives the examinations and signs the certification. Contractors may also have to meet the qualification rules a mine or utility writes into its contracts. ASNT central certification is the portable option for technicians who change employers.",
     salary: {
       currency: "USD",
       levelI: "USD 44,000–58,000/year",
@@ -7966,31 +8146,30 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
     ],
     siblings: [
       { slug: "casper", label: "Casper" },
-      { slug: "cheyenne", label: "Cheyenne" },
       { slug: "billings", label: "Billings" },
+      { slug: "cheyenne", label: "Cheyenne" },
       { slug: "williston", label: "Williston" },
-      { slug: "denver", label: "Denver" },
+      { slug: "idaho-falls", label: "Idaho Falls" },
     ],
   },
-  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
   {
     slug: "manchester-new-hampshire",
     city: "Manchester",
     country: "USA",
     lat: 42.99, lng: -71.46,
     localContext:
-      "Manchester sits at the centre of New Hampshire's Merrimack Valley manufacturing corridor. BAE Systems designs and builds electronic warfare systems at its Manchester, Nashua, Merrimack and Hudson sites, and Hitchiner Manufacturing in Milford produces investment-cast turbine blades, vanes and combustor panels for aerospace engines. Precision machine shops, fabricators and heat treaters supply those customers, NextEra's Seabrook Station runs on the coast, and Portsmouth Naval Shipyard maintains submarines across the river in Kittery. Castings and machined parts follow customer specifications, bridges follow AWS D1.5, so PT, UT and RT lead demand.",
+      "Manchester anchors the manufacturing corridor along the Merrimack River in southern New Hampshire. Precision machine shops, investment and sand foundries, sheet-metal and welding fabricators, and suppliers to aerospace, defense, medical and industrial customers make up much of the base, with companies such as Hitchiner Manufacturing in nearby Milford producing investment castings for aerospace. Their inspection work is mostly fluorescent penetrant, magnetic particle, visual and ultrasonic testing on castings, forgings, machined parts and welds, done to customer specifications and ASTM, AWS and ASME documents.",
     primaryCert: "ASNT",
     secondaryCert: "ISO 9712",
     otherCerts: [],
     certPathwayNote:
-      "Merrimack Valley manufacturers and inspection companies certify technicians under their own written practices, usually based on ASNT SNT-TC-1A, and aerospace suppliers align them with what their customers flow down. Seabrook outage work adds utility quality rules and ASME Section XI requirements, and shipyard work adds Navy requirements the employer must meet. A course never certifies anyone by itself; ASNT central certification gives a portable credential.",
+      "Manufacturers around Manchester certify their own NDT personnel under a written practice built on ASNT SNT-TC-1A, and aerospace or defense customers often add their own requirements through purchase-order flow-down. The employer's Level III decides what outside training counts. Technicians who want a credential that travels between employers can also pursue ASNT central certification.",
     salary: {
       currency: "USD",
-      levelI: "USD 50,000–65,000/year (clearance premium at BAE)",
-      levelII: "USD 68,000–96,000/year",
-      levelIII: "USD 110,000–158,000/year",
-      usdReference: "USD 68,000–96,000",
+      levelI: "USD 50,000–64,000/year",
+      levelII: "USD 66,000–92,000/year",
+      levelIII: "USD 108,000–155,000/year",
+      usdReference: "USD 66,000–92,000",
     },
     examCenters: [
       { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
@@ -7999,29 +8178,28 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
       { slug: "portsmouth-new-hampshire", label: "Portsmouth" },
       { slug: "boston", label: "Boston" },
       { slug: "worcester", label: "Worcester" },
-      { slug: "east-hartford", label: "East Hartford" },
       { slug: "providence", label: "Providence" },
+      { slug: "albany", label: "Albany" },
     ],
   },
-  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
   {
     slug: "topeka",
     city: "Topeka",
     country: "USA",
     lat: 39.05, lng: -95.68,
     localContext:
-      "Topeka's inspection work comes from a mixed industrial base rather than one dominant sector. BNSF Railway is among Shawnee County's largest employers, Goodyear runs a tire plant in the city, and food and pet-food producers such as Hill's Pet Nutrition, Mars Wrigley, Frito-Lay and Reser's operate processing lines with welded stainless piping, tanks and conveyors. Foundry and metals firms, Evergy's power generation in the region and Forbes Field add castings, boiler and pressure work. That mix calls for VT, MT, PT and UT first.",
+      "Topeka's inspection work comes from rail, manufacturing and energy. BNSF has long run a locomotive maintenance shop in the city, Goodyear operates a large tire plant there, and food and consumer-goods factories, metal fabricators and equipment builders add steady maintenance and quality work. Generating stations, pipelines and grain and fertilizer facilities across northeast Kansas bring pressure equipment, tanks and welded structures. Visual, magnetic particle, penetrant and ultrasonic testing do most of the job, under AWS, ASME, API and railroad or owner specifications.",
     primaryCert: "ASNT",
     secondaryCert: "ISO 9712",
     otherCerts: [],
     certPathwayNote:
-      "Topeka employers certify their own NDT technicians under a written practice based on ASNT SNT-TC-1A: the company sets training and experience hours, gives the general, specific and practical examinations and signs the certification. Rail, power and food-plant owners add their own contractor rules. Kansas licenses industrial radiography separately through KDHE. ASNT central certification remains an option for technicians who change employers.",
+      "Most Topeka employers certify NDT technicians under their own written practice based on ASNT SNT-TC-1A, setting hours, giving examinations and signing certifications. Railroads and utilities also apply internal qualification rules and contractor requirements. A technician who wants a certification recognized beyond one employer can pursue ASNT central certification.",
     salary: {
       currency: "USD",
-      levelI: "USD 46,000–60,000/year",
-      levelII: "USD 64,000–88,000/year",
-      levelIII: "USD 104,000–148,000/year",
-      usdReference: "USD 64,000–88,000",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 100,000–142,000/year",
+      usdReference: "USD 60,000–84,000",
     },
     examCenters: [
       { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
@@ -8029,30 +8207,29 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
     siblings: [
       { slug: "kansas-city", label: "Kansas City" },
       { slug: "wichita", label: "Wichita" },
-      { slug: "omaha", label: "Omaha" },
       { slug: "lincoln-nebraska", label: "Lincoln" },
-      { slug: "tulsa", label: "Tulsa" },
+      { slug: "omaha", label: "Omaha" },
+      { slug: "springfield-missouri", label: "Springfield" },
     ],
   },
-  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
   {
     slug: "fargo",
     city: "Fargo",
     country: "USA",
     lat: 46.88, lng: -96.79,
     localContext:
-      "Fargo's NDT work centres on heavy equipment. CNH Industrial builds large tractors at its Fargo plant, Bobcat runs its North American headquarters in West Fargo with factories at Gwinner, Bismarck and Wahpeton, and John Deere Electronic Solutions builds machine controls in the city. Structural steel fabricators, Red River Valley food and sugar processors, utilities and pipelines add more. Welds and castings follow AWS D1.1, customer specifications and ASME codes, so VT, MT and PT lead, with UT for plate and thick welds.",
+      "Fargo-Moorhead is the manufacturing center of the Red River Valley. CNH Industrial builds Case IH Steiger four-wheel-drive tractors in Fargo, and the region has other agricultural equipment makers, metal fabricators, sugar beet and food processors, grain and ethanol plants, and contractors serving pipelines and power across North Dakota and Minnesota. Inspection there is mostly visual, magnetic particle, ultrasonic and penetrant testing on welded frames, castings, axles, pressure equipment and tanks, done to AWS, ASME and API codes and customer specifications.",
     primaryCert: "ASNT",
     secondaryCert: "ISO 9712",
     otherCerts: [],
     certPathwayNote:
-      "Fargo employers generally certify NDT technicians under a written practice based on ASNT SNT-TC-1A: the employer sets training and experience hours, gives the general, specific and practical examinations and a vision check, then signs the certification. Equipment customers audit those records. ASNT central certification is the alternative for technicians who move between employers.",
+      "Fargo manufacturers and contractors usually certify NDT personnel under a written practice based on ASNT SNT-TC-1A: the employer sets training and experience requirements, examines technicians and issues the certification. Customers in energy or heavy equipment may add their own qualification conditions. ASNT central certification gives technicians a credential that does not depend on one employer.",
     salary: {
       currency: "USD",
-      levelI: "USD 50,000–68,000/year",
-      levelII: "USD 72,000–105,000/year",
-      levelIII: "USD 115,000–160,000/year",
-      usdReference: "USD 72,000–105,000",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 102,000–144,000/year",
+      usdReference: "USD 60,000–84,000",
     },
     examCenters: [
       { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
@@ -8060,40 +8237,39 @@ export const TRAINING_CITY_PROFILES: TrainingCityProfile[] = [
     siblings: [
       { slug: "minneapolis", label: "Minneapolis" },
       { slug: "williston", label: "Williston" },
+      { slug: "duluth", label: "Duluth" },
+      { slug: "sioux-falls", label: "Sioux Falls" },
       { slug: "billings", label: "Billings" },
-      { slug: "cedar-rapids", label: "Cedar Rapids" },
-      { slug: "green-bay", label: "Green Bay" },
     ],
   },
-  // === North American training expansion 2026-11-11 (scripts/add-na-training-cities-2026-11.mjs) ===
   {
     slug: "sioux-falls",
     city: "Sioux Falls",
     country: "USA",
-    lat: 43.55, lng: -96.73,
+    lat: 43.54, lng: -96.73,
     localContext:
-      "Sioux Falls has a broad manufacturing base rather than one dominant plant. Marmen Energy rolls and welds wind towers in Brandon, Raven Industries builds precision agriculture equipment, Daktronics, Graco, Rosenbauer and Spartan ERV produce electronics, pumps and emergency vehicles, and Smithfield runs a large pork plant with boilers, ammonia refrigeration and pressure vessels. POET, headquartered in the city, operates ethanol plants across the state. Structural welds follow AWS D1.1, while vessels and piping follow ASME and API codes, so VT, MT, PT and UT see steady use.",
+      "Sioux Falls combines food processing with a growing manufacturing base. Smithfield Foods runs a large pork plant in the city, and meat, dairy and other food producers operate boilers, refrigeration systems, pressure vessels and stainless process piping. Raven Industries, now part of CNH, is based here, alongside agricultural and trailer equipment builders, steel fabricators, precast and construction firms, and contractors serving utilities and pipelines across the Dakotas, Minnesota and Iowa. Visual, penetrant, magnetic particle and ultrasonic testing cover most of their inspection needs.",
     primaryCert: "ASNT",
     secondaryCert: "ISO 9712",
     otherCerts: [],
     certPathwayNote:
-      "Sioux Falls employers usually certify NDT technicians under their own written practice based on ASNT SNT-TC-1A. The employer sets the training and experience hours, gives the general, specific and practical examinations and the vision check, and signs the certification. Wind tower and equipment customers audit those records, and ASNT central certification remains the option for technicians who change employers often.",
+      "Employers around Sioux Falls certify NDT technicians under their own written practice, usually based on ASNT SNT-TC-1A, which sets training and experience hours, examinations and vision checks. Utilities, pipeline operators and some manufacturing customers add contractor qualification rules. ASNT central certification is available to technicians who want a credential that moves with them.",
     salary: {
       currency: "USD",
-      levelI: "USD 43,000–57,000/year",
-      levelII: "USD 58,000–82,000/year",
-      levelIII: "USD 96,000–138,000/year",
-      usdReference: "USD 58,000–82,000",
+      levelI: "USD 44,000–58,000/year",
+      levelII: "USD 60,000–84,000/year",
+      levelIII: "USD 102,000–144,000/year",
+      usdReference: "USD 60,000–84,000",
     },
     examCenters: [
       { name: "Atlantis NDT — on-site corporate delivery", bodies: ["ASNT"] },
     ],
     siblings: [
-      { slug: "omaha", label: "Omaha" },
-      { slug: "fargo", label: "Fargo" },
       { slug: "minneapolis", label: "Minneapolis" },
-      { slug: "des-moines", label: "Des Moines" },
+      { slug: "omaha", label: "Omaha" },
       { slug: "lincoln-nebraska", label: "Lincoln" },
+      { slug: "des-moines", label: "Des Moines" },
+      { slug: "fargo", label: "Fargo" },
     ],
   },
 ];

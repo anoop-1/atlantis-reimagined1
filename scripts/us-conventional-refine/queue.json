@@ -324,6 +324,51 @@
    "hub": "",
    "training": "",
    "hint": "Power plant, manufacturing, helicopter plant nearby. Verify."
+  },
+  {
+   "slug": "gulfport",
+   "city": "Gulfport",
+   "st": "MS",
+   "state": "Mississippi",
+   "hub": "/inspection-services-mississippi",
+   "training": null,
+   "hint": "State port, shipbuilding and repair along the coast, power. Verify; avoid overlap with Pascagoula."
+  },
+  {
+   "slug": "lubbock",
+   "city": "Lubbock",
+   "st": "TX",
+   "state": "Texas",
+   "hub": "/inspection-services-texas",
+   "training": "/ndt-training-lubbock",
+   "hint": "Cotton and food processing, wind energy, power plants, oilfield service for the northern Permian. Verify."
+  },
+  {
+   "slug": "bismarck",
+   "city": "Bismarck",
+   "st": "ND",
+   "state": "North Dakota",
+   "hub": null,
+   "training": null,
+   "hint": "Refinery in Mandan, coal and gas power plants, pipelines. Verify owners."
+  },
+  {
+   "slug": "texarkana",
+   "city": "Texarkana",
+   "st": "TX",
+   "state": "Texas",
+   "hub": "/inspection-services-texas",
+   "training": null,
+   "hint": "Paper mill, tire plant, Army depot, rail. Verify."
+  },
+  {
+   "slug": "waco",
+   "city": "Waco",
+   "st": "TX",
+   "state": "Texas",
+   "hub": "/inspection-services-texas",
+   "training": null,
+   "hint": "Aircraft modification, rocket engine testing in McGregor, manufacturing. Verify; no airworthiness sign-off."
   }
  ],
  "heldOnRelease": {

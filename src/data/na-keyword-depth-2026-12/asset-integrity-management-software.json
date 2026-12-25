@@ -1,0 +1,48 @@
+{
+ "path": "/asset-integrity-management-software",
+ "h2": "Asset integrity software and your inspection contractors: who supplies the field data, and in what shape?",
+ "html": "<p>Analyst benchmarks and buyer's guides for asset integrity software compare risk engines, dashboards and integrations. Few of them ask where the readings come from. On many sites the field data is collected by inspection contractors, and the integrity system is only as good as what they hand over. That makes the data handover a buying criterion in its own right, alongside anything the vendor shows in a demo.</p>\n<h3>Write a data dictionary before the first campaign</h3>\n<p>A data dictionary tells every contractor how to record the same thing the same way: the equipment tag format, the CML naming rule, units, method and technique codes, the acceptance basis, and how to flag a reading that could not be taken because of access, coating or temperature. Without it, each contractor invents its own CML naming and the integrity team spends the weeks after a turnaround matching locations by hand. Put it in the contract, not in a kickoff email.</p>\n<h3>Ask for deliverables, not attachments</h3>\n<p>Specify outputs the system can import. Readings should arrive as rows tied to a location, not as a picture inside a PDF. Each row should carry the date, the technician, the instrument and the procedure revision, and the contractor should be able to show that the technician's certificate and the instrument's calibration were valid on that date. A signed report still matters, because it is the evidence, but the structured data is what the integrity system consumes.</p>\n<h3>Anomaly management starts in the field</h3>\n<p>Anomaly management in the integrity system depends on the first record of a finding: where it is, what was measured, the method used, a photo and who saw it. If that record is vague, every later step argues about what was actually found. The disposition, repair and closure then belong to the owner's integrity team and the owner's inspector, who work from the system of record.</p>\n<h3>Offshore and subsea programs raise the stakes</h3>\n<p>The same rules apply with more force offshore and subsea, where a missing reading or an unreadable location label can mean another costly mobilisation to collect it. Operators there often specify the handover in close detail, which is a useful model for onshore plants too.</p>\n<h3>Where Atlantis fits in the handover</h3>\n<p>Atlantis works on the contractor side of the handover. <a href=\"/erp/apps/ndt-reports\">NDT reports in Atlantis ERP</a> capture method-specific results with photos and signatures, <a href=\"/erp/apps/certificates\">technician certificates</a> and <a href=\"/erp/apps/asset-management\">instrument calibration records</a> sit behind each report, and clients retrieve approved reports through the <a href=\"/erp/client-portal-inspection-reports\">client portal</a>. The ERP does not calculate corrosion rates or remaining life; those stay in the owner's integrity system and with the owner's inspector. On site, our <a href=\"/inspection/asset-integrity-services\">asset integrity services</a> cover the NDE itself, and <a href=\"/inspection/risk-based-inspection\">risk-based inspection</a> studies, delivered remotely, are built on the owner's own records.</p>",
+ "keywords": [
+  "analyst benchmarks",
+  "buyer's guides",
+  "data handover",
+  "data dictionary",
+  "CML naming",
+  "deliverables",
+  "anomaly management",
+  "subsea",
+  "offshore",
+  "field data"
+ ],
+ "product": "software",
+ "competitors": [
+  {
+   "query": "asset integrity management software",
+   "outranking": [
+    "twi-global.com — Asset integrity software",
+    "dnv.com — Asset integrity (Synergi)",
+    "rosen-group.com — Asset Integrity Management Software (NIMA)",
+    "gevernova.com — Asset integrity (APM)",
+    "inspectioneering.com — Essential buyer's guide to asset integrity management software",
+    "fabrico.io — Best asset integrity management software"
+   ]
+  },
+  {
+   "query": "integrity management software",
+   "outranking": [
+    "gevernova.com — APM Mechanical Integrity",
+    "twi-global.com — Integrity Management Software",
+    "dnv.com — Synergi Pipeline: Integrity management"
+   ]
+  },
+  {
+   "query": "asset integrity software",
+   "outranking": [
+    "verdantix.com — Smart Innovators: Asset Integrity And Risk Management Software",
+    "verdantix.com — Benchmark reveals evolution of asset integrity",
+    "offshore-technology.com — Synergi Asset Integrity"
+   ]
+  }
+ ],
+ "reviewed": "2026-12-20"
+}
