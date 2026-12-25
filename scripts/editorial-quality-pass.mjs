@@ -37,7 +37,8 @@ export function applyEditorialQuality($,path){
  if(!/^\/(ar|es)\//.test(path)){
   const visit=node=>{for(const c of node.children||[]){if(c.type==='text'&&c.data){const next=cleanText(c.data);if(next!==c.data){c.data=next;changed=true;}}else if(!['script','style','code','pre'].includes(c.name))visit(c);}};visit(root[0]);
  }
- const erp=erpEditorialContent(path);
+ // 2026-12-25: a reviewed page-upgrade record wins over the generated ERP module/industry text.
+ const erp=String(upgrades[path]?.html||'').includes('data-page-upgrade=')?null:erpEditorialContent(path);
  const u=erp?{...erp,replace:true}:upgrades[path];
  if(u){
   if(u.canonical&&existsSync('dist'+u.canonical+'/index.html'))$('link[rel="canonical"]').attr('href','https://atlantisndt.com'+u.canonical);
