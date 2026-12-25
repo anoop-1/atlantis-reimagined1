@@ -82,7 +82,9 @@ export function businessEventFor(service: string, leadType = '', businessLine = 
   const lt = (leadType || '').toLowerCase();
   if (lt === 'training_enrolment') return 'training_enrolment';
   if (lt.startsWith('erp') || s === 'erp') return 'erp_demo_request';
-  if (s === 'digital-twins' || s === 'dt' || s === 'reporting' || lt.startsWith('digital_twin')) return 'digital_twin_demo_request';
+  // 2026-12-25: reporting software counted as digital twin until now; it has its own event so each product can be measured.
+  if (s === 'reporting' || lt.startsWith('reporting_software')) return 'reporting_software_demo_request';
+  if (s === 'digital-twins' || s === 'dt' || lt.startsWith('digital_twin')) return 'digital_twin_demo_request';
   if (s === 'practical-ndt' || lt.startsWith('ndt_simulation')) return 'ndt_simulation_demo_request';
   if (s === 'training' || s === 'academy' || s === 'lms' || businessLine === 'training') return 'training_enquiry';
   if (s === 'consulting' || s === 'level-iii' || lt.startsWith('level3')) return 'level3_consulting_enquiry';
@@ -95,6 +97,7 @@ export function pipelineFor(service: string, leadType = ''): string {
   const ev = businessEventFor(service, leadType);
   switch (ev) {
     case 'erp_demo_request': return 'ERP';
+    case 'reporting_software_demo_request': return 'REPORTING-SOFTWARE';
     case 'digital_twin_demo_request': return 'DIGITAL-TWIN';
     case 'ndt_simulation_demo_request': return 'SIMULATION';
     case 'training_enrolment': return 'TRAINING-ENROL';

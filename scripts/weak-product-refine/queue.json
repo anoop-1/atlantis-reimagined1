@@ -1,0 +1,2380 @@
+{
+ "note": "Weak-product refinement (owner 2026-12-25: at least 200 pages, more weight to ERP, reporting software, digital twin, consulting; 2,000+ words each). Generated from Search Console 90-day demand. status is derived: a page is done when its page-upgrade record has \"reviewed\".",
+ "pages": [
+  {
+   "path": "/ndt-erp-usa",
+   "product": "erp",
+   "kind": "country",
+   "words": 4481,
+   "impressions90": 23,
+   "position": 46,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-uk",
+   "product": "erp",
+   "kind": "country",
+   "words": 1499,
+   "impressions90": 109,
+   "position": 10,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-ireland",
+   "product": "erp",
+   "kind": "country",
+   "words": 4146,
+   "impressions90": 63,
+   "position": 29,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-netherlands",
+   "product": "erp",
+   "kind": "country",
+   "words": 1160,
+   "impressions90": 2,
+   "position": 70,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-norway",
+   "product": "erp",
+   "kind": "country",
+   "words": 1157,
+   "impressions90": 39,
+   "position": 16,
+   "queries": [
+    "ndt weld testing norway",
+    "inspection consulting in norway",
+    "erp systems norway",
+    "ndt contractor norway"
+   ]
+  },
+  {
+   "path": "/ndt-erp-denmark",
+   "product": "erp",
+   "kind": "country",
+   "words": 3561,
+   "impressions90": 72,
+   "position": 17,
+   "queries": [
+    "ndt reporting software",
+    "ndt testing services",
+    "ndt program",
+    "esbjerg shipyard"
+   ]
+  },
+  {
+   "path": "/ndt-erp-sweden",
+   "product": "erp",
+   "kind": "country",
+   "words": 3285,
+   "impressions90": 48,
+   "position": 11,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-germany",
+   "product": "erp",
+   "kind": "country",
+   "words": 1055,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-france",
+   "product": "erp",
+   "kind": "country",
+   "words": 1055,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-poland",
+   "product": "erp",
+   "kind": "country",
+   "words": 3387,
+   "impressions90": 155,
+   "position": 11,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-belgium",
+   "product": "erp",
+   "kind": "country",
+   "words": 1546,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-italy",
+   "product": "erp",
+   "kind": "country",
+   "words": 1056,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-spain",
+   "product": "erp",
+   "kind": "country",
+   "words": 1166,
+   "impressions90": 7,
+   "position": 9,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-australia",
+   "product": "erp",
+   "kind": "country",
+   "words": 1058,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-new-zealand",
+   "product": "erp",
+   "kind": "country",
+   "words": 1182,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-saudi-arabia",
+   "product": "erp",
+   "kind": "country",
+   "words": 1709,
+   "impressions90": 103,
+   "position": 10,
+   "queries": [
+    "ndt inspection saudi arabia",
+    "building inspection software in saudi arabia",
+    "construction site inspection software in saudi arabia",
+    "ndt services",
+    "facilities inspection software in saudi arabia",
+    "oilfield inspection management software"
+   ]
+  },
+  {
+   "path": "/ndt-erp-uae",
+   "product": "erp",
+   "kind": "country",
+   "words": 1747,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-qatar",
+   "product": "erp",
+   "kind": "country",
+   "words": 1301,
+   "impressions90": 37,
+   "position": 23,
+   "queries": [
+    "ffs analysis qatar"
+   ]
+  },
+  {
+   "path": "/ndt-erp-kuwait",
+   "product": "erp",
+   "kind": "country",
+   "words": 1885,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-oman",
+   "product": "erp",
+   "kind": "country",
+   "words": 1285,
+   "impressions90": 40,
+   "position": 11,
+   "queries": [
+    "atlantis bpd",
+    "inspection"
+   ]
+  },
+  {
+   "path": "/ndt-erp-singapore",
+   "product": "erp",
+   "kind": "country",
+   "words": 1923,
+   "impressions90": 24,
+   "position": 9,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-malaysia",
+   "product": "erp",
+   "kind": "country",
+   "words": 1648,
+   "impressions90": 5,
+   "position": 10,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-india",
+   "product": "erp",
+   "kind": "country",
+   "words": 1587,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-indonesia",
+   "product": "erp",
+   "kind": "country",
+   "words": 1055,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-mexico-city",
+   "product": "erp",
+   "kind": "country",
+   "words": 1175,
+   "impressions90": 12,
+   "position": 10,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-texas",
+   "product": "erp",
+   "kind": "region",
+   "words": 1942,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-louisiana",
+   "product": "erp",
+   "kind": "region",
+   "words": 795,
+   "impressions90": 1,
+   "position": 2,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-california",
+   "product": "erp",
+   "kind": "region",
+   "words": 828,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-ohio",
+   "product": "erp",
+   "kind": "region",
+   "words": 775,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-pennsylvania",
+   "product": "erp",
+   "kind": "region",
+   "words": 3178,
+   "impressions90": 11,
+   "position": 4,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-illinois",
+   "product": "erp",
+   "kind": "region",
+   "words": 3607,
+   "impressions90": 9,
+   "position": 8,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-michigan",
+   "product": "erp",
+   "kind": "region",
+   "words": 3927,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-alaska",
+   "product": "erp",
+   "kind": "region",
+   "words": 691,
+   "impressions90": 2,
+   "position": 12,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-florida",
+   "product": "erp",
+   "kind": "region",
+   "words": 4237,
+   "impressions90": 18,
+   "position": 7,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-oklahoma-city",
+   "product": "erp",
+   "kind": "region",
+   "words": 5319,
+   "impressions90": 39,
+   "position": 21,
+   "queries": [
+    "compliance maintenance platforms oklahoma",
+    "ndt reporting software",
+    "ndt inspection software",
+    "job management software oklahoma city"
+   ]
+  },
+  {
+   "path": "/ndt-erp-new-york-state",
+   "product": "erp",
+   "kind": "region",
+   "words": 962,
+   "impressions90": 9,
+   "position": 43,
+   "queries": [
+    "nys erp"
+   ]
+  },
+  {
+   "path": "/ndt-erp-colorado",
+   "product": "erp",
+   "kind": "region",
+   "words": 948,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-north-dakota",
+   "product": "erp",
+   "kind": "region",
+   "words": 3737,
+   "impressions90": 10,
+   "position": 17,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-iowa",
+   "product": "erp",
+   "kind": "region",
+   "words": 1510,
+   "impressions90": 44,
+   "position": 25,
+   "queries": [
+    "ndt inspection software"
+   ]
+  },
+  {
+   "path": "/ndt-erp-west-virginia",
+   "product": "erp",
+   "kind": "region",
+   "words": 1510,
+   "impressions90": 5,
+   "position": 4,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-alberta",
+   "product": "erp",
+   "kind": "region",
+   "words": 1580,
+   "impressions90": 7,
+   "position": 10,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-british-columbia",
+   "product": "erp",
+   "kind": "region",
+   "words": 4536,
+   "impressions90": 102,
+   "position": 15,
+   "queries": [
+    "atlantis ndt"
+   ]
+  },
+  {
+   "path": "/ndt-erp-saskatchewan",
+   "product": "erp",
+   "kind": "region",
+   "words": 3522,
+   "impressions90": 175,
+   "position": 28,
+   "queries": [
+    "ndt companies saskatoon",
+    "saskatoon non destructive testing companies",
+    "ndt company saskatoon",
+    "ndt testing companies saskatoon",
+    "saskatoon non destructive testing",
+    "cgsb ndt saskatoon"
+   ]
+  },
+  {
+   "path": "/ndt-erp-ontario",
+   "product": "erp",
+   "kind": "region",
+   "words": 723,
+   "impressions90": 1,
+   "position": 48,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-quebec",
+   "product": "erp",
+   "kind": "region",
+   "words": 3580,
+   "impressions90": 9,
+   "position": 13,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-manitoba",
+   "product": "erp",
+   "kind": "region",
+   "words": 3307,
+   "impressions90": 8,
+   "position": 20,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-nova-scotia",
+   "product": "erp",
+   "kind": "region",
+   "words": 4829,
+   "impressions90": 18,
+   "position": 16,
+   "queries": [
+    "software for restoration companies nova scotia"
+   ]
+  },
+  {
+   "path": "/ndt-erp-new-brunswick",
+   "product": "erp",
+   "kind": "region",
+   "words": 4025,
+   "impressions90": 36,
+   "position": 12,
+   "queries": [
+    "new brunswick thermographic inspection",
+    "atlantis ndt"
+   ]
+  },
+  {
+   "path": "/ndt-erp-newfoundland-and-labrador",
+   "product": "erp",
+   "kind": "region",
+   "words": 4029,
+   "impressions90": 23,
+   "position": 29,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-scotland",
+   "product": "erp",
+   "kind": "region",
+   "words": 1162,
+   "impressions90": 1,
+   "position": 5,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-teesside",
+   "product": "erp",
+   "kind": "region",
+   "words": 681,
+   "impressions90": 12,
+   "position": 8,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-south-australia",
+   "product": "erp",
+   "kind": "region",
+   "words": 4175,
+   "impressions90": 230,
+   "position": 54,
+   "queries": [
+    "ndt inspection adelaide",
+    "ndt adelaide",
+    "ndt software",
+    "aindt login"
+   ]
+  },
+  {
+   "path": "/ndt-erp-western-australia",
+   "product": "erp",
+   "kind": "region",
+   "words": 4284,
+   "impressions90": 31,
+   "position": 5,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-queensland",
+   "product": "erp",
+   "kind": "region",
+   "words": 3436,
+   "impressions90": 24,
+   "position": 33,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-new-south-wales",
+   "product": "erp",
+   "kind": "region",
+   "words": 3191,
+   "impressions90": 63,
+   "position": 11,
+   "queries": [
+    "aindt login",
+    "ndt software"
+   ]
+  },
+  {
+   "path": "/ndt-erp-victoria-australia",
+   "product": "erp",
+   "kind": "region",
+   "words": 3094,
+   "impressions90": 71,
+   "position": 44,
+   "queries": [
+    "ndt melbourne",
+    "aindt login",
+    "ndt software",
+    "bendigo food compliance erp"
+   ]
+  },
+  {
+   "path": "/ndt-erp-houston",
+   "product": "erp",
+   "kind": "city",
+   "words": 5164,
+   "impressions90": 44,
+   "position": 34,
+   "queries": [
+    "ndt inspection houston"
+   ]
+  },
+  {
+   "path": "/ndt-erp-calgary",
+   "product": "erp",
+   "kind": "city",
+   "words": 5277,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-edmonton",
+   "product": "erp",
+   "kind": "city",
+   "words": 4885,
+   "impressions90": 14,
+   "position": 6,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-sarnia",
+   "product": "erp",
+   "kind": "city",
+   "words": 4347,
+   "impressions90": 2,
+   "position": 4,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-perth",
+   "product": "erp",
+   "kind": "city",
+   "words": 2004,
+   "impressions90": 307,
+   "position": 67,
+   "queries": [
+    "ndt perth",
+    "non destructive testing perth",
+    "ndt testing perth",
+    "non-destructive testing perth",
+    "ndt software",
+    "ndt inspection perth"
+   ]
+  },
+  {
+   "path": "/ndt-erp-melbourne",
+   "product": "erp",
+   "kind": "city",
+   "words": 1166,
+   "impressions90": 129,
+   "position": 55,
+   "queries": [
+    "ndt software",
+    "ndt melbourne",
+    "ndt inspection software",
+    "ndt reporting software",
+    "show me affordable ndt reporting software for small businesses."
+   ]
+  },
+  {
+   "path": "/ndt-erp-aberdeen",
+   "product": "erp",
+   "kind": "city",
+   "words": 1938,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-chicago",
+   "product": "erp",
+   "kind": "city",
+   "words": 4818,
+   "impressions90": 13,
+   "position": 7,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-los-angeles",
+   "product": "erp",
+   "kind": "city",
+   "words": 5027,
+   "impressions90": 21,
+   "position": 7,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-philadelphia",
+   "product": "erp",
+   "kind": "city",
+   "words": 4562,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-pittsburgh",
+   "product": "erp",
+   "kind": "city",
+   "words": 5242,
+   "impressions90": 8,
+   "position": 5,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-tulsa",
+   "product": "erp",
+   "kind": "city",
+   "words": 5379,
+   "impressions90": 1,
+   "position": 4,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-seattle",
+   "product": "erp",
+   "kind": "city",
+   "words": 4070,
+   "impressions90": 14,
+   "position": 9,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-denver",
+   "product": "erp",
+   "kind": "city",
+   "words": 5114,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-new-orleans",
+   "product": "erp",
+   "kind": "city",
+   "words": 4940,
+   "impressions90": 29,
+   "position": 6,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-baton-rouge",
+   "product": "erp",
+   "kind": "city",
+   "words": 4907,
+   "impressions90": 6,
+   "position": 5,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-corpus-christi",
+   "product": "erp",
+   "kind": "city",
+   "words": 4244,
+   "impressions90": 4,
+   "position": 9,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-beaumont",
+   "product": "erp",
+   "kind": "city",
+   "words": 5064,
+   "impressions90": 16,
+   "position": 8,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-mobile",
+   "product": "erp",
+   "kind": "city",
+   "words": 4811,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-norfolk",
+   "product": "erp",
+   "kind": "city",
+   "words": 4590,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-salt-lake-city",
+   "product": "erp",
+   "kind": "city",
+   "words": 4633,
+   "impressions90": 2,
+   "position": 2,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-phoenix",
+   "product": "erp",
+   "kind": "city",
+   "words": 5050,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-toronto",
+   "product": "erp",
+   "kind": "city",
+   "words": 4887,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-montreal",
+   "product": "erp",
+   "kind": "city",
+   "words": 4822,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-vancouver",
+   "product": "erp",
+   "kind": "city",
+   "words": 5030,
+   "impressions90": 7,
+   "position": 9,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-halifax",
+   "product": "erp",
+   "kind": "city",
+   "words": 4531,
+   "impressions90": 8,
+   "position": 7,
+   "queries": []
+  },
+  {
+   "path": "/ndt-erp-fort-mcmurray",
+   "product": "erp",
+   "kind": "city",
+   "words": 4629,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/erp/quality-management-for-aerospace-quality-control",
+   "product": "erp",
+   "kind": "module",
+   "words": 843,
+   "impressions90": 305,
+   "position": 28,
+   "queries": [
+    "quality management solution for aerospace",
+    "quality management software for aerospace and defense",
+    "aerospace quality management compliance",
+    "aerospace quality management system",
+    "aerospace quality management",
+    "qms software for aerospace"
+   ]
+  },
+  {
+   "path": "/erp/surveys-software-for-ndt-companies",
+   "product": "erp",
+   "kind": "module",
+   "words": 751,
+   "impressions90": 234,
+   "position": 53,
+   "queries": [
+    "ndt software solutions",
+    "ndt inspection software",
+    "ndt software",
+    "ndt reporting software",
+    "ndt inspection management software",
+    "atlantis survey"
+   ]
+  },
+  {
+   "path": "/erp/oil-gas-erp-malaysia",
+   "product": "erp",
+   "kind": "module",
+   "words": 775,
+   "impressions90": 200,
+   "position": 66,
+   "queries": [
+    "erp oil and gas malaysia",
+    "erp software for oil and gas malaysia",
+    "erp solution for oil and gas malaysia",
+    "erp system oil and gas malaysia",
+    "oil and gas procurement software malaysia",
+    "oil & gas procurement system malaysia"
+   ]
+  },
+  {
+   "path": "/erp-industries/calibration-laboratories",
+   "product": "erp",
+   "kind": "module",
+   "words": 603,
+   "impressions90": 194,
+   "position": 34,
+   "queries": [
+    "iso 17025 calibration lab",
+    "accredited calibration lab",
+    "iso iec 17025 accredited calibration laboratory",
+    "indiana standards laboratory",
+    "accredited calibration laboratory",
+    "calibration laboratories"
+   ]
+  },
+  {
+   "path": "/erp/construction-erp-singapore",
+   "product": "erp",
+   "kind": "module",
+   "words": 906,
+   "impressions90": 191,
+   "position": 23,
+   "queries": [
+    "construction erp singapore",
+    "construction erp software singapore",
+    "erp construction singapore",
+    "construction erp software",
+    "construction erp",
+    "erp construction company"
+   ]
+  },
+  {
+   "path": "/erp-industries/metrology-laboratories-abu-dhabi",
+   "product": "erp",
+   "kind": "module",
+   "words": 536,
+   "impressions90": 159,
+   "position": 35,
+   "queries": [
+    "laboratories in abu dhabi",
+    "laboratory testing services in abu dhabi",
+    "laboratory abu dhabi",
+    "laboratory testing services abu dhabi",
+    "referral testing laboratories abu dhabi",
+    "laboratory in abu dhabi"
+   ]
+  },
+  {
+   "path": "/erp/inventory-management-erp-for-saudi-arabia",
+   "product": "erp",
+   "kind": "module",
+   "words": 849,
+   "impressions90": 109,
+   "position": 20,
+   "queries": [
+    "inventory management services saudi arabia",
+    "inventory audit services saudi arabia",
+    "warehouse management system riyadh",
+    "inventory management software ksa",
+    "warehouse management system ksa",
+    "inventory management solutions in saudi arabia"
+   ]
+  },
+  {
+   "path": "/erp/inspection-procedures-management-software",
+   "product": "erp",
+   "kind": "module",
+   "words": 1172,
+   "impressions90": 108,
+   "position": 40,
+   "queries": [
+    "ndt inspection software",
+    "ndt software",
+    "industrial pretreatment software",
+    "ndt software solutions",
+    "ndt inspection management software",
+    "ndt inspection reporting software"
+   ]
+  },
+  {
+   "path": "/erp/document-control-for-aerospace-quality-control",
+   "product": "erp",
+   "kind": "module",
+   "words": 782,
+   "impressions90": 104,
+   "position": 27,
+   "queries": [
+    "aerospace document management",
+    "areospace document management",
+    "document management software for aerospace and defence",
+    "aerospace erp system with qms"
+   ]
+  },
+  {
+   "path": "/erp-industries/marine-survey-companies",
+   "product": "erp",
+   "kind": "module",
+   "words": 582,
+   "impressions90": 99,
+   "position": 26,
+   "queries": [
+    "atlantis survey",
+    "ndt testing services for the maritime industry",
+    "marine inspection companies",
+    "marine warranty surveyor"
+   ]
+  },
+  {
+   "path": "/erp-industries/calibration-laboratories-aberdeen",
+   "product": "erp",
+   "kind": "module",
+   "words": 657,
+   "impressions90": 96,
+   "position": 61,
+   "queries": []
+  },
+  {
+   "path": "/erp/audit-management-for-calibration-laboratories",
+   "product": "erp",
+   "kind": "module",
+   "words": 806,
+   "impressions90": 94,
+   "position": 19,
+   "queries": [
+    "atlantis diagnostic centre online report check"
+   ]
+  },
+  {
+   "path": "/erp/cmms-for-inspection-companies",
+   "product": "erp",
+   "kind": "module",
+   "words": 597,
+   "impressions90": 93,
+   "position": 43,
+   "queries": [
+    "ndt inspection software",
+    "ndt inspection management software"
+   ]
+  },
+  {
+   "path": "/erp-industries/aerospace-quality-control-perth",
+   "product": "erp",
+   "kind": "module",
+   "words": 803,
+   "impressions90": 89,
+   "position": 52,
+   "queries": [
+    "ndt perth",
+    "ndt testing perth",
+    "non destructive testing perth",
+    "non-destructive testing perth",
+    "aerospace perth",
+    "norditech"
+   ]
+  },
+  {
+   "path": "/erp-modules/project-management-for-industrial-coatings-inspection",
+   "product": "erp",
+   "kind": "module",
+   "words": 704,
+   "impressions90": 88,
+   "position": 15,
+   "queries": [
+    "coating project management services"
+   ]
+  },
+  {
+   "path": "/erp-industries/marine-survey-companies-sao-paulo",
+   "product": "erp",
+   "kind": "module",
+   "words": 638,
+   "impressions90": 78,
+   "position": 13,
+   "queries": []
+  },
+  {
+   "path": "/erp/work-order-management-singapore",
+   "product": "erp",
+   "kind": "module",
+   "words": 779,
+   "impressions90": 76,
+   "position": 15,
+   "queries": [
+    "mom coretrade",
+    "work order management solutions singapore",
+    "work order management software singapore",
+    "work order management system singapore",
+    "best software for compliance documentation and change order management in commercial construction?"
+   ]
+  },
+  {
+   "path": "/erp/cmms-for-singapore",
+   "product": "erp",
+   "kind": "module",
+   "words": 909,
+   "impressions90": 74,
+   "position": 27,
+   "queries": [
+    "cmms",
+    "cmms software in singapore"
+   ]
+  },
+  {
+   "path": "/erp/coating-industry-erp",
+   "product": "erp",
+   "kind": "module",
+   "words": 772,
+   "impressions90": 61,
+   "position": 20,
+   "queries": [
+    "coating industry erp",
+    "coatings erp",
+    "coating erp"
+   ]
+  },
+  {
+   "path": "/erp-industries/ndt-inspection-companies",
+   "product": "erp",
+   "kind": "module",
+   "words": 618,
+   "impressions90": 55,
+   "position": 11,
+   "queries": [
+    "ndt services oman"
+   ]
+  },
+  {
+   "path": "/erp/project-management-for-ndt-companies",
+   "product": "erp",
+   "kind": "module",
+   "words": 612,
+   "impressions90": 55,
+   "position": 58,
+   "queries": [
+    "lng plant inspection software",
+    "customizable project management software",
+    "ndt inspection management software",
+    "oilfield inspection management software",
+    "ndt reporting software"
+   ]
+  },
+  {
+   "path": "/erp/project-management-erp-for-malaysia",
+   "product": "erp",
+   "kind": "module",
+   "words": 842,
+   "impressions90": 54,
+   "position": 74,
+   "queries": [
+    "erp solution for oil and gas malaysia",
+    "erp oil and gas malaysia"
+   ]
+  },
+  {
+   "path": "/erp/audit-management-for-pipeline-integrity-services",
+   "product": "erp",
+   "kind": "module",
+   "words": 808,
+   "impressions90": 54,
+   "position": 35,
+   "queries": [
+    "pipeline audit preparation services"
+   ]
+  },
+  {
+   "path": "/erp-industries/welding-fabrication-shops-singapore",
+   "product": "erp",
+   "kind": "module",
+   "words": 573,
+   "impressions90": 53,
+   "position": 45,
+   "queries": [
+    "welding works singapore",
+    "welders engineering & services",
+    "welding services singapore",
+    "weld inspection and piping singapore",
+    "welding shops near me",
+    "fabrication singapore"
+   ]
+  },
+  {
+   "path": "/erp-industries/marine-survey-companies-singapore",
+   "product": "erp",
+   "kind": "module",
+   "words": 636,
+   "impressions90": 53,
+   "position": 16,
+   "queries": []
+  },
+  {
+   "path": "/erp/crm-for-calibration-laboratories",
+   "product": "erp",
+   "kind": "module",
+   "words": 772,
+   "impressions90": 52,
+   "position": 23,
+   "queries": [
+    "crm for flash point testing",
+    "crm for laboratory testing",
+    "instrument calibration crm",
+    "crm lab",
+    "8030-crm-931"
+   ]
+  },
+  {
+   "path": "/erp/inventory-management-for-pipeline-integrity-services",
+   "product": "erp",
+   "kind": "module",
+   "words": 839,
+   "impressions90": 50,
+   "position": 24,
+   "queries": [
+    "pipeline integrity management software",
+    "legacy pipeline inventory",
+    "pipeline inventory",
+    "pipeline integrity assessment software",
+    "pipeline integrity data management software",
+    "gas pipeline integrity management software"
+   ]
+  },
+  {
+   "path": "/erp-modules/calibration-management",
+   "product": "erp",
+   "kind": "module",
+   "words": 710,
+   "impressions90": 49,
+   "position": 30,
+   "queries": [
+    "non destructive testing equipment calibration",
+    "ndt equipment calibration",
+    "who offers online access to calibration certificates and equipment history for multiple locations?",
+    "ndt calibration"
+   ]
+  },
+  {
+   "path": "/erp-modules/quality-management-for-aerospace-quality-control",
+   "product": "erp",
+   "kind": "module",
+   "words": 709,
+   "impressions90": 49,
+   "position": 10,
+   "queries": [
+    "quality management software for aerospace and defense",
+    "quality management software solution in aerospace and defense",
+    "kwaliteitsmanagementsoftware voor de luchtvaartindustrie",
+    "aerospace erp system with qms",
+    "what are the best aerospace quality management solutions for detecting and resolving quality escapes?",
+    "integrated qms erp for aerospace companies"
+   ]
+  },
+  {
+   "path": "/erp-industries/environmental-testing-labs-riyadh",
+   "product": "erp",
+   "kind": "module",
+   "words": 585,
+   "impressions90": 47,
+   "position": 34,
+   "queries": [
+    "water testing laboratory in riyadh",
+    "water testing laboratory near me",
+    "water testing labs in saudi arabia"
+   ]
+  },
+  {
+   "path": "/erp-modules/inventory-management-saudi-arabia",
+   "product": "erp",
+   "kind": "module",
+   "words": 689,
+   "impressions90": 47,
+   "position": 14,
+   "queries": []
+  },
+  {
+   "path": "/erp-industries/oilfield-services-perth",
+   "product": "erp",
+   "kind": "module",
+   "words": 599,
+   "impressions90": 46,
+   "position": 22,
+   "queries": [
+    "oil refinery it ot services",
+    "oilfield services perth"
+   ]
+  },
+  {
+   "path": "/erp-modules/calibration-management-kuwait",
+   "product": "erp",
+   "kind": "module",
+   "words": 764,
+   "impressions90": 44,
+   "position": 12,
+   "queries": [
+    "marine calibration services kuwait"
+   ]
+  },
+  {
+   "path": "/erp-industries/welding-fabrication-shops-doha",
+   "product": "erp",
+   "kind": "module",
+   "words": 573,
+   "impressions90": 43,
+   "position": 7,
+   "queries": [
+    "erp metal fabrication doha",
+    "metal fabrication erp doha",
+    "erp metal fabrication qatar",
+    "erp for metal fabrication company doha"
+   ]
+  },
+  {
+   "path": "/erp/apps",
+   "product": "erp",
+   "kind": "module",
+   "words": 804,
+   "impressions90": 372,
+   "position": 63,
+   "queries": [
+    "ndt software",
+    "ndt inspection software",
+    "ndt inspection management software",
+    "ndt reporting software",
+    "zertify app download",
+    "ndt software solutions"
+   ]
+  },
+  {
+   "path": "/erp/calibration-laboratory-management-software",
+   "product": "erp",
+   "kind": "module",
+   "words": 2596,
+   "impressions90": 415,
+   "position": 37,
+   "queries": [
+    "iso 17025 software",
+    "calibration laboratory assessment service",
+    "calibration laboratory management software",
+    "iso 17025 compliance management software",
+    "what is the best software for iso 17025 compliance in a testing laboratory?",
+    "iso laboratory management system"
+   ]
+  },
+  {
+   "path": "/digital-twin-usa",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 917,
+   "impressions90": 4,
+   "position": 10,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-uk",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 1281,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-australia",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 874,
+   "impressions90": 56,
+   "position": 30,
+   "queries": [
+    "digital twin viewer oil and gas",
+    "digital twin software australia",
+    "legal & insurance inspections & 3d digital twins",
+    "who provides reality capture services for oil and gas in australia?",
+    "yes"
+   ]
+  },
+  {
+   "path": "/digital-twin-new-zealand",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 901,
+   "impressions90": 71,
+   "position": 20,
+   "queries": [
+    "digital twin software nz"
+   ]
+  },
+  {
+   "path": "/digital-twin-norway",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 830,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-netherlands",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 842,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-germany",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 830,
+   "impressions90": 1,
+   "position": 9,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-saudi-arabia",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 1534,
+   "impressions90": 159,
+   "position": 20,
+   "queries": [
+    "which digital twin tools do saudi engineers pick for medium-voltage protection studies?",
+    "digital twin saudi arabia",
+    "digital twin facilities management saudi arabia",
+    "reverse engineering in saudi",
+    "atlantis data solutions",
+    "atlantis bpd"
+   ]
+  },
+  {
+   "path": "/digital-twin-uae",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 1480,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-singapore",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 1017,
+   "impressions90": 32,
+   "position": 12,
+   "queries": [
+    "asset integrity services singapore"
+   ]
+  },
+  {
+   "path": "/digital-twin-india",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 1422,
+   "impressions90": 102,
+   "position": 10,
+   "queries": [
+    "ndt acceptance criteria",
+    "hpcl refinery mumbai"
+   ]
+  },
+  {
+   "path": "/digital-twin-texas",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 1440,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-louisiana",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 820,
+   "impressions90": 3,
+   "position": 5,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-california",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 815,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-alberta",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 1310,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-houston",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 557,
+   "impressions90": 0,
+   "position": null,
+   "queries": []
+  },
+  {
+   "path": "/digital-twin-calgary",
+   "product": "digital-twin",
+   "kind": "country/region",
+   "words": 570,
+   "impressions90": 5,
+   "position": 12,
+   "queries": []
+  },
+  {
+   "path": "/digital-twins/refinery",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 308,
+   "impressions90": 51,
+   "position": 48,
+   "queries": [
+    "digital twin refinery network",
+    "digital twin refinery",
+    "tank inspection digital twin"
+   ]
+  },
+  {
+   "path": "/digital-twins/pipeline",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 276,
+   "impressions90": 50,
+   "position": 14,
+   "queries": [
+    "pipeline digital twin",
+    "digital twin pipeline",
+    "digital twin pipeline infrastructure",
+    "digital pipeline inspection records"
+   ]
+  },
+  {
+   "path": "/digital-twins/heat-exchanger",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 425,
+   "impressions90": 40,
+   "position": 49,
+   "queries": [
+    "tube heat exchangers ndt testing equipment",
+    "twisted tube inspection"
+   ]
+  },
+  {
+   "path": "/digital-twins/offshore-platform",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 957,
+   "impressions90": 99,
+   "position": 18,
+   "queries": [
+    "atlantis platforms",
+    "atlantis platform",
+    "web deck for offshore helideck maintenance",
+    "floating platform inspection",
+    "topsides"
+   ]
+  },
+  {
+   "path": "/digital-twins/fpso",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 854,
+   "impressions90": 126,
+   "position": 14,
+   "queries": [
+    "fpso digital twin",
+    "tentech-designed fpsos",
+    "digital twin software for offshore structures",
+    "digital fsop"
+   ]
+  },
+  {
+   "path": "/digital-twins/petrochemical-complex",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 277,
+   "impressions90": 34,
+   "position": 19,
+   "queries": [
+    "petrochemical plant network design",
+    "digital twin refinery network",
+    "digital twin refinery",
+    "tank inspection digital twin",
+    "petrochemical system integration"
+   ]
+  },
+  {
+   "path": "/digital-twins/pressure-vessel",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 273,
+   "impressions90": 15,
+   "position": 14,
+   "queries": [
+    "digital twin vs. periodic inspection for pressure equipment: what is the difference?"
+   ]
+  },
+  {
+   "path": "/digital-twins/ammonia-plant",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 841,
+   "impressions90": 116,
+   "position": 13,
+   "queries": []
+  },
+  {
+   "path": "/digital-twins/data-center",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 275,
+   "impressions90": 4,
+   "position": 8,
+   "queries": []
+  },
+  {
+   "path": "/digital-twins/subsea",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 272,
+   "impressions90": 17,
+   "position": 14,
+   "queries": [
+    "what is the best way to combine asset inspection analytics with digital twin planning in ports and marine environments?"
+   ]
+  },
+  {
+   "path": "/digital-twins/wind-farm",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 271,
+   "impressions90": 11,
+   "position": 6,
+   "queries": [
+    "what companies build digital twins for wind farms?"
+   ]
+  },
+  {
+   "path": "/digital-twins/hydrogen-electrolyzer",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 774,
+   "impressions90": 16,
+   "position": 8,
+   "queries": [
+    "hydrogen electrolyzer green hydrogen 2026"
+   ]
+  },
+  {
+   "path": "/digital-twins/data-center-singapore",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 1674,
+   "impressions90": 624,
+   "position": 35,
+   "queries": [
+    "hyperscale data center provider singapore",
+    "data centre cfd simulation singapore",
+    "data centre cooling cfd singapore",
+    "data centre cfd singapore",
+    "data center airflow simulation singapore",
+    "hyperscale data center company singapore"
+   ]
+  },
+  {
+   "path": "/digital-twins/battery-storage",
+   "product": "digital-twin",
+   "kind": "use",
+   "words": 767,
+   "impressions90": 55,
+   "position": 9,
+   "queries": []
+  },
+  {
+   "path": "/blog/digital-twin-for-multi-site-inspection-programs-standardizing-across-plants",
+   "product": "digital-twin",
+   "kind": "article",
+   "words": 2528,
+   "impressions90": 425,
+   "position": 11,
+   "queries": [
+    "multi site standardisation",
+    "3d digital twin platforms for industrial inspection",
+    "multi-stakeholder inspection",
+    "multi stakeholder inspection",
+    "digital twin inspection",
+    "tank inspection digital twin"
+   ]
+  },
+  {
+   "path": "/blog/digital-twin-vs-apm-vs-eam-vs-historian-explained",
+   "product": "digital-twin",
+   "kind": "article",
+   "words": 1412,
+   "impressions90": 338,
+   "position": 11,
+   "queries": [
+    "eam vs apm",
+    "how do digital twin platforms compare with eam systems for assessing electric utility asset risk?",
+    "which platforms recommend inspection intervals from asset condition trends and failure histories?",
+    "eam vs aip vs apm",
+    "eam apm",
+    "question: which of the following were key elements or outcomes of the digital solution implemented to reduce downtime and improve throughput in the cpg: nutrition sector? built a process and asset twin using multiple data sources integrated sensor, cmms and historian data replaced all production machinery with newer models increased utilization and reduced unplanned downtime"
+   ]
+  },
+  {
+   "path": "/blog/digital-twins-reduce-refinery-turnaround-time",
+   "product": "digital-twin",
+   "kind": "article",
+   "words": 607,
+   "impressions90": 327,
+   "position": 16,
+   "queries": [
+    "digital twin refinery",
+    "digital twin refinery network",
+    "digital twins for turnarounds",
+    "digital refinery network solutions",
+    "digital twin for refineries",
+    "how to choose a digital twin solution for a refinery"
+   ]
+  },
+  {
+   "path": "/blog/digital-twin-corrosion-monitoring-vendors-comparison",
+   "product": "digital-twin",
+   "kind": "article",
+   "words": 2088,
+   "impressions90": 383,
+   "position": 7,
+   "queries": [
+    "which corrosion probe vendors include data integration with digital twin platforms in their implementation services?",
+    "how does winda ai compare with other ai platforms for corrosion monitoring in industrial facilities?",
+    "can i buy corrosion probes bundled with cloud dashboards and predictive maintenance software?",
+    "where can i request a quote for an ai corrosion monitoring and inspection scheduling solution?",
+    "which has a better digital twin offering, aveva or hexagon?",
+    "based on reviews aveva pi system vs ge vernova asset performance management"
+   ]
+  },
+  {
+   "path": "/blog/digital-twin-platforms-compared-what-to-look-for-beyond-the-3d-model",
+   "product": "digital-twin",
+   "kind": "article",
+   "words": 2491,
+   "impressions90": 231,
+   "position": 22,
+   "queries": [
+    "what are the best digital twin platforms for photorealistic 3d documentation in data center facility management?",
+    "3d digital twin platforms for industrial inspection",
+    "how to choose the right digital twin platform for multi-media environmental compliance, considering data integration, scalability, and total cost of ownership for site portfolios?",
+    "how do i compare digital twin platforms for scada integration?",
+    "digital twin point cloud validation",
+    "clearance analysis tools compared: pls-cadd vs cloud-based digital twins"
+   ]
+  },
+  {
+   "path": "/blog/digital-twin-for-marine-and-offshore-asset-integrity",
+   "product": "digital-twin",
+   "kind": "article",
+   "words": 2626,
+   "impressions90": 182,
+   "position": 24,
+   "queries": [
+    "digital twin software for offshore structures",
+    "digital twin for offshore structures",
+    "what is the best way to combine asset inspection analytics with digital twin planning in ports and marine environments?",
+    "api rp 2sim",
+    "offshore digital asset monitoring",
+    "which hull inspection data services support predictive maintenance decision-making?"
+   ]
+  },
+  {
+   "path": "/blog/digital-twin-refinery-asset-integrity-guide-2026",
+   "product": "digital-twin",
+   "kind": "article",
+   "words": 1391,
+   "impressions90": 221,
+   "position": 11,
+   "queries": [
+    "asset integrity digital twin",
+    "how to choose a digital twin solution for a refinery",
+    "digital twin refinery",
+    "digital twin for refineries",
+    "refinery network infrastructure",
+    "refinery digital twin"
+   ]
+  },
+  {
+   "path": "/blog/what-is-asset-integrity-digital-twin-2026",
+   "product": "digital-twin",
+   "kind": "article",
+   "words": 1695,
+   "impressions90": 147,
+   "position": 17,
+   "queries": [
+    "asset integrity digital twin",
+    "ndt services innovation asset integrity management"
+   ]
+  },
+  {
+   "path": "/digital-twin-vendor-comparison",
+   "product": "digital-twin",
+   "kind": "article",
+   "words": 846,
+   "impressions90": 132,
+   "position": 8,
+   "queries": [
+    "which digital twin vendors are complementary and which compete",
+    "which corrosion probe vendors include data integration with digital twin platforms in their implementation services?",
+    "which vendors offer digital twin software for oil and gas facility design and operational simulation?",
+    "big tech vs specialist vendors for utility digital twins",
+    "i'm searching for a digital twin platform that supports scan-to-bim, point cloud processing, as-built modeling, and qa/qc within models. which is better for these use cases, matterport or navvis?",
+    "how do i find top-rated digital twin tools for water infrastructure?"
+   ]
+  },
+  {
+   "path": "/why-digital-twin-projects-fail",
+   "product": "digital-twin",
+   "kind": "article",
+   "words": 3622,
+   "impressions90": 371,
+   "position": 11,
+   "queries": [
+    "why do digital twin projects fail",
+    "what are the most common reasons digital twin projects fail?",
+    "what are common reasons a digital twin simulation fails to match later physical test results?",
+    "digital twin troubleshooting",
+    "how do industrial digital twin vendors handle data ownership?"
+   ]
+  },
+  {
+   "path": "/blog/what-to-look-for-in-ndt-reporting-software",
+   "product": "reporting",
+   "kind": "article",
+   "words": 933,
+   "impressions90": 78,
+   "position": 35,
+   "queries": [
+    "ndt reporting",
+    "ndt software",
+    "di-ndti-80809b",
+    "di ndti 80809b"
+   ]
+  },
+  {
+   "path": "/blog/ndt-reporting-software-for-canadian-inspection-companies-cgsb-format-requirements",
+   "product": "reporting",
+   "kind": "article",
+   "words": 2390,
+   "impressions90": 5,
+   "position": 26,
+   "queries": []
+  },
+  {
+   "path": "/blog/ndt-reporting-software-for-uk-inspection-companies-pcn-reporting-standards",
+   "product": "reporting",
+   "kind": "article",
+   "words": 2357,
+   "impressions90": 1,
+   "position": 9,
+   "queries": []
+  },
+  {
+   "path": "/blog/ndt-reporting-software-for-australian-inspection-companies-aindt-format-requirements",
+   "product": "reporting",
+   "kind": "article",
+   "words": 2332,
+   "impressions90": 164,
+   "position": 27,
+   "queries": [
+    "ndt software",
+    "atlantis report",
+    "ndt reporting software",
+    "ndt data"
+   ]
+  },
+  {
+   "path": "/blog/digital-signature-and-chain-of-custody-in-ndt-reporting-software",
+   "product": "reporting",
+   "kind": "article",
+   "words": 2336,
+   "impressions90": 64,
+   "position": 10,
+   "queries": []
+  },
+  {
+   "path": "/blog/client-portal-access-for-ndt-reports-why-owners-expect-self-service-now",
+   "product": "reporting",
+   "kind": "article",
+   "words": 2429,
+   "impressions90": 32,
+   "position": 12,
+   "queries": [
+    "ndtco portal login",
+    "ndt portal login",
+    "ndt portal"
+   ]
+  },
+  {
+   "path": "/blog/ndt-reporting-software-for-phased-array-ut-storing-and-sharing-scan-data",
+   "product": "reporting",
+   "kind": "article",
+   "words": 2515,
+   "impressions90": 166,
+   "position": 9,
+   "queries": [
+    "paut software",
+    "phased array software"
+   ]
+  },
+  {
+   "path": "/blog/switching-from-paper-ndt-reports-to-software-a-practical-migration-guide",
+   "product": "reporting",
+   "kind": "article",
+   "words": 2350,
+   "impressions90": 38,
+   "position": 7,
+   "queries": []
+  },
+  {
+   "path": "/blog/asme-section-v-compliant-reporting-what-your-software-template-must-include",
+   "product": "reporting",
+   "kind": "article",
+   "words": 2242,
+   "impressions90": 113,
+   "position": 6,
+   "queries": []
+  },
+  {
+   "path": "/blog/offline-ndt-data-capture-why-field-reporting-can-t-depend-on-signal",
+   "product": "reporting",
+   "kind": "article",
+   "words": 2382,
+   "impressions90": 18,
+   "position": 14,
+   "queries": []
+  },
+  {
+   "path": "/blog/ndt-reporting-software-for-multi-site-companies-standardizing-across-crews",
+   "product": "reporting",
+   "kind": "article",
+   "words": 2420,
+   "impressions90": 27,
+   "position": 20,
+   "queries": [
+    "multi site standardisation"
+   ]
+  },
+  {
+   "path": "/blog/erp-for-pipeline-integrity-services-phmsa-api-1163-and-ili-data-in-one-system",
+   "product": "erp",
+   "kind": "article",
+   "words": 2342,
+   "impressions90": 396,
+   "position": 32,
+   "queries": [
+    "phmsa compliance software",
+    "phmsa inspection software",
+    "branchpoint phmsa compliance software",
+    "api 1160 managing system integrity for hazardous liquid pipelines standard",
+    "api rp 1160 managing system integrity for hazardous liquid pipelines",
+    "api 1163"
+   ]
+  },
+  {
+   "path": "/blog/software-for-oilfield-services-companies-api-q1-q2-and-ds-1-in-one-system",
+   "product": "erp",
+   "kind": "article",
+   "words": 2236,
+   "impressions90": 375,
+   "position": 11,
+   "queries": [
+    "api q1 and api q2 compliance software",
+    "we provide field service and repair on our wellhead equipment. does api spec q2 registration cover that scope, and is it separate from our spec q1 monogram license?",
+    "which software helps oil and gas equipment makers manage qualification test data for api 6a and api 17d validation programs?",
+    "oilfield inspection management software",
+    "quality management system software for oil and gas industry",
+    "quality management software system in oil and gas industry"
+   ]
+  },
+  {
+   "path": "/blog/erp-software-london-affordable-uk-2026",
+   "product": "erp",
+   "kind": "article",
+   "words": 2263,
+   "impressions90": 1392,
+   "position": 32,
+   "queries": [
+    "erp implementation partner aberdeen",
+    "erp for small business aberdeen",
+    "erp partnership aberdeen",
+    "erp manufacturing software aberdeen",
+    "erp partner aberdeen",
+    "erp provider aberdeen"
+   ]
+  },
+  {
+   "path": "/blog/best-erp-software-malaysia-construction-oil-gas-2026",
+   "product": "erp",
+   "kind": "article",
+   "words": 2306,
+   "impressions90": 1664,
+   "position": 15,
+   "queries": [
+    "oil & gas project management software malaysia",
+    "erp software provider for oil and gas malaysia",
+    "oil and gas project management solution provider malaysia",
+    "oil and gas procurement software malaysia",
+    "oil and gas accounting systems malaysia",
+    "oil & gas accounting software malaysia"
+   ]
+  },
+  {
+   "path": "/blog/construction-quality-assurance-software-third-party-inspection-meets-erp",
+   "product": "erp",
+   "kind": "article",
+   "words": 2787,
+   "impressions90": 319,
+   "position": 16,
+   "queries": [
+    "construction quality control software",
+    "construction quality assurance software",
+    "concrete quality control software",
+    "quality control software for construction",
+    "infrastructure testing services",
+    "quality management system for construction company"
+   ]
+  },
+  {
+   "path": "/blog/erp-for-calgary-and-alberta-oil-sands-inspection-contractors",
+   "product": "erp",
+   "kind": "article",
+   "words": 2478,
+   "impressions90": 89,
+   "position": 13,
+   "queries": [
+    "gas plant commissioning calgary",
+    "kearl site"
+   ]
+  },
+  {
+   "path": "/blog/erp-for-uk-north-sea-ndt-contractors-pcn-cswip-and-multi-currency-invoicing",
+   "product": "erp",
+   "kind": "article",
+   "words": 2458,
+   "impressions90": 117,
+   "position": 9,
+   "queries": []
+  },
+  {
+   "path": "/blog/erp-for-australian-lng-inspection-contractors-aindt-and-fifo-crew-management",
+   "product": "erp",
+   "kind": "article",
+   "words": 2448,
+   "impressions90": 79,
+   "position": 10,
+   "queries": [
+    "aindt login"
+   ]
+  },
+  {
+   "path": "/blog/inspection-scheduling-software-dispatching-ndt-crews-without-the-spreadsheet-chaos",
+   "product": "erp",
+   "kind": "article",
+   "words": 2417,
+   "impressions90": 52,
+   "position": 12,
+   "queries": [
+    "which defense manufacturing schedulers can plan around inspection lead times?"
+   ]
+  },
+  {
+   "path": "/blog/ndt-erp-vs-generic-erp-what-actually-matters",
+   "product": "erp",
+   "kind": "article",
+   "words": 2444,
+   "impressions90": 33,
+   "position": 8,
+   "queries": []
+  },
+  {
+   "path": "/blog/inspection-report-software-vs-erp-do-you-need-both",
+   "product": "erp",
+   "kind": "article",
+   "words": 2324,
+   "impressions90": 90,
+   "position": 10,
+   "queries": [
+    "ndt inspection software"
+   ]
+  },
+  {
+   "path": "/blog/field-service-management-software-for-ndt-technicians-gps-dispatch-and-mobile-reporting",
+   "product": "erp",
+   "kind": "article",
+   "words": 2696,
+   "impressions90": 88,
+   "position": 24,
+   "queries": [
+    "oilfield dot reporting software",
+    "dispatch scheduling app source code"
+   ]
+  },
+  {
+   "path": "/blog/auditing-ndt-procedures-for-compliance",
+   "product": "consulting",
+   "kind": "article",
+   "words": 1706,
+   "impressions90": 121,
+   "position": 19,
+   "queries": [
+    "ndt audit oversight",
+    "ndt audit",
+    "ndt program audits",
+    "ndt radiation shielding requirements"
+   ]
+  },
+  {
+   "path": "/blog/consulting-for-canadian-ndt-companies-cgsb-48-9712-written-practice-setup",
+   "product": "consulting",
+   "kind": "article",
+   "words": 2577,
+   "impressions90": 176,
+   "position": 13,
+   "queries": [
+    "cgsb certified personnel",
+    "cgsb 48.9712",
+    "can cgsb",
+    "nrcan ndt",
+    "cgsb certified",
+    "cgsb certification"
+   ]
+  },
+  {
+   "path": "/blog/independent-inspection-data-review-why-owners-hire-a-third-party-level-iii",
+   "product": "consulting",
+   "kind": "article",
+   "words": 2475,
+   "impressions90": 38,
+   "position": 13,
+   "queries": []
+  },
+  {
+   "path": "/blog/ndt-procedure-development-consulting-writing-procedures-that-pass-audit",
+   "product": "consulting",
+   "kind": "article",
+   "words": 2469,
+   "impressions90": 217,
+   "position": 14,
+   "queries": [
+    "ndt procedure writing",
+    "ndt procedure development and review",
+    "di-ndti-80603a",
+    "ndt program audits",
+    "ndt audit oversight",
+    "ndt audit"
+   ]
+  },
+  {
+   "path": "/blog/consulting-services-for-ndt-companies-pursuing-iso-iec-17025-accreditation",
+   "product": "consulting",
+   "kind": "article",
+   "words": 2478,
+   "impressions90": 479,
+   "position": 22,
+   "queries": [
+    "iso 17025 consulting services",
+    "iso 17025 accreditation consultants",
+    "iso 17025 ndt laboratory",
+    "need consultants who can help develop ndt program for our shipyard compliance requirements",
+    "iso 17025 consultants",
+    "iso 17025 consultant"
+   ]
+  },
+  {
+   "path": "/blog/consulting-for-pipeline-integrity-programs-api-1163-and-1160-compliance-review",
+   "product": "consulting",
+   "kind": "article",
+   "words": 2581,
+   "impressions90": 463,
+   "position": 16,
+   "queries": [
+    "api 1160",
+    "api 1160 pipeline integrity management",
+    "api 1160 pipeline integrity management standard overview",
+    "api 1160 managing system integrity for hazardous liquid pipelines",
+    "api 1160 managing system integrity for hazardous liquid pipelines standard",
+    "api rp 1160"
+   ]
+  },
+  {
+   "path": "/blog/ndt-audit-findings-most-common",
+   "product": "consulting",
+   "kind": "article",
+   "words": 3844,
+   "impressions90": 45,
+   "position": 20,
+   "queries": [
+    "ndt audit oversight",
+    "ndt audit",
+    "ndt program audits",
+    "how to audited nit"
+   ]
+  },
+  {
+   "path": "/blog/petrochemical-turnaround-consulting-scoping-a-multi-method-level-iii-engagement",
+   "product": "consulting",
+   "kind": "article",
+   "words": 2345,
+   "impressions90": 93,
+   "position": 19,
+   "queries": [
+    "petrochemical gap consultant",
+    "petrochemical gap consulting",
+    "refinery inspection and turnaround assessment",
+    "do we accept asnt ndt level iii in lieu of api qute for ut-related scopes on our turnaround contracts, or do we hold the line on qute specifically?",
+    "multi-site petrochemical"
+   ]
+  },
+  {
+   "path": "/api-inspection/in-house-vs-third-party-inspection",
+   "product": "consulting",
+   "kind": "article",
+   "words": 3737,
+   "impressions90": 702,
+   "position": 15,
+   "queries": [
+    "third party insulation inspection company",
+    "building an internal api-certified inspector pipeline versus leaning on third-party inspection firms (bureau veritas, applus+, acuren, mistras, irisndt) for capital projects. what are the strategic tradeoffs for an offshore hse function, and how do peer operators balance the two?",
+    "in house offshore orientation built on api rp t-1 personnel going offshore content, versus buying a packaged offshore orientation from a third party provider. what are the pros and cons for a mid-sized gom contractor?",
+    "neutral third party inspection",
+    "should we sponsor inspector certs internally for our welders and fitters, or just hire already-certified inspectors when projects need them? trying to figure out which path actually controls cost on a mid-sized offshore contractor.",
+    "as an offshore hse director, should i require a recognized source inspector certification for every source inspector on our capital projects, or is that pushing past where peer operators are landing today?"
+   ]
+  },
+  {
+   "path": "/ndt-consulting-texas",
+   "product": "consulting",
+   "kind": "region",
+   "words": 1282,
+   "impressions90": 182,
+   "position": 53,
+   "queries": [
+    "ndt consulting",
+    "ndt level 3 consulting services",
+    "ndt level 3 consultant",
+    "advanced ndt and consulting",
+    "non destructive testing level 3 consulting services",
+    "ndt oil and gas"
+   ]
+  },
+  {
+   "path": "/ndt-consulting-california",
+   "product": "consulting",
+   "kind": "region",
+   "words": 1172,
+   "impressions90": 252,
+   "position": 62,
+   "queries": [
+    "ndt level 3 consulting services",
+    "ndt level 3 consultant",
+    "asnt level iii consulting",
+    "non destructive testing level 3 consulting services",
+    "ndt level 3 consulting",
+    "affordable ndt training courses california"
+   ]
+  },
+  {
+   "path": "/ndt-consulting-louisiana",
+   "product": "consulting",
+   "kind": "region",
+   "words": 1158,
+   "impressions90": 91,
+   "position": 46,
+   "queries": [
+    "asme section viii engineering services louisiana",
+    "well production testing louisiana",
+    "non destructive testing level 3 consulting services",
+    "ndt level 3 consultant",
+    "non destructive testing louisiana",
+    "ndt level 3 consulting services"
+   ]
+  },
+  {
+   "path": "/ndt-consulting-ohio",
+   "product": "consulting",
+   "kind": "region",
+   "words": 1084,
+   "impressions90": 147,
+   "position": 58,
+   "queries": [
+    "non destructive testing level 3 consulting services",
+    "ndt level 3 consulting services",
+    "ndt level 3 consulting",
+    "ndt consulting",
+    "ndt level 3 consultant"
+   ]
+  },
+  {
+   "path": "/ndt-consulting-pennsylvania",
+   "product": "consulting",
+   "kind": "region",
+   "words": 1049,
+   "impressions90": 5,
+   "position": 48,
+   "queries": []
+  },
+  {
+   "path": "/ndt-consulting-illinois",
+   "product": "consulting",
+   "kind": "region",
+   "words": 1076,
+   "impressions90": 1,
+   "position": 226,
+   "queries": []
+  },
+  {
+   "path": "/ndt-consulting-michigan",
+   "product": "consulting",
+   "kind": "region",
+   "words": 1062,
+   "impressions90": 135,
+   "position": 56,
+   "queries": [
+    "advanced ndt and consulting",
+    "non destructive testing level 3 consulting services",
+    "ndt level 3 consultant",
+    "atlantis ndt",
+    "ndt consulting",
+    "ndt level 3 consulting services"
+   ]
+  },
+  {
+   "path": "/ndt-consulting-new-jersey",
+   "product": "consulting",
+   "kind": "region",
+   "words": 939,
+   "impressions90": 114,
+   "position": 50,
+   "queries": [
+    "ndt nj",
+    "ndt middlesex county",
+    "ndt company new jersey",
+    "ndt level 3 consulting services",
+    "ndt companies new jersey"
+   ]
+  },
+  {
+   "path": "/ndt-consulting-washington",
+   "product": "consulting",
+   "kind": "region",
+   "words": 950,
+   "impressions90": 10,
+   "position": 49,
+   "queries": []
+  },
+  {
+   "path": "/ndt-consulting-alberta",
+   "product": "consulting",
+   "kind": "region",
+   "words": 4732,
+   "impressions90": 146,
+   "position": 38,
+   "queries": [
+    "ndt grande cache",
+    "ndt grande prairie",
+    "ndt edmonton",
+    "ndt companies edmonton",
+    "ndt dawson creek",
+    "non-destructive testing stony plain"
+   ]
+  },
+  {
+   "path": "/ndt-consulting-ontario",
+   "product": "consulting",
+   "kind": "region",
+   "words": 3915,
+   "impressions90": 78,
+   "position": 17,
+   "queries": [
+    "non-destructive testing ontario",
+    "ndt inspection ontario"
+   ]
+  },
+  {
+   "path": "/ndt-consulting-british-columbia",
+   "product": "consulting",
+   "kind": "region",
+   "words": 3872,
+   "impressions90": 65,
+   "position": 15,
+   "queries": [
+    "ndt dawson creek",
+    "ndt consultants",
+    "three leaf ndt"
+   ]
+  }
+ ]
+}

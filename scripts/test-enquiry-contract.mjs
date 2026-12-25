@@ -40,7 +40,7 @@ const cases=[
  ['erp-trial','erp',{lead_type:'erp_trial_request'},'erp_demo_request'],
  ['erp-short','erp',{lead_type:'erp_walkthrough_request'},'erp_demo_request'],
  ['dt-preview','digital-twins',{lead_type:'digital_twin_demo'},'digital_twin_demo_request'],
- ['enquiry-reporting','reporting',{lead_type:'digital_twin_demo'},'digital_twin_demo_request'],
+ ['enquiry-reporting','reporting',{lead_type:'reporting_software_demo'},'reporting_software_demo_request'],
  ['ut-demo','practical-ndt',{lead_type:'ndt_simulation_demo'},'ndt_simulation_demo_request'],
  ['training-pathway','training',{lead_type:'training_enquiry'},'training_enquiry'],
  ['training-pathway','training',{lead_type:'training_enrolment'},'training_enrolment'],

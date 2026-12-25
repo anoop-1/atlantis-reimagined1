@@ -32,6 +32,7 @@ import { lazy, Suspense } from "react";
 import { AuthProvider } from "./context/AuthContext";
 import PublicationBoundary from "./components/PublicationBoundary";
 import GA4EventTracker from "./components/GA4EventTracker";
+import AfterDownloadOffer from "./components/AfterDownloadOffer";
 
 import PageRoutes from "./PageRoutes";
 const PageLoader = () => (
@@ -84,6 +85,7 @@ const App = () => (
                   <GlobalTrainingFees />
                </Suspense>
                <GlobalEnquireCTA />
+               <AfterDownloadOffer />
                <CustomAppNotice />
             </BrowserRouter>
          </TooltipProvider>

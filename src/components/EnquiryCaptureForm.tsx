@@ -257,7 +257,7 @@ const LEAD_TYPE: Record<Props["variant"], string> = {
   consulting: "level3_consultation",
   training: "training_enquiry",
   "3d-scanning": "consultation",
-  reporting: "digital_twin_demo",
+  reporting: "reporting_software_demo",
   lms: "training_enquiry",
   academy: "training_enquiry",
   "practical-ndt": "ndt_simulation_demo",
