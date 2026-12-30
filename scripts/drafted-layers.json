@@ -2649,7 +2649,7 @@
       },
       {
         "q": "What does the Digital Twins platform do that reporting software does not?",
-        "a": "Reporting software produces the record of one examination. The digital twin binds every examination to the asset it describes: thickness readings land on the 3D model at their condition monitoring location, corrosion overlays show wall loss across the surface, and API 580/581 risk tiers and API 579 fitness-for-service workflows run off measured corrosion rates rather than default assumptions. Turnaround planning uses the same model."
+        "a": "Reporting software produces the record of one examination. The digital twin binds every examination to the asset it describes: thickness readings land on the 3D model at their condition monitoring location, corrosion overlays show wall loss across the surface, and corrosion rate and estimated remaining life are calculated from the readings and thickness limits entered rather than default assumptions. Turnaround planning uses the same model."
       },
       {
         "q": "Where does Atlantis NDT deliver in North America?",
@@ -9229,7 +9229,7 @@
       },
       {
         "q": "Can Detroit findings feed our maintenance system?",
-        "a": "Yes. Results can be delivered as notifications or work orders into SAP PM, Oracle eAM, IBM Maximo or ServiceNow, or onto a 3D asset model where remaining life and inspection ranking update as new data arrives."
+        "a": "Yes. Results can be delivered as notifications or work orders into SAP PM, Oracle eAM, IBM Maximo or ServiceNow, or onto a 3D asset model that recalculates corrosion rate and estimated remaining life when new readings are entered."
       },
       {
         "q": "Does Atlantis have premises in Detroit?",

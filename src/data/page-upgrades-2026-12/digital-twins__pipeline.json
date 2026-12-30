@@ -24,7 +24,7 @@
     },
     {
       "q": "Does the model calculate remaining strength or growth?",
-      "a": "No. It displays reported and measured sizes at their location. The operator's engineers assess strength, growth and response times using their own approved methods, and can attach the result as a document on the joint."
+      "a": "It does not calculate remaining strength or anomaly growth. It does calculate a corrosion rate and an estimated remaining life for a wall location from the UT readings, dates and minimum thickness you enter. The operator's engineers review that and assess strength, growth and response times using their own approved methods, and can attach the result as a document on the joint."
     },
     {
       "q": "What if we have no as-built pipe tally?",

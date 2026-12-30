@@ -332,7 +332,7 @@ export const DigitalTwinCityPage: React.FC<DigitalTwinCityPageProps> = ({ citySl
                 </CardHeader>
                 <CardContent>
                   <p className="text-slate-700 mb-4">
-                    The digital twin maps every inspection finding onto the 3D asset and trends CML thickness, corrosion rate, and remaining life over time. Colour-coded condition maps show your NDT teams where degradation is fastest, so resources go to the components that need attention first.
+                    The digital twin maps every inspection finding onto the 3D asset and calculates corrosion rate and an estimated remaining life from the thickness values and dates entered. Colour-coded condition maps show your NDT teams where degradation is fastest, so resources go to the components that need attention first.
                   </p>
                   <p className="text-sm text-slate-600">
                     Result: Better outcomes from every inspection dollar spent.

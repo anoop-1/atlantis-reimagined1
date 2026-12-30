@@ -978,7 +978,7 @@ export const dtCompetitorKnowledge: Record<string, CompetitorKnowledge> = {
       ],
       [
         "Does Atlantis support API 510, 570 and 653 planning the same way?",
-        "Yes, with the difference that next-inspection dates are computed from measured corrosion rates per CML rather than from fixed intervals, and the resulting plan renders spatially on the twin as well as in the inspection schedule."
+        "It supports it. The twin calculates corrosion rate and an estimated remaining life per CML from the measured values you enter; your inspector reviews them and sets the date, and the plan then shows on the twin as well as in the schedule."
       ]
     ]
   },
@@ -1061,7 +1061,7 @@ export const dtCompetitorKnowledge: Record<string, CompetitorKnowledge> = {
       "Reliability strategy tooling - FMEA, criticality and maintenance strategy development sitting close to the work-management system",
       "Sensible default when the primary requirement is maintenance and reliability across a large owned estate rather than inspection-driven integrity"
     ],
-    "whereAtlantisWins": "Atlantis models what SAP APM does not: inspection at CML resolution. Thickness time series per corrosion monitoring location, indications tied to specific welds, corrosion rates and remaining life computed from measured rather than assumed thickness loss, and colour-coded 3D condition maps with full inspection history. It also manages the inspection execution - technician certification currency, instrument calibration traceability, offline field capture, procedure revision control and report provenance - which determines whether the data in any integrity system can be defended in an audit.",
+    "whereAtlantisWins": "Atlantis models what SAP APM does not: inspection at CML resolution. Thickness time series per corrosion monitoring location, indications tied to specific welds, corrosion rates and estimated remaining life computed from the thickness readings your team enters rather than assumed loss, and colour-coded 3D condition maps with full inspection history. It also manages the inspection execution - technician certification currency, instrument calibration traceability, offline field capture, procedure revision control and report provenance - which determines whether the data in any integrity system can be defended in an audit.",
     "ndtGaps": [
       "No CML or TML data model, so thickness trending per location is not native",
       "No structured NDT result model for UT, PAUT, TOFD, RT, MT, PT or ET indications",

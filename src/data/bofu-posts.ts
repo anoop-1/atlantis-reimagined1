@@ -733,7 +733,7 @@ export const BOFU_POSTS: MoneyPage[] = [
       },
       {
         question: 'How does the register relate to a digital twin?',
-        answer: 'The twin is what makes the register spatial rather than tabular: each CML sits at a location on the asset model with its thickness history, computed corrosion rate and governing damage mechanism attached. That changes both trend interpretation and inspection planning, because clustering and spatial pattern become visible in a way a spreadsheet of identifiers never shows.',
+        answer: 'The twin is what makes the register spatial rather than tabular: each CML sits at a location on the asset model with its thickness history, calculated corrosion rate, estimated remaining life (both from the entered readings) and governing damage mechanism attached. That changes both trend interpretation and inspection planning, because clustering and spatial pattern become visible in a way a spreadsheet of identifiers never shows.',
       },
     ],
     [

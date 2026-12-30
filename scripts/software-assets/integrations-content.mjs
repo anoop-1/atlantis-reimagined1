@@ -69,7 +69,7 @@ export const INTEGRATIONS = [
       COMMON_WHAT_ATLANTIS_EXPOSES +
       COMMON_IMPLEMENTATION +
       h2('What this integration does not do') +
-      p('Atlantis does not calculate inspection intervals, corrosion rates or remaining life, and does not perform fitness-for-service assessments (risk-based inspection is offered as a separate remote service). If your SAP landscape uses those outputs, they come from the engineering tools you already use; Atlantis supplies the inspection records they depend on.') +
+      p('The Atlantis ERP does not calculate inspection intervals, corrosion rates or remaining life, and does not perform fitness-for-service assessments (risk-based inspection is offered as a separate remote service). If your SAP landscape uses those outputs, they come from the engineering tools you already use; the ERP supplies the inspection records they depend on. The separate Atlantis Digital Twin does work out a corrosion rate and an estimated remaining life from the values your team enters, for your inspector to review.') +
       COMMON_WHY +
       p(`If SAP is part of your picture, ${demo('SAP PM / S/4HANA')} and bring a sample order and the list of fields your planners need back. See also the <a href="/integrations">integrations overview</a>, the <a href="/erp/apps/ndt-reports">NDT Reports app</a> and <a href="/digital-twin-reporting">Digital Twin Reporting</a>.`),
     faqs: [
@@ -111,7 +111,7 @@ export const INTEGRATIONS = [
       COMMON_WHAT_ATLANTIS_EXPOSES +
       COMMON_IMPLEMENTATION +
       h2('What this integration does not do') +
-      p('Atlantis does not calculate inspection intervals, corrosion rates or remaining life, and does not perform fitness-for-service assessments (risk-based inspection is offered as a separate remote service), so it does not write those values into Maximo job plans or PM records. It supplies the inspection records those processes rely on.') +
+      p('The Atlantis ERP does not calculate inspection intervals, corrosion rates or remaining life, and does not perform fitness-for-service assessments (risk-based inspection is offered as a separate remote service), so it does not write those values into Maximo job plans or PM records. It supplies the inspection records those processes rely on. Corrosion rate and estimated remaining life are available in the Atlantis Digital Twin, a separate product, where they are calculated from the inputs a user enters.') +
       COMMON_WHY +
       p(`If your work arrives as Maximo work orders, ${demo('IBM Maximo')} and bring a sample work order export. See also the <a href="/integrations">integrations overview</a>, the <a href="/erp/apps/ndt-reports">NDT Reports app</a> and the <a href="/erp/apps/certificates">Certificates app</a>.`),
     faqs: [

@@ -48,7 +48,7 @@ const ALL_PRODUCTS: Product[] = [
   {
     href: "/digital-twins",
     title: "NDT Digital Twins",
-    description: "3D asset visualization with live UT thickness heat-maps, RT defect overlay, corrosion-rate and remaining-life trending, predictive maintenance.",
+    description: "3D asset visualization with live UT thickness heat-maps, RT defect overlay, corrosion rate and remaining life calculated from your readings, condition-based maintenance.",
     icon: Cog,
   },
   {

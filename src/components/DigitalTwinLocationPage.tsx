@@ -232,11 +232,11 @@ export default function DigitalTwinLocationPage({ city, country, slug }: Digital
     const faqs = [
         {
             question: `What is a digital twin for NDT inspection in ${city}?`,
-            answer: `A digital twin for NDT inspection is a 3D virtual replica of a physical asset — such as a pressure vessel, storage tank, or pipeline — that is continuously updated with real inspection data from ultrasonic testing, TOFD, phased array, MFL, and other NDT methods. In ${city}, operators use digital twins to visualise the current condition of their assets in real time, track corrosion rates over time, and generate API 510, API 570, or API 653 compliant inspection reports automatically from the data repository.`
+            answer: `A digital twin for NDT inspection is a 3D virtual replica of a physical asset — such as a pressure vessel, storage tank, or pipeline — that is continuously updated with real inspection data from ultrasonic testing, TOFD, phased array, MFL, and other NDT methods. In ${city}, operators use digital twins to visualise the current condition of their assets in real time, calculate corrosion rates from the readings they enter, and generate API 510, API 570 or API 653 inspection reports from the data repository.`
         },
         {
             question: `Which asset types benefit most from digital twin NDT in ${city}?`,
-            answer: `In ${city}, the highest-value applications are ${assets.slice(0, 3).join(", ")}. These asset types accumulate large volumes of inspection data over their service life and benefit enormously from having all historical measurements geo-referenced to a 3D model. Integrity engineers can immediately identify inspection history gaps, compare current readings to baseline thickness values, and generate remaining-life calculations without manually searching paper or PDF reports.`
+            answer: `In ${city}, the highest-value applications are ${assets.slice(0, 3).join(", ")}. These asset types accumulate large volumes of inspection data over their service life and benefit enormously from having all historical measurements geo-referenced to a 3D model. Integrity engineers can immediately identify inspection history gaps, compare current readings to baseline thickness values, and get a remaining-life estimate from the entered values without searching paper or PDF reports.`
         },
         {
             question: "How does the digital twin receive NDT inspection data?",
@@ -614,8 +614,8 @@ export default function DigitalTwinLocationPage({ city, country, slug }: Digital
                                 icon: Monitor,
                                 title: "Analysis & Visualisation",
                                 points: [
-                                    "Automatic corrosion rate calculation",
-                                    "Remaining life projection with confidence intervals",
+                                    "Corrosion rate calculated from entered readings",
+                                    "Remaining life estimate from your thickness limits",
                                     "Thickness trend charts and damage mapping per component",
                                     "Heat maps overlaid on 3D asset model",
                                     "Trend charts per measurement point over time"

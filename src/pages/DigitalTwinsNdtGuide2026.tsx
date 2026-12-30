@@ -12,7 +12,7 @@ import { CheckCircle, ArrowRight, Layers, Database, Eye, Cpu, Activity, Shield }
 const faqs = [
     {
         question: "What is a digital twin in NDT?",
-        answer: "A digital twin in NDT is a live, bidirectionally-connected virtual replica of a physical asset (pressure vessel, pipeline, tank, offshore structure) that fuses 3D geometry, time-series sensor data, inspection history, and predictive models. Unlike a static CAD model, a digital twin updates continuously as new thickness readings, UT scans, ECT data, and corrosion coupons are ingested — so at any moment the twin reflects the current integrity state of the asset and can forecast remaining life."
+        answer: "A digital twin in NDT is a live, bidirectionally-connected virtual replica of a physical asset (pressure vessel, pipeline, tank, offshore structure) that fuses 3D geometry, time-series sensor data, inspection history, and predictive models. Unlike a static CAD model, a digital twin updates continuously as new thickness readings, UT scans, ECT data, and corrosion coupons are ingested — so at any moment the twin reflects the latest inspection data and can estimate remaining life from the readings and thickness limits entered."
     },
     {
         question: "How does a digital twin differ from a 3D model?",
@@ -40,7 +40,7 @@ const maturityStages = [
     { name: "3D Model", level: 0, traits: "Static geometry only. CAD/laser-scan capture. No data flow. Used for clash detection and onboarding.", outcome: "Documentation" },
     { name: "Static Twin", level: 1, traits: "3D + manually-uploaded inspection records. Thickness points pinned to geometry. Refreshed per turnaround.", outcome: "Inspection history visualisation" },
     { name: "Operational Twin", level: 2, traits: "3D + live sensor telemetry + process data. Near-real-time view of wall loss, temperature, vibration. Alerts on threshold breach.", outcome: "Condition monitoring" },
-    { name: "Predictive Twin", level: 3, traits: "Operational twin + physics-based and ML damage models. Forecasts remaining life from measured corrosion rates, projects next-inspection dates, flags emerging damage mechanisms.", outcome: "Predictive maintenance" },
+    { name: "Predictive Twin", level: 3, traits: "Operational twin + physics-based and ML damage models. Estimates remaining life from entered readings and measured corrosion rates, flags emerging damage mechanisms, leaves the interval to the inspector.", outcome: "Predictive maintenance" },
     { name: "Autonomous Twin", level: 4, traits: "Predictive twin + closed-loop control. Twin drives inspection scheduling, work orders, and process adjustments automatically with human-in-the-loop approval.", outcome: "Autonomous integrity management" }
 ];
 

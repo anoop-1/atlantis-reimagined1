@@ -311,9 +311,13 @@
       "h2": "Inspection data management on a 3D model: IDMS, CMLs and where a digital twin fits",
       "intro": [
         "Searches for corrosion monitoring software or an inspection data management system usually mean the same thing. An inspection data management system (IDMS) is the database of record for an asset integrity programme: equipment, corrosion loops, condition monitoring locations (CMLs), readings, inspection plans and due dates. Mature IDMS and asset performance management suites such as MISTRAS PCMS, Cenosco IMS, Antea and GE Vernova APM (which includes the former Meridium and Predix APM products) add risk-based inspection to API 580 and 581 and wider mechanical integrity workflows.",
-        "An asset integrity digital twin for oil and gas does a different job: it places the inspection data on the 3D asset, so a reviewer sees where wall loss is, not just a table of numbers. Atlantis is that 3D inspection data and reporting layer. It is not an RBI or fitness-for-service engine, and it can sit beside an existing IDMS."
+        "An asset integrity digital twin for oil and gas does a different job: it places the inspection data on the 3D asset, so a reviewer sees where wall loss is, not just a table of numbers. Atlantis is that 3D inspection data and reporting layer, and it also calculates corrosion rate and an estimated remaining life from the values you enter. It is not an RBI or fitness-for-service engine, and it can sit beside an existing IDMS."
       ],
       "points": [
+        [
+          "Corrosion rate and remaining life, calculated",
+          "Enter the thickness readings, the dates they were taken and the nominal and minimum thickness, and the twin calculates the corrosion rate and gives a remaining life assessment for that location. Change an input and the result changes with it. Your inspector or engineer reviews the figures and sets the inspection interval."
+        ],
         [
           "CML management on the model",
           "Each CML is placed on the 3D model with its readings across campaigns, its long-term and short-term corrosion rates, and remaining life to t-min (Tmin, the minimum required thickness)."
@@ -341,6 +345,10 @@
       ],
       "faq": [
         {
+          "q": "Does the Atlantis Digital Twin calculate corrosion rate and remaining life?",
+          "a": "Yes. It calculates both from the input parameters you enter, such as readings, dates, nominal thickness and minimum thickness. The remaining life is an estimate that depends on those inputs, so the owner's inspector or engineer checks it before it is used in an inspection plan."
+        },
+        {
           "q": "What is a CML?",
           "a": "A condition monitoring location: a designated point or area on equipment where thickness or another condition is measured at each inspection, so corrosion rate and remaining life can be tracked. TML, thickness measurement location, is the older name."
         },
@@ -365,12 +373,16 @@
       ],
       "points": [
         [
+          "Built-in corrosion rate calculation",
+          "Type in or upload thickness readings with their dates, set the nominal and minimum thickness, and the software calculates corrosion rate and an estimated remaining life for each location. There is no separate spreadsheet to keep in step with the report."
+        ],
+        [
           "Thickness monitoring",
-          "UT readings at each CML across campaigns, with corrosion rate, remaining life and the next look-again date shown on the asset."
+          "UT readings at each CML across campaigns, with the calculated corrosion rate and estimated remaining life shown on the asset."
         ],
         [
           "Inspection due dates",
-          "Locations approaching their minimum thickness or due date stand out on the model, so planning starts from the asset rather than a spreadsheet."
+          "Locations approaching their minimum thickness or the due date your inspector has set stand out on the model, so planning starts from the asset rather than a spreadsheet."
         ],
         [
           "Audit trail",
@@ -387,8 +399,12 @@
       ],
       "faq": [
         {
+          "q": "What do I need to enter to get a corrosion rate and a remaining life assessment?",
+          "a": "At least two dated thickness readings at the same location, or a nominal thickness with an in-service date, plus the minimum required thickness. The software calculates the rate and the estimated remaining life from those inputs; your inspector reviews the result and decides when to inspect next."
+        },
+        {
           "q": "How is remaining life calculated for a CML?",
-          "a": "Remaining life is the actual thickness minus the required thickness, divided by the governing corrosion rate, usually the higher of the long-term and short-term rates. The inspector decides which rate reflects current conditions; the free interval calculator on this site shows the arithmetic."
+          "a": "Remaining life is the actual thickness minus the required thickness, divided by the governing corrosion rate, usually the higher of the long-term and short-term rates. The twin does this arithmetic from the readings, dates and thickness limits you enter. The inspector decides which rate reflects current conditions; the free interval calculator on this site shows the same steps."
         },
         {
           "q": "Is this digital twin reporting software standalone, or does it need the ERP?",

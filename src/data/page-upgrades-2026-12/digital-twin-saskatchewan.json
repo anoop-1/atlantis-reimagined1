@@ -27,7 +27,7 @@
     },
     {
       "q": "Can a digital twin calculate our risk-based intervals?",
-      "a": "No. Atlantis software displays readings, dates and documents that people have approved. It calculates no risk and no interval. If you want a risk study, that is a separate remote service with a written basis and an engineer's judgment, and your own team approves the outcome."
+      "a": "No. From the readings, dates and limits you enter, the twin calculates corrosion rate and an estimated remaining life. It calculates no risk and no interval; your inspector sets those after reviewing the figures. If you want a risk study, that is a separate remote service with a written basis and an engineer's judgment, and your own team approves the outcome."
     },
     {
       "q": "Does a twin help with ammonia refrigeration plants?",

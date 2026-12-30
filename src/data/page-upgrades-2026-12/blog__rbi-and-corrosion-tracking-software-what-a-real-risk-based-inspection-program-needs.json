@@ -12,7 +12,7 @@
     },
     {
       "q": "Does the Atlantis ERP or digital twin calculate RBI?",
-      "a": "No. The ERP manages jobs, reports, certificates and equipment records for inspection companies. Digital Twin Reporting displays readings against their location. Neither calculates risk or inspection intervals. Atlantis provides RBI as a remote study carried out by people."
+      "a": "No. The ERP manages jobs, reports, certificates and equipment records for inspection companies. Digital Twin Reporting shows readings at their location and calculates corrosion rate and estimated remaining life from the thickness values and dates a user enters. Neither calculates risk or inspection intervals. Atlantis provides RBI as a remote study carried out by people."
     },
     {
       "q": "Is there official API 581 software?",

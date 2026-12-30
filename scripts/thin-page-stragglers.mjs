@@ -65,7 +65,7 @@ export const STRAGGLER_CONTENT = {
       <h2>What the twin then makes possible</h2>
       <ul>
         <li>Damage mechanisms assigned per API RP 571 against actual process service, so inspection targets what is credible for that circuit instead of applying uniform coverage everywhere.</li>
-        <li>Corrosion rates calculated from measured readings rather than defaults, ready to export to your RBI software — which changes which equipment is genuinely flagged.</li>
+        <li>Corrosion rate and estimated remaining life calculated from the readings and limits you enter rather than defaults — which changes which equipment is genuinely flagged.</li>
         <li>The stored thickness grid rendered spatially, giving your fitness-for-service engineers the measured data in one place.</li>
         <li>Spatial pattern recognition: clustering of wall loss that is invisible in a table of identifiers is obvious on a model.</li>
       </ul>
@@ -99,7 +99,7 @@ export const STRAGGLER_CONTENT = {
 
   '/digital-twin-vs-3d-model-ndt': {
     h: 'The distinction that actually matters',
-    body: `<p>A 3D model is geometry. A digital twin is geometry plus live condition data plus the rules that interpret it. The practical test is simple: does the thing change when new inspection data arrives? A model does not. A twin recomputes corrosion rates, shifts remaining life and re-ranks risk.</p>
+    body: `<p>A 3D model is geometry. A digital twin is geometry plus live condition data plus the rules that interpret it. The practical test is simple: does the thing change when new inspection data arrives? A model does not. A twin recalculates corrosion rate and estimated remaining life from the readings you add.</p>
       <h2>Where each is the right answer</h2>
       <ul>
         <li><strong>A 3D model or point cloud</strong> is right for as-built capture, dimensional control, clash detection, turnaround scoping and reverse engineering. It is a snapshot, and a snapshot is exactly what those tasks need.</li>

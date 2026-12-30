@@ -34868,7 +34868,7 @@
       {
         "heading": "Where Atlantis fits, and where it does not",
         "paragraphs": [
-          "Atlantis builds the inspection management layer — asset and circuit register, CML and TML registry, thickness history, corrosion rate and remaining life calculation, interval derivation against API 510, 570 and 653, recommendation tracking and audit-ready records — with the reporting layer and a digital twin that overlays inspection history onto the asset geometry rather than leaving it in tables.",
+          "Atlantis builds the inspection management layer — asset and circuit register, CML and TML registry, thickness history, recommendation tracking and audit-ready records — with the reporting layer and a digital twin that overlays inspection history onto the asset geometry and calculates corrosion rate and an estimated remaining life from the values entered. The interval under API 510, 570 or 653 stays with your inspector.",
           "What distinguishes the offer is not a feature. It is that the procedures and the written practice underneath the data are authored and approved by an ASNT Level III, so the calculation basis and the technique that produced the readings are defensible together. Most software vendors in this category cannot review the inspection that generated the number they are storing.",
           "Atlantis is not a PSM auditor, and its API 510, 570, 580 and 653 exam-prep courses are sold separately from the software. Where a programme needs an independent view of whether its data supports its intervals, that is a report-validation and Level III review engagement, separate from the software. Request a demo or a consultation to scope either."
         ]
