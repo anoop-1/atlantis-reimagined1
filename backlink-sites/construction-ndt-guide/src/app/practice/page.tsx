@@ -8,29 +8,29 @@ const hub = {
   "intro": "Find reinforcement, map a deteriorating deck, look for voids around post-tensioning, judge a structure after fire or check a bolted connection. Each guide says what the method measures directly and what still needs a core or an engineer.",
   "items": [
     {
-      "href": "/practice/bridge-deck-deterioration-mapping-methods",
-      "title": "Bridge Deck Deterioration Mapping: Methods That Actually Work",
-      "description": "A field-oriented walkthrough of bridge deck NDT for structural inspectors, with decision matrices, code references, and the documentation auditors actually..."
-    },
-    {
       "href": "/practice/gpr-vs-rebar-locator-when-which",
-      "title": "GPR vs Rebar Locator: When Each One Earns the Hourly Rate",
-      "description": "Working notes for structural inspectors on GPR rebar: how to choose the technique, document the decision, and survive the next audit."
-    },
-    {
-      "href": "/practice/high-strength-bolt-inspection-on-structural-connections",
-      "title": "High-Strength Bolt Inspection on Structural Connections",
-      "description": "High-Strength Bolt Inspection on Structural Connections explained for structural inspectors — covering high strength bolt, common pitfalls, and the data yo..."
+      "title": "GPR or rebar locator: which one for which concrete scanning job",
+      "description": "When a cover meter is enough, when ground penetrating radar is needed, and when to use both before coring, drilling or checking cover on concrete."
     },
     {
       "href": "/practice/post-fire-concrete-inspection-strategy",
-      "title": "Post-Fire Concrete Inspection Strategy: From Visual Through to Coring",
-      "description": "Working notes for structural inspectors on fire damage concrete: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Inspecting concrete after a fire: from first entry to repair depth",
+      "description": "How to inspect concrete after a fire: making it safe, zoning the damage, reading colour, using hammer and velocity tests, and coring for depth."
+    },
+    {
+      "href": "/practice/high-strength-bolt-inspection-on-structural-connections",
+      "title": "Inspecting high-strength bolts in structural steel connections",
+      "description": "What to check before, during and after tightening high-strength structural bolts, by joint type and tightening method, and what a torque check cannot prove."
     },
     {
       "href": "/practice/post-tensioned-cable-inspection-impact-echo-and-ut",
-      "title": "Post-Tensioned Cable Inspection: Impact-Echo and UT Strategies",
-      "description": "Practical guide for structural inspectors: how to apply post tensioned cable in real inspection work, what auditors expect, and where most programs fall sh..."
+      "title": "Inspecting post-tensioned tendons with impact-echo and ultrasonics",
+      "description": "What impact-echo and ultrasonic testing can show about grout voids and strand in post-tensioned concrete, what they miss, and when to open the duct."
+    },
+    {
+      "href": "/practice/bridge-deck-deterioration-mapping-methods",
+      "title": "Mapping bridge deck deterioration: methods, grids and repair areas",
+      "description": "How to map delamination, corrosion activity and poor concrete on a bridge deck, set the grid, overlay the maps and turn them into repair areas."
     }
   ]
 };

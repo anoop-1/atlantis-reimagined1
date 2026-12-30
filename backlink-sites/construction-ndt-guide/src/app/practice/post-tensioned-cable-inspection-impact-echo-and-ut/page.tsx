@@ -1,141 +1,110 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "construction-ndt-guide",
+  "path": "/practice/post-tensioned-cable-inspection-impact-echo-and-ut",
+  "title": "Post-Tensioned Tendon Inspection: Impact-Echo and UT Limits",
+  "description": "What impact-echo and ultrasonic testing can show about grout voids and strand in post-tensioned concrete, what they miss, and when to open the duct.",
+  "h1": "Inspecting post-tensioned tendons with impact-echo and ultrasonics",
+  "summary": "Impact-echo and low-frequency ultrasonic imaging can point to likely grout voids in internal ducts when the duct is shallow, the wall is accessible and the duct position is known. Neither shows strand corrosion or measures tendon force. Treat them as a way to choose where to open the duct, and give anchorages and high points first priority because that is where voids collect.",
+  "offer": "consulting",
+  "handoff": "Seek independent technical support when a procedure must be written around a mock-up, when results will decide where stressed tendons are opened, or when a contractor’s void report needs a second reading.",
+  "sections": [
+    {
+      "heading": "The short answer for an owner with suspect grout",
+      "html": "\u003cp>If you own or maintain a post-tensioned bridge or building and someone has raised doubts about the tendons, the task is not to \"scan the cables\". It is to find the few places where the steel is most likely to be unprotected, and look at them safely. Non-destructive testing narrows the search. Direct viewing through a small opening settles it.\u003c/p>\u003cp>Start with the tendon type, because it decides which test has any chance.\u003c/p>\u003ctable>\u003ccaption>Tendon type decides the test\u003c/caption>\u003cthead>\u003ctr>\u003cth>Tendon type\u003c/th>\u003cth>Protection\u003c/th>\u003cth>Tests with a realistic role\u003c/th>\u003cth>Main blind spot\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Internal bonded, metal duct\u003c/td>\u003ctd>Cement grout inside a corrugated steel duct\u003c/td>\u003ctd>Impact-echo, ultrasonic shear-wave imaging, magnetic methods in some layouts\u003c/td>\u003ctd>Radar stops at the metal duct\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Internal bonded, plastic duct\u003c/td>\u003ctd>Cement grout inside a plastic duct\u003c/td>\u003ctd>Impact-echo with caution, ultrasonic imaging, radar\u003c/td>\u003ctd>Debonding of the smooth duct looks like a void\u003c/td>\u003c/tr>\u003ctr>\u003ctd>External, in a plastic pipe inside a box girder\u003c/td>\u003ctd>Grout or wax in an exposed pipe\u003c/td>\u003ctd>Visual, sounding, ultrasonics on the pipe, magnetic flux methods\u003c/td>\u003ctd>Deviator blocks and anchor zones\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Unbonded single strand in slabs\u003c/td>\u003ctd>Grease and plastic sheath\u003c/td>\u003ctd>Exposure at anchors, visual, engineer-directed checks of the strand\u003c/td>\u003ctd>No grout exists, so a void survey has no meaning\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The last row matters for parking structures and flat slabs. Many are unbonded, and an impact-echo survey for grout voids would answer a question that does not apply.\u003c/p>"
+    },
+    {
+      "heading": "Where the voids and the corrosion sit",
+      "html": "\u003cp>Grout is pumped in as a liquid. Air rises, and so does bleed water, which separates from the cement before it sets. Both collect at the top of the tendon profile. Later the water may be absorbed or drain away, leaving an empty pocket with bare strand inside.\u003c/p>\u003cul>\u003cli>\u003cstrong>Crests over piers.\u003c/strong> The high point of a draped tendon, and a little to the downhill side.\u003c/li>\u003cli>\u003cstrong>Anchorages.\u003c/strong> Behind the anchor plate and in the trumpet, especially at the higher end.\u003c/li>\u003cli>\u003cstrong>Vents and grout ports.\u003c/strong> Poorly sealed ones become a route for salt water.\u003c/li>\u003cli>\u003cstrong>Segment joints.\u003c/strong> Dry or poorly glued joints can let water reach the duct.\u003c/li>\u003cli>\u003cstrong>Deviators.\u003c/strong> On external tendons, the pipe passes through concrete here and cannot be seen.\u003c/li>\u003c/ul>\u003cp>A void is not the same as corrosion. A dry, sealed pocket may leave the strand bright for decades. The reverse also holds: a full duct can hide corrosion where the grout is soft, segregated or contaminated with chloride. A test that finds only voids will pass that second duct.\u003c/p>"
+    },
+    {
+      "heading": "How impact-echo reads a duct",
+      "html": "\u003cp>A light strike sends a compression wave into the concrete. The wave reflects between the test surface and whatever lies behind it, and the repeated echo appears as a peak in the frequency spectrum. A solid wall gives one peak. Air reflects the wave with a change of sign, and steel or dense grouted strand reflects it without one, so the formulas differ by a factor of two.\u003c/p>\u003ctable>\u003ccaption>Example: expected peaks for a 250 mm web, duct face 100 mm deep, wave speed 4,000 m/s (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Condition\u003c/th>\u003cth>Formula\u003c/th>\u003cth>Expected peak\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Solid web, no duct\u003c/td>\u003ctd>0.96 × 4,000 ÷ (2 × 0.250)\u003c/td>\u003ctd>7.7 kHz\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Empty duct (air boundary)\u003c/td>\u003ctd>0.96 × 4,000 ÷ (2 × 0.100)\u003c/td>\u003ctd>19.2 kHz\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Grouted duct with strand near the face (stiff boundary)\u003c/td>\u003ctd>0.96 × 4,000 ÷ (4 × 0.100)\u003c/td>\u003ctd>9.6 kHz\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Voided duct, wave forced around it\u003c/td>\u003ctd>Not a formula: compare with the solid web\u003c/td>\u003ctd>Thickness peak shifts lower, for example 7.2 kHz\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>In practice the shift is often the most dependable sign. A drop from 7.7 to 7.2 kHz is about 6 per cent. An apparent wall thickness of 267 mm where the drawing and a sound area both say 250 mm deserves attention. But a thicker web, a slower mix or a nearby edge can produce the same shift, so the reference reading must come from the same pour, close by and away from ducts.\u003c/p>"
+    },
+    {
+      "heading": "Conditions that defeat impact-echo",
+      "html": "\u003cul>\u003cli>\u003cstrong>Small or deep ducts.\u003c/strong> The reflector has to be wide compared with its depth. A narrow duct in a thick section returns little.\u003c/li>\u003cli>\u003cstrong>Partial voids.\u003c/strong> A crescent of air at the top of a duct faces upward. Tested from the side of a web, it presents almost no width to the wave.\u003c/li>\u003cli>\u003cstrong>Two ducts, one behind another.\u003c/strong> The near one hides the far one.\u003c/li>\u003cli>\u003cstrong>Plastic ducts.\u003c/strong> If the grout has shrunk away from the wall by a hair, the wave stops there and the duct reads as empty though it is full.\u003c/li>\u003cli>\u003cstrong>Congested anchor zones.\u003c/strong> Spirals, plates and changing geometry create many echoes. These are also the areas you most want to test.\u003c/li>\u003cli>\u003cstrong>Rough or curved surfaces.\u003c/strong> Poor transducer contact and edge reflections add false peaks.\u003c/li>\u003c/ul>\u003cp>For these reasons a sound result should be worded as \"no indication of a full-section void at the tested points\". It should not say the tendon is fully grouted.\u003c/p>"
+    },
+    {
+      "heading": "What ultrasonic testing adds",
+      "html": "\u003cp>Ordinary weld-testing frequencies die out quickly in concrete because the aggregate scatters them. Concrete instruments use tens of kilohertz. Three quite different techniques share the name \"UT\", and the scope should say which one is meant.\u003c/p>\u003ctable>\u003ccaption>Three ultrasonic techniques and their place on a tendon job\u003c/caption>\u003cthead>\u003ctr>\u003cth>Technique\u003c/th>\u003cth>Set-up\u003c/th>\u003cth>Useful for\u003c/th>\u003cth>Not useful for\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Pulse velocity through the web\u003c/td>\u003ctd>Transmitter and receiver on opposite faces\u003c/td>\u003ctd>Finding a slower path at a voided section, quality of surrounding concrete\u003c/td>\u003ctd>Depth or shape of the void\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Shear-wave array imaging\u003c/td>\u003ctd>Array of dry-contact probes on one face, moved along a grid\u003c/td>\u003ctd>A cross-section picture showing ducts, back wall and strong reflectors\u003c/td>\u003ctd>Reading the strand condition; seeing behind the first duct\u003c/td>\u003c/tr>\u003ctr>\u003ctd>High-frequency test from the strand end\u003c/td>\u003ctd>Probe on the cut wire or bar end at the anchor\u003c/td>\u003ctd>Breaks or heavy loss close to the anchorage, mainly in solid bars\u003c/td>\u003ctd>Long lengths of grouted seven-wire strand\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Shear waves do not travel in air or in water, so an array image cannot by itself tell a dry void from a wet one. In array images the phase of the echo can help to separate an air-backed reflector from a steel-backed one. That judgement needs a mock-up or a duct of known condition on the same structure.\u003c/p>\u003cp>Testing from the strand end is limited by physics. In a seven-wire strand held in grout, energy leaks out along the length, so the useful distance is short. A solid high-strength bar behaves better. General background sits on the page about \u003ca href=\"/methods\">ultrasonic pulse velocity\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "A working sequence for one tendon group",
+      "html": "\u003col>\u003cli>Collect the stressing records, grout logs, tendon profile and drainage history. A grout log that shows lower volume than the duct needs is stronger evidence than any scan.\u003c/li>\u003cli>Walk the structure. Look for rust stains, wet joints, white deposits, cracks along the duct line and broken vent caps.\u003c/li>\u003cli>Locate the ducts with radar and mark their centre lines. Testing a point 60 mm off the duct proves nothing.\u003c/li>\u003cli>Set the reference: at least one location of solid concrete and, if possible, one duct that will be opened regardless of the scan.\u003c/li>\u003cli>Test at close centres along the crest and anchor regions, then at wider centres elsewhere. Record every point, including poor signals.\u003c/li>\u003cli>Rank the locations as probable void, uncertain or no indication.\u003c/li>\u003cli>Have the engineer choose openings from all three ranks. Opening only the bad ones will never reveal how many voids the test missed.\u003c/li>\u003cli>Inspect with a borescope, sample the grout, note moisture and photograph the strand.\u003c/li>\u003cli>Seal the opening with a material and method the engineer has approved, the same day where possible.\u003c/li>\u003c/ol>\u003cp>Drilling into a duct with stressed strand is hazardous. A nicked wire can break, and an unbonded tendon can release energy along its whole length. The engineer sets the drilling method, the depth stop and the exclusion zone. This is not a task for a general coring crew.\u003c/p>"
+    },
+    {
+      "heading": "Score the survey against the openings",
+      "html": "\u003cp>Suppose 20 locations were opened after testing. The table shows how the counts turn into statements an owner can use.\u003c/p>\u003ctable>\u003ccaption>Example: checking test calls at 20 opened locations (invented figures, for illustration)\u003c/caption>\u003cthead>\u003ctr>\u003cth>\u003c/th>\u003cth>Void found\u003c/th>\u003cth>No void found\u003c/th>\u003cth>Total\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Test called a void\u003c/td>\u003ctd>7\u003c/td>\u003ctd>3\u003c/td>\u003ctd>10\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Test called no void\u003c/td>\u003ctd>2\u003c/td>\u003ctd>8\u003c/td>\u003ctd>10\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Total\u003c/td>\u003ctd>9\u003c/td>\u003ctd>11\u003c/td>\u003ctd>20\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The test found 7 of 9 real voids, or 78 per cent. Of its 10 void calls, 7 were right, or 70 per cent. It missed 2 of the 10 locations it had passed. With numbers this small the true rates could be a good deal better or worse, and they apply only to this duct type and depth. Even so, they tell the owner more than \"the survey was successful\".\u003c/p>\u003cp>Set the acceptance of the method before the work starts. If missing one void in five is not tolerable at the anchorages, plan to open all the anchorages and use testing for the free length.\u003c/p>"
+    },
+    {
+      "heading": "Finding strand corrosion and broken wires",
+      "html": "\u003cp>Voids are only half the question. For the steel itself other tools apply, and each has narrow conditions. Magnetic flux leakage magnetises the strand and looks for field escaping at a break or section loss. It suits external tendons and shallow internal ones; ordinary reinforcement between the sensor and the tendon confuses it. Acoustic monitoring listens for wire breaks as they happen, so it reports the future, not the past. Half-cell readings do not reach strand enclosed in a metal or plastic duct.\u003c/p>\u003cp>Remaining force is a different matter again. On a free length of external tendon, an engineer can estimate it from vibration frequency. On a bonded internal tendon there is no simple field test, and the structural engineer has to reason from strand condition, cracking and deflection. Decisions about capacity, load limits or strengthening belong to that engineer.\u003c/p>"
+    },
+    {
+      "heading": "What the record needs",
+      "html": "\u003cul>\u003cli>Tendon number, span, distance from a named anchorage and the web face tested.\u003c/li>\u003cli>Duct material, measured cover to the duct and how it was measured.\u003c/li>\u003cli>Impactor or probe type, frequency range, wave speed and the reference location.\u003c/li>\u003cli>Raw waveforms, not only the coloured plot.\u003c/li>\u003cli>The call for each point, including \"no usable signal\".\u003c/li>\u003cli>For each opening: photograph, void length seen, water present, grout texture, strand corrosion graded on the scale named by the engineer.\u003c/li>\u003cli>Sealing material, date and the person who checked it.\u003c/li>\u003c/ul>\u003cp>Give each opening a permanent number and mark it on the as-built drawing. The next inspector will want to look in the same place. For how these surveys sit within a full bridge programme, see \u003ca href=\"/structural\">bridge NDT\u003c/a>.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can impact-echo detect voids in plastic ducts?",
+      "a": "Sometimes, but with more false calls than in metal ducts. A tiny gap between duct and grout reflects the wave like an empty duct. Calibrate on a duct that will be opened and report the uncertainty."
+    },
+    {
+      "q": "Can GPR see inside a post-tensioning duct?",
+      "a": "Not through a metal duct, which reflects the radio pulse completely. With a plastic duct radar may show the strand or changes inside, depending on depth and the bars above. Its main job is to locate the duct."
+    },
+    {
+      "q": "Does a grout void mean the tendon must be replaced?",
+      "a": "No. It means the strand there may lack protection. The engineer looks at moisture, chloride, strand condition and the extent of the void before choosing regrouting, monitoring or a structural remedy."
+    },
+    {
+      "q": "Can ultrasonic testing measure tension in a tendon?",
+      "a": "Not in ordinary field conditions for grouted strand. External tendons can be assessed by vibration methods, and new stressing is checked by jack pressure and elongation."
+    },
+    {
+      "q": "How are unbonded slab tendons inspected?",
+      "a": "By reviewing water entry, checking anchor pockets, exposing the sheath at selected points and examining the strand under engineer control. Grout void testing does not apply because the strand sits in grease."
+    },
+    {
+      "q": "Which part of the bridge should be tested first?",
+      "a": "High points of the profile and the anchorages, followed by vents, segment joints and any place with staining or past leakage. A uniform grid across the whole structure spreads effort too thin."
+    }
+  ],
+  "related": [
+    "/structural",
+    "/methods",
+    "/practice/gpr-vs-rebar-locator-when-which"
+  ],
+  "references": [
+    {
+      "label": "Florida Department of Transportation, structures manuals: NDT methods",
+      "url": "https://www.fdot.gov/docs/default-source/content-docs/structures/manuals/NDTMethods.pdf"
+    },
+    {
+      "label": "NCHRP Research Report 848: capabilities and limitations of NDE methods for post-tensioning and stay cables",
+      "url": "https://www.nap.edu/read/24779/chapter/6"
+    },
+    {
+      "label": "Texas A&M University: Jones thesis, 2015",
+      "url": "https://oaktrust.library.tamu.edu/bitstream/1969.1/187473/1/JONES-THESIS-2015.pdf"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Post-Tensioned Cable Inspection: Impact-Echo and UT Strategies",
-  description: "Practical guide for structural inspectors: how to apply post tensioned cable in real inspection work, what auditors expect, and where most programs fall sh...",
-  keywords: ["post tensioned cable","impact echo","PT tendon NDT","bridge cable inspection"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://construction-ndt-guide.vercel.app/practice/post-tensioned-cable-inspection-impact-echo-and-ut" },
-  openGraph: {
-    title: "Post-Tensioned Cable Inspection: Impact-Echo and UT Strategies",
-    description: "Practical guide for structural inspectors: how to apply post tensioned cable in real inspection work, what auditors expect, and where most programs fall sh...",
-    type: 'article',
-    url: "https://construction-ndt-guide.vercel.app/practice/post-tensioned-cable-inspection-impact-echo-and-ut",
-    siteName: "Construction NDT Guide",
-    locale: 'en_US',
-    publishedTime: "2025-11-12T00:00:00.000Z",
-    modifiedTime: "2025-11-12T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://construction-ndt-guide.vercel.app/practice/post-tensioned-cable-inspection-impact-echo-and-ut", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Post-Tensioned Cable Inspection: Impact-Echo and UT Strategies",
-  "description": "Practical guide for structural inspectors: how to apply post tensioned cable in real inspection work, what auditors expect, and where most programs fall sh...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://construction-ndt-guide.vercel.app"
-  },
-  "datePublished": "2025-11-12T00:00:00.000Z",
-  "dateModified": "2025-11-12T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://construction-ndt-guide.vercel.app/practice/post-tensioned-cable-inspection-impact-echo-and-ut"
-  },
-  "keywords": "post tensioned cable, impact echo, PT tendon NDT, bridge cable inspection"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/practice" className="hover:underline">practice</a>
-        <span> / </span>
-        <span>Post-Tensioned Cable Inspection: Impact-Echo and UT Strategies</span>
-      </nav>
-      <h1>Post-Tensioned Cable Inspection: Impact-Echo and UT Strategies</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions structural inspectors, concrete QC engineers, infrastructure QA need to make when working on construction & infrastructure NDT. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of post tensioned cable that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any structural inspectors how often post tensioned cable drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most post tensioned cable programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Weld population</th><td>Can the bidder match the requested examination to the same weld list used by the project?</td></tr><tr><th>Extent and access</th><td>What happens if the actual access or weld population differs from the RFQ?</td></tr><tr><th>Reporting and changes</th><td>How will the buyer distinguish planned examinations from approved variations?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to post tensioned cable usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible post tensioned cable report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of post tensioned cable should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize post tensioned cable in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/manufacturing-ndt-inspection-companies-doha" rel="noopener">the manufacturing ndt inspection companies doha resource on Atlantis NDT</a> to align their practice with what is already published in the wider community.</p><h3>How post tensioned cable fits into the bigger picture</h3>
-<p>It is easy to study post tensioned cable as an isolated subject — most courses do exactly that — but the engineering value only appears when you place post tensioned cable alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.api.org/products-and-services/individual-certification-programs" rel="noopener nofollow">the API individual certification program overview</a> to align their practice with what is already published in the wider community. For most structural inspectors the question is not "what is post tensioned cable?" but "where does post tensioned cable sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in post tensioned cable, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on impact echo</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>bridge cable inspection engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in post tensioned cable usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How impact echo fits into the bigger picture</h3>
-<p>It is easy to study impact echo as an isolated subject — most courses do exactly that — but the engineering value only appears when you place impact echo alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.api.org/products-and-services/individual-certification-programs" rel="noopener nofollow">the API individual certification program overview</a> to align their practice with what is already published in the wider community. For most structural inspectors the question is not "what is impact echo?" but "where does impact echo sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in impact echo, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on PT tendon NDT</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>post tensioned cable engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in impact echo usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-
-<h2>Related on Construction NDT Guide</h2>
-<ul>
-<li><a href="/practice/gpr-vs-rebar-locator-when-which">GPR vs Rebar Locator: When Each One Earns the Hourly Rate</a></li>
-<li><a href="/practice/post-fire-concrete-inspection-strategy">Concrete Strength: Rebound Hammer vs Ultrasonic Pulse Velocity</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

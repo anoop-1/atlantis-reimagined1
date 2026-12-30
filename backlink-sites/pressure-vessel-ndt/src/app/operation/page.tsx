@@ -8,29 +8,29 @@ const hub = {
   "intro": "Where to measure, when to open the vessel, how to examine nozzles and what can be done on stream. The guides are for owners and inspection engineers working under a pressure vessel code.",
   "items": [
     {
-      "href": "/operation/api-510-internal-vs-external-inspection-decision",
-      "title": "API 510 Internal vs External Inspection: Choosing the Right Approach",
-      "description": "API 510 Internal vs External Inspection explained for API 510 inspectors — covering API 510 internal inspection, common pitfalls, and the data your audit p..."
-    },
-    {
       "href": "/operation/corrosion-monitoring-locations-cml-selection-guide",
-      "title": "Corrosion Monitoring Locations (CMLs): A Selection Guide for Pressure Vessels",
-      "description": "Working notes for API 510 inspectors on CML selection: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Choosing condition monitoring locations on a pressure vessel",
+      "description": "How to place condition monitoring locations on a pressure vessel: zones, point density, grids, repeatable readings, corrosion rates and when to drop points."
     },
     {
       "href": "/operation/low-temperature-vessel-impact-test-requirements",
-      "title": "Low-Temperature Vessel Impact Test Requirements: ASME UCS-66 Walkthrough",
-      "description": "Low-Temperature Vessel Impact Test Requirements explained for API 510 inspectors — covering UCS-66, common pitfalls, and the data your audit packet needs."
+      "title": "Impact test requirements for low-temperature pressure vessels",
+      "description": "How to tell whether a carbon steel pressure vessel needs Charpy impact tests: MDMT, UCS-66 curves, exemptions, thickness, test plates and checks in service."
     },
     {
-      "href": "/operation/on-stream-inspection-with-pulsed-eddy-current",
-      "title": "On-Stream Vessel Inspection With Pulsed Eddy Current: Where It Actually Works",
-      "description": "On-Stream Vessel Inspection With Pulsed Eddy Current explained for API 510 inspectors — covering pulsed eddy current, common pitfalls, and the data your au..."
+      "href": "/operation/api-510-internal-vs-external-inspection-decision",
+      "title": "Internal, on-stream or external: the API 510 decision",
+      "description": "When API 510 calls for an internal inspection, when an on-stream inspection can replace it, and how to record the decision, with two worked interval examples."
     },
     {
       "href": "/operation/pressure-vessel-nozzle-weld-inspection-deep-dive",
-      "title": "Pressure Vessel Nozzle Weld Inspection: A Practical Deep Dive",
-      "description": "Working notes for API 510 inspectors on nozzle weld: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Nozzle weld inspection on in-service pressure vessels",
+      "description": "Nozzle weld inspection explained for in-service vessels: set-on and set-in joints, repads, crack sites, UT beam geometry, MT and PT, and coverage records."
+    },
+    {
+      "href": "/operation/on-stream-inspection-with-pulsed-eddy-current",
+      "title": "On-stream vessel inspection with pulsed eddy current",
+      "description": "How pulsed eddy current screens insulated vessels in service: averaging area, lift-off, grid set-up, what it misses, what to report and when to use UT."
     }
   ]
 };

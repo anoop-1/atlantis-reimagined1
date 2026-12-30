@@ -42,7 +42,7 @@ export const resources = [
   },
   {
     "href": "/practice/bridge-deck-deterioration-mapping-methods",
-    "title": "Bridge Deck Deterioration Mapping: Methods That Actually Work",
+    "title": "Mapping bridge deck deterioration: methods, grids and repair areas",
     "group": "Subject resources"
   },
   {
@@ -52,12 +52,12 @@ export const resources = [
   },
   {
     "href": "/practice/gpr-vs-rebar-locator-when-which",
-    "title": "Concrete Cover Meter vs GPR: Accuracy Realities for Reinforcement Surveys",
+    "title": "GPR or rebar locator: which one for which concrete scanning job",
     "group": "Subject resources"
   },
   {
     "href": "/practice/post-fire-concrete-inspection-strategy",
-    "title": "Concrete Strength: Rebound Hammer vs Ultrasonic Pulse Velocity",
+    "title": "Inspecting concrete after a fire: from first entry to repair depth",
     "group": "Subject resources"
   },
   {
@@ -82,7 +82,7 @@ export const resources = [
   },
   {
     "href": "/practice/high-strength-bolt-inspection-on-structural-connections",
-    "title": "High-Strength Bolt Inspection on Structural Connections",
+    "title": "Inspecting high-strength bolts in structural steel connections",
     "group": "Subject resources"
   },
   {
@@ -92,7 +92,7 @@ export const resources = [
   },
   {
     "href": "/practice/post-tensioned-cable-inspection-impact-echo-and-ut",
-    "title": "Post-Tensioned Cable Inspection: Impact-Echo and UT Strategies",
+    "title": "Inspecting post-tensioned tendons with impact-echo and ultrasonics",
     "group": "Subject resources"
   },
   {

@@ -1,128 +1,117 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "pipeline-integrity-guide",
+  "path": "/case-studies/direct-assessment-eca-dca-ica-which-when",
+  "title": "Direct Assessment: When to Use ECDA, ICDA or SCCDA",
+  "description": "Choose external corrosion, internal corrosion or stress corrosion cracking direct assessment, see where each breaks down, and learn how to pick the digs.",
+  "h1": "Direct assessment for pipelines: ECDA, ICDA and SCCDA, and when each applies",
+  "summary": "Direct assessment is three separate methods, one for each time-dependent threat. External corrosion direct assessment (ECDA) uses surveys above the pipe. Internal corrosion direct assessment (ICDA) predicts where water collects. Stress corrosion cracking direct assessment (SCCDA) selects digs from operating and coating history. None covers another threat, so a segment with two threats needs two assessments or a different tool.",
+  "offer": "consulting",
+  "handoff": "Specialist help makes sense when survey regions, low-point modelling or dig selection must stand up to a regulator, or when the crew exposing the pipe has no one qualified to look for cracks.",
+  "sections": [
+    {
+      "heading": "Which method for which threat",
+      "html": "\u003cp>Pipeline teams often shorten the names in ways that cause trouble. ECA, for example, normally means engineering critical assessment, which is a calculation on a known flaw and not a survey method. This page uses the full abbreviations ECDA, ICDA and SCCDA. It is written for the corrosion or integrity engineer planning an assessment of a line that cannot easily be pigged.\u003c/p>\u003ctable>\u003ccaption>The three methods side by side\u003c/caption>\u003cthead>\u003ctr>\u003cth>\u003c/th>\u003cth>ECDA\u003c/th>\u003cth>ICDA\u003c/th>\u003cth>SCCDA\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Threat addressed\u003c/td>\u003ctd>External corrosion at coating faults\u003c/td>\u003ctd>Internal corrosion where liquid settles\u003c/td>\u003ctd>Outside cracks, usually axial, under failed coating\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Main evidence\u003c/td>\u003ctd>Electrical surveys from the surface\u003c/td>\u003ctd>Flow and elevation modelling\u003c/td>\u003ctd>Stress, temperature, coating, soil and history\u003c/td>\u003c/tr>\u003ctr>\u003ctd>What is excavated\u003c/td>\u003ctd>Indications ranked by severity\u003c/td>\u003ctd>Predicted wet locations\u003c/td>\u003ctd>Locations with matching conditions\u003c/td>\u003c/tr>\u003ctr>\u003ctd>What is done at the dig\u003c/td>\u003ctd>Measure corrosion and coating\u003c/td>\u003ctd>Measure wall from outside\u003c/td>\u003ctd>Remove coating, clean and test for cracks\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Main weakness\u003c/td>\u003ctd>Shielded pipe gives no signal\u003c/td>\u003ctd>Wrong or missing flow history\u003c/td>\u003ctd>Cracks are clustered and easy to miss\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The US pipeline regulator describes direct assessment as a structured process and restricts it to the threats it was designed for. A line with seam defects or a manufacturing flaw problem needs a pressure test or a suitable \u003ca href=\"/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat\">in-line inspection tool\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "The four steps all three share",
+      "html": "\u003cp>Although the evidence differs, each method moves through the same stages. The order protects the result, because each step can send you back to the one before.\u003c/p>\u003col>\u003cli>\u003cstrong>Pre-assessment.\u003c/strong> Gather records, decide whether the method can work here, and divide the line into regions with similar conditions.\u003c/li>\u003cli>\u003cstrong>Indirect inspection.\u003c/strong> Survey or model the pipe to rank likely locations.\u003c/li>\u003cli>\u003cstrong>Direct examination.\u003c/strong> Excavate, measure, and find out what caused any damage.\u003c/li>\u003cli>\u003cstrong>Post-assessment.\u003c/strong> Estimate how long remaining flaws can be left, set the next assessment and judge whether the process worked.\u003c/li>\u003c/ol>\u003cp>Stage one is a real gate. If diameter, coating type, cathodic protection history or past pressures are unknown and cannot be estimated with support, the honest result is that direct assessment is not feasible. Recording that early saves a season of survey work.\u003c/p>"
+    },
+    {
+      "heading": "ECDA: pairing surveys so that one covers the other’s blind spot",
+      "html": "\u003cp>ECDA relies on at least two surveys that work on different principles. One usually looks at the protection level along the pipe and another looks for individual coating faults.\u003c/p>\u003ctable>\u003ccaption>Common ECDA surveys\u003c/caption>\u003cthead>\u003ctr>\u003cth>Survey\u003c/th>\u003cth>What it measures\u003c/th>\u003cth>Poor choice when\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Close-interval potential survey\u003c/td>\u003ctd>Pipe-to-soil potential every metre or so\u003c/td>\u003ctd>Stray current is strong or surface contact is poor\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Direct current voltage gradient\u003c/td>\u003ctd>Voltage in the soil around a coating fault\u003c/td>\u003ctd>Cathodic protection current cannot be switched cleanly\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Alternating current voltage gradient\u003c/td>\u003ctd>Same idea, using an applied AC signal\u003c/td>\u003ctd>Other buried metal distorts the signal\u003c/td>\u003c/tr>\u003ctr>\u003ctd>AC current attenuation\u003c/td>\u003ctd>How fast a signal leaks away along the pipe\u003c/td>\u003ctd>Small single faults must be separated\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Soil resistivity\u003c/td>\u003ctd>How aggressive and conductive the ground is\u003c/td>\u003ctd>Used alone; it shows conditions, not damage\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Survey the same stationing on both passes and do them close together in time. A wet week between the two can change every reading. Combine the results by location, and rank a spot higher when a coating fault and weak protection fall together.\u003c/p>\u003cp>Regions matter as much as instruments. Cased crossings, rocky backfill, paved streets and river crossings each change what a survey can see. Do not carry the tool choice from an open field into a cased crossing without asking whether it still works there.\u003c/p>\u003cp>Agree the severity rules before the first reading is taken. Write down what counts as severe, moderate and minor for each instrument, and what happens when two instruments disagree. Rules written after the results arrive tend to fit the number of digs the budget allows. A short trial over a location with a known fault is also worthwhile, because it shows whether the crew, the current source and the ground conditions can produce a readable signal at all. Keep the trial results with the survey file.\u003c/p>"
+    },
+    {
+      "heading": "Example: turning two surveys into a dig list",
+      "html": "\u003cp>This is an invented example that shows the logic. The severity classes would come from the written ECDA plan, set before the survey started.\u003c/p>\u003ctable>\u003ccaption>Example: combined ranking of five indications\u003c/caption>\u003cthead>\u003ctr>\u003cth>Station\u003c/th>\u003cth>Potential survey\u003c/th>\u003cth>Gradient survey\u003c/th>\u003cth>Other facts\u003c/th>\u003cth>Priority\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>2+140\u003c/td>\u003ctd>Below criterion, on and off\u003c/td>\u003ctd>Severe fault\u003c/td>\u003ctd>Corrosion found nearby in the past\u003c/td>\u003ctd>Dig first\u003c/td>\u003c/tr>\u003ctr>\u003ctd>3+905\u003c/td>\u003ctd>Dips but meets criterion\u003c/td>\u003ctd>Severe fault\u003c/td>\u003ctd>High-resistivity sand\u003c/td>\u003ctd>Scheduled dig\u003c/td>\u003c/tr>\u003ctr>\u003ctd>5+260\u003c/td>\u003ctd>Below criterion\u003c/td>\u003ctd>No fault found\u003c/td>\u003ctd>Shrink sleeves at joints\u003c/td>\u003ctd>Resolve the conflict, then rank\u003c/td>\u003c/tr>\u003ctr>\u003ctd>7+015\u003c/td>\u003ctd>Meets criterion\u003c/td>\u003ctd>Minor fault\u003c/td>\u003ctd>Clay, well drained\u003c/td>\u003ctd>Monitor\u003c/td>\u003c/tr>\u003ctr>\u003ctd>8+480\u003c/td>\u003ctd>Meets criterion\u003c/td>\u003ctd>No indication\u003c/td>\u003ctd>Same region as 2+140\u003c/td>\u003ctd>Candidate for a check dig\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Station 5+260 deserves attention. Two surveys disagree, and shrink sleeves are known to come loose and block current. Averaging the two results into a medium rank would bury the most interesting location on the list.\u003c/p>\u003cp>Station 8+480 looks clean, which is the point. A dig at a location with no indication tests whether the process misses corrosion. Without at least one such check, the assessment can only confirm its own predictions.\u003c/p>"
+    },
+    {
+      "heading": "ICDA: find where the water stopped",
+      "html": "\u003cp>In a line that carries mostly dry gas, small upsets can bring in water. Gas drags it along until the pipe rises too steeply for the flow to push the film uphill. The water then sits at the foot of that slope, and corrosion can start there. ICDA for dry gas uses that behaviour. If the first places able to hold water are sound, places further downstream are less likely to have been wet.\u003c/p>\u003ctable>\u003ccaption>Example: comparing pipe slope with a modelled critical angle of 2.0°\u003c/caption>\u003cthead>\u003ctr>\u003cth>Section\u003c/th>\u003cth>Rise\u003c/th>\u003cth>Length\u003c/th>\u003cth>Slope\u003c/th>\u003cth>Can hold water?\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>A\u003c/td>\u003ctd>0.9 m\u003c/td>\u003ctd>60 m\u003c/td>\u003ctd>0.9°\u003c/td>\u003ctd>No\u003c/td>\u003c/tr>\u003ctr>\u003ctd>B\u003c/td>\u003ctd>0.4 m\u003c/td>\u003ctd>30 m\u003c/td>\u003ctd>0.8°\u003c/td>\u003ctd>No\u003c/td>\u003c/tr>\u003ctr>\u003ctd>C\u003c/td>\u003ctd>1.8 m\u003c/td>\u003ctd>40 m\u003c/td>\u003ctd>2.6°\u003c/td>\u003ctd>Yes, first candidate\u003c/td>\u003c/tr>\u003ctr>\u003ctd>D\u003c/td>\u003ctd>2.1 m\u003c/td>\u003ctd>70 m\u003c/td>\u003ctd>1.7°\u003c/td>\u003ctd>No, but close\u003c/td>\u003c/tr>\u003ctr>\u003ctd>E\u003c/td>\u003ctd>3.2 m\u003c/td>\u003ctd>50 m\u003c/td>\u003ctd>3.7°\u003c/td>\u003ctd>Yes, second candidate\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Slope is the angle whose sine is rise divided by length. For section C, 1.8 ÷ 40 = 0.045, which gives 2.6 degrees. The critical angle here is assumed for illustration. In real work it comes from pressure, temperature, gas speed and pipe bore, and it must be calculated for the worst credible period, not for today’s flow.\u003c/p>\u003cp>Section D shows the danger of a single number. If gas speed was lower for two years after a customer left, the critical angle for those years was also lower, and D may have held water then. Low flow is the condition to search for in the records.\u003c/p>\u003cp>Wet gas and liquid lines need their own ICDA procedures. The regulation for gas transmission deals with ICDA in 49 CFR 192.927 and links it to a named industry standard. Drips, dead legs and inlets are examined on their own merits, because the slope model does not describe them.\u003c/p>"
+    },
+    {
+      "heading": "SCCDA: choose digs by conditions, then look properly",
+      "html": "\u003cp>Stress corrosion cracking (SCC) appears in colonies on the outside of the pipe, usually where coating has come loose and the steel has been wet for years. No survey from the surface detects it. SCCDA therefore selects locations where the known ingredients come together.\u003c/p>\u003cul>\u003cli>Operating stress that is high in relation to the pipe grade, and pressure that cycles.\u003c/li>\u003cli>Warm pipe downstream of a compressor station, for the high-pH form of cracking.\u003c/li>\u003cli>A coating that can come away in sheets while blocking protection current, such as field-applied tape.\u003c/li>\u003cli>Pipe age, manufacturer and surface preparation similar to joints that have cracked before.\u003c/li>\u003cli>Local soils and drainage that match earlier finds, and dents or bends that add stress.\u003c/li>\u003c/ul>\u003cp>ASME B31.8S gives screening factors for gas lines, and 49 CFR 192.929 sets the US requirements for covered segments. That rule calls for a plan that follows NACE SP0204, at least two above-ground surveys and at least three excavations where cracking is most likely. The surveys look for coating and protection faults, not for the cracks themselves. Take the numerical screening values from the edition your programme uses.\u003c/p>\u003cp>The dig itself decides the outcome. Record coating condition and any liquid under it before anything is disturbed. Remove coating without gouging the steel, clean to a finish suited to magnetic particle testing, and examine the full circumference where practical. A crew that wipes the pipe, sees no corrosion and backfills has not carried out an SCC examination. More on handling the finds is in the page about \u003ca href=\"/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat\">crack management\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Where direct assessment breaks down",
+      "html": "\u003cp>Each method is an argument built on assumptions. These conditions remove an assumption and with it the conclusion:\u003c/p>\u003ctable>\u003ccaption>Failure points and alternatives\u003c/caption>\u003cthead>\u003ctr>\u003cth>Condition\u003c/th>\u003cth>Why it matters\u003c/th>\u003cth>Alternative to consider\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Coating that shields protection current\u003c/td>\u003ctd>Surveys may show nothing over active corrosion\u003c/td>\u003ctd>In-line inspection or planned exposures\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Metallic casing in contact with the pipe\u003c/td>\u003ctd>The casing distorts electrical readings\u003c/td>\u003ctd>Guided wave testing or an in-line tool\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Bare pipe\u003c/td>\u003ctd>There is no coating fault to find\u003c/td>\u003ctd>Methods written for bare pipe\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Regular liquid in the line\u003c/td>\u003ctd>The dry gas model no longer applies\u003c/td>\u003ctd>Wet gas or liquid ICDA, or in-line inspection\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Internal lining or frequent cleaning pigs\u003c/td>\u003ctd>Water distribution is changed\u003c/td>\u003ctd>Case-by-case justification\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cracks in the long seam\u003c/td>\u003ctd>The method was not designed for them\u003c/td>\u003ctd>Pressure test or crack detection tool\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Shielding deserves its own plan. The companion page on \u003ca href=\"/case-studies/pipeline-coating-disbondment-detection-tools\">finding disbonded coating\u003c/a> explains which surveys go blind and why.\u003c/p>"
+    },
+    {
+      "heading": "Closing the assessment",
+      "html": "\u003cp>Post-assessment is where a set of digs becomes a statement about pipe that nobody saw. Compare the severity predicted by the indirect step with the damage measured in the trench. If minor indications hid worse corrosion than severe ones, the ranking rule is wrong. The rest of the list must then be ranked again before the interval is set.\u003c/p>\u003cul>\u003cli>State the largest flaw that could remain, and how that size was chosen.\u003c/li>\u003cli>State the growth rate used, its source, and why it suits this soil or product.\u003c/li>\u003cli>Give the resulting interval and compare it with the maximum the regulation allows.\u003c/li>\u003cli>List the causes found and the work ordered to remove them, such as a recoat or a current adjustment.\u003c/li>\u003cli>Record any region where the method proved unfeasible and what will assess it instead.\u003c/li>\u003c/ul>\u003cp>The remaining-life estimate depends wholly on the flaw size and growth rate that somebody enters. Keep both beside the result so that a later reader can challenge them. If the soil, the product or the operating pressure changes before the interval ends, repeat the estimate instead of waiting for the planned date. A new leak in the same region is also a reason to reopen it at once.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is direct assessment equal to in-line inspection?",
+      "a": "They answer different questions. A suitable in-line tool measures the whole length it passes through. Direct assessment infers the condition of the whole from surveys, models and a few excavations. It is mainly useful where pigging or pressure testing is impractical."
+    },
+    {
+      "q": "What is confirmatory direct assessment?",
+      "a": "A lighter form of ECDA and ICDA that US gas rules allow for certain interim reassessments. It is described in 49 CFR 192.931. It does not replace a full assessment at the longer interval."
+    },
+    {
+      "q": "Can one excavation serve two methods?",
+      "a": "Yes, if both plans call for that location or the extra examination is written into the dig sheet. Checking for cracks whenever coating is removed is good practice, but opportunistic checks do not amount to a complete SCCDA."
+    },
+    {
+      "q": "How many digs are required?",
+      "a": "The number depends on the method, the region, the severity of indications and whether it is a first assessment. Take it from the regulation and the referenced standard for your line. Treat it as a minimum."
+    },
+    {
+      "q": "Does ECDA find third-party damage?",
+      "a": "It may reveal coating faults caused by a strike, so it can support that work. A dent under intact coating gives no electrical signal. Mechanical damage needs a geometry tool, line patrol data and excavation records."
+    },
+    {
+      "q": "Can the surveys be done in winter?",
+      "a": "Frozen or very dry ground raises contact resistance and may stop a potential or gradient survey from working. Set limits for soil condition in the plan and record moisture on the day."
+    }
+  ],
+  "related": [
+    "/case-studies/pipeline-coating-disbondment-detection-tools",
+    "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat"
+  ],
+  "references": [
+    {
+      "label": "PHMSA fact sheet: Direct assessment, gas pipelines",
+      "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fsdirectassessmentgas"
+    },
+    {
+      "label": "49 CFR 192.925, External corrosion direct assessment (eCFR)",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-192/subpart-O/section-192.925"
+    },
+    {
+      "label": "49 CFR 192.927, Internal corrosion direct assessment (Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.927"
+    },
+    {
+      "label": "49 CFR 192.931, Confirmatory direct assessment (Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.931"
+    },
+    {
+      "label": "PHMSA research report: ECDA unique threats, project DTPH56-06-T-0012",
+      "url": "https://primis.phmsa.dot.gov/rd/FileGet/6456/ECDA_Unique_Threats_Final__report_DTPH56_06_T_0012.pdf"
+    },
+    {
+      "label": "49 CFR 192.929, Stress corrosion cracking direct assessment (FindLaw)",
+      "url": "https://codes.findlaw.com/cfr/title-49-transportation/cfr-sect-49-192-929/"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared",
-  description: "Direct Assessment for Buried Pipelines explained for pipeline integrity engineers — covering direct assessment, common pitfalls, and the data your audit pa...",
-  keywords: ["direct assessment","ECDA pipeline","ICDA pipeline","NACE SP0502"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://pipeline-integrity-guide.vercel.app/case-studies/direct-assessment-eca-dca-ica-which-when" },
-  openGraph: {
-    title: "Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared",
-    description: "Direct Assessment for Buried Pipelines explained for pipeline integrity engineers — covering direct assessment, common pitfalls, and the data your audit pa...",
-    type: 'article',
-    url: "https://pipeline-integrity-guide.vercel.app/case-studies/direct-assessment-eca-dca-ica-which-when",
-    siteName: "Pipeline Integrity Guide",
-    locale: 'en_US',
-    publishedTime: "2024-12-03T00:00:00.000Z",
-    modifiedTime: "2024-12-03T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://pipeline-integrity-guide.vercel.app/case-studies/direct-assessment-eca-dca-ica-which-when", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared",
-  "description": "Direct Assessment for Buried Pipelines explained for pipeline integrity engineers — covering direct assessment, common pitfalls, and the data your audit pa...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://pipeline-integrity-guide.vercel.app"
-  },
-  "datePublished": "2024-12-03T00:00:00.000Z",
-  "dateModified": "2024-12-03T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://pipeline-integrity-guide.vercel.app/case-studies/direct-assessment-eca-dca-ica-which-when"
-  },
-  "keywords": "direct assessment, ECDA pipeline, ICDA pipeline, NACE SP0502"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/case-studies" className="hover:underline">case studies</a>
-        <span> / </span>
-        <span>Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared</span>
-      </nav>
-      <h1>Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions pipeline integrity engineers, midstream operators, regulators need to make when working on pipeline integrity & inspection. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of direct assessment that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any pipeline integrity engineers how often direct assessment drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most direct assessment programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Construction or repair weld</th><td>How will each report be linked to the joint and any repair cycle?</td></tr><tr><th>Localized field examination</th><td>Can the field team locate the same feature referenced by the engineering review?</td></tr><tr><th>Programme review</th><td>Which decisions remain with the operator and responsible integrity engineer?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to direct assessment usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible direct assessment report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of direct assessment should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize direct assessment in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-erp-deer-park" rel="noopener">the affordable NDT ERP option for deer park</a> to align their practice with what is already published in the wider community.</p><h3>How direct assessment fits into the bigger picture</h3>
-<p>It is easy to study direct assessment as an isolated subject — most courses do exactly that — but the engineering value only appears when you place direct assessment alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.aws.org/standards" rel="noopener nofollow">the AWS standards catalog</a> to align their practice with what is already published in the wider community. For most pipeline integrity engineers the question is not "what is direct assessment?" but "where does direct assessment sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in direct assessment, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on ECDA pipeline</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>NACE SP0502 engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in direct assessment usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How ECDA pipeline fits into the bigger picture</h3>
-<p>It is easy to study ECDA pipeline as an isolated subject — most courses do exactly that — but the engineering value only appears when you place ECDA pipeline alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.aws.org/standards" rel="noopener nofollow">the AWS standards catalog</a> to align their practice with what is already published in the wider community. For most pipeline integrity engineers the question is not "what is ECDA pipeline?" but "where does ECDA pipeline sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in ECDA pipeline, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on ICDA pipeline</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on Pipeline Integrity Guide</h2>
-<ul>
-<li><a href="/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat">In-Line Inspection Tool Selection: MFL vs UT vs EMAT</a></li>
-<li><a href="/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat">Pipeline Crack Management Program: Aligning with ASME B31.8S</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

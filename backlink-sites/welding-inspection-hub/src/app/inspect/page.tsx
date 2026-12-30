@@ -9,28 +9,28 @@ const hub = {
   "items": [
     {
       "href": "/inspect/gtaw-vs-gmaw-process-influence-on-weld-quality",
-      "title": "GTAW vs GMAW Process Influence on Weld Quality and Inspection Findings",
-      "description": "Practical guide for CWIs: how to apply GTAW GMAW in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "GTAW vs GMAW: how the process shapes the flaws you should look for",
+      "description": "How GTAW and GMAW shape weld quality: arc energy, transfer mode, lack of fusion, porosity, tungsten inclusions, spatter, test choice and in-process checks."
     },
     {
       "href": "/inspect/macro-etch-test-on-welds-what-it-actually-shows",
-      "title": "Macro-Etch Test on Welds: What It Actually Shows You",
-      "description": "Practical guide for CWIs: how to apply macro etch in real inspection work, what auditors expect, and where most programs fall short."
-    },
-    {
-      "href": "/inspect/underwater-welding-inspection-class-and-standard",
-      "title": "Underwater Welding Inspection: Class and Standard Considerations",
-      "description": "A field-oriented walkthrough of underwater welding for CWIs, with decision matrices, code references, and the documentation auditors actually want."
-    },
-    {
-      "href": "/inspect/weld-acceptance-on-coated-and-cladded-components",
-      "title": "Weld Acceptance on Coated and Cladded Components",
-      "description": "Working notes for CWIs on cladded weld: how to choose the technique, document the decision, and survive the next audit."
+      "title": "The macro-etch test on welds: what one polished slice can tell you",
+      "description": "What a weld macro-etch shows: penetration, fusion, leg and throat size, bead sequence and dilution. How to cut, polish, etch, measure and report one well."
     },
     {
       "href": "/inspect/weld-procedure-qualification-record-pqr-from-zero",
-      "title": "Weld Procedure Qualification Record (PQR) From Zero",
-      "description": "Weld Procedure Qualification Record (PQR) From Zero explained for CWIs — covering PQR welding, common pitfalls, and the data your audit packet needs."
+      "title": "The weld procedure qualification record (PQR), built step by step",
+      "description": "What a weld PQR is, how it supports a WPS, how to plan the test coupon, record actual values, read tensile and bend results, and spot a weak PQR in review."
+    },
+    {
+      "href": "/inspect/underwater-welding-inspection-class-and-standard",
+      "title": "Underwater weld inspection: choosing the class and checking the work",
+      "description": "Inspect underwater welds to the right class: Class A, B and O under AWS D3.6M, wet versus dry welding, trial welds, diver inspection and record keeping."
+    },
+    {
+      "href": "/inspect/weld-acceptance-on-coated-and-cladded-components",
+      "title": "Weld acceptance on coated, clad and overlaid components",
+      "description": "Inspect welds under paint, metallic coating, cladding or overlay: what to remove, which test works, thickness and chemistry checks, and acceptance pitfalls."
     }
   ]
 };

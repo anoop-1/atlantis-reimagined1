@@ -22,12 +22,12 @@ export const resources = [
   },
   {
     "href": "/tanks/tank-relocation-and-reerection-ndt-rules",
-    "title": "API 650 Construction NDT Acceptance: A Walkthrough",
+    "title": "Tank relocation and re-erection: inspection rules from survey to refill",
     "group": "Subject resources"
   },
   {
     "href": "/tanks/soil-side-corrosion-on-tank-floors-and-detection",
-    "title": "API 653 Out-of-Service Internal Inspection Checklist",
+    "title": "Soil-side corrosion on tank floors: where it starts and how to find it",
     "group": "Subject resources"
   },
   {
@@ -47,7 +47,7 @@ export const resources = [
   },
   {
     "href": "/tanks/floating-roof-seal-inspection-and-leak-detection",
-    "title": "Floating Roof Seal Inspection and Leak Detection",
+    "title": "Floating roof seal inspection: gap surveys, vapour readings and leak clues",
     "group": "Subject resources"
   },
   {
@@ -62,7 +62,7 @@ export const resources = [
   },
   {
     "href": "/tanks/tank-floor-mfl-vs-paut-which-fits-the-job",
-    "title": "Tank Floor MFL vs PAUT: Which Method Fits the Job?",
+    "title": "Tank floor MFL or PAUT: choose by area, not by tank",
     "group": "Subject resources"
   },
   {
@@ -72,7 +72,7 @@ export const resources = [
   },
   {
     "href": "/tanks/tank-secondary-containment-inspection-and-integrity",
-    "title": "Tank Secondary Containment Inspection and Integrity",
+    "title": "Tank secondary containment inspection: capacity, tightness and drains",
     "group": "Subject resources"
   },
   {

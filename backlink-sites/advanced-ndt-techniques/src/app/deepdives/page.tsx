@@ -9,28 +9,28 @@ const hub = {
   "items": [
     {
       "href": "/deepdives/automated-ut-scanner-deployment-2026",
-      "title": "Automated UT Scanner Deployment: A 2026 Playbook",
-      "description": "A field-oriented walkthrough of automated UT for NDT Level III engineers, with decision matrices, code references, and the documentation auditors actually ..."
-    },
-    {
-      "href": "/deepdives/electromagnetic-acoustic-transducer-emat-realistic-uses",
-      "title": "EMAT Transducers: Realistic Uses Beyond the Sales Pitch",
-      "description": "Practical guide for NDT Level III engineers: how to apply EMAT in real inspection work, what auditors expect, and where most programs fall short."
-    },
-    {
-      "href": "/deepdives/full-matrix-capture-fmc-tfm-when-it-justifies-its-cost",
-      "title": "Full Matrix Capture (FMC) / TFM: When It Justifies Its Cost",
-      "description": "Working notes for NDT Level III engineers on FMC TFM: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Deploying an automated ultrasonic scanner: a site plan that survives the first shift",
+      "description": "Plan an automated UT scanner job: choosing the carrier, working out scan time, checking the encoder, spotting bad data and agreeing what the client gets."
     },
     {
       "href": "/deepdives/guided-wave-screening-program-design",
-      "title": "Guided Wave Screening Program Design for Long Pipelines",
-      "description": "A field-oriented walkthrough of guided wave screening for NDT Level III engineers, with decision matrices, code references, and the documentation auditors ..."
+      "title": "Designing a guided wave screening program for long pipelines",
+      "description": "Design a guided wave screening program for pipelines: pick suitable segments, space collars, set call levels, verify by direct examination and write the record."
+    },
+    {
+      "href": "/deepdives/electromagnetic-acoustic-transducer-emat-realistic-uses",
+      "title": "EMAT inspection: realistic uses, and the jobs to leave to piezoelectric probes",
+      "description": "What EMAT probes do well: hot or dirty steel, shear horizontal waves, dry scanning and crack tools. Includes lift-off arithmetic, limits and a buyer trial plan."
+    },
+    {
+      "href": "/deepdives/full-matrix-capture-fmc-tfm-when-it-justifies-its-cost",
+      "title": "Full matrix capture and TFM: when the extra effort pays back",
+      "description": "Decide when full matrix capture and the total focusing method beat phased array: near-field range, wave modes, file size, scan speed, checks and a trial plan."
     },
     {
       "href": "/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
-      "title": "Low-Frequency Eddy Current for Thick Aluminum and Clad Components",
-      "description": "Practical guide for NDT Level III engineers: how to apply low frequency eddy current in real inspection work, what auditors expect, and where most programs..."
+      "title": "Low-frequency eddy current on thick aluminium and clad metal",
+      "description": "How to set up low-frequency eddy current for hidden cracks and corrosion in aluminium joints, alclad skin and stainless overlay, with depth tables and limits."
     }
   ]
 };

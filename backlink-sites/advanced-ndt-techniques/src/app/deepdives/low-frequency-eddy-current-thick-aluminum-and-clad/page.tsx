@@ -1,136 +1,113 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "advanced-ndt-techniques",
+  "path": "/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
+  "title": "Low-Frequency Eddy Current for Thick Aluminium and Clad",
+  "description": "How to set up low-frequency eddy current for hidden cracks and corrosion in aluminium joints, alclad skin and stainless overlay, with depth tables and limits.",
+  "h1": "Low-frequency eddy current on thick aluminium and clad metal",
+  "summary": "Lowering the test frequency lets eddy currents reach through an outer aluminium skin to cracks or corrosion in the layer below. The price is a bigger probe, a blurred signal and a larger minimum flaw. Pick the frequency from conductivity and target depth, then prove it on a specimen with the same sheet stack, fasteners and gaps.",
+  "offer": "training",
+  "handoff": "Bring in help when technicians can null the instrument but disagree over fastener signals, or when a new sheet stack has no reference specimen. Useful inputs are the stack drawing, alloys, fastener material and impedance-plane screenshots.",
+  "sections": [
+    {
+      "heading": "What the method is for",
+      "html": "\u003cp>This guide is for the eddy current technician or Level III preparing a test for damage that the surface does not show. Typical targets are fatigue cracks growing from fastener holes in the second sheet of a lap joint, corrosion thinning on the hidden face of a skin, and cracks in thick aluminium plate or fittings.\u003c/p>\u003cp>High-frequency eddy current sees only the outer skin of the metal. It finds fine surface cracks very well and hidden ones not at all. Low-frequency eddy current, shortened here to LFEC, usually means working from roughly 100 Hz to some tens of kilohertz. The phrase has no single fixed boundary, so always give the actual frequency.\u003c/p>\u003cp>For aircraft, the maintenance manual or approved data sets the procedure, the probe and the reference standard. Nothing below replaces it. The physics explains why those instructions look as they do.\u003c/p>"
+    },
+    {
+      "heading": "Pick frequency from depth: the numbers",
+      "html": "\u003cp>Standard depth of penetration, written δ, is the depth at which current density has dropped to about 37 percent of its surface value. For non-magnetic metal, δ in millimetres is close to 503,000 divided by the square root of conductivity times frequency, using siemens per metre and hertz.\u003c/p>\u003ctable>\u003ccaption>Calculated δ for an alloy at 32 %IACS (18.6 MS/m)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Frequency\u003c/th>\u003cth>Standard depth δ\u003c/th>\u003cth>Phase shift at 4 mm depth, one way\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>100 Hz\u003c/td>\u003ctd>11.7 mm\u003c/td>\u003ctd>20 degrees\u003c/td>\u003c/tr>\u003ctr>\u003ctd>400 Hz\u003c/td>\u003ctd>5.8 mm\u003c/td>\u003ctd>39 degrees\u003c/td>\u003c/tr>\u003ctr>\u003ctd>1 kHz\u003c/td>\u003ctd>3.7 mm\u003c/td>\u003ctd>62 degrees\u003c/td>\u003c/tr>\u003ctr>\u003ctd>2 kHz\u003c/td>\u003ctd>2.6 mm\u003c/td>\u003ctd>88 degrees\u003c/td>\u003c/tr>\u003ctr>\u003ctd>10 kHz\u003c/td>\u003ctd>1.2 mm\u003c/td>\u003ctd>196 degrees\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The 32 %IACS value is typical of a 7075-type alloy in a high-strength temper; measure yours, since temper changes it. The phase column uses the rule that current lags by one radian, 57.3 degrees, for each δ of depth.\u003c/p>\u003cp>Reading the table: at 10 kHz a flaw 4 mm down sits more than three standard depths deep, where current density is about 3 percent of the surface value. At 1 kHz it sits just over one δ deep, with 34 percent remaining. Drop to 100 Hz and 71 percent remains, but the deep and shallow signals now have nearly the same phase, so they become hard to tell apart.\u003c/p>\u003cp>That is the trade. Enough depth to reach the target, enough phase difference to separate it from lift-off and the near surface. Starting where the target lies at about one δ is a sensible first trial, followed by tests at half and double that frequency.\u003c/p>\u003cp>These sums assume a thick flat plate under a very large coil. A real coil reaches less deeply when its diameter is small compared with δ.\u003c/p>"
+    },
+    {
+      "heading": "Probe size, and the flaw size it hides",
+      "html": "\u003cp>Low frequency needs a coil with many turns and often a ferrite core. The field spreads over an area related to the coil diameter. A small probe at low frequency will not reach a deep layer; a large one smears a short crack into the background.\u003c/p>\u003ctable>\u003ccaption>Probe families compared\u003c/caption>\u003cthead>\u003ctr>\u003cth>Probe\u003c/th>\u003cth>Suits\u003c/th>\u003cth>Watch for\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Reflection (driver and pick-up) spot probe\u003c/td>\u003ctd>Hidden corrosion, second-layer cracks between fasteners\u003c/td>\u003ctd>Edges within about one probe diameter\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Ring probe centred on the fastener head\u003c/td>\u003ctd>Cracks growing out from under the head\u003c/td>\u003ctd>Off-centre placing mimics a crack\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Sliding probe along a fastener row\u003c/td>\u003ctd>Fast screening of long joints\u003c/td>\u003ctd>Fastener type changes, tilt and row spacing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Array of low-frequency coils\u003c/td>\u003ctd>Corrosion maps over wide skin\u003c/td>\u003ctd>Coil-to-coil balance and coverage between coils\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Probe with magnetic field sensor\u003c/td>\u003ctd>Deep targets at a few hundred hertz\u003c/td>\u003ctd>Sensitivity to steel parts and stray fields\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Edge distance settles many probe choices. If the fastener row sits 12 mm from the sheet edge and the probe is 20 mm across, the edge will pull the signal on every hole. A shielded or smaller probe, a guide that keeps the distance constant, or a specimen with the same edge margin can each solve it. Whichever is chosen, scan parallel to the edge so that its effect stays steady.\u003c/p>\u003cp>Ring probes deserve patience. The operator slides the probe until the signal is lowest and symmetrical, and only then reads it. A crack makes one side of the fastener differ from the other, so record the clock position as well as the amplitude.\u003c/p>"
+    },
+    {
+      "heading": "Set up on a stack that matches the joint",
+      "html": "\u003cp>A single plate with a notch is a poor stand-in for a joint. Current behaves differently when sheets are separated by sealant, and fasteners distort the field strongly.\u003c/p>\u003col>\u003cli>Copy alloy, temper, sheet thickness, sheet order and total stack. Include substructure if it lies within about three δ.\u003c/li>\u003cli>Copy the fasteners. Steel, titanium and aluminium fasteners produce very different patterns.\u003c/li>\u003cli>Place notches in the correct layer and direction, at more than one length, with some holes left sound.\u003c/li>\u003cli>For corrosion, machine shallow pockets of known depth in the far face of the first sheet or near face of the second.\u003c/li>\u003cli>Add non-conductive shims to represent paint, and check that rotating the phase puts lift-off along one axis.\u003c/li>\u003cli>Set gain on the notch, scan the sound holes and note the spread. That scatter is your real detection floor.\u003c/li>\u003c/ol>\u003cp>\u003cstrong>Example (invented).\u003c/strong> Ten sound holes read between 8 and 14 percent of screen height. A 5 mm notch in the second layer reads 40 percent and a 2.5 mm notch reads 16 percent. An alarm at 25 percent catches the first and misses the second. Claiming 2.5 mm from this set-up would be wrong, however clear the notch looked when the operator knew where it was.\u003c/p>"
+    },
+    {
+      "heading": "Separate thinning from a gap between sheets",
+      "html": "\u003cp>In a lap joint, corrosion products push the sheets apart, a condition called pillowing. Sealant thickness also varies. Both alter the low-frequency signal, and a wider gap can look like metal loss.\u003c/p>\u003cp>Dual-frequency mixing helps. Collect one frequency that reaches the second layer and a higher one that mostly sees the first sheet. Scale and rotate the second signal so that subtracting it cancels the unwanted variable. Each mix removes roughly one nuisance, so choose the nuisance deliberately.\u003c/p>\u003ctable>\u003ccaption>Which variable does this look like?\u003c/caption>\u003cthead>\u003ctr>\u003cth>Signal behaviour\u003c/th>\u003cth>Probable meaning\u003c/th>\u003cth>Next check\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Moves along the lift-off direction\u003c/td>\u003ctd>Paint thickness, probe tilt or surface bump\u003c/td>\u003ctd>Measure coating; look for dents\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Slow drift across several rows\u003c/td>\u003ctd>Conductivity or thickness taper\u003c/td>\u003ctd>Compare with the drawing and a conductivity reading\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Broad change between fasteners\u003c/td>\u003ctd>Thinning or gap change\u003c/td>\u003ctd>Second frequency; tap or ultrasonic check of outer sheet\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Sharp change on one side of one fastener\u003c/td>\u003ctd>Crack, burr or nearby second fastener\u003c/td>\u003ctd>Ring probe reading, then compare with the same row\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Same change at every tenth hole\u003c/td>\u003ctd>Different fastener or hidden stringer\u003c/td>\u003ctd>Structural drawing\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Conductivity itself can be the finding. Overheated aluminium changes conductivity, so a patch with a steady shift but no thickness change may be heat damage. Confirm with a conductivity meter and a hardness test under approved instructions.\u003c/p>"
+    },
+    {
+      "heading": "Alclad and other clad products behave differently",
+      "html": "\u003cp>Alclad sheet carries a thin layer of purer aluminium on each face for corrosion protection. That layer conducts better than the core. At low frequency it is a small fraction of δ, so its influence is limited, though it does shift the balance point. At high frequency the instrument may be reading cladding alone. Never calibrate on bare sheet for an alclad skin.\u003c/p>\u003cp>Weld overlay on a steel vessel is a separate problem that uses the same instrument. Austenitic stainless overlay has very low conductivity, around 1.4 MS/m.\u003c/p>\u003ctable>\u003ccaption>Calculated δ in non-magnetic stainless overlay (1.4 MS/m)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Frequency\u003c/th>\u003cth>Standard depth δ\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>10 kHz\u003c/td>\u003ctd>4.3 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>50 kHz\u003c/td>\u003ctd>1.9 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>100 kHz\u003c/td>\u003ctd>1.3 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>500 kHz\u003c/td>\u003ctd>0.6 mm\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>So a frequency called high on aluminium is a deep-reaching one on stainless. Below the overlay lies ferromagnetic steel, which dominates once the field reaches it. That strong response is useful for measuring overlay thickness, because the signal tracks the distance to the steel. For cracks in the overlay, use a frequency that keeps most current in the layer.\u003c/p>\u003cp>Overlay also contains some ferrite, which varies along each weld bead and gives a noisy, striped background. Scan along the beads first, then across them, and use a sample made by the same welding process. Cracks in the steel beneath the overlay need ultrasonic testing.\u003c/p>"
+    },
+    {
+      "heading": "Scan plan and record for a lap joint",
+      "html": "\u003col>\u003cli>Remove dirt and loose paint. Leave sound paint in place if its thickness is even and within the range shimmed during set-up.\u003c/li>\u003cli>Mark fastener numbers from a fixed frame or station. A finding without a hole number cannot be found again.\u003c/li>\u003cli>Scan the row, then the space between rows. Overlap passes by at least one third of the probe diameter unless your procedure says otherwise.\u003c/li>\u003cli>Check the reference specimen at the stated interval, and whenever the probe, cable or temperature changes.\u003c/li>\u003cli>Re-test each alarm with the ring probe and a second frequency. Save both impedance plots.\u003c/li>\u003cli>Map the result by hole, layer suspected, clock position and signal ratio to the reference notch.\u003c/li>\u003c/ol>\u003cp>Record the instrument, probe serial number, frequencies, gains, phase rotation, filters and specimen identity. Filters matter because a high-pass filter hides slow corrosion trends completely, while making cracks look crisp. The same discipline applies to arrays used in heat exchanger tubes.\u003c/p>"
+    },
+    {
+      "heading": "Limits, and what to do with a finding",
+      "html": "\u003cp>Tell the planner what will be missed as plainly as what will be found. A useful sentence names the layer, the shortest notch detected with margin, the fastener type and the areas left out.\u003c/p>\u003cp>LFEC gives an estimate of location and severity, not a photograph. Layer and depth come from phase and comparison with the specimen. A crack running parallel to the current flow, or hidden wholly beneath a steel fastener head, may give little signal. The same is true of small pits below the probe's resolution.\u003c/p>\u003cp>Edges, doublers and changes in section need their own reference cases or must be listed as not inspected. Where the stack is thicker than the frequency can reach, ultrasonic testing works only as far as the first sealant-free gap, since sound stops at air. Removing a fastener and probing the hole with a rotating bolt-hole probe is the usual confirmation for a hole crack.\u003c/p>\u003cp>Report a confirmed indication to the person who holds engineering authority for the structure. On aircraft that means the approved maintenance process decides repair, repeat inspection or replacement. The eddy current record supplies position, estimated length, layer and the confirming method. For uncoupled ultrasonic alternatives on plate, see \u003ca href=\"/deepdives/electromagnetic-acoustic-transducer-emat-realistic-uses\">where EMAT probes make sense\u003c/a>.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How deep can low-frequency eddy current see in aluminium?",
+      "a": "It depends on alloy, probe size and flaw size. At 100 Hz, δ is near 12 mm for a 32 %IACS alloy, but a useful signal also needs a large coil and a large flaw. State the depth proved on your specimen."
+    },
+    {
+      "q": "What frequency should I start with for a second-layer crack?",
+      "a": "Try the frequency at which the target depth equals about one standard depth, then compare half and double that value. Choose the one with the best separation from sound-fastener scatter."
+    },
+    {
+      "q": "Can it tell corrosion from a sealant gap?",
+      "a": "Not reliably with one frequency. A two-frequency mix reduces the effect of gap changes, and a specimen containing both conditions shows whether your mix works."
+    },
+    {
+      "q": "Does cladding stop the test?",
+      "a": "No, provided the reference sheet carries the same cladding. Trouble starts when bare sheet is used to calibrate for a clad part."
+    },
+    {
+      "q": "Do steel fasteners make inspection impossible?",
+      "a": "They make it harder. The magnetic response of steel is strong and varies from one fastener to the next. Use matching fasteners in the specimen and judge asymmetry around the head."
+    },
+    {
+      "q": "Is it a replacement for a bolt-hole inspection?",
+      "a": "No. A bolt-hole probe with the fastener removed can find much smaller cracks at each layer. LFEC is for finding which holes deserve that step when removal of every fastener is impractical."
+    }
+  ],
+  "related": [
+    "/deepdives/electromagnetic-acoustic-transducer-emat-realistic-uses",
+    "/deepdives"
+  ],
+  "references": [
+    {
+      "label": "Evident: Depth of penetration in eddy current testing",
+      "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/eca-tutorial/what-is-eca/depth"
+    },
+    {
+      "label": "Quality Magazine: Eddy current inspection of in-service aircraft structure",
+      "url": "https://www.qualitymag.com/articles/96942-eddy-current-inspection-of-in-service-aircraft-structure"
+    },
+    {
+      "label": "OSTI: Multifrequency eddy current inspection of corrosion in clad aluminum riveted lap joints",
+      "url": "https://www.osti.gov/biblio/21054941"
+    },
+    {
+      "label": "Iowa State University: Depth-selective SQUID eddy current techniques for second layer flaw detection",
+      "url": "https://lib.dr.iastate.edu/qnde/1996/allcontent/51"
+    },
+    {
+      "label": "TWI: What factors affect eddy currents?",
+      "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-factors-affect-eddy-currents"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Low-Frequency Eddy Current for Thick Aluminum and Clad Components",
-  description: "Practical guide for NDT Level III engineers: how to apply low frequency eddy current in real inspection work, what auditors expect, and where most programs...",
-  keywords: ["low frequency eddy current","LFEC","aircraft eddy current","clad layer"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://advanced-ndt-techniques.vercel.app/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad" },
-  openGraph: {
-    title: "Low-Frequency Eddy Current for Thick Aluminum and Clad Components",
-    description: "Practical guide for NDT Level III engineers: how to apply low frequency eddy current in real inspection work, what auditors expect, and where most programs...",
-    type: 'article',
-    url: "https://advanced-ndt-techniques.vercel.app/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
-    siteName: "Advanced NDT Techniques",
-    locale: 'en_US',
-    publishedTime: "2025-09-25T00:00:00.000Z",
-    modifiedTime: "2025-09-25T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://advanced-ndt-techniques.vercel.app/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Low-Frequency Eddy Current for Thick Aluminum and Clad Components",
-  "description": "Practical guide for NDT Level III engineers: how to apply low frequency eddy current in real inspection work, what auditors expect, and where most programs...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://advanced-ndt-techniques.vercel.app"
-  },
-  "datePublished": "2025-09-25T00:00:00.000Z",
-  "dateModified": "2025-09-25T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://advanced-ndt-techniques.vercel.app/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad"
-  },
-  "keywords": "low frequency eddy current, LFEC, aircraft eddy current, clad layer"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/deepdives" className="hover:underline">deepdives</a>
-        <span> / </span>
-        <span>Low-Frequency Eddy Current for Thick Aluminum and Clad Components</span>
-      </nav>
-      <h1>Low-Frequency Eddy Current for Thick Aluminum and Clad Components</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT Level III engineers, advanced technique specialists need to make when working on advanced NDT techniques. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of low frequency eddy current that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT Level III engineers how often low frequency eddy current drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most low frequency eddy current programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Interpretation practice</th><td>Does the feedback explain the reasoning, or only reveal a preferred answer?</td></tr><tr><th>Acquisition learning</th><td>What must still be practiced with physical equipment and representative specimens?</td></tr><tr><th>Institutional use</th><td>Can the instructor distinguish completion of an exercise from demonstrated practical competence?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to low frequency eddy current usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible low frequency eddy current report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of low frequency eddy current should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize low frequency eddy current in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/digital-twins" rel="noopener">the digital twin platform overview</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/corporate-training/battery-manufacturing" rel="noopener">the battery manufacturing training programme</a> to align their practice with what is already published in the wider community.</p><h3>How low frequency eddy current fits into the bigger picture</h3>
-<p>It is easy to study low frequency eddy current as an isolated subject — most courses do exactly that — but the engineering value only appears when you place low frequency eddy current alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.ampp.org/" rel="noopener nofollow">AMPP (Association for Materials Protection and Performance)</a> to align their practice with what is already published in the wider community. For most NDT Level III engineers the question is not "what is low frequency eddy current?" but "where does low frequency eddy current sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in low frequency eddy current, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on LFEC</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>clad layer engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in low frequency eddy current usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How LFEC fits into the bigger picture</h3>
-<p>It is easy to study LFEC as an isolated subject — most courses do exactly that — but the engineering value only appears when you place LFEC alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.ampp.org/" rel="noopener nofollow">AMPP (Association for Materials Protection and Performance)</a> to align their practice with what is already published in the wider community. For most NDT Level III engineers the question is not "what is LFEC?" but "where does LFEC sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in LFEC, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on aircraft eddy current</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-
-<h2>Related on Advanced NDT Techniques</h2>
-<ul>
-<li><a href="/deepdives/automated-ut-scanner-deployment-2026">PAUT vs TOFD: When to Combine vs When to Pick One</a></li>
-<li><a href="/deepdives/guided-wave-screening-program-design">Guided Wave Screening Program Design for Long Pipelines</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

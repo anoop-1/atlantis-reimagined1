@@ -12,7 +12,7 @@ export const resources = [
   },
   {
     "href": "/tubes/air-cooler-header-box-inspection-for-cracks",
-    "title": "Air Cooler Header Box Inspection for Cracks and Distortion",
+    "title": "Air cooler header boxes: finding cracks in the welds, plug sheet and ligaments",
     "group": "Subject resources"
   },
   {
@@ -22,7 +22,7 @@ export const resources = [
   },
   {
     "href": "/tubes/cleaning-tubes-before-ndt-why-it-decides-everything",
-    "title": "Cleaning Tubes Before NDT: Why It Decides Everything",
+    "title": "Tube cleaning before inspection: set the standard, then prove it",
     "group": "Subject resources"
   },
   {
@@ -32,7 +32,7 @@ export const resources = [
   },
   {
     "href": "/tubes/fouling-vs-corrosion-tube-signal-interpretation",
-    "title": "Fouling vs Corrosion in Tube Signals: How to Tell Them Apart",
+    "title": "Fouling or metal loss: how to tell tube signals apart",
     "group": "Subject resources"
   },
   {
@@ -42,7 +42,7 @@ export const resources = [
   },
   {
     "href": "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision",
-    "title": "IRIS vs ECT vs RFET: Tube Inspection Method Decision Matrix",
+    "title": "IRIS, eddy current or remote field: which method for which tube bundle",
     "group": "Subject resources"
   },
   {
@@ -57,7 +57,7 @@ export const resources = [
   },
   {
     "href": "/tubes/tube-to-tubesheet-weld-inspection-techniques",
-    "title": "Tube-to-Tubesheet Weld Inspection: Methods That Hold Up to Audit",
+    "title": "Inspecting tube-to-tubesheet welds: matching the test to the joint",
     "group": "Subject resources"
   },
   {

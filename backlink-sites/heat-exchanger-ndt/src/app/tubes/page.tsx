@@ -9,28 +9,28 @@ const hub = {
   "items": [
     {
       "href": "/tubes/air-cooler-header-box-inspection-for-cracks",
-      "title": "Air Cooler Header Box Inspection for Cracks and Distortion",
-      "description": "Practical guide for heat exchanger inspectors: how to apply header box inspection in real inspection work, what auditors expect, and where most programs fa..."
-    },
-    {
-      "href": "/tubes/cleaning-tubes-before-ndt-why-it-decides-everything",
-      "title": "Cleaning Tubes Before NDT: Why It Decides Everything",
-      "description": "A field-oriented walkthrough of tube cleaning for heat exchanger inspectors, with decision matrices, code references, and the documentation auditors actual..."
+      "title": "Air cooler header boxes: finding cracks in the welds, plug sheet and ligaments",
+      "description": "Where air cooler header boxes crack, which welds to scan from outside, ultrasonic skip distances, plug sheet checks and what to do when a crack is found."
     },
     {
       "href": "/tubes/fouling-vs-corrosion-tube-signal-interpretation",
-      "title": "Fouling vs Corrosion in Tube Signals: How to Tell Them Apart",
-      "description": "Working notes for heat exchanger inspectors on tube fouling: how to choose the technique, document the decision, and survive the next audit."
-    },
-    {
-      "href": "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision",
-      "title": "IRIS vs ECT vs RFET: Tube Inspection Method Decision Matrix",
-      "description": "Working notes for heat exchanger inspectors on IRIS tubes: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Fouling or metal loss: how to tell tube signals apart",
+      "description": "Separate deposit signals from real wall loss in eddy current, remote field and IRIS data using frequency checks, mixes, skin depth and a confirmation ladder."
     },
     {
       "href": "/tubes/tube-to-tubesheet-weld-inspection-techniques",
-      "title": "Tube-to-Tubesheet Weld Inspection: Methods That Hold Up to Audit",
-      "description": "Practical guide for heat exchanger inspectors: how to apply tube to tubesheet in real inspection work, what auditors expect, and where most programs fall s..."
+      "title": "Inspecting tube-to-tubesheet welds: matching the test to the joint",
+      "description": "How to inspect tube-to-tubesheet welds: joint types, crack and leak paths, dye penetrant, helium, bore probes, sampling arithmetic and what records must show."
+    },
+    {
+      "href": "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision",
+      "title": "IRIS, eddy current or remote field: which method for which tube bundle",
+      "description": "Choose between IRIS, eddy current and remote field testing by tube material, wall, damage type and cleaning time, with worked speed and wall-limit figures."
+    },
+    {
+      "href": "/tubes/cleaning-tubes-before-ndt-why-it-decides-everything",
+      "title": "Tube cleaning before inspection: set the standard, then prove it",
+      "description": "How clean tubes must be for IRIS, eddy current and remote field testing, how to prove it with trial tubes, and how leftover scale hides real wall loss."
     }
   ]
 };

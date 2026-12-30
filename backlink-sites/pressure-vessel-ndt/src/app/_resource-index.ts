@@ -12,7 +12,7 @@ export const resources = [
   },
   {
     "href": "/operation/api-510-internal-vs-external-inspection-decision",
-    "title": "API 510 Internal vs External Inspection: Choosing the Right Approach",
+    "title": "Internal, on-stream or external: the API 510 decision",
     "group": "Subject resources"
   },
   {
@@ -27,7 +27,7 @@ export const resources = [
   },
   {
     "href": "/operation/corrosion-monitoring-locations-cml-selection-guide",
-    "title": "Corrosion Monitoring Locations (CMLs): A Selection Guide for Pressure Vessels",
+    "title": "Choosing condition monitoring locations on a pressure vessel",
     "group": "Subject resources"
   },
   {
@@ -42,12 +42,12 @@ export const resources = [
   },
   {
     "href": "/operation/on-stream-inspection-with-pulsed-eddy-current",
-    "title": "Long-Range UT Screening for Pressure Vessels: When It Adds Real Value",
+    "title": "On-stream vessel inspection with pulsed eddy current",
     "group": "Subject resources"
   },
   {
     "href": "/operation/low-temperature-vessel-impact-test-requirements",
-    "title": "Low-Temperature Vessel Impact Test Requirements: ASME UCS-66 Walkthrough",
+    "title": "Impact test requirements for low-temperature pressure vessels",
     "group": "Subject resources"
   },
   {
@@ -57,7 +57,7 @@ export const resources = [
   },
   {
     "href": "/operation/pressure-vessel-nozzle-weld-inspection-deep-dive",
-    "title": "Pressure Vessel Nozzle Weld Inspection: A Practical Deep Dive",
+    "title": "Nozzle weld inspection on in-service pressure vessels",
     "group": "Subject resources"
   },
   {

@@ -9,28 +9,28 @@ const hub = {
   "items": [
     {
       "href": "/tanks/floating-roof-seal-inspection-and-leak-detection",
-      "title": "Floating Roof Seal Inspection and Leak Detection",
-      "description": "Floating Roof Seal Inspection and Leak Detection explained for API 653 inspectors — covering floating roof seal, common pitfalls, and the data your audit p..."
+      "title": "Floating roof seal inspection: gap surveys, vapour readings and leak clues",
+      "description": "How to inspect internal and external floating roof seals: gap measurement, the area-per-diameter sum, LEL readings, repair clocks and what to record."
     },
     {
       "href": "/tanks/soil-side-corrosion-on-tank-floors-and-detection",
-      "title": "Soil-Side Corrosion on Tank Floors and How to Detect It",
-      "description": "Practical guide for API 653 inspectors: how to apply soil side corrosion in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "Soil-side corrosion on tank floors: where it starts and how to find it",
+      "description": "Where underside corrosion starts on a storage tank floor, how to find it with MFL and UT, and how to turn a pit depth into a next-inspection date."
     },
     {
       "href": "/tanks/tank-floor-mfl-vs-paut-which-fits-the-job",
-      "title": "Tank Floor MFL vs PAUT: Which Method Fits the Job?",
-      "description": "A field-oriented walkthrough of tank floor MFL for API 653 inspectors, with decision matrices, code references, and the documentation auditors actually want."
+      "title": "Tank floor MFL or PAUT: choose by area, not by tank",
+      "description": "Compare MFL and phased array UT for tank floors by plate thickness, lining, coverage time and edge access, with worked figures and a scope table."
     },
     {
       "href": "/tanks/tank-relocation-and-reerection-ndt-rules",
-      "title": "Tank Relocation and Re-Erection NDT Rules",
-      "description": "Tank Relocation and Re-Erection NDT Rules explained for API 653 inspectors — covering tank relocation, common pitfalls, and the data your audit packet needs."
+      "title": "Tank relocation and re-erection: inspection rules from survey to refill",
+      "description": "Moving a used storage tank: what to measure before cutting, how to plan the cuts, a shell thickness example, weld examination and hydrotest hold points."
     },
     {
       "href": "/tanks/tank-secondary-containment-inspection-and-integrity",
-      "title": "Tank Secondary Containment Inspection and Integrity",
-      "description": "Tank Secondary Containment Inspection and Integrity explained for API 653 inspectors — covering secondary containment, common pitfalls, and the data your a..."
+      "title": "Tank secondary containment inspection: capacity, tightness and drains",
+      "description": "Inspect dikes, bunds, liners, drains and penetrations around storage tanks: a net-capacity example, seepage test, defect table and drainage log."
     }
   ]
 };

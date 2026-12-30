@@ -1,117 +1,119 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "welding-inspection-hub",
+  "path": "/inspect/underwater-welding-inspection-class-and-standard",
+  "title": "Underwater Weld Inspection: Classes, Standard and Checks",
+  "description": "Inspect underwater welds to the right class: Class A, B and O under AWS D3.6M, wet versus dry welding, trial welds, diver inspection and record keeping.",
+  "h1": "Underwater weld inspection: choosing the class and checking the work",
+  "summary": "Settle the weld class before the dive. AWS D3.6M, the American underwater welding code, uses classes to match required quality to the job: Class A for work comparable to surface welding, Class B for less critical use, and Class O when another code's rules also apply. Then prove the procedure at representative depth and plan inspections that a diver can really carry out.",
+  "offer": "inspection",
+  "handoff": "Use outside help when the weld class is disputed, when a diver examination method has not been demonstrated at depth, or when an independent review of trial weld results is needed before mobilisation.",
+  "sections": [
+    {
+      "heading": "Start with the class, not the camera",
+      "html": "\u003cp>A project lead asks for \"underwater weld inspection\". The first reply should be another question: inspected to what class? A diver can send excellent video of a weld that meets the wrong requirement.\u003c/p>\u003cp>AWS D3.6M is the American Welding Society's underwater welding code. The edition listed by the publisher at the time of writing is dated 2017. Classes describe the level of service that a weld must give. The table is a plain-language guide, not the code text.\u003c/p>\u003ctable>\u003ccaption>Weld classes in plain language\u003c/caption>\u003cthead>\u003ctr>\u003cth>Class\u003c/th>\u003cth>Intended level\u003c/th>\u003cth>Typical question for the designer\u003c/th>\u003cth>Effect on inspection\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>A\u003c/td>\u003ctd>Comparable to welds made above water\u003c/td>\u003ctd>Will this carry design load like a dry weld?\u003c/td>\u003ctd>Fuller mechanical testing and tighter limits\u003c/td>\u003c/tr>\u003ctr>\u003ctd>B\u003c/td>\u003ctd>Less critical use, where limited discontinuities can be tolerated\u003c/td>\u003ctd>Has the joint been designed around those limits?\u003c/td>\u003ctd>Different limits; purpose must be stated\u003c/td>\u003c/tr>\u003ctr>\u003ctd>O\u003c/td>\u003ctd>Must also meet a named code or specification\u003c/td>\u003ctd>Which one, and which edition?\u003c/td>\u003ctd>Both sets of rules are checked\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Older editions and project files may mention a Class C, for welds where load bearing was not a main concern. The publisher's description of the 2017 edition lists only A, B and O. If you meet Class C, find the edition that the contract names, then ask the engineer whether the class is still suitable. Do not translate it into B by yourself.\u003c/p>\u003cp>The class belongs to each joint. A temporary bracket and a structural brace on the same repair may have different classes. Mark them on the drawing, since divers cannot browse a contract under water.\u003c/p>"
+    },
+    {
+      "heading": "Wet welding and dry welding are not the same product",
+      "html": "\u003cp>In \u003cstrong>wet welding\u003c/strong>, the diver and arc are in the water. In \u003cstrong>dry hyperbaric welding\u003c/strong>, a chamber or habitat encloses the joint in gas at a pressure close to that of the surrounding water. A \u003cstrong>cofferdam\u003c/strong> keeps water away and may leave the joint at normal air pressure.\u003c/p>\u003ctable>\u003ccaption>What the environment does to the weld\u003c/caption>\u003cthead>\u003ctr>\u003cth>Factor\u003c/th>\u003cth>Wet\u003c/th>\u003cth>Dry hyperbaric\u003c/th>\u003cth>Cofferdam at air pressure\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Cooling\u003c/td>\u003ctd>Very fast\u003c/td>\u003ctd>Slower; preheat possible\u003c/td>\u003ctd>Similar to surface work, but water may cool the back\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Hydrogen\u003c/td>\u003ctd>High, from water broken down in the arc\u003c/td>\u003ctd>Controlled by drying and gas\u003c/td>\u003ctd>Controlled if leaks are stopped\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Arc behaviour with depth\u003c/td>\u003ctd>Pores increase; range narrows\u003c/td>\u003ctd>Pressure alters arc\u003c/td>\u003ctd>Little change\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Visibility\u003c/td>\u003ctd>Poor to fair\u003c/td>\u003ctd>Good\u003c/td>\u003ctd>Good\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Main quality worry\u003c/td>\u003ctd>Pores, hard HAZ, cracks\u003c/td>\u003ctd>Fit-up, moisture, pressure effects\u003c/td>\u003ctd>Water seepage, hidden back side\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Fast cooling and hydrogen create a poor pair in steel with higher hardenability. The heat-affected zone (HAZ) becomes hard just when hydrogen is present, so cracks may appear under the bead after the arc stops. TWI has published guidance on whether sound wet welds can be made and on wet welding repairs. The short answer from an inspector's view: soundness depends on steel, consumable, depth, technique and testing together.\u003c/p>"
+    },
+    {
+      "heading": "Find out what the old steel is",
+      "html": "\u003cp>Repairs often join new steel to a structure built decades ago. If the certificate is missing, take a chemistry sample or suitable field analysis that includes carbon. Then calculate the carbon equivalent with the formula used by the procedure.\u003c/p>\u003cp>Example, using a common formula and illustrative contents: carbon 0.16, manganese 1.20, chromium 0.05, molybdenum 0.02, vanadium 0, nickel 0.10 and copper 0.15. The sum is 0.16 + 1.20/6 + 0.07/5 + 0.25/15 = 0.16 + 0.20 + 0.014 + 0.017 = 0.39. If the procedure was qualified on steel at 0.35, this older steel is outside its evidence and more testing is needed. The number does not predict cracking by itself. It tells you whether the trial steel was a fair stand-in.\u003c/p>"
+    },
+    {
+      "heading": "Prove the procedure where the work will happen",
+      "html": "\u003cp>A procedure weld in a shallow tank does not automatically support a joint at 20 m. Seawater adds roughly one bar for each 10 m, so absolute pressure at 20 m is about three bar. Bubbles, slag and arc length all respond to that change.\u003c/p>\u003cp>Match the trial to the job: steel and thickness, filler and its waterproof coating, position, depth range, water type and temperature, joint gap, power cable length and polarity. The code states which changes need a new qualification. Then test the coupon as the class demands. That may include visual and volumetric examination, bends, tensile tests, impacts, hardness and \u003ca href=\"/inspect/macro-etch-test-on-welds-what-it-actually-shows\">macro sections\u003c/a>.\u003c/p>\u003cp>Add a \u003cstrong>confirmation weld\u003c/strong> at the actual site before production welding when the code or contract calls for it. It is a short sample made in the real current, visibility and temperature. A break test or macro can show within hours that a setting which worked in the tank is failing in the field.\u003c/p>\u003cp>Diver-welder qualification is a third layer. The diver may be a certified welder on land and an experienced diver, and still need a test in the required underwater process and position. Diving safety, fitness and permits sit under separate rules. Welding inspection does not clear a person to dive.\u003c/p>"
+    },
+    {
+      "heading": "Prepare the joint, then inspect the fit-up",
+      "html": "\u003cp>Marine growth, paint, rust and calcareous deposits must come off beyond the weld area. Clean metal is needed for the arc, for the ground connection and later for the examination. High-pressure water, brushes and grinders are used according to site rules.\u003c/p>\u003cp>Fit-up is harder under water than most drawings assume. A sleeve ordered to the design diameter meets a member that is dented, corroded or oval. Use a template or laser survey before fabrication. Example: gap readings at the 12, 3, 6 and 9 o'clock positions are 1, 2, 5 and 3 mm. If the procedure permits a maximum of 3 mm, the joint is out at 6 o'clock, although the mean gap is only 2.75 mm. Record all points, not the mean.\u003c/p>\u003cp>Corrosion also changes thickness at the weld line. Take ultrasonic readings on each side before welding, because an arc on thin wall may burn through. If the back side contains gas, product or trapped hydrogen, stop. That is a safety matter for the owner and diving contractor, and normal weld planning does not cover it.\u003c/p>"
+    },
+    {
+      "heading": "Inspection a diver can perform well",
+      "html": "\u003cp>Plan each task around gloves, current, buoyancy and limited bottom time. A test that takes five minutes on a bench may take forty on a brace.\u003c/p>\u003cul>\u003cli>\u003cstrong>Visual, direct or by camera.\u003c/strong> Start with a wide view that shows location, then move close with a scale and the joint number in the same shot. Clean slag fully. Record in one continuous direction.\u003c/li>\u003cli>\u003cstrong>Magnetic particle.\u003c/strong> Works on ferromagnetic steel with underwater inks and equipment. Prove sensitivity on site with a known indicator. Current can wash particles away.\u003c/li>\u003cli>\u003cstrong>Eddy current or alternating current field measurement.\u003c/strong> Can find surface cracks with less cleaning than particles. The unit often stays topside with a trained operator watching while a diver moves the probe.\u003c/li>\u003cli>\u003cstrong>Ultrasonic.\u003c/strong> Water gives good coupling, but probe control is harder. Position tracking and a clear voice routine matter.\u003c/li>\u003cli>\u003cstrong>Radiography.\u003c/strong> Possible in special cases, but water weakens and scatters radiation, and source safety is demanding.\u003c/li>\u003c/ul>\u003ctable>\u003ccaption>Example dive inspection sheet for one sleeve weld\u003c/caption>\u003cthead>\u003ctr>\u003cth>Stage\u003c/th>\u003cth>Check\u003c/th>\u003cth>Evidence\u003c/th>\u003cth>Stop if\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Before welding\u003c/td>\u003ctd>Clean width, gap, wall thickness\u003c/td>\u003ctd>Four clock readings, photo\u003c/td>\u003ctd>Gap or wall outside procedure\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Root pass\u003c/td>\u003ctd>Slag removed, cracks, pores\u003c/td>\u003ctd>Close video with scale\u003c/td>\u003ctd>Crack or uncleared slag\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Fill passes\u003c/td>\u003ctd>Settings, sequence, interpass cleaning\u003c/td>\u003ctd>Topside log by pass\u003c/td>\u003ctd>Meter values leave the range\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Final visual\u003c/td>\u003ctd>Size, toes, undercut, stops\u003c/td>\u003ctd>Continuous video\u003c/td>\u003ctd>View is blocked\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Delayed surface test\u003c/td>\u003ctd>Cracks at toes and across weld\u003c/td>\u003ctd>Test sheet, sensitivity check\u003c/td>\u003ctd>Indicator not visible\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The delayed test is the one most often squeezed out by the vessel schedule. If the procedure sets a waiting period for hydrogen cracking, plan it as a dive in its own right. A test made ten minutes after the last pass does not replace it.\u003c/p>"
+    },
+    {
+      "heading": "Judge findings by joint class and location",
+      "html": "\u003cp>Wet welds frequently have some \u003ca href=\"/defects\">porosity\u003c/a>. Whether a pore cluster passes depends on its size, its spacing and the class limits. Cracks are treated far more strictly. Do not relax a limit because the weld was difficult to make.\u003c/p>\u003cp>When a crack shows at a weld toe, record the length and mark both ends. Do not grind at once unless the procedure gives that authority. The engineer may need to know whether the crack lies in new weld metal, old steel or the hard zone between them. If the same steel is present in every joint, one crack can be an early warning for all of them.\u003c/p>\u003cp>Repair under water has diminishing returns. Each excavation takes bottom time, adds another hydrogen exposure and removes sound steel. Set a limit on attempts. Consider a clamp, a dry habitat or replacement when it is reached.\u003c/p>"
+    },
+    {
+      "heading": "What to hand over",
+      "html": "\u003cul>\u003cli>Class, code edition and drawing revision for each joint.\u003c/li>\u003cli>Steel analysis with carbon equivalent and formula.\u003c/li>\u003cli>Procedure and diver-welder qualification records for depth and position.\u003c/li>\u003cli>Actual depth, water temperature, visibility and process.\u003c/li>\u003cli>Electrode batch, storage and time in water before use.\u003c/li>\u003cli>Pass log with electrical readings taken as near to the arc as practical. Long cables cause a voltage drop.\u003c/li>\u003cli>Confirmation weld results.\u003c/li>\u003cli>Video with clock position, scale and joint number.\u003c/li>\u003cli>Surface or volumetric test reports, including sensitivity check and delay.\u003c/li>\u003cli>Repairs and areas that could not be inspected.\u003c/li>\u003c/ul>\u003cp>Index the video. Six hours of film named \"Dive 4\" is technically a record and practically useless. Write joint number, start time, end time and result for each segment.\u003c/p>"
+    },
+    {
+      "heading": "Limits to state openly",
+      "html": "\u003cp>Video cannot measure toughness or show a crack beneath the surface. A good coupon does not remove the effect of poor fit-up or a different steel. Passing a class does not make a repair permanent; design life, corrosion protection and fatigue loading still have to be considered by the owner's engineer.\u003c/p>\u003cp>After the weld is accepted, check that cathodic protection is still continuous across the repair, and ask when the first follow-up survey is due. A repaired joint should have a baseline of thickness, photographs and crack test results. Without one, the next diver has nothing to compare with. If a ship is involved, the class society and flag may have their own requirements and approved methods, so agree them before work starts.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Class A always better to specify?",
+      "a": "It asks for more, but it may not be achievable by the chosen process on the actual steel. The designer should choose the class needed for load and consequence. Asking for A and then accepting B results is worse than making an honest choice at the start."
+    },
+    {
+      "q": "Can a wet weld be permanent?",
+      "a": "Some are accepted for long service when the class, design and tests support that use. The word \"permanent\" is an engineering decision for that joint. It should not be assumed because the visual result looks good."
+    },
+    {
+      "q": "Does hyperbaric mean the weld is dry?",
+      "a": "In welding, the term is generally used for work at raised pressure, often in a dry chamber. Some documents use it loosely. Ask whether arc and diver are in water or gas, and record the pressure."
+    },
+    {
+      "q": "Who can interpret underwater ultrasonic results?",
+      "a": "A person qualified in the method and trained on the technique used. The diver who holds the probe may not be the one who interprets the signal, so both names and roles should appear in the report."
+    },
+    {
+      "q": "Do land welding procedures transfer to a cofferdam?",
+      "a": "Possibly, if the joint is dry, at normal pressure and all variables fit. Water on the far side can cool the steel quickly, so preheat and hardness need review before you rely on the surface procedure."
+    },
+    {
+      "q": "What if visibility is close to zero?",
+      "a": "Improve it with a clear-water box, water jet or better timing. If the weld still cannot be seen, record visual examination as incomplete. Touch and voice reports help location but do not support acceptance."
+    }
+  ],
+  "related": [
+    "/inspect/weld-procedure-qualification-record-pqr-from-zero",
+    "/inspect/macro-etch-test-on-welds-what-it-actually-shows",
+    "/ndt-methods",
+    "/defects"
+  ],
+  "references": [
+    {
+      "label": "American Welding Society, D3.6M:2017 Underwater Welding Code",
+      "url": "https://pubs.aws.org/p/1718/d36m2017-underwater-welding-code"
+    },
+    {
+      "label": "ANSI blog, Underwater Welding Code AWS D3.6M:2017",
+      "url": "https://blog.ansi.org/ansi/underwater-welding-code-aws-d3-6m-2017/"
+    },
+    {
+      "label": "TWI, standards applicable to underwater manual metal arc welding",
+      "url": "https://twi-global.com/technical-knowledge/faqs/faq-what-standards-are-applicable-to-underwater-manual-metal-arc-mma-sma-smaw-welding"
+    },
+    {
+      "label": "TWI, Can sound welds be made by wet underwater welding?",
+      "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-can-sound-welds-be-made-by-wet-underwater-welding"
+    },
+    {
+      "label": "TWI, wet welding repairs",
+      "url": "https://www.twi-global.com/technical-knowledge/published-papers/wet-welding-repairs-may-2006"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Underwater Welding Inspection: Class and Standard Considerations",
-  description: "A field-oriented walkthrough of underwater welding for CWIs, with decision matrices, code references, and the documentation auditors actually want.",
-  keywords: ["underwater welding","wet hyperbaric weld","AWS D3.6M","class welding underwater"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://welding-inspection-hub.vercel.app/inspect/underwater-welding-inspection-class-and-standard" },
-  openGraph: {
-    title: "Underwater Welding Inspection: Class and Standard Considerations",
-    description: "A field-oriented walkthrough of underwater welding for CWIs, with decision matrices, code references, and the documentation auditors actually want.",
-    type: 'article',
-    url: "https://welding-inspection-hub.vercel.app/inspect/underwater-welding-inspection-class-and-standard",
-    siteName: "Welding Inspection Hub",
-    locale: 'en_US',
-    publishedTime: "2026-03-22T00:00:00.000Z",
-    modifiedTime: "2026-03-22T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://welding-inspection-hub.vercel.app/inspect/underwater-welding-inspection-class-and-standard", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Underwater Welding Inspection: Class and Standard Considerations",
-  "description": "A field-oriented walkthrough of underwater welding for CWIs, with decision matrices, code references, and the documentation auditors actually want.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://welding-inspection-hub.vercel.app"
-  },
-  "datePublished": "2026-03-22T00:00:00.000Z",
-  "dateModified": "2026-03-22T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://welding-inspection-hub.vercel.app/inspect/underwater-welding-inspection-class-and-standard"
-  },
-  "keywords": "underwater welding, wet hyperbaric weld, AWS D3.6M, class welding underwater"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/inspect" className="hover:underline">inspect</a>
-        <span> / </span>
-        <span>Underwater Welding Inspection: Class and Standard Considerations</span>
-      </nav>
-      <h1>Underwater Welding Inspection: Class and Standard Considerations</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions CWIs, CSWIPs, IWIs, welding QA managers need to make when working on welding inspection and QA/QC. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of underwater welding that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any CWIs how often underwater welding drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most underwater welding programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Inspection stages</th><td>Which activity must occur before the next fabrication step removes access?</td></tr><tr><th>Personnel and methods</th><td>Who is authorized to perform and accept each part of the work?</td></tr><tr><th>Register and dossier</th><td>Can the buyer distinguish work complete from documentation awaiting review?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to underwater welding usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible underwater welding report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of underwater welding should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize underwater welding in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/cmms-for-uae" rel="noopener">Atlantis NDT's cmms for uae ERP write-up</a> to align their practice with what is already published in the wider community.</p><h3>How underwater welding fits into the bigger picture</h3>
-<p>It is easy to study underwater welding as an isolated subject — most courses do exactly that — but the engineering value only appears when you place underwater welding alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.api.org/products-and-services/individual-certification-programs" rel="noopener nofollow">the API individual certification program overview</a> to align their practice with what is already published in the wider community. For most CWIs the question is not "what is underwater welding?" but "where does underwater welding sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in underwater welding, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on wet hyperbaric weld</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-
-<h2>Related on Welding Inspection Hub</h2>
-<ul>
-<li><a href="/career">CWI vs CSWIP vs IWI: Which Cert Fits Which Market?</a></li>
-<li><a href="/defects">Visual Weld Acceptance by Code: ASME Section IX vs AWS D1.1</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

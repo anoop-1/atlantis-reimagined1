@@ -1,109 +1,121 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "construction-ndt-guide",
+  "path": "/practice/post-fire-concrete-inspection-strategy",
+  "title": "Post-Fire Concrete Inspection: Survey Order, Tests and Limits",
+  "description": "How to inspect concrete after a fire: making it safe, zoning the damage, reading colour, using hammer and velocity tests, and coring for depth.",
+  "h1": "Inspecting concrete after a fire: from first entry to repair depth",
+  "summary": "After a fire, make the structure safe, map the damage in zones before cleaning, then measure how deep the heat went. Colour change in cores, sounding, rebound hammer and ultrasonic pulse velocity each show part of that depth. Compare every heated member with an unheated twin. The structural engineer uses the depth and the steel condition to decide on repair, strengthening or removal.",
+  "offer": "consulting",
+  "handoff": "Outside assistance is worth arranging when several test firms work under different insurers, when the survey plan must be agreed before evidence is cleaned away, or when test reports need one consistent review.",
+  "sections": [
+    {
+      "heading": "First 48 hours: what may be done and what must wait",
+      "html": "\u003cp>This plan is written for the person coordinating the survey: an owner’s engineer, a loss adjuster’s technical adviser or a contractor’s quality manager. The pressure is to clean up fast. Cleaning too soon destroys the best evidence of temperature.\u003c/p>\u003col>\u003cli>Wait for the fire service and the structural engineer to release each area. Concrete can shed pieces for days after cooling, and hot spots in debris can restart.\u003c/li>\u003cli>Prop or fence off members with large sags, open shear cracks, exposed main bars or crushed columns. Never test from beneath an unpropped slab in doubt.\u003c/li>\u003cli>Check for asbestos, lead paint and burnt plastics before disturbing soot. Burning PVC releases hydrogen chloride, which settles on concrete and steel as an acid residue.\u003c/li>\u003cli>Photograph everything where it lies: melted fittings, charred timber, warped steel, fallen ceiling tiles.\u003c/li>\u003cli>Take samples of soot-covered surfaces before washing if chloride contamination is possible.\u003c/li>\u003cli>Only then clean a trial strip on each member so that colour and cracking can be seen.\u003c/li>\u003c/ol>\u003cp>Water is part of the damage. Hoses cool hot concrete suddenly, which adds cracking. Water also fills hollow-core units and ducts, and that load stays after the fire is out.\u003c/p>"
+    },
+    {
+      "heading": "Let the debris tell you the temperature",
+      "html": "\u003cp>Fire surveys start with a rough temperature map. Everyday materials act as markers, because each softens or melts at a known point. Aluminium melts at about 660 °C and copper at about 1,085 °C. A melted aluminium window frame next to intact copper pipe therefore brackets the local gas temperature.\u003c/p>\u003cp>Three cautions apply. These are temperatures of the object, not of the concrete core. Alloys melt over a range that can sit well below the pure metal. And items fall, so a melted lamp on the floor may have been heated at ceiling level. Use at least two markers per zone and plot them on the floor plan.\u003c/p>\u003ctable>\u003ccaption>Zone the building before choosing tests\u003c/caption>\u003cthead>\u003ctr>\u003cth>Zone\u003c/th>\u003cth>What is visible\u003c/th>\u003cth>Purpose of testing there\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>A: smoke only\u003c/td>\u003ctd>Soot, paint intact\u003c/td>\u003ctd>Provides the unheated reference for the rest\u003c/td>\u003c/tr>\u003ctr>\u003ctd>B: surface heating\u003c/td>\u003ctd>Paint gone, fine cracking, little spalling\u003c/td>\u003ctd>Confirm that heat stayed within the cover\u003c/td>\u003c/tr>\u003ctr>\u003ctd>C: deep heating\u003c/td>\u003ctd>Spalling, colour change, some bars exposed\u003c/td>\u003ctd>Measure depth of damage and test steel\u003c/td>\u003c/tr>\u003ctr>\u003ctd>D: distress\u003c/td>\u003ctd>Sagging, buckled bars, wide cracks, crushed areas\u003c/td>\u003ctd>Usually none until propped; the engineer decides whether to keep the member\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "Reading colour in heated concrete",
+      "html": "\u003cp>Colour is the simplest depth gauge, because heat leaves a permanent change in many concretes. A paper by Hager in \u003cem>Fire Technology\u003c/em> gives ranges that are widely quoted in surveys.\u003c/p>\u003ctable>\u003ccaption>Colour change reported for heated concrete (Hager, Fire Technology)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Approximate temperature\u003c/th>\u003cth>What may be seen\u003c/th>\u003cth>Reason\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>About 250 to 300 °C\u003c/td>\u003ctd>First clear change in iron-bearing aggregate\u003c/td>\u003ctd>Oxidation of iron minerals\u003c/td>\u003c/tr>\u003ctr>\u003ctd>300 to 600 °C\u003c/td>\u003ctd>Pink to red in siliceous aggregate such as quartz or flint\u003c/td>\u003ctd>Same reaction, developed\u003c/td>\u003c/tr>\u003ctr>\u003ctd>600 to 900 °C\u003c/td>\u003ctd>Whitish grey cement paste\u003c/td>\u003ctd>Breakdown of the paste\u003c/td>\u003c/tr>\u003ctr>\u003ctd>900 to 1,000 °C\u003c/td>\u003ctd>Buff\u003c/td>\u003ctd>Advanced alteration\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Around 700 °C and above, limestone or dolomite\u003c/td>\u003ctd>Whitening\u003c/td>\u003ctd>Carbonate aggregate decomposes\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Pink is useful to engineers because it marks concrete that has reached roughly the level at which strength loss starts to matter. But the absence of pink proves nothing. Limestone, igneous and lightweight aggregates may show little red at any temperature. Some aggregates are naturally pink. Compare with a core from Zone A, from the same pour, under the same light.\u003c/p>\u003cp>The same paper makes the wider point that colour does not measure strength and should be used alongside other techniques.\u003c/p>"
+    },
+    {
+      "heading": "Surface tests: quick, comparative, easily misread",
+      "html": "\u003cp>Hammer tapping comes first. A dull or hollow sound marks loose cover, and a ring marks sound concrete. It costs nothing and sets out where instruments should go.\u003c/p>\u003cul>\u003cli>\u003cstrong>Rebound hammer.\u003c/strong> A spring-driven mass strikes the surface and the rebound is recorded. It senses the outer few centimetres at most. On fire-damaged concrete use it only to compare like with like: same member type, same direction, same surface finish. Spalled faces give erratic numbers. Drying and carbonation can harden the skin while weaker material lies beneath.\u003c/li>\u003cli>\u003cstrong>Drilling resistance.\u003c/strong> The effort needed to drill is logged against depth. Soft, heated concrete drills easily, then resistance climbs to a plateau. The start of the plateau estimates the damaged depth. Hitting aggregate makes the trace jagged, so average several holes.\u003c/li>\u003cli>\u003cstrong>Pull-off test.\u003c/strong> A disc glued to the prepared surface is pulled until it breaks. Repeated after each stage of removal, it shows whether the surface left is strong enough to carry a repair.\u003c/li>\u003c/ul>\u003cp>Do not convert any of these readings to compressive strength with the chart supplied with the instrument. Those charts were drawn from undamaged concrete. The reasons are set out in rebound hammer and pulse velocity for strength.\u003c/p>"
+    },
+    {
+      "heading": "Ultrasonic velocity can estimate damaged depth",
+      "html": "\u003cp>Ultrasonic pulse velocity, or UPV, times a sound pulse between two probes. Heating dries and micro-cracks the paste, and the pulse slows. Through a column the result is an average of poor skin and good core, so a modest drop may hide a badly heated face.\u003c/p>\u003cp>For a slab reached from one side, place both probes on the same face and increase the spacing step by step. At short spacing the pulse travels in the damaged layer. Beyond a certain distance it arrives sooner by diving into the faster concrete below. On a plot of time against distance the slope changes at that crossover.\u003c/p>\u003ctable>\u003ccaption>Example: depth of a slow layer from a surface velocity profile (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Quantity\u003c/th>\u003cth>Value\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Velocity in damaged layer\u003c/td>\u003ctd>2.6 km/s\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Velocity in sound concrete\u003c/td>\u003ctd>4.3 km/s\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Crossover distance from the plot\u003c/td>\u003ctd>180 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Depth = half the crossover × √[(4.3 − 2.6) ÷ (4.3 + 2.6)]\u003c/td>\u003ctd>90 × 0.496 = 45 mm\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Heat damage fades gradually, not in a neat layer, so 45 mm is a working figure to compare with cores. The method fails where loose skin breaks contact, where cracks cross the line and where bars run along it. Moisture from hoses also raises velocity and flatters the result. Wait for the surface to dry, or test reference areas that were wetted as well.\u003c/p>"
+    },
+    {
+      "heading": "Cores give depth; plan each one",
+      "html": "\u003cp>Cores carry the weight of the decision. Take them full depth through the heated face where the engineer permits it, avoiding bars and all stressed steel.\u003c/p>\u003col>\u003cli>Photograph the core wet and dry against a scale and a colour card, heated face marked.\u003c/li>\u003cli>Measure the depth of each colour band and the depth of cracks lying parallel to the surface.\u003c/li>\u003cli>Cut slices for petrography. A petrographer looks at paste and aggregate under a microscope and can place the heat boundary much more closely than the eye.\u003c/li>\u003cli>Test compressive strength on the inner, unaffected length only, or state clearly that the sample included damaged concrete.\u003c/li>\u003cli>Where PVC burned, measure chloride in thin slices from the surface inward.\u003c/li>\u003cli>Repeat every step on at least one Zone A core.\u003c/li>\u003c/ol>\u003cp>Strength tests on heated cores can mislead in the reassuring direction. The outer layer often breaks away during coring, and the piece that survives to be tested is the good part. Log the lost length.\u003c/p>"
+    },
+    {
+      "heading": "Reinforcement and prestressing steel",
+      "html": "\u003cp>Steel loses strength while hot and recovers some or most of it when it cools. How much depends on how the steel was made and how hot it became. Hot-rolled bar usually recovers well from moderate heating. Cold-worked bar and prestressing wire owe their strength to processing that heat undoes, so their loss can be permanent at lower temperatures.\u003c/p>\u003cul>\u003cli>Plot the bar depth on the same section as the pink boundary. A bar well behind it was probably protected; a bar in front of it, or exposed by spalling, needs testing.\u003c/li>\u003cli>Portable hardness testing on cleaned bars compares heated with unheated bars of the same type. It screens; it does not replace a tensile test.\u003c/li>\u003cli>Cut tensile samples only where the engineer selects them and after propping.\u003c/li>\u003cli>Look for bars that have buckled between links, and for loss of bond along the bar.\u003c/li>\u003cli>Treat any fire near prestressed units as an engineer’s matter from the first day. Besides strength, the prestress itself may have relaxed, and that leaves no colour.\u003c/li>\u003c/ul>\u003cp>Position of the steel can be confirmed with a cover meter, though not through loose, delaminated cover. See \u003ca href=\"/structural\">rebar detection\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "From damaged depth to a repair sketch",
+      "html": "\u003cp>Take a beam 300 mm wide and 600 mm deep, heated on both sides and the soffit. Cores and velocity work agree on a damaged depth of 22 mm. Design cover to the links is 40 mm.\u003c/p>\u003ctable>\u003ccaption>Example: section left after removing 22 mm (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Item\u003c/th>\u003cth>Calculation\u003c/th>\u003cth>Result\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Original area\u003c/td>\u003ctd>300 × 600\u003c/td>\u003ctd>180,000 mm²\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Width left\u003c/td>\u003ctd>300 − 2 × 22\u003c/td>\u003ctd>256 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Depth left\u003c/td>\u003ctd>600 − 22\u003c/td>\u003ctd>578 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Area left\u003c/td>\u003ctd>256 × 578\u003c/td>\u003ctd>147,968 mm²\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Share of original\u003c/td>\u003ctd>147,968 ÷ 180,000\u003c/td>\u003ctd>82%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cover left before repair\u003c/td>\u003ctd>40 − 22\u003c/td>\u003ctd>18 mm\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The arithmetic scopes the work: how much to break out, how much cover to rebuild, how long the props stay. It is not a capacity check. Capacity depends on the steel, the position of the loss, bond and the load the member must carry during repair. That assessment is made by the structural engineer.\u003c/p>\u003cp>Fire resistance has to be restored too. Eighteen millimetres of remaining cover may carry load on the day, yet fall short for the next fire and for durability.\u003c/p>"
+    },
+    {
+      "heading": "Setting up the test schedule",
+      "html": "\u003ctable>\u003ccaption>A survey schedule for one fire-affected floor (example quantities; adjust to size and variability)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Step\u003c/th>\u003cth>Where\u003c/th>\u003cth>Example effort\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Visual and tapping survey\u003c/td>\u003ctd>Every member, every face reachable\u003c/td>\u003ctd>100% of the floor\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Rebound and velocity comparison\u003c/td>\u003ctd>Each member type in Zones A, B and C\u003c/td>\u003ctd>Same grid on all, with at least one Zone A twin\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Drilling resistance\u003c/td>\u003ctd>Zones B and C\u003c/td>\u003ctd>3 holes per tested face\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cores with petrography\u003c/td>\u003ctd>Boundary of B and C, worst of C, reference in A\u003c/td>\u003ctd>6 to 8\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Steel hardness, then tensile\u003c/td>\u003ctd>Exposed or shallow bars in C, reference in A\u003c/td>\u003ctd>Chosen by the engineer\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Pull-off\u003c/td>\u003ctd>After breakout\u003c/td>\u003ctd>Each prepared repair area\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Put the cores on the boundary between zones, where the answer is unknown. Coring only the blackest area confirms what everyone can already see. Agree the schedule in writing with every party that will rely on it before drilling starts, since locations are lost after repair.\u003c/p>"
+    },
+    {
+      "heading": "Limits to state in the report",
+      "html": "\u003cp>Say what remains open. Tests at selected points cannot prove that every hidden face is sound. Restraint is another gap: a floor that expanded in the fire may have pushed columns or cracked walls well outside the burnt area, so walk the floors above, below and beside it. A level and plumb survey picks up movement that no concrete test will show.\u003c/p>\u003cp>File the zone plan, raw readings, core log, photographs and chain of custody together. The report should give measured depth, method, location and uncertainty, and leave the verdict on each member to the engineer. Basic methods are introduced under \u003ca href=\"/structural\">concrete NDT\u003c/a>.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does pink concrete always have to be removed?",
+      "a": "Not automatically. Pink suggests that the concrete reached roughly 300 °C or more, if the aggregate is one that turns pink. The engineer decides on removal from depth, strength, bond and the job the member does."
+    },
+    {
+      "q": "Can a rebound hammer prove that concrete survived a fire?",
+      "a": "No. It compares surface hardness. A similar reading to an unheated member is encouraging, but it says little about concrete deeper than the skin or about the steel."
+    },
+    {
+      "q": "How long after the fire should testing start?",
+      "a": "Documentation starts as soon as entry is safe. Instrument tests follow once surfaces are cleaned and dry. Some cracking and spalling develops over days, so repeat the visual survey after about a week."
+    },
+    {
+      "q": "What if the concrete never changes colour?",
+      "a": "Use petrography, drilling resistance and velocity profiles, and compare with unheated cores. Many aggregates show weak colour change, so lack of colour cannot be read as lack of heat."
+    },
+    {
+      "q": "Should steelwork in the building be inspected as well?",
+      "a": "Yes. Check straightness, connections, bolts and fire protection. High-strength bolts may have lost strength through heating even if they look intact, so the engineer may ask for samples."
+    },
+    {
+      "q": "Can radar map fire damage?",
+      "a": "It can show delamination and changes in moisture, and it helps to locate bars and tendons before coring. It is not a direct measure of strength loss."
+    },
+    {
+      "q": "Who signs off reuse of the building?",
+      "a": "The structural engineer and, where the law requires, the building authority. Test firms report measurements and their limits."
+    }
+  ],
+  "related": [
+    "/structural",
+    "/methods"
+  ],
+  "references": [
+    {
+      "label": "Hager, Colour Change in Heated Concrete, Fire Technology",
+      "url": "https://link.springer.com/article/10.1007/s10694-012-0320-7"
+    },
+    {
+      "label": "Commonwealth of Massachusetts: Post-Fire Damage Inspection of Concrete Structures, final report",
+      "url": "https://www.mass.gov/doc/post-fire-damage-inspection-of-concrete-structures-final-report/download"
+    },
+    {
+      "label": "Government of British Columbia: Post-Fire Bridge Assessment Procedures, April 2018",
+      "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/natural-resource-use/resource-roads/bridge-design-construction/guidelines-and-procedures/post-fire_bridge_assessment_procedures_april_2018.pdf"
+    },
+    {
+      "label": "Iowa DOT: Bridges Subjected to Fire, research summary",
+      "url": "https://publications.iowa.gov/45297/1/Iowa%20DOT%20Research%20Solutions%20-%2020-SPR2-003%20-%20Bridges%20Subjected%20to%20Fire.pdf"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Post-Fire Concrete Inspection Strategy: From Visual Through to Coring",
-  description: "Working notes for structural inspectors on fire damage concrete: how to choose the technique, document the decision, and survive the next audit.",
-  keywords: ["fire damage concrete","post fire inspection","concrete heat damage","fire NDT"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://construction-ndt-guide.vercel.app/practice/post-fire-concrete-inspection-strategy" },
-  openGraph: {
-    title: "Post-Fire Concrete Inspection Strategy: From Visual Through to Coring",
-    description: "Working notes for structural inspectors on fire damage concrete: how to choose the technique, document the decision, and survive the next audit.",
-    type: 'article',
-    url: "https://construction-ndt-guide.vercel.app/practice/post-fire-concrete-inspection-strategy",
-    siteName: "Construction NDT Guide",
-    locale: 'en_US',
-    publishedTime: "2025-12-04T00:00:00.000Z",
-    modifiedTime: "2025-12-04T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://construction-ndt-guide.vercel.app/practice/post-fire-concrete-inspection-strategy", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Post-Fire Concrete Inspection Strategy: From Visual Through to Coring",
-  "description": "Working notes for structural inspectors on fire damage concrete: how to choose the technique, document the decision, and survive the next audit.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://construction-ndt-guide.vercel.app"
-  },
-  "datePublished": "2025-12-04T00:00:00.000Z",
-  "dateModified": "2025-12-04T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://construction-ndt-guide.vercel.app/practice/post-fire-concrete-inspection-strategy"
-  },
-  "keywords": "fire damage concrete, post fire inspection, concrete heat damage, fire NDT"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/practice" className="hover:underline">practice</a>
-        <span> / </span>
-        <span>Post-Fire Concrete Inspection Strategy: From Visual Through to Coring</span>
-      </nav>
-      <h1>Post-Fire Concrete Inspection Strategy: From Visual Through to Coring</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions structural inspectors, concrete QC engineers, infrastructure QA need to make when working on construction & infrastructure NDT. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of fire damage concrete that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any structural inspectors how often fire damage concrete drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most fire damage concrete programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Weld population</th><td>Can the bidder match the requested examination to the same weld list used by the project?</td></tr><tr><th>Extent and access</th><td>What happens if the actual access or weld population differs from the RFQ?</td></tr><tr><th>Reporting and changes</th><td>How will the buyer distinguish planned examinations from approved variations?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to fire damage concrete usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible fire damage concrete report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of fire damage concrete should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize fire damage concrete in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/quality-management-for-pipeline-integrity-services" rel="noopener">the quality management for pipeline integrity services ERP page on Atlantis NDT</a> to align their practice with what is already published in the wider community.</p><h3>How fire damage concrete fits into the bigger picture</h3>
-<p>It is easy to study fire damage concrete as an isolated subject — most courses do exactly that — but the engineering value only appears when you place fire damage concrete alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iaea.org/topics/non-destructive-testing" rel="noopener nofollow">the IAEA non-destructive testing programme</a> to align their practice with what is already published in the wider community. For most structural inspectors the question is not "what is fire damage concrete?" but "where does fire damage concrete sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in fire damage concrete, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on post fire inspection</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on Construction NDT Guide</h2>
-<ul>
-<li><a href="/practice/gpr-vs-rebar-locator-when-which">GPR vs Rebar Locator: When Each One Earns the Hourly Rate</a></li>
-<li><a href="/practice/post-fire-concrete-inspection-strategy">Concrete Strength: Rebound Hammer vs Ultrasonic Pulse Velocity</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

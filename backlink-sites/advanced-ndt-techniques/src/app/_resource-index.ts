@@ -52,27 +52,27 @@ export const resources = [
   },
   {
     "href": "/deepdives/automated-ut-scanner-deployment-2026",
-    "title": "Automated UT Scanner Deployment: A 2026 Playbook",
+    "title": "Deploying an automated ultrasonic scanner: a site plan that survives the first shift",
     "group": "Subject resources"
   },
   {
     "href": "/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
-    "title": "Eddy Current Array for Heat Exchanger Tubes: A Field Workflow",
+    "title": "Low-frequency eddy current on thick aluminium and clad metal",
     "group": "Subject resources"
   },
   {
     "href": "/deepdives/electromagnetic-acoustic-transducer-emat-realistic-uses",
-    "title": "EMAT Transducers: Realistic Uses Beyond the Sales Pitch",
+    "title": "EMAT inspection: realistic uses, and the jobs to leave to piezoelectric probes",
     "group": "Subject resources"
   },
   {
     "href": "/deepdives/full-matrix-capture-fmc-tfm-when-it-justifies-its-cost",
-    "title": "Full Matrix Capture (FMC) / TFM: When It Justifies Its Cost",
+    "title": "Full matrix capture and TFM: when the extra effort pays back",
     "group": "Subject resources"
   },
   {
     "href": "/deepdives/guided-wave-screening-program-design",
-    "title": "Guided Wave Screening Program Design for Long Pipelines",
+    "title": "Designing a guided wave screening program for long pipelines",
     "group": "Subject resources"
   },
   {

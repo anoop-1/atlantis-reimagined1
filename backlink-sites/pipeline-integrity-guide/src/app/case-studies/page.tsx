@@ -8,29 +8,29 @@ const hub = {
   "intro": "Tool selection, data validation, direct assessment, coating faults and repair choice for pipeline integrity staff. Worked examples are illustrative and are labelled that way.",
   "items": [
     {
+      "href": "/case-studies/pipeline-rehabilitation-options-composite-vs-steel-sleeve",
+      "title": "Composite wrap, steel sleeve or cut-out: choosing a pipeline repair",
+      "description": "Compare composite wraps, Type A and Type B steel sleeves and pipe replacement by defect type, with load-sharing and carbon equivalent examples and hold points."
+    },
+    {
       "href": "/case-studies/direct-assessment-eca-dca-ica-which-when",
-      "title": "Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared",
-      "description": "Direct Assessment for Buried Pipelines explained for pipeline integrity engineers — covering direct assessment, common pitfalls, and the data your audit pa..."
-    },
-    {
-      "href": "/case-studies/ili-data-validation-workflow-anomaly-truth-table",
-      "title": "ILI Data Validation Workflow: Building an Anomaly Truth Table",
-      "description": "ILI Data Validation Workflow explained for pipeline integrity engineers — covering ILI validation, common pitfalls, and the data your audit packet needs."
-    },
-    {
-      "href": "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
-      "title": "In-Line Inspection Tool Selection: MFL vs UT vs EMAT",
-      "description": "Working notes for pipeline integrity engineers on in-line inspection: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Direct assessment for pipelines: ECDA, ICDA and SCCDA, and when each applies",
+      "description": "Choose external corrosion, internal corrosion or stress corrosion cracking direct assessment, see where each breaks down, and learn how to pick the digs."
     },
     {
       "href": "/case-studies/pipeline-coating-disbondment-detection-tools",
-      "title": "Pipeline Coating Disbondment: Detection Tools and Field Workflow",
-      "description": "Practical guide for pipeline integrity engineers: how to apply coating disbondment in real inspection work, what auditors expect, and where most programs f..."
+      "title": "How to detect disbonded pipeline coating, and why surveys can miss it",
+      "description": "Learn why DCVG and close-interval surveys can miss disbonded pipeline coating, what EMAT adds, and how to record a dig so that shielding is proved, not guessed."
     },
     {
-      "href": "/case-studies/pipeline-rehabilitation-options-composite-vs-steel-sleeve",
-      "title": "Pipeline Rehabilitation Options: Composite Sleeves vs Steel Sleeves",
-      "description": "A field-oriented walkthrough of pipeline repair for pipeline integrity engineers, with decision matrices, code references, and the documentation auditors a..."
+      "href": "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
+      "title": "MFL, UT or EMAT: choosing an in-line inspection tool by threat",
+      "description": "Match magnetic flux leakage, ultrasonic and EMAT in-line inspection tools to the threat, the fluid and the line, with a worked speed check."
+    },
+    {
+      "href": "/case-studies/ili-data-validation-workflow-anomaly-truth-table",
+      "title": "Validating in-line inspection data with a truth table and dig results",
+      "description": "Validate an in-line inspection run with a truth table, a depth comparison against field measurements and a clear rule for accepting, regrading or rejecting it."
     }
   ]
 };

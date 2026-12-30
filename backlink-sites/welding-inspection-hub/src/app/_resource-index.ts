@@ -27,7 +27,7 @@ export const resources = [
   },
   {
     "href": "/inspect/gtaw-vs-gmaw-process-influence-on-weld-quality",
-    "title": "GTAW vs GMAW Process Influence on Weld Quality and Inspection Findings",
+    "title": "GTAW vs GMAW: how the process shapes the flaws you should look for",
     "group": "Subject resources"
   },
   {
@@ -42,7 +42,7 @@ export const resources = [
   },
   {
     "href": "/inspect/macro-etch-test-on-welds-what-it-actually-shows",
-    "title": "Macro-Etch Test on Welds: What It Actually Shows You",
+    "title": "The macro-etch test on welds: what one polished slice can tell you",
     "group": "Subject resources"
   },
   {
@@ -62,17 +62,17 @@ export const resources = [
   },
   {
     "href": "/inspect/underwater-welding-inspection-class-and-standard",
-    "title": "Underwater Welding Inspection: Class and Standard Considerations",
+    "title": "Underwater weld inspection: choosing the class and checking the work",
     "group": "Subject resources"
   },
   {
     "href": "/inspect/weld-acceptance-on-coated-and-cladded-components",
-    "title": "Weld Acceptance on Coated and Cladded Components",
+    "title": "Weld acceptance on coated, clad and overlaid components",
     "group": "Subject resources"
   },
   {
     "href": "/inspect/weld-procedure-qualification-record-pqr-from-zero",
-    "title": "Weld Procedure Qualification Record (PQR) From Zero",
+    "title": "The weld procedure qualification record (PQR), built step by step",
     "group": "Subject resources"
   },
   {

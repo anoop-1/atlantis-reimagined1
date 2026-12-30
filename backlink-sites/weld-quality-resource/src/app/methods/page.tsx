@@ -9,28 +9,28 @@ const hub = {
   "items": [
     {
       "href": "/methods/duplex-stainless-weld-inspection-watchouts",
-      "title": "Duplex Stainless Steel Weld Inspection: Watchouts You Cannot Ignore",
-      "description": "Working notes for CWIs on duplex stainless weld: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Inspecting duplex stainless steel welds: what a sound-looking weld can hide",
+      "description": "How to inspect duplex stainless steel welds: ferrite checks, heat input records, heat tint, intermetallic phases, penetrant and ultrasonic limits, and repairs."
     },
     {
       "href": "/methods/orbital-welding-inspection-semiconductor-pharma-piping",
-      "title": "Orbital Welding Inspection for Semiconductor & Pharma Piping",
-      "description": "Orbital Welding Inspection for Semiconductor & Pharma Piping explained for CWIs — covering orbital welding inspection, common pitfalls, and the data your a..."
+      "title": "Orbital weld inspection for high-purity pharmaceutical and semiconductor tubing",
+      "description": "Inspect orbital tube welds in pharmaceutical and semiconductor systems: coupons, purge, bead shift, colour, borescope checks, blind welds and weld logs."
     },
     {
       "href": "/methods/phased-array-vs-radiography-girth-welds-which-finds-more",
-      "title": "Phased Array vs Radiography on Girth Welds: Which Finds More Defects?",
-      "description": "A field-oriented walkthrough of PAUT vs RT for CWIs, with decision matrices, code references, and the documentation auditors actually want."
+      "title": "Phased array or radiography on girth welds: which one finds the flaws you have?",
+      "description": "Which finds more girth weld flaws, phased array or radiography? Compare by flaw type, bevel angle, wall and access, with worked beam and contrast examples."
     },
     {
       "href": "/methods/weld-distortion-vs-residual-stress-different-problems",
-      "title": "Weld Distortion vs Residual Stress: Two Different Problems With Different Cures",
-      "description": "A field-oriented walkthrough of weld distortion for CWIs, with decision matrices, code references, and the documentation auditors actually want."
+      "title": "Weld distortion and residual stress: why fixing one can worsen the other",
+      "description": "Weld distortion is movement you can measure; residual stress is locked in and invisible. How to tell which one you have, control it and record the evidence."
     },
     {
       "href": "/methods/weld-mapping-as-a-quality-discipline",
-      "title": "Weld Mapping as a Quality Discipline, Not a Paperwork Burden",
-      "description": "Practical guide for CWIs: how to apply weld mapping in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "Weld mapping as a quality discipline, from joint number to handover",
+      "description": "How to build a weld map that holds up: joint numbering, heat and welder links, repairs and cut-outs, lot sampling, a daily routine and a recall test."
     }
   ]
 };

@@ -27,7 +27,7 @@ export const resources = [
   },
   {
     "href": "/management/corrosion-rate-vs-thickness-trends-what-the-data-says",
-    "title": "Corrosion Rate vs Thickness Trends: What the Long-Term Data Actually Tells You",
+    "title": "Corrosion Rate vs Thickness Trends: What the Data Can and Cannot Tell You",
     "group": "Subject resources"
   },
   {
@@ -42,12 +42,12 @@ export const resources = [
   },
   {
     "href": "/management/cui-inspection-strategy-when-to-strip-insulation",
-    "title": "Corrosion Under Insulation (CUI) — Detection & Management Strategy",
+    "title": "CUI Inspection Strategy: When to Strip the Insulation and When to Leave It On",
     "group": "Subject resources"
   },
   {
     "href": "/management/erosion-corrosion-vs-flow-accelerated-corrosion",
-    "title": "Erosion-Corrosion — Flow-Accelerated Corrosion NDT Methods",
+    "title": "Erosion-Corrosion vs Flow-Accelerated Corrosion: Telling Them Apart on a Thinned Pipe",
     "group": "Subject resources"
   },
   {
@@ -62,7 +62,7 @@ export const resources = [
   },
   {
     "href": "/management/microbiologically-influenced-corrosion-mic-detection",
-    "title": "Microbiologically Influenced Corrosion (MIC) — Detection & Treatment",
+    "title": "Microbiologically Influenced Corrosion: Finding the Pits and Proving the Cause",
     "group": "Subject resources"
   },
   {
@@ -72,7 +72,7 @@ export const resources = [
   },
   {
     "href": "/management/msl-stress-corrosion-cracking-austenitic-stainless",
-    "title": "Stress Corrosion Cracking (SCC) — NDT Detection & Prevention",
+    "title": "Stress Corrosion Cracking of Austenitic Stainless Steel: Chloride or Polythionic Acid?",
     "group": "Subject resources"
   },
   {

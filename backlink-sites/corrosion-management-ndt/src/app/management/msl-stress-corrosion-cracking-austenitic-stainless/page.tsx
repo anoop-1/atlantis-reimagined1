@@ -1,121 +1,118 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "corrosion-management-ndt",
+  "path": "/management/msl-stress-corrosion-cracking-austenitic-stainless",
+  "title": "Chloride and Polythionic SCC in Austenitic Stainless Steel",
+  "description": "Chloride versus polythionic acid stress corrosion cracking in austenitic stainless steel: when each occurs, where to look, which NDT finds it and what to do.",
+  "h1": "Stress Corrosion Cracking of Austenitic Stainless Steel: Chloride or Polythionic Acid?",
+  "summary": "Two cracking mechanisms catch 300-series stainless steel in refineries. Chloride cracking needs chlorides, water, tension and usually warmth, and it can grow in service. Polythionic acid cracking strikes during shutdown, when sulphide scale on sensitised steel meets air and moisture. Thickness readings find neither. Ask when the crack formed and whether the steel was sensitised.",
+  "offer": "inspection",
+  "handoff": "Bring in crack-detection specialists when stainless equipment is opened after chloride exposure or an unprotected shutdown. Agree the cleaning method, the weld list and the ultrasonic set-up beforehand, and keep any sizing results for the owner's engineer.",
+  "sections": [
+    {
+      "heading": "One alloy family, two very different days",
+      "html": "\u003cp>This guide is for the unit inspector who has a branching crack indication on a 304 or 321 stainless line and a restart date. Stress corrosion cracking (SCC) needs three things together: a susceptible metal, a specific environment and tensile stress. Residual stress from welding or cold forming is enough. The line does not have to be under pressure.\u003c/p>\u003cp>The first question is which environment did it, because the answer decides where else to look.\u003c/p>\u003ctable>\u003ccaption>The two mechanisms compared\u003c/caption>\u003cthead>\u003ctr>\u003cth>Question\u003c/th>\u003cth>Chloride SCC\u003c/th>\u003cth>Polythionic acid SCC\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>When does it happen?\u003c/td>\u003ctd>In service, or while warm and wet\u003c/td>\u003ctd>At shutdown, on opening, or at start-up\u003c/td>\u003c/tr>\u003ctr>\u003ctd>What is needed?\u003c/td>\u003ctd>Chloride, liquid water, tension, usually warmth\u003c/td>\u003ctd>Sulphide scale, air, moisture, tension\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Must the steel be sensitised?\u003c/td>\u003ctd>No\u003c/td>\u003ctd>Yes, in practice\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Usual crack path\u003c/td>\u003ctd>Through the grains, with many branches\u003c/td>\u003ctd>Along the grain boundaries\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Which side?\u003c/td>\u003ctd>Outside under insulation, or inside where water dries\u003c/td>\u003ctd>Inside, on the sulphided process side\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Typical places\u003c/td>\u003ctd>Insulated warm lines, thermowells, deadlegs, exchanger tubes\u003c/td>\u003ctd>Hydroprocessing and reformer piping, heater tubes, reactor internals\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Main defence\u003c/td>\u003ctd>Keep chlorides and water off warm steel\u003c/td>\u003ctd>Keep air and water off the scale, or neutralise it\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Sensitised means that chromium carbides have formed at the grain edges after time at high temperature. The metal beside them is short of chromium. Welding can do it in a narrow band. Years of hot service can do it to a whole tube.\u003c/p>"
+    },
+    {
+      "heading": "Chloride cracking: a little salt goes a long way",
+      "html": "\u003cp>Bulk water analysis misleads people here. Water with a modest chloride level can be harmless in a full pipe. The same water dripping on to warm steel dries and leaves its salt. The next drop adds more. A simple mass balance shows the effect.\u003c/p>\u003ctable>\u003ccaption>Example: 50 ppm chloride water drying on a warm surface\u003c/caption>\u003cthead>\u003ctr>\u003cth>Water evaporated\u003c/th>\u003cth>Concentration factor\u003c/th>\u003cth>Chloride in the liquid left\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>None\u003c/td>\u003ctd>1\u003c/td>\u003ctd>50 ppm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>90%\u003c/td>\u003ctd>10\u003c/td>\u003ctd>500 ppm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>99%\u003c/td>\u003ctd>100\u003c/td>\u003ctd>5,000 ppm\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>In this illustrative case, a film that is almost dry holds a hundred times the starting level. That is why cracks favour places that wet and dry in turn: under insulation, at a vapour line, in a crevice, or behind a leaking tracer.\u003c/p>\u003cp>Salt can also arrive as air. A 2013 safety bulletin from the UK Health and Safety Executive describes long reactor thermowells that drew in outside air as they cooled and pushed it out as they heated. Most of the cracks were in the extension above the vessel, where nobody expected process chloride.\u003c/p>\u003cp>Temperature matters too. API 571, the refinery damage mechanism document, is usually cited for a value near 60 °C as the point above which chloride cracking becomes a concern. Read the current edition for its wording. Do not treat the figure as a safe floor. Heavy salt, high stress or acid conditions can bring cracking at lower temperatures.\u003c/p>\u003cp>Nickel content has a large effect. The common 304, 316, 321 and 347 grades sit in the vulnerable range. The molybdenum in 316 helps against pitting and gives only modest help against cracking. Duplex and high-nickel alloys resist better, within limits of their own.\u003c/p>"
+    },
+    {
+      "heading": "Polythionic acid cracking: the shutdown problem",
+      "html": "\u003cp>In hot sulphur service, stainless steel grows a thin sulphide scale. It does no harm while the unit runs. Open the equipment, let in air and moisture, and the scale reacts to form polythionic acids. If the steel beneath is sensitised and stressed, cracks can form quickly. They may appear between the first walkdown and the restart.\u003c/p>\u003cul>\u003cli>A line that was sound at the last inspection can leak at start-up, with no process upset to blame.\u003c/li>\u003cli>A hydrotest or a water wash can supply the moisture.\u003c/li>\u003cli>Damage is worst at welds, bends and supports, where stress and sensitisation meet.\u003c/li>\u003cli>Stabilised grades such as 321 and 347 resist sensitising, and low-carbon grades resist it for a time. Long exposure at high temperature can still catch them.\u003c/li>\u003c/ul>\u003cp>NACE SP0170 (earlier issued as RP0170) is the practice for protecting stainless equipment from this cracking during a shutdown. It covers keeping air out with dry nitrogen, keeping surfaces dry, and washing with an alkaline soda ash solution. Solution strength, chloride limits and contact rules should come from the current document and the site procedure. An uncontrolled wash can bring in chlorides and trade one mechanism for the other.\u003c/p>"
+    },
+    {
+      "heading": "Where to put the inspection hours",
+      "html": "\u003ctable>\u003ccaption>Priority list for a mixed stainless system\u003c/caption>\u003cthead>\u003ctr>\u003cth>Item\u003c/th>\u003cth>Suspect mechanism\u003c/th>\u003cth>Reach it by\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Insulated line with a damaged jacket, running warm\u003c/td>\u003ctd>Chloride, outside\u003c/td>\u003ctd>Stripping, then surface examination of the bottom and welds\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Thermowell or instrument tapping in wet chloride service\u003c/td>\u003ctd>Chloride, inside or in the crevice\u003c/td>\u003ctd>Removal, or angled ultrasonics from outside where shape allows\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Tubes near the top tubesheet of a vertical cooler\u003c/td>\u003ctd>Chloride where water dries\u003c/td>\u003ctd>Eddy current from the tube bore\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Bellows expansion joint\u003c/td>\u003ctd>Either; thin, cold-worked and highly stressed\u003c/td>\u003ctd>Visual and penetrant where open; often replacement\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Heater outlet piping opened to air\u003c/td>\u003ctd>Polythionic, inside\u003c/td>\u003ctd>Internal penetrant at welds, or ultrasonics from outside\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Clad or overlay vessel after hot service\u003c/td>\u003ctd>Polythionic in the layer\u003c/td>\u003ctd>Internal penetrant of attachment welds\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Socket welds and drain stubs\u003c/td>\u003ctd>Either\u003c/td>\u003ctd>Outside penetrant plus targeted ultrasonics\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>For chloride cracks under insulation, the strip decision comes first. The guide on \u003ca href=\"/management/cui-inspection-strategy-when-to-strip-insulation\">when to strip insulation\u003c/a> covers it.\u003c/p>"
+    },
+    {
+      "heading": "Which method finds the cracks",
+      "html": "\u003cp>Magnetic particle testing is ruled out. Austenitic stainless steel is not magnetic enough for it. Thickness gauging is ruled out as well, because almost no wall is lost.\u003c/p>\u003ctable>\u003ccaption>Detection methods for SCC in 300-series steel\u003c/caption>\u003cthead>\u003ctr>\u003cth>Method\u003c/th>\u003cth>Good for\u003c/th>\u003cth>Watch for\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Liquid penetrant\u003c/td>\u003ctd>Cracks open to a surface you can reach and clean\u003c/td>\u003ctd>Cracks packed with salt or product; smeared metal after grinding\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Eddy current, surface array\u003c/td>\u003ctd>Fast cover of large areas, less cleaning\u003c/td>\u003ctd>Weld crowns, local magnetic patches, lift-off\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Eddy current, tube bore\u003c/td>\u003ctd>Exchanger tubes\u003c/td>\u003ctd>Tubesheet edge and U-bends need the right probe\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Angle-beam or phased array ultrasonics\u003c/td>\u003ctd>Inside cracks from outside, plus height estimates\u003c/td>\u003ctd>Coarse grain in welds scatters sound; branches hide the tip\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Acoustic emission\u003c/td>\u003ctd>Live equipment with growing cracks\u003c/td>\u003ctd>Noise; it points to an area and sizes nothing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Field metallography\u003c/td>\u003ctd>Crack path, sensitised structure\u003c/td>\u003ctd>Shows one small polished spot only\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Use low-halogen penetrant materials where the procedure asks for them, and remove all residue. Clean with stainless brushes that have never touched carbon steel. If a fine penetrant line looks doubtful, polish lightly and repeat. Do not reach for the grinder.\u003c/p>"
+    },
+    {
+      "heading": "Worked example: setting up ultrasonics from the outside",
+      "html": "\u003cp>Take an 8 mm wall and a 45 degree shear wave. The beam travels to the inside surface, turns, and returns to the outside. The sum tells you how far from the weld the probe must be able to move.\u003c/p>\u003cul>\u003cli>Surface distance to the inside wall: 8 × tan 45° = 8 mm.\u003c/li>\u003cli>Sound path to the inside wall: 8 ÷ cos 45° = 11.3 mm.\u003c/li>\u003cli>Surface distance for a full skip back to the outside: 16 mm.\u003c/li>\u003cli>Sound path for the full skip: 22.6 mm.\u003c/li>\u003c/ul>\u003cp>An inside crack shows its corner echo near 11 mm of sound path. An outside crack shows near 23 mm. If the weld crown or a support keeps the probe exit point further back than 8 mm, the first leg cannot reach a crack at the root line on that side. Raise the angle, use a second skip, or grind the crown flush with approval.\u003c/p>\u003cp>Prove the set-up on a reference piece in the same grade and thickness, with notches and, if available, real SCC. A clean machined notch is an easy target. A branched crack gives several weak echoes spread over a patch. Operators trained only on fatigue cracks may call that patch grain noise.\u003c/p>"
+    },
+    {
+      "heading": "Reading the pattern on the metal",
+      "html": "\u003cp>Look before cutting. The pattern steers the next step.\u003c/p>\u003col>\u003cli>\u003cstrong>Spider or lightning shapes spreading from a stain or pit\u003c/strong> suggest chloride. Look for white salt or wet insulation at the same spot.\u003c/li>\u003cli>\u003cstrong>A dense net of fine cracks beside a weld on the process side\u003c/strong> suggests polythionic acid, most of all if the unit has just been opened.\u003c/li>\u003cli>\u003cstrong>A single straight crack at a support or branch\u003c/strong> may be fatigue. Ask about vibration and thermal cycling.\u003c/li>\u003cli>\u003cstrong>Cracks only on cold-bent sections\u003c/strong> point to residual stress as the driver.\u003c/li>\u003c/ol>\u003cp>Only a section under the microscope settles it. Through-grain branching supports chloride. Grain-edge cracking supports polythionic acid, though chloride can also run along the grains when steel is sensitised. Ask the laboratory for the crack path, the degree of sensitisation, and chloride and sulphur at the crack tip.\u003c/p>"
+    },
+    {
+      "heading": "What to do when a crack is confirmed",
+      "html": "\u003ctable>\u003ccaption>First decisions after a finding\u003c/caption>\u003cthead>\u003ctr>\u003cth>Situation\u003c/th>\u003cth>Do now\u003c/th>\u003cth>Do not\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Crack on live equipment\u003c/td>\u003ctd>Clear the area, tell operations and the owner's engineer\u003c/td>\u003ctd>Strip more insulation next to it without a plan\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Crack found with equipment open\u003c/td>\u003ctd>Map extent with a second method; keep surfaces dry\u003c/td>\u003ctd>Water-wash until the solution is approved\u003c/td>\u003c/tr>\u003ctr>\u003ctd>One weld cracked on a line\u003c/td>\u003ctd>Examine all welds with the same exposure\u003c/td>\u003ctd>Repair one and close the job\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Shallow cracks proposed for grinding\u003c/td>\u003ctd>Get the engineer's minimum wall; repeat penetrant after each pass\u003c/td>\u003ctd>Assume the crack ends where the colour fades\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Weld repair proposed\u003c/td>\u003ctd>Check sensitisation and salt removal first\u003c/td>\u003ctd>Weld over contaminated metal; cracks run ahead of the weld\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>SCC does not follow a steady rate that can be trended like wall loss. It may sit for years and then grow through the wall in a short time. A second inspection date is therefore not a control in itself. Remove the environment, lower the stress or change the alloy. Any case for running with a known crack is fitness-for-service work for the owner's engineer.\u003c/p>"
+    },
+    {
+      "heading": "Prevention notes worth putting in the plan",
+      "html": "\u003cp>\u003cstrong>Against chloride:\u003c/strong>\u003c/p>\u003cul>\u003cli>Coat warm stainless steel before insulating it. Bare stainless under insulation relies on luck and sealant.\u003c/li>\u003cli>Buy insulation suited to stainless steel. ASTM C692 is the test for whether a thermal insulation tends to cause external cracking.\u003c/li>\u003cli>Control hydrotest water quality, then drain and dry at once.\u003c/li>\u003cli>Keep PVC tape, marine air exposure and wash-down water in mind. All bring chlorides.\u003c/li>\u003c/ul>\u003cp>\u003cstrong>Against polythionic acid:\u003c/strong>\u003c/p>\u003cul>\u003cli>List every stainless item in hot sulphur service before the shutdown, with its grade and hours at temperature.\u003c/li>\u003cli>Decide item by item: nitrogen, dry air control, or soda ash wash.\u003c/li>\u003cli>Give one person authority over opening order, so that nothing sits open and unprotected overnight.\u003c/li>\u003cli>Record when each item was opened, how it was protected and when it was closed.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "The record to leave behind",
+      "html": "\u003cp>A crack report without exposure history is half a report. Alongside the indication map, keep the grade confirmed by material test, wall temperature range, insulation state, water and deposit analysis, shutdown dates and protection used. Add the method, surface condition, reference standard and the areas that could not be reached.\u003c/p>\u003cp>State the negative result with care. \"No penetrant indications on the outside of welds 1 to 12\" is accurate. \"No SCC\" is not, when nobody has seen the inside. More on the damage itself is on the stress corrosion cracking page, and the \u003ca href=\"/management\">risk-based inspection page\u003c/a> shows how such findings change a ranking.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is 316 stainless steel immune to chloride cracking?",
+      "a": "No. The molybdenum in 316 improves pitting resistance, but the grade still cracks in hot, wet chloride service. Duplex or higher-nickel alloys are the usual step up, chosen by a materials engineer."
+    },
+    {
+      "q": "Can thickness readings show stress corrosion cracking?",
+      "a": "No. SCC removes almost no metal, so the wall reads normal until it leaks. It needs surface crack detection or angled ultrasonics aimed at the crack."
+    },
+    {
+      "q": "What does \"sensitised\" mean?",
+      "a": "Chromium carbides have formed along the grain edges after heating, leaving the metal beside them low in chromium. Such steel is open to polythionic acid cracking and to other attack along the grains."
+    },
+    {
+      "q": "Why wash with soda ash at shutdown?",
+      "a": "The alkaline solution neutralises acids as they form and leaves a protective residue. The mix, chloride limit and method should follow NACE SP0170 and the site procedure."
+    },
+    {
+      "q": "Can a stress corrosion crack be ground out?",
+      "a": "Sometimes, if it is shallow and enough wall remains. Branches often run deeper than they look. Check with penetrant after each pass, and let the owner's engineer approve the remaining wall."
+    },
+    {
+      "q": "Will stress relief heat treatment solve it?",
+      "a": "It lowers residual stress, but the wrong temperature can sensitise the steel or distort the part. It needs a materials engineer's procedure for that grade and service."
+    }
+  ],
+  "related": [
+    "/management/cui-inspection-strategy-when-to-strip-insulation",
+    "/management",
+    "/standards"
+  ],
+  "references": [
+    {
+      "label": "HSE Research Report RR902: chloride stress corrosion cracking",
+      "url": "https://www.hse.gov.uk/Research/rrhtm/rr902.htm"
+    },
+    {
+      "label": "HSE safety bulletin HID 2-2013: chloride induced stress corrosion cracking of stainless steel thermowells",
+      "url": "https://www.hse.gov.uk/safetybulletins/thermowell-corrosion.htm"
+    },
+    {
+      "label": "NACE RP0170: protection of austenitic stainless steels from polythionic acid SCC (preview)",
+      "url": "https://webstore.ansi.org/preview-pages/NACE/preview_NACE+Standard+RP0170-2004.pdf"
+    },
+    {
+      "label": "ASTM C692: influence of thermal insulations on external SCC of austenitic stainless steel",
+      "url": "https://store.astm.org/standards/c692"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Stress Corrosion Cracking in Austenitic Stainless: Detection and Mitigation",
-  description: "Stress Corrosion Cracking in Austenitic Stainless explained for corrosion engineers — covering stress corrosion cracking, common pitfalls, and the data you...",
-  keywords: ["stress corrosion cracking","SCC stainless","chloride SCC","API 571 SCC"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://corrosion-management-ndt.vercel.app/management/msl-stress-corrosion-cracking-austenitic-stainless" },
-  openGraph: {
-    title: "Stress Corrosion Cracking in Austenitic Stainless: Detection and Mitigation",
-    description: "Stress Corrosion Cracking in Austenitic Stainless explained for corrosion engineers — covering stress corrosion cracking, common pitfalls, and the data you...",
-    type: 'article',
-    url: "https://corrosion-management-ndt.vercel.app/management/msl-stress-corrosion-cracking-austenitic-stainless",
-    siteName: "Corrosion Management NDT",
-    locale: 'en_US',
-    publishedTime: "2025-08-19T00:00:00.000Z",
-    modifiedTime: "2025-08-19T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://corrosion-management-ndt.vercel.app/management/msl-stress-corrosion-cracking-austenitic-stainless", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Stress Corrosion Cracking in Austenitic Stainless: Detection and Mitigation",
-  "description": "Stress Corrosion Cracking in Austenitic Stainless explained for corrosion engineers — covering stress corrosion cracking, common pitfalls, and the data you...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://corrosion-management-ndt.vercel.app"
-  },
-  "datePublished": "2025-08-19T00:00:00.000Z",
-  "dateModified": "2025-08-19T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://corrosion-management-ndt.vercel.app/management/msl-stress-corrosion-cracking-austenitic-stainless"
-  },
-  "keywords": "stress corrosion cracking, SCC stainless, chloride SCC, API 571 SCC"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/management" className="hover:underline">management</a>
-        <span> / </span>
-        <span>Stress Corrosion Cracking in Austenitic Stainless: Detection and Mitigation</span>
-      </nav>
-      <h1>Stress Corrosion Cracking in Austenitic Stainless: Detection and Mitigation</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions corrosion engineers, AMPP-certified inspectors, materials managers need to make when working on corrosion management & monitoring. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of stress corrosion cracking that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any corrosion engineers how often stress corrosion cracking drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most stress corrosion cracking programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Location continuity</th><td>Are the two values associated with the same intended measurement location?</td></tr><tr><th>Measurement context</th><td>Which differences could affect the meaning of the comparison?</td></tr><tr><th>Engineering use</th><td>Which values are accepted for assessment, and which require further examination?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to stress corrosion cracking usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible stress corrosion cracking report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of stress corrosion cracking should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize stress corrosion cracking in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How stress corrosion cracking fits into the bigger picture</h3>
-<p>It is easy to study stress corrosion cracking as an isolated subject — most courses do exactly that — but the engineering value only appears when you place stress corrosion cracking alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.imca-int.com/" rel="noopener nofollow">the IMCA technical resources for offshore work</a> to align their practice with what is already published in the wider community. For most corrosion engineers the question is not "what is stress corrosion cracking?" but "where does stress corrosion cracking sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in stress corrosion cracking, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on SCC stainless</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>API 571 SCC engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in stress corrosion cracking usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-
-<h2>Related on Corrosion Management NDT</h2>
-<ul>
-<li><a href="/management/cui-inspection-strategy-when-to-strip-insulation">CUI Inspection Strategy: When to Strip Insulation vs Use Pulsed Eddy Current</a></li>
-<li><a href="/management/corrosion-rate-vs-thickness-trends-what-the-data-says">pH Monitoring vs Corrosion Coupons: Which Data Should You Trust?</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }
