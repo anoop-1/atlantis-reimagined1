@@ -1,99 +1,100 @@
 {
-  "site": "composite-testing-hub",
-  "path": "/techniques/shearography-on-composite-pressure-vessels",
-  "title": "Shearography on Composite Pressure Vessels Explained",
-  "description": "How shearography finds impact damage and delamination in wound pressure vessels: loading, shear setting, fringe reading, coverage, limits and records.",
-  "h1": "Shearography on wound pressure vessels: loading, reading the fringes and knowing the limits",
-  "summary": "Shearography compares two laser images of a vessel, one before and one after a small load, and shows where the surface slope changed. On a wound vessel it is good at finding impact damage and delamination over wide areas without contact. It does not measure remaining strength, and a poor load choice can hide a real defect.",
-  "offer": "consulting",
-  "handoff": "Ask for outside support when a loading procedure has to be proved on a new vessel design, or when fringe images need an independent reading before a vessel is returned to use.",
-  "sections": [
-    {
-      "heading": "What the picture shows, and what it does not",
-      "html": "<p>A laser spreads light over the vessel and the rough surface returns a grainy speckle pattern. Optics in the camera overlay that pattern on a copy of itself shifted sideways by a few millimetres. This shift is the shear. The instrument stores the overlay, the vessel is loaded slightly, and a second overlay is taken. Subtracting one from the other leaves dark and bright fringes wherever the surface has tilted.</p><p>So the image is a map of slope change, not of depth, thickness or height. A delamination makes the skin above it bulge a little more than its surroundings. The bulge rises on one side and falls on the other, which gives the familiar pair of lobes side by side, often compared with a butterfly.</p><p>For the technician or engineer deciding whether to use it, the short answer is this: choose shearography when the question is \"where is this wrap damaged?\" and the vessel can be given a small, safe load. Choose something else when the question is \"how deep?\" or \"how strong?\".</p>"
-    },
-    {
-      "heading": "Why a filament-wound wall suits the method",
-      "html": "<p>Winding leaves a repeating pattern of crossed bands, resin-rich valleys and changing thickness near the domes. Ultrasound scatters from all of it. Shearography is less troubled, because the whole outer surface moves together under a uniform load and only local differences stand out. The camera also filters out rigid movement of the vessel to a large degree, since both halves of the overlay move by the same amount. That makes the method usable outside a laboratory.</p><ul><li><strong>Delamination between wound layers</strong> appears as a compact double lobe.</li><li><strong>Impact damage</strong> gives a bright, sometimes irregular disturbance, usually wider than the mark on the surface.</li><li><strong>Cut or missing bands</strong> show as a line or step that follows the winding angle.</li><li><strong>Wrap separated from the liner</strong> produces a broad, low disturbance.</li><li><strong>Normal construction</strong> gives regular features: band crossings, dome build-up, and the strain change at a girth weld in a metal liner.</li></ul><p>NASA saw several of these when it assessed flight vessels, including impact damage, minor tape delamination and the strain concentration at a girth weld. ASTM E2581, the standard practice for the method on polymer composites, names filament-wound pressure vessels within its scope and sets no accept or reject limits.</p>"
-    },
-    {
-      "heading": "Choosing the load",
-      "html": "<p>The load is the heart of the technique. It should be just large enough to make the target defect move, and small enough to leave the vessel unharmed. Pressure is the natural choice for a vessel, because it loads the wrap in the way service does.</p><table><caption>Ways to load a wound vessel for shearography</caption><thead><tr><th>Loading</th><th>How it is applied</th><th>Good for</th><th>Watch out for</th></tr></thead><tbody><tr><td>Internal pressure step</td><td>Raise or lower gas pressure by a small, measured amount</td><td>Whole-body view, damage at any clock position</td><td>Pressure safety, and slow drift as gas temperature settles</td></tr><tr><td>Radiant heat</td><td>Lamp for a few seconds, then record while cooling</td><td>Shallow delamination, vessels that cannot be pressurised</td><td>Uneven heating reads as false fringes; stay below the resin limit</td></tr><tr><td>Vacuum hood</td><td>Window sealed to the surface</td><td>Flat or gently curved patches</td><td>Hard to seal on small diameters and domes</td></tr><tr><td>Vibration</td><td>Small shaker or ultrasonic exciter</td><td>Loose, shallow defects</td><td>Needs a time-averaged recording and more tuning</td></tr></tbody></table><p>NASA’s tests used less than 5 psi on carbon-wrapped bottles, and moved a Kevlar test tank between 70 and 90 psi. Those are examples of how small the step can be compared with working pressure, not settings to copy. The approved step for your vessel comes from a written procedure, the manufacturer, or trials on a sacrificial vessel with known damage.</p><p>Take images on the way down as well as on the way up. Unloading is often quieter, and it is safer to approach once the vessel is at the lower pressure.</p>"
-    },
-    {
-      "heading": "Sensitivity in numbers",
-      "html": "<p>For light arriving and leaving roughly square to the surface, one full fringe corresponds to a slope change equal to the laser wavelength divided by twice the shear distance. The example turns that into something physical.</p><table><caption>Example: how small a bulge makes one fringe. Figures are illustrative.</caption><thead><tr><th>Quantity</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Green laser wavelength</td><td>Given</td><td>532 nm</td></tr><tr><td>Shear distance at the surface</td><td>Chosen</td><td>10 mm</td></tr><tr><td>Slope change for one fringe</td><td>0.000532 mm ÷ (2 × 10 mm)</td><td>0.0000266, or 26.6 micrometres per metre</td></tr><tr><td>Delamination 30 mm wide, straight-sided bulge</td><td>Half width</td><td>15 mm</td></tr><tr><td>Height that gives that slope</td><td>15 mm × 0.0000266</td><td>0.0004 mm, or 0.4 micrometre</td></tr></tbody></table><p>Less than half a micrometre of lift is visible. Doubling the shear distance doubles the sensitivity but blurs small features and merges neighbours. A common starting point is a shear a little smaller than half the smallest defect width, adjusted on a reference piece. Record the shear distance and direction. Without them, nobody can repeat or size the indication.</p><p>Direction counts too. The camera sees slope along the shear axis only. A long, thin delamination lying parallel to that axis may be faint, so take a second set with the shear turned by ninety degrees.</p>"
-    },
-    {
-      "heading": "Planning coverage around a cylinder",
-      "html": "<p>Curvature limits each view. Towards the edge of the visible arc the surface turns away, light falls off and the calculated slope no longer means the same thing. Use only the central part and overlap the neighbours.</p><table><caption>Example: number of views on a vessel. Figures are illustrative.</caption><thead><tr><th>Step</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Circumference, 500 mm diameter</td><td>3.1416 × 500</td><td>1,571 mm</td></tr><tr><td>Usable view 300 mm round × 400 mm along, 20% overlap</td><td>300 × 0.8 and 400 × 0.8</td><td>Steps of 240 mm and 320 mm</td></tr><tr><td>Positions around</td><td>1,571 ÷ 240 = 6.5</td><td>7</td></tr><tr><td>Positions along a 1,200 mm cylinder</td><td>1 + (1,200 − 400) ÷ 320 = 3.5</td><td>4</td></tr><tr><td>Views on the cylinder</td><td>7 × 4</td><td>28</td></tr><tr><td>Domes, six views each</td><td>2 × 6</td><td>12, making 40 in total</td></tr></tbody></table><p>Each view needs its own load step or a share in one. If a single pressure step serves all forty, the camera must be moved and the baseline retaken every time, which is not possible with one loading. Plan the pressure cycles with the camera moves, and check that the total number of cycles is acceptable for the vessel.</p>"
-    },
-    {
-      "heading": "A working sequence for the day",
-      "html": "<ol><li>Check the label, the last inspection record and any reported impact. Do not pressurise a vessel whose damage is unknown until the responsible engineer agrees.</li><li>Clean and dry the surface. Gloss may need a removable matt coating that the manufacturer accepts.</li><li>Mark a clock position and distance grid that will appear in the images.</li><li>Image a reference panel or a vessel with known damage, using the same laser, shear and stand-off.</li><li>Let the vessel temperature settle, then record a pair with no load change. This shows the noise you must read through.</li><li>Apply the load step, record, and repeat from the same start point. A real defect returns in the same place with the same shape.</li><li>Turn the shear direction and repeat over anything doubtful.</li><li>Mark the outline on the vessel, photograph it in white light, and save the raw phase files.</li></ol>"
-    },
-    {
-      "heading": "Reading indications without fooling yourself",
-      "html": "<p>Three questions sort most images. Does the feature repeat? Does it scale when the load step is doubled? Does it move when the lamp or the camera moves? Repeat and scale suggest structure. Movement suggests set-up.</p><ul><li><strong>Broad parallel fringes across the view</strong> come from the whole vessel growing or tilting. Remove them in software only after saving the original.</li><li><strong>Shimmering patches</strong> come from warm air or draughts.</li><li><strong>Loss of speckle contrast</strong> means the surface moved too far between images. Use a smaller step.</li><li><strong>Regular spots at band crossings</strong> are construction. Compare with another vessel of the same batch.</li></ul><p>Size is read from the distance between the outer edges of the two lobes, less the shear distance, then corrected with the reference defect. Quote it as an estimate. Deep defects look smaller and weaker than shallow ones of equal size because the thicker layer above them bends less.</p>"
-    },
-    {
-      "heading": "Pulse thermography or lock-in thermography as the second look",
-      "html": "<p>Heat-based imaging is the usual partner, since it reacts to blocked heat flow and not to movement. There are two families. Pulse, or flash, thermography fires a short burst and films the cooling. Lock-in thermography warms the surface in a slow repeating wave and measures the delay of the response.</p><table><caption>Example: time and depth for a carbon laminate, taking a through-thickness diffusivity of 0.4 mm² per second. Figures are illustrative.</caption><thead><tr><th>Case</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Pulse, defect 2 mm deep</td><td>2² ÷ 0.4</td><td>Contrast develops at around 10 seconds</td></tr><tr><td>Pulse, defect 4 mm deep</td><td>4² ÷ 0.4</td><td>Around 40 seconds, with much weaker contrast</td></tr><tr><td>Lock-in at 0.1 Hz</td><td>√(0.4 ÷ (π × 0.1))</td><td>Thermal diffusion length 1.1 mm</td></tr><tr><td>Lock-in at 0.01 Hz</td><td>√(0.4 ÷ (π × 0.01))</td><td>3.6 mm, but each cycle takes 100 seconds</td></tr></tbody></table><p>Choose pulse for shallow defects and speed. Choose lock-in for uneven heating, poor surface finish or deeper targets, because its phase image is less affected by paint and lamp position. Choose neither if the wrap is thick and the damage sits near the liner. In NASA’s trials, a slow heat soak of a large Kevlar vessel, holding the surface rise under 10 °C, showed deeper defects than flash did.</p>"
-    },
-    {
-      "heading": "Reporting, and the decision that follows",
-      "html": "<p>The report should let another person repeat the test. Include vessel identity, method document, laser wavelength, stand-off, shear distance and direction, load type with start and end values, temperature, reference used and its smallest visible defect, raw and processed images, grid location and estimated size. The overwrap and liner checks that belong around it are set out in the guide to <a href=\"/techniques/composite-overwrapped-pressure-vessel-copv-inspection\">COPV inspection</a>.</p><p>An indication is a reason to act, not a verdict. NASA stated that the size of its indications could not be tied to a specific loss of strength. If the governing document has a limit for the damage, compare against it. If it has none, hold the vessel and refer it to the manufacturer or the owner’s engineer.</p><h3>Limits to state every time</h3><ul><li>Broken single fibres and stress rupture are not detected.</li><li>Damage near the liner of a thick wall may not move the surface.</li><li>Areas under straps, labels and steep dome curves were seen poorly or not at all.</li><li>A clean image applies to the load used, on the day it was used.</li></ul>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "Does shearography need contact or couplant?",
-      "a": "No. The camera and laser stand off from the surface. The vessel only needs a clean, fairly matt finish, a steady position and a way to apply a small load."
-    },
-    {
-      "q": "Can shearography be done on an empty vessel?",
-      "a": "Yes, with heat, vibration or a vacuum hood. Internal pressure usually gives a more even picture, but it brings pressure safety controls with it."
-    },
-    {
-      "q": "How is shearography different from holography?",
-      "a": "Holography maps displacement and is very sensitive to vibration. Shearography maps the slope of that displacement and compares the surface with itself, so ordinary workshop movement disturbs it less."
-    },
-    {
-      "q": "Will paint hide the damage?",
-      "a": "A sound, thin, matt paint normally helps. Flaking paint moves on its own and creates false indications, and thick filler can bridge a shallow defect. Note the coating in the report."
-    },
-    {
-      "q": "Can the depth of a delamination be read from the fringes?",
-      "a": "Not directly. Two defects of different size and depth can give similar fringes. Use ultrasound or thermography timing if depth affects the decision."
-    },
-    {
-      "q": "How should inspectors be qualified?",
-      "a": "Under the certification scheme the contract or authority names, with training and practice on wound vessels as well as flat panels. Ask to see results on a reference vessel with known damage."
-    }
-  ],
-  "related": [
-    "/techniques/composite-overwrapped-pressure-vessel-copv-inspection",
-    "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
-    "/methods"
-  ],
-  "references": [
-    {
-      "label": "ASTM E2581: shearography of polymer matrix composites, sandwich core and filament-wound pressure vessels",
-      "url": "https://store.astm.org/e2581-14r23.html"
-    },
-    {
-      "label": "NASA: nondestructive methods supporting COPV assessments (AIAA-2007-2324)",
-      "url": "https://ntrs.nasa.gov/api/citations/20070010588/downloads/20070010588.pdf"
-    },
-    {
-      "label": "NASA White Sands: page on the ASTM E2581 shearography practice",
-      "url": "https://www.nasa.gov/centers-and-facilities/white-sands/standard-practice-for-shearography-of-polymer-matrix-composites-sandwich-core-materials-and-filament-wound-pressure-vessels-in-aerospace-applications-astm-e2581/"
-    }
-  ],
-  "queries": [
-    "shearography composite pressure vessel",
-    "shearography ndt",
-    "astm e2581",
-    "pulse vs lock-in thermography composites"
-  ]
+ "site": "composite-testing-hub",
+ "path": "/techniques/shearography-on-composite-pressure-vessels",
+ "title": "Shearography on Composite Pressure Vessels Explained",
+ "description": "How shearography finds impact damage and delamination in wound pressure vessels: loading, shear setting, fringe reading, coverage, limits and records.",
+ "h1": "Shearography on wound pressure vessels: loading, reading the fringes and knowing the limits",
+ "summary": "Shearography compares two laser images of a vessel, one before and one after a small load, and shows where the surface slope changed. On a wound vessel it is good at finding impact damage and delamination over wide areas without contact. It does not measure remaining strength, and a poor load choice can hide a real defect.",
+ "offer": "consulting",
+ "handoff": "Ask for outside support when a loading procedure has to be proved on a new vessel design, or when fringe images need an independent reading before a vessel is returned to use.",
+ "sections": [
+  {
+   "heading": "What the picture shows, and what it does not",
+   "html": "<p>A laser spreads light over the vessel and the rough surface returns a grainy speckle pattern. Optics in the camera overlay that pattern on a copy of itself shifted sideways by a few millimetres. This shift is the shear. The instrument stores the overlay, the vessel is loaded slightly, and a second overlay is taken. Subtracting one from the other leaves dark and bright fringes wherever the surface has tilted.</p><p>So the image is a map of slope change, not of depth, thickness or height. A delamination makes the skin above it bulge a little more than its surroundings. The bulge rises on one side and falls on the other, which gives the familiar pair of lobes side by side, often compared with a butterfly.</p><p>For the technician or engineer deciding whether to use it, the short answer is this: choose shearography when the question is \"where is this wrap damaged?\" and the vessel can be given a small, safe load. Choose something else when the question is \"how deep?\" or \"how strong?\".</p>"
+  },
+  {
+   "heading": "Why a filament-wound wall suits the method",
+   "html": "<p>Winding leaves a repeating pattern of crossed bands, resin-rich valleys and changing thickness near the domes. Ultrasound scatters from all of it. Shearography is less troubled, because the whole outer surface moves together under a uniform load and only local differences stand out. The camera also filters out rigid movement of the vessel to a large degree, since both halves of the overlay move by the same amount. That makes the method usable outside a laboratory.</p><ul><li><strong>Delamination between wound layers</strong> appears as a compact double lobe.</li><li><strong>Impact damage</strong> gives a bright, sometimes irregular disturbance, usually wider than the mark on the surface.</li><li><strong>Cut or missing bands</strong> show as a line or step that follows the winding angle.</li><li><strong>Wrap separated from the liner</strong> produces a broad, low disturbance.</li><li><strong>Normal construction</strong> gives regular features: band crossings, dome build-up, and the strain change at a girth weld in a metal liner.</li></ul><p>NASA saw several of these when it assessed flight vessels, including impact damage, minor tape delamination and the strain concentration at a girth weld. ASTM E2581, the standard practice for the method on polymer composites, names filament-wound pressure vessels within its scope and sets no accept or reject limits.</p>"
+  },
+  {
+   "heading": "Choosing the load",
+   "html": "<p>The load is the heart of the technique. It should be just large enough to make the target defect move, and small enough to leave the vessel unharmed. Pressure is the natural choice for a vessel, because it loads the wrap in the way service does.</p><table><caption>Ways to load a wound vessel for shearography</caption><thead><tr><th>Loading</th><th>How it is applied</th><th>Good for</th><th>Watch out for</th></tr></thead><tbody><tr><td>Internal pressure step</td><td>Raise or lower gas pressure by a small, measured amount</td><td>Whole-body view, damage at any clock position</td><td>Pressure safety, and slow drift as gas temperature settles</td></tr><tr><td>Radiant heat</td><td>Lamp for a few seconds, then record while cooling</td><td>Shallow delamination, vessels that cannot be pressurised</td><td>Uneven heating reads as false fringes; stay below the resin limit</td></tr><tr><td>Vacuum hood</td><td>Window sealed to the surface</td><td>Flat or gently curved patches</td><td>Hard to seal on small diameters and domes</td></tr><tr><td>Vibration</td><td>Small shaker or ultrasonic exciter</td><td>Loose, shallow defects</td><td>Needs a time-averaged recording and more tuning</td></tr></tbody></table><p>NASA’s tests used less than 5 psi on carbon-wrapped bottles, and moved a Kevlar test tank between 70 and 90 psi. Those are examples of how small the step can be compared with working pressure, not settings to copy. The approved step for your vessel comes from a written procedure, the manufacturer, or trials on a sacrificial vessel with known damage.</p><p>Take images on the way down as well as on the way up. Unloading is often quieter, and it is safer to approach once the vessel is at the lower pressure.</p>"
+  },
+  {
+   "heading": "Sensitivity in numbers",
+   "html": "<p>For light arriving and leaving roughly square to the surface, one full fringe corresponds to a slope change equal to the laser wavelength divided by twice the shear distance. The example turns that into something physical.</p><table><caption>Example: how small a bulge makes one fringe. Figures are illustrative.</caption><thead><tr><th>Quantity</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Green laser wavelength</td><td>Given</td><td>532 nm</td></tr><tr><td>Shear distance at the surface</td><td>Chosen</td><td>10 mm</td></tr><tr><td>Slope change for one fringe</td><td>0.000532 mm ÷ (2 × 10 mm)</td><td>0.0000266, or 26.6 micrometres per metre</td></tr><tr><td>Delamination 30 mm wide, straight-sided bulge</td><td>Half width</td><td>15 mm</td></tr><tr><td>Height that gives that slope</td><td>15 mm × 0.0000266</td><td>0.0004 mm, or 0.4 micrometre</td></tr></tbody></table><p>Less than half a micrometre of lift is visible. Doubling the shear distance doubles the sensitivity but blurs small features and merges neighbours. A common starting point is a shear a little smaller than half the smallest defect width, adjusted on a reference piece. Record the shear distance and direction. Without them, nobody can repeat or size the indication.</p><p>Direction counts too. The camera sees slope along the shear axis only. A long, thin delamination lying parallel to that axis may be faint, so take a second set with the shear turned by ninety degrees.</p>"
+  },
+  {
+   "heading": "Planning coverage around a cylinder",
+   "html": "<p>Curvature limits each view. Towards the edge of the visible arc the surface turns away, light falls off and the calculated slope no longer means the same thing. Use only the central part and overlap the neighbours.</p><table><caption>Example: number of views on a vessel. Figures are illustrative.</caption><thead><tr><th>Step</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Circumference, 500 mm diameter</td><td>3.1416 × 500</td><td>1,571 mm</td></tr><tr><td>Usable view 300 mm round × 400 mm along, 20% overlap</td><td>300 × 0.8 and 400 × 0.8</td><td>Steps of 240 mm and 320 mm</td></tr><tr><td>Positions around</td><td>1,571 ÷ 240 = 6.5</td><td>7</td></tr><tr><td>Positions along a 1,200 mm cylinder</td><td>1 + (1,200 − 400) ÷ 320 = 3.5</td><td>4</td></tr><tr><td>Views on the cylinder</td><td>7 × 4</td><td>28</td></tr><tr><td>Domes, six views each</td><td>2 × 6</td><td>12, making 40 in total</td></tr></tbody></table><p>Each view needs its own load step or a share in one. If a single pressure step serves all forty, the camera must be moved and the baseline retaken every time, which is not possible with one loading. Plan the pressure cycles with the camera moves, and check that the total number of cycles is acceptable for the vessel.</p>"
+  },
+  {
+   "heading": "A working sequence for the day",
+   "html": "<ol><li>Check the label, the last inspection record and any reported impact. Do not pressurise a vessel whose damage is unknown until the responsible engineer agrees.</li><li>Clean and dry the surface. Gloss may need a removable matt coating that the manufacturer accepts.</li><li>Mark a clock position and distance grid that will appear in the images.</li><li>Image a reference panel or a vessel with known damage, using the same laser, shear and stand-off.</li><li>Let the vessel temperature settle, then record a pair with no load change. This shows the noise you must read through.</li><li>Apply the load step, record, and repeat from the same start point. A real defect returns in the same place with the same shape.</li><li>Turn the shear direction and repeat over anything doubtful.</li><li>Mark the outline on the vessel, photograph it in white light, and save the raw phase files.</li></ol><h3>Two hazards to control before the first image</h3><p>Pressure comes first. Keep people outside the agreed distance while the load changes, read the gauge remotely, and use a regulator and relief valve that cannot exceed the approved step. The laser comes second. Expanding the beam lowers its intensity, but a glossy wrap or a polished boss can still reflect it. Follow the laser class on the equipment label, screen the area, and supply eyewear rated for that wavelength where the safety assessment calls for it. Tell nearby crews when shots are planned, because their vibration can also spoil the image.</p>"
+  },
+  {
+   "heading": "Reading indications without fooling yourself",
+   "html": "<p>Three questions sort most images. Does the feature repeat? Does it scale when the load step is doubled? Does it move when the lamp or the camera moves? Repeat and scale suggest structure. Movement suggests set-up.</p><ul><li><strong>Broad parallel fringes across the view</strong> come from the whole vessel growing or tilting. Remove them in software only after saving the original.</li><li><strong>Shimmering patches</strong> come from warm air or draughts.</li><li><strong>Loss of speckle contrast</strong> means the surface moved too far between images. Use a smaller step.</li><li><strong>Regular spots at band crossings</strong> are construction. Compare with another vessel of the same batch.</li></ul><p>Size is read from the distance between the outer edges of the two lobes, less the shear distance, then corrected with the reference defect. Quote it as an estimate. Deep defects look smaller and weaker than shallow ones of equal size because the thicker layer above them bends less.</p>"
+  },
+  {
+   "heading": "Pulse thermography or lock-in thermography as the second look",
+   "html": "<p>Heat-based imaging is the usual partner, since it reacts to blocked heat flow and not to movement. There are two families. Pulse, or flash, thermography fires a short burst and films the cooling. Lock-in thermography warms the surface in a slow repeating wave and measures the delay of the response.</p><table><caption>Example: time and depth for a carbon laminate, taking a through-thickness diffusivity of 0.4 mm² per second. Figures are illustrative.</caption><thead><tr><th>Case</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Pulse, defect 2 mm deep</td><td>2² ÷ 0.4</td><td>Contrast develops at around 10 seconds</td></tr><tr><td>Pulse, defect 4 mm deep</td><td>4² ÷ 0.4</td><td>Around 40 seconds, with much weaker contrast</td></tr><tr><td>Lock-in at 0.1 Hz</td><td>√(0.4 ÷ (π × 0.1))</td><td>Thermal diffusion length 1.1 mm</td></tr><tr><td>Lock-in at 0.01 Hz</td><td>√(0.4 ÷ (π × 0.01))</td><td>3.6 mm, but each cycle takes 100 seconds</td></tr></tbody></table><p>Choose pulse for shallow defects and speed. Choose lock-in for uneven heating, poor surface finish or deeper targets, because its phase image is less affected by paint and lamp position. Choose neither if the wrap is thick and the damage sits near the liner. In NASA’s trials, a slow heat soak of a large Kevlar vessel, holding the surface rise under 10 °C, showed deeper defects than flash did.</p>"
+  },
+  {
+   "heading": "Reporting, and the decision that follows",
+   "html": "<p>The report should let another person repeat the test. Include vessel identity, method document, laser wavelength, stand-off, shear distance and direction, load type with start and end values, temperature, reference used and its smallest visible defect, raw and processed images, grid location and estimated size. The overwrap and liner checks that belong around it are set out in the guide to <a href=\"/techniques/composite-overwrapped-pressure-vessel-copv-inspection\">COPV inspection</a>.</p><p>An indication is a reason to act, not a verdict. NASA stated that the size of its indications could not be tied to a specific loss of strength. If the governing document has a limit for the damage, compare against it. If it has none, hold the vessel and refer it to the manufacturer or the owner’s engineer.</p><h3>Limits to state every time</h3><ul><li>Broken single fibres and stress rupture are not detected.</li><li>Damage near the liner of a thick wall may not move the surface.</li><li>Areas under straps, labels and steep dome curves were seen poorly or not at all.</li><li>A clean image applies to the load used, on the day it was used.</li></ul>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does shearography need contact or couplant?",
+   "a": "No. The camera and laser stand off from the surface. The vessel only needs a clean, fairly matt finish, a steady position and a way to apply a small load."
+  },
+  {
+   "q": "Can shearography be done on an empty vessel?",
+   "a": "Yes, with heat, vibration or a vacuum hood. Internal pressure usually gives a more even picture, but it brings pressure safety controls with it."
+  },
+  {
+   "q": "How is shearography different from holography?",
+   "a": "Holography maps displacement and is very sensitive to vibration. Shearography maps the slope of that displacement and compares the surface with itself, so ordinary workshop movement disturbs it less."
+  },
+  {
+   "q": "Will paint hide the damage?",
+   "a": "A sound, thin, matt paint normally helps. Flaking paint moves on its own and creates false indications, and thick filler can bridge a shallow defect. Note the coating in the report."
+  },
+  {
+   "q": "Can the depth of a delamination be read from the fringes?",
+   "a": "Not directly. Two defects of different size and depth can give similar fringes. Use ultrasound or thermography timing if depth affects the decision."
+  },
+  {
+   "q": "How should inspectors be qualified?",
+   "a": "Under the certification scheme the contract or authority names, with training and practice on wound vessels as well as flat panels. Ask to see results on a reference vessel with known damage."
+  }
+ ],
+ "related": [
+  "/techniques/composite-overwrapped-pressure-vessel-copv-inspection",
+  "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
+  "/methods"
+ ],
+ "references": [
+  {
+   "label": "ASTM E2581: shearography of polymer matrix composites, sandwich core and filament-wound pressure vessels",
+   "url": "https://store.astm.org/e2581-14r23.html"
+  },
+  {
+   "label": "NASA: nondestructive methods supporting COPV assessments (AIAA-2007-2324)",
+   "url": "https://ntrs.nasa.gov/api/citations/20070010588/downloads/20070010588.pdf"
+  },
+  {
+   "label": "NASA White Sands: page on the ASTM E2581 shearography practice",
+   "url": "https://www.nasa.gov/centers-and-facilities/white-sands/standard-practice-for-shearography-of-polymer-matrix-composites-sandwich-core-materials-and-filament-wound-pressure-vessels-in-aerospace-applications-astm-e2581/"
+  }
+ ],
+ "queries": [
+  "shearography composite pressure vessel",
+  "shearography ndt",
+  "astm e2581",
+  "pulse vs lock-in thermography composites"
+ ],
+ "reviewed": "2026-12-30"
 }

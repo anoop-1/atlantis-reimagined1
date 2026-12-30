@@ -1,99 +1,108 @@
 {
-  "site": "coating-inspection-guide",
-  "path": "/inspections/dew-point-vs-substrate-temp-painting-decision-rule",
-  "title": "Dew Point vs Steel Temperature: When Painting Can Start",
-  "description": "How to decide if steel is dry enough to paint: the 5°F (3°C) margin, worked dew point tables, falling evening temperatures and what to log each time.",
-  "h1": "Dew point and steel temperature: the go or no-go rule for painting",
-  "summary": "Paint only when the steel is at least 5°F (3°C) warmer than the dew point, and stays so through blasting, application and early cure. Measure the coldest steel, not the air. Check the product’s own temperature and humidity limits too. If the margin is shrinking as the day cools, stop before it reaches the limit.",
-  "offer": "inspection",
-  "handoff": "Ask for outside inspection when work must run overnight, in enclosed tanks or near the climate limits, and nobody independent is logging conditions. Share the product data sheets, the planned shift times and the heating or drying arrangement.",
-  "sections": [
-    {
-      "heading": "The decision at the start of the shift",
-      "html": "<p>Dew point is the temperature at which air can no longer hold its moisture. Steel at or below that temperature gets wet, often as a film too thin to notice. Paint over it and the coating bonds to water.</p><p>The usual rule asks for steel at least 5°F (3°C) above the dew point. Guidance from the gauge maker DeFelsko links that margin to ASTM D3276 and ISO 8502-4. A NASA coating standard for launch structures asks for the same margin and adds that the steel temperature should be rising.</p><table><caption>Start-of-shift decision</caption><thead><tr><th>Question</th><th>Yes</th><th>No</th></tr></thead><tbody><tr><td>Is the coldest steel at least 5°F (3°C) above dew point?</td><td>Next question</td><td>Do not blast to final grade or paint</td></tr><tr><td>Will it stay there until the film has set?</td><td>Next question</td><td>Shorten the area, heat, dry the air, or wait</td></tr><tr><td>Are air, steel and paint inside the data sheet limits?</td><td>Next question</td><td>Hold and tell the coating supplier</td></tr><tr><td>Is relative humidity inside the product range?</td><td>Record and release</td><td>Hold; some products need less, some need more</td></tr></tbody></table>"
-    },
-    {
-      "heading": "Why three degrees and not zero",
-      "html": "<p>In a perfect world, steel half a degree above dew point would stay dry. Site readings are not that good. The margin covers several things at once.</p><ul><li><strong>Instrument error.</strong> The same guidance shows that a one-degree error on each thermometer of a wet-and-dry pair near 75°F can shift calculated humidity by almost nine points.</li><li><strong>Evaporating solvent.</strong> It takes heat from the surface and cools it.</li><li><strong>Cold paint or cold air from the blast nozzle.</strong> Either can chill the steel after the reading was taken.</li><li><strong>Places nobody measured.</strong> The back of a flange or the plate next to cold liquid may be cooler than the spot under the probe.</li></ul><p>The margin is a safety allowance, so spending it on purpose defeats it. A reading of 5.1°F above dew point at sunset is not a comfortable pass.</p>"
-    },
-    {
-      "heading": "Dew point figures to check your meter against",
-      "html": "<p>The table was calculated with the Magnus formula, a standard approximation for dew point over water. Use it to spot a faulty meter, not to replace one.</p><table><caption>Dew point and lowest steel temperature with a 3°C margin</caption><thead><tr><th>Air</th><th>Relative humidity</th><th>Dew point</th><th>Steel must be at least</th></tr></thead><tbody><tr><td>10°C (50°F)</td><td>85%</td><td>7.6°C</td><td>10.6°C</td></tr><tr><td>20°C (68°F)</td><td>50%</td><td>9.3°C</td><td>12.3°C</td></tr><tr><td>20°C (68°F)</td><td>70%</td><td>14.4°C</td><td>17.4°C</td></tr><tr><td>20°C (68°F)</td><td>80%</td><td>16.4°C</td><td>19.4°C</td></tr><tr><td>20°C (68°F)</td><td>85%</td><td>17.4°C</td><td>20.4°C</td></tr><tr><td>30°C (86°F)</td><td>70%</td><td>23.9°C</td><td>26.9°C</td></tr><tr><td>30°C (86°F)</td><td>85%</td><td>27.2°C</td><td>30.2°C</td></tr><tr><td>35°C (95°F)</td><td>70%</td><td>28.7°C</td><td>31.7°C</td></tr></tbody></table><p>Look at the rows with 85% humidity. Many specifications allow painting up to 85%. Yet at that humidity, steel at the same temperature as the air fails the 3°C rule in all three rows. The two limits are separate, and the stricter one governs. With steel at air temperature, the margin runs out at roughly 82 to 83% humidity.</p>"
-    },
-    {
-      "heading": "Taking the three readings properly",
-      "html": "<h3>Air temperature and humidity</h3><p>Measure beside the work, out of direct sun and away from heaters. With a sling psychrometer, whirl it until the wet bulb stops falling, then read the wet bulb first. Iowa’s highway department describes two to three turns a second for about a minute and a half. Its example has a dry bulb of 71°F and a wet bulb of 64°F, giving a dew point of 60°F. The steel must then be at least 65°F.</p><p>Near or below freezing, the wet bulb becomes unreliable. Use an electronic meter rated for the cold.</p><h3>Steel temperature</h3><p>A magnetic dial thermometer needs a few minutes to settle. A contact probe is quicker. An infrared gun reads an average over a spot that grows with distance, and shiny blasted steel can fool it, so check it against a contact reading.</p><h3>Where to put the probe</h3><p>Look for the coldest steel in the area to be coated. That is often the shaded side, the bottom plate, thick sections that warm slowly, and any wall with cold liquid behind it.</p>"
-    },
-    {
-      "heading": "Example: an evening that looked fine at four o’clock",
-      "html": "<p><strong>Example.</strong> These readings are invented to show the pattern. A crew wants to spray the shaded side of a vessel. The two-pack epoxy needs several hours to set.</p><table><caption>Example log, shaded side</caption><thead><tr><th>Time</th><th>Air</th><th>Humidity</th><th>Dew point</th><th>Steel</th><th>Margin</th></tr></thead><tbody><tr><td>16:00</td><td>25°C</td><td>60%</td><td>16.7°C</td><td>23.0°C</td><td>6.3°C</td></tr><tr><td>18:00</td><td>20°C</td><td>80%</td><td>16.4°C</td><td>20.0°C</td><td>3.6°C</td></tr><tr><td>20:00</td><td>18°C</td><td>80%</td><td>14.5°C</td><td>16.5°C</td><td>2.0°C</td></tr></tbody></table><p>At four o’clock the margin is wide. Two hours later it still passes, though only just. By eight it has failed, with paint applied at six still soft. Notice that dew point barely moved in the first two hours. The steel did the falling.</p><p>The right call was made by looking at the trend. Either spray a smaller area by late afternoon, or heat and enclose the vessel so the steel stays warm until the film has set. NASA’s wording, that the temperature should be rising, points to the same lesson. Morning work has the opposite pattern: the air warms and gains moisture while thick steel is still cold from the night.</p>"
-    },
-    {
-      "heading": "Limits that sit beside the dew point rule",
-      "html": "<p>Passing the margin does not release the job by itself. The product data sheet may be tighter. These are common figures from published guidance, and the sheet for the actual product wins.</p><table><caption>Other climate limits to check</caption><thead><tr><th>Condition</th><th>Common figure</th><th>Why it matters</th></tr></thead><tbody><tr><td>Lowest surface temperature, conventional two-pack coatings</td><td>About 50°F (10°C)</td><td>Below this, cure slows or stops</td></tr><tr><td>Lowest surface temperature, many other coatings</td><td>About 40°F (5°C)</td><td>Poor film formation</td></tr><tr><td>Highest surface temperature</td><td>Often about 125°F (50°C)</td><td>Dry spray, solvent trapped, pinholes</td></tr><tr><td>Highest relative humidity</td><td>Often 85%</td><td>Flash rust, slow drying, haze on some epoxies</td></tr><tr><td>Solvent-based inorganic zinc, NASA example</td><td>Not below 40% humidity</td><td>The coating needs moisture to cure</td></tr><tr><td>Wind while spraying, NASA example</td><td>Not above 15 mph (25 km/h)</td><td>Overspray and dry film</td></tr></tbody></table><p>Inorganic zinc catches people out. Dry air that is ideal for an epoxy can leave a zinc coat uncured. On such jobs, humidity has a lower limit as well as an upper one.</p>"
-    },
-    {
-      "heading": "How often to measure, and who can stop work",
-      "html": "<p>Four-hour intervals are a common starting point. Shorten that when weather is changing, when the margin is under about 5°C, or when work moves to a new face. Take one set before final blasting, one immediately before mixing paint, and others during application and early cure.</p><p>Settle the authority to stop beforehand. A useful site rule names two levels: a warning level where the crew stops opening new kits, and a stop level where spraying ends. <strong>Example:</strong> warn at 4.5°C, stop at 3°C. A written warning level avoids an argument with a full spray pot waiting.</p>"
-    },
-    {
-      "heading": "If the margin was lost",
-      "html": "<h3>Before paint went on</h3><p>Blasted steel that has been wet needs a fresh look even after it dries. Flash rust or staining may put it outside the specified cleanliness. Sweep blast or re-clean as the specification requires, then inspect again. The article on <a href=\"/inspections/ssp-sp10-vs-sp5-blast-profile-decisions\">near-white and white metal blasting</a> covers that judgement.</p><h3>After paint went on</h3><p>Mark the boundary of the area coated while the margin was short. Photograph the surface for haze, water spots, craters or loss of gloss. Report it and ask the coating manufacturer in writing what checks would support acceptance. Those may include a cure test, a pull-off adhesion test on an agreed area, or removal. The inspector reports the facts, and the owner’s representative decides whether the area stays.</p>"
-    },
-    {
-      "heading": "A log that proves the decision",
-      "html": "<p>For each set, write the time, exact place, dry bulb, wet bulb or humidity, dew point, steel temperature, margin and product being applied. Add instrument serial numbers and the name of the person reading.</p><p>Then add one line about what was decided. “Margin 3.4°C and falling, stopped mixing at 18:15” is worth more than a page of figures with no action. Keep readings from cure too, since the film is still at risk after the crew has gone home. The guide to <a href=\"/guides/coating-hold-point-evidence-and-open-observations\">hold point evidence</a> shows how to tie these readings to a release.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "Is it 5°F or 3°C? They are not the same.",
-      "a": "5°F is about 2.8°C, so 3°C is slightly stricter. Use the unit in the contract and do not convert back and forth in the log."
-    },
-    {
-      "q": "Can painting continue above 85% relative humidity?",
-      "a": "Only if the specification and the product data sheet allow it. Some moisture-tolerant products do. The steel still has to meet the dew point margin unless the manufacturer states otherwise in writing."
-    },
-    {
-      "q": "Does the rule apply to blasting as well?",
-      "a": "Yes for the final blast before coating. Condensation on fresh steel causes flash rust. Rough cleaning that will be blasted again is less sensitive."
-    },
-    {
-      "q": "Will heating the steel fix the problem?",
-      "a": "It can, if the heat is even and clean. Direct-fired heaters add water vapour and sometimes soot. Dehumidified air or indirect heat is usually safer in enclosed spaces."
-    },
-    {
-      "q": "Can I use a weather app for dew point?",
-      "a": "No. It reports a station some distance away. Conditions inside a tank or under a deck can be quite different, and the app cannot tell you the steel temperature."
-    },
-    {
-      "q": "How long after painting do the readings still matter?",
-      "a": "Until the film has reached the stage the data sheet calls safe from moisture. That depends on product and temperature, so take the time from the sheet."
-    }
-  ],
-  "related": [
-    "/inspections/ssp-sp10-vs-sp5-blast-profile-decisions",
-    "/guides/coating-hold-point-evidence-and-open-observations",
-    "/blog/coating-inspection-records-that-survive-a-warranty-dispute"
-  ],
-  "references": [
-    {
-      "label": "DeFelsko: measuring environmental conditions for coating work",
-      "url": "https://defelsko.com/resources/measuring-environmental-conditions"
-    },
-    {
-      "label": "Iowa DOT Instructional Memorandum 378: dew point and steel temperature",
-      "url": "https://ia.iowadot.gov/erl/archiveoct2019/IM/content/378.htm"
-    },
-    {
-      "label": "NASA-STD-5008B: protective coating of carbon steel at launch facilities",
-      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B-w/CHANGE-2/2/2024-09-30-NASA-STD-5008B-w-Change-2-Final-Revalidation.pdf"
-    }
-  ],
-  "queries": [
-    "dew point steel temperature painting",
-    "5 degrees above dew point rule",
-    "relative humidity limit for painting steel",
-    "can you paint at 85 percent humidity"
-  ]
+ "site": "coating-inspection-guide",
+ "path": "/inspections/dew-point-vs-substrate-temp-painting-decision-rule",
+ "title": "Dew Point vs Steel Temperature: When Painting Can Start",
+ "description": "How to decide if steel is dry enough to paint: the 5°F (3°C) margin, worked dew point tables, falling evening temperatures and what to log each time.",
+ "h1": "Dew point and steel temperature: the go or no-go rule for painting",
+ "summary": "Paint only when the steel is at least 5°F (3°C) warmer than the dew point, and stays so through blasting, application and early cure. Measure the coldest steel, not the air. Check the product’s own temperature and humidity limits too. If the margin is shrinking as the day cools, stop before it reaches the limit.",
+ "offer": "inspection",
+ "handoff": "Ask for outside inspection when work must run overnight, in enclosed tanks or near the climate limits, and nobody independent is logging conditions. Share the product data sheets, the planned shift times and the heating or drying arrangement.",
+ "sections": [
+  {
+   "heading": "The decision at the start of the shift",
+   "html": "<p>Dew point is the temperature at which air can no longer hold its moisture. Steel at or below that temperature gets wet, often as a film too thin to notice. Paint over it and the coating bonds to water.</p><p>The usual rule asks for steel at least 5°F (3°C) above the dew point. Guidance from the gauge maker DeFelsko links that margin to ASTM D3276 and ISO 8502-4. A NASA coating standard for launch structures asks for the same margin and adds that the steel temperature should be rising.</p><table><caption>Start-of-shift decision</caption><thead><tr><th>Question</th><th>Yes</th><th>No</th></tr></thead><tbody><tr><td>Is the coldest steel at least 5°F (3°C) above dew point?</td><td>Next question</td><td>Do not blast to final grade or paint</td></tr><tr><td>Will it stay there until the film has set?</td><td>Next question</td><td>Shorten the area, heat, dry the air, or wait</td></tr><tr><td>Are air, steel and paint inside the data sheet limits?</td><td>Next question</td><td>Hold and tell the coating supplier</td></tr><tr><td>Is relative humidity inside the product range?</td><td>Record and release</td><td>Hold; some products need less, some need more</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Why three degrees and not zero",
+   "html": "<p>In a perfect world, steel half a degree above dew point would stay dry. Site readings are not that good. The margin covers several things at once.</p><ul><li><strong>Instrument error.</strong> The same guidance shows that a one-degree error on each thermometer of a wet-and-dry pair near 75°F can shift calculated humidity by almost nine points.</li><li><strong>Evaporating solvent.</strong> It takes heat from the surface and cools it.</li><li><strong>Cold paint or cold air from the blast nozzle.</strong> Either can chill the steel after the reading was taken.</li><li><strong>Places nobody measured.</strong> The back of a flange or the plate next to cold liquid may be cooler than the spot under the probe.</li></ul><p>The margin is a safety allowance, so spending it on purpose defeats it. A reading of 5.1°F above dew point at sunset is not a comfortable pass.</p>"
+  },
+  {
+   "heading": "Dew point figures to check your meter against",
+   "html": "<p>The table was calculated with the Magnus formula, a standard approximation for dew point over water. Use it to spot a faulty meter, not to replace one.</p><table><caption>Dew point and lowest steel temperature with a 3°C margin</caption><thead><tr><th>Air</th><th>Relative humidity</th><th>Dew point</th><th>Steel must be at least</th></tr></thead><tbody><tr><td>10°C (50°F)</td><td>85%</td><td>7.6°C</td><td>10.6°C</td></tr><tr><td>20°C (68°F)</td><td>50%</td><td>9.3°C</td><td>12.3°C</td></tr><tr><td>20°C (68°F)</td><td>70%</td><td>14.4°C</td><td>17.4°C</td></tr><tr><td>20°C (68°F)</td><td>80%</td><td>16.4°C</td><td>19.4°C</td></tr><tr><td>20°C (68°F)</td><td>85%</td><td>17.4°C</td><td>20.4°C</td></tr><tr><td>30°C (86°F)</td><td>70%</td><td>23.9°C</td><td>26.9°C</td></tr><tr><td>30°C (86°F)</td><td>85%</td><td>27.2°C</td><td>30.2°C</td></tr><tr><td>35°C (95°F)</td><td>70%</td><td>28.7°C</td><td>31.7°C</td></tr></tbody></table><p>Look at the rows with 85% humidity. Many specifications allow painting up to 85%. Yet at that humidity, steel at the same temperature as the air fails the 3°C rule in all three rows. The two limits are separate, and the stricter one governs. With steel at air temperature, the margin runs out at roughly 82 to 83% humidity.</p>"
+  },
+  {
+   "heading": "Taking the three readings properly",
+   "html": "<h3>Air temperature and humidity</h3><p>Measure beside the work, out of direct sun and away from heaters. With a sling psychrometer, whirl it until the wet bulb stops falling, then read the wet bulb first. Iowa’s highway department describes two to three turns a second for about a minute and a half. Its example has a dry bulb of 71°F and a wet bulb of 64°F, giving a dew point of 60°F. The steel must then be at least 65°F.</p><p>Near or below freezing, the wet bulb becomes unreliable. Use an electronic meter rated for the cold.</p><h3>Steel temperature</h3><p>A magnetic dial thermometer needs a few minutes to settle. A contact probe is quicker. An infrared gun reads an average over a spot that grows with distance, and shiny blasted steel can fool it, so check it against a contact reading.</p><h3>Where to put the probe</h3><p>Look for the coldest steel in the area to be coated. That is often the shaded side, the bottom plate, thick sections that warm slowly, and any wall with cold liquid behind it.</p>"
+  },
+  {
+   "heading": "Example: an evening that looked fine at four o’clock",
+   "html": "<p><strong>Example.</strong> These readings are invented to show the pattern. A crew wants to spray the shaded side of a vessel. The two-pack epoxy needs several hours to set.</p><table><caption>Example log, shaded side</caption><thead><tr><th>Time</th><th>Air</th><th>Humidity</th><th>Dew point</th><th>Steel</th><th>Margin</th></tr></thead><tbody><tr><td>16:00</td><td>25°C</td><td>60%</td><td>16.7°C</td><td>23.0°C</td><td>6.3°C</td></tr><tr><td>18:00</td><td>20°C</td><td>80%</td><td>16.4°C</td><td>20.0°C</td><td>3.6°C</td></tr><tr><td>20:00</td><td>18°C</td><td>80%</td><td>14.5°C</td><td>16.5°C</td><td>2.0°C</td></tr></tbody></table><p>At four o’clock the margin is wide. Two hours later it still passes, though only just. By eight it has failed, with paint applied at six still soft. Notice that dew point barely moved in the first two hours. The steel did the falling.</p><p>The right call was made by looking at the trend. Either spray a smaller area by late afternoon, or heat and enclose the vessel so the steel stays warm until the film has set. NASA’s wording, that the temperature should be rising, points to the same lesson. Morning work has the opposite pattern: the air warms and gains moisture while thick steel is still cold from the night.</p>"
+  },
+  {
+   "heading": "Cold contents, thick plate and closed tanks",
+   "html": "<p>Some surfaces never follow the air. A tank wall below the liquid line sits close to product temperature all day. Thick flanges and ship frames warm slowly after a cold night, so a humid morning breeze can wet them hours after sunrise.</p><h3>Example: painting the outside of a tank that is still in use</h3><p>Liquid in the tank is at 13°C. Air is at 25°C with 60% relative humidity, which gives a dew point near 16.7°C. The wall below the liquid line will sweat, and no change to the paint will alter that. To hold a 3°C margin on 13°C steel, the dew point must fall to 10°C. At 25°C air temperature that means about 39% humidity. The choices are to lower the liquid level, enclose and dry the area, or wait for drier weather. All figures are illustrative.</p><h3>Inside a lining job</h3><p>Dehumidified air is normally kept running from the final blast until the lining has cured enough. Place loggers where the air is worst, not beside the supply duct. Good spots are the floor-to-shell corner, behind internal frames, and the point farthest from the inlet. Log overnight as well. A generator that stops at two in the morning can leave dry-looking steel with new rust and nobody to explain it.</p><ul><li>Read the steel on the shaded and sunny sides of the shell.</li><li>Check the floor separately, because the ground keeps it cool.</li><li>After any stoppage, inspect the blast again before mixing.</li></ul>"
+  },
+  {
+   "heading": "Limits that sit beside the dew point rule",
+   "html": "<p>Passing the margin does not release the job by itself. The product data sheet may be tighter. These are common figures from published guidance, and the sheet for the actual product wins.</p><table><caption>Other climate limits to check</caption><thead><tr><th>Condition</th><th>Common figure</th><th>Why it matters</th></tr></thead><tbody><tr><td>Lowest surface temperature, conventional two-pack coatings</td><td>About 50°F (10°C)</td><td>Below this, cure slows or stops</td></tr><tr><td>Lowest surface temperature, many other coatings</td><td>About 40°F (5°C)</td><td>Poor film formation</td></tr><tr><td>Highest surface temperature</td><td>Often about 125°F (50°C)</td><td>Dry spray, solvent trapped, pinholes</td></tr><tr><td>Highest relative humidity</td><td>Often 85%</td><td>Flash rust, slow drying, haze on some epoxies</td></tr><tr><td>Solvent-based inorganic zinc, NASA example</td><td>Not below 40% humidity</td><td>The coating needs moisture to cure</td></tr><tr><td>Wind while spraying, NASA example</td><td>Not above 15 mph (25 km/h)</td><td>Overspray and dry film</td></tr></tbody></table><p>Inorganic zinc catches people out. Dry air that is ideal for an epoxy can leave a zinc coat uncured. On such jobs, humidity has a lower limit as well as an upper one.</p>"
+  },
+  {
+   "heading": "How often to measure, and who can stop work",
+   "html": "<p>Four-hour intervals are a common starting point. Shorten that when weather is changing, when the margin is under about 5°C, or when work moves to a new face. Take one set before final blasting, one immediately before mixing paint, and others during application and early cure.</p><p>Settle the authority to stop beforehand. A useful site rule names two levels: a warning level where the crew stops opening new kits, and a stop level where spraying ends. <strong>Example:</strong> warn at 4.5°C, stop at 3°C. A written warning level avoids an argument with a full spray pot waiting.</p>"
+  },
+  {
+   "heading": "If the margin was lost",
+   "html": "<h3>Before paint went on</h3><p>Blasted steel that has been wet needs a fresh look even after it dries. Flash rust or staining may put it outside the specified cleanliness. Sweep blast or re-clean as the specification requires, then inspect again. The article on <a href=\"/inspections/ssp-sp10-vs-sp5-blast-profile-decisions\">near-white and white metal blasting</a> covers that judgement.</p><h3>After paint went on</h3><p>Mark the boundary of the area coated while the margin was short. Photograph the surface for haze, water spots, craters or loss of gloss. Report it and ask the coating manufacturer in writing what checks would support acceptance. Those may include a cure test, a pull-off adhesion test on an agreed area, or removal. The inspector reports the facts, and the owner’s representative decides whether the area stays.</p>"
+  },
+  {
+   "heading": "Checking the instruments themselves",
+   "html": "<p>A dew point meter that is wrong by two degrees uses up most of the margin without telling anyone. A few minutes of comparison at the start of a job is worth the time.</p><table><caption>Simple checks before trusting a reading</caption><thead><tr><th>Instrument</th><th>What goes wrong</th><th>Quick check</th></tr></thead><tbody><tr><td>Sling psychrometer</td><td>Dirty or dry wick, too little airflow</td><td>Fit a clean wick, wet it with distilled water, and spin until two readings agree</td></tr><tr><td>Electronic humidity probe</td><td>Drift, solvent exposure, no time to settle after leaving a warm van</td><td>Compare with a second meter in the same air after both have settled</td></tr><tr><td>Magnetic surface thermometer</td><td>Slow response, poor contact on rough steel</td><td>Leave it several minutes and tap it before reading</td></tr><tr><td>Infrared thermometer</td><td>Low readings or reflections from bright blasted steel</td><td>Compare against a contact probe on the same spot</td></tr></tbody></table><p>Charts and calculators also have to match the units used. <strong>Example in Fahrenheit:</strong> air at 77°F and 60% humidity gives a dew point of about 62°F. The steel must then read at least 67°F under a five-degree rule. If the thermometer shows 68°F and its stated accuracy is ±2°F, the true margin could be only four degrees. That is a reason to wait or take a better reading.</p>"
+  },
+  {
+   "heading": "A log that proves the decision",
+   "html": "<p>For each set, write the time, exact place, dry bulb, wet bulb or humidity, dew point, steel temperature, margin and product being applied. Add instrument serial numbers and the name of the person reading.</p><p>Then add one line about what was decided. “Margin 3.4°C and falling, stopped mixing at 18:15” is worth more than a page of figures with no action. Keep readings from cure too, since the film is still at risk after the crew has gone home. The guide to <a href=\"/guides/coating-hold-point-evidence-and-open-observations\">hold point evidence</a> shows how to tie these readings to a release.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is it 5°F or 3°C? They are not the same.",
+   "a": "5°F is about 2.8°C, so 3°C is slightly stricter. Use the unit in the contract and do not convert back and forth in the log."
+  },
+  {
+   "q": "Can painting continue above 85% relative humidity?",
+   "a": "Only if the specification and the product data sheet allow it. Some moisture-tolerant products do. The steel still has to meet the dew point margin unless the manufacturer states otherwise in writing."
+  },
+  {
+   "q": "Does the rule apply to blasting as well?",
+   "a": "Yes for the final blast before coating. Condensation on fresh steel causes flash rust. Rough cleaning that will be blasted again is less sensitive."
+  },
+  {
+   "q": "Will heating the steel fix the problem?",
+   "a": "It can, if the heat is even and clean. Direct-fired heaters add water vapour and sometimes soot. Dehumidified air or indirect heat is usually safer in enclosed spaces."
+  },
+  {
+   "q": "Can I use a weather app for dew point?",
+   "a": "No. It reports a station some distance away. Conditions inside a tank or under a deck can be quite different, and the app cannot tell you the steel temperature."
+  },
+  {
+   "q": "How long after painting do the readings still matter?",
+   "a": "Until the film has reached the stage the data sheet calls safe from moisture. That depends on product and temperature, so take the time from the sheet."
+  }
+ ],
+ "related": [
+  "/inspections/ssp-sp10-vs-sp5-blast-profile-decisions",
+  "/guides/coating-hold-point-evidence-and-open-observations",
+  "/blog/coating-inspection-records-that-survive-a-warranty-dispute"
+ ],
+ "references": [
+  {
+   "label": "DeFelsko: measuring environmental conditions for coating work",
+   "url": "https://defelsko.com/resources/measuring-environmental-conditions"
+  },
+  {
+   "label": "Iowa DOT Instructional Memorandum 378: dew point and steel temperature",
+   "url": "https://ia.iowadot.gov/erl/archiveoct2019/IM/content/378.htm"
+  },
+  {
+   "label": "NASA-STD-5008B: protective coating of carbon steel at launch facilities",
+   "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B-w/CHANGE-2/2/2024-09-30-NASA-STD-5008B-w-Change-2-Final-Revalidation.pdf"
+  }
+ ],
+ "queries": [
+  "dew point steel temperature painting",
+  "5 degrees above dew point rule",
+  "relative humidity limit for painting steel",
+  "can you paint at 85 percent humidity"
+ ],
+ "reviewed": "2026-12-30"
 }

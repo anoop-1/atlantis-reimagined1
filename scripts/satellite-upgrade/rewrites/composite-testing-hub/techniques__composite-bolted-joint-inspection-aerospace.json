@@ -1,100 +1,101 @@
 {
-  "site": "composite-testing-hub",
-  "path": "/techniques/composite-bolted-joint-inspection-aerospace",
-  "title": "Composite Bolted Joint Inspection for Aerospace Parts",
-  "description": "Inspecting bolted joints in aerospace composites: hole damage, what a washer hides, method choice, in-service checks, records and disposition.",
-  "h1": "Inspecting bolted joints in aerospace composite structure",
-  "summary": "Inspect a composite bolted joint while the hole is open, because the fastener hides most of the damage afterwards. Check diameter, countersink, exit-side breakout and delamination around the hole before installation. In service, look for movement, pull-through and corrosion, then use ultrasound around the head and remove the fastener if damage under it matters to the decision.",
-  "offer": "training",
-  "handoff": "Extra support makes sense when inspectors trained on metal joints are moving to carbon structure, or when a drilling process needs its inspection steps and acceptance records written down.",
-  "sections": [
-    {
-      "heading": "Inspect the hole before the bolt goes in",
-      "html": "<p>A quality engineer on an assembly line has a narrow window. Once the fastener is seated, the head, collar and any washer cover the exact ring of laminate where drilling damage lives. Every later method is a compromise around that cover.</p><p>So put the effort at the open hole. Look at both faces, measure the bore, and scan the ring around it on a sampling plan agreed with engineering. In service, accept that inspection from outside is a screening step and that removing a fastener may be the only way to answer a close question.</p>"
-    },
-    {
-      "heading": "Why carbon laminate is less forgiving than aluminium at a hole",
-      "html": "<p>Metal yields at the edge of a loaded hole and spreads the load to its neighbours. Carbon fibre in epoxy has almost no yield. Load sharing between fasteners depends on hole size, fit and clamp-up, and one tight fastener can take more than its share.</p><ul><li><strong>Bearing failure</strong> crushes the laminate on the loaded side of the hole. It is gradual and gives warning.</li><li><strong>Net-tension failure</strong> breaks the strip between holes. It is sudden.</li><li><strong>Shear-out</strong> pushes a plug towards the edge when edge distance is short.</li><li><strong>Pull-through</strong> draws a countersunk head into a thin skin.</li><li><strong>Galvanic corrosion</strong> attacks aluminium parts and unsuitable fasteners that touch carbon in the presence of moisture.</li></ul><p>Designers aim for the gradual bearing mode. A short edge distance, a wrong hole position or a delamination between holes can move the joint towards a sudden one, which is why inspection covers geometry as well as damage. FAA advisory circular AC 20-107B asks for fastener qualification that deals with both galvanic corrosion and damage during installation.</p>"
-    },
-    {
-      "heading": "Damage that drilling and installation leave behind",
-      "html": "<table><caption>Where to look and what causes it</caption><thead><tr><th>Condition</th><th>Location</th><th>Usual cause</th></tr></thead><tbody><tr><td>Exit-side breakout and lifted plies</td><td>Last plies the drill leaves</td><td>No backing plate, high thrust, worn drill</td></tr><tr><td>Entry-side peel</td><td>First plies</td><td>Spiral pull from the drill flutes</td></tr><tr><td>Delamination ring</td><td>Between plies around the bore</td><td>Thrust or heat</td></tr><tr><td>Fibre pull-out, rough bore</td><td>Wall, at plies cut against the lay</td><td>Dull edge, wrong speed</td></tr><tr><td>Burnt resin</td><td>Wall, shiny or dark</td><td>Heat from a slow feed</td></tr><tr><td>Scored bore in mixed stacks</td><td>Carbon next to titanium or aluminium</td><td>Metal chips dragged through</td></tr><tr><td>Tilted or over-deep countersink</td><td>Head seat</td><td>Poor alignment, wrong stop setting</td></tr><tr><td>Crushed laminate under the head</td><td>Contact ring</td><td>Over-torque or missing washer</td></tr></tbody></table><p>How much does poor quality cost in strength? NASA tested carbon laminates with deliberately good and bad holes in static bearing. The average ultimate load was about 4,886 lb for the good holes and 4,674 lb for the bad ones, a difference of 4.3 percent. The first load drop came at 3,814 lb and 3,313 lb, which is 13 percent lower for the bad holes but within the scatter of the data.</p><p>That is useful perspective and easy to misuse. It was static bearing on one set of laminates. It says nothing about fatigue, compression after moisture, or thin countersunk skins, so it is not permission to relax a drawing limit.</p>"
-    },
-    {
-      "heading": "Measuring an open hole",
-      "html": "<ol><li>Clean out dust with vacuum, not solvent, unless the process specification allows it.</li><li>Measure the diameter in two directions at right angles, near each face and at mid-depth. A laminate bore can be oval or waisted.</li><li>Check that the hole is square to the surface and that the countersink sits on the same axis.</li><li>Look at the bore with a borescope under low-angle light. Note any ply that is lifted, dark or torn.</li><li>Examine both faces with magnification. Photograph the exit face with a scale.</li><li>Scan the surrounding ring by ultrasound if the plan calls for it, with the bore plugged so that couplant cannot soak into cut fibre ends.</li></ol><table><caption>Example: judging a hole and its neighbours. Dimensions are illustrative; limits come from the drawing.</caption><thead><tr><th>Check</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Hole diameter</td><td>Measured</td><td>6.35 mm</td></tr><tr><td>Edge distance ratio, centre 19.05 mm from the edge</td><td>19.05 ÷ 6.35</td><td>3.0 diameters</td></tr><tr><td>Delamination ring, overall diameter</td><td>Measured by C-scan</td><td>9.5 mm</td></tr><tr><td>How far it reaches past the bore</td><td>(9.5 − 6.35) ÷ 2</td><td>1.6 mm</td></tr><tr><td>Strip between holes at 25.4 mm pitch</td><td>25.4 − 6.35</td><td>19.05 mm</td></tr><tr><td>Undamaged strip with rings on both holes</td><td>19.05 − (2 × 1.575)</td><td>15.9 mm</td></tr></tbody></table><p>The last line is what the stress engineer wants. Two small rings that face each other matter more than one larger ring on the free side.</p>"
-    },
-    {
-      "heading": "What the washer hides: a geometry check",
-      "html": "<p>Before promising to inspect a joint with the bolt fitted, draw it to scale. The example takes the same hole with a 12 mm washer and a 6 mm contact probe.</p><table><caption>Example: probe reach beside a fitted fastener. Figures are illustrative.</caption><thead><tr><th>Distance from the fastener axis</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Outer edge of the washer</td><td>12 ÷ 2</td><td>6.0 mm</td></tr><tr><td>Nearest probe centre</td><td>6.0 + (6 ÷ 2)</td><td>9.0 mm</td></tr><tr><td>Outer edge of the delamination</td><td>9.5 ÷ 2</td><td>4.75 mm</td></tr><tr><td>Hidden margin</td><td>6.0 − 4.75</td><td>1.25 mm inside the washer edge</td></tr></tbody></table><p>The whole delamination lies beneath the washer. A straight-beam scan from that side will be clean, and the clean result means nothing about this ring. The damage would have to grow beyond a 12 mm circle before the scan could respond.</p><p>On a flush countersunk joint, the head can be crossed by the probe, but sound reflects from the metal seat, not from the plies beneath. Access from the opposite face may help if a small collar is fitted there.</p>"
-    },
-    {
-      "heading": "Methods compared for fitted and open joints",
-      "html": "<table><caption>Method choice for composite fastener holes</caption><thead><tr><th>Method</th><th>Open hole</th><th>Fastener fitted</th><th>Main limit</th></tr></thead><tbody><tr><td>Close visual and borescope</td><td>Strong for bore and breakout</td><td>Finds pull-through, fretting, corrosion products</td><td>Cannot see between plies</td></tr><tr><td>Pulse-echo or phased array ultrasound</td><td>Maps the delamination ring</td><td>Only beyond the head or washer</td><td>Edge echo from the bore masks the last millimetre or so</td></tr><tr><td>Flash thermography</td><td>Quick view of shallow damage round many holes</td><td>Metal draws heat away and confuses the image</td><td>Shallow depth</td></tr><tr><td>Low-energy radiography with an opaque liquid</td><td>Shows edge-connected cracks and delamination</td><td>Possible without removal</td><td>Liquid contaminates the laminate; radiation control</td></tr><tr><td>Eddy current</td><td>Limited on carbon</td><td>Can find broken fibres in hidden carbon parts</td><td>Set-up on matching lay-up; does not see delamination well</td></tr><tr><td>Penetrant</td><td>Sharp on edge damage</td><td>Not suitable</td><td>Residue harms later bonding</td></tr></tbody></table><p>The older Boeing trials for NASA are a helpful check on expectations. Close visual inspection found hole damage while only severe cases were seen from a distance. Penetrant separated light from severe damage and found edge delaminations that the eye missed. X-ray with a liquid contrast agent did the same with fasteners in place. Eddy current found fractures running from hole to hole beneath the skin of an elevator, but an attempt to inspect the bore wall with it failed.</p><p>Penetrant and opaque liquids are destructive in one sense: they stay in the laminate. Use them on scrap, on test pieces, or where the hole will be cut out, and only when the engineering authority agrees.</p>"
-    },
-    {
-      "heading": "In-service checks: reading the outside of a joint",
-      "html": "<p>Most airframe joints are inspected in place for their whole life. A slow, close look with good light gives a lot of information if the inspector knows the signs.</p><ul><li><strong>Dark streaks or fine powder trailing from a head</strong> point to movement.</li><li><strong>White or grey salts</strong> around aluminium parts suggest galvanic attack. Check the sealant and the isolation ply.</li><li><strong>A head that sits lower than its neighbours</strong> may be pulling through. Lay a straight edge across the row.</li><li><strong>Cracked paint in a ring</strong> means the laminate beneath has flexed.</li><li><strong>Bulging or a soft edge between fasteners</strong> suggests delamination running along the row.</li><li><strong>A missing or turned fastener</strong> calls for a check on those either side, which have been carrying its load.</li></ul><p>Then scan the land between fasteners, along the row and out to the edge. That is where growing damage first becomes visible to ultrasound. Do not retighten a loose fastener before recording it, because the evidence goes with the first turn of the wrench.</p><p>Where the row fastens a bonded stiffener or a sandwich closeout, the bond needs its own check. The page on <a href=\"/techniques/sandwich-panel-honeycomb-core-defects-and-detection\">honeycomb panel defects</a> covers potted inserts and edge moisture.</p>"
-    },
-    {
-      "heading": "Sorting findings into the right hands",
-      "html": "<p>AC 20-107B groups composite damage into five categories by how it is found and how strong the structure must remain. It gives inspectors and engineers a shared vocabulary.</p><table><caption>Damage categories applied to a bolted joint</caption><thead><tr><th>Category in AC 20-107B</th><th>A joint example</th><th>Who needs to know</th></tr></thead><tbody><tr><td>1: may go undetected, or is allowed</td><td>Slight breakout inside the drawing limit</td><td>Record only</td></tr><tr><td>2: found by a scheduled or directed inspection</td><td>Delamination along a fastener row found by ultrasound</td><td>Repair authority, within the programme</td></tr><tr><td>3: noticed within a few flights by ground or operations staff</td><td>Several heads pulled into the skin</td><td>Maintenance control, promptly</td></tr><tr><td>4: known event in flight</td><td>Debris strike across a joint</td><td>Reported by the crew; repair before further flight</td></tr><tr><td>5: severe event outside the design conditions</td><td>Vehicle collision with the fuselage</td><td>Immediate report, then a special inspection</td></tr></tbody></table><p>The inspector’s job is to measure and place the finding. The disposition comes from the structural repair manual, the drawing or the holder of the design approval. Typical outcomes are use as is, fill and reinstall, ream for an oversize fastener, add a doubler, or replace. Reaming removes damage only if the ring is smaller than the oversize hole, so scan again after it.</p>"
-    },
-    {
-      "heading": "Record fields, and limits worth writing down",
-      "html": "<p>Number each hole in the order of the drawing. Hold diameter and countersink readings, drill identity and hole count since sharpening, backing method, images of both faces, C-scan with scale, fastener part and lot, sealant, torque or collar check, and the document used to accept the result. A trend of breakout against hole count tells the shop when to change a drill, which prevents more damage than any scan finds. More on record structure is in <a href=\"/blog/why-composite-inspection-records-are-harder-than-metal\">why composite records are harder than metal</a>.</p><h3>Say these plainly in the report</h3><ul><li>The area beneath heads, collars and washers was not inspected, unless the fasteners were removed.</li><li>Contact ultrasound was not effective within the stated distance of the bore.</li><li>Clamp load was not measured. A torque check shows friction and tension together.</li><li>Personnel qualification follows the scheme the customer or authority names, which for aerospace work often means an employer-based standard written into the contract.</li></ul>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "Can ultrasound inspect under a fastener head?",
-      "a": "Not in the ring that matters most. A contact probe is held off by the head or washer, and a flush head reflects the sound itself. Scan from the opposite face if it is clearer, or remove the fastener."
-    },
-    {
-      "q": "Is exit-side breakout always rejectable?",
-      "a": "No. Drawings and process specifications normally allow a small amount, measured from the hole edge and by depth in plies. Measure it, compare it with that limit, and send anything beyond it to engineering."
-    },
-    {
-      "q": "Does removing a fastener for inspection cause damage?",
-      "a": "It can. Drilling out or driving a tight fastener may lift plies on the exit side. Use a backing block, inspect the hole again after removal, and have the replacement size approved first."
-    },
-    {
-      "q": "Why use titanium fasteners in carbon structure?",
-      "a": "Titanium is close to carbon in the galvanic series, so it corrodes far less than aluminium or plain steel when moisture is present. Sealant and an isolating glass ply add protection for nearby aluminium parts."
-    },
-    {
-      "q": "How many holes should be scanned on a production part?",
-      "a": "The number comes from the approved inspection plan. A common logic is to scan every hole while a drilling process is being proved, then sample, and return to full scanning after a tool or process change."
-    },
-    {
-      "q": "Can thermography check a long fastener row quickly?",
-      "a": "Yes for open holes in thin skins, where shallow delamination shows as a warm ring. With fasteners fitted, the metal pulls heat away and creates a pattern of its own."
-    }
-  ],
-  "related": [
-    "/defects",
-    "/methods",
-    "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
-    "/blog/why-composite-inspection-records-are-harder-than-metal"
-  ],
-  "references": [
-    {
-      "label": "NASA/TM-2019-220134: effect of hole quality on the bearing strength of carbon fiber laminates",
-      "url": "https://ntrs.nasa.gov/api/citations/20190027642/downloads/20190027642.pdf"
-    },
-    {
-      "label": "NASA CR-165746: in-service inspection methods for graphite-epoxy structures",
-      "url": "https://ntrs.nasa.gov/api/citations/19820004269/downloads/19820004269.pdf"
-    },
-    {
-      "label": "FAA Advisory Circular 20-107B, Composite Aircraft Structure",
-      "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC20-107B.pdf"
-    }
-  ],
-  "queries": [
-    "composite bolted joint inspection",
-    "composite fastener hole inspection",
-    "drilling delamination inspection cfrp",
-    "inspect composite fastener holes ultrasound"
-  ]
+ "site": "composite-testing-hub",
+ "path": "/techniques/composite-bolted-joint-inspection-aerospace",
+ "title": "Composite Bolted Joint Inspection for Aerospace Parts",
+ "description": "Inspecting bolted joints in aerospace composites: hole damage, what a washer hides, method choice, in-service checks, records and disposition.",
+ "h1": "Inspecting bolted joints in aerospace composite structure",
+ "summary": "Inspect a composite bolted joint while the hole is open, because the fastener hides most of the damage afterwards. Check diameter, countersink, exit-side breakout and delamination around the hole before installation. In service, look for movement, pull-through and corrosion, then use ultrasound around the head and remove the fastener if damage under it matters to the decision.",
+ "offer": "training",
+ "handoff": "Extra support makes sense when inspectors trained on metal joints are moving to carbon structure, or when a drilling process needs its inspection steps and acceptance records written down.",
+ "sections": [
+  {
+   "heading": "Inspect the hole before the bolt goes in",
+   "html": "<p>A quality engineer on an assembly line has a narrow window. Once the fastener is seated, the head, collar and any washer cover the exact ring of laminate where drilling damage lives. Every later method is a compromise around that cover.</p><p>So put the effort at the open hole. Look at both faces, measure the bore, and scan the ring around it on a sampling plan agreed with engineering. In service, accept that inspection from outside is a screening step and that removing a fastener may be the only way to answer a close question.</p>"
+  },
+  {
+   "heading": "Why carbon laminate is less forgiving than aluminium at a hole",
+   "html": "<p>Metal yields at the edge of a loaded hole and spreads the load to its neighbours. Carbon fibre in epoxy has almost no yield. Load sharing between fasteners depends on hole size, fit and clamp-up, and one tight fastener can take more than its share.</p><ul><li><strong>Bearing failure</strong> crushes the laminate on the loaded side of the hole. It is gradual and gives warning.</li><li><strong>Net-tension failure</strong> breaks the strip between holes. It is sudden.</li><li><strong>Shear-out</strong> pushes a plug towards the edge when edge distance is short.</li><li><strong>Pull-through</strong> draws a countersunk head into a thin skin.</li><li><strong>Galvanic corrosion</strong> attacks aluminium parts and unsuitable fasteners that touch carbon in the presence of moisture.</li></ul><p>Designers aim for the gradual bearing mode. A short edge distance, a wrong hole position or a delamination between holes can move the joint towards a sudden one, which is why inspection covers geometry as well as damage. FAA advisory circular AC 20-107B asks for fastener qualification that deals with both galvanic corrosion and damage during installation.</p>"
+  },
+  {
+   "heading": "Damage that drilling and installation leave behind",
+   "html": "<table><caption>Where to look and what causes it</caption><thead><tr><th>Condition</th><th>Location</th><th>Usual cause</th></tr></thead><tbody><tr><td>Exit-side breakout and lifted plies</td><td>Last plies the drill leaves</td><td>No backing plate, high thrust, worn drill</td></tr><tr><td>Entry-side peel</td><td>First plies</td><td>Spiral pull from the drill flutes</td></tr><tr><td>Delamination ring</td><td>Between plies around the bore</td><td>Thrust or heat</td></tr><tr><td>Fibre pull-out, rough bore</td><td>Wall, at plies cut against the lay</td><td>Dull edge, wrong speed</td></tr><tr><td>Burnt resin</td><td>Wall, shiny or dark</td><td>Heat from a slow feed</td></tr><tr><td>Scored bore in mixed stacks</td><td>Carbon next to titanium or aluminium</td><td>Metal chips dragged through</td></tr><tr><td>Tilted or over-deep countersink</td><td>Head seat</td><td>Poor alignment, wrong stop setting</td></tr><tr><td>Crushed laminate under the head</td><td>Contact ring</td><td>Over-torque or missing washer</td></tr></tbody></table><p>How much does poor quality cost in strength? NASA tested carbon laminates with deliberately good and bad holes in static bearing. The average ultimate load was about 4,886 lb for the good holes and 4,674 lb for the bad ones, a difference of 4.3 percent. The first load drop came at 3,814 lb and 3,313 lb, which is 13 percent lower for the bad holes but within the scatter of the data.</p><p>That is useful perspective and easy to misuse. It was static bearing on one set of laminates. It says nothing about fatigue, compression after moisture, or thin countersunk skins, so it is not permission to relax a drawing limit.</p>"
+  },
+  {
+   "heading": "Measuring an open hole",
+   "html": "<ol><li>Clean out dust with vacuum, not solvent, unless the process specification allows it.</li><li>Measure the diameter in two directions at right angles, near each face and at mid-depth. A laminate bore can be oval or waisted.</li><li>Check that the hole is square to the surface and that the countersink sits on the same axis.</li><li>Look at the bore with a borescope under low-angle light. Note any ply that is lifted, dark or torn.</li><li>Examine both faces with magnification. Photograph the exit face with a scale.</li><li>Scan the surrounding ring by ultrasound if the plan calls for it, with the bore plugged so that couplant cannot soak into cut fibre ends.</li></ol><table><caption>Example: judging a hole and its neighbours. Dimensions are illustrative; limits come from the drawing.</caption><thead><tr><th>Check</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Hole diameter</td><td>Measured</td><td>6.35 mm</td></tr><tr><td>Edge distance ratio, centre 19.05 mm from the edge</td><td>19.05 ÷ 6.35</td><td>3.0 diameters</td></tr><tr><td>Delamination ring, overall diameter</td><td>Measured by C-scan</td><td>9.5 mm</td></tr><tr><td>How far it reaches past the bore</td><td>(9.5 − 6.35) ÷ 2</td><td>1.6 mm</td></tr><tr><td>Strip between holes at 25.4 mm pitch</td><td>25.4 − 6.35</td><td>19.05 mm</td></tr><tr><td>Undamaged strip with rings on both holes</td><td>19.05 − (2 × 1.575)</td><td>15.9 mm</td></tr></tbody></table><p>The last line is what the stress engineer wants. Two small rings that face each other matter more than one larger ring on the free side.</p>"
+  },
+  {
+   "heading": "What the washer hides: a geometry check",
+   "html": "<p>Before promising to inspect a joint with the bolt fitted, draw it to scale. The example takes the same hole with a 12 mm washer and a 6 mm contact probe.</p><table><caption>Example: probe reach beside a fitted fastener. Figures are illustrative.</caption><thead><tr><th>Distance from the fastener axis</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Outer edge of the washer</td><td>12 ÷ 2</td><td>6.0 mm</td></tr><tr><td>Nearest probe centre</td><td>6.0 + (6 ÷ 2)</td><td>9.0 mm</td></tr><tr><td>Outer edge of the delamination</td><td>9.5 ÷ 2</td><td>4.75 mm</td></tr><tr><td>Hidden margin</td><td>6.0 − 4.75</td><td>1.25 mm inside the washer edge</td></tr></tbody></table><p>The whole delamination lies beneath the washer. A straight-beam scan from that side will be clean, and the clean result means nothing about this ring. The damage would have to grow beyond a 12 mm circle before the scan could respond.</p><p>On a flush countersunk joint, the head can be crossed by the probe, but sound reflects from the metal seat, not from the plies beneath. Access from the opposite face may help if a small collar is fitted there.</p>"
+  },
+  {
+   "heading": "Methods compared for fitted and open joints",
+   "html": "<table><caption>Method choice for composite fastener holes</caption><thead><tr><th>Method</th><th>Open hole</th><th>Fastener fitted</th><th>Main limit</th></tr></thead><tbody><tr><td>Close visual and borescope</td><td>Strong for bore and breakout</td><td>Finds pull-through, fretting, corrosion products</td><td>Cannot see between plies</td></tr><tr><td>Pulse-echo or phased array ultrasound</td><td>Maps the delamination ring</td><td>Only beyond the head or washer</td><td>Edge echo from the bore masks the last millimetre or so</td></tr><tr><td>Flash thermography</td><td>Quick view of shallow damage round many holes</td><td>Metal draws heat away and confuses the image</td><td>Shallow depth</td></tr><tr><td>Low-energy radiography with an opaque liquid</td><td>Shows edge-connected cracks and delamination</td><td>Possible without removal</td><td>Liquid contaminates the laminate; radiation control</td></tr><tr><td>Eddy current</td><td>Limited on carbon</td><td>Can find broken fibres in hidden carbon parts</td><td>Set-up on matching lay-up; does not see delamination well</td></tr><tr><td>Penetrant</td><td>Sharp on edge damage</td><td>Not suitable</td><td>Residue harms later bonding</td></tr></tbody></table><p>The older Boeing trials for NASA are a helpful check on expectations. Close visual inspection found hole damage while only severe cases were seen from a distance. Penetrant separated light from severe damage and found edge delaminations that the eye missed. X-ray with a liquid contrast agent did the same with fasteners in place. Eddy current found fractures running from hole to hole beneath the skin of an elevator, but an attempt to inspect the bore wall with it failed.</p><p>Penetrant and opaque liquids are destructive in one sense: they stay in the laminate. Use them on scrap, on test pieces, or where the hole will be cut out, and only when the engineering authority agrees.</p>"
+  },
+  {
+   "heading": "In-service checks: reading the outside of a joint",
+   "html": "<p>Most airframe joints are inspected in place for their whole life. A slow, close look with good light gives a lot of information if the inspector knows the signs.</p><ul><li><strong>Dark streaks or fine powder trailing from a head</strong> point to movement.</li><li><strong>White or grey salts</strong> around aluminium parts suggest galvanic attack. Check the sealant and the isolation ply.</li><li><strong>A head that sits lower than its neighbours</strong> may be pulling through. Lay a straight edge across the row.</li><li><strong>Cracked paint in a ring</strong> means the laminate beneath has flexed.</li><li><strong>Bulging or a soft edge between fasteners</strong> suggests delamination running along the row.</li><li><strong>A missing or turned fastener</strong> calls for a check on those either side, which have been carrying its load.</li></ul><p>Then scan the land between fasteners, along the row and out to the edge. That is where growing damage first becomes visible to ultrasound. Do not retighten a loose fastener before recording it, because the evidence goes with the first turn of the wrench.</p><p>Where the row fastens a bonded stiffener or a sandwich closeout, the bond needs its own check. The page on <a href=\"/techniques/sandwich-panel-honeycomb-core-defects-and-detection\">honeycomb panel defects</a> covers potted inserts and edge moisture.</p>"
+  },
+  {
+   "heading": "Sorting findings into the right hands",
+   "html": "<p>AC 20-107B groups composite damage into five categories by how it is found and how strong the structure must remain. It gives inspectors and engineers a shared vocabulary.</p><table><caption>Damage categories applied to a bolted joint</caption><thead><tr><th>Category in AC 20-107B</th><th>A joint example</th><th>Who needs to know</th></tr></thead><tbody><tr><td>1: may go undetected, or is allowed</td><td>Slight breakout inside the drawing limit</td><td>Record only</td></tr><tr><td>2: found by a scheduled or directed inspection</td><td>Delamination along a fastener row found by ultrasound</td><td>Repair authority, within the programme</td></tr><tr><td>3: noticed within a few flights by ground or operations staff</td><td>Several heads pulled into the skin</td><td>Maintenance control, promptly</td></tr><tr><td>4: known event in flight</td><td>Debris strike across a joint</td><td>Reported by the crew; repair before further flight</td></tr><tr><td>5: severe event outside the design conditions</td><td>Vehicle collision with the fuselage</td><td>Immediate report, then a special inspection</td></tr></tbody></table><p>The inspector’s job is to measure and place the finding. The disposition comes from the structural repair manual, the drawing or the holder of the design approval. Typical outcomes are use as is, fill and reinstall, ream for an oversize fastener, add a doubler, or replace. Reaming removes damage only if the ring is smaller than the oversize hole, so scan again after it.</p>"
+  },
+  {
+   "heading": "Record fields, and limits worth writing down",
+   "html": "<p>Number each hole in the order of the drawing. Hold diameter and countersink readings, drill identity and hole count since sharpening, backing method, images of both faces, C-scan with scale, fastener part and lot, sealant, torque or collar check, and the document used to accept the result. A trend of breakout against hole count tells the shop when to change a drill, which prevents more damage than any scan finds. More on record structure is in <a href=\"/blog/why-composite-inspection-records-are-harder-than-metal\">why composite records are harder than metal</a>.</p><h3>Say these plainly in the report</h3><ul><li>The area beneath heads, collars and washers was not inspected, unless the fasteners were removed.</li><li>Contact ultrasound was not effective within the stated distance of the bore.</li><li>Clamp load was not measured. A torque check shows friction and tension together.</li><li>Personnel qualification follows the scheme the customer or authority names, which for aerospace work often means an employer-based standard written into the contract.</li></ul>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can ultrasound inspect under a fastener head?",
+   "a": "Not in the ring that matters most. A contact probe is held off by the head or washer, and a flush head reflects the sound itself. Scan from the opposite face if it is clearer, or remove the fastener."
+  },
+  {
+   "q": "Is exit-side breakout always rejectable?",
+   "a": "No. Drawings and process specifications normally allow a small amount, measured from the hole edge and by depth in plies. Measure it, compare it with that limit, and send anything beyond it to engineering."
+  },
+  {
+   "q": "Does removing a fastener for inspection cause damage?",
+   "a": "It can. Drilling out or driving a tight fastener may lift plies on the exit side. Use a backing block, inspect the hole again after removal, and have the replacement size approved first."
+  },
+  {
+   "q": "Why use titanium fasteners in carbon structure?",
+   "a": "Titanium is close to carbon in the galvanic series, so it corrodes far less than aluminium or plain steel when moisture is present. Sealant and an isolating glass ply add protection for nearby aluminium parts."
+  },
+  {
+   "q": "How many holes should be scanned on a production part?",
+   "a": "The number comes from the approved inspection plan. A common logic is to scan every hole while a drilling process is being proved, then sample, and return to full scanning after a tool or process change."
+  },
+  {
+   "q": "Can thermography check a long fastener row quickly?",
+   "a": "Yes for open holes in thin skins, where shallow delamination shows as a warm ring. With fasteners fitted, the metal pulls heat away and creates a pattern of its own."
+  }
+ ],
+ "related": [
+  "/defects",
+  "/methods",
+  "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
+  "/blog/why-composite-inspection-records-are-harder-than-metal"
+ ],
+ "references": [
+  {
+   "label": "NASA/TM-2019-220134: effect of hole quality on the bearing strength of carbon fiber laminates",
+   "url": "https://ntrs.nasa.gov/api/citations/20190027642/downloads/20190027642.pdf"
+  },
+  {
+   "label": "NASA CR-165746: in-service inspection methods for graphite-epoxy structures",
+   "url": "https://ntrs.nasa.gov/api/citations/19820004269/downloads/19820004269.pdf"
+  },
+  {
+   "label": "FAA Advisory Circular 20-107B, Composite Aircraft Structure",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC20-107B.pdf"
+  }
+ ],
+ "queries": [
+  "composite bolted joint inspection",
+  "composite fastener hole inspection",
+  "drilling delamination inspection cfrp",
+  "inspect composite fastener holes ultrasound"
+ ],
+ "reviewed": "2026-12-30"
 }

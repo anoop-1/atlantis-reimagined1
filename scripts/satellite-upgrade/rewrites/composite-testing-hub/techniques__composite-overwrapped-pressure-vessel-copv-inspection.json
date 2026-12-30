@@ -1,112 +1,113 @@
 {
-  "site": "composite-testing-hub",
-  "path": "/techniques/composite-overwrapped-pressure-vessel-copv-inspection",
-  "title": "COPV Inspection: Overwrap, Liner and Requalification",
-  "description": "How to inspect a composite overwrapped pressure vessel: vessel types, overwrap and liner damage, methods for each, requalification rules and records.",
-  "h1": "Inspecting composite overwrapped pressure vessels: what to look for, with what, and when to stop",
-  "summary": "Start a composite overwrapped pressure vessel inspection with the label, because the design standard or permit on it sets the interval, the test and the end of life. Then examine the overwrap for cuts, impact and heat, and the liner for cracks and buckles, using methods suited to each. If impact damage cannot be ruled out, keep the vessel out of service until it can.",
-  "offer": "consulting",
-  "handoff": "Bring in a specialist when the label or permit is unclear, when an impact cannot be assessed from outside, or when a fleet needs one written inspection procedure and one set of record fields.",
-  "sections": [
-    {
-      "heading": "Read the label before touching the wrap",
-      "html": "<p>A composite overwrapped pressure vessel, or COPV, is a thin liner that holds the gas, wrapped in resin-bonded fibre that holds the load. The site engineer who looks after a rack of them has one early job: find out which rules each one was built to. Two vessels of the same size and colour can have different test pressures, different intervals and different retirement dates.</p><p>Photograph the label and copy these items into the record: serial number, manufacturer, date of manufacture, service pressure, design standard or permit number, and end-of-life date. If the label cannot be read, the vessel should not be filled until its identity is proved from the manufacturer’s records.</p><table><caption>The four common construction types</caption><thead><tr><th>Type</th><th>Liner</th><th>Fibre</th><th>What that means for inspection</th></tr></thead><tbody><tr><td>Type 1</td><td>Metal cylinder</td><td>None</td><td>Ordinary metal cylinder methods apply</td></tr><tr><td>Type 2</td><td>Metal</td><td>Hoop wrap on the straight part only</td><td>Domes are bare metal and open to direct examination</td></tr><tr><td>Type 3</td><td>Thin metal</td><td>Full wrap</td><td>Liner fatigue cracks matter, and the wrap hides the outside of the liner</td></tr><tr><td>Type 4</td><td>Plastic</td><td>Full wrap</td><td>No eddy current on the liner; watch for liner buckling and leakage at the bosses</td></tr></tbody></table><p>US vehicle fuel rules use these same four types. Linerless vessels also exist and are covered in the industry guides for overwraps.</p>"
-    },
-    {
-      "heading": "How these vessels get hurt",
-      "html": "<p>Fibre under constant tension is strong and unforgiving. A steel cylinder dents and tells you about it. A wound vessel can absorb a blow, break fibres beneath the surface and spring back with a scuff that wipes clean.</p><ul><li><strong>Impact.</strong> Dropped tools, falls during handling, road debris. The damage cone widens with depth, so the inner layers are often worse than the outer ones.</li><li><strong>Cuts and abrasion.</strong> Straps, brackets and grit wear through the resin, then through load-carrying strands.</li><li><strong>Heat and fire.</strong> Resin chars or softens. Discoloured wrap may have lost strength well beyond the brown patch.</li><li><strong>Chemicals and sunlight.</strong> Acids are a particular concern for glass fibre, and ultraviolet light dulls and erodes the resin.</li><li><strong>Sustained load.</strong> Fibre can break after long periods at pressure, a process called stress rupture. No field inspection measures how much of that life is used.</li><li><strong>Liner faults.</strong> Fatigue cracks from pressure cycling, pits from wet gas, buckles after rapid emptying, and thinning.</li></ul><p>ASTM E2981, the overwrap guide, sorts surface conditions into manufacturing features, scratches and abrasion, mechanical damage, and discolouration. Using those same four headings in your report makes one inspector’s notes comparable with the next.</p>"
-    },
-    {
-      "heading": "Outside first: a visual inspection that finds things",
-      "html": "<p>Remove the vessel from its frame if the frame hides more than the straps should. Clean it with what the manufacturer permits, dry it, and use a low-angle light. Run a gloved hand over the surface; a raised strand or soft spot is often felt before it is seen. Straps and brackets must be moved, because the wear is under them.</p><table><caption>Example: laying out a grid so that nothing is skipped. Figures are illustrative.</caption><thead><tr><th>Item</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Vessel outside diameter 400 mm</td><td>3.1416 × 400 mm</td><td>Circumference 1,257 mm</td></tr><tr><td>Columns 100 mm wide</td><td>1,257 ÷ 100 = 12.6</td><td>13 columns, the last one 57 mm wide</td></tr><tr><td>Cylinder length 1,000 mm, rows 100 mm high</td><td>1,000 ÷ 100</td><td>10 rows</td></tr><tr><td>Cells to sign off on the cylinder</td><td>13 × 10</td><td>130, plus the two domes</td></tr><tr><td>One clock hour around the vessel</td><td>1,257 ÷ 12</td><td>105 mm</td></tr></tbody></table><p>Measure depth, length and direction of every cut. Direction matters: a cut across the hoop fibres severs more load than one of equal length running along them. Compare depth with the overwrap thickness given by the manufacturer, not with the total wall.</p><p>Damage levels and depth limits come from the document that governs that vessel, such as the Compressed Gas Association’s pamphlet C-6.2 for fibre-reinforced high-pressure cylinders, the manufacturer’s manual, or the permit itself. One expired US special permit for a linerless glass-fibre cylinder rejected cuts deeper than ten percent of the overwrap. That number belonged to that design and should not be borrowed for another.</p>"
-    },
-    {
-      "heading": "When a scuff needs more than eyes",
-      "html": "<p>NASA’s work on flight vessels shows why a small mark deserves suspicion. In one of its reported examples, a dent about 0.25 inch across matched a damaged zone about 1.3 inches across when viewed by shearography. That is 5.2 times the width and, if both were circles, about 27 times the area.</p><p>The table compares the follow-up methods named in the ASTM guides, with the practical catch for each.</p><table><caption>Follow-up methods for the overwrap</caption><thead><tr><th>Method</th><th>Shows</th><th>Practical catch</th></tr></thead><tbody><tr><td>Shearography</td><td>Impact damage, tape delamination, strain concentration</td><td>Needs a small pressure change or heat; gives no residual strength</td></tr><tr><td>Flash thermography</td><td>Shallow delamination, porosity and voids</td><td>Shallow reach; NASA reported about an hour per bottle</td></tr><tr><td>Heat-soak thermography</td><td>Deeper damage than flash</td><td>Must keep the surface temperature within the maker’s limit</td></tr><tr><td>Ultrasound</td><td>Delamination depth</td><td>Couplant on a rough wound surface, and strong scatter</td></tr><tr><td>Acoustic emission</td><td>Active damage while pressure rises</td><td>Vessel must be pressurised under a controlled test plan</td></tr><tr><td>Radiography</td><td>Liner shape, thickness change, some cracks</td><td>Orientation of cracks, and radiation controls</td></tr></tbody></table><p>NASA also found single broken fibres very hard to image and could not tie the size of an indication to a set loss of strength. So use these tools to answer \"is there damage and how far does it extend\", and leave \"is it strong enough\" to the design authority. Loading and image reading for the first method are covered on the <a href=\"/techniques/shearography-on-composite-pressure-vessels\">shearography page</a>.</p>"
-    },
-    {
-      "heading": "Looking inside: the liner",
-      "html": "<p>Get in with a borescope through the boss after the vessel is emptied, purged and proved safe. Look for pits at the lowest point, lines of fine cracks near the knuckle where the dome meets the cylinder, bright rubbed areas, buckles, and residue that suggests wet gas.</p><p>ASTM E2982 covers thin metallic liners. It includes acoustic emission, eddy current, laser profilometry, leak testing, penetrant and radiography. It leaves out ultrasound, and the reason is easy to see with walls generally under 2.3 mm. The guide is aimed at small flaws, about 1.3 mm long, and it sets no accept or reject limits.</p><ul><li><strong>Eddy current</strong> from inside finds surface-breaking cracks in aluminium and other conductive liners. Calibrate on a notch of the size that matters, in the same alloy.</li><li><strong>Laser profilometry</strong> maps buckles, ovality and thinning.</li><li><strong>Penetrant</strong> is mainly for the bare liner before winding, since cleaning residue out of a finished vessel is difficult.</li><li><strong>Leak testing</strong> finds a through-crack but gives no warning before one.</li></ul>"
-    },
-    {
-      "heading": "Requalification: three rule sets that are often mixed up",
-      "html": "<p>The interval depends on where the vessel is used and what it was approved under. Three US examples show how far the answers can differ.</p><table><caption>Examples of US requirements. Always check the current text for your vessel.</caption><thead><tr><th>Situation</th><th>What the source says</th><th>Where to look</th></tr></thead><tbody><tr><td>Vehicle natural gas fuel container</td><td>The label must call for visual inspection after an accident or fire, and at least every 36 months or 36,000 miles for vehicles up to 4,536 kg, or at least every 12 months for heavier ones. It must also carry a \"do not use after\" date.</td><td>49 CFR 571.304</td></tr><tr><td>Transport cylinder under a special permit</td><td>The permit itself sets test type, interval, damage limits and life. One older permit used a five-year visual and proof test with a 15-year life.</td><td>The permit number on the label</td></tr><tr><td>Transport cylinder under a published specification</td><td>Requalification must be done by an approved facility using the method listed for that specification.</td><td>49 CFR 180.205</td></tr></tbody></table><p>A vessel at a fixed site may fall under none of these and be ruled by the pressure equipment law of the state or country. Ask the authority in writing. A guessed interval is worse than none, because it looks official.</p><h3>Example: checking the dates</h3><p>A cylinder was made in June 2012 with a 15-year life and a five-year test. Tests were due by June 2017 and June 2022. Life ends in June 2027. If it is now December 2026, about six months remain, and a new five-year test would not extend the life date. Order the replacement instead. The dates are illustrative.</p>"
-    },
-    {
-      "heading": "What to do with each finding",
-      "html": "<ol><li><strong>Unknown impact, fire exposure or missing label:</strong> depressurise by the site procedure, tag it out, and hold it.</li><li><strong>Damage inside the governing limits:</strong> record it with a photograph and scale. Seal exposed fibre only if the manufacturer allows a surface repair and names the resin.</li><li><strong>Damage beyond the limits:</strong> condemn it as the rules require, make it unable to hold pressure, and keep the serial number on file.</li><li><strong>Damage that has changed since last time:</strong> treat it as active, whatever its size, and refer it.</li></ol><p>Structural repair of wound fibre is not a field job. A patch of new cloth does not replace a severed continuous strand. Whether a damaged vessel can be used at reduced pressure is a design question for the manufacturer or the owner’s engineer.</p>"
-    },
-    {
-      "heading": "Pressure is the hazard, even during the inspection",
-      "html": "<p>Compressed gas stores a great deal more energy than water at the same pressure, so gas tests need distance, barriers and a written plan. Never tap, scrape or grind a pressurised wrap. Keep people away during the first refill after any inspection that moved or reworked the vessel. Oxygen vessels need oxygen-clean tools and no oil-based couplant or penetrant. Before looking inside, prove by test that the space is free of toxic and flammable gas.</p>"
-    },
-    {
-      "heading": "The record that makes the next inspection easier",
-      "html": "<p>Keep one file per serial number for the life of the vessel. It should hold the label photograph, fill and cycle counts where they are known, every damage entry by grid cell and clock position, images with the load used, liner findings, test pressures, and who accepted the result against which document. A <a href=\"/blog/managing-composite-inspection-data-in-erp\">note on managing composite inspection data</a> covers how to keep those fields searchable across a fleet.</p><p>Finish with a plain statement of what was not examined: the area under a fixed strap, the boss threads, or the liner behind a baffle. Say as well that no method used measures stress rupture life.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "Can a COPV with a visible scratch stay in service?",
-      "a": "It depends on depth, length, direction and the limits for that design. Measure the scratch, compare it with the manufacturer’s manual or permit, and hold the vessel if fibre is cut and no limit is available."
-    },
-    {
-      "q": "Does passing a hydrostatic test prove the wrap is undamaged?",
-      "a": "No. It shows the vessel held that pressure on that day. Impact damage can survive one test and still shorten life, so a pressure test does not replace examination of the surface."
-    },
-    {
-      "q": "Why is ultrasound left out of the ASTM liner guide?",
-      "a": "The guide deals with liners that are generally thinner than 2.3 mm and with very small cracks. Eddy current, penetrant and profile measurement suit that geometry better."
-    },
-    {
-      "q": "Can the service life on the label be extended?",
-      "a": "Only by the route the regulator or permit allows. Some US permits have allowed life extension with acoustic emission testing and strict conditions. An inspection company cannot extend a life on its own authority."
-    },
-    {
-      "q": "What should happen after a vehicle accident?",
-      "a": "Have the fuel container inspected before it is used again. US rules require the label to say so for natural gas containers. Tell the inspector about fire, impact direction and any change in tank position."
-    },
-    {
-      "q": "Are Type 4 vessels easier to inspect because they do not rust?",
-      "a": "They avoid metal fatigue and corrosion in the liner, but the plastic can buckle, separate from the wrap or leak around the metal bosses. The overwrap needs exactly the same care."
-    }
-  ],
-  "related": [
-    "/techniques/shearography-on-composite-pressure-vessels",
-    "/methods",
-    "/industries-and-applications",
-    "/blog/managing-composite-inspection-data-in-erp"
-  ],
-  "references": [
-    {
-      "label": "ASTM E2981: examination of composite overwraps in filament-wound pressure vessels",
-      "url": "https://store.astm.org/e2981-21.html"
-    },
-    {
-      "label": "ASTM E2982: examination of thin-walled metallic liners in filament-wound pressure vessels",
-      "url": "https://store.astm.org/e2982-21.html"
-    },
-    {
-      "label": "NASA: nondestructive methods supporting COPV assessments (AIAA-2007-2324)",
-      "url": "https://ntrs.nasa.gov/api/citations/20070010588/downloads/20070010588.pdf"
-    },
-    {
-      "label": "49 CFR 571.304: compressed natural gas fuel container integrity",
-      "url": "https://www.law.cornell.edu/cfr/text/49/571.304"
-    },
-    {
-      "label": "49 CFR 180.205: requalification of specification cylinders",
-      "url": "https://www.law.cornell.edu/cfr/text/49/180.205"
-    },
-    {
-      "label": "PHMSA special permit SP 13957 (expired; example of permit-specific limits)",
-      "url": "https://www.phmsa.dot.gov/hazmat/documents/offer/SP13957.pdf/offerserver/SP13957"
-    }
-  ],
-  "queries": [
-    "copv inspection",
-    "composite overwrapped pressure vessel inspection",
-    "composite cylinder requalification",
-    "type 3 type 4 cylinder inspection"
-  ]
+ "site": "composite-testing-hub",
+ "path": "/techniques/composite-overwrapped-pressure-vessel-copv-inspection",
+ "title": "COPV Inspection: Overwrap, Liner and Requalification",
+ "description": "How to inspect a composite overwrapped pressure vessel: vessel types, overwrap and liner damage, methods for each, requalification rules and records.",
+ "h1": "Inspecting composite overwrapped pressure vessels: what to look for, with what, and when to stop",
+ "summary": "Start a composite overwrapped pressure vessel inspection with the label, because the design standard or permit on it sets the interval, the test and the end of life. Then examine the overwrap for cuts, impact and heat, and the liner for cracks and buckles, using methods suited to each. If impact damage cannot be ruled out, keep the vessel out of service until it can.",
+ "offer": "consulting",
+ "handoff": "Bring in a specialist when the label or permit is unclear, when an impact cannot be assessed from outside, or when a fleet needs one written inspection procedure and one set of record fields.",
+ "sections": [
+  {
+   "heading": "Read the label before touching the wrap",
+   "html": "<p>A composite overwrapped pressure vessel, or COPV, is a thin liner that holds the gas, wrapped in resin-bonded fibre that holds the load. The site engineer who looks after a rack of them has one early job: find out which rules each one was built to. Two vessels of the same size and colour can have different test pressures, different intervals and different retirement dates.</p><p>Photograph the label and copy these items into the record: serial number, manufacturer, date of manufacture, service pressure, design standard or permit number, and end-of-life date. If the label cannot be read, the vessel should not be filled until its identity is proved from the manufacturer’s records.</p><table><caption>The four common construction types</caption><thead><tr><th>Type</th><th>Liner</th><th>Fibre</th><th>What that means for inspection</th></tr></thead><tbody><tr><td>Type 1</td><td>Metal cylinder</td><td>None</td><td>Ordinary metal cylinder methods apply</td></tr><tr><td>Type 2</td><td>Metal</td><td>Hoop wrap on the straight part only</td><td>Domes are bare metal and open to direct examination</td></tr><tr><td>Type 3</td><td>Thin metal</td><td>Full wrap</td><td>Liner fatigue cracks matter, and the wrap hides the outside of the liner</td></tr><tr><td>Type 4</td><td>Plastic</td><td>Full wrap</td><td>No eddy current on the liner; watch for liner buckling and leakage at the bosses</td></tr></tbody></table><p>US vehicle fuel rules use these same four types. Linerless vessels also exist and are covered in the industry guides for overwraps.</p>"
+  },
+  {
+   "heading": "How these vessels get hurt",
+   "html": "<p>Fibre under constant tension is strong and unforgiving. A steel cylinder dents and tells you about it. A wound vessel can absorb a blow, break fibres beneath the surface and spring back with a scuff that wipes clean.</p><ul><li><strong>Impact.</strong> Dropped tools, falls during handling, road debris. The damage cone widens with depth, so the inner layers are often worse than the outer ones.</li><li><strong>Cuts and abrasion.</strong> Straps, brackets and grit wear through the resin, then through load-carrying strands.</li><li><strong>Heat and fire.</strong> Resin chars or softens. Discoloured wrap may have lost strength well beyond the brown patch.</li><li><strong>Chemicals and sunlight.</strong> Acids are a particular concern for glass fibre, and ultraviolet light dulls and erodes the resin.</li><li><strong>Sustained load.</strong> Fibre can break after long periods at pressure, a process called stress rupture. No field inspection measures how much of that life is used.</li><li><strong>Liner faults.</strong> Fatigue cracks from pressure cycling, pits from wet gas, buckles after rapid emptying, and thinning.</li></ul><p>ASTM E2981, the overwrap guide, sorts surface conditions into manufacturing features, scratches and abrasion, mechanical damage, and discolouration. Using those same four headings in your report makes one inspector’s notes comparable with the next.</p>"
+  },
+  {
+   "heading": "Outside first: a visual inspection that finds things",
+   "html": "<p>Remove the vessel from its frame if the frame hides more than the straps should. Clean it with what the manufacturer permits, dry it, and use a low-angle light. Run a gloved hand over the surface; a raised strand or soft spot is often felt before it is seen. Straps and brackets must be moved, because the wear is under them.</p><table><caption>Example: laying out a grid so that nothing is skipped. Figures are illustrative.</caption><thead><tr><th>Item</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Vessel outside diameter 400 mm</td><td>3.1416 × 400 mm</td><td>Circumference 1,257 mm</td></tr><tr><td>Columns 100 mm wide</td><td>1,257 ÷ 100 = 12.6</td><td>13 columns, the last one 57 mm wide</td></tr><tr><td>Cylinder length 1,000 mm, rows 100 mm high</td><td>1,000 ÷ 100</td><td>10 rows</td></tr><tr><td>Cells to sign off on the cylinder</td><td>13 × 10</td><td>130, plus the two domes</td></tr><tr><td>One clock hour around the vessel</td><td>1,257 ÷ 12</td><td>105 mm</td></tr></tbody></table><p>Measure depth, length and direction of every cut. Direction matters: a cut across the hoop fibres severs more load than one of equal length running along them. Compare depth with the overwrap thickness given by the manufacturer, not with the total wall.</p><p>Damage levels and depth limits come from the document that governs that vessel, such as the Compressed Gas Association’s pamphlet C-6.2 for fibre-reinforced high-pressure cylinders, the manufacturer’s manual, or the permit itself. One expired US special permit for a linerless glass-fibre cylinder rejected cuts deeper than ten percent of the overwrap. That number belonged to that design and should not be borrowed for another.</p>"
+  },
+  {
+   "heading": "When a scuff needs more than eyes",
+   "html": "<p>NASA’s work on flight vessels shows why a small mark deserves suspicion. In one of its reported examples, a dent about 0.25 inch across matched a damaged zone about 1.3 inches across when viewed by shearography. That is 5.2 times the width and, if both were circles, about 27 times the area.</p><p>The table compares the follow-up methods named in the ASTM guides, with the practical catch for each.</p><table><caption>Follow-up methods for the overwrap</caption><thead><tr><th>Method</th><th>Shows</th><th>Practical catch</th></tr></thead><tbody><tr><td>Shearography</td><td>Impact damage, tape delamination, strain concentration</td><td>Needs a small pressure change or heat; gives no residual strength</td></tr><tr><td>Flash thermography</td><td>Shallow delamination, porosity and voids</td><td>Shallow reach; NASA reported about an hour per bottle</td></tr><tr><td>Heat-soak thermography</td><td>Deeper damage than flash</td><td>Must keep the surface temperature within the maker’s limit</td></tr><tr><td>Ultrasound</td><td>Delamination depth</td><td>Couplant on a rough wound surface, and strong scatter</td></tr><tr><td>Acoustic emission</td><td>Active damage while pressure rises</td><td>Vessel must be pressurised under a controlled test plan</td></tr><tr><td>Radiography</td><td>Liner shape, thickness change, some cracks</td><td>Orientation of cracks, and radiation controls</td></tr></tbody></table><p>NASA also found single broken fibres very hard to image and could not tie the size of an indication to a set loss of strength. So use these tools to answer \"is there damage and how far does it extend\", and leave \"is it strong enough\" to the design authority. Loading and image reading for the first method are covered on the <a href=\"/techniques/shearography-on-composite-pressure-vessels\">shearography page</a>.</p>"
+  },
+  {
+   "heading": "Looking inside: the liner",
+   "html": "<p>Get in with a borescope through the boss after the vessel is emptied, purged and proved safe. Look for pits at the lowest point, lines of fine cracks near the knuckle where the dome meets the cylinder, bright rubbed areas, buckles, and residue that suggests wet gas.</p><p>ASTM E2982 covers thin metallic liners. It includes acoustic emission, eddy current, laser profilometry, leak testing, penetrant and radiography. It leaves out ultrasound, and the reason is easy to see with walls generally under 2.3 mm. The guide is aimed at small flaws, about 1.3 mm long, and it sets no accept or reject limits.</p><ul><li><strong>Eddy current</strong> from inside finds surface-breaking cracks in aluminium and other conductive liners. Calibrate on a notch of the size that matters, in the same alloy.</li><li><strong>Laser profilometry</strong> maps buckles, ovality and thinning.</li><li><strong>Penetrant</strong> is mainly for the bare liner before winding, since cleaning residue out of a finished vessel is difficult.</li><li><strong>Leak testing</strong> finds a through-crack but gives no warning before one.</li></ul>"
+  },
+  {
+   "heading": "Requalification: three rule sets that are often mixed up",
+   "html": "<p>The interval depends on where the vessel is used and what it was approved under. Three US examples show how far the answers can differ.</p><table><caption>Examples of US requirements. Always check the current text for your vessel.</caption><thead><tr><th>Situation</th><th>What the source says</th><th>Where to look</th></tr></thead><tbody><tr><td>Vehicle natural gas fuel container</td><td>The label must call for visual inspection after an accident or fire, and at least every 36 months or 36,000 miles for vehicles up to 4,536 kg, or at least every 12 months for heavier ones. It must also carry a \"do not use after\" date.</td><td>49 CFR 571.304</td></tr><tr><td>Transport cylinder under a special permit</td><td>The permit itself sets test type, interval, damage limits and life. One older permit used a five-year visual and proof test with a 15-year life.</td><td>The permit number on the label</td></tr><tr><td>Transport cylinder under a published specification</td><td>Requalification must be done by an approved facility using the method listed for that specification.</td><td>49 CFR 180.205</td></tr></tbody></table><p>A vessel at a fixed site may fall under none of these and be ruled by the pressure equipment law of the state or country. Ask the authority in writing. A guessed interval is worse than none, because it looks official.</p><h3>Example: checking the dates</h3><p>A cylinder was made in June 2012 with a 15-year life and a five-year test. Tests were due by June 2017 and June 2022. Life ends in June 2027. If it is now December 2026, about six months remain, and a new five-year test would not extend the life date. Order the replacement instead. The dates are illustrative.</p>"
+  },
+  {
+   "heading": "What to do with each finding",
+   "html": "<ol><li><strong>Unknown impact, fire exposure or missing label:</strong> depressurise by the site procedure, tag it out, and hold it.</li><li><strong>Damage inside the governing limits:</strong> record it with a photograph and scale. Seal exposed fibre only if the manufacturer allows a surface repair and names the resin.</li><li><strong>Damage beyond the limits:</strong> condemn it as the rules require, make it unable to hold pressure, and keep the serial number on file.</li><li><strong>Damage that has changed since last time:</strong> treat it as active, whatever its size, and refer it.</li></ol><p>Structural repair of wound fibre is not a field job. A patch of new cloth does not replace a severed continuous strand. Whether a damaged vessel can be used at reduced pressure is a design question for the manufacturer or the owner’s engineer.</p>"
+  },
+  {
+   "heading": "Pressure is the hazard, even during the inspection",
+   "html": "<p>Compressed gas stores a great deal more energy than water at the same pressure, so gas tests need distance, barriers and a written plan. Never tap, scrape or grind a pressurised wrap. Keep people away during the first refill after any inspection that moved or reworked the vessel. Oxygen vessels need oxygen-clean tools and no oil-based couplant or penetrant. Before looking inside, prove by test that the space is free of toxic and flammable gas.</p>"
+  },
+  {
+   "heading": "The record that makes the next inspection easier",
+   "html": "<p>Keep one file per serial number for the life of the vessel. It should hold the label photograph, fill and cycle counts where they are known, every damage entry by grid cell and clock position, images with the load used, liner findings, test pressures, and who accepted the result against which document. A <a href=\"/blog/managing-composite-inspection-data-in-erp\">note on managing composite inspection data</a> covers how to keep those fields searchable across a fleet.</p><p>Finish with a plain statement of what was not examined: the area under a fixed strap, the boss threads, or the liner behind a baffle. Say as well that no method used measures stress rupture life.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a COPV with a visible scratch stay in service?",
+   "a": "It depends on depth, length, direction and the limits for that design. Measure the scratch, compare it with the manufacturer’s manual or permit, and hold the vessel if fibre is cut and no limit is available."
+  },
+  {
+   "q": "Does passing a hydrostatic test prove the wrap is undamaged?",
+   "a": "No. It shows the vessel held that pressure on that day. Impact damage can survive one test and still shorten life, so a pressure test does not replace examination of the surface."
+  },
+  {
+   "q": "Why is ultrasound left out of the ASTM liner guide?",
+   "a": "The guide deals with liners that are generally thinner than 2.3 mm and with very small cracks. Eddy current, penetrant and profile measurement suit that geometry better."
+  },
+  {
+   "q": "Can the service life on the label be extended?",
+   "a": "Only by the route the regulator or permit allows. Some US permits have allowed life extension with acoustic emission testing and strict conditions. An inspection company cannot extend a life on its own authority."
+  },
+  {
+   "q": "What should happen after a vehicle accident?",
+   "a": "Have the fuel container inspected before it is used again. US rules require the label to say so for natural gas containers. Tell the inspector about fire, impact direction and any change in tank position."
+  },
+  {
+   "q": "Are Type 4 vessels easier to inspect because they do not rust?",
+   "a": "They avoid metal fatigue and corrosion in the liner, but the plastic can buckle, separate from the wrap or leak around the metal bosses. The overwrap needs exactly the same care."
+  }
+ ],
+ "related": [
+  "/techniques/shearography-on-composite-pressure-vessels",
+  "/methods",
+  "/industries-and-applications",
+  "/blog/managing-composite-inspection-data-in-erp"
+ ],
+ "references": [
+  {
+   "label": "ASTM E2981: examination of composite overwraps in filament-wound pressure vessels",
+   "url": "https://store.astm.org/e2981-21.html"
+  },
+  {
+   "label": "ASTM E2982: examination of thin-walled metallic liners in filament-wound pressure vessels",
+   "url": "https://store.astm.org/e2982-21.html"
+  },
+  {
+   "label": "NASA: nondestructive methods supporting COPV assessments (AIAA-2007-2324)",
+   "url": "https://ntrs.nasa.gov/api/citations/20070010588/downloads/20070010588.pdf"
+  },
+  {
+   "label": "49 CFR 571.304: compressed natural gas fuel container integrity",
+   "url": "https://www.law.cornell.edu/cfr/text/49/571.304"
+  },
+  {
+   "label": "49 CFR 180.205: requalification of specification cylinders",
+   "url": "https://www.law.cornell.edu/cfr/text/49/180.205"
+  },
+  {
+   "label": "PHMSA special permit SP 13957 (expired; example of permit-specific limits)",
+   "url": "https://www.phmsa.dot.gov/hazmat/documents/offer/SP13957.pdf/offerserver/SP13957"
+  }
+ ],
+ "queries": [
+  "copv inspection",
+  "composite overwrapped pressure vessel inspection",
+  "composite cylinder requalification",
+  "type 3 type 4 cylinder inspection"
+ ],
+ "reviewed": "2026-12-30"
 }
