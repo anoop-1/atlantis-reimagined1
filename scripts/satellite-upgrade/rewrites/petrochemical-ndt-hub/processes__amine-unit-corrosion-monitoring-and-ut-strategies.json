@@ -1,0 +1,102 @@
+{
+  "site": "petrochemical-ndt-hub",
+  "path": "/processes/amine-unit-corrosion-monitoring-and-ut-strategies",
+  "title": "Amine Unit Corrosion Monitoring: CML and UT Strategy",
+  "description": "Where amine units thin and where they crack, how to place CMLs so UT finds local attack, and how to examine welds without heat treatment to API RP 945.",
+  "h1": "Amine unit corrosion monitoring: where to put CMLs and when thickness UT is not enough",
+  "summary": "An amine unit needs two inspection plans. Thickness locations follow heat, acid gas and flow: the reboiler, the regenerator bottom, the hot rich line and the let-down valve. Crack examinations follow weld stress: carbon steel welds with no post-weld heat treatment, above all in lean amine. A good thickness trend says nothing about cracking.",
+  "offer": "inspection",
+  "handoff": "Consider outside support when a whole circuit needs grid scanning at elbows and valve outlets, or when welds in lean service have never had a crack examination. Send the amine type, temperatures and heat-treatment records with the request.",
+  "sections": [
+    {
+      "heading": "Two damage questions, two separate plans",
+      "html": "<p>The inspector choosing points for an amine unit is often handed a line list and asked for a number of thickness readings. That answers half the question. Amine units lose wall in some places and crack in others, and the two places are often not the same.</p>\n<p>Clean amine is not very corrosive to carbon steel. Trouble comes from what it carries: hydrogen sulphide, carbon dioxide, heat-stable salts, solids and degradation products. Hot metal and fast flow then decide where it bites. Cracking follows a separate logic. It needs a susceptible weld under tensile stress, and may occur where the wall has hardly thinned at all.</p>\n<p>Write the two plans on separate sheets. Give each a reason for every location. Then check that no weld or pipe run has fallen between them.</p>"
+    },
+    {
+      "heading": "Following the solvent round the loop",
+      "html": "<p>Lean amine enters the top of the absorber and picks up acid gas on the way down. Rich amine leaves the bottom, drops in pressure through a control valve, is heated by lean amine in an exchanger, and enters the regenerator. Steam in the reboiler drives the acid gas off. Hot lean amine returns through the exchanger and a cooler. Overhead vapour from the regenerator is wet, acidic and rich in hydrogen sulphide.</p>\n<p>The rich side corrodes when acid gas comes out of solution. That happens where pressure falls, temperature rises, or both. The liquid begins to flash, and vapour and droplets hit the wall. The hot lean side can corrode if stripping is poor or if salts build up. Dead-legs collect solids and stay out of balance with the rest of the loop.</p>\n<p>Iron sulphide film protects the steel until flow strips it away. The bare metal reacts, the film forms again and is stripped again. The loose sulphide then fouls exchangers and filters. A filter that plugs faster than usual can therefore be an early corrosion signal, and it reaches the control room sooner than an inspection report.</p>"
+    },
+    {
+      "heading": "Where to place thickness locations",
+      "html": "<table><caption>Amine unit locations, what drives loss, and how to measure</caption><thead><tr><th>Location</th><th>Driver</th><th>Measuring approach</th></tr></thead><tbody><tr><td>Outlet of the rich let-down valve, and the first elbow after it</td><td>Flashing and velocity</td><td>Close grid on the outlet spool and on the outer curve of the elbow</td></tr><tr><td>Rich amine from the lean/rich exchanger to the regenerator</td><td>Heat and acid gas release</td><td>Grid at each elbow, reducer and tee; scan between them on the first visit</td></tr><tr><td>Regenerator feed nozzle and the shell opposite</td><td>Impingement</td><td>Scan a patch, not a spot, on the shell facing the inlet</td></tr><tr><td>Reboiler shell, tubes and vapour return</td><td>Hottest metal, boiling at surfaces</td><td>Tube testing suited to the alloy; grid at the liquid level and return line</td></tr><tr><td>Lean/rich exchanger, hot rich end</td><td>Rising temperature, channel turns</td><td>Channel and nozzle grids; tube inspection at bundle pull</td></tr><tr><td>Lean pump discharge and small bypasses</td><td>Velocity in small bore</td><td>Bands at fittings; check orifice outlets</td></tr><tr><td>Regenerator overhead and condenser</td><td>Wet acid gas, ammonia salts</td><td>Low points and condensate lines; also a hydrogen damage question</td></tr><tr><td>Drains, bridles, level taps</td><td>Stagnant solvent and solids</td><td>Bottom of the pipe, plus the tee to the live line</td></tr></tbody></table><p>Austenitic stainless steel is common at the reboiler and hot rich line. A stainless spool welded into a carbon steel line moves the question to the first carbon steel fitting downstream. Put a location there.</p>\n<p>Published speed and loading limits differ with the solvent and the steel, so this page gives none. Take them from the solvent licensor and from the site's integrity operating windows. Record which source was used.</p>"
+    },
+    {
+      "heading": "Example: why four readings round the pipe can miss it",
+      "html": "<p>Local attack is the reason amine piping surprises people. Suppose a thinned patch on the outer curve of an NPS 6 elbow is 60 mm wide, measured round the pipe. Outside diameter is 168.3 mm, so the circumference is 529 mm. The patch size is invented; the geometry is real.</p><table><caption>Example: gap between readings compared with a 60 mm patch</caption><thead><tr><th>Readings round the band</th><th>Working</th><th>Gap</th><th>Can the patch hide between readings?</th></tr></thead><tbody><tr><td>4</td><td>529 ÷ 4</td><td>132 mm</td><td>Yes, easily</td></tr><tr><td>8</td><td>529 ÷ 8</td><td>66 mm</td><td>Yes, just</td></tr><tr><td>12</td><td>529 ÷ 12</td><td>44 mm</td><td>No, at least one reading lands on it</td></tr></tbody></table><p>Landing on the patch is not the same as landing on its deepest point. Twelve readings would detect it. Finding the minimum takes a scan. A sound habit is to scan the whole outer curve on the first visit, record the lowest value and its position, then set the grid spacing smaller than the narrowest attack found.</p>\n<p>Spacing along the pipe matters too. A band at the centre of an elbow will miss attack at the outlet weld, where the disturbed flow often strikes. Run the grid at least past that weld and on to the straight pipe.</p>"
+    },
+    {
+      "heading": "Example: reading a rate that is speeding up",
+      "html": "<p>One grid point on a rich amine elbow gives three readings. The required minimum is taken as 5.2 mm. The numbers are for illustration.</p><table><caption>Example: long-term and short-term rate</caption><thead><tr><th>Interval</th><th>Loss</th><th>Years</th><th>Rate</th></tr></thead><tbody><tr><td>2018 (9.4 mm) to 2025 (7.9 mm)</td><td>1.5 mm</td><td>7</td><td>0.21 mm per year</td></tr><tr><td>2018 (9.4 mm) to 2022 (8.8 mm)</td><td>0.6 mm</td><td>4</td><td>0.15 mm per year</td></tr><tr><td>2022 (8.8 mm) to 2025 (7.9 mm)</td><td>0.9 mm</td><td>3</td><td>0.30 mm per year</td></tr></tbody></table><p>The recent rate is twice the earlier one. From 7.9 mm, the 2.7 mm left lasts nine years at 0.30 mm a year, or 12.6 years at the long-term figure. Use the faster, then ask why it changed. More acid gas, a reboiler run harder, a new valve trim or rising salts are all likely.</p>\n<p>Suppose a scan then finds 7.1 mm close to the grid point. Only 1.9 mm is left, about 6.3 years at the same rate. Even that is optimistic, because the thinner spot must have lost metal faster than the grid point did. Move the location to the new minimum, keep the old one for continuity, and shorten the interval.</p>"
+    },
+    {
+      "heading": "Cracking: the plan that thickness readings cannot replace",
+      "html": "<p>Amine stress corrosion cracking is a form of alkaline cracking in carbon steel. It is most associated with lean amine, with welds that had no post-weld heat treatment, and with other stressed areas such as cold bends and attachment welds. Welds touched by a repair or a steam-out deserve attention, since heat and residual stress both count.</p>\n<p>API RP 945 deals with this subject. Its fourth edition, dated September 2022, addresses environmental cracking of carbon steel in amine units. It also covers cracking tied to hydrogen from wet hydrogen sulphide: sulphide stress cracking, blistering, and the stepwise and stress-oriented forms. Those lean toward the rich and overhead sections. It includes historical heat-treatment practice by amine type, so a unit that has changed solvent should check whether its original decision still stands.</p>\n<p>The history is sobering. In July 1984 an amine absorber ruptured at a refinery in Romeoville, Illinois. The United States National Bureau of Standards, now NIST, examined the vessel, and its published report links the break to cracks beside a field repair weld. A repair without the right heat treatment can be the most dangerous metre of weld in the unit.</p>"
+    },
+    {
+      "heading": "Choosing a method for amine welds",
+      "html": "<p>Wet fluorescent magnetic particle testing on the inside surface is the workhorse for carbon steel vessels. The surface must be cleaned to bare metal, and iron sulphide has to be removed with care because dry deposits can ignite. Alternating current field measurement can screen with less surface preparation.</p>\n<p>From the outside, angle-beam or phased array ultrasonics can find cracks growing from the inside of piping welds. These cracks are branched, tight and often filled with scale. They return weak, scattered echoes that look unlike a clean fatigue crack. Tell the examiner what is expected, and use reference pieces that suit it. Straight-beam scanning beside welds in the rich and overhead areas looks for blisters and stepwise cracking.</p>\n<p>Penetrant testing is a fallback on carbon steel and the normal surface method on stainless parts. No external method covers small fillet welds and socket welds well. Where those cannot be examined, material and heat-treatment records carry the argument.</p>"
+    },
+    {
+      "heading": "Process data that should move the inspection date",
+      "html": "<p>Thickness readings arrive years apart. Laboratory results arrive weekly. Agree which results reach the inspector and what each one triggers.</p>\n<ul><li>Heat-stable salts, chlorides or solids above the site limit: bring forward the hot lean and reboiler checks.</li><li>Rich loading above the site limit: check the let-down valve outlet and the regenerator feed line.</li><li>Rising iron in the solvent, or shorter filter life: something is corroding now, so review the whole loop.</li><li>Reboiler steam temperature or skin temperature raised: check the shell and tubes at the next opportunity.</li><li>Change of solvent: reopen the heat-treatment and cracking review.</li></ul>\n<p>Corrosion probes and fixed ultrasonic sensors fill the gap between surveys. They speak only for the spot where they sit. Place them at the worst grid point, and check them against a manual reading.</p>\n<p>Ask for the solvent sample point as well as the result. A lean sample drawn after the filter can look clean while the hot rich line is losing metal. Compare iron in the rich and lean streams on the same day, and keep the dates beside the thickness trend so that the two histories can be read together.</p>"
+    },
+    {
+      "heading": "Recording and acting on a finding",
+      "html": "<p>Each location needs a sketch with dimensions from a weld, the grid origin and direction, instrument details, surface temperature, and the lowest value with its coordinates. Each weld examined for cracks needs its heat-treatment status, method, coverage, surface condition and result. Write \"not examined\" where that is the truth.</p>\n<p>For thinning, confirm, scan the edges, calculate from the faster rate, and pass anything near the limit to the piping or vessel engineer. For cracks, extend the search to every similar weld in the same service, because one crack is rarely alone. Repairs need a procedure with the right heat treatment, plus a check of the hydrogen condition of the steel. Fitness-for-service decisions stay with the owner's engineer.</p>\n<p>Small leaks are serious here because the solvent may release hydrogen sulphide. Follow the unit's gas testing and escape rules before removing lagging from a wet patch. The <a href=\"/equipment\">equipment page</a> and the <a href=\"/tools/damage-question-to-examination-scope\">scope worksheet</a> help to turn both plans into work packs.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which part of an amine unit corrodes fastest?",
+      "a": "It varies, but the hot rich line, let-down valve outlet, regenerator bottom and reboiler are the usual suspects. They combine heat, acid gas release and high flow. Check these first with grids or scans."
+    },
+    {
+      "q": "How many CMLs does an amine circuit need?",
+      "a": "Enough to cover each different driver in the circuit. Judge the number by the size of local attack expected and by the spread of past readings, and not by pipe length alone."
+    },
+    {
+      "q": "Can thickness UT find amine cracking?",
+      "a": "No. A straight-beam thickness probe is not made to see cracks standing up from the inside surface. Use wet fluorescent magnetic particle inside, or a proven angle-beam or phased array procedure from outside."
+    },
+    {
+      "q": "Does post-weld heat treatment stop amine cracking?",
+      "a": "It lowers the residual stress that drives cracking and is the main preventive step in carbon steel. A later repair without it can bring the risk back, so keep records for every weld."
+    },
+    {
+      "q": "Is stainless steel immune in amine service?",
+      "a": "It resists the general attack that thins carbon steel, but chlorides can crack or pit it when hot. The first carbon steel fitting downstream also needs a monitoring location."
+    },
+    {
+      "q": "What does API RP 945 cover?",
+      "a": "It addresses avoiding environmental cracking of carbon steel equipment in amine units, including inspection, repair and heat treatment. The fourth edition is dated September 2022. It is not a general thinning guide."
+    }
+  ],
+  "related": [
+    "/tools/damage-question-to-examination-scope",
+    "/equipment",
+    "/processes/sulfidation-corrosion-crude-units-monitoring-program"
+  ],
+  "references": [
+    {
+      "label": "API RP 945, fourth edition (2022) preview: Avoiding Environmental Cracking in Amine Units",
+      "url": "https://store.accuristech.com/api/products/preview/2502421"
+    },
+    {
+      "label": "NIST (NBSIR 86-3049): examination of a pressure vessel that ruptured at a Chicago-area refinery, 1984",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir86-3049.pdf"
+    },
+    {
+      "label": "IChemE Safety Centre: Romeoville incident summary, 23 July 1984",
+      "url": "https://www.icheme.org/media/15362/romeoville-incident-summary-23-jul-84.pdf"
+    },
+    {
+      "label": "Digital Refining: the corrosion-fouling cycle in amine systems",
+      "url": "https://www.digitalrefining.com/article/1001550/the-corrosion-fouling-cycle-in-amine-systems"
+    }
+  ],
+  "queries": [
+    "amine unit corrosion monitoring",
+    "amine stress corrosion cracking inspection",
+    "rich amine corrosion cml"
+  ]
+}

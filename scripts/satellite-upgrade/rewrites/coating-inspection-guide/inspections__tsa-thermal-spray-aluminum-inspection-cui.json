@@ -1,0 +1,103 @@
+{
+  "site": "coating-inspection-guide",
+  "path": "/inspections/tsa-thermal-spray-aluminum-inspection-cui",
+  "title": "Thermal Spray Aluminum (TSA) Inspection for CUI Control",
+  "description": "Inspect thermal spray aluminum on pipe before it is insulated: blast profile, thickness, bend and adhesion tests, sealer timing, and later checks for CUI.",
+  "h1": "Inspecting thermal spray aluminum on insulated pipe and vessels",
+  "summary": "Most of the value in a thermal spray aluminum inspection comes before the insulation goes on. Confirm a clean, sharp-edged blast profile, short delay to spraying, thickness at every spot, and sound bond by bend and pull-off tests, then prompt sealing. Holiday testing does not work because aluminum conducts. Later checks look for damage, red rust and wet insulation.",
+  "offer": "inspection",
+  "handoff": "Consider independent inspection when spraying is done in a shop far from the owner, or when insulated lines will not be opened again for years. Supply the line list with operating temperatures, the coating specification and the insulation dates.",
+  "sections": [
+    {
+      "heading": "What to settle before the pipe disappears under insulation",
+      "html": "<p>Corrosion under insulation, or CUI, is rust that forms where water is trapped against hot or cycling steel. Thermal spray aluminum, or TSA, is one way to slow it. Aluminum wire is melted by a flame or electric arc and blown onto blasted steel, where it freezes in overlapping flat particles.</p><p>ASTM A1117-23 covers this use on carbon steel pipe, insulated and uninsulated. Its published scope says TSA has been found useful against CUI at surface temperatures of 25 to 300°F (−4 to 150°C), and up to 1,000°F (540°C) on uninsulated pipe. Once cladding is on, almost none of the quality checks can be repeated. That makes the visit before insulation the one that counts.</p><table><caption>What can still be checked, and when</caption><thead><tr><th>Check</th><th>Before insulation</th><th>After insulation</th></tr></thead><tbody><tr><td>Blast cleanliness and profile</td><td>Yes, for a few hours only</td><td>No</td></tr><tr><td>Thickness of the metal coating</td><td>Yes, everywhere</td><td>Only at opened windows</td></tr><tr><td>Bond strength</td><td>Yes, on coupons or agreed spots</td><td>Only by damaging the coating at a window</td></tr><tr><td>Sealer cover</td><td>Yes</td><td>At opened windows</td></tr><tr><td>Mechanical damage from handling</td><td>Yes</td><td>At opened windows</td></tr><tr><td>Water entry through cladding</td><td>Not yet</td><td>Yes, by visual survey</td></tr></tbody></table>"
+    },
+    {
+      "heading": "Documents and trial pieces to ask for first",
+      "html": "<p>The joint standard AWS C2.23M/C2.23, NACE No. 12 and SSPC-CS 23 covers thermal spray coatings of aluminum, zinc and their alloys on steel. The 2018 edition replaced the one from 2003. Its contents list shows what a buyer can ask for: surface preparation, a job reference standard, inspection of thickness and adhesion, repair, sealers and records. It also says operators must be qualified before production.</p><ul><li><strong>Job reference standard.</strong> A plate sprayed with the real equipment, wire and settings. It fixes what normal colour and texture look like.</li><li><strong>Operator qualification.</strong> The name of each sprayer, the process used and the test date.</li><li><strong>Wire certificate.</strong> Aluminum purity and diameter, matched to the drum on the floor.</li><li><strong>Procedure.</strong> Gun distance, angle, pass width, preheat and the time limit between blasting and spraying.</li><li><strong>Pipe details.</strong> Supports, nozzles, welds held back for pressure testing, and who will spray them later.</li></ul>"
+    },
+    {
+      "heading": "Surface preparation is stricter than for paint",
+      "html": "<p>Paint wets steel and flows into it. Sprayed metal mostly holds on by keying into sharp peaks. A rounded profile from shot can look clean and still give poor bond.</p><p>Public documents show how owners specify it. North Carolina’s bridge metallizing programme asks for white metal (SSPC-SP 5) in its coastal divisions, near-white (SP 10) elsewhere, and at least 3.0 mils of angular profile. NASA’s coating standard asks for near-white as a minimum with 2.5 to 3 mils. A refinery specification may differ, so use these only as a sense check.</p><table><caption>Time from blast to finished metal coating in the North Carolina programme</caption><thead><tr><th>Relative humidity</th><th>Longest time</th></tr></thead><tbody><tr><td>Below 60%</td><td>8 hours</td></tr><tr><td>Below 70%</td><td>7 hours</td></tr><tr><td>Below 85%</td><td>6 hours</td></tr></tbody></table><p>The same document keeps steel at least 5°F above the dew point. Write the blast finish time on the pipe with a paint marker away from the coated area. Without it, nobody can prove the window was met. Choosing between the two blast grades is covered in <a href=\"/inspections/ssp-sp10-vs-sp5-blast-profile-decisions\">the SP 10 and SP 5 article</a>.</p>"
+    },
+    {
+      "heading": "Thickness: averages can hide a thin spot",
+      "html": "<p>A magnetic coating gauge reads aluminum on carbon steel much as it reads paint. The sprayed surface is rough, so single readings scatter. Group several close together and treat them as one spot.</p><p>The North Carolina programme takes three to five readings inside a circle 1.5 inches across. It averages them, with a coating range of 10 to 15 mils, and says no reading may be below the minimum.</p><table><caption>Example: spot readings on 8 inch pipe, 10 mil minimum</caption><thead><tr><th>Spot</th><th>Readings (mils)</th><th>Average</th><th>Outcome under that rule</th></tr></thead><tbody><tr><td>1, top</td><td>11.2, 12.0, 11.6</td><td>11.6</td><td>Pass</td></tr><tr><td>2, side</td><td>10.8, 11.9, 9.4</td><td>10.7</td><td>Fail: one reading is below 10</td></tr><tr><td>3, bottom</td><td>10.1, 10.6, 10.3</td><td>10.3</td><td>Pass, close to the limit</td></tr><tr><td>4, elbow inside</td><td>14.8, 16.9, 17.2</td><td>16.3</td><td>Above range: refer</td></tr></tbody></table><p>The numbers are illustrative. Spot 2 has an acceptable average and still fails. Too much metal is not harmless either: thick coatings carry more internal stress and can lift. Concentrate readings on the bottom of the pipe, elbows, tees, weld caps and behind supports, where gun angle is awkward. Then ask whether the contract uses averages or single readings, since the answer changes the result.</p>"
+    },
+    {
+      "heading": "Proving that the coating is attached",
+      "html": "<h3>Bend test</h3><p>Thin steel coupons are sprayed alongside the job and bent around a mandrel. The North Carolina programme uses five coupons for each operator on each shift. No cracking is a pass, and so are fine cracks that a knife blade cannot lift. Large pieces breaking away are a fail. It is a quick check that the settings were right that day.</p><h3>Pull-off test</h3><p>A metal stud is glued to the coating and pulled with a gauge, usually to ASTM D4541. The same programme asks for three studs and more than 1,000 psi for 99.9% aluminum. Other specifications set other values. Record where it broke. Failure in the glue shows only that the coating is at least that strong. Failure at the steel surface points to preparation.</p><h3>Cut test</h3><p>A chisel or blade cuts through to steel and the inspector tries to lift the edge. It destroys a small area, so agree the place and the repair first.</p><p>Coupons show the process was right. They do not show that the sprayer reached the back of a branch. Close visual inspection fills that gap: look for lumps, blisters, loose powder, bare patches and changes of texture against the reference plate.</p>"
+    },
+    {
+      "heading": "Why a holiday detector is the wrong tool here",
+      "html": "<p>Specifications copied from painting work sometimes ask for a holiday test on TSA. The test depends on an insulating film. Aluminum conducts, so the detector sounds everywhere and proves nothing.</p><p>Small pores in TSA are also less serious than in paint. Aluminum is generally the more active metal when wet, so it tends to corrode first and give exposed steel nearby some protection. The size of gap it can protect depends on water, salt and temperature, so bare patches still need repair. Raise the clause as a query and propose thickness mapping and visual inspection in its place. The limits of each electrical method are set out in <a href=\"/inspections/holiday-detection-low-voltage-vs-high-voltage\">the holiday detection article</a>.</p>"
+    },
+    {
+      "heading": "Sealing, handling and field welds",
+      "html": "<p>A sealer is a thin material that soaks into the pores. It should disappear into the metal, not build a film. In the North Carolina programme it goes on before visible oxidation and within eight hours. If moisture has entered, gentle heat up to 250°F drives it out first.</p><p>Check that the sealer suits the operating temperature. A sealer meant for bridges may not survive on a hot process line. Look for even colour and no runs.</p><ul><li>Lift with wide fabric slings. Chains gouge soft aluminum.</li><li>Keep coated pipe off bare carbon steel racks, which leave rust stains that look like failure.</li><li>Mask weld ends, and mark them so that nobody assumes they are coated.</li><li>Give field joints the same blast, thickness and bond checks as shop work.</li><li>Hold the insulation crew until the joint list is closed.</li></ul><p>Field joints deserve suspicion. Often they are coated last, in poor access, with a different system and in a hurry. List each one by number and sign it off before cladding.</p>"
+    },
+    {
+      "heading": "Coming back years later",
+      "html": "<p>Coated lines still belong in the CUI programme. TSA slows corrosion but does not keep water out of the insulation. Start with the cladding: open seams, missing sealant, crushed sections, and stains at low points. Then choose windows at places where water collects or the coating was hardest to apply.</p><table><caption>What an opened window may show</caption><thead><tr><th>Appearance</th><th>Possible meaning</th><th>Response</th></tr></thead><tbody><tr><td>Dull grey, firm, dry</td><td>Normal ageing</td><td>Measure thickness, close the window, reseal</td></tr><tr><td>White or grey powder, coating still attached</td><td>Aluminum has been wet and is being used up</td><td>Find the water source; measure what is left</td></tr><tr><td>Blisters or lifted flakes</td><td>Loss of bond, trapped moisture or poor preparation</td><td>Extend the window until sound coating is found</td></tr><tr><td>Red-brown rust from a scratch or edge</td><td>Exposed steel is corroding</td><td>Clean, measure the pipe wall, plan the repair</td></tr><tr><td>Rust stain with sound metal under it</td><td>Run-off from a support or bolt above</td><td>Trace the source before stripping good coating</td></tr></tbody></table><p>Where steel is corroding, coating inspection ends and thickness inspection begins. Use ultrasonic readings on cleaned steel and give them to the owner’s inspector. Fitness for continued service is a matter for the owner’s engineer. Never assume a line is safe to clean while in service; thin wall may be hidden under scale.</p>"
+    },
+    {
+      "heading": "Records that make the next inspection easier",
+      "html": "<p>Keep a map showing every spot with its thickness, coupon results by shift, operator names, wire batch, blast and spray times, humidity, sealer product and joint list. Add photographs of difficult places before cladding. Mark areas that were repaired or coated with something else.</p><p>Someone opening a window in ten years will want one number above all: how thick the aluminum was at that place on the first day. Without it, nobody can say how much has gone. The article on <a href=\"/blog/managing-coating-inspection-data-with-erp\">managing coating inspection data</a> covers ways to keep such readings findable.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does TSA remove the need for CUI inspection?",
+      "a": "No. It lowers the chance of damage, but water can still enter, coatings can be damaged and field joints can be missed. Keep the line in the programme and adjust the plan from what windows show."
+    },
+    {
+      "q": "Can TSA be used on stainless steel?",
+      "a": "It has been used on stainless equipment, but ASTM A1117 is written for carbon steel pipe. Preparation and thickness checks change too, because a magnetic gauge will not read properly on non-magnetic steel. Follow a specification written for that case."
+    },
+    {
+      "q": "What gauge measures TSA thickness?",
+      "a": "On carbon steel, a magnetic induction gauge. Verify it on a smooth shim over bare steel with a similar profile, then average close readings, since the sprayed surface is rough."
+    },
+    {
+      "q": "Can damaged TSA be repaired with paint?",
+      "a": "Sometimes a small repair with a suitable high-temperature coating is allowed. The specification or the engineer decides. Record it as a different system, since it will age differently."
+    },
+    {
+      "q": "Is unsealed TSA a defect?",
+      "a": "Not automatically. Some specifications leave it unsealed. If sealing was specified, a missing sealer is a nonconformance and should be settled before insulation."
+    },
+    {
+      "q": "How long will TSA last under insulation?",
+      "a": "No honest single figure exists. It depends on water, salt, temperature cycles, thickness and workmanship. Repeat readings at the same windows give a better answer for your own plant."
+    }
+  ],
+  "related": [
+    "/inspections/ssp-sp10-vs-sp5-blast-profile-decisions",
+    "/inspections/holiday-detection-low-voltage-vs-high-voltage",
+    "/industries-and-applications"
+  ],
+  "references": [
+    {
+      "label": "ASTM A1117-23: thermal spray aluminum on steel pipe",
+      "url": "https://store.astm.org/a1117-23.html"
+    },
+    {
+      "label": "AWS C2.23 / NACE No. 12 / SSPC-CS 23 (2018), preview pages",
+      "url": "https://webstore.ansi.org/preview-pages/AWS/preview_AWS+C2.23M+C2.23-2018+NACE+NO.12+SSPC+CS-23.pdf"
+    },
+    {
+      "label": "North Carolina DOT: thermal sprayed coatings programme",
+      "url": "https://connect.ncdot.gov/resources/Materials/MaterialsResources/Thermal%20Sprayed%20Coatings%20(Metalization)%20Program.pdf"
+    },
+    {
+      "label": "NASA-STD-5008B: protective coating of carbon steel at launch facilities",
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B-w/CHANGE-2/2/2024-09-30-NASA-STD-5008B-w-Change-2-Final-Revalidation.pdf"
+    }
+  ],
+  "queries": [
+    "thermal spray aluminum inspection",
+    "tsa coating cui",
+    "tsa coating thickness inspection",
+    "thermal spray aluminum bend test"
+  ]
+}

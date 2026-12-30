@@ -1,0 +1,107 @@
+{
+  "site": "coating-inspection-guide",
+  "path": "/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment",
+  "title": "Osmotic Blistering vs Cathodic Disbondment in Coatings",
+  "description": "Tell osmotic blisters from cathodic disbondment on steel: where each starts, what the liquid shows, which samples to take and what the repair must change.",
+  "h1": "Osmotic blistering or cathodic disbondment: how to tell them apart",
+  "summary": "Osmotic blisters grow where water is drawn through intact film toward something soluble underneath, such as salt or trapped solvent. Cathodic disbondment starts at a break in the film when protective current makes the steel surface strongly alkaline. Position, liquid pH and the state of the steel usually separate them, but take samples before cleaning or blasting.",
+  "offer": "inspection",
+  "handoff": "Get independent help when a lining fails inside its warranty period, or when blisters and cathodic protection problems appear together. Offer the original coating records, potential readings, photographs and any liquid samples kept.",
+  "sections": [
+    {
+      "heading": "First question: is there a break in the film?",
+      "html": "<p>You have drained a tank, or dug up a pipe, and the coating is lifting. The owner wants a cause by the end of the week. Begin with the simplest observation. Osmotic blisters form under film that looks whole. Cathodic disbondment spreads outward from a scratch, pinhole, weld edge or other damage where steel is exposed.</p><table><caption>Two failures side by side</caption><thead><tr><th>Clue</th><th>Osmotic blistering</th><th>Cathodic disbondment</th></tr></thead><tbody><tr><td>Where it starts</td><td>Under intact film, scattered or in patches</td><td>At a holiday or damage, spreading outward</td></tr><tr><td>Needs applied or galvanic current?</td><td>No</td><td>Yes, from cathodic protection or a nearby active metal</td></tr><tr><td>Liquid beneath</td><td>Often present; carries salt, glycol or solvent</td><td>May be present; strongly alkaline</td></tr><tr><td>Steel when freshly opened</td><td>May be bright, dark or lightly rusted</td><td>Often bright, sometimes with a dark or pale deposit</td></tr><tr><td>Shape</td><td>Domes, from pinhead size upward</td><td>Loose film that peels back with a knife</td></tr><tr><td>Pattern to look for</td><td>Hand prints, drips, old pits, one work shift</td><td>Near anodes, around damage, along weld edges</td></tr></tbody></table><p>Real jobs can show both. Blisters may break, expose steel, and then become the starting point for disbondment.</p>"
+    },
+    {
+      "heading": "How water gets under a sound coating",
+      "html": "<p>Every organic coating lets a little water vapour through. That alone is normal. Trouble starts when the water meets something it can dissolve. A drop of strong solution forms at the steel, and more water moves toward it from the weaker solution outside. Pressure rises until the film lifts.</p><p>The pressure can be estimated for a dilute solution with a simple formula: pressure = 2 × concentration × 0.0831 × temperature in kelvin, for common salt.</p><table><caption>Example: driving pressure at 25°C (ideal estimate)</caption><thead><tr><th>Liquid under the film</th><th>Liquid outside</th><th>Approximate difference</th></tr></thead><tbody><tr><td>Salt solution, 0.1 mole per litre (5 bar)</td><td>Pure water (0 bar)</td><td>5 bar</td></tr><tr><td>Salt solution, 0.6 mole per litre (30 bar)</td><td>Pure water (0 bar)</td><td>30 bar</td></tr><tr><td>Salt solution, 0.6 mole per litre (30 bar)</td><td>Salt water of the same strength (30 bar)</td><td>About zero</td></tr></tbody></table><p>These are illustrative numbers from an idealised formula, not values to expect in a blister. They do explain something seen in practice. A lining over salty steel can blister faster in clean or demineralised water than in seawater, because the difference across the film is larger. The purest water in the plant may be the hardest on a poorly cleaned tank.</p>"
+    },
+    {
+      "heading": "Sources of soluble material to look for",
+      "html": "<ul><li><strong>Salt left on the steel.</strong> Old immersed or coastal steel holds salt at the bottom of pits, even after blasting.</li><li><strong>Contaminated abrasive or wash water.</strong> The whole area may then be affected evenly.</li><li><strong>Trapped solvent.</strong> Heavy film, short overcoat times or poor tank ventilation leave water-soluble solvents such as glycol ethers inside the coating.</li><li><strong>Hand marks and sweat.</strong> Blisters in the shape of fingers are rare but hard to argue with.</li><li><strong>Salt between coats.</strong> If blisters lie between layers, the contamination arrived during the overcoat interval, not before the primer.</li></ul><p>A temperature difference makes matters worse. When the liquid is warmer than the steel wall, water is driven toward the cold steel. This is often called cold-wall effect. Compare insulated and uninsulated parts of the same tank before blaming workmanship.</p>"
+    },
+    {
+      "heading": "How protective current can lift a coating",
+      "html": "<p>Cathodic protection makes steel the cathode of a cell so that it does not rust. At any bare spot, oxygen and water react at the steel and leave hydroxide behind. The liquid there becomes strongly alkaline. At more negative potentials, hydrogen gas may form as well.</p><p>High alkalinity attacks the bond between coating and steel, and the oxide layer that the bond relies on. The loosened zone creeps out from the edge of the damage. A small loose rim around an old holiday can be tolerable, because current may still protect the steel. The serious case is film that has come loose but still covers the steel and blocks current from reaching it.</p><table><caption>Laboratory tests that rank coatings for this</caption><thead><tr><th>ASTM method</th><th>Setting</th><th>Use</th></tr></thead><tbody><tr><td>G8</td><td>Pipeline coatings at room temperature</td><td>Compare how far film loosens from a made hole</td></tr><tr><td>G42</td><td>Pipeline coatings at raised temperature</td><td>Same comparison for hot lines</td></tr><tr><td>G95</td><td>Attached cell method</td><td>Listed as withdrawn; older data sheets may still quote it</td></tr></tbody></table><p>The result is usually a distance or area of loosened film after a fixed time. It ranks products under one set of conditions. It does not predict how many millimetres will loosen on your pipe each year.</p>"
+    },
+    {
+      "heading": "Sampling before anyone cleans the surface",
+      "html": "<p>Evidence disappears quickly once a pressure washer starts. Ask for a hold on cleaning, and work through these steps on several places, including one that looks sound.</p><ol><li>Photograph the whole area, then each blister with a scale and a location mark.</li><li>Rate blister size and density with ASTM D714. It uses reference pictures for size and the words few, medium, medium dense and dense for number. The size scale runs backwards: 10 means none, and lower numbers mean larger blisters.</li><li>Dry the outside. Draw liquid from an unbroken blister with a clean syringe. Wear eye protection and gloves, because the liquid can be caustic and under pressure.</li><li>Test the pH at once with fresh paper. Exposure to air changes it.</li><li>Keep the rest in a clean sealed vial for ion and solvent analysis.</li><li>Open the blister and note which layer let go: steel to primer, or coat to coat.</li><li>Look at the steel colour in the first few seconds. Bright metal can rust while you change lenses.</li><li>Peel outward from a holiday with a blunt knife and measure how far the loose film extends.</li><li>Measure film thickness on sound coating nearby.</li></ol>"
+    },
+    {
+      "heading": "Reading the evidence together",
+      "html": "<p>No single clue is enough. A high pH strongly suggests cathodic activity, but a rusting pit inside a blister also has alkaline areas around it. A neutral or slightly acidic liquid with high conductivity points toward salt. A sweet or solvent smell suggests retained solvent, though smelling samples on purpose is not a safe test; send them to a laboratory.</p><table><caption>Example: three findings from one tank floor</caption><thead><tr><th>Location</th><th>Observation</th><th>Reasonable reading</th></tr></thead><tbody><tr><td>Centre plates</td><td>Small dense blisters, film whole, liquid near pH 6, very conductive</td><td>Osmotic; test steel for salt and review wash records</td></tr><tr><td>Around two anodes</td><td>Loose film 30 mm out from chips, liquid near pH 12, bright steel</td><td>Cathodic disbondment; check potentials and anode position</td></tr><tr><td>Below the manway</td><td>Large blisters between coats only</td><td>Contamination or solvent between coats; check overcoat log</td></tr></tbody></table><p>The case is invented. It shows why one label for the whole tank would be wrong. Three areas have three causes, and a single repair method would leave at least one of them in place. Write “consistent with” when the evidence supports a cause without proving it.</p>"
+    },
+    {
+      "heading": "Salt testing: turning a meter reading into a number",
+      "html": "<p>Surface salt is often measured by the Bresle patch method. A patch is stuck to the steel, water is injected and worked for the set time, and conductivity is read. ISO 8502-6 covers extraction and ISO 8502-9 covers conductivity.</p><p><strong>Example.</strong> A patch of 1,250 mm² is used with 3 ml of water. Conductivity rises by 20 microsiemens per centimetre above the blank. With the usual factor of 5, the result is 24 mg/m², the same as 2.4 µg/cm². Mixing up the two units is a tenfold error, so always write them out.</p><p>Limits vary with service. Published guidance quotes 50 mg/m² for ship ballast tanks under the maritime performance standard, and 20 mg/m² in ISO 12944-9 for offshore systems. Conductivity counts all dissolved ions and does not identify chloride. Under a failed lining, test cleaned steel in the blistered zone and in a good zone. A clear difference between them says more than either value alone.</p>"
+    },
+    {
+      "heading": "A repair has to change the cause",
+      "html": "<table><caption>Matching the repair to the cause</caption><thead><tr><th>Cause found</th><th>What must change</th><th>If it is ignored</th></tr></thead><tbody><tr><td>Salt on steel</td><td>Wash, blast and retest until the salt limit is met</td><td>Blisters return in the same places</td></tr><tr><td>Trapped solvent</td><td>Thinner coats, longer intervals, more ventilation</td><td>New blisters in the thickest film</td></tr><tr><td>Salt between coats</td><td>Clean and test before each coat</td><td>Coats separate again</td></tr><tr><td>Cold steel wall</td><td>Insulation or a lining made for the temperature difference</td><td>Early blistering on the same wall</td></tr><tr><td>Too much protective current</td><td>Review potentials and anode layout with a corrosion specialist</td><td>New film loosens around each holiday</td></tr><tr><td>Mechanical damage</td><td>Repair holidays and protect from impact</td><td>Loose rims grow slowly</td></tr></tbody></table><p>Blistered lining is not always an emergency. Small, unbroken, stable blisters over steel that is not rusting may be left and watched if the owner and the coating supplier agree. Opening them all can do more harm than waiting. Map them, measure a few and compare at the next outage.</p><p>Broken blisters with rust need steel thickness readings. Clean to sound metal, measure pit depth and remaining wall, and pass the figures to the owner’s inspector. Judging whether the steel can stay in service belongs to the owner’s engineer. After recoating, a <a href=\"/inspections/holiday-detection-low-voltage-vs-high-voltage\">holiday test</a> checks the new film for openings but will not reveal salt sealed beneath it.</p>"
+    },
+    {
+      "heading": "What a failure report should and should not say",
+      "html": "<p>Give facts first: locations, counts, photographs, pH, laboratory results, thickness and potentials. Then give the reading of those facts, how sure you are, and what was not tested. List the original application records you asked for and never received.</p><p>Stay out of blame. “Salt was found under the primer in the centre plates” is a finding. “The contractor failed to wash the steel” is a claim about people, and the record may show that no wash was specified. The article on <a href=\"/blog/coating-inspection-records-that-survive-a-warranty-dispute\">records in a warranty dispute</a> explains why that distinction pays off, and <a href=\"/defects\">the defects page</a> covers other forms of coating breakdown.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can osmotic blistering happen without cathodic protection?",
+      "a": "Yes. It needs water, a film that passes some of it, and soluble material underneath. Fibreglass boat hulls blister in a similar way with no steel or current involved."
+    },
+    {
+      "q": "Does a high pH prove cathodic disbondment?",
+      "a": "No. It is strong evidence when found with bright steel at the edge of a holiday and a protection system in use. Ordinary corrosion also creates alkaline zones, so read pH with the other clues."
+    },
+    {
+      "q": "Should every blister be broken and repaired?",
+      "a": "Not by default. Repair broken ones and those with rust beneath. Intact, stable blisters may be monitored if the owner and coating supplier agree, especially when repair would disturb sound film."
+    },
+    {
+      "q": "Will a thicker coating stop blistering?",
+      "a": "It slows water down, but salt or solvent left below still draws it in. Very thick coats can also trap solvent and cause the problem they were meant to prevent."
+    },
+    {
+      "q": "How quickly can osmotic blisters appear?",
+      "a": "It ranges from weeks to years, depending on temperature, water purity, film and contamination. Early blistering in clean, warm water is a good reason to look at surface salt and solvent first."
+    },
+    {
+      "q": "Does turning down cathodic protection solve disbondment?",
+      "a": "It might reduce the rate, but it can also leave bare steel without enough protection. A corrosion specialist should review potentials before anyone changes the output."
+    }
+  ],
+  "related": [
+    "/inspections/holiday-detection-low-voltage-vs-high-voltage",
+    "/defects",
+    "/blog/coating-inspection-records-that-survive-a-warranty-dispute"
+  ],
+  "references": [
+    {
+      "label": "DeFelsko: interpreting soluble salt results by the Bresle method",
+      "url": "https://www.defelsko.com/resources/how-to-interpret-soluble-salt-test-results-understanding-iso-8502-6-9-bresle-method"
+    },
+    {
+      "label": "ASTM D714: evaluating degree of blistering of paints",
+      "url": "https://store.astm.org/d0714-25.html"
+    },
+    {
+      "label": "ASTM G8: cathodic disbonding of pipeline coatings",
+      "url": "https://store.astm.org/g0008-24.html"
+    },
+    {
+      "label": "ASTM G42: cathodic disbonding at elevated temperature",
+      "url": "https://store.astm.org/g0042-11r19e01.html"
+    },
+    {
+      "label": "Soft Matter (2021): research paper on osmotic blistering",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2021/sm/d1sm00986a"
+    }
+  ],
+  "queries": [
+    "osmotic blistering coating",
+    "cathodic disbondment vs blistering",
+    "coating blister ph test",
+    "cause of blisters in tank lining"
+  ]
+}

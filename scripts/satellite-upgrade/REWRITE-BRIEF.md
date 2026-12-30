@@ -58,3 +58,6 @@ Finish with a report under 120 words: each path, word count, and anything you le
 
 ## Working economically
 Assignments per site are in `rewrite-assignments.json`. Aim for about 3 searches an article, spent on the numbers and rules that matter most. Write all your records in one script, run the check once, and fix only what it reports. Do not re-read finished text at length.
+
+## Links to other pages
+`merge-map.json` lists the old pages of each site that no longer exist. Link only to pages that exist under `backlink-sites/<site>/src/app` (a folder with a `page.tsx`). Good choices: your other assigned articles, the guides hub, `/guides/...` pages and the section pages.

@@ -1,0 +1,119 @@
+{
+  "site": "api-certification-guide",
+  "path": "/study/api-icp-recertification-2-cycle-cycle",
+  "title": "API Recertification: The Three-Year Renewal and Six-Year Quiz",
+  "description": "What API asks for every three and six years: active inspection time, 24 CPD hours, the renewal window and the web quiz. With a sample ledger and a calendar.",
+  "h1": "API recertification: the three-year renewal and the six-year web quiz",
+  "summary": "API 510, 570 and 653 certificates renew every three years. You show that at least 20 percent of your time went to that type of inspection, and you record 24 hours of continuing professional development. Every second renewal adds an open-book web quiz. Apply within 90 days before expiry. A 90-day grace period follows, then you start again.",
+  "offer": "training",
+  "handoff": "Employers with several certified inspectors usually need a shared register rather than more reminders. An inspector who no longer meets the activity rule should plan for the full exam and book preparation early.",
+  "sections": [
+    {
+      "heading": "What is due, and when",
+      "html": "<p>Think of two clocks. The first runs for three years and asks what you did. The second runs for six years and asks whether you kept up with the codes. They meet at every second renewal.</p><table><caption>Renewal duties for API 510, 570 and 653</caption><thead><tr><th>Duty</th><th>Year 3</th><th>Year 6</th></tr></thead><tbody><tr><td>Application inside the window</td><td>Yes</td><td>Yes</td></tr><tr><td>Activity of at least 20 percent in the last three years</td><td>Yes</td><td>Yes</td></tr><tr><td>24 hours of professional development</td><td>Yes</td><td>Yes, a fresh 24</td></tr><tr><td>Contact who can confirm your work</td><td>Yes</td><td>Yes</td></tr><tr><td>Web quiz</td><td>No</td><td>Yes</td></tr></tbody></table><p>Year nine then looks like year three, and year twelve like year six. Write the pattern on the inside cover of your logbook, with real dates.</p>"
+    },
+    {
+      "heading": "Work out your window",
+      "html": "<p>Suppose a certificate expires on 30 June 2027. This is an example, so use the date on your own certificate.</p><table><caption>Example renewal calendar</caption><thead><tr><th>Date</th><th>Event</th></tr></thead><tbody><tr><td>1 January 2027</td><td>Check hours and professional development. Six months remain to fix gaps</td></tr><tr><td>1 April 2027</td><td>Window opens, 90 days before expiry</td></tr><tr><td>15 April 2027</td><td>Target date to submit, with your contact warned</td></tr><tr><td>30 June 2027</td><td>Certificate expires</td></tr><tr><td>28 September 2027</td><td>Grace period ends, 90 days after expiry</td></tr><tr><td>After that</td><td>New application and full exam</td></tr></tbody></table><p>The grace period is a safety net with a late charge. It is not extra time. Ask your employer or client whether you may sign reports after the expiry date while a renewal is pending. Many contracts require a current certificate on the day of the work.</p><p>API contacts the person you name. If that person does not answer, renewal can be delayed or refused. Choose someone who still works there, tell them it is coming, and give an email address they read.</p>"
+    },
+    {
+      "heading": "The 20 percent rule with real numbers",
+      "html": "<p>The rule covers performing or supervising inspection of the relevant equipment over the most recent three years. It is applied to each program: vessels for 510, piping for 570, tanks for 653.</p><h3>Example calculation</h3><p>An inspector works 1,880 hours a year. Over three years that is 5,640 hours. Twenty percent is 1,128 hours, or 376 hours a year. That comes to about 7.2 hours a week. In plain terms, it is one working day in five.</p><table><caption>Example three-year log for an inspector with two certificates</caption><thead><tr><th>Activity</th><th>Hours</th><th>Share of 5,640</th></tr></thead><tbody><tr><td>Pressure vessel inspection</td><td>1,410</td><td>25 percent</td></tr><tr><td>Piping inspection</td><td>1,692</td><td>30 percent</td></tr><tr><td>Tank inspection</td><td>564</td><td>10 percent</td></tr><tr><td>Planning, training, other work</td><td>1,974</td><td>35 percent</td></tr></tbody></table><p>This person meets the test for 510 and 570. A 653 certificate would be at risk, because 10 percent is half of what is needed. The gap is another 564 hours over the period.</p><p>How you count a mixed job is a fair question. Record it by equipment and by day, at the time. If one task seems to belong to two programs, ask API before you claim it twice.</p>"
+    },
+    {
+      "heading": "Filling 24 hours of professional development",
+      "html": "<p>API publishes a document that lists what counts, the credit rate and the caps. The 2026 revision says each activity must last at least 50 minutes, and it gives no part hours. The certification pages ask for a spread across at least two categories, so plan for two.</p><table><caption>Selected credit rules from the 2026 document</caption><thead><tr><th>Activity</th><th>Credit</th><th>Cap</th></tr></thead><tbody><tr><td>Outside technical training</td><td>One hour for each contact hour</td><td>None listed here; keep proof of contact time</td></tr><tr><td>Training given by your employer</td><td>One hour for each contact hour</td><td>Needs an attendance record</td></tr><tr><td>Developing and teaching a new course</td><td>1.5 hours per hour</td><td>36, claimed once</td></tr><tr><td>Presenting at a conference</td><td>First delivery only</td><td>12 for each presentation</td></tr><tr><td>Published technical paper of 1,000 words or more</td><td>Set by the document</td><td>12, and blogs do not count</td></tr><tr><td>Company technical meetings</td><td>Per qualifying meeting</td><td>8 in a cycle</td></tr><tr><td>Taking part in an audit as auditor</td><td>1.5 hours per hour</td><td>36</td></tr><tr><td>Taking part as the audited party</td><td>Must be involved for more than half</td><td>24</td></tr></tbody></table><p>Surplus hours are not always lost. Up to 12 can move into the next cycle. One continuing education unit equals 10 hours.</p>"
+    },
+    {
+      "heading": "A sample ledger that reaches 24",
+      "html": "<table><caption>Example professional development ledger</caption><thead><tr><th>Year</th><th>Activity</th><th>Proof kept</th><th>Hours</th></tr></thead><tbody><tr><td>1</td><td>Two-day damage mechanisms course</td><td>Certificate with contact hours and trainer contact</td><td>14</td></tr><tr><td>1</td><td>Two one-hour technical webinars</td><td>Attendance certificates</td><td>2</td></tr><tr><td>2</td><td>Employer training on repair rules</td><td>Agenda, sign-in sheet, trainer name</td><td>4</td></tr><tr><td>2</td><td>Company technical meetings, three</td><td>Minutes and attendance</td><td>3</td></tr><tr><td>3</td><td>One-day inspection conference</td><td>Badge record and session list</td><td>6</td></tr><tr><td></td><td>Total</td><td></td><td>29</td></tr></tbody></table><p>The total is 29, so 5 hours are spare and could be carried forward. Nine of the hours come from outside the classroom, which spreads the categories. Notice that most of the work was done by the end of year two. An inspector who starts in the last quarter must find 24 hours during a turnaround season.</p><h3>What does not count</h3><ul><li>Safety meetings and site inductions.</li><li>Sales webinars and trade show booths.</li><li>Normal inspection duties.</li><li>Keeping up an SNT-TC-1A technician certification.</li><li>Preparation courses for an exam in a certificate you already hold.</li><li>Forms you verified yourself.</li></ul>"
+    },
+    {
+      "heading": "The web quiz at year six",
+      "html": "<p>The quiz has 25 questions, is open book and gives four hours. You may pause up to three times. It opens 90 days before expiry and stays open through the grace period. If you fail once, you may try again. If you fail a second time, you must pass the full exam to stay certified.</p><p>The recertification effectivity sheet lists the documents and editions used. It is a different sheet from the one for new candidates. Read it first. The questions look at what is new or changed, so a person who still works from an old edition is at a real disadvantage.</p><p>Four hours for 25 questions is 9.6 minutes each. Time is not the problem. Access is. Arrange lawful access to every listed standard, and answer with the documents open. Take the quiz early in the window. That leaves room for a second attempt and a proper review between the two.</p>"
+    },
+    {
+      "heading": "Rules for the other API programs",
+      "html": "<p>Do not assume that every API certificate works like 510. The table shows three patterns seen on the program pages and the policies page.</p><table><caption>How renewal differs by program</caption><thead><tr><th>Program</th><th>Employment checked</th><th>Web quiz at six years</th></tr></thead><tbody><tr><td>510, 570, 653</td><td>Yes, with a named contact</td><td>Yes</td></tr><tr><td>936 refractory</td><td>No</td><td>Yes</td></tr><tr><td>SIFE, SIEE, SIRE source inspector</td><td>Not at present</td><td>Not listed on the policies page</td></tr></tbody></table><p>API 580, the risk-based inspection certificate, has its own page and its own terms. Those were not reviewed for this article, so read that page before you plan. If you are thinking of adding it, wait until your main renewal is safe. New certificates bring new dates, and the 580 exam covers risk methods rather than code calculations.</p><p>Details of two of these programs are in the <a href=\"/study/api-936-refractory-personnel-prep-real-syllabus\">refractory guide</a> and the <a href=\"/study/api-source-inspection-personnel-program-explained\">source inspector guide</a>.</p>"
+    },
+    {
+      "heading": "Holding several certificates without losing one",
+      "html": "<p>Three certificates earned at different times give three expiry dates. Over six years that is six renewals and three quizzes. The risk is simple confusion. Make one sheet with a row for each certificate: number, issue date, expiry, window opening, next quiz, activity share and professional development total.</p><p>The development document allows activities to be used for 510, 570 and 653. The copy read for this guide did not settle whether a single course can fill all three totals at once. Send API that question in writing, and keep the reply with your records.</p><p>For a department, the same sheet becomes a control. The site has a separate article on why <a href=\"/blog/certification-currency-is-an-operations-problem-not-an-hr-one\">currency belongs to operations</a>, and another on <a href=\"/blog/certification-tracking-software-api-510-570-653\">tracking software</a>. A system can warn that a date is near. A person must still judge whether the experience is real.</p>"
+    },
+    {
+      "heading": "If you have been out of inspection",
+      "html": "<p>Illness, layoff, promotion and family leave all reduce field time. Do the sum early. Take the hours you have, the hours needed, and the weeks left.</p><p>Example: you have 800 qualifying hours and need 1,128. The gap is 328 hours. With 40 weeks left, you need 8.2 hours a week. Ask for that work now, in writing. With only 10 weeks left, you would need almost 33 hours a week, which is a different conversation.</p><p>If the gap cannot be closed, API’s route is the full exam. That is a setback, but it is honest. A false activity claim can cost you the certificate and the trust of your employer. Supervising inspectors counts under the rule, so a promoted inspector may still qualify. Record what you supervised and how.</p>"
+    },
+    {
+      "heading": "Check your evidence as an auditor would",
+      "html": "<p>API may ask for support behind what you enter. Test each line of your ledger against five questions. If any answer is no, repair the record now, while the organizer can still help.</p><table><caption>Evidence test for each entry</caption><thead><tr><th>Question</th><th>Weak evidence</th><th>Strong evidence</th></tr></thead><tbody><tr><td>What was it about?</td><td>A course title alone</td><td>Agenda with technical topics</td></tr><tr><td>How long did it last?</td><td>“Half day”</td><td>Start and finish times, or stated contact hours</td></tr><tr><td>Were you there?</td><td>Calendar invitation</td><td>Certificate or signed attendance sheet</td></tr><tr><td>Who can confirm it?</td><td>No contact</td><td>Trainer or organizer with a working email</td></tr><tr><td>When was it?</td><td>Year only</td><td>Exact date inside the cycle</td></tr></tbody></table><p>Dates deserve care, because the counting period has edges. The 2026 document describes the three active years plus the grace period. It also has a rule for activities earlier in the calendar year of issue. Read that paragraph with your own certificate in hand, and ask API about any activity that sits on the edge.</p><p>A trainer’s contact details go out of date fastest. Ask for them on the day, not three years later.</p>"
+    },
+    {
+      "heading": "Two example plans for the next three years",
+      "html": "<p>Neither plan is an API scheme. They show how the same 24 hours fit two working lives.</p><table><caption>Example plans by type of work</caption><thead><tr><th>Year</th><th>Site inspector with two turnarounds</th><th>Contract inspector who travels</th></tr></thead><tbody><tr><td>1</td><td>Employer course on repair rules, 8 hours</td><td>Four online technical webinars, 4 hours</td></tr><tr><td>2</td><td>Turnaround year: two company technical meetings, 2 hours</td><td>Three-day technical course between jobs, 21 hours</td></tr><tr><td>3</td><td>Two-day outside course, 14 hours</td><td>Regional technical meeting, 3 hours</td></tr><tr><td>Total</td><td>24 hours</td><td>28 hours</td></tr></tbody></table><p>The site inspector lands on exactly 24, which is risky. If one meeting is rejected, the total is 23 and the renewal stalls. Aim for at least 28 so that one bad record does no harm. The contract inspector has that margin but depends on a single course in year two. If a job overruns and the course is missed, year three must carry 20 hours or more.</p><p>Pick topics that also help the job. Damage mechanisms, repair methods, material verification and code updates are useful at work and in the web quiz.</p>"
+    },
+    {
+      "heading": "A renewal folder that takes ten minutes a month",
+      "html": "<ol><li>Save the inspection job list for the month, sorted by vessel, piping and tank.</li><li>Add the hours to a running total for each program.</li><li>File proof of any training, with date, duration and a contact name.</li><li>Note code changes you read, and the page where each is discussed.</li><li>Check that your contact at each past employer is still reachable.</li><li>Once a year, compare your folder with the current rules on the API site.</li></ol><p>Rules change. From September 2025, for instance, API accepts only development hours with verifiable contact time or education units. Work from the current document, not from what a colleague did three years ago.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How often do I renew API 510, 570 or 653?",
+      "a": "Every three years. The web quiz applies at every second renewal, so once in six years."
+    },
+    {
+      "q": "What happens if I miss the grace period?",
+      "a": "The certificate cannot be renewed. You submit a new application and take the full exam."
+    },
+    {
+      "q": "Do 24 CPD hours need to be in one category?",
+      "a": "No. Plan to spread them over at least two, which is what the certification pages ask for."
+    },
+    {
+      "q": "Can I carry extra hours forward?",
+      "a": "Yes, up to 12 hours can move to the next cycle under the 2026 document."
+    },
+    {
+      "q": "Does an exam preparation course count toward renewal?",
+      "a": "Not for a certificate you already hold. Other technical training can count if the contact time can be verified."
+    },
+    {
+      "q": "Is the web quiz open book?",
+      "a": "Yes. It has 25 questions and a four-hour limit, and you can pause it up to three times."
+    }
+  ],
+  "related": [
+    "/blog/certification-currency-is-an-operations-problem-not-an-hr-one",
+    "/blog/certification-tracking-software-api-510-570-653",
+    "/study/api-936-refractory-personnel-prep-real-syllabus"
+  ],
+  "references": [
+    {
+      "label": "API professional development requirements for 510, 570 and 653, 2026",
+      "url": "https://www.api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/2026_CPD%20Sheets/ICPPD102InspectorRecertification%20Requirements%20CPD510570653%202%201.pdf"
+    },
+    {
+      "label": "API 510 certification page",
+      "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+    },
+    {
+      "label": "API 570 certification page",
+      "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+    },
+    {
+      "label": "API certification policies",
+      "url": "https://www.api.org/products-and-services/individual-certification-programs/policies"
+    },
+    {
+      "label": "API certification program updates",
+      "url": "https://www.api.org/products-and-services/individual-certification-programs/program-updates"
+    }
+  ],
+  "queries": [
+    "api recertification requirements",
+    "api 510 recertification",
+    "api cpd hours",
+    "api web quiz recertification"
+  ]
+}

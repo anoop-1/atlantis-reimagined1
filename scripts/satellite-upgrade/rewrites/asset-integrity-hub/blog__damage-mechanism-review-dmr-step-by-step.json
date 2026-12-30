@@ -1,0 +1,103 @@
+{
+  "site": "asset-integrity-hub",
+  "path": "/blog/damage-mechanism-review-dmr-step-by-step",
+  "title": "Damage Mechanism Review Steps for a Refinery Process Unit",
+  "description": "How to run a damage mechanism review on a refining unit: data to gather, corrosion circuits, the workshop, a worked hydrotreater table and the report.",
+  "h1": "Damage mechanism review: how to run one on a refining unit",
+  "summary": "A damage mechanism review, or DMR, is a team study that lists how each part of a process unit can degrade, where, how fast and what controls it. Split the unit into circuits, test each against API RP 571, agree the credible mechanisms, then turn every one into an inspection task, an operating limit or a written reason for doing neither.",
+  "offer": "inspection",
+  "handoff": "Outside help is useful when the review ends in inspection tasks your crew has not done before, such as angle-beam crack searches or corrosion mapping at an injection point. Ask for a technique matched to the mechanism, with a demonstration on a representative sample.",
+  "queries": [
+    "damage mechanism review procedure",
+    "DMR refinery step by step",
+    "API 571 damage mechanism review template",
+    "damage mechanism review vs RBI"
+  ],
+  "related": [
+    "/blog/integrity-operating-windows-ow-best-practices-refineries",
+    "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
+    "/blog/why-rbi-programmes-drift-and-how-to-tell-early"
+  ],
+  "references": [
+    {
+      "label": "California Title 8, section 5189.1: process safety management for petroleum refineries",
+      "url": "https://dir.ca.gov/title8/5189_1.html"
+    },
+    {
+      "label": "Cal/OSHA: damage mechanism requirements and review flow (PDF)",
+      "url": "https://www.dir.ca.gov/dosh/pressure-vessels/documents/PSM-Damage-Mechanism-Requirements.pdf"
+    },
+    {
+      "label": "AFPM Q&A: ammonium salts, wash water and API 932-B in hydroprocessing effluent systems",
+      "url": "https://afpm.org/print/pdf/node/43082"
+    },
+    {
+      "label": "API: Mechanical Integrity Booklet, 2025 (PDF)",
+      "url": "https://www.api.org/-/media/MISG/Mechanical-Integrity-Booklet_2025.pdf"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What the review must hand over",
+      "html": "<p>This page is for the mechanical integrity or corrosion engineer who has been told to lead a DMR. Judge the work by one test. Can the unit inspector open the report, pick any line or vessel, and see what can attack it, where to look, and which method will find it?</p><p>If the answer is no, the review produced a list of names from a textbook. A useful DMR hands over four things:</p><ul><li>a marked-up flow diagram with every corrosion circuit numbered</li><li>a table of credible mechanisms for each circuit, with the reason each was kept or dropped</li><li>changes to the inspection plan and to operating limits, each with an owner and a date</li><li>a list of facts the team did not have, and what was assumed instead</li></ul><p>The last item is the one most often left out. An assumption that nobody wrote down becomes a fact within two years.</p>"
+    },
+    {
+      "heading": "When a DMR is a legal duty and when it is good practice",
+      "html": "<p>In California a DMR is a specific legal duty for petroleum refineries. Title 8, section 5189.1 requires one for each new and existing process where a damage mechanism exists. If the employer does none, it must document why no mechanism exists. The review is revalidated at least once every five years. It is also reviewed before a major change is approved, and after an incident in which a damage mechanism played a part.</p><p>The same rule sets out who sits on the team. It calls for expertise in engineering, equipment and pipe inspection, damage and failure mechanisms, and operation of the process. One member must know the DMR method. The finished report must be available to the process hazard analysis team, and it is kept for the life of the unit.</p><p>Elsewhere in the United States, the federal process safety rule does not name the DMR. The need still appears in practice, because an inspection plan has to rest on some view of how equipment degrades. Risk-based inspection (RBI) under API RP 580 also depends on the same mechanism list. Many sites therefore do one review and use it for all three purposes.</p>"
+    },
+    {
+      "heading": "Step 1: gather the inputs, then hunt for the trace species",
+      "html": "<p>Collect process flow diagrams, piping and instrument diagrams, the heat and material balance, material lists, inspection history, failure reports, past changes, and chemical injection details. Ask for the operating data from the last run, not only the design case.</p><p>Then look for what the balance leaves out. Cal/OSHA&rsquo;s own guidance warns that chlorides, injected chemicals and upset contaminants may be missing from it. They are often what does the damage. A short calculation shows why a &ldquo;negligible&rdquo; amount matters.</p><table><caption>Example: ammonium chloride from a trace of chloride (illustrative figures)</caption><thead><tr><th>Line</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Unit feed</td><td>Assumed</td><td>100,000 kg/h</td></tr><tr><td>Chloride in feed</td><td>1 part per million by weight</td><td>0.1 kg/h</td></tr><tr><td>Salt formed if all of it becomes ammonium chloride</td><td>0.1 &times; 53.5 &divide; 35.5</td><td>0.15 kg/h</td></tr><tr><td>Salt over 8,760 hours</td><td>0.151 &times; 8,760</td><td>about 1,300 kg</td></tr></tbody></table><p>More than a tonne of salt a year could settle in one bank of exchangers, from a number that rounds to zero on the balance sheet. In practice only part of it deposits, and where it lands depends on temperature, pressure and wash water. The sum still shows that the species belongs in the review.</p><p>Cover every operating mode as well. Start-up, shutdown, catalyst regeneration, steam-out, standby and bypass running all create conditions the steady-state sheet never shows.</p>"
+    },
+    {
+      "heading": "Step 2: draw circuits that behave as one",
+      "html": "<p>A corrosion circuit is a group of piping and equipment with the same material, similar temperature and pressure, the same stream make-up and the same phase. Break the circuit wherever one of those changes. Typical break points are an exchanger, a water or chemical injection, a mixing tee, a pressure let-down valve, a material specification change and the start of condensation.</p><p>Circuits that are too large hide the damage. Circuits that are too small bury the team in rows. If two neighbouring circuits end up with identical mechanisms, rates and inspection tasks, merge them. If one circuit needs the words &ldquo;except at&rdquo;, split it.</p><p>Give dead legs, small-bore branches and bypasses their own lines in the table. They share a material with the main run but not its temperature or flow.</p>"
+    },
+    {
+      "heading": "Step 3: screen mechanisms, using a hydrotreater as the example",
+      "html": "<p>API RP 571 describes more than 60 mechanisms seen in refining equipment. Work through the relevant ones for each circuit and ask three questions. Is the material susceptible? Is the environment present in any operating mode? Is there a history, here or in similar units? Record the answer even when it is no.</p><table><caption>Example: screening table for a hydrotreater reaction section (generic, not a real unit)</caption><thead><tr><th>Circuit</th><th>Credible mechanisms</th><th>Where it concentrates</th><th>What finds it, and what misses it</th></tr></thead><tbody><tr><td>Hot feed before hydrogen joins</td><td>Sulfidation</td><td>Low-silicon carbon steel components within an otherwise sound line; elbows</td><td>Thickness readings on every component. A few elbows sampled per line can miss the one weak pipe length</td></tr><tr><td>Feed plus hydrogen, exchanger to heater</td><td>High-temperature hydrogen attack; hydrogen and hydrogen sulfide corrosion</td><td>Welds and heat-affected zones, hottest exchanger end</td><td>Specialist ultrasonic techniques. Ordinary thickness gauging does not detect early attack</td></tr><tr><td>Reactor effluent exchangers</td><td>Ammonium chloride under-deposit corrosion; chloride cracking in austenitic tubes</td><td>Tubes where metal temperature falls below the salt point</td><td>Tube inspection suited to pitting. Shell thickness says nothing about tubes</td></tr><tr><td>Effluent air cooler and its piping</td><td>Ammonium bisulfide erosion-corrosion</td><td>Tube inlets, header boxes, elbows, unbalanced branches</td><td>Close-grid scanning of outlets and bends. One reading per elbow is weak evidence</td></tr><tr><td>Cold separator and sour water</td><td>Wet hydrogen sulfide damage; localized thinning</td><td>Welds, vapour-liquid level, let-down valve outlet</td><td>Wet fluorescent magnetic particle testing inside; angle-beam ultrasonics from outside</td></tr><tr><td>Austenitic parts, all circuits, when shut down</td><td>Polythionic acid cracking</td><td>Sensitized weld zones after exposure to air and moisture</td><td>Prevention first; penetrant testing after opening</td></tr></tbody></table><p>The last row belongs to a period when the unit is not running. Reviews based only on normal operation never write it down. For temperature and hydrogen limits, go to API RP 941. For sulfidation go to API RP 939-C, which API describes as addressing hydrocarbon streams above about 450 &deg;F. Do not copy limits from a table in an article, including this one.</p>"
+    },
+    {
+      "heading": "Step 4: run the workshop without wasting the room",
+      "html": "<p>Send the draft circuit table out a week early with the corrosion engineer&rsquo;s first opinion filled in. The meeting then argues with the draft instead of building it. Bring a unit operator with long service. That person knows which bypass is always open and which drain blocks every winter.</p><p><strong>Example time plan.</strong> A unit has 48 circuits. Thirty are simple and take 10 minutes each, which is 5 hours. Eighteen are complex and take 30 minutes each, which is 9 hours. The total is 14 hours, or four sessions of three and a half hours. A plan that offers one afternoon is telling the team to tick boxes.</p><ol><li>Read out the circuit limits, material and conditions.</li><li>Ask operations how the circuit really runs, including upsets.</li><li>Agree which mechanisms are credible and rank each one high, medium or low.</li><li>Name the exact place on the drawing where it should be worst.</li><li>State the present barrier: material, chemical, wash, lining, limit or inspection.</li><li>Decide what changes.</li></ol><p>When the room disagrees, record both views and the test that would settle it. A positive material identification check or a week of water samples is cheaper than another meeting.</p>"
+    },
+    {
+      "heading": "Step 5: turn each mechanism into an action",
+      "html": "<p>Every credible mechanism must land somewhere. There are only five places.</p><table><caption>Where a DMR finding should go</caption><thead><tr><th>Finding</th><th>Destination</th><th>What the entry must say</th></tr></thead><tbody><tr><td>Rate depends on temperature, flow or chemistry</td><td>Integrity operating window</td><td>The variable, the limit, where it is measured and who responds</td></tr><tr><td>Thinning in a predictable place</td><td>Condition monitoring locations</td><td>New points on the isometric, reading type and grid size</td></tr><tr><td>Cracking is credible</td><td>Special emphasis inspection</td><td>Method, surface or volumetric, extent, surface preparation and qualification</td></tr><tr><td>Material may not be what the drawing says</td><td>Material verification</td><td>Component list and test method</td></tr><tr><td>Present material cannot cope</td><td>Engineering change</td><td>Interim controls until replacement, and the date</td></tr></tbody></table><p>The sister page on <a href=\"/blog/integrity-operating-windows-ow-best-practices-refineries\">integrity operating windows</a> covers the first row in detail. Avoid actions such as &ldquo;continue to monitor&rdquo;. They name no method, place, person or date, so nobody can close them.</p>"
+    },
+    {
+      "heading": "Step 6: write the report and keep it alive",
+      "html": "<p>The report should identify the unit and the mechanisms analysed, give the reasoning, and separate temporary mitigation from permanent prevention. California&rsquo;s rule asks for those same elements. Attach the marked drawings. Name the edition of every document used, because mechanism descriptions and limits are revised.</p><p>Between formal revalidations, reopen the affected circuits when any of these happen:</p><ul><li>a new crude, feed or catalyst, or a rate outside the reviewed range</li><li>a chemical, injection point or wash-water source changes</li><li>an inspection finds a mechanism the table dismissed, or a rate above the one assumed</li><li>equipment is replaced in a different material</li><li>an operating limit is exceeded for longer than the review allowed</li></ul><p>Keep one live register rather than a report on a shelf. The register shows the circuit, the mechanism, the date last confirmed and the evidence.</p>"
+    },
+    {
+      "heading": "Limits of the method",
+      "html": "<p>A DMR is expert judgement in an organized form. It does not measure anything. It will not find a mechanism nobody in the room has met, and it cannot show that a weld is free of cracks. It ranks where to look.</p><p>It also does not size a flaw or accept one. If inspection finds thinning below the required thickness, or a crack, the owner&rsquo;s engineer decides on fitness-for-service. A review that includes high-temperature hydrogen attack, creep or severe wet hydrogen sulfide service should have a metallurgist with experience of that damage in the room, not on an email list.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a DMR the same as a corrosion study?",
+      "a": "They overlap. A corrosion study often concentrates on rates and thinning. A damage mechanism review also covers cracking, embrittlement, fatigue, creep and other mechanical or metallurgical damage. Check the scope rather than the title: if the document says nothing about cracking or shutdown conditions, it does not do the job of a DMR."
+    },
+    {
+      "q": "What is the difference between a DMR and RBI?",
+      "a": "The review says what can go wrong and where. Risk-based inspection adds how likely it is, what the consequence would be and what inspection reduces the uncertainty. RBI uses the mechanism list as an input, so an error in the DMR passes straight into the risk ranking."
+    },
+    {
+      "q": "How is a corrosion control document related to a DMR?",
+      "a": "API RP 970 covers corrosion control documents for refining units. Such a document usually pulls together process description, mechanisms, circuits, limits and history in one place. A completed review gives much of its technical content. Some sites maintain the control document and treat the DMR as its periodic formal check."
+    },
+    {
+      "q": "Who should lead the workshop?",
+      "a": "Someone who knows the method and can keep order, usually not the person who wrote the draft. The corrosion or materials specialist should be free to argue technical points. An inspector, a process engineer and an operator from that unit need to be present for the whole session."
+    },
+    {
+      "q": "How many circuits should a unit have?",
+      "a": "There is no correct number. Count the changes in material, temperature, phase and chemistry, and let those set the breaks. If inspectors keep finding damage at places the circuit description does not explain, the circuits are too coarse."
+    },
+    {
+      "q": "Can last cycle’s review simply be reissued?",
+      "a": "Only if someone has checked that feed, chemistry, materials, operating range and inspection results still match it. Revalidation means testing each earlier conclusion against the new evidence. Record what was checked, even where the answer has not changed."
+    }
+  ]
+}

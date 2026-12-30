@@ -1,0 +1,108 @@
+{
+  "site": "manufacturing-ndt-quality",
+  "path": "/practices/additive-manufactured-parts-ndt-cap-cct-vs-ut",
+  "title": "NDT of Additive Manufactured Parts: CT, UT or PAUT?",
+  "description": "Choose computed tomography, ultrasonic or phased array testing for metal additive parts by flaw type, wall thickness, surface and build stage.",
+  "h1": "NDT of Additive Manufactured Metal Parts: When CT, UT or Phased Array Fits",
+  "summary": "Use computed tomography for small, complex or lattice parts whose wall the X-rays can penetrate and whose critical flaw spans several voxels. Use ultrasonic or phased array testing for thicker, simpler sections, and for flat lack of fusion lying across the beam. Neither sees everything. Plan the inspection before the build, prove it on built-in flaws, and add penetrant after surface finishing.",
+  "offer": "consulting",
+  "handoff": "Independent help is useful when a part has no established inspection method, when the smallest flaw to be found has not been linked to a technique, or when a supplier's procedure and evidence need review.",
+  "sections": [
+    {
+      "heading": "Decide with four questions, in this order",
+      "html": "<p>This guide is for the engineer who owns a metal additive part and must tell the build shop how it will be inspected. Additive manufacturing, or AM, makes the part and the material together. A drawing note copied from a wrought component misses that.</p><ol><li><strong>What is the smallest flaw that matters, and which way does it lie?</strong> The answer comes from stress and fracture analysis. Without it, every technique can be called good enough.</li><li><strong>How thick is the metal in the worst direction?</strong> X-rays must get through the longest path. Ultrasound needs a surface to enter and a clear path to the area of interest.</li><li><strong>What is the surface at the time of inspection?</strong> As-built powder-bed surfaces scatter sound and hold penetrant.</li><li><strong>Which areas can no method reach?</strong> Those need a design change, a process control, a destructive sample or an accepted limitation.</li></ol><table><caption>First-pass choice for metal AM parts</caption><thead><tr><th>Part or feature</th><th>Lead technique</th><th>Main reason</th><th>Typical gap</th></tr></thead><tbody><tr><td>Small bracket with ribs and pockets</td><td>CT</td><td>No probe access needed</td><td>Tight planar flaws</td></tr><tr><td>Lattice or internal cooling passage</td><td>CT</td><td>Only practical view of the inside</td><td>Trapped powder looks like solid if contrast is low</td></tr><tr><td>Thick block or pad with machined faces</td><td>Conventional UT</td><td>Good depth range and quick</td><td>Near-surface zone under the probe</td></tr><tr><td>Long wall built by wire deposition</td><td>Phased array UT</td><td>Layer planes face the beam</td><td>Coarse grain noise in some alloys</td></tr><tr><td>Machined fatigue-critical surface</td><td>Penetrant, or eddy current</td><td>Flaws open to the surface</td><td>No volume information</td></tr><tr><td>Large part too thick for CT</td><td>UT in stages, with witness samples</td><td>Volume inspected before access is lost</td><td>Complex far surfaces</td></tr></tbody></table>"
+    },
+    {
+      "heading": "Match the technique to the way the flaw formed",
+      "html": "<p>AM flaws are tied to the energy input and to the layer direction. That gives the inspector useful clues.</p><table><caption>Common AM flaws and how they respond</caption><thead><tr><th>Flaw</th><th>Shape and direction</th><th>CT</th><th>Ultrasonic testing</th></tr></thead><tbody><tr><td>Gas pore</td><td>Round, scattered</td><td>Good if several voxels wide</td><td>Weak echo; clusters raise noise</td></tr><tr><td>Keyhole pore</td><td>Rounded or elongated, deep in the melt track</td><td>Good</td><td>Weak to moderate</td></tr><tr><td>Lack of fusion</td><td>Flat, irregular, along the layers, may hold loose powder</td><td>Good when open; poor when thin</td><td>Good when the beam crosses the layers at right angles</td></tr><tr><td>Hot or cold crack</td><td>Thin, often branching or across layers</td><td>Unreliable when closed</td><td>Depends on angle; angle beams may be needed</td></tr><tr><td>Layer shift or recoater mark</td><td>A plane across the section</td><td>Shape visible; bond quality is not</td><td>Often a layer-wide reflection</td></tr><tr><td>Trapped powder</td><td>Fills passages</td><td>Visible if density differs enough</td><td>Not suited to small passages</td></tr><tr><td>Unwanted dense particle</td><td>Point-like, brighter in CT</td><td>Good</td><td>May be missed</td></tr></tbody></table><p><strong>Lack of fusion decides many arguments.</strong> A CT image can show a wide, open void beautifully and miss the thin edge that extends from it. NASA's chapter on CT makes the same point for tight cracks and touching interfaces: with no real separation there is little density change to image, and ultrasound is usually the better tool. Sound reflects from a very thin gap. It does so only if the beam hits it at a useful angle.</p><p>Print direction therefore belongs on the inspection drawing. If the build plate is horizontal, lack of fusion lies mostly parallel to it. The best ultrasonic entry face is the top or bottom of the build, not the convenient side wall.</p>"
+    },
+    {
+      "heading": "Work out what CT can resolve before ordering a scan",
+      "html": "<p>CT takes many X-ray views and rebuilds the part in small volume elements called voxels. The voxel edge is close to the width of the scanned field divided by the number of detector pixels across it. A bigger part gives a coarser voxel.</p><table><caption>Example: voxel size on a detector 2,000 pixels wide (illustrative)</caption><thead><tr><th>Field of view</th><th>Voxel edge</th><th>Three voxels</th><th>Five voxels</th></tr></thead><tbody><tr><td>20 mm</td><td>0.010 mm</td><td>0.03 mm</td><td>0.05 mm</td></tr><tr><td>60 mm</td><td>0.030 mm</td><td>0.09 mm</td><td>0.15 mm</td></tr><tr><td>200 mm</td><td>0.100 mm</td><td>0.30 mm</td><td>0.50 mm</td></tr><tr><td>400 mm</td><td>0.200 mm</td><td>0.60 mm</td><td>1.00 mm</td></tr></tbody></table><p>These are geometric values. Real detectability is worse, because focal spot size, noise, scatter and part movement all blur the image. A void one voxel across may vanish in noise. Teams often ask for a flaw to cover at least three voxels in each direction. That is a planning rule to test, not a proof.</p><p><strong>Thickness is the second gate.</strong> Dense alloys absorb X-rays strongly. Raising the energy gets more radiation through but reduces contrast and often sharpness. The longest path sets the limit, so a flat plate that is easy face-on may be impossible edge-on. As the scan rotates, both views are needed. Ask the CT provider to show grey-level values along the longest path, and compare them with noise.</p><p>A published probability-of-detection study shows how careful one must be with impressive numbers. The authors scanned a 17-4 stainless steel cylinder 5 mm in diameter, at voxel sizes from about 15 to 40 micrometres. Results on small designed cubes were very good. They also stated that thickness was not part of the study and that detection should fall as it grows. A result from a 5 mm pin cannot be carried over to a 50 mm lug.</p><p><strong>Artefacts.</strong> Beam hardening darkens the middle of a dense section and can hide or imitate porosity. Rings, streaks from sharp edges and slight motion create false lines. The report should show how each was recognised.</p>"
+    },
+    {
+      "heading": "Know where conventional UT and phased array earn their place",
+      "html": "<p>Ultrasonic testing sends sound from one face and times the echoes. It is quick, works in thick metal and responds well to flat flaws. It needs a reasonably smooth entry surface and a shape that the examiner can interpret.</p><p>Phased array ultrasonic testing, or PAUT, uses many small elements fired with controlled delays. It steers and focuses the beam and gives a sectional image. Full matrix capture records every transmit and receive pair, and the total focusing method builds an image from that data. NASA work presented in 2024 reported layer-related indications found by phased array in wire-fed electron beam material, and better signal-to-noise from the full-matrix approach. The same presentation showed a powder-bed comparison where CT did not show the seeded flaws before heat treatment. The lesson is that seeded flaws need independent confirmation too. They can close, partly fuse or never form as designed.</p><p><strong>What limits sound in AM metal.</strong></p><ul><li><strong>Grain structure.</strong> Tall grains that grow through many layers scatter sound and can bend the beam. Velocity may differ between build and transverse directions.</li><li><strong>Roughness.</strong> An as-built face breaks up coupling. A local machined pad is often the cheapest improvement.</li><li><strong>Near-surface zone.</strong> The first few millimetres under a contact probe may be hidden by the front echo. A delay line, immersion or a scan from the other face is needed.</li><li><strong>Far wall shape.</strong> A sloping or ribbed back surface returns odd echoes and may remove the back-wall reference altogether.</li></ul><p><strong>Example: check velocity error.</strong> A block is 60 mm thick. The instrument is set at 5,900 m/s, but sound travels at 6,050 m/s along the build direction. The displayed thickness is 60 x 5,900 / 6,050 = 58.5 mm. A flaw 50 mm deep would be plotted at 48.8 mm. The error can place it in the wrong layer or in the wrong acceptance zone. Measure velocity on a coupon from the same alloy, machine, build direction and heat treatment.</p>"
+    },
+    {
+      "heading": "Inspect before the geometry shuts the door",
+      "html": "<p>The finished shape is usually the hardest one to inspect. Look for an earlier state with simple faces and extra stock.</p><table><caption>A staged inspection route</caption><thead><tr><th>Stage</th><th>What can be done</th><th>What it settles</th></tr></thead><tbody><tr><td>During the build</td><td>Layer images, melt-pool and oxygen records</td><td>Where to look closely; not a substitute for final inspection</td></tr><tr><td>On the plate after stress relief</td><td>Visual check, dimensional scan, UT through flat stock</td><td>Gross flaws before more money is spent</td></tr><tr><td>After removal, before HIP</td><td>CT of selected parts</td><td>Baseline porosity and trapped powder</td></tr><tr><td>After HIP and heat treatment</td><td>UT or CT of the volume</td><td>Final condition of the metal</td></tr><tr><td>After finish machining and light etch</td><td>Penetrant on exposed surfaces</td><td>Pores and cracks opened by cutting</td></tr><tr><td>After any later process</td><td>Repeat of the affected method</td><td>Damage from grinding, plating or welding</td></tr></tbody></table><p>Hot isostatic pressing, or HIP, squeezes the part at high temperature and can close internal voids. It does not fix voids joined to the surface, because the gas enters them. Gas-filled pores may shrink and grow back during later heating. A clean CT after HIP can mean that a flaw healed. It can also mean that the gap is now too thin to image. Keep a few parts or coupons for sectioning when that distinction matters.</p><p>Penetrant on an as-built skin gives heavy background and often tells the inspector nothing. Schedule it after machining. If metal has been smeared over openings by blasting or machining, an approved etch comes first.</p>"
+    },
+    {
+      "heading": "Prove the method on flaws you did not choose by luck",
+      "html": "<p>A side-drilled hole in a wrought block checks the instrument. It does not show that the technique finds lack of fusion in an AM part.</p><p>Build a representative article with the same alloy, machine family, parameters, thickness and surface. Include open voids of several sizes, flat layer-parallel gaps, and at least one flaw in each hard-to-reach area. Confirm true size by sectioning or high-resolution CT of the coupon. Then ask the examiner to inspect without the answer sheet.</p><p><strong>Example: reading a small trial honestly.</strong> A technique finds 29 of 29 flaws of one size. With no misses, the 95% lower bound on detection is the value of p where p<sup>29</sup> = 0.05. That gives p of about 0.90. If only 10 of 10 are found, the bound is about 0.74. Both trials score 100%, yet they support very different claims. A count of ten flaws is useful for development and weak as proof.</p><p>Record false calls too. A technique that marks every grain boundary as a flaw will find everything and scrap the batch.</p>"
+    },
+    {
+      "heading": "Set acceptance and coverage in writing",
+      "html": "<p>ISO/ASTM TR 52905 is a technical report on finding defects in AM parts. ASTM E3166 is a guide for examining metal aerospace AM parts after build. They help with method choice. They do not hand you an accept or reject limit for a particular bracket.</p><p>For space hardware, NASA-STD-6030 shows how firmly coverage can be written. Its highest class of parts must have quantitative examination of the full surface and volume, and any limits on coverage go into the part production plan. That is a sound model elsewhere: write the gap down and give it an owner.</p><table><caption>Example of a coverage statement for a machined bracket</caption><thead><tr><th>Zone</th><th>Method</th><th>Smallest flaw demonstrated</th><th>Remaining gap</th></tr></thead><tbody><tr><td>A: lug, 35 mm thick</td><td>PAUT from two machined faces</td><td>From trial article, zone A</td><td>3 mm below entry face, covered from opposite side</td></tr><tr><td>B: ribs, 4 mm thick</td><td>CT</td><td>From trial article, zone B</td><td>Closed cracks</td></tr><tr><td>C: bore surface</td><td>Penetrant after machining</td><td>Procedure demonstration</td><td>None at the surface</td></tr><tr><td>D: internal corner</td><td>None effective</td><td>Not demonstrated</td><td>Engineering review; build coupon sectioned</td></tr></tbody></table><p>If an indication exceeds the limit, first check for an artefact, then repeat with a second view or method. Do not grind until its depth is known, because opening a sealed void changes the evidence. Strength and life questions go to the design engineer. Routes for that decision are in the <a href=\"/guides/nonconformance-disposition-production-examination-evidence\">nonconformance guide</a>.</p>"
+    },
+    {
+      "heading": "What to put in the purchase order and the report",
+      "html": "<p>The order should name the part condition at inspection, build orientation, zones, smallest flaw to demonstrate, acceptance limits, data format and storage period. Say who approves a change of scan settings or build parameters. A new powder source, machine or scan strategy can change the flaw population, so it should trigger a review of the inspection as well.</p><p>For CT, the report should hold voxel size, energy, filter, number of views, geometry, material path, image-quality evidence and software version. For PAUT it should hold probe, element count, focal laws, velocity source, entry faces, sensitivity reference and coverage map. Both need part serial, build number, position on the plate, heat-treatment state, examiner and stored raw data.</p><p>Keep the raw data. A single screen picture cannot be re-examined when a later part fails. First production parts deserve special attention, and the <a href=\"/practices/first-article-inspection-fai-with-ndt-integration\">first article guide</a> shows how inspection evidence joins the dimensional record.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is CT always the preferred method for additive manufactured parts?",
+      "a": "No. It is strong for small and complex shapes and for open voids. Thick dense metal, large fields of view and tight planar flaws all reduce what it can show. Ultrasonic testing may be the better method for those."
+    },
+    {
+      "q": "What voxel size is needed for a given flaw?",
+      "a": "A common starting rule is a voxel no larger than one third of the smallest flaw dimension. Then demonstrate the result on a representative sample, because noise, blur and material thickness can make the true limit larger."
+    },
+    {
+      "q": "Can phased array find lack of fusion between layers?",
+      "a": "Yes, when the beam meets the layer plane close to a right angle and grain noise is low enough. A beam running along the layers may miss the same flaw."
+    },
+    {
+      "q": "Does HIP remove the need for inspection?",
+      "a": "No. It can close internal voids but does not repair surface-connected ones, trapped material or every crack. Inspect after HIP in the final metallurgical condition, and section samples when the bond itself is in question."
+    },
+    {
+      "q": "Can in-process monitoring replace NDT?",
+      "a": "Not by itself. Monitoring shows events during the build and can guide where to look. A link between a signal and a real flaw size must be demonstrated for that machine, alloy and parameter set."
+    },
+    {
+      "q": "When should penetrant testing be done on an AM part?",
+      "a": "After machining or finishing has given a suitable surface, and after etching where smeared metal may cover openings. On a rough as-built skin the background usually hides the result."
+    }
+  ],
+  "related": [
+    "/practices/first-article-inspection-fai-with-ndt-integration",
+    "/practices/phased-array-ut-on-thick-wall-monobloc-forgings",
+    "/guides/nonconformance-disposition-production-examination-evidence",
+    "/processes"
+  ],
+  "references": [
+    {
+      "label": "NASA-STD-6030, Additive Manufacturing Requirements for Spaceflight Systems",
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/2021-04-21_nasa-std-6030-approveddocx.pdf"
+    },
+    {
+      "label": "NASA: computed tomography book chapter (NTRS 20220004999)",
+      "url": "https://ntrs.nasa.gov/api/citations/20220004999/downloads/CT%20book%20chapter_Final.docx.pdf"
+    },
+    {
+      "label": "NASA: NDE of additive manufactured metals, ICAM 2024 presentation",
+      "url": "https://ntrs.nasa.gov/api/citations/20240013267/downloads/ASTM-ICAM-2024-Burke_NDE.pdf"
+    },
+    {
+      "label": "Probability of detection study for X-ray CT of additive metal parts (PMC8200929)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200929"
+    },
+    {
+      "label": "ISO/ASTM TR 52905, non-destructive testing of additive manufactured products",
+      "url": "https://www.iso.org/standard/82539.html"
+    },
+    {
+      "label": "ASTM E3166, examination of metal additively manufactured aerospace parts after build",
+      "url": "https://store.astm.org/e3166-20e01.html"
+    }
+  ],
+  "queries": [
+    "ndt of additive manufactured parts",
+    "ct vs ultrasonic testing additive manufacturing",
+    "phased array additive manufacturing lack of fusion",
+    "voxel size additive manufacturing inspection"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "site": "nuclear-ndt-resource",
+  "path": "/techniques/phased-array-qualification-for-nuclear-applications",
+  "title": "Phased Array Qualification for Nuclear Weld Exams",
+  "description": "What Section XI Appendix VIII qualification asks of a phased array procedure, how it differs from a practice block, and how to work out RMS sizing error.",
+  "h1": "Phased array qualification for nuclear welds: performance demonstration, practice blocks and sizing error",
+  "summary": "A phased array procedure is qualified for a Section XI weld exam by performance demonstration under Appendix VIII, using controlled specimens with real or realistic cracks whose details the candidate does not know. A block you design yourself is useful for setting up, practising and checking a scan plan. It does not qualify the procedure, the equipment or the examiner.",
+  "offer": "training",
+  "handoff": "Appendix VIII demonstrations run through the industry's own program, not through a consultant. General phased array theory and scan-plan practice are different: outside training can prepare an examiner before the formal demonstration and help an engineer read the data afterwards.",
+  "sections": [
+    {
+      "heading": "A practice block is not a qualification",
+      "html": "<p>The question often arrives like this. A procedure author has a phased array unit, a list of welds and a budget for a test block. Which flaws should go into the block so that the procedure is qualified? For exams that Appendix VIII governs, no choice of flaws will do it. The rules require a demonstration on specimens held under control, with flaw positions unknown to the person being tested.</p><table><caption>Three kinds of specimen and what each can support</caption><thead><tr><th>Specimen</th><th>Who knows the flaws</th><th>Good for</th><th>Does not show</th></tr></thead><tbody><tr><td>Calibration block</td><td>Everyone; machined holes or notches</td><td>Setting range, beam angles and sensitivity</td><td>That cracks will be found</td></tr><tr><td>Practice or mock-up block</td><td>The site or vendor</td><td>Scan plan checks, access rehearsal, training, comparing probes</td><td>Independent proof of detection or sizing</td></tr><tr><td>Performance demonstration set</td><td>Only the administrator</td><td>Qualification of procedure, equipment and personnel for that supplement</td><td>Ability on components outside its range</td></tr></tbody></table><p>Machined notches explain much of the confusion. A notch has a flat face and a clean corner, so it returns a strong echo. A stress corrosion crack is tight, branched and rough. A technique that finds every notch may still miss the crack beside it. That gap is the reason performance demonstration exists.</p>"
+    },
+    {
+      "heading": "Which rules apply to which weld",
+      "html": "<p>Appendix VIII is divided into supplements by component. The NRC document used for this article, a relief request with supporting industry data, refers to three that matter for piping:</p><ul><li><strong>Supplement 2</strong> for wrought austenitic piping welds.</li><li><strong>Supplement 10</strong> for dissimilar metal welds.</li><li><strong>Supplement 14</strong> for a coordinated demonstration of 10, 2 and 3 from the inside surface.</li></ul><p>Qualification does not carry across by itself. A procedure demonstrated on stainless piping is not qualified for a nickel alloy nozzle weld. Nor does an outside-surface demonstration cover an exam from inside. Range matters too: diameter, thickness, access from one or both sides, crown condition and the presence of a weld overlay are all limits printed in the qualified procedure.</p><p>In the United States, 10 CFR 50.55a makes Section XI binding and adds conditions. One of them is easy to overlook when booking people. Personnel qualified under Appendix VIII must receive eight hours of hands-on training every year on specimens that contain cracks. The regulation also carries single-side access conditions for older code editions. For head nozzles the position is different again, and is covered in the <a href=\"/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification\">head penetration article</a>.</p><p>Not every ultrasonic exam in a nuclear plant is an Appendix VIII exam. Thickness readings, construction welds and balance-of-plant work follow other code sections or the plant's own procedures. Decide this first, since it sets the kind of evidence you need.</p>"
+    },
+    {
+      "heading": "What phased array adds, and what it leaves unchanged",
+      "html": "<p>A phased array probe is a row or grid of small elements fired with controlled delays. It can steer and focus the beam without moving the probe. For a weld with a wide crown or a nearby fitting, one probe position can sweep a range of angles and reach a volume that would need several fixed probes.</p><ol><li>It improves <strong>coverage</strong> where the probe cannot travel far.</li><li>It improves <strong>imaging</strong>, because the root, the counterbore and a crack appear in their real relation to each other.</li><li>It allows <strong>encoded records</strong> that another analyst can review without going back into the dose field.</li><li>It does not change <strong>metal</strong>. Coarse austenitic grains still scatter and bend the beam, whatever the display shows.</li><li>It does not remove the need to show <strong>detection</strong> by test.</li></ol><p>A published study for the NRC gives a balanced picture. NUREG/CR-7204 compared phased array with radiography on carbon steel pipe welds. Ultrasound found all the planar flaws that radiography saw except two small lack-of-fusion flaws. It also found planar flaws that radiography had missed. On the other side, it missed 35 unintended volumetric flaws, most under 4 mm. The authors noted that grinding the crown flush improved scanning, and that telling planar from volumetric flaws depended on the analyst. The work was on carbon steel only, so do not carry it over to stainless or nickel alloy welds.</p>"
+    },
+    {
+      "heading": "Write the essential variables first",
+      "html": "<p>A demonstrated procedure is a fixed recipe. Change an ingredient and the evidence may no longer apply. Before spending on specimens, write the list of variables you will hold constant. It becomes both the procedure and the checklist for the exam crew.</p><table><caption>Variables to freeze, and why each one matters</caption><thead><tr><th>Variable</th><th>What to state</th><th>Effect if it drifts</th></tr></thead><tbody><tr><td>Probe</td><td>Model, frequency, element count, pitch, array layout</td><td>Beam shape and grating lobes change</td></tr><tr><td>Wedge</td><td>Angle, contour range, velocity, wear limit</td><td>All calculated angles shift</td></tr><tr><td>Focal law</td><td>Active aperture, angle range and step, focal depth, wave mode</td><td>Sensitivity and spot size change</td></tr><tr><td>Instrument and software</td><td>Model and version</td><td>Different delay rounding or display processing</td></tr><tr><td>Scan</td><td>Pattern, index step, overlap, speed, encoder resolution</td><td>Gaps between passes</td></tr><tr><td>Calibration</td><td>Block, reflector, correction curve, check interval</td><td>Amplitudes cannot be compared</td></tr><tr><td>Analysis</td><td>Views used, order of review, threshold, sizing method</td><td>Two analysts reach different answers</td></tr></tbody></table><p>Treat a software update as a change. Vendors alter default palettes, gates and filters, and an analyst trained on one display can read another wrongly. Record the version on every data sheet and block updates during the outage.</p>"
+    },
+    {
+      "heading": "Check that the aperture can focus at the depth you need",
+      "html": "<p>An array can focus only inside its near field. Beyond that distance a longer delay law does nothing useful. A quick estimate for a flat active aperture is N = D<sup>2</sup>f / 4v, where D is the aperture, f the frequency and v the sound velocity. It ignores wedge path and rectangular shape, so use it for screening and then model the real probe.</p><table><caption>Example: near-field estimate at 5 MHz with shear waves at 3.23 mm/µs</caption><thead><tr><th>Active aperture</th><th>Working</th><th>Near-field length</th><th>Useful for focusing on a root at 60 mm sound path?</th></tr></thead><tbody><tr><td>10 mm</td><td>100 × 5 ÷ (4 × 3.23)</td><td>38.7 mm</td><td>No; the root lies beyond it</td></tr><tr><td>16 mm</td><td>256 × 5 ÷ (4 × 3.23)</td><td>99.1 mm</td><td>Yes</td></tr><tr><td>20 mm</td><td>400 × 5 ÷ (4 × 3.23)</td><td>154.8 mm</td><td>Yes, but the probe is larger and needs flatter contact</td></tr></tbody></table><p>The small aperture still detects. It simply cannot concentrate energy at that depth, so claiming a focused beam in the procedure would be wrong. In austenitic welds a lower frequency and longitudinal waves are often chosen to get through the grains. Both choices lengthen the wavelength. Repeat the sum with the values you will really use.</p><p>Contact is the next limit. A long rigid wedge on a rough crown or a tapered nozzle lifts off, and some elements lose coupling. The image may still look tidy. Monitor coupling through a reference echo, and include surface preparation in the scan plan as a requirement with a flatness limit.</p>"
+    },
+    {
+      "heading": "Sizing error, worked by hand",
+      "html": "<p>Depth sizing is judged by the root mean square (RMS) of the errors across a set of flaws. The NRC document cited here gives a depth-sizing limit of 0.125 in. RMS, and shows why it matters. For large-bore welds examined from the inside, the demonstrated values were 0.224 in. for Supplement 10 and 0.367 in. for Supplement 2. Both exceed the limit, which is why the licensee sought relief.</p><table><caption>Example: two analysts sizing the same five cracks (error in inches, measured minus true)</caption><thead><tr><th>Crack</th><th>Analyst A error</th><th>A squared</th><th>Analyst B error</th><th>B squared</th></tr></thead><tbody><tr><td>1</td><td>+0.05</td><td>0.0025</td><td>+0.05</td><td>0.0025</td></tr><tr><td>2</td><td>-0.08</td><td>0.0064</td><td>-0.08</td><td>0.0064</td></tr><tr><td>3</td><td>+0.10</td><td>0.0100</td><td>+0.30</td><td>0.0900</td></tr><tr><td>4</td><td>-0.12</td><td>0.0144</td><td>-0.12</td><td>0.0144</td></tr><tr><td>5</td><td>+0.06</td><td>0.0036</td><td>+0.06</td><td>0.0036</td></tr><tr><td><strong>Mean of squares</strong></td><td></td><td>0.00738</td><td></td><td>0.02338</td></tr><tr><td><strong>RMS error</strong></td><td></td><td><strong>0.086 in.</strong></td><td></td><td><strong>0.153 in.</strong></td></tr></tbody></table><p>The two agree on four cracks out of five. One bad call takes B past the limit, because squaring makes large errors dominate. The lesson for training is to hunt for the outlier. Analyst B does not need more practice on everything. Crack 3 needs to be reopened: was the tip signal confused with a weld interface, or was the crack skewed?</p><p>RMS also hides direction. An analyst who always undersizes can pass and still give the engineer unsafe numbers. Plot the errors with their signs. Small samples like this one are for practice only and prove nothing about qualification.</p>"
+    },
+    {
+      "heading": "Use your own block well",
+      "html": "<p>Once it is clear that the block is for preparation, it can be designed for that purpose. Copy the access problem and the metal rather than collecting flaws.</p><ul><li>Make it from the same product form and welding process as the plant weld, with the same crown and counterbore.</li><li>Include the obstruction: a fitting, a taper or a branch at true distance.</li><li>Add a few notches at the root and at the far side, to check coverage and the sound path.</li><li>If budget allows, add implanted or grown cracks in the heat affected zone and in weld metal, some skewed.</li><li>Leave clean lengths. Practice on a block with a flaw everywhere teaches people to call everything.</li><li>Keep the flaw drawing away from trainees, and change the orientation between sessions.</li><li>Document the block: material certificate, weld record, flaw sizes with method and tolerance.</li></ul><p>Run the full job on it. Set up in the protective clothing that will be worn, collect data at field speed, send files to the analyst at the other end of the site, and time every step. Errors found in rehearsal are usually ordinary ones, such as a scan direction reversed or an encoder wheel slipping on couplant.</p>"
+    },
+    {
+      "heading": "Evidence to collect before the exam starts",
+      "html": "<p>The plant reviewer should be able to match four things: the qualified procedure, the equipment on the bench, the named person and the weld. A mismatch in any one stops the exam.</p><ol><li>Procedure number and revision, with the qualification document that lists its supplement and range.</li><li>Weld drawing showing diameter, thickness, materials, access and crown, checked against that range.</li><li>Probe, wedge, instrument and software identity, checked against the essential variables.</li><li>Each examiner's qualification scope and expiry, vision record and annual crack-specimen practice.</li><li>Scan plan with the predicted coverage and the way limits will be reported.</li><li>Raw data storage, naming and the reviewer's access to it.</li></ol><p>If the weld falls outside the range, say so early. The options are a different qualified procedure, an extension of the demonstration, or an alternative put to the regulator by the licensee. The <a href=\"/techniques/asme-section-xi-isi-program-essentials\">ISI planning article</a> explains where that step sits in the outage schedule. The <a href=\"/tools/nuclear-ndt-document-support-boundary\">document boundary tool</a> helps separate a format check from a nuclear approval.</p>"
+    },
+    {
+      "heading": "What passing does not promise",
+      "html": "<p>A pass shows that a procedure and a person met the detection and sizing criteria on one set of specimens. Field conditions add heat, dose, poor posture, time pressure and surfaces nobody would choose for a test. Demonstrated skill also fades without use, which is the purpose of the yearly practice rule.</p><p>Cast stainless steel, thick dissimilar metal welds, overlays and flaws in unusual directions remain hard. Call the technique owner or a specialist in performance demonstration when any of them is in scope, and before a relief request is written. Accepting a flaw for continued service is an engineering decision by the owner. The scan supplies measurements with a stated error, and nothing more.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a plant qualify phased array on its own demonstration block?",
+      "a": "Not for an exam governed by Appendix VIII. That needs performance demonstration on controlled specimens with unknown flaws. The plant's own block is for set-up, rehearsal and training."
+    },
+    {
+      "q": "What is PDI in nuclear ultrasonic testing?",
+      "a": "PDI is the Performance Demonstration Initiative, the industry program used by United States plants to carry out Appendix VIII qualification of ultrasonic procedures, equipment and personnel."
+    },
+    {
+      "q": "What is the RMS depth-sizing limit?",
+      "a": "The NRC document cited here states 0.125 in. for depth sizing in piping weld demonstrations. Check the supplement and code edition that apply to your component, since criteria are set by supplement."
+    },
+    {
+      "q": "Does conventional UT qualification cover phased array?",
+      "a": "No. Phased array has its own essential variables, and the qualification belongs to a particular procedure, equipment set and person."
+    },
+    {
+      "q": "Do Appendix VIII examiners need annual practice?",
+      "a": "Yes, under 10 CFR 50.55a. The regulation requires eight hours of hands-on training each year on specimens that contain cracks."
+    },
+    {
+      "q": "Is phased array better than radiography for nuclear piping welds?",
+      "a": "They see different things. An NRC-sponsored study on carbon steel pipe found phased array stronger on planar flaws, while it missed many small volumetric ones. The code and the regulator decide which may be used."
+    }
+  ],
+  "related": [
+    "/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification",
+    "/techniques/asme-section-xi-isi-program-essentials",
+    "/techniques"
+  ],
+  "references": [
+    {
+      "label": "NRC-docketed relief request with industry sizing data for Appendix VIII supplements (ML13029A592)",
+      "url": "https://www.nrc.gov/docs/ML1302/ML13029A592.pdf"
+    },
+    {
+      "label": "NUREG/CR-7204: phased array ultrasonic testing compared with radiography on carbon steel piping",
+      "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+    },
+    {
+      "label": "10 CFR 50.55a, Codes and standards (Cornell LII copy)",
+      "url": "https://www.law.cornell.edu/cfr/text/10/50.55a"
+    },
+    {
+      "label": "Federal Register, 30 August 2024: ASME Code editions and 10 CFR 50.55a",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-30/html/2024-19235.htm"
+    }
+  ],
+  "queries": [
+    "phased array qualification nuclear",
+    "appendix viii performance demonstration",
+    "pdi paut procedure qualification",
+    "rms depth sizing error 0.125"
+  ]
+}

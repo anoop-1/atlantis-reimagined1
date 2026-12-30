@@ -1,0 +1,99 @@
+{
+  "site": "nuclear-ndt-resource",
+  "path": "/techniques/asme-section-xi-iwe-iwl-containment-inspection",
+  "title": "IWE and IWL Containment Inspection: Walkdown Guide",
+  "description": "How to plan and record an ASME Section XI IWE and IWL containment inspection: liner corrosion, moisture barriers, wall loss sums, tendons and concrete signs.",
+  "h1": "ASME Section XI IWE and IWL containment inspection: a walkdown guide for the responsible engineer",
+  "summary": "IWE covers the metal part of a containment: steel shells, liners, penetrations, airlocks, bolting and moisture barriers. IWL covers the concrete and its post-tensioning tendons. Plan them as one job, because water that gets into concrete damages the liner behind it. Walk the accessible surface, look hardest where moisture collects, measure wall loss there, and evaluate the hidden areas next to anything you find.",
+  "offer": "consulting",
+  "handoff": "The licensee's responsible engineer owns containment acceptance decisions, and the examinations belong under the plant's approved program. An outside reviewer can still help by checking that a zone map, a thickness table or a walkdown record is complete and readable.",
+  "sections": [
+    {
+      "heading": "Plan the route by water, not by elevation",
+      "html": "<p>The usual walkdown starts at the lowest floor and works up. A better order follows water. Containment metal and concrete are thick and lightly stressed in normal service. What removes metal is moisture held against steel for years, and what opens concrete is water, freezing, or corrosion of the bars inside it.</p><p>Before the outage, mark up the containment drawings with every place that water can enter, run and stand. Then list the condition reports for leaks, spills and blocked drains since the last exam. The marked drawing tells you where to spend time.</p><table><caption>Water map for a containment walkdown</caption><thead><tr><th>Where water collects</th><th>What it attacks</th><th>What to look for first</th></tr></thead><tbody><tr><td>Joint between the concrete floor and the liner or shell</td><td>Steel just below the floor line</td><td>Cracked, shrunken or missing moisture barrier; rust stain at the joint</td></tr><tr><td>Behind insulation or coatings on the liner</td><td>Painted steel surface</td><td>Blistering, bulges, rust bleeding through</td></tr><tr><td>Refuelling seal and drains on some boiling water reactors</td><td>Outside of the drywell shell in an air gap</td><td>Water in sand pocket or gap drains, blocked drains</td></tr><tr><td>Tendon anchorage under a dome or ring girder</td><td>Anchor head, wedges, wire or strand ends</td><td>Leaking grease, water in the cap, rust, cracked concrete around the bearing plate</td></tr><tr><td>Below grade outer wall</td><td>Concrete cover and reinforcement</td><td>Leaching deposits, damp patches, groundwater marks</td></tr><tr><td>Dome roof and parapet</td><td>Concrete surface and waterproofing</td><td>Ponding, scaling, spalls, failed sealant</td></tr></tbody></table>"
+    },
+    {
+      "heading": "What IWE and IWL each cover",
+      "html": "<p>The two subsections use different methods and different schedules, and at most plants different people sign for them. IWE is written around visual examination of metal surfaces, with ultrasonic thickness readings where one side is out of reach. IWL is written around visual examination of concrete by, or under, a responsible engineer. It adds physical tests on tendons where the structure has an unbonded post-tensioning system.</p><table><caption>Division of work between the two subsections</caption><thead><tr><th>Item</th><th>IWE, metal</th><th>IWL, concrete</th></tr></thead><tbody><tr><td>Structure</td><td>Class MC steel containments and metallic liners of concrete containments</td><td>Reinforced and post-tensioned concrete containments</td></tr><tr><td>Main method</td><td>General visual, with closer visual exam and thickness readings in areas marked for augmented exam</td><td>General visual of all accessible concrete; detailed visual of suspect areas and around selected anchorages</td></tr><tr><td>Timing</td><td>By inspection period and interval, from the IWE schedule</td><td>One, three and five years after the structural integrity test, then every five years</td></tr><tr><td>Physical tests</td><td>UT thickness; surface exam in some cases</td><td>Tendon lift-off force, wire or strand test, grease and free water analysis</td></tr><tr><td>Commonly excluded</td><td>Embedded or inaccessible metal, subject to evaluation</td><td>Concrete under the liner, foundations and backfilled walls, subject to evaluation</td></tr><tr><td>Who judges</td><td>Owner's engineer against IWE acceptance rules</td><td>Responsible engineer, licensed and experienced in concrete</td></tr></tbody></table><p>The IWL timing and the exclusions above come from the ageing management description in NUREG-2191. The NRC also attaches conditions to both subsections in 10 CFR 50.55a, and those conditions depend on the edition. For editions from 2021 onward the IWE conditions are a shorter list than for older ones. Look up the paragraph for your own edition before you copy an old checklist.</p><p>A spent fuel pool liner is not part of this scope, although it is often handled by the same team. It is a thin stainless membrane whose leaks are found through the leak-chase channels and drain monitoring behind the seams. Keep it in its own program with its own drawings.</p>"
+    },
+    {
+      "heading": "Metal: the areas that need augmented exam",
+      "html": "<p>A general visual exam from the floor finds big changes. It misses a pit behind a moisture barrier. IWE therefore asks the owner to identify surface areas likely to suffer accelerated degradation and to look at those more closely. According to the NUREG-2191 description, areas with both sides accessible get a close visual exam. Areas reachable from one side only get ultrasonic thickness readings.</p><p>The barrier at the floor joint is examined for wear, damage, erosion, tears and surface cracks, because its failure lets water reach steel that nobody can see. Pull back or remove a small length where the seal looks doubtful. Clean the steel, photograph it, then measure.</p><ul><li><strong>Set a grid.</strong> Mark a one-inch or two-inch grid and number it, so that the next person can find the same point.</li><li><strong>Clean to sound metal.</strong> A corrosion scab lifts the probe and gives a thick reading.</li><li><strong>Mind the coating.</strong> Use a multiple-echo method, or remove the paint, or the coating thickness is added to the steel.</li><li><strong>Scan between points.</strong> Slide the probe across the grid cell and record the lowest value, not only the value at the corner.</li><li><strong>Record drop-outs.</strong> A lost back-wall echo over a pitted patch is information.</li></ul><p>Damage that starts on the concrete side is the hard case. Wood, gloves or other debris left against the liner during construction can hold moisture and corrode it from behind. The painted face looks normal until a blister appears. An NRC notice from 1997 on liner plate corrosion in concrete containments treats this subject. Any local bulge in the paint should be cleaned and measured rather than repainted.</p>"
+    },
+    {
+      "heading": "Wall loss arithmetic for a liner",
+      "html": "<p>NUREG-2191 describes a clear trigger. Local metal loss greater than 10 per cent of nominal wall, or loss projected to pass that before the next exam, is documented and then either corrected or accepted by engineering evaluation. The second half of that sentence is the one that gets missed. All readings here are invented for the example.</p><table><caption>Example: liner with 0.375 in. nominal wall, 10% loss = 0.0375 in., trigger = 0.3375 in., next exam in 4 years</caption><thead><tr><th>Point</th><th>Six years ago</th><th>Now</th><th>Loss rate per year</th><th>Projected at next exam</th><th>Result</th></tr></thead><tbody><tr><td>C4</td><td>0.364 in.</td><td>0.352 in.</td><td>0.002 in.</td><td>0.344 in.</td><td>Above trigger; keep monitoring</td></tr><tr><td>C5</td><td>0.357 in.</td><td>0.345 in.</td><td>0.002 in.</td><td>0.337 in.</td><td>Passes today, projected below trigger; evaluate now</td></tr><tr><td>D5</td><td>No reading</td><td>0.329 in.</td><td>Unknown</td><td>Not calculable</td><td>Below trigger now; evaluate or repair</td></tr></tbody></table><p>C5 is the useful one. It is acceptable on the day and would be waved through by anyone comparing only today's number. D5 shows why old data matters. With no earlier reading, the rate can only be bounded by assuming the loss happened over some stated period, and the engineer has to defend that choice.</p><p>Two cautions apply. A rate from two readings carries the error of both, so a difference of a few thousandths may be noise. A corrosion rate is also not constant if the moisture source has been removed, or if it has just appeared. An area accepted by evaluation is examined again in the next period.</p>"
+    },
+    {
+      "heading": "Concrete: what the eye can and cannot tell you",
+      "html": "<p>General visual exam covers all the accessible concrete. Many teams now use telephoto cameras or lifts for the high wall and the dome. The test is resolution: can you see a crack of the width you are meant to record, at that distance, in that light? Prove it on a crack comparator card fixed at the working range before the exam starts.</p><table><caption>Reading concrete surface signs</caption><thead><tr><th>Sign</th><th>Likely meaning</th><th>Next step</th></tr></thead><tbody><tr><td>Fine map cracking with no movement</td><td>Shrinkage or early surface drying</td><td>Map it, photograph with a scale, compare next time</td></tr><tr><td>Straight crack along a bar line with rust stain</td><td>Reinforcement corrosion</td><td>Sound the area with a hammer, check cover, engineer review</td></tr><tr><td>White deposits</td><td>Water passing through and carrying lime out</td><td>Find the water source; note if active</td></tr><tr><td>Map cracking with gel or displaced joints</td><td>Possible alkali-silica reaction</td><td>Petrographic work by a concrete specialist</td></tr><tr><td>Spall at a bearing plate</td><td>High local stress or corrosion at the anchorage</td><td>Detailed visual exam and tendon check</td></tr><tr><td>Grease stain on the outer wall</td><td>Tendon sheath leak</td><td>Check grease volume and loss at that tendon</td></tr></tbody></table><p>NUREG-2191 points to ACI 349.3R for quantitative acceptance criteria, using its second tier. Agree the crack width, spall depth and spall diameter limits with the responsible engineer and print them on the field sheet. \"Minor cracking\" is an opinion. A width, a length, a photograph and a location make a record that can be compared.</p>"
+    },
+    {
+      "heading": "Tendons: four separate questions",
+      "html": "<p>On a post-tensioned containment the concrete is held in compression by tendons, and some of that force is lost over the years. IWL samples each tendon type at random, and keeps one common tendon of each type that is tested every time. The common tendon gives the trend. The random ones show whether it is typical.</p><ol><li><strong>Is the force still there?</strong> A calibrated jack lifts the anchor off its shims and the force is read at lift-off. Compare it with the predicted force for that date, not with the original jacking force.</li><li><strong>Is the steel sound?</strong> One tendon of each type is detensioned, and a wire or strand is removed for examination and test.</li><li><strong>Is the protection working?</strong> The corrosion protection medium is analysed for alkalinity, water content and soluble ions.</li><li><strong>Has water got in?</strong> Free water at an anchorage is not accepted without action.</li></ol><p>Example: a hoop tendon has a predicted force of 640 kips for this year, and lift-off measures 622 kips. The ratio is 622 / 640 = 97.2 per cent. That single figure goes to the acceptance bands in your edition. Next, plot it with the earlier values from the common tendon. If the slope reaches the minimum required prestress before the following surveillance, there is a problem to report even though today's value passes.</p><p>Stored energy is the main hazard here. A tendon under load can throw parts with lethal force, so keep the line of the anchor clear and leave jacking to a crew trained for that system.</p>"
+    },
+    {
+      "heading": "Inaccessible areas: evaluate what you cannot see",
+      "html": "<p>Large parts of a containment are buried, embedded or covered. The rule is practical. When conditions in accessible areas suggest degradation nearby, the owner evaluates the hidden part. A failed moisture barrier with rust at the floor line is such a condition. So is groundwater leaking through a wall whose outer face is in soil.</p><p>An evaluation should state what was seen, how far it might extend, what evidence bounds it, and what would change the conclusion. Useful evidence includes a chipped-out inspection window at the floor, thickness readings just above the joint, core samples, groundwater chemistry, and the drain record. Silence is the usual fault. The report notes the damaged seal, notes its replacement, and never says what the steel beneath it looks like.</p>"
+    },
+    {
+      "heading": "Records, findings and honest limits",
+      "html": "<p>Number every containment zone and keep the numbers for the life of the plant. Each zone entry needs the examiner and qualification, date, lighting and distance, method, areas not examined with the reason, photographs with a scale and direction, and the disposition. For thickness work add instrument, probe, calibration block, temperature and grid location.</p><p>Raise findings the same day. A loose bolt, a torn seal or a pitted patch may need attention before the containment is closed, and the engineer needs time to decide. When a repair is made, take a fresh baseline before the coating goes on.</p><p>A visual exam gives no warning of corrosion behind sound paint. Spot thickness readings describe the spots. A leak rate test shows tightness on the day, not remaining wall. Structural acceptance belongs to the owner's engineer, and tendon, petrographic and embedded-metal questions belong to specialists. For the pressure boundary inside the building, go to the <a href=\"/techniques/asme-section-xi-isi-program-essentials\">Class 1 ISI planning article</a>. The line between checking documents and giving nuclear approval is set out in the <a href=\"/guides/nuclear-ndt-document-support-boundary\">document support boundary guide</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between IWE and IWL?",
+      "a": "IWE is the Section XI subsection for metal containments and liners. IWL is the one for concrete containments and their post-tensioning systems. A lined concrete containment needs both."
+    },
+    {
+      "q": "How often is IWL concrete examined?",
+      "a": "NUREG-2191 describes exams at one, three and five years after the structural integrity test and every five years after that. Confirm the schedule in your code edition, since later editions and approved alternatives may differ."
+    },
+    {
+      "q": "What liner wall loss needs evaluation?",
+      "a": "NUREG-2191 describes local loss greater than 10 per cent of nominal wall, or loss projected to exceed that before the next exam, as needing correction or acceptance by engineering evaluation."
+    },
+    {
+      "q": "Why does the moisture barrier matter so much?",
+      "a": "It seals the joint where steel disappears into the concrete floor. Once it fails, water sits against metal that cannot be seen, so its condition is the main clue to the condition of the steel below."
+    },
+    {
+      "q": "Can a drone or camera replace a close visual exam?",
+      "a": "It can help with the general exam if the resolution is proved at the working distance and the program allows it. Suspect areas still need closer access, sounding or measurement."
+    },
+    {
+      "q": "Is the spent fuel pool liner covered by IWE?",
+      "a": "No. It is a separate stainless liner, normally watched through leak-chase drains and water balance. Check the plant's own program and licensing documents for it."
+    }
+  ],
+  "related": [
+    "/techniques/asme-section-xi-isi-program-essentials",
+    "/techniques/steam-generator-tube-inspection-eddy-current-strategies",
+    "/regulatory"
+  ],
+  "references": [
+    {
+      "label": "NUREG-2191 ageing management program XI.S1, ASME Section XI, Subsection IWE (EPRI copy)",
+      "url": "https://lto.epri.com/2191_R0_XI.S1"
+    },
+    {
+      "label": "NUREG-2191 ageing management program XI.S2, ASME Section XI, Subsection IWL (EPRI copy)",
+      "url": "https://lto.epri.com/2191_R0_XI.S2"
+    },
+    {
+      "label": "NRC Information Notice 97-10: Liner Plate Corrosion in Concrete Containments",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/gen-comm/info-notices/1997/in97010.html"
+    },
+    {
+      "label": "10 CFR 50.55a, Codes and standards (Cornell LII copy)",
+      "url": "https://www.law.cornell.edu/cfr/text/10/50.55a"
+    }
+  ],
+  "queries": [
+    "iwe iwl containment inspection",
+    "containment liner corrosion inspection",
+    "iwl tendon surveillance",
+    "containment moisture barrier inspection"
+  ]
+}
