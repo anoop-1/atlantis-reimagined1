@@ -370,3 +370,15 @@
 }
 #root > header:not([class]) a, #prerender-veil > header:not([class]) a { color: inherit; text-decoration: none; }
 #root > header:not([class]) a:hover, #prerender-veil > header:not([class]) a:hover { color: hsl(var(--primary)); }
+
+/* Client strip (SectorsServed.tsx), 2026-12-25 */
+.client-strip { overflow: hidden; }
+.client-strip-track { display: flex; width: max-content; align-items: center; animation: client-strip-scroll 30s linear infinite; }
+.client-strip-track > li { flex-shrink: 0; margin-right: 4rem; }
+.client-strip:hover .client-strip-track { animation-play-state: paused; }
+@keyframes client-strip-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .client-strip-track { width: auto; flex-wrap: wrap; justify-content: center; row-gap: 1.5rem; animation: none; }
+  .client-strip-track > li { margin: 0 1.5rem; }
+  .client-strip-repeat { display: none; }
+}

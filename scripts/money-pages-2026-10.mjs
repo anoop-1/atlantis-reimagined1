@@ -23,7 +23,7 @@
  *
  * /erp           what you get → job flow → real screens → trailer → case story →
  *                USA/Canada plans → demo/quote CTA → enquiry form → configurator → FAQ
- * /consulting    what every engagement delivers → four paths → sectors served (no client names) →
+ * /consulting    what every engagement delivers → four paths → client strip and sectors served →
  *                worked SNT-TC-1A written-practice engagement → trailer → completed
  *                engagements → fit → CTA → FAQ → regions + state directory
  * Level III page outsourced / outside agency Level III H1 + intro, a query-verbatim
@@ -47,7 +47,8 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
 const load = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf-8'));
 const MP = load('src/data/money-pages-2026-10.json');
-const SECTORS = load('src/data/client-sectors-2026-10.json'); // 2026-10-12 (owner): no client names or logos
+const SECTORS = load('src/data/client-sectors-2026-10.json');
+const CLIENTS = load('src/data/client-logos.json'); // 2026-12-25 (owner): client strip is back
 const META = load('src/data/money-page-meta.json');
 const STORIES = load('src/data/case-stories-2026-10.json').stories;
 const SITE = 'https://atlantisndt.com';
@@ -182,6 +183,7 @@ function geoDirectory(body, family) {
 export function consultingMainHtml(geoHtml = '') {
   const c = MP.consulting;
   const g = c.engagement;
+  const clients = CLIENTS.items.map((x) => `<li>${x.logo ? `<img src="${href(x.logo)}" alt="${esc(x.name)} logo" width="${x.w}" height="${x.h}" loading="lazy" decoding="async">` : esc(x.name)}</li>`).join('');
   const sectors = SECTORS.items.map((x) => `<li>${esc(x)}</li>`).join('');
   const stories = c.stories.slugs.map(storyBy).filter(Boolean)
     .map((s) => `<li><a href="/case-studies/${s.slug}">${esc(storyTitle(s))}</a>. <strong>${esc(s.sector)}:</strong> ${esc(s.card)}</li>`).join('');
@@ -197,8 +199,10 @@ export function consultingMainHtml(geoHtml = '') {
       ${ul(c.delivers.items)}
     </section>${level3PathsHtml()}${consultingByCodeHtml()}
     <section id="client-logos" ${MONEY_MARKER}>
-      <h2>${esc(SECTORS.heading)}</h2>
-      <p>${esc(SECTORS.sub)}</p>
+      <h2>${esc(CLIENTS.heading)}</h2>
+      <p>${esc(CLIENTS.sub)}</p>
+      <ul>${clients}</ul>
+      <h3>${esc(SECTORS.heading)}</h3>
       <ul>${sectors}</ul>
     </section>
     <section id="${g.id}" ${MONEY_MARKER}>

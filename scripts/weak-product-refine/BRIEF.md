@@ -55,3 +55,9 @@ Your batch file lists existing pages: path, own words today, views, and the sear
 - Keep a page's comparison fair: say when the other product or method is the better choice, and describe competitors only by what their own site states.
 - If the page is an interactive tool, viewer, download page or quiz (check its React page in src/pages or the route table), skip it and report it: a rebuilt record would remove the tool.
 - Quality test before you finish each page: swap the place or product name in your head. If the page still reads true, it is a template: add the substance only this page can have, or say in the report that the page has none.
+
+Added 2026-12-30 (lessons of rounds 5 and 6):
+- Digital twin data import: say CSV only. Do not mention Excel uploads, REST integrations or PDF output for the twin.
+- Do not claim an offline app or offline drafts for any Atlantis software.
+- You have no web access. State a local fact (plant, owner, capacity, regulator name, rule number, date, interval) only if you are sure of it; a reviewer deletes every fact that a source does not confirm, so prefer fewer, safer facts and more practical working content (worked examples labelled as invented examples, checklists, decision tables, what to ask a vendor).
+- No incidents, no named clients, no language sections in other languages.
