@@ -9,28 +9,28 @@ const hub = {
   "items": [
     {
       "href": "/standards/engine-disk-bore-inspection-eddy-current-array",
-      "title": "Engine Disk Bore Inspection: Eddy Current Array in Aero Engines",
-      "description": "Practical guide for aerospace NDT inspectors: how to apply engine disk inspection in real inspection work, what auditors expect, and where most programs fa..."
+      "title": "Engine disk bore inspection with eddy current array",
+      "description": "How eddy current array is set up for an engine disk bore: skin depth, coverage, channel balance, edge blind zones, findings and what to record."
     },
     {
       "href": "/standards/fluorescent-penetrant-inspection-fpi-aerospace-process-control",
-      "title": "Fluorescent Penetrant Inspection (FPI) in Aerospace: Process Control That Works",
-      "description": "Fluorescent Penetrant Inspection (FPI) in Aerospace explained for aerospace NDT inspectors — covering FPI process control, common pitfalls, and the data yo..."
+      "title": "Fluorescent penetrant inspection process control for aerospace parts",
+      "description": "Aerospace fluorescent penetrant process control explained: cleaning, dwell, rinse, drying, developer time, daily checks and what to do when one fails."
     },
     {
       "href": "/standards/magnetic-particle-on-landing-gear-components",
-      "title": "Magnetic Particle Inspection on Landing Gear Components",
-      "description": "Practical guide for aerospace NDT inspectors: how to apply MPI landing gear in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "Magnetic particle testing on landing gear components",
+      "description": "How to plan magnetic particle testing on landing gear: overhaul sequence, field direction, chrome and grinding burns, hydrogen baking and records."
     },
     {
       "href": "/standards/nadcap-audit-readiness-aerospace-ndt-shop",
-      "title": "NADCAP Audit Readiness: A Checklist for the Aerospace NDT Shop",
-      "description": "A field-oriented walkthrough of NADCAP audit for aerospace NDT inspectors, with decision matrices, code references, and the documentation auditors actually..."
+      "title": "Nadcap audit readiness for an aerospace NDT shop",
+      "description": "Prepare an aerospace NDT shop for a Nadcap audit: AC7114 scope, self-audit timeline, job audits, calibration flow-down, NCR replies and records."
     },
     {
       "href": "/standards/nas-410-vs-en-4179-aerospace-certification-paths",
-      "title": "NAS 410 vs EN 4179: Two Aerospace NDT Certification Paths Compared",
-      "description": "Working notes for aerospace NDT inspectors on NAS 410: how to choose the technique, document the decision, and survive the next audit."
+      "title": "NAS 410 vs EN 4179: two routes to aerospace NDT approval",
+      "description": "NAS 410 and EN 4179 compared: who approves NDT personnel, the NANDTB route, current revisions, examinations, gaps in work and one written practice."
     }
   ]
 };

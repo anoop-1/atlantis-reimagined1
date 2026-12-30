@@ -1,0 +1,120 @@
+{
+ "site": "api-certification-guide",
+ "path": "/study/api-source-inspection-personnel-program-explained",
+ "title": "API Source Inspector Programs: SIFE, SIEE and SIRE Explained",
+ "description": "How the three API source inspector certificates differ: fixed equipment, electrical and rotating. Format, eligibility, inspection plans and report examples.",
+ "h1": "API source inspector programs: SIFE, SIEE and SIRE explained",
+ "summary": "API runs three source inspector certificates. SIFE covers fixed equipment, SIEE covers electrical equipment and SIRE covers rotating equipment. Each exam has 110 closed-book questions in 3.25 hours, at a test centre or with a remote proctor. SIFE and SIRE are open to people seeking experience. SIEE has education and experience conditions you must meet first.",
+ "offer": "training",
+ "handoff": "Bring in help when your purchase orders carry inspection requirements that nobody can turn into a workable plan. Training suits inspectors who know a shop floor but have never written a hold point or a nonconformance report.",
+ "sections": [
+  {
+   "heading": "Three certificates, one job",
+   "html": "<p>A source inspector checks equipment at the supplier’s works before it ships. The task is surveillance: does the supplier follow its own procedures, the purchase order and the named codes? The supplier still owns quality control. The inspector confirms and reports.</p><p>You may see the program called “SIPC” on older pages. The API site does not use that name. Search for the three codes below instead, or you may buy material for something else.</p><table><caption>The three programs side by side</caption><thead><tr><th>Code</th><th>Equipment</th><th>Who may apply</th><th>Document window seen</th></tr></thead><tbody><tr><td>SIFE</td><td>Vessels, piping, valves, structural items and similar fixed equipment</td><td>Anyone with, or seeking, industry experience</td><td>November 2025 to July 2027</td></tr><tr><td>SIEE</td><td>Motors, switchgear, cable and other electrical equipment</td><td>Applicants who meet an education and experience table</td><td>A set for August 2026, then November 2026 to July 2028</td></tr><tr><td>SIRE</td><td>Pumps, compressors, gears and other rotating equipment</td><td>Anyone with, or seeking, industry experience</td><td>November 2025 to July 2027</td></tr></tbody></table><p>Choose by the purchase orders you handle. A person who visits vessel shops nine days in ten should start with SIFE. Its report and planning habits transfer to the other two.</p>"
+  },
+  {
+   "heading": "What the exam day looks like",
+   "html": "<p>All three share one layout. There are 110 multiple-choice questions, of which 100 are scored and 10 are trial items. The time limit is 3.25 hours. That is 195 minutes, or about 1.8 minutes for each question.</p><p>Nothing may be brought in. Because there is no open-book half, the exam rewards recall and shop sense rather than table look-up. Long calculation chains are unlikely in that time, but basic dimensional and thickness arithmetic is fair game.</p><p>Remote proctoring remains available for these programs. If you use it, run the system check on the same computer, network and room that you will use on the day. An office firewall is a common cause of trouble.</p>"
+  },
+  {
+   "heading": "SIEE is the one with an entry gate",
+   "html": "<p>Read the electrical page before you plan anything. API asks for prequalification there. The table gives three routes from that page.</p><table><caption>Sample SIEE entry routes</caption><thead><tr><th>Education</th><th>Electrical experience</th></tr></thead><tbody><tr><td>High school diploma</td><td>5 years</td></tr><tr><td>Two-year electrical or electronic technology degree</td><td>3 years</td></tr><tr><td>Bachelor degree in electrical or electronic engineering</td><td>2 years</td></tr></tbody></table><p>Military service and certain API certificates can also count. The page explains how. Collect proof of your job duties early, since a title alone may not show electrical inspection work.</p>"
+  },
+  {
+   "heading": "How much inspection a purchase order needs",
+   "html": "<p>The SIFE study guide on the API site sets out five levels of effort. The level should follow risk: what happens if this item fails, how hard it is to make, and how well this supplier has performed.</p><table><caption>Five effort levels, with an example for each</caption><thead><tr><th>Level</th><th>What the inspector does</th><th>Example item</th></tr></thead><tbody><tr><td>None</td><td>Relies on the supplier and receiving checks</td><td>Standard gaskets from stock</td></tr><tr><td>Final only</td><td>One visit before shipment</td><td>Carbon steel spare valves</td></tr><tr><td>Intermediate</td><td>Attends chosen hold points and the final visit</td><td>Shell and tube exchanger in a common alloy</td></tr><tr><td>Advanced</td><td>Visits often, such as weekly</td><td>Heavy-wall reactor section</td></tr><tr><td>Resident</td><td>Stays in the shop full time</td><td>Large package with several critical vessels</td></tr></tbody></table><p>The example items are illustrative. A gasket for a severe service might deserve far more than none. Price is a poor guide, because a cheap part in the wrong alloy can stop a unit.</p>"
+  },
+  {
+   "heading": "From purchase order to inspection plan",
+   "html": "<p>The inspection and test plan, or ITP, lists each step, the document that governs it, and who attends. Three words need care. At a hold point, work stops until the inspector attends or releases it in writing. At a witness point, the supplier gives notice and may go on if nobody comes. At a review point, the inspector checks the record later. Purchase orders sometimes define these differently, so the order wins.</p><table><caption>Example extract of an ITP for a small pressure vessel</caption><thead><tr><th>Step</th><th>Governing document</th><th>Supplier</th><th>Source inspector</th></tr></thead><tbody><tr><td>Pre-inspection meeting</td><td>Purchase order</td><td>Attends</td><td>Attends</td></tr><tr><td>Material certificates against drawing</td><td>ASME Section II and the data sheet</td><td>Prepares</td><td>Review</td></tr><tr><td>Welding procedures and welder records</td><td>ASME Section IX</td><td>Prepares</td><td>Review</td></tr><tr><td>Nozzle fit-up before welding</td><td>Approved drawing</td><td>Checks</td><td>Witness</td></tr><tr><td>Alloy verification of welds and parts</td><td>API RP 578 and the order</td><td>Performs</td><td>Witness</td></tr><tr><td>Final weld examination records</td><td>ASME Sections V and VIII</td><td>Performs</td><td>Review</td></tr><tr><td>Pressure test</td><td>ASME Section VIII and test procedure</td><td>Performs</td><td>Hold</td></tr><tr><td>Dimensions, marking and packing</td><td>Drawing and shipping procedure</td><td>Performs</td><td>Hold</td></tr></tbody></table><p>Count the visits this creates. If nozzle fit-up and alloy checks can share a day, the extract needs four trips: the meeting, one combined visit, the pressure test and the release. Three might be possible if the pressure test and final dimensions fall together. Agree it at the meeting, not by email the night before.</p>"
+  },
+  {
+   "heading": "Dimensional checks you should be able to do in your head",
+   "html": "<p>Much of the job is comparing a measured value with a drawing. Practise it until it is quick.</p><h3>Example: ovality of a shell</h3><p>A shell ring has a nominal inside diameter of 60 in. You measure 60.20 in. at the widest point and 59.75 in. at the narrowest. The difference is 0.45 in. As a share of nominal, 0.45 ÷ 60 = 0.75 percent. Compare that with the tolerance on the drawing and in the construction code. Do not quote a limit from memory in your report.</p><h3>Example: coating thickness</h3><p>Three gauge readings make one spot. If they read 9.1, 10.4 and 9.9 mils, the spot average is 29.4 ÷ 3 = 9.8 mils. With a specified range of 8 to 12 mils the spot passes. One low reading inside a passing spot may still be acceptable under the coating standard, so check SSPC-PA 2 rather than guess.</p>"
+  },
+  {
+   "heading": "Writing a nonconformance report that gets closed",
+   "html": "<p>A nonconformance report, or NCR, records something that does not meet the order. The study guide lists what it should hold. The common failure is an opinion without a requirement. “Weld looks poor” cannot be closed. “Undercut measured at 1/16 in. on nozzle N3, exceeding the limit in the approved weld map” can.</p><table><caption>Example NCR content</caption><thead><tr><th>Field</th><th>Example entry</th></tr></thead><tbody><tr><td>Date and contract</td><td>12 March, order number and item tag</td></tr><tr><td>Item</td><td>Nozzle N3 on vessel V-101</td></tr><tr><td>Description</td><td>Orientation is 45 degrees; the drawing shows 135 degrees</td></tr><tr><td>Evidence</td><td>Two photographs with tape and match mark</td></tr><tr><td>Requirement</td><td>Approved general arrangement drawing, revision 3</td></tr><tr><td>Impact</td><td>Connecting pipe will not fit at site</td></tr><tr><td>Supplier proposal</td><td>Cut out and reinstall under the approved repair procedure</td></tr><tr><td>Decision</td><td>Accepted by the purchaser’s responsible engineer, with date</td></tr><tr><td>Close-out</td><td>Re-inspection result and examination records attached</td></tr></tbody></table><p>There are three usual outcomes: use as is, repair or rework, and scrap. The responsible engineer approves a deviation. The inspector does not, however small it seems. Go back afterwards and verify the fix.</p>"
+  },
+  {
+   "heading": "What to put in a visit report",
+   "html": "<ul><li>Date of visit, supplier, order number and equipment tag.</li><li>Purpose of the visit and people met.</li><li>Which plan step was covered, with the result.</li><li>Drawings, procedures and data sheets used, each with its revision.</li><li>Open actions, with an owner and a date.</li><li>NCR numbers raised, updated or closed.</li><li>Photographs with captions that say what the reader should notice.</li></ul><p>Write it the same day. Lead with the action the buyer must take. A manager reads the first four lines, and an auditor may read the rest years later.</p>"
+  },
+  {
+   "heading": "Study order for SIFE",
+   "html": "<p>The published study guide dates from 2015, so use it for method and the current effectivity sheet for document editions. API also publishes RP 588, a recommended practice for source inspection and quality surveillance of fixed equipment, first issued in 2019. Read it early because it describes the job itself.</p><ol><li>Read the current body of knowledge and mark each topic red, amber or green.</li><li>Read RP 588 and the study guide’s chapters on planning and reporting.</li><li>Learn how plate, pipe, forgings and castings are made, and one typical fault of each.</li><li>Revise welding with RP 577, then the parts of ASME Section IX about variables and records.</li><li>Revise examination methods: what each finds and what it misses.</li><li>Cover valves, flanges, pressure tests and coatings.</li><li>Finish with timed sets of 55 questions in 97 minutes, which is half an exam.</li></ol><p>Vessel inspectors have a head start on codes and a gap on manufacturing. Machinists have the opposite. Be honest in step one, and spend your time on red topics.</p>"
+  },
+  {
+   "heading": "Paperwork to read before the first visit",
+   "html": "<p>A visit starts at your desk. Two hours of reading can save a wasted trip, because many problems are visible in the documents.</p><table><caption>Pre-visit document review</caption><thead><tr><th>Document</th><th>Question to ask</th></tr></thead><tbody><tr><td>Purchase order and specifications</td><td>Which code edition and which extra requirements apply?</td></tr><tr><td>Approved drawings</td><td>Is the shop working to the same revision?</td></tr><tr><td>Welding procedures</td><td>Do the qualified thickness and material ranges cover the job?</td></tr><tr><td>Examination procedures</td><td>Were they accepted by the party the order names?</td></tr><tr><td>Supplier schedule</td><td>Do hold points fall on days when you can attend?</td></tr><tr><td>Past reports on this supplier</td><td>Which faults came back before?</td></tr></tbody></table><p>Example: the drawing calls for a 1.5 in. shell, and the welding procedure is qualified up to 1.25 in. That gap is found on paper in five minutes. Found after welding, it means a stopped job, a new qualification test and perhaps new welds.</p>"
+  },
+  {
+   "heading": "Situations the exam and the job both present",
+   "html": "<h3>The supplier has already closed the item</h3><p>You arrive for a witness step and find it done the day before. Ask when notice was sent. If notice was proper, review the record and note that you did not attend. If no notice was given, record that fact, because it is a departure from the plan. Then ask the buyer whether the step must be repeated.</p><h3>The shop manager asks you to accept a small deviation</h3><p>A flange face has a scratch, and the truck is waiting. You can measure it, photograph it and send it in. You cannot accept it. The engineer for the purchaser makes that decision, even when it delays loading by a day.</p><h3>A certificate looks wrong</h3><p>The heat number on the plate does not match the certificate. Stop the use of that plate until the match is proven. Alloy verification can tell you the type of material, but it does not restore lost traceability.</p><h3>You see unsafe work</h3><p>Leave the area, tell the supplier’s supervisor and tell your own coordinator. No inspection step is worth staying for. Record it separately from quality findings, so that neither gets buried.</p>"
+  },
+  {
+   "heading": "Renewal and what comes after",
+   "html": "<p>Each certificate lasts three years. The renewal window opens 90 days before expiry, and 90 days of grace follow. The program pages say employment is not verified at present, and they warn that a heavy workload is no excuse for missing the date. Set a calendar alarm rather than wait for an email.</p><p>A source inspector certificate does not make you an in-service inspector. For equipment already running, the relevant programs are 510, 570 and 653. Compare the first two in the <a href=\"/study/api-510-vs-api-570-which-cert-first\">API 510 and 570 guide</a>. If your shop visits involve heater or reactor linings, look at the <a href=\"/study/api-936-refractory-personnel-prep-real-syllabus\">refractory program</a> too.</p><p>Nor does it qualify you to carry out nondestructive testing or to approve design changes. Those limits protect you. Keep them visible in your reports.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which API source inspector exam should I take first?",
+   "a": "Take the one that matches your purchase orders. For most people working with vessels, piping and valves, that is SIFE."
+  },
+  {
+   "q": "Is any part of the SIFE exam open book?",
+   "a": "No. All 110 questions are closed book, and the same is true for SIEE and SIRE."
+  },
+  {
+   "q": "Can a new graduate sit SIFE?",
+   "a": "The program page admits people seeking industry experience, so a graduate can apply. Employers may still want supervised shop visits before sending you alone."
+  },
+  {
+   "q": "Does a source inspector sign the ASME data report?",
+   "a": "No. The manufacturer completes that form and the authorized inspector acts under the ASME system. A source inspector works for the purchaser and reviews the paperwork."
+  },
+  {
+   "q": "What is the difference between a hold point and a witness point?",
+   "a": "Work stops at a hold point until it is released. At a witness point the supplier gives notice and can usually continue if the inspector does not attend. Check the definitions in the order."
+  },
+  {
+   "q": "What does SIPC stand for?",
+   "a": "It is not a name API uses for these certificates on its site. The current program codes are SIFE, SIEE and SIRE."
+  }
+ ],
+ "related": [
+  "/study/api-936-refractory-personnel-prep-real-syllabus",
+  "/study/api-510-vs-api-570-which-cert-first",
+  "/guides/owner-inspector-examiner-engineering-handoff-records"
+ ],
+ "references": [
+  {
+   "label": "API SIFE certification page",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/apisife"
+  },
+  {
+   "label": "API SIEE certification page",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/apisiee"
+  },
+  {
+   "label": "API SIRE certification page",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/apisire"
+  },
+  {
+   "label": "API guide for source inspection of fixed equipment",
+   "url": "https://www.api.org/~/media/Files/Certification/ICP/ICP-Certification-Programs/SI_Suite_Documents/SIFE/SIFE_StudyGuide_English_Update-9-17-2015.pdf"
+  },
+  {
+   "label": "API RP 588 listing, BSI Knowledge",
+   "url": "https://knowledge.bsigroup.com/products/recommended-practice-for-source-inspection-and-quality-surveillance-of-fixed-equipment"
+  }
+ ],
+ "queries": [
+  "api source inspector certification",
+  "api sife exam",
+  "sife vs sire vs siee",
+  "source inspection hold point"
+ ],
+ "reviewed": "2026-12-30"
+}

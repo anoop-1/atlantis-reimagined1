@@ -1,0 +1,100 @@
+{
+ "site": "coating-inspection-guide",
+ "path": "/inspections/holiday-detection-low-voltage-vs-high-voltage",
+ "title": "Low- vs High-Voltage Holiday Detection: Setting the Test",
+ "description": "Choose wet sponge or spark testing for a coating on steel, work out the test voltage from film thickness, and see why older formulas give lower numbers.",
+ "h1": "Low-voltage or high-voltage holiday detection: choosing the test and setting the voltage",
+ "summary": "Use a low-voltage wet sponge detector on films up to about 20 mils (500 µm) and a high-voltage spark tester above that. For the spark test, calculate the voltage from the measured film thickness and the standard edition named in the contract. Current and older editions give very different voltages for the same film, so record which one was used.",
+ "offer": "inspection",
+ "handoff": "Bring in an independent coating inspector when the applicator and the owner disagree about the voltage, or when a lining will be closed up and cannot be tested again. Send the specification, the product data sheet and the thickness readings.",
+ "sections": [
+  {
+   "heading": "The answer for the inspector holding the detector",
+   "html": "<p>A holiday is a gap, pinhole, void or thin spot that lets current reach the steel. The test needs two things: a coating that insulates, and metal underneath that conducts. The detector completes a circuit through any gap and sounds an alarm.</p><p>Film thickness decides the method. ASTM D5162-24 describes Method A, a low-voltage wet sponge, and Method B, a high-voltage spark. The standard says the wet sponge is generally used on films up to 0.5 mm (20 mils) and the spark above that. A thin film can be damaged by high voltage, so a spark test on one is an exception that needs a reason.</p><table><caption>Which detector for which film</caption><thead><tr><th>Measured dry film</th><th>Usual choice</th><th>What to settle first</th></tr></thead><tbody><tr><td>Below 10 mils (0.25 mm)</td><td>Wet sponge</td><td>Whether a pinhole test is specified at all on a film this thin</td></tr><tr><td>10 to 20 mils (0.25 to 0.5 mm)</td><td>Wet sponge; spark only by agreement</td><td>Calculated voltage, detector accuracy, and the coating manufacturer’s written approval</td></tr><tr><td>Above 20 mils (0.5 mm)</td><td>High-voltage spark</td><td>Standard edition, voltage, cure and electrode type</td></tr><tr><td>Any thickness with zinc or aluminium flake pigment</td><td>Neither</td><td>The film conducts, so another quality check is needed</td></tr></tbody></table>"
+  },
+  {
+   "heading": "What each instrument can and cannot see",
+   "html": "<h3>Wet sponge</h3><p>The sponge is wetted with tap water, usually with a little wetting agent if the coating supplier allows it. A common instrument supply is 67.5 volts, although other low voltages are sold. Water has to run into the pinhole and touch the steel before the alarm sounds. A detector reacts when circuit resistance falls below a set value, often quoted as 80 or 90 kilohms.</p><p>That explains the main limit. A thin spot with no opening does not carry water to the metal, so the sponge passes over it in silence. A very deep, narrow pore in a thick lining may also fail to fill.</p><h3>Spark tester</h3><p>The spark tester uses air as part of the circuit. The voltage must be high enough to jump the air gap in a void as deep as the coating. It can therefore find a pore that never gets wet. It can also break through film that is much thinner than intended, which counts as a finding, and through good film if the setting is too high, which counts as damage.</p><p>Neither instrument measures adhesion, cure, thickness or cleanliness. Passing a continuity test means only that no current path was found on the surface that was actually swept.</p>"
+  },
+  {
+   "heading": "Why two inspectors get two different voltages",
+   "html": "<p>Voltage rules for spark testing have been rewritten in recent editions. ASTM G62-23, AMPP SP0188-2024, ASTM D5162-24 and ISO 29601:2026 belong to the newer group. According to a published summary by the gauge maker DeFelsko, the updated method first estimates the voltage that breaks down air across the thickness of the film, then adds a margin.</p><p><strong>Thickness d in mils:</strong> breakdown voltage = 170 + 63d + 293√d. <strong>Thickness d in micrometres:</strong> breakdown voltage = 170 + 2.48d + 58√d. <strong>Test voltage</strong> = 1,500 + 1.5 × breakdown voltage.</p><table><caption>Test voltage by the updated method beside older rules (calculated here, rounded)</caption><thead><tr><th>Film</th><th>Updated method</th><th>100 volts per mil</th><th>Older square-root formula</th></tr></thead><tbody><tr><td>16 mils (406 µm)</td><td>5.0 kV</td><td>1.6 kV</td><td>2.1 kV</td></tr><tr><td>20 mils (508 µm)</td><td>5.6 kV</td><td>2.0 kV</td><td>2.3 kV</td></tr><tr><td>30 mils (762 µm)</td><td>7.0 kV</td><td>3.0 kV</td><td>2.9 kV</td></tr><tr><td>40 mils (1,016 µm)</td><td>8.3 kV</td><td>4.0 kV</td><td>3.3 kV</td></tr><tr><td>60 mils (1,524 µm)</td><td>10.8 kV</td><td>6.0 kV</td><td>9.7 kV</td></tr><tr><td>100 mils (2,540 µm)</td><td>15.6 kV</td><td>10.0 kV</td><td>12.5 kV</td></tr></tbody></table><p>The last column uses 525√d up to 40 mils and 1,250√d above it, a pair of formulas found in many older procedures. The biggest shortfall is on thinner films. At 20 mils the old settings may be too weak to jump the gap through a full-depth pore, so a quiet test could have missed real defects.</p><p>The contract decides which rule applies. If it invokes a dated edition, use that edition unless the parties agree in writing to change. If it only says “to the latest edition”, get the engineer to confirm which document that means before the first sweep.</p>"
+  },
+  {
+   "heading": "Worked example: a tank lining with uneven thickness",
+   "html": "<p><strong>Example.</strong> The figures are illustrative. A tank floor lining is specified at 40 mils. Thickness readings on three areas give averages of 41, 39 and 24 mils. The lowest single reading in the third area is 14 mils.</p><ol><li>At 40 mils the updated method gives 8.3 kV. The first two areas can be tested near that setting.</li><li>Suppose the same 8.3 kV electrode is dragged over the 14 mil spot. The stress there is 8,300 ÷ 14, or about 593 volts per mil.</li><li>Many polymer coatings have a dielectric strength above about 500 volts per mil, but that is not a margin to rely on. The thin spot could be punctured by the test itself.</li><li>The inspector stops and reports the low thickness first. It is already a nonconformance, whatever the holiday test says.</li><li>After the applicator builds the film and it cures, the area is measured again. A new voltage is calculated from the new readings.</li></ol><p>Order matters here: thickness survey, then repair of low film, then holiday test. Testing first turns a thickness fault into a row of burn marks and an argument about who caused them.</p>"
+  },
+  {
+   "heading": "Checks to finish before the first sweep",
+   "html": "<ul><li><strong>Cure.</strong> Solvent left in the film can conduct or ignite. Confirm cure by the test and time in the product data sheet.</li><li><strong>Dry, clean surface for spark testing.</strong> Damp film and salt dust let current creep sideways to an edge and give false alarms.</li><li><strong>Maximum voltage.</strong> Ask the coating manufacturer for a written upper limit for that product at that thickness.</li><li><strong>Return connection.</strong> Clip to bare steel and prove the path by triggering the alarm on a known holiday or bare spot.</li><li><strong>Electrode voltage under load.</strong> Read it with a suitable voltmeter while the electrode rests on sound film. The dial alone is not proof.</li><li><strong>Acceptance rule.</strong> ASTM D5162-24 expects the allowable number of discontinuities to be agreed beforehand.</li></ul><p>High voltage near solvent vapour is an ignition source. Confined spaces need gas testing, ventilation and a permit that names the spark tester as an ignition source. People with pacemakers or other implanted devices should not use or stand near the equipment unless their doctor and the site agree.</p>"
+  },
+  {
+   "heading": "Shapes that defeat a flat electrode",
+   "html": "<p>Most missed holidays are not in the middle of a plate. They sit where film pulls thin and where the brush skips.</p><table><caption>Where to slow down</caption><thead><tr><th>Feature</th><th>Problem</th><th>What helps</th></tr></thead><tbody><tr><td>Sharp edges and cut-outs</td><td>Wet film draws back and leaves a thin line</td><td>Pass the electrode along the edge, then across it</td></tr><tr><td>Weld toes and spatter</td><td>A stiff rubber blade bridges the hollow</td><td>Use a wire brush electrode with short strokes</td></tr><tr><td>Inside corners and nozzles</td><td>The tool cannot reach the root</td><td>Choose a shaped or smaller electrode</td></tr><tr><td>Pipe with a rolling spring</td><td>The coil lifts off at bends and coating steps</td><td>Pick the spring for the coated diameter and watch that it stays in contact</td></tr></tbody></table><p>Return to the 14 mil spot as an example. Air at that gap breaks down at roughly 2,150 volts under the current formula, and the matching test setting is about 4,700 volts. If the brush rides one millimetre clear of the steel, the extra air alone is nearly 40 mils, and that setting may no longer find a bare pinhole. Contact matters as much as the dial.</p><p>Damp film and salt dust can carry current across the surface and set off false alarms. Dry and wipe the area, then repeat the pass before marking a defect.</p>"
+  },
+  {
+   "heading": "Moving the electrode so the test means something",
+   "html": "<p>Speed is the easiest thing to get wrong late in a shift. Industry guidance commonly gives about one foot per second (0.3 m/s) as the upper speed for a wet sponge wand. Two passes over each area help the water find its way in. Wring the sponge so water does not run ahead; a wet trail can signal a holiday several inches away from where it really is.</p><p>With the spark tester, keep the electrode moving and in contact. An electrode left still can burn the film. A brush suits flat plate, a rolling spring suits pipe, and a conductive rubber blade suits smooth lining. Weld caps, bolt heads and inside corners need a small brush, because a wide one bridges over them.</p><p>Mark each alarm as it happens with chalk or a marker that the repair coat can cover. Do not wait until the end of the pass. Recheck the instrument at the start and end of each work period and whenever the electrode, cable or area changes.</p>"
+  },
+  {
+   "heading": "Dealing with an alarm",
+   "html": "<table><caption>From alarm to closed repair</caption><thead><tr><th>Observation</th><th>Likely meaning</th><th>Next step</th></tr></thead><tbody><tr><td>Single sharp spark, repeatable at one point</td><td>Pinhole or void</td><td>Mark, photograph with scale, repair to the approved procedure</td></tr><tr><td>Line of alarms along a weld toe</td><td>Film pulled away from the edge</td><td>Check thickness along the weld; review stripe coating</td></tr><tr><td>Alarm across a wide patch with no visible spark</td><td>Moisture, salt or uncured film</td><td>Clean, dry, confirm cure and retest</td></tr><tr><td>Alarms rise as the area gets thinner</td><td>Voltage set for thicker film</td><td>Stop, map thickness, recalculate</td></tr><tr><td>No alarm anywhere, including on bare metal</td><td>Broken return path or flat battery</td><td>Void the results since the last good check</td></tr></tbody></table><p>After repair, let the patch cure and test the patch and its overlap. Avoid spark testing the whole surface again just because a few spots were mended. Repeated high-voltage exposure is hard on the film and adds nothing. Coatings already in immersion service may hold water, so ask the supplier before any spark test on old lining.</p>"
+  },
+  {
+   "heading": "What to write in the test record",
+   "html": "<p>Another inspector should be able to repeat the test from the record alone. Include:</p><ul><li>structure, area boundaries and a sketch with holidays numbered</li><li>coating product, coats, cure check and date of last coat</li><li>thickness readings used for the calculation, with the lowest reading shown</li><li>standard and edition, formula, calculated voltage and measured electrode voltage</li><li>detector and electrode type, serial numbers and calibration status</li><li>proof checks on a known holiday, with times</li><li>number of holidays found, repaired and retested, and any area not reached</li></ul><p>Give the untested areas their own line. A nozzle neck behind scaffolding that nobody reached is useful information; a tidy form that hides it is not. The <a href=\"/guides/coating-inspection-report-scope\">report scope guide</a> shows where these items sit in a full coating report, and <a href=\"/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment\">the blistering and disbondment article</a> explains what missed holidays can lead to in service.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a holiday test be done on inorganic zinc or aluminium-flake coatings?",
+   "a": "Not usefully. The pigment conducts, so the detector can signal across sound film. Check thickness, appearance and adhesion instead, and test after the insulating topcoats only if the manufacturer supports it."
+  },
+  {
+   "q": "Is a higher voltage always safer because it finds more?",
+   "a": "No. Too high a setting can puncture sound film and create the defect it was meant to find. Calculate from measured thickness and stay below the manufacturer’s limit."
+  },
+  {
+   "q": "Should each coat be tested?",
+   "a": "The specification decides. Many call for one test after the final coat. Testing earlier can leave wetting agent on the surface, so intermediate tests need the coating supplier’s agreement and a rinse."
+  },
+  {
+   "q": "Does concrete need a different method?",
+   "a": "Yes. Concrete is a poor and variable conductor, and ASTM D5162 points to ASTM D4787 for linings on concrete. Check the moisture and the return connection with extra care."
+  },
+  {
+   "q": "How many holidays are acceptable?",
+   "a": "There is no universal number. Immersion linings often allow none after repair, while other work may set a count per area. The figure should be in the contract before testing begins."
+  },
+  {
+   "q": "What if the specification only says 100 volts per mil?",
+   "a": "Follow it as the contract requirement, but raise a query. Current methods give higher voltages at every thickness in the table above, and the gap matters most on films under about 50 mils, so the engineer may want to revise the instruction."
+  }
+ ],
+ "related": [
+  "/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment",
+  "/guides/coating-hold-point-evidence-and-open-observations",
+  "/tools/coating-inspection-report-scope"
+ ],
+ "references": [
+  {
+   "label": "ASTM D5162-24, discontinuity testing of nonconductive coatings on metal",
+   "url": "https://store.astm.org/d5162-24.html"
+  },
+  {
+   "label": "DeFelsko: selecting the voltage for high-voltage holiday detection",
+   "url": "https://www.defelsko.com/resources/how-to-select-the-correct-voltage-for-high-voltage-holiday-detection"
+  },
+  {
+   "label": "KTA-Tator: holiday detection practice notes",
+   "url": "https://kta.com/?p=4106"
+  }
+ ],
+ "queries": [
+  "low voltage vs high voltage holiday detection",
+  "holiday detection voltage calculation",
+  "wet sponge holiday test thickness limit",
+  "spark test voltage coating mils"
+ ],
+ "reviewed": "2026-12-30"
+}

@@ -12,7 +12,7 @@ export const resources = [
   },
   {
     "href": "/practices/additive-manufactured-parts-ndt-cap-cct-vs-ut",
-    "title": "Additive Manufactured Parts NDT: CT vs UT vs PAUT for AM Inspection",
+    "title": "NDT of Additive Manufactured Metal Parts: When CT, UT or Phased Array Fits",
     "group": "Subject resources"
   },
   {
@@ -32,22 +32,22 @@ export const resources = [
   },
   {
     "href": "/practices/magnetic-particle-on-castings-fluorescent-vs-dry",
-    "title": "Casting Inspection — RT, UT & VT for Sand, Investment & Die Castings",
+    "title": "Magnetic Particle Testing of Castings: Choosing Wet Fluorescent or Dry Powder",
     "group": "Subject resources"
   },
   {
     "href": "/practices/first-article-inspection-fai-with-ndt-integration",
-    "title": "First Article Inspection (FAI) With NDT Integration",
+    "title": "First Article Inspection With NDT Built In",
     "group": "Subject resources"
   },
   {
     "href": "/practices/phased-array-ut-on-thick-wall-monobloc-forgings",
-    "title": "Forging NDT — Ultrasonic Testing for Forged Components",
+    "title": "Phased Array Ultrasonic Testing of Thick-Wall Monobloc Forgings",
     "group": "Subject resources"
   },
   {
     "href": "/practices/inline-ut-on-tube-mills-defect-detection",
-    "title": "In-Process Quality Control vs Final NDT: Where to Spend the Budget",
+    "title": "Inline Ultrasonic Testing on Tube Mills: What It Catches, What It Misses",
     "group": "Subject resources"
   },
   {

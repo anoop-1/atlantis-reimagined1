@@ -1,0 +1,116 @@
+{
+ "site": "api-certification-guide",
+ "path": "/study/api-936-refractory-personnel-prep-real-syllabus",
+ "title": "API 936 Refractory Exam: Syllabus, Format and Study Plan",
+ "description": "What the API 936 refractory personnel exam covers, taken from the published body of knowledge: format, documents, lab tests, worked calculations and a plan.",
+ "h1": "API 936 refractory personnel exam: what is really on the syllabus",
+ "summary": "The API 936 exam has 85 multiple-choice questions, is closed book and lasts 3.25 hours. The April 2025 body of knowledge groups the content into roles, laboratory testing, materials and installation, and inspection. It now names brick and fibre lining documents as well as API 936 itself, so older notes on castables alone leave gaps.",
+ "offer": "training",
+ "handoff": "Ask for help if you have never watched mixing, gunning or dry-out, because the closed-book questions assume you can picture them. A course can teach the documents, but a day beside a refractory crew teaches the sequence.",
+ "sections": [
+  {
+   "heading": "The exam in brief",
+   "html": "<p>API 936 certifies people who inspect refractory linings. These are the heat-resisting linings inside fired heaters, reactors, transfer lines and similar equipment. You do not need to hold another API certificate. The program page opens the exam to anyone who has, or is seeking, experience in the petroleum and petrochemical industries.</p><table><caption>Format of the 936 exam</caption><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody><tr><td>Questions</td><td>85 in total, 75 of them scored</td></tr><tr><td>Trial questions</td><td>10, mixed in and not marked</td></tr><tr><td>Time</td><td>3.25 hours, or 195 minutes</td></tr><tr><td>Average time per question</td><td>195 ÷ 85 = about 2.3 minutes</td></tr><tr><td>Books</td><td>None allowed</td></tr><tr><td>Where</td><td>Test centre, or online with a remote proctor</td></tr><tr><td>Term</td><td>Three years</td></tr></tbody></table><p>Results are reported as a scaled score. API adjusts for small differences between exam versions, so a raw count of correct answers from a friend tells you nothing useful.</p>"
+  },
+  {
+   "heading": "Which documents the questions come from",
+   "html": "<p>The effectivity sheet names the editions in force for your window. The set seen for this guide runs from April 2025 to December 2026. If you sit in 2027, download the new sheet first, because an edition can change between windows.</p><table><caption>Documents named in the April 2025 body of knowledge</caption><thead><tr><th>Document</th><th>What to take from it</th></tr></thead><tbody><tr><td>API 936</td><td>Quality control for monolithic linings: the core of the exam</td></tr><tr><td>API 975</td><td>Brick lining systems</td></tr><tr><td>API 976</td><td>Fibre lining systems, made from alkaline earth silicate or refractory ceramic fibre</td></tr><tr><td>ASTM C113</td><td>Reheat change of refractory brick</td></tr><tr><td>ASTM C133</td><td>Cold crushing strength and modulus of rupture</td></tr><tr><td>ASTM C181</td><td>Workability index of plastics</td></tr><tr><td>ASTM C704</td><td>Abrasion resistance at room temperature</td></tr></tbody></table><p>The brick and fibre documents are the parts most often missing from old course folders. If your notes describe only castables, set aside a full week for the other two.</p>"
+  },
+  {
+   "heading": "Category one: who does what",
+   "html": "<p>The first category covers duties. API 936 separates the owner, the inspector, the contractor and the material manufacturer. Many questions turn on that split. Who writes the execution details? Who approves a change? Who keeps the test records? Who may stop the work?</p><p>Build a table with those four parties across the top. Down the side, list each action as you read Sections 5 and 6. Use the exact verb from the standard. “Prepares”, “reviews” and “approves” are three different duties, and wrong answers are usually built by swapping them.</p><p>Pay attention to qualification. The standard asks for the material, the applicator and the equipment to be proven before production work starts. Know the order of those steps.</p>"
+  },
+  {
+   "heading": "Category two: laboratory testing",
+   "html": "<p>Section 8 of API 936 is the base. The ASTM methods sit behind it. You must know what each test measures, what the specimen looks like and what result is reported. Practise the arithmetic, even though most questions will ask about meaning.</p><p>The values below are examples only. Take specimen sizes and limits from the edition on your sheet.</p><h3>Example: cold crushing strength</h3><p>A cube with a 2 in. by 2 in. loaded face fails at 14,000 lbf. The area is 4 in². Strength is 14,000 ÷ 4 = 3,500 psi.</p><h3>Example: modulus of rupture</h3><p>A 2 in. by 2 in. bar rests on supports 7 in. apart and breaks under a centre load of 800 lbf. The formula is 3PL ÷ 2bd². The top line is 3 × 800 × 7 = 16,800. The bottom line is 2 × 2 × 2² = 16. The result is 1,050 psi.</p><h3>Example: permanent linear change</h3><p>A bar measures 9.000 in. before firing and 8.985 in. after. The change is −0.015 ÷ 9.000 = −0.17 percent. The minus sign matters, because it means shrinkage.</p><h3>Example: abrasion loss</h3><p>A plate loses 14.3 g in the blast test and has a bulk density of 2.2 g/cm³. Volume loss is 14.3 ÷ 2.2 = 6.5 cm³. A lower number is a better result, unlike the two strength tests.</p>"
+  },
+  {
+   "heading": "Category three: materials and installation",
+   "html": "<p>This category follows the job in order: receipt, storage, anchors, mixing, placing and sampling. Learn it as a sequence. API 936 gives separate rules for gunning, casting, and ramming or hand packing. Section 9 also sets the controls on water, activator and temperature.</p><table><caption>Placement methods and what an inspector watches</caption><thead><tr><th>Method</th><th>Typical risk</th><th>What you look for</th></tr></thead><tbody><tr><td>Gunning</td><td>Rebound trapped in the lining, laminations</td><td>Clean cut-back edges, full thickness in one pass, steady nozzle work</td></tr><tr><td>Casting</td><td>Voids behind anchors, segregation</td><td>Form tightness, vibration, water within the stated range</td></tr><tr><td>Ramming or hand packing</td><td>Poor bond between layers</td><td>Fresh material, roughened joints, tight fill around anchors</td></tr><tr><td>Brick</td><td>Uneven joints, no room to expand</td><td>Joint thickness, bonding pattern, expansion gaps</td></tr><tr><td>Fibre</td><td>Gaps after shrinkage</td><td>Compression between modules, correct studs and overlap</td></tr></tbody></table><p>Water is a favourite subject because it is easy to get wrong on site. Example: a castable data sheet allows 5.5 percent water by weight. A batch of four 25 kg bags weighs 100 kg, so it takes 5.5 kg of water. Adding one extra litre brings the figure to 6.5 percent. The mix will flow better and the strength will drop.</p><p>Anchors deserve an hour of their own. Read the parts on material, spacing, layout, welding and testing together, and sketch one wall with its anchor pattern.</p>"
+  },
+  {
+   "heading": "Category four: inspection and quality control",
+   "html": "<p>The last category covers test panels, mock-ups, monitoring during work, repairs, curing and dry-out. Expect questions that place you on site and ask for the next correct step.</p><ol><li>Confirm the installer and equipment were qualified on a panel or mock-up that matches the job.</li><li>Check that storage kept the bags dry and within shelf life.</li><li>Record mixing water, temperatures and times for each batch.</li><li>Take as-installed samples at the rate the standard and job specification require.</li><li>Sound the finished lining with a hammer and mark hollow areas.</li><li>Measure cracks and compare them with the job limits.</li><li>Approve the cure before anyone starts heating.</li></ol><p>Repairs need care. The size and depth of a cut-out, the number of anchors exposed and the edge shape all have rules. Read the repair rules in API 936 twice.</p>"
+  },
+  {
+   "heading": "Reading a dry-out schedule",
+   "html": "<p>Dry-out removes water slowly so that steam does not burst the lining. Section 10 of API 936 sets the approach, and the job schedule comes from the owner or the manufacturer. You will not be asked to invent one. You may be asked to spot a mistake in one.</p><p>Example with made-up rates: a 5 in. lining starts at 70 °F. The schedule heats at 50 °F per hour to 250 °F and then holds one hour per inch. The ramp takes 180 ÷ 50 = 3.6 hours. The hold takes 5 hours. The first stage therefore ends 8.6 hours after the burners start.</p><p>Now ask the site questions. Where are the thermocouples? Is the control reading gas or lining temperature? What happens if a burner trips? A good answer holds or slows the heating. It never catches up by heating faster.</p>"
+  },
+  {
+   "heading": "A ten-week study plan",
+   "html": "<p>This example assumes six hours a week, or 60 hours in total. The body of knowledge gives no question weights by category, so do not trust any source that claims exact percentages.</p><table><caption>Example ten-week plan for API 936</caption><thead><tr><th>Week</th><th>Work</th><th>Proof you are ready to move on</th></tr></thead><tbody><tr><td>1</td><td>Read API 936 straight through</td><td>You can name its sections in order</td></tr><tr><td>2</td><td>Roles and qualification steps</td><td>Duty table filled in without looking</td></tr><tr><td>3</td><td>Laboratory tests</td><td>Each test explained in two sentences</td></tr><tr><td>4</td><td>Material types, storage, anchors</td><td>Labelled sketch of an anchored wall</td></tr><tr><td>5</td><td>Gunning, casting, ramming</td><td>Three fault lists written from memory</td></tr><tr><td>6</td><td>API 975 brick</td><td>Joint and expansion rules recalled</td></tr><tr><td>7</td><td>API 976 fibre</td><td>Module and stud checks recalled</td></tr><tr><td>8</td><td>Sampling, repair, cure, dry-out</td><td>One full site sequence written out</td></tr><tr><td>9</td><td>Two timed papers of 85 questions</td><td>Finished inside 195 minutes</td></tr><tr><td>10</td><td>Error log only, then rest</td><td>No topic missed twice</td></tr></tbody></table><p>Closed book changes how you study. Write short recall cards for numbers, such as sample counts and temperature limits, and test yourself every other day.</p>"
+  },
+  {
+   "heading": "Keeping the certificate",
+   "html": "<p>The 936 certificate renews every three years. You can apply from 90 days before it expires, and a 90-day grace period follows. API does not verify employment for this program. That differs from the vessel, piping and tank inspector programs.</p><p>Every second renewal, at year six, includes a web quiz. It has 25 open-book questions and a four-hour limit, with up to three pauses. Fail it twice and you must take the full exam again. The quiz draws on what changed in the documents, so keep your copies current. The <a href=\"/study/api-icp-recertification-2-cycle-cycle\">recertification guide</a> compares the programs.</p>"
+  },
+  {
+   "heading": "Practice questions in the style of the syllabus",
+   "html": "<p>These were written for this page. They are not API questions. Cover the answers and explain your choice aloud.</p><h3>A panel fails</h3><p>A gunned test panel gives low crushing strength, and the nozzle operator wants to start production while a second panel cures. What should the inspector do? Hold production by that operator and material until the qualification rules are met. The purpose of the panel is to prove the combination first.</p><h3>Hollow sound near an anchor</h3><p>A hammer survey finds a dull area about the size of a hand. What comes next? Mark it, record its size and place, and compare it with the repair criteria. Do not order a cut-out by instinct, and do not ignore it because the surface looks sound.</p><h3>Bags with hard lumps</h3><p>Several bags have lumps that do not crumble in the hand. Likely cause? Moisture reached the cement during storage. Set the bags aside, check the rest of the pallet and look at the storage area.</p><h3>Two results that disagree</h3><p>Strength is high, but shrinkage after firing is outside the limit. Can the good result cancel the bad one? No. Each property has its own acceptance limit, and the material must meet all of them.</p>"
+  },
+  {
+   "heading": "Terms that are easy to mix up",
+   "html": "<table><caption>Pairs of terms and how to separate them</caption><thead><tr><th>Pair</th><th>The difference</th></tr></thead><tbody><tr><td>Curing and dry-out</td><td>Curing lets the binder gain strength while damp. Dry-out then removes water with heat</td></tr><tr><td>Gunning and shotcreting</td><td>Dry material meets water at the nozzle in gunning. Shotcrete is already wet when pumped</td></tr><tr><td>Castable and plastic</td><td>A castable is mixed with water on site. A plastic arrives ready to ram</td></tr><tr><td>Modulus of rupture and crushing strength</td><td>The first bends a bar. The second squeezes a block</td></tr><tr><td>Rebound and lamination</td><td>Rebound is material that bounces off. A lamination is a weak layer inside the lining</td></tr><tr><td>Reheat change and thermal expansion</td><td>Reheat change remains after cooling. Expansion goes away</td></tr></tbody></table><p>Make your own version with a sketch beside each pair. A picture of the specimen or the fault is quicker to recall than a definition.</p><p>Watch the units too. Densities appear in pounds per cubic foot or kilograms per cubic metre. One gram per cubic centimetre is about 62.4 pounds per cubic foot, so a castable at 2.2 g/cm³ is near 137 lb/ft³. If an answer looks sixty times too large, the unit is the reason.</p>"
+  },
+  {
+   "heading": "Limits of the certificate",
+   "html": "<p>Passing shows that you know the documents. It does not show that you can judge a lining alone. An employer or client may still ask for supervised jobs, references or product training from a manufacturer.</p><p>It is also not a design qualification. Lining thickness, anchor alloy and heat loss belong to the designer. When a repair changes any of these, send it back to the responsible engineer.</p><p>People who inspect at supplier shops may find the <a href=\"/study/api-source-inspection-personnel-program-explained\">source inspector programs</a> a better fit. More exam guides are listed in the <a href=\"/study\">study section</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is API 936 open book?",
+   "a": "No. The whole exam is closed book, and no reference material is allowed in the room or on your desk at home."
+  },
+  {
+   "q": "Do I need refractory experience to apply?",
+   "a": "The program page accepts people who have or are seeking industry experience. In practice, time on site makes the installation questions far easier."
+  },
+  {
+   "q": "Can I take the 936 exam at home?",
+   "a": "Yes. API still lists 936 among the exams offered with remote proctoring, as well as at test centres."
+  },
+  {
+   "q": "Does the exam include brick linings?",
+   "a": "Yes. The April 2025 body of knowledge names API 975 for brick systems and API 976 for fibre systems."
+  },
+  {
+   "q": "How many questions come from each section?",
+   "a": "API does not publish weights in the document reviewed. Study all four categories, and give extra time to the ones you have not seen on site."
+  },
+  {
+   "q": "Which editions should I study for 2027?",
+   "a": "Use the effectivity sheet for your exam date. The one reviewed here stops at December 2026."
+  }
+ ],
+ "related": [
+  "/study",
+  "/study/api-icp-recertification-2-cycle-cycle",
+  "/study/api-source-inspection-personnel-program-explained"
+ ],
+ "references": [
+  {
+   "label": "API 936 certification page",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api936"
+  },
+  {
+   "label": "API 936 body of knowledge, April 2025",
+   "url": "https://www.api.org/-/media/files/certification/icp/icp-certification-programs/936/936_bok_april2025_final.pdf"
+  },
+  {
+   "label": "API certification program updates",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/program-updates"
+  },
+  {
+   "label": "API certification policies",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/policies"
+  }
+ ],
+ "queries": [
+  "api 936 exam",
+  "api 936 refractory certification",
+  "api 936 body of knowledge",
+  "refractory inspector certification"
+ ],
+ "reviewed": "2026-12-30"
+}

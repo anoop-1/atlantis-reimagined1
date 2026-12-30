@@ -1,0 +1,108 @@
+{
+ "site": "aerospace-ndt-standards",
+ "path": "/standards/nadcap-audit-readiness-aerospace-ndt-shop",
+ "title": "Nadcap Audit Readiness for an Aerospace NDT Shop",
+ "description": "Prepare an aerospace NDT shop for a Nadcap audit: AC7114 scope, self-audit timeline, job audits, calibration flow-down, NCR replies and records.",
+ "h1": "Nadcap audit readiness for an aerospace NDT shop",
+ "summary": "An NDT shop is ready for Nadcap when any live job can be traced from purchase order to signed report, and its inspectors can demonstrate every process check. Start about six months ahead with the current AC7114 checklists, attach evidence to each self-audit answer, fix gaps early, and rehearse job audits on production parts.",
+ "offer": "consulting",
+ "handoff": "A practice job audit by an outside Level III, working from the current checklists and three real jobs, can show which links are unclear while there is still time to correct them.",
+ "related": [
+  "/standards/nas-410-vs-en-4179-aerospace-certification-paths",
+  "/standards/fluorescent-penetrant-inspection-fpi-aerospace-process-control",
+  "/blog/what-nadcap-auditors-look-at-before-they-look-at-your-technique",
+  "/guides/customer-supplement-flowdown-job-pack-traceability"
+ ],
+ "references": [
+  {
+   "label": "JAQG list of Nadcap audit criteria, June 2026",
+   "url": "https://jaqg.sjac.or.jp/document/2026/AC%20List_20260623.pdf"
+  },
+  {
+   "label": "Boeing Suppliers, Nadcap frequently asked questions",
+   "url": "https://www.boeingsuppliers.com/nadcap/nadcap_faq.htm"
+  },
+  {
+   "label": "Quality Magazine, Nadcap NDT special process audits",
+   "url": "https://qualitymag.com/articles/96140-nadcap-nondestructive-testing-special-process-audits-a-perspective"
+  },
+  {
+   "label": "Products Finishing, common pitfalls of a Nadcap audit",
+   "url": "https://pfonline.com/articles/how-to-avoid-the-common-pitfalls-of-a-nadcap-audit"
+  }
+ ],
+ "queries": [
+  "nadcap ndt audit preparation",
+  "ac7114 checklist",
+  "nadcap self audit ndt"
+ ],
+ "sections": [
+  {
+   "heading": "What readiness means for an NDT shop",
+   "html": "<p>A shop is ready for a Nadcap NDT audit when an auditor can pick any open job and follow it from the purchase order to the signed report without finding a gap. The checklist matters, but most of the audit is spent watching real parts being inspected. Readiness is therefore a condition of daily work, and not a file prepared for the visit.</p><p>The reader here is the quality lead of a small special-process shop with an audit date about six months away. That person does not need an introduction to quality systems. The need is for an order of work: what to check first, what auditors most often find, and how to answer a finding so that it closes.</p><p>Nadcap is an industry program for special processes, managed by the Performance Review Institute (PRI) for subscribing aerospace companies. It accredits a process at a site. It does not certify people, approve a product or replace the customer's own approval.</p>"
+  },
+  {
+   "heading": "Which checklists apply to your scope",
+   "html": "<p>The NDT family is built on a core checklist, AC7114, with a supplement and one document for each method. Accreditation is given only for the methods audited, so scope is the first decision.</p><table><caption>NDT audit criteria, from a list dated June 2026</caption><thead><tr><th>Document</th><th>Subject</th></tr></thead><tbody><tr><td>AC7114 and AC7114S</td><td>Core requirements and customer supplement</td></tr><tr><td>AC7114/1</td><td>Penetrant testing</td></tr><tr><td>AC7114/2</td><td>Magnetic particle testing</td></tr><tr><td>AC7114/3</td><td>Ultrasonic testing</td></tr><tr><td>AC7114/4</td><td>Film radiography</td></tr><tr><td>AC7114/5</td><td>Eddy current testing</td></tr><tr><td>AC7114/6</td><td>Digital radiography with detector arrays</td></tr><tr><td>AC7114/8</td><td>Computed radiography</td></tr><tr><td>AC7114/9</td><td>Remote interpretation of images</td></tr><tr><td>AC7114/11 and /12</td><td>National boards and outside agencies</td></tr></tbody></table><p>Download the current revisions from PRI's eAuditNet system shortly before the self-audit, then again a month before the visit. Checklist letters change. A self-audit made on a superseded revision is itself a finding waiting to be written.</p><p>Read the customer supplement with the same care. It holds the questions that apply only if you work for a named prime, and it is easy to answer them all \"not applicable\" when one of those primes is three tiers above you.</p>"
+  },
+  {
+   "heading": "How the visit runs",
+   "html": "<p>Boeing's supplier guidance says most audits last from two to five days. The auditor is a specialist in the method. After the opening meeting the time goes to procedures, personnel files, calibration, and above all to job audits.</p><p>In a job audit the auditor stands beside the inspector and follows live work. Quality Magazine's account of the program describes three such jobs, each traced from purchase order and drawing through work instructions and traveller to the report and final sign-off. The parts should be real production. Tell planning early, because a day with no suitable hardware on the floor wastes the visit and may leave the scope incomplete.</p><ul><li>Technicians are expected to demonstrate process checks, not just describe them. The same account lists a check demonstrated wrongly among the most common findings in digital and computed radiography.</li><li>Written steps are compared with what the hands do. A correct action that is not in the procedure is still a mismatch.</li><li>Questions go to the person doing the work. A manager who answers for the inspector makes the auditor ask again.</li></ul>"
+  },
+  {
+   "heading": "Following one job through the paper, before someone else does",
+   "html": "<p>Run this exercise on three finished jobs and one live job for each method. Use a different person from the one who normally releases the work.</p><table><caption>Traceability test for a single job</caption><thead><tr><th>Link in the chain</th><th>Question</th><th>Typical gap</th></tr></thead><tbody><tr><td>Purchase order to contract review</td><td>Were all specifications and revisions recorded?</td><td>Quality clause at the foot of the order missed</td></tr><tr><td>Drawing to technique sheet</td><td>Does the sheet name the right zones, class and acceptance limits?</td><td>Old drawing revision</td></tr><tr><td>Specification to procedure</td><td>Is every customer addition carried into a step?</td><td>General procedure used, supplement ignored</td></tr><tr><td>Traveller to operator</td><td>Was the operator certified in this method on that date?</td><td>Eye test lapsed that week</td></tr><tr><td>Equipment to calibration</td><td>Can each meter and block be traced by serial number?</td><td>Item swapped and not written down</td></tr><tr><td>Process check to load</td><td>Did the daily check pass before this job?</td><td>Check signed later in the shift</td></tr><tr><td>Report to parts</td><td>Do quantity and serial numbers agree?</td><td>Rejected part missing from the count</td></tr></tbody></table><p>Score each link as proven, unclear or broken. \"Unclear\" is the interesting category. It is where a shop knows the answer but cannot show it, and that is how most minor findings begin. The <a href=\"/guides/customer-supplement-flowdown-job-pack-traceability\">flow-down guide</a> gives a layout for the first three links.</p>"
+  },
+  {
+   "heading": "The self-audit, and why so many go wrong",
+   "html": "<p>PRI publishes the most frequent findings each year. According to Quality Magazine, the top group for the core NDT checklist includes the self-audit itself, flow-down of requirements to calibration suppliers, and procedures that do not contain what the checklist asks for.</p><p>The usual fault in a self-audit is a column of \"yes\" with no evidence beside it. For each question, write the document, clause and record that prove the answer. If two records are needed, list both. If the question does not apply, say why.</p><ol><li>Weeks 26 to 22: confirm scope, download checklists, assign one owner for each method.</li><li>Weeks 22 to 16: complete the self-audit with references, not opinions.</li><li>Weeks 16 to 10: correct what was found, starting with anything that could affect shipped parts.</li><li>Weeks 10 to 6: rehearse job audits on the floor with production hardware.</li><li>Weeks 6 to 3: recheck corrected items, using jobs run after the change.</li><li>Weeks 3 to 0: freeze documents, confirm hardware and people, and stop improving things.</li></ol><p>The final step is serious advice. A procedure revised the week before an audit has no records behind it, and the operators have not absorbed it.</p>"
+  },
+  {
+   "heading": "Worked example: calibration flow-down and a doubtful light meter",
+   "html": "<p>Calibration findings look dull, yet they reach straight into accepted parts. The common fault is an order to the laboratory that says \"calibrate meter\" and nothing else. The certificate comes back without the range, tolerance or as-found reading that the NDT specification needs.</p><p>Example: a procedure requires at least 1,200 units of ultraviolet intensity at the part. The meter reads 1,240, so the lamp passes. The certificate then shows that this meter was reading 5 per cent high when it arrived at the laboratory. The true value was about 1,240 ÷ 1.05 = 1,181. The lamp was below the limit. The number of units is illustrative.</p><table><caption>Example: tracing the effect of that as-found error</caption><thead><tr><th>Recorded reading</th><th>Corrected (÷ 1.05)</th><th>Against 1,200</th><th>Action</th></tr></thead><tbody><tr><td>1,450</td><td>1,381</td><td>Pass</td><td>None beyond the record</td></tr><tr><td>1,310</td><td>1,248</td><td>Pass</td><td>None beyond the record</td></tr><tr><td>1,240</td><td>1,181</td><td>Fail</td><td>Identify loads viewed under this lamp</td></tr><tr><td>1,255</td><td>1,195</td><td>Fail</td><td>Identify loads viewed under this lamp</td></tr></tbody></table><p>The break-even reading is 1,200 × 1.05 = 1,260. Every logged value below that needs a review. A shop that can search its light log answers the question in an hour. A shop with paper sheets may take days, and the auditor will ask how it knew the parts were safe in the meantime.</p><p>The purchase order to the laboratory should state the specification, range, tolerance, need for as-found and as-left data, and what to do if the item fails. Read the certificate against that order when it returns. A stamp that says \"received\" is not a review.</p>"
+  },
+  {
+   "heading": "Personnel, equipment and the floor",
+   "html": "<p>People files are checked by sampling. The auditor will choose the inspectors seen in the job audits, then ask for their approval, eye tests, training, experience and examinations. The requirements are explained in the comparison of <a href=\"/standards/nas-410-vs-en-4179-aerospace-certification-paths\">NAS 410 and EN 4179</a>. Check that the certificate covers the technique in use that day.</p><p>Equipment is judged by what it can do and by how it is kept. For ultrasonic and eddy current work, reference blocks must match the technique sheet and be identified. For penetrant and magnetic particle lines, the process checks and defect panels take most of the time.</p><ul><li>Remove or label anything not in use. An uncalibrated gauge on a shelf raises a question that a tagged one does not.</li><li>Look at the booth in the dark. Light leaks, fluorescent splashes and monitor glow are visible only then.</li><li>Check expiry dates on chemicals, and the batch numbers written on open containers.</li><li>Ask an inspector on each shift to show where the current procedure is kept. Printed copies in a drawer are a frequent surprise.</li></ul>"
+  },
+  {
+   "heading": "Answering a finding so that it closes",
+   "html": "<p>Findings are called nonconformance reports, or NCRs, and are graded major or minor. An article in Products Finishing on the program reports that initial audits across processes averaged about four, one of them major, between 2018 and 2021. A few findings are normal. What separates shops is the quality of the reply.</p><p>Boeing's guidance lists the parts of a full response: root cause, immediate corrective action, action to prevent a repeat, effect on product, and objective evidence. PRI sets the reply date in eAuditNet. Note it at the closing meeting.</p><table><caption>Example: weak and usable answers to one finding, \"daily check not recorded on two shifts\"</caption><thead><tr><th>Part of the response</th><th>Weak answer</th><th>Usable answer</th></tr></thead><tbody><tr><td>Immediate action</td><td>Reminded staff</td><td>Both shifts' work placed on hold; panel test repeated and passed</td></tr><tr><td>Root cause</td><td>Human error</td><td>The log sheet is kept in the office, which is locked on night shift</td></tr><tr><td>Product effect</td><td>None</td><td>27 parts in 4 loads listed; checks before and after both passed; Level 3 review attached</td></tr><tr><td>Prevention</td><td>Retraining</td><td>Log moved to the line; traveller cannot be opened without the check entry</td></tr><tr><td>Evidence</td><td>Training sign-in sheet</td><td>New form in use for ten shifts, with copies</td></tr></tbody></table><p>\"Human error\" is where an investigation starts. Ask why the error was easy to make and why nobody noticed. Then ask whether the same weakness exists in another method, since the reviewer will.</p><p>Staff engineers review the reply, and task group members from the subscribing companies decide. They have not seen your shop. Write for a reader who knows the method well and knows nothing about your building.</p>"
+  },
+  {
+   "heading": "Keeping the certificate: intervals and records",
+   "html": "<p>Boeing's guidance describes a first reaccreditation within 12 months, with longer intervals of 18 or 24 months available to sites that earn them by results. The interval is a reward for few findings and prompt, sound replies. A shop that treats each audit as a separate emergency rarely gets it.</p><p>Spread the self-audit over the year. Take one method or topic each month and use current jobs. When the visit comes, most of the evidence already exists.</p><p>Record retention deserves its own line in the plan. The NDT report, technique sheet, raw data, process logs, calibration certificates and personnel files all support the same acceptance, but they are often kept for different periods by different departments.</p><p>Example: customer A asks for ten years from delivery and customer B for the life of the program. The shop's own rule deletes process logs after five. In year seven a question about a customer A part finds a report and no proof that the line was in control. The cure is to list each record type, take the longest period that applies to it, and set one rule. Test it once a year by asking for a job from the oldest year. Check too that old scan files can still be opened, since a stored file without its software is not a usable record.</p>"
+  },
+  {
+   "heading": "What accreditation does not settle",
+   "html": "<p>Accreditation says that a site met the program's criteria for listed methods at the time of the audit. It does not prove that any individual part was inspected well. It does not cover a method outside the scope, a second building or a subcontractor. Some customers also require their own approval on top.</p><p>It is also no substitute for judgement about technique. A shop can follow a weak procedure perfectly. If the technique sheet misses a high-stress zone, a clean audit will not find that crack. That question belongs to the Level 3 and the design authority. Buyers comparing sites can use the <a href=\"/tools/aerospace-ndt-supplier-review\">supplier review tool</a> to ask for evidence that a certificate alone does not carry.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long does a Nadcap NDT audit take?",
+   "a": "Boeing's supplier guidance says most Nadcap audits take two to five days. The length depends on the number of methods in scope and the size of the site. PRI confirms it when the audit is scheduled."
+  },
+  {
+   "q": "When should the self-audit be done?",
+   "a": "Early enough to correct what it finds and then build up records under the corrected process. About six months ahead is a comfortable plan for a small shop. A self-audit done in the last weeks can only record problems."
+  },
+  {
+   "q": "What are the most common NDT findings?",
+   "a": "Published accounts point to incomplete self-audits, requirements not passed to calibration suppliers, and procedures that lack needed detail. Technicians who cannot demonstrate a process check are another frequent cause."
+  },
+  {
+   "q": "Does Nadcap certify NDT inspectors?",
+   "a": "No. Nadcap accredits the site's process. Inspectors are approved by their employer under NAS 410 or EN 4179 as the contract requires, and the audit checks that this was done properly."
+  },
+  {
+   "q": "Is a subcontract NDT source covered by our accreditation?",
+   "a": "No. Accreditation belongs to the site and scope named on the certificate. Work sent out needs a source acceptable to the customer, and the requirements must be passed down on the purchase order."
+  },
+  {
+   "q": "How long must NDT records be kept?",
+   "a": "The contract, customer specification and applicable regulations set the period, and they often differ. Apply the longest one to the full set of records, including process logs and raw data, and not just to the final report."
+  }
+ ],
+ "reviewed": "2026-12-30"
+}

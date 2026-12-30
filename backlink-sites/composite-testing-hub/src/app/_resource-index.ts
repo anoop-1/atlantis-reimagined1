@@ -37,12 +37,12 @@ export const resources = [
   },
   {
     "href": "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
-    "title": "CFRP Phased Array vs Thermography: Which Finds Disbonds Faster?",
+    "title": "Honeycomb sandwich panels: the defects that matter and the method that finds each one",
     "group": "Subject resources"
   },
   {
     "href": "/techniques/composite-bolted-joint-inspection-aerospace",
-    "title": "Composite Bolted Joint Inspection in Aerospace Structures",
+    "title": "Inspecting bolted joints in aerospace composite structure",
     "group": "Subject resources"
   },
   {
@@ -57,7 +57,7 @@ export const resources = [
   },
   {
     "href": "/techniques/composite-overwrapped-pressure-vessel-copv-inspection",
-    "title": "Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches",
+    "title": "Inspecting composite overwrapped pressure vessels: what to look for, with what, and when to stop",
     "group": "Subject resources"
   },
   {
@@ -72,7 +72,7 @@ export const resources = [
   },
   {
     "href": "/techniques/shearography-on-composite-pressure-vessels",
-    "title": "Pulse Thermography vs Lock-In Thermography: A Quick Decision Guide",
+    "title": "Shearography on wound pressure vessels: loading, reading the fringes and knowing the limits",
     "group": "Subject resources"
   },
   {
@@ -82,7 +82,7 @@ export const resources = [
   },
   {
     "href": "/techniques/wind-blade-trailing-edge-bond-line-inspection",
-    "title": "Wind Blade Inspection: From Rope Access to Drones",
+    "title": "Trailing edge bond line inspection on wind turbine blades",
     "group": "Subject resources"
   },
   {

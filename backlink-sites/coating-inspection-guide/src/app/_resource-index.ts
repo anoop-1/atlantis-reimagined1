@@ -37,7 +37,7 @@ export const resources = [
   },
   {
     "href": "/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment",
-    "title": "Coating Failure Modes: Osmotic Blistering, Disbondment, and What Each Tells You",
+    "title": "Osmotic blistering or cathodic disbondment: how to tell them apart",
     "group": "Subject resources"
   },
   {
@@ -47,7 +47,7 @@ export const resources = [
   },
   {
     "href": "/inspections/dew-point-vs-substrate-temp-painting-decision-rule",
-    "title": "Coating Inspector Day-One Jobsite Kit: What Belongs and What Does Not",
+    "title": "Dew point and steel temperature: the go or no-go rule for painting",
     "group": "Subject resources"
   },
   {
@@ -57,7 +57,7 @@ export const resources = [
   },
   {
     "href": "/inspections/holiday-detection-low-voltage-vs-high-voltage",
-    "title": "Holiday Detection: Low Voltage vs High Voltage Methods Compared",
+    "title": "Low-voltage or high-voltage holiday detection: choosing the test and setting the voltage",
     "group": "Subject resources"
   },
   {
@@ -82,12 +82,12 @@ export const resources = [
   },
   {
     "href": "/inspections/ssp-sp10-vs-sp5-blast-profile-decisions",
-    "title": "SSPC-SP10 vs SP5 Blast Profile Decisions on Carbon Steel",
+    "title": "SSPC-SP 10 or SP 5: deciding the blast grade and checking the profile",
     "group": "Subject resources"
   },
   {
     "href": "/inspections/tsa-thermal-spray-aluminum-inspection-cui",
-    "title": "TSA (Thermal Spray Aluminum) Inspection for CUI-Critical Service",
+    "title": "Inspecting thermal spray aluminum on insulated pipe and vessels",
     "group": "Subject resources"
   },
   {

@@ -1,0 +1,111 @@
+{
+ "site": "aerospace-ndt-standards",
+ "path": "/standards/engine-disk-bore-inspection-eddy-current-array",
+ "title": "Engine Disk Bore Inspection With Eddy Current Array",
+ "description": "How eddy current array is set up for an engine disk bore: skin depth, coverage, channel balance, edge blind zones, findings and what to record.",
+ "h1": "Engine disk bore inspection with eddy current array",
+ "summary": "Eddy current array finds small surface and near-surface cracks in an engine disk bore by sweeping a row of coils around it and recording a map. It works when the fixture keeps lift-off steady, every channel is balanced on the same notch, passes overlap and the bore edges get their own probe. Buried flaws still need ultrasonic testing.",
+ "offer": "consulting",
+ "handoff": "If a manual task calls for array inspection and the shop procedure is still a draft, an independent Level III review can check coverage, channel balance and the record format before the first part is scanned.",
+ "related": [
+  "/standards/fluorescent-penetrant-inspection-fpi-aerospace-process-control",
+  "/standards/nadcap-audit-readiness-aerospace-ndt-shop",
+  "/blog/aerospace-digital-twin-for-fleet-integrity"
+ ],
+ "references": [
+  {
+   "label": "FAA Advisory Circular 33.70-2, damage tolerance of hole features in rotor life-limited parts",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AC33.70-2.pdf"
+  },
+  {
+   "label": "NTSB safety recommendation letter A-00-121 to -124, turbine disk inspection",
+   "url": "https://www.ntsb.gov/safety/safety-recs/recletters/A00_121_124.pdf"
+  },
+  {
+   "label": "NTSB investigation DCA96MA068, engine fan hub fracture",
+   "url": "https://www.ntsb.gov/investigations/pages/dca96ma068.aspx"
+  },
+  {
+   "label": "Aviation Pros, eddy current technology in engine inspection",
+   "url": "https://www.aviationpros.com/home/article/10377232/eddy-current-technology"
+  }
+ ],
+ "queries": [
+  "eddy current array disk bore inspection",
+  "engine disk bore inspection",
+  "eddy current vs fpi engine disk"
+ ],
+ "sections": [
+  {
+   "heading": "What the array does in a disk bore, and what it leaves to other methods",
+   "html": "<p>Eddy current array is used in a disk bore for one reason: to find small cracks that are open to, or just under, the bore surface. A row of coils sweeps the bore together. Each coil responds to a local change in conductivity, geometry or spacing, and the instrument draws the result as a flat map of the bore called a C-scan.</p><p>This article is for one reader: the engineer at an engine overhaul shop who has been handed a manual revision that calls for array inspection of a high-pressure disk, and who has to turn it into a work card, a fixture and a record. The questions that decide whether that job goes well are practical ones. Does every part of the bore pass under a coil? Do all coils respond alike? What happens at the edges, where the signal is worst and the stress is high?</p><p>An array does not replace ultrasonic testing (UT) for buried flaws, and it does not replace fluorescent penetrant inspection (FPI) for the rest of the disk. It covers a surface with a known, recorded scan. That is its real advantage over a hand-held pencil probe.</p>"
+  },
+  {
+   "heading": "Why the bore is a different problem from the bolt holes",
+   "html": "<p>A disk is a thick ring that carries the pull of its own mass and its blades. Hoop stress rises toward the centre, so the bore is thick, heavily loaded and expected to survive the full life of the part. It also stays cooler than the rim in service, so damage there is usually fatigue rather than creep.</p><p>Drilled bolt holes have a separate history. They are small, deep for their diameter, and cut with tools that can overheat or drag the metal. A bore is large and turned. FAA Advisory Circular 33.70-2, which deals with circular holes in life-limited rotor parts, leaves the bore out of its scope because bore anomalies do not look like the anomalies found in drilled holes. That matters when someone quotes a hole detection figure for a bore job. The figure was not made for it.</p><ul><li><strong>Low-cycle fatigue cracks</strong> tend to grow in the radial-axial plane, because hoop stress opens them. On the bore surface they appear as lines running along the bore, parallel to the engine axis.</li><li><strong>Machining and handling damage</strong> such as scores, tool dwell marks and nicks can start a crack earlier than the life analysis assumed.</li><li><strong>Melt and forging anomalies</strong> are mostly buried. If one breaks into the bore it may show as a conductivity change without a sharp crack signal.</li><li><strong>Corrosion pits</strong> are a concern on steel parts and at contact faces where moisture sits.</li></ul>"
+  },
+  {
+   "heading": "Eddy current, penetrant and ultrasonic compared for this one surface",
+   "html": "<p>The three methods are often listed as if they were interchangeable. For a bore they answer different questions, and a manual may call for more than one.</p><table><caption>What each method contributes at a disk bore</caption><thead><tr><th>Question</th><th>Eddy current array</th><th>Fluorescent penetrant</th><th>Ultrasonic</th></tr></thead><tbody><tr><td>Tight surface crack, clean metal</td><td>Strong, if its direction suits the coil</td><td>Good only if the crack is open and dry inside</td><td>Possible, but surface noise limits it</td></tr><tr><td>Crack closed by smeared metal</td><td>Often still visible to the field</td><td>Commonly missed, because nothing can enter</td><td>Depends on angle and depth</td></tr><tr><td>Crack filled with oxide or soil</td><td>Usually little affected</td><td>Badly affected</td><td>Little affected</td></tr><tr><td>Buried anomaly</td><td>Only within the shallow skin depth</td><td>No</td><td>The main tool</td></tr><tr><td>Coverage evidence</td><td>Encoded map of every pass</td><td>Inspector statement</td><td>Encoded scan where automated</td></tr><tr><td>Whole disk in one step</td><td>No, one feature at a time</td><td>Yes</td><td>Partly</td></tr></tbody></table><p>The weakness of penetrant on rotating parts is documented. In its investigation of a fan hub separation, the US National Transportation Safety Board (NTSB) found that FPI had failed to detect a fatigue crack of detectable size. It also raised drying, developer coverage on hole walls and the lack of a second, independent inspection.</p><p>A later NTSB safety letter dealt with a high-pressure turbine disk that burst during a ground run. The fatigue began at the corner between a blade slot bottom and the aft face. The Board noted that blending can smear metal over a crack and hide it from penetrant, and asked for eddy current inspection of the slot bottoms. The lesson carries over to bores: if a surface has been blended, ask what the blending did before trusting a liquid method.</p>"
+  },
+  {
+   "heading": "Choosing frequency from depth, not from habit",
+   "html": "<p>Eddy currents crowd toward the surface. The standard depth of penetration, usually written as the Greek letter delta, is the depth at which the current density has fallen to about 37 per cent of its surface value. For a non-magnetic alloy it can be estimated as 503 times the square root of resistivity divided by frequency, with resistivity in ohm-metres, frequency in hertz and the answer in metres.</p><table><caption>Example: estimated standard depth, using illustrative resistivity values</caption><thead><tr><th>Frequency</th><th>Titanium alloy, 1.70 × 10<sup>-6</sup> ohm-m</th><th>Nickel alloy, 1.25 × 10<sup>-6</sup> ohm-m</th></tr></thead><tbody><tr><td>500 kHz</td><td>0.93 mm</td><td>0.80 mm</td></tr><tr><td>2 MHz</td><td>0.46 mm</td><td>0.40 mm</td></tr><tr><td>6 MHz</td><td>0.27 mm</td><td>0.23 mm</td></tr></tbody></table><p>A higher frequency keeps the current shallow and gives a cleaner response to a small crack. It also reacts more to lift-off, which is the gap between coil and metal, and to surface finish. A lower frequency tolerates the gap better but spreads the field, so a small crack changes less of it.</p><p>Magnetic steels do not follow this simple formula, because permeability enters it and varies from place to place. In every case the frequency on the work card is the one in the approved instruction. The calculation is there to help the engineer understand it, and to spot a typing error, not to change it.</p>"
+  },
+  {
+   "heading": "Building the scan: fixture, contact and coil direction",
+   "html": "<p>Most trouble in bore scanning is mechanical. The probe body has to match the bore radius, stay square to the surface and hold a steady gap through a full turn. A flexible array pressed on by a compliant pad copes with small changes in diameter. A rigid contoured shoe is more repeatable but fits one part number.</p><ul><li>Mount the disk on a turntable, or centre the probe arm on the bore, and measure run-out before fitting the probe.</li><li>Fit an encoder that reads angle at the part, not at the motor. A slipping drive then shows as an error instead of a false map.</li><li>Protect the coils with a wear film and record when it was changed. A new film changes lift-off, so the reference must be scanned again.</li><li>Check coil topology against crack direction. A coil pair that responds well to axial cracks may be weak on circumferential ones.</li></ul><p>Orientation deserves its own trial. Put axial, circumferential and slanted notches in the reference and look at all three. If one direction is weak, the manual may accept it because the expected fatigue crack runs the other way. That should be a stated choice, not something discovered later.</p>"
+  },
+  {
+   "heading": "Worked example: passes, overlap and scan time",
+   "html": "<p>The figures below are illustrative. They show the arithmetic a work card should be able to support.</p><table><caption>Example: bore 120 mm in diameter and 80 mm wide</caption><thead><tr><th>Item</th><th>Single coil</th><th>32-element array</th></tr></thead><tbody><tr><td>Distance around the bore</td><td>120 × 3.1416 = 377 mm</td><td>377 mm</td></tr><tr><td>Width covered in one turn</td><td>1 mm, stepped every 0.5 mm</td><td>32 mm, stepped every 28 mm</td></tr><tr><td>Turns needed</td><td>80 ÷ 0.5 + 1 = 161</td><td>(80 − 32) ÷ 28 = 1.7, so 2 more after the first = 3</td></tr><tr><td>Time per turn at 100 mm/s</td><td>3.77 s</td><td>3.77 s</td></tr><tr><td>Scan time, no set-up</td><td>161 × 3.77 = 607 s, about 10 min</td><td>3 × 3.77 = 11 s</td></tr></tbody></table><p>The saving is real, but it is scan time only. Mounting, reference scans and review take far longer than eleven seconds. A trade article on engine work makes the same point from the shop side: a contoured array of 32 sensors covered a dovetail in one pass where a conventional probe needed about 40.</p><p>Two checks come out of the same numbers. The 4 mm overlap must be larger than the positioning error of the axial slide, or a gap can open between passes. And at 100 mm/s, a data point every 0.25 mm needs 400 samples each second on every channel. If the instrument is set lower than that, a short crack may be represented by one or two points.</p>"
+  },
+  {
+   "heading": "Balancing the channels so that one weak coil cannot hide a crack",
+   "html": "<p>With a single coil there is one sensitivity to set. With an array there are dozens, plus the wiring and multiplexer behind them. Each channel must be brought to the same response on the same notch. The step is called normalisation, and it is the part of the procedure most worth witnessing.</p><p>Example: every channel should read 5.0 V on the reference notch, and the rejection level is half of that, 2.5 V. Channel 7 has drifted and reads 3.9 V, which is 78 per cent of target. A crack that would give 2.9 V on a healthy channel gives 2.9 × 0.78 = 2.26 V on channel 7. It falls below the line and passes.</p><p>So the procedure needs a tolerance for channel spread, a rule for a dead channel, and a repeat reference scan at the end of the job. If the closing scan is out of tolerance, everything since the last good one is scanned again.</p><p>For its own hole-feature data, AC 33.70-2 describes a calibration notch 0.030 in. long by 0.015 in. deep, with rejection set at the notch response or half of it. It also expects the user to show that the calibration level can be reached on the actual part. Take the principle to a bore, but take the numbers from the engine manual.</p>"
+  },
+  {
+   "heading": "Edges, slots and blade tips: where a flat map misleads",
+   "html": "<p>At the end of the bore the field runs out of metal. The signal swings hard and can bury a corner crack, which is exactly where stress and handling damage meet. A bore array that scans the cylinder well may have no valid data in the last millimetre or two. The width of that blind strip should be measured on a notched corner reference and written on the card, with a second probe assigned to cover it.</p><ul><li><strong>Keyways, oil holes and flanges:</strong> treat each as its own zone with its own reference and gating.</li><li><strong>Blade slots:</strong> a shaped probe follows the slot. Slot bottoms and the corners at each face need separate attention.</li><li><strong>Blade tips:</strong> eddy current suits a coated or rubbed tip, where penetrant may be blocked by coating or smeared metal. Penetrant remains quicker for scanning a whole bare airfoil. Coating thickness changes lift-off, so the reference needs a similar coating.</li></ul><p>The same thinking applies when an array indication sits next to a geometric edge. Compare it with the matching position on the other side of the part. Symmetry points to geometry. A one-sided signal needs a closer look.</p>"
+  },
+  {
+   "heading": "From an indication to a disposition",
+   "html": "<p>An indication is a signal that needs a decision. The scan does not make it. The route is set by the manual, and a sensible order is as follows.</p><ol><li>Freeze the set-up. Repeat the scan over the area without changing gain or filters.</li><li>Clean the spot by the approved method, check for a scratch, metal pick-up or a lifted probe, then scan once more.</li><li>Confirm with a single high-frequency coil, and with penetrant or magnified visual inspection if the manual allows. A penetrant result that shows nothing does not cancel a repeatable eddy current signal.</li><li>Record position by angle from a fixed datum and distance from a named face, with length along the bore.</li><li>Quarantine the disk and pass the data to the holder of the design or to the engineer the manual names. Blending is not a way of finding out how deep it is.</li></ol><p>Amplitude is not depth. A long shallow score and a short deep crack can give similar voltages. Treat any depth figure as an estimate unless the technique has been qualified for sizing on that alloy and geometry.</p>"
+  },
+  {
+   "heading": "What the inspection record needs to show",
+   "html": "<p>Someone may open this record in ten years, after the disk has moved to another engine. It should let them repeat the scan and see that coverage was complete.</p><ul><li>Part number, serial number, cycles since new and the manual task with its revision.</li><li>Instrument, probe and cable serial numbers, software version and set-up file name.</li><li>Reference standard serial number and the opening and closing scans, channel by channel.</li><li>Raw data for every pass, not only a picture, with angle datum, index and measured overlap.</li><li>Zones with no valid data and how each was covered.</li><li>Every indication, including those cleared, with the reason it was cleared.</li><li>Name and certification level of the operator and of the person who reviewed the data.</li></ul><p>AC 33.70-2 adds a point for planners. If a rotor life analysis takes credit for eddy current inspection, the Airworthiness Limitations section has to call that inspection out. The work card should therefore show whether the task is a mandatory limitation or a shop choice, since only one of those may be varied. For how such data can follow a serial number through its life, see <a href=\"/blog/aerospace-digital-twin-for-fleet-integrity\">the article on fleet integrity records</a>.</p>"
+  },
+  {
+   "heading": "Limits to state before anyone relies on the result",
+   "html": "<p>A clean map means that no crack large enough to cross the threshold, in a direction the coils can see, was present in the scanned zone on that day. It says nothing about buried flaws below the skin depth. It does not cover the blind strip at the edges. It may not reveal distorted or overheated metal that has not yet cracked. The FAA circular describes etch inspection as the foremost means of finding that kind of anomaly in holes.</p><p>Probability of detection, or POD, is a property of the whole system: part, probe, fixture, threshold and people. A curve made on flat plates or bolt holes should not be quoted for a bore without a written argument for why it transfers. Wider method choices are set out on the <a href=\"/methods\">methods page</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can eddy current array replace FPI on an engine disk?",
+   "a": "Not by itself. An array covers one feature at a time, while penetrant looks at the whole exposed surface. Many tasks use both, with eddy current on the highly stressed features. The engine manual decides which inspections are required."
+  },
+  {
+   "q": "How small a crack can an array find in a disk bore?",
+   "a": "There is no single answer. It depends on alloy, surface finish, coil size, lift-off and threshold. The figure has to come from a detection study on a matching geometry, or from the approved instruction. The length of the calibration notch is not the same thing as the detectable crack size."
+  },
+  {
+   "q": "Why are the edges of the bore scanned separately?",
+   "a": "The field is distorted when a coil passes the end of the metal, and the edge signal can cover a corner crack. A separate probe and a notched corner reference are normally needed for that strip."
+  },
+  {
+   "q": "Does shot peening affect the result?",
+   "a": "It can. Peening roughens the surface and changes the near-surface metal, which raises background noise. The reference standard should have a similar surface, and the noise level should be measured on the real part before the threshold is trusted."
+  },
+  {
+   "q": "How often should the array be checked on the reference standard?",
+   "a": "At the start and end of each job as a minimum, and after any change of probe, cable, wear film or set-up file. The approved procedure sets the interval. If the closing check fails, the parts scanned since the last good check are scanned again."
+  },
+  {
+   "q": "Is a C-scan image enough for the file?",
+   "a": "No. An image has fixed colours and filters, so a reviewer cannot change the phase or look at one channel. Keep the raw data and the set-up file with the image."
+  }
+ ],
+ "reviewed": "2026-12-30"
+}

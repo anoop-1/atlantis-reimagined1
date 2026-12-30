@@ -2,17 +2,17 @@
 export const resources = [
   {
     "href": "/blog/measuring-asset-integrity-kpis-that-actually-matter",
-    "title": "Building an Asset Integrity Management System: A 12-Month Roadmap",
+    "title": "Asset integrity KPIs: what to count, how to count it and what to drop",
     "group": "Articles"
   },
   {
     "href": "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
-    "title": "Closing the Loop: From an NDT Finding to a Recorded Integrity Action",
+    "title": "Inspection data quality: how bad readings quietly mislead an RBI model",
     "group": "Articles"
   },
   {
     "href": "/blog/damage-mechanism-review-dmr-step-by-step",
-    "title": "Damage Mechanism Review (DMR): Step-by-Step for Refining Units",
+    "title": "Damage mechanism review: how to run one on a refining unit",
     "group": "Articles"
   },
   {
@@ -27,7 +27,7 @@ export const resources = [
   },
   {
     "href": "/blog/integrity-operating-windows-ow-best-practices-refineries",
-    "title": "Integrity Operating Windows (IOWs): Best Practices for Refineries",
+    "title": "Integrity operating windows: choosing, setting and acting on the limits",
     "group": "Articles"
   },
   {
@@ -47,7 +47,7 @@ export const resources = [
   },
   {
     "href": "/blog/turnaround-readiness-review-30-day-window",
-    "title": "Turnaround Readiness Review: What Matters in the Final 30-Day Window",
+    "title": "Turnaround readiness for inspection: what to settle in the final 30 days",
     "group": "Articles"
   },
   {

@@ -1,0 +1,105 @@
+{
+ "site": "manufacturing-ndt-quality",
+ "path": "/practices/phased-array-ut-on-thick-wall-monobloc-forgings",
+ "title": "Phased Array UT on Thick-Wall Monobloc Forgings",
+ "description": "Plan phased array ultrasonic testing of thick monobloc forgings: stage, aperture, focus limits, sensitivity, scan coverage, sizing and what to record.",
+ "h1": "Phased Array Ultrasonic Testing of Thick-Wall Monobloc Forgings",
+ "summary": "Phased array testing suits thick monobloc forgings when the array is large enough for the depth, the frequency suits the grain size, and the forging is tested after heat treatment while its shape is still simple. Focusing helps only inside the near field. Beyond it, array size and sensitivity matter more. The order still needs an acceptance limit agreed before melting starts.",
+ "offer": "inspection",
+ "handoff": "Call in an outside examiner when the forge has no array or procedure suited to the section, when buyer and maker disagree on an indication, or when a receiving test is wanted before machining begins.",
+ "sections": [
+  {
+   "heading": "What a buyer should settle before the ingot is poured",
+   "html": "<p>This guide is for the purchaser's quality engineer responsible for a large one-piece forging, such as a rotor, press column, heavy shaft or thick shell. Monobloc means the part is forged from one ingot, with no welded or shrunk-on sections. A flaw deep inside cannot be exchanged for a new piece. It is found, understood and accepted, or the forging is lost.</p><p>Agree on five points in the order: test stage, scan directions, reference reflector, recording level and acceptance limit. Ultrasonic testing documents often define how to scan and report but leave the last point to the parties. ASTM A388 is widely used for steel forgings. The 2016a edition covers straight and angle beam contact testing. It has no phased array instructions, so a phased array procedure needs its own approval even when A388 is quoted. The publisher now lists a 2026 edition. The figures quoted here come from the 2016a text. The surface finish, test stage, frequency and shift check also appear in the 2023 edition, but confirm every value in the edition your contract names.</p><table><caption>Clauses that prevent disputes later</caption><thead><tr><th>Point in the order</th><th>Weak wording</th><th>Useful wording</th></tr></thead><tbody><tr><td>Stage</td><td>UT after forging</td><td>UT after final heat treatment for properties, before bores and grooves are cut</td></tr><tr><td>Method</td><td>PAUT per standard</td><td>Named procedure and revision, approved with a demonstration</td></tr><tr><td>Sensitivity</td><td>Suitable level</td><td>Flat-bottom hole size or DGS curve at each depth zone</td></tr><tr><td>Recording</td><td>Record defects</td><td>Record every indication over the stated level, plus loss of back echo</td></tr><tr><td>Acceptance</td><td>Free of injurious flaws</td><td>Limits by zone for size, spacing, cluster and any planar type</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Where flaws hide in a heavy forging",
+   "html": "<p>Start with the ingot. The centre freezes last, so shrinkage, segregation and inclusions collect there and towards the top. Forging closes the cavities if temperature, pressure and reduction reach the core. If they do not, the centre keeps loose, unwelded porosity.</p><table><caption>Flaw types, location and expected echo</caption><thead><tr><th>Flaw</th><th>Usual place</th><th>Echo behaviour</th></tr></thead><tbody><tr><td>Unclosed centre porosity</td><td>Axis, heaviest section</td><td>Many small echoes, falling back echo</td></tr><tr><td>Forging burst</td><td>Centre, after working too cold or too fast</td><td>Strong, irregular, may lie across the axis</td></tr><tr><td>Hydrogen flakes</td><td>Inner zone of susceptible steels</td><td>Clusters of sharp planar echoes</td></tr><tr><td>Slag or refractory inclusion</td><td>Along metal flow</td><td>Good from the side, weaker from the end</td></tr><tr><td>Segregation band with cracks</td><td>Off-centre streaks</td><td>Grouped echoes along the length</td></tr><tr><td>Lap or fold</td><td>Near the surface</td><td>Easily lost in the front echo; magnetic particle testing finds it</td></tr><tr><td>Quench crack</td><td>Surface, fillets and bores</td><td>Angle beam or surface method needed</td></tr><tr><td>Coarse grain</td><td>Thick, lightly worked areas</td><td>High noise and weak back echo without a flaw</td></tr></tbody></table><p>Hydrogen flakes deserve special care because they can appear some time after cooling. A test made on a warm forging, or directly after forging, may be too early. Follow the steelmaker's hydrogen control and hold time, and test after final heat treatment.</p><p>Flow lines give direction to inclusions. They are drawn out along the axis of a shaft, so radial beams strike them broadside. A burst across the axis can be edge-on to those same beams. That is why end-face or angled scans are added.</p>"
+  },
+  {
+   "heading": "Choose aperture first, then frequency",
+   "html": "<p>The active width of the array decides how well the beam stays together over distance. Near-field length is roughly N = D<sup>2</sup>f / 4c. D is active width, f frequency and c sound velocity. The table uses 5.92 mm per microsecond for longitudinal waves in steel. The formula is for a round probe, so treat the array values as estimates.</p><table><caption>Near-field length at 2 MHz in steel</caption><thead><tr><th>Active width</th><th>Near field</th><th>What it means</th></tr></thead><tbody><tr><td>24 mm</td><td>49 mm</td><td>Beam spreads through nearly all of a thick forging</td></tr><tr><td>32 mm</td><td>86 mm</td><td>Useful for thinner shells and upper zones</td></tr><tr><td>64 mm</td><td>346 mm</td><td>Can focus through the upper part of a heavy section</td></tr><tr><td>100 mm</td><td>845 mm</td><td>Large contact area; needs a wide, true surface</td></tr></tbody></table><p><strong>No delay law focuses beyond the near field.</strong> A screen may let the operator type a focus depth of 1,000 mm for a 64 mm array. The physics will not follow. At that range the array still helps, because a larger source spreads less.</p><p>Eddyfi has published an example for giant rotors, using a 2 MHz matrix array with a 64 mm square active area. It gives a beam about 60 mm wide at 2,000 mm of steel, against 190 mm for a conventional 24 mm probe. Those are maker figures for one set-up. They show the direction of the gain, and the need to check beam width on your own block.</p><p><strong>Frequency.</strong> Higher frequency gives shorter waves and better resolution. It also loses more energy in coarse grain. A388 in its 2016a edition names 2.25 MHz as the nominal straight-beam frequency and prefers 1 MHz for coarse austenitic material. Try two frequencies on the thickest section. Keep the one with better signal-to-noise at full depth, not the sharper picture near the surface.</p>"
+  },
+  {
+   "heading": "Test while the forging still has simple faces",
+   "html": "<p>The best window falls after the heat treatment that sets the mechanical properties and before drilling holes, cutting keyways or machining final steps. A388 in the edition cited takes the same view and allows later stress relief. A cylinder with square ends gives clean paths. A finished rotor with wheel slots does not.</p><p>Surface finish matters more for a wide array than for a small probe. One raised machining ridge lifts part of the aperture and spoils the delay pattern. That A388 edition limits roughness to 250 microinches (6 micrometres) unless otherwise stated. Curvature is a separate limit. A flat array on a convex shaft touches along a line, with a couplant wedge on each side. Use a shaped shoe, a flexible array, water coupling or curved delay laws, then check the result on a curved reference piece.</p><p><strong>Bored forgings need another correction.</strong> The back echo from a central bore is not the same as one from a flat far wall. The curved surface spreads the sound. If the examiner sets gain from the bore echo without a correction, the forging is tested at the wrong sensitivity. Ask to see the correction in the calculation sheet.</p>"
+  },
+  {
+   "heading": "Set sensitivity by depth and check the arithmetic",
+   "html": "<p>Two methods are common. One uses flat-bottom holes, or FBHs, in reference blocks. The other uses a DGS diagram, which relates distance, gain and equivalent reflector size to the back echo. In DGS, the reported size is the disc that would give the same echo under ideal conditions. A rough or tilted flaw can be much larger than its equivalent size.</p><p>In the far field, the ratio between a disc of diameter d and a flat parallel back wall at the same depth s is about pi d<sup>2</sup> / 2 lambda s. Here lambda is the wavelength, 2.96 mm at 2 MHz. Material loss is ignored because both paths are equal.</p><table><caption>Example: echo from a disc compared with the back wall</caption><thead><tr><th>Disc diameter</th><th>Depth</th><th>Level below back echo</th></tr></thead><tbody><tr><td>3.2 mm</td><td>500 mm</td><td>39 dB</td></tr><tr><td>3.2 mm</td><td>1,000 mm</td><td>45 dB</td></tr><tr><td>3.2 mm</td><td>2,000 mm</td><td>51 dB</td></tr><tr><td>1.6 mm</td><td>1,000 mm</td><td>57 dB</td></tr></tbody></table><p>The figures explain a frequent disappointment. A back echo at 80% of the screen looks healthy, yet a 1.6 mm disc at one metre would return about one seven-hundredth of its amplitude. Extra gain helps only if grain noise lies lower still. Measure noise at the critical depth and report the margin. Do not promise a small hole size across the whole section because it was visible at 200 mm.</p><p>Reference sizes in the supplementary table of A388-16a rise with thickness: 1/16 in. below 1.5 in., 1/8 in. from 1.5 to 6 in., and 1/4 in. above 6 in. A critical rotor may need a stricter level from its own specification.</p><p>Each focal law needs its own sensitivity check. Steered beams lose energy, so a flaw seen at 0 degrees and at 30 degrees will not appear equal until angle gain has been corrected.</p>"
+  },
+  {
+   "heading": "Build a scan plan that reaches the axis from more than one side",
+   "html": "<p>For a solid shaft, scan radially around the full circumference. Every point is then seen from several sides. Add axial scans from each end where length and grain allow, and steered beams for bursts lying across the axis. For a thick ring or shell, scan from a cylindrical face and one end face, with circumferential angle beams in both directions.</p><p><strong>Example: scan time.</strong> A body is 1,000 mm in diameter and 3,000 mm long. The proven beam covers 40 mm along the axis. With 15% overlap, the step is 34 mm.</p><ul><li>Tracks: 3,000 / 34 = 88.2, so 89.</li><li>Circumference: 3,142 mm. At 150 mm per second, one turn takes about 21 seconds.</li><li>Scan time: 89 x 20.9 = 1,864 seconds, or about 31 minutes, without set-up, repeats or end scans.</li></ul><p><strong>Then check repetition rate.</strong> Sound needs 2 x 1,000 / 5.92 = 338 microseconds to cross the metre and return. Later echoes must fade before the next pulse, or they appear as ghost flaws. If trials show that 500 pulses per second is clean, and five beam angles share them, each angle fires 100 times per second. At 150 mm per second that is one pulse each 1.5 mm. More angles would need a slower scan.</p><p>Encode both axes. An unencoded picture of a rotor cannot be compared with a repeat scan or placed on the machining drawing. Mark zero on the forging in a place that machining will not remove.</p>"
+  },
+  {
+   "heading": "Judge an indication without rushing to size it",
+   "html": "<p>Work through the data in the same order each time.</p><ol><li>Confirm coupling and the back echo. A lost back echo with no flaw signal can mean poor contact, coarse grain, a sloping flaw or a broad area of porosity.</li><li>Move the probe and change the pulse rate. A ghost echo shifts when the rate changes. A real reflector stays at the same depth.</li><li>View it from the opposite side and at other angles. A round inclusion looks similar from each side. A planar flaw changes strongly.</li><li>Compare its extent with beam width. If the drop-off length equals the beam width at that depth, the flaw is smaller than the beam and has no measured length.</li><li>Classify as single point, cluster, travelling, planar or continuous, as defined in the procedure.</li><li>Plot it on the finished-part drawing. An inclusion in machining stock and one below a fillet are different problems.</li></ol><p>A 6 dB drop is suited to flaws wider than the beam. At depth, a beam may be 60 mm wide, so a 60 mm drop-off length can come from a tiny reflector. Report \"not larger than beam width, equivalent size from DGS\" instead of a false length.</p><p>The recording level is not the rejection level. A388-16a asks for indications from 10% of the nominal back reflection in the back-reflection method, or from 100% of the reference in the block and DGS methods. It also asks for a loss of back echo greater than 50% to be recorded. The specification or the design engineer decides what is acceptable. If the case goes to concession, send position, equivalent size, type, nearby indications and stress direction. Fracture analysis belongs to the owner's engineer.</p>"
+  },
+  {
+   "heading": "Records and the limits that should be stated",
+   "html": "<p>A useful report contains forging and heat number, ingot end orientation, heat-treatment state, sketch with dimensions at test, finish, probe and array details, focal-law file, velocity, wedge, reference blocks, transfer correction, coverage map, noise at each depth zone, calibration times, indication list and encoded raw data. A388-16a calls for sensitivity checks at least each eight-hour shift. If a check fails, repeat the work back to the last good one.</p><p>State the blind areas. They normally include the first millimetres below the entry face, corners near the ends, areas under steps, and any zone where noise reaches the recording level. Surface-breaking laps and cracks still need magnetic particle testing on ferritic steel or penetrant on nonmagnetic alloys. See the <a href=\"/practices/magnetic-particle-on-castings-fluorescent-vs-dry\">particle technique comparison</a> for choosing between dry and fluorescent methods.</p><p>A phased array image is easier to explain than a single trace. It does not make an unsuitable frequency, a poor surface or a missing scan direction acceptable. For rotors, look also at the product-specific standards, such as ASTM A418 for turbine and generator rotor forgings.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does ASTM A388 cover phased array testing?",
+   "a": "The 2016a edition describes contact straight and angle beam testing and has no phased array instructions. Later editions exist, including one from 2026, so check the contract edition. A phased array procedure should be approved separately with a demonstration on suitable reflectors."
+  },
+  {
+   "q": "Can a phased array focus at any depth in a forging?",
+   "a": "No. Focusing works only inside the near field of the active aperture. For a 64 mm aperture at 2 MHz in steel that is roughly 350 mm. Deeper than that, a larger aperture limits beam spread but cannot focus."
+  },
+  {
+   "q": "When should a monobloc forging be ultrasonically tested?",
+   "a": "After heat treatment for mechanical properties and before holes, slots and final steps restrict access. Many buyers add a test after rough machining. A surface test after final machining is still needed for laps and cracks."
+  },
+  {
+   "q": "What does an equivalent flat-bottom hole size mean?",
+   "a": "It is the size of an ideal flat disc that would return the same echo at that depth. It is a way of comparing amplitude. A tilted, rough or irregular flaw may be much larger than the equivalent value."
+  },
+  {
+   "q": "Why has the back echo dropped when no flaw is visible?",
+   "a": "Check coupling and geometry first. Then consider coarse grain, distributed porosity or a flaw angled so that it sends sound away. A loss that repeats must be reported and investigated from another direction."
+  },
+  {
+   "q": "Which ultrasonic frequency suits a thick steel forging?",
+   "a": "Around 2 MHz is a usual start for fine-grained steel, with 1 MHz considered for coarse structures. The right choice is the one with enough signal above noise at the deepest zone of that forging."
+  }
+ ],
+ "related": [
+  "/practices/magnetic-particle-on-castings-fluorescent-vs-dry",
+  "/practices/additive-manufactured-parts-ndt-cap-cct-vs-ut",
+  "/guides/nonconformance-disposition-production-examination-evidence",
+  "/standards"
+ ],
+ "references": [
+  {
+   "label": "ASTM A388/A388M-16a, ultrasonic examination of steel forgings (sample)",
+   "url": "https://cdn.standards.iteh.ai/samples/95225/dc9a6847aa3d45eab63ef037daf9a8b7/ASTM-A388-A388M-16a.pdf"
+  },
+  {
+   "label": "ASTM A388/A388M, 2026 edition",
+   "url": "https://store.astm.org/a0388_a0388m-26.html"
+  },
+  {
+   "label": "Eddyfi: inspection of giant rotors with a matrix array",
+   "url": "https://blog.eddyfi.com/en/heavy-metal-rock-solid-inspection-of-giant-rotors"
+  },
+  {
+   "label": "ASTM A418/A418M, ultrasonic examination of turbine and generator rotor forgings",
+   "url": "https://webstore.ansi.org/standards/astm/astma418a418m152020"
+  },
+  {
+   "label": "Evident: heavy forging inspection",
+   "url": "https://ims.evidentscientific.com/en/automated-inspection/heavy-forging-inspection"
+  }
+ ],
+ "queries": [
+  "phased array ultrasonic testing forgings",
+  "ultrasonic testing thick wall forgings",
+  "astm a388 phased array",
+  "rotor forging ultrasonic inspection dgs"
+ ],
+ "reviewed": "2026-12-30"
+}

@@ -8,29 +8,29 @@ const hub = {
   "intro": "Laminates, honeycomb panels, bonded joints and overwrapped vessels hide damage in different places. Each guide starts from the structure and works towards the technique that can see its typical defects.",
   "items": [
     {
+      "href": "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
+      "title": "Honeycomb sandwich panels: the defects that matter and the method that finds each one",
+      "description": "Which NDT method finds disbonds, crushed core, water and node failures in honeycomb sandwich panels, with scan set-up, limits and what to record."
+    },
+    {
       "href": "/techniques/composite-bolted-joint-inspection-aerospace",
-      "title": "Composite Bolted Joint Inspection in Aerospace Structures",
-      "description": "Practical guide for aerospace composite QA: how to apply composite bolted joint in real inspection work, what auditors expect, and where most programs fall..."
+      "title": "Inspecting bolted joints in aerospace composite structure",
+      "description": "Inspecting bolted joints in aerospace composites: hole damage, what a washer hides, method choice, in-service checks, records and disposition."
     },
     {
       "href": "/techniques/composite-overwrapped-pressure-vessel-copv-inspection",
-      "title": "Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches",
-      "description": "Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches explained for aerospace composite QA — covering COPV inspection, common pitfalls, and th..."
-    },
-    {
-      "href": "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
-      "title": "Sandwich Panel Honeycomb Core Defects and How to Detect Them",
-      "description": "Working notes for aerospace composite QA on honeycomb core: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Inspecting composite overwrapped pressure vessels: what to look for, with what, and when to stop",
+      "description": "How to inspect a composite overwrapped pressure vessel: vessel types, overwrap and liner damage, methods for each, requalification rules and records."
     },
     {
       "href": "/techniques/shearography-on-composite-pressure-vessels",
-      "title": "Shearography on Composite Pressure Vessels: When It Earns Its Keep",
-      "description": "Practical guide for aerospace composite QA: how to apply shearography in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "Shearography on wound pressure vessels: loading, reading the fringes and knowing the limits",
+      "description": "How shearography finds impact damage and delamination in wound pressure vessels: loading, shear setting, fringe reading, coverage, limits and records."
     },
     {
       "href": "/techniques/wind-blade-trailing-edge-bond-line-inspection",
-      "title": "Wind Blade Trailing Edge Bond Line Inspection",
-      "description": "Practical guide for aerospace composite QA: how to apply trailing edge bond in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "Trailing edge bond line inspection on wind turbine blades",
+      "description": "How to inspect a wind turbine blade trailing edge bond line: failure causes, ultrasonic set-up, rope or drone access, sizing, records and repair triage."
     }
   ]
 };

@@ -1,0 +1,101 @@
+{
+ "site": "manufacturing-ndt-quality",
+ "path": "/practices/first-article-inspection-fai-with-ndt-integration",
+ "title": "First Article Inspection With NDT Built In (AS9102)",
+ "description": "How to put NDT into an AS9102 first article inspection: where it goes on the forms, technique approval, sequence, supplier checks and partial FAI triggers.",
+ "h1": "First Article Inspection With NDT Built In",
+ "summary": "Treat NDT as part of the first article, not as a certificate added at the end. List each NDT requirement as a characteristic, record the process and source under special processes, and prove that the approved technique covers the first real part. Reopen the affected portion when the design, process, source, location or inspection technique changes, or production lapses.",
+ "offer": "consulting",
+ "handoff": "An independent Level III review is worth having when the first article depends on an NDT technique nobody in the team can assess, or when a new NDT supplier must be checked before the first part is released.",
+ "sections": [
+  {
+   "heading": "The gap between a full FAI file and a proven process",
+   "html": "<p>This guide is for the manufacturing quality engineer compiling a first article inspection, or FAI, on a part with NDT notes. The dimensional work is usually careful. Each drawing number is ballooned and measured. The NDT appears as one line: \"MT certificate attached.\"</p><p>That line shows somebody issued a certificate. It does not show that the correct areas were tested, at the correct stage, with a technique able to find the stated flaw. The purpose of a first article is to show that the planned production process can make a conforming part. If NDT is one of the processes, its set-up has to be shown as well.</p><p>AS9102 is the common aerospace standard for this work. Other industries use their own first-article forms, and the logic below still applies. Check the edition and customer clause in your contract, since customers often add requirements.</p>"
+  },
+  {
+   "heading": "Where NDT belongs on the three AS9102 forms",
+   "html": "<p>General Dynamics Land Systems publishes a field guide to the Revision C forms for its suppliers. Form 1 identifies the part and assembly and says whether the inspection is full or partial. Form 2 covers materials, special processes and functional tests. Form 3 lists each design characteristic with its requirement and result. The guide does not mention NDT by name, so the placement here is a practical reading. Confirm it with your customer.</p><table><caption>Placing NDT evidence on the forms</caption><thead><tr><th>Form</th><th>NDT entry</th><th>Evidence behind it</th></tr></thead><tbody><tr><td>Form 1</td><td>Lower-level parts and their FAI references; full or partial, with reason</td><td>FAI reports for castings, forgings or welded details</td></tr><tr><td>Form 2</td><td>Process name, specification and revision, supplier and code, customer approval status, certificate number</td><td>Purchase order, approval listing, certificate</td></tr><tr><td>Form 3</td><td>Each NDT drawing note or zone as its own characteristic, with acceptance limit and result</td><td>Technique sheet, coverage map, inspection report</td></tr><tr><td>Attachments</td><td>Items the forms cannot carry</td><td>Procedure approval, raw data reference, demonstration record</td></tr></tbody></table><p>Split compound notes. A note that reads \"100% FPI per specification A, accept to grade B, zone C to grade A\" contains at least three things to verify: extent, general limit and zone limit. One balloon with \"accept\" beside it hides whether anyone looked at zone C.</p><table><caption>Example: splitting one drawing note</caption><thead><tr><th>Balloon</th><th>Requirement</th><th>Result to record</th></tr></thead><tbody><tr><td>41a</td><td>Penetrant test on all surfaces</td><td>Accept; no areas masked; report number</td></tr><tr><td>41b</td><td>General limit, grade B</td><td>Accept; no relevant indications recorded</td></tr><tr><td>41c</td><td>Zone C limit, grade A</td><td>Accept; zone C examined separately, shown on map</td></tr><tr><td>41d</td><td>Test after final machining and before coating</td><td>Route card operation 90; coating is operation 110</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Approve the technique before the first part arrives",
+   "html": "<p>A general procedure explains how a laboratory carries out a method. A technique sheet explains how it tests this part. The first article needs the second one.</p><ul><li>Part number, drawing revision, material, thickness range and condition at test.</li><li>Surfaces or volumes covered, with a sketch and any area that cannot be examined.</li><li>Equipment settings, reference standard, field, beam or view directions, and coverage step.</li><li>Acceptance limits copied from the drawing by zone, not a standard number alone.</li><li>Preparation, including etch, cleaning, masking and removal of surface compression where relevant.</li><li>Post-test cleaning or demagnetising.</li><li>Preparation and approval signatures, with the certification level required by the order.</li></ul><p>Ask for a demonstration on a representative reflector when geometry is unusual. An ultrasonic block with flat faces cannot prove that a beam reaches the root of a radius. Penetrant process checks show that chemicals work. They do not show that rinse water reached a blind hole.</p><p>Where radiographic film or digital images are part of the plan, review the actual views. Check that each view covers its marked zone, that the image-quality indicator is visible and correctly placed, and that identification does not cover the area of interest. Do this on the first part, since the same shooting plan will be repeated on every part after it.</p>"
+  },
+  {
+   "heading": "Put each test at the operation where it can still work",
+   "html": "<p>The route card is as important as the technique. A correct test done at the wrong point is a missed test.</p><table><caption>Sequence faults that a first article should catch</caption><thead><tr><th>Fault in the route</th><th>Effect</th><th>Correction</th></tr></thead><tbody><tr><td>Penetrant after shot peening</td><td>Openings may be closed over</td><td>Test before peening, or follow an approved etch route</td></tr><tr><td>Magnetic particle before final grinding</td><td>Grinding cracks are never examined</td><td>Add a test after grinding</td></tr><tr><td>Ultrasonic test after pockets are cut</td><td>No flat entry face</td><td>Move it to the rough-machined stage</td></tr><tr><td>Any surface test before heat treatment only</td><td>Quench cracks remain unseen</td><td>Repeat after heat treatment</td></tr><tr><td>Test after plating or paint</td><td>Reduced or lost sensitivity</td><td>Test before coating unless the specification permits it</td></tr><tr><td>Penetrant before ultrasonic coupling</td><td>Contaminated openings on later repeat tests</td><td>Fix the order and cleaning steps</td></tr></tbody></table><p><strong>Example: finding the last useful moment.</strong> A forging starts at 80 mm thick and finishes with a 12 mm web. The volume flaw limit is easy to demonstrate in the 80 mm block with flat faces. At the web, probe access is blocked on one side by ribs. The ultrasonic operation therefore moves to the squared block. The first-article file records that the web was accepted from that earlier test, along with stock removal of 80 - 12 = 68 mm. It also records a surface test after machining, because cutting has exposed new metal.</p>"
+  },
+  {
+   "heading": "Check the NDT supplier as part of the first article",
+   "html": "<p>An approval listing proves scope on paper. A short visit during the first article tells you whether the shop can run your part. Watch the actual job where possible.</p><table><caption>A one-day supplier check</caption><thead><tr><th>Look at</th><th>Ask to see</th><th>Warning sign</th></tr></thead><tbody><tr><td>Scope and approval</td><td>Current listing for the method and site address</td><td>Certificate belongs to another site or method</td></tr><tr><td>People</td><td>Certification file and eye examination for the named examiner</td><td>File shows training but no practical examination</td></tr><tr><td>Procedure</td><td>Revision at the workstation and its approval</td><td>Workstation copy differs from the approved one</td></tr><tr><td>Equipment</td><td>Calibration labels and the shift's process checks</td><td>Every check filled in with the same value</td></tr><tr><td>Reference standards</td><td>Identity, condition and storage</td><td>Cracked panel or block without traceable number</td></tr><tr><td>Part control</td><td>Traveller, serial marking and quarantine area</td><td>Tested and untested parts share a rack</td></tr><tr><td>Reports</td><td>A finished report traced back to raw data</td><td>Report cannot be linked to serial and examiner</td></tr><tr><td>Subcontracting</td><td>Purchase orders for work sent out</td><td>Your work is passed on without notice</td></tr></tbody></table><p>Choose one completed job, not one offered by the supplier. Trace it from receiving to shipment. Then compare the time booked with the area tested.</p><p><strong>Example.</strong> A part has 0.9 m<sup>2</sup> of surface. At a slow and careful viewing rate, a shop trial took 20 minutes per square metre. Viewing one part should take about 0.9 x 20 = 18 minutes. A record showing 12 parts viewed in 60 minutes gives five minutes each. That does not prove a missed flaw. It does require an explanation, which is exactly what an audit is for.</p><p>Findings that affect detection stop the first article. A missing signature can be corrected. An examiner working beyond their certification means the part must be tested again.</p>"
+  },
+  {
+   "heading": "Decide when a partial FAI must include the NDT",
+   "html": "<p>A partial, or delta, FAI covers only what changed. The Land Systems field guide lists new part number, lapse in production, and changes to design, process or manufacturing location as example reasons. The allowed lapse is stated in the standard and in customer clauses, so read the current text. Do not rely on a figure remembered from an earlier job.</p><p>NDT changes slip through because nothing changed on the drawing. Use a list like this at change review.</p><table><caption>Change review questions for NDT</caption><thead><tr><th>Change</th><th>Does the part need another look?</th><th>NDT action to consider</th></tr></thead><tbody><tr><td>New casting or forging source</td><td>Yes; flaw types and grain may differ</td><td>Review method and repeat first-part NDT</td></tr><tr><td>Forging changed to machined plate</td><td>Yes; grain flow and flaws differ</td><td>New scan directions and technique</td></tr><tr><td>Film changed to digital detector</td><td>Process change</td><td>Requalify image quality and viewing</td></tr><tr><td>Manual scan changed to automated</td><td>Process change</td><td>Compare both on known reflectors</td></tr><tr><td>New NDT laboratory</td><td>Source change</td><td>Approval check, technique approval, partial FAI</td></tr><tr><td>Laboratory moves building</td><td>Location change</td><td>Confirm scope and repeat equipment checks</td></tr><tr><td>New penetrant product family</td><td>Process change</td><td>Confirm it is permitted; repeat process checks</td></tr><tr><td>Machining stock reduced</td><td>Possible</td><td>Check whether surface laps and near-surface flaws are now left in</td></tr></tbody></table><p>Record the decision when the answer is no. A dated line with the reason is far easier to defend than silence. The <a href=\"/tools/production-ndt-first-article-to-batch\">first-article-to-batch tool</a> can help structure the handover to repeat production.</p>"
+  },
+  {
+   "heading": "Handle a first article that fails NDT",
+   "html": "<p>A rejected first part is useful evidence. The usual mistake is to choose the next part that passes and file that one.</p><p>Keep the failed part. Record flaw position, type and stage. Find out whether the process created it, or the material brought it in. If the part is repaired, the repair is a new process with its own examination, and may need customer consent. If the customer accepts a deviation, it still counts as a nonconformance on the form in the Land Systems guide, which also asks for a partial FAI at the next conforming delivery.</p><p>Look at recorded indications below the reject limit too. Suppose the limit is 1.6 mm and the first five parts show indications of 1.2, 1.3, 1.3, 1.4 and 1.5 mm. Each part passes. The average is 1.34 mm and the largest uses 94% of the limit. That process has little room, and the trend should be discussed before the batch is released.</p>"
+  },
+  {
+   "heading": "Assemble a file that another engineer can follow",
+   "html": "<p>Start from the balloon number and check that every NDT claim leads to evidence in no more than two steps.</p><ol><li>Balloon 41c points to report 118 and coverage map zone C.</li><li>Report 118 names part serial, technique revision, equipment, examiner, date, stage and result.</li><li>The technique revision points to its approval and demonstration.</li><li>Form 2 shows supplier, specification, customer approval and certificate number.</li><li>The route card shows that the operation took place before coating and after the last metal removal.</li><li>Raw images, scans or photographs have a location and storage period.</li></ol><p>Check dates against each other. A penetrant report dated after paint is a clear conflict. So is a technique approved a week after the part was tested. Check serial numbers and drawing revision in the same way.</p><p>There is a limit to what an FAI can show. One good part proves that the process worked once. It says nothing about drift, operator variation or rare flaws. The control plan must take over with inspection frequency, process checks and reaction rules. The <a href=\"/guides/production-ndt-first-article-to-batch\">guide to moving from first article to batch</a> picks up at that point.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is NDT recorded on AS9102 Form 2 or Form 3?",
+   "a": "Usually both. Form 2 identifies the special process, specification, source and certificate. Form 3 records whether the drawing characteristic was met. Confirm the preferred placement with the customer, because their instructions may differ."
+  },
+  {
+   "q": "Does the first article need a part-specific NDT technique?",
+   "a": "For most parts it should. A general procedure cannot show the scan directions, zones, access limits or acceptance levels for one shape. The order or customer specification says whether approval is needed before use."
+  },
+  {
+   "q": "Is a certificate of conformance enough evidence for NDT?",
+   "a": "It confirms a statement by the supplier. For a first article, also ask for the inspection report, technique revision, coverage and acceptance limit, so the result can be traced to the drawing requirement."
+  },
+  {
+   "q": "Does changing the NDT laboratory trigger a partial FAI?",
+   "a": "Treat it as a source or process change and review it. In most cases the affected NDT entries need fresh evidence. The contract edition of the standard and the customer clause give the final answer."
+  },
+  {
+   "q": "Can the first article be tested with extra care?",
+   "a": "It should be tested exactly as production will be. Extra time, a different examiner or a special set-up proves a process that will not be used again. Added checks may be done, but record them separately."
+  },
+  {
+   "q": "Who approves an NDT technique for a first article?",
+   "a": "The person named by the customer or the governing specification, commonly a Level III in that method. The customer may also need to approve it. The quality engineer checks that this happened before the test date."
+  }
+ ],
+ "related": [
+  "/guides/production-ndt-first-article-to-batch",
+  "/tools/production-ndt-first-article-to-batch",
+  "/practices/additive-manufactured-parts-ndt-cap-cct-vs-ut",
+  "/guides/nonconformance-disposition-production-examination-evidence"
+ ],
+ "references": [
+  {
+   "label": "General Dynamics Land Systems: AS9102C forms, numbered explanation",
+   "url": "https://www.gdls.com/wp-content/uploads/2025/12/AS9102C-Numbered-Explanation-Dec-2025-FINAL.pdf"
+  },
+  {
+   "label": "Textron Systems: supplier first article inspection, QASP52 Revision D",
+   "url": "https://www.textronsystems.com/sites/default/files/_documents/QASP52_Supplier%20FAI_RevD.pdf"
+  },
+  {
+   "label": "GKN Aerospace: AS9102 first article inspection report common mistakes",
+   "url": "https://www.gknaerospace.com/media/mpibej0a/as9102-first-article-inspection-report-common-mistakes.pdf"
+  },
+  {
+   "label": "Quality Magazine: how to create an AS9102 first article inspection report",
+   "url": "https://www.qualitymag.com/articles/95613-how-to-create-an-as9102-first-article-inspection-report"
+  }
+ ],
+ "queries": [
+  "first article inspection ndt",
+  "as9102 ndt special process form 2",
+  "partial fai change of ndt supplier",
+  "ndt supplier audit checklist"
+ ],
+ "reviewed": "2026-12-30"
+}
