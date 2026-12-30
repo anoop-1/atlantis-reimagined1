@@ -58,10 +58,10 @@ export default function Page() {
           <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
           <ul className="space-y-2">
               <li><a href="/standards" className="text-blue-600 hover:underline">Aerospace NDT Standards Overview</a></li>
-              <li><a href="/standards/nas-410" className="text-blue-600 hover:underline">NAS 410 Certification Guide</a></li>
-              <li><a href="/standards/nadcap" className="text-blue-600 hover:underline">NADCAP Accreditation Guide</a></li>
+              <li><a href="/standards/nas-410-vs-en-4179-aerospace-certification-paths" className="text-blue-600 hover:underline">NAS 410 Certification Guide</a></li>
+              <li><a href="/standards/nadcap-audit-readiness-aerospace-ndt-shop" className="text-blue-600 hover:underline">NADCAP Accreditation Guide</a></li>
               <li><a href="/applications" className="text-blue-600 hover:underline">Aerospace NDT Applications</a></li>
-              <li><a href="/applications/composite-inspection" className="text-blue-600 hover:underline">Composite Material NDT</a></li>
+              <li><a href="/applications" className="text-blue-600 hover:underline">Composite Material NDT</a></li>
           </ul>
         </section>
 

@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/blog/certification-currency-is-an-operations-problem-not-an-hr-one",
@@ -36,7 +36,7 @@ export const resources = [
     "group": "Practical guides"
   },
   {
-    "href": "/study/study-plan-for-passing-multiple-api-exams-in-12-months",
+    "href": "/study/open-book-questions-api-510-test-strategy",
     "title": "A Study Plan for Passing Multiple API Exams in 12 Months",
     "group": "Subject resources"
   },
@@ -51,23 +51,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/study/api-570-piping-inspector-study-plan-2026",
-    "title": "API 570 Piping Inspector Study Plan (2026)",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/study/api-579-fitness-for-service-personnel-cert",
-    "title": "API 579 Fitness-for-Service Personnel Certification: What to Expect",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/study/api-580-rbi-prep-from-an-actual-exam-taker",
+    "href": "/study/api-icp-recertification-2-cycle-cycle",
     "title": "API 580 RBI Prep From an Actual Exam-Taker",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/study/api-653-aboveground-tank-inspector-prep",
-    "title": "API 653 Aboveground Tank Inspector Prep: What the Exam Actually Tests",
     "group": "Subject resources"
   },
   {
@@ -77,12 +62,7 @@ export const resources = [
   },
   {
     "href": "/study",
-    "title": "API Certification Guide — In-Depth Articles",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/study/api-icp-recertification-2-cycle-cycle",
-    "title": "API ICP Recertification: Surviving the 3-Year Cycle",
+    "title": "API inspector exam study guides",
     "group": "Subject resources"
   },
   {
@@ -103,11 +83,6 @@ export const resources = [
   {
     "href": "/industries-and-applications",
     "title": "Industries and applications",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/study/open-book-questions-api-510-test-strategy",
-    "title": "Open-Book Questions in API 510: A Test-Day Strategy",
     "group": "Subject resources"
   },
   {

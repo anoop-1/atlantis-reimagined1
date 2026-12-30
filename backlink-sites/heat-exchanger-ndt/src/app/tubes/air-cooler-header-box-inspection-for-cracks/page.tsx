@@ -1,125 +1,109 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "heat-exchanger-ndt",
+  "path": "/tubes/air-cooler-header-box-inspection-for-cracks",
+  "title": "Air Cooler Header Box Inspection for Cracks: Where to Look",
+  "description": "Where air cooler header boxes crack, which welds to scan from outside, ultrasonic skip distances, plug sheet checks and what to do when a crack is found.",
+  "h1": "Air cooler header boxes: finding cracks in the welds, plug sheet and ligaments",
+  "summary": "Put the effort on the long corner welds that join the top and bottom plates to the plug sheet and tubesheet. Most cracks driven by the process start inside, so an outside surface test alone will miss them. Combine angle beam ultrasonics from the top and bottom plates with internal viewing through plug holes, then check plug seats, partition welds and nozzles.",
+  "offer": "inspection",
+  "handoff": "Get specialist support when the header is in sour or hydroprocessing service, is made of duplex steel or shows any crack-like signal, because the scan plan and the repair both depend on the weld detail and metal.",
+  "sections": [
+    {
+      "heading": "Which welds to put first",
+      "html": "\u003cp>A header box is a flat-sided pressure vessel. Flat plates bend under pressure, and the bending peaks at the corners, which is exactly where the long welds are. A review of duplex steel reactor effluent air coolers by the engineering firm Becht says the most significant failures were ruptures at the top and bottom plate welds to the plug sheet and tubesheet. That is one metal in one service. The geometry behind it applies to all header boxes.\u003c/p>\u003ctable>\u003ccaption>Header box locations in order of attention\u003c/caption>\u003cthead>\u003ctr>\u003cth>Location\u003c/th>\u003cth>Why cracks start there\u003c/th>\u003cth>First test\u003c/th>\u003cth>What it misses\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Top and bottom plate to tubesheet\u003c/td>\u003ctd>Bending, weld residual stress, wet process side\u003c/td>\u003ctd>Angle beam ultrasonic from the plate\u003c/td>\u003ctd>Tight flaws lying along the beam\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Top and bottom plate to plug sheet\u003c/td>\u003ctd>Same, with a machined face alongside\u003c/td>\u003ctd>Angle beam ultrasonic from the plate\u003c/td>\u003ctd>Area shadowed by the weld cap\u003c/td>\u003c/tr>\u003ctr>\u003ctd>End plate welds\u003c/td>\u003ctd>Three-way corner, frequent start and stop points\u003c/td>\u003ctd>Magnetic particle outside, ultrasonic where flat\u003c/td>\u003ctd>Internal corner\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Partition or stiffener plate welds\u003c/td>\u003ctd>Different temperatures on each side\u003c/td>\u003ctd>Borescope through plug holes\u003c/td>\u003ctd>Cracks hidden by scale\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Nozzle to header weld\u003c/td>\u003ctd>Pipe load, inlet turbulence\u003c/td>\u003ctd>Outside surface test plus ultrasonic\u003c/td>\u003ctd>Root on set-on details\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Ligaments between plug holes\u003c/td>\u003ctd>Thread damage, over-torque\u003c/td>\u003ctd>Penetrant around the seats\u003c/td>\u003ctd>Start deep in the thread\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "How the header design changes the job",
+      "html": "\u003cp>Three common designs exist. A plug header has a threaded plug opposite each tube. A cover plate header has a bolted flat cover that comes off for full access. A bonnet or manifold type uses a curved or pipe-like shell. Check the drawing before planning, because the outside view can mislead.\u003c/p>\u003cp>With a plug header you never get direct hands-on access to the inside corner. Each plug hole gives a view roughly the size of the tube. With a cover plate header the inside welds can be cleaned and tested directly, which makes wet fluorescent magnetic particle testing possible on carbon steel. If the choice is still open at the design stage, inspection access is a fair argument for removable covers where the pressure allows it.\u003c/p>\u003cp>Look also for split headers. A multi-pass cooler puts hot inlet tubes and cooler outlet tubes in one box. API 661, the refinery standard for these units, limits the temperature difference between passes that one undivided header may see. Check the edition used for your unit and compare it with present operation. A cooler moved to a new duty may have passed that limit without anyone changing the header.\u003c/p>"
+    },
+    {
+      "heading": "Worked example: the movement a one-piece header has to absorb",
+      "html": "\u003cp>The figures below are an example only. Take carbon steel tubes 9.0 m long with an expansion rate of 12 millionths per degree Celsius. The top pass averages 60 °C hotter than the bottom pass.\u003c/p>\u003col>\u003cli>Free growth difference = 0.000012 × 9,000 mm × 60 = 6.5 mm.\u003c/li>\u003cli>If the two passes are 250 mm apart, free rotation = 6.5 ÷ 250 = 0.026 radian.\u003c/li>\u003cli>In degrees that is 0.026 × 57.3 = about 1.5 degrees.\u003c/li>\u003c/ol>\u003cp>The real header does not move that far, because the tubes and side frames hold it. The part that cannot move becomes stress in the tube joints and corner welds. This explains why distortion and cracking belong in the same inspection. Before scanning, put a straightedge and level on the plug sheet, measure bow at mid-length and compare with the last set of readings. Check too that the header can slide on its supports. Paint ridges, seized bolts and piping that pushes on the nozzle all point to restraint.\u003c/p>"
+    },
+    {
+      "heading": "Damage mechanisms by service",
+      "html": "\u003ctable>\u003ccaption>What the process tells you to expect\u003c/caption>\u003cthead>\u003ctr>\u003cth>Service\u003c/th>\u003cth>Possible damage\u003c/th>\u003cth>Where and what it looks like\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Wet hydrogen sulphide, carbon steel\u003c/td>\u003ctd>Sulphide stress cracking in hard welds; blistering and stepwise cracking in plate\u003c/td>\u003ctd>Inside surface near welds; or flat, layered signals in the plate\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Amine or caustic without stress relief\u003c/td>\u003ctd>Stress corrosion cracking\u003c/td>\u003ctd>Branched cracks beside welds, starting inside\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Hydroprocessing effluent with ammonium bisulphide\u003c/td>\u003ctd>Erosion-corrosion at the inlet; cracking of hard or high-ferrite duplex welds\u003c/td>\u003ctd>Thin inlet end; weld and heat-affected zone\u003c/td>\u003c/tr>\u003ctr>\u003ctd>High-pressure hydrogen, hot\u003c/td>\u003ctd>High temperature hydrogen attack\u003c/td>\u003ctd>Fissures in weld zone, needs a dedicated ultrasonic method\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cyclic duty, frequent fan or steam changes\u003c/td>\u003ctd>Thermal fatigue\u003c/td>\u003ctd>Toes, partition welds, corners\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Outdoor, wet lagging or trapped dirt\u003c/td>\u003ctd>External corrosion\u003c/td>\u003ctd>Under brackets, at the bottom plate\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The Becht review ties duplex cracking to operating pressure above about 1,000 psig together with ammonium bisulphide above 3.5 percent by weight. It describes the affected welds as high in ferrite. So for duplex units, fabrication ferrite readings and the repair history are as useful as the scan. Material heat treatment records matter in the same way for carbon steel in sour service.\u003c/p>"
+    },
+    {
+      "heading": "Setting out the ultrasonic scan",
+      "html": "\u003cp>Work from the outside of the top and bottom plates, aiming at the corner weld. The plate must have enough clean, flat width for the probe to move back from the weld. The table shows how much. Skip distance is plate thickness multiplied by the tangent of the beam angle; double that for the full skip.\u003c/p>\u003ctable>\u003ccaption>Example: probe stand-off for a 20 mm plate\u003c/caption>\u003cthead>\u003ctr>\u003cth>Beam angle\u003c/th>\u003cth>To the far surface (half skip)\u003c/th>\u003cth>Back to the near surface (full skip)\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>45°\u003c/td>\u003ctd>20 × 1.000 = 20 mm\u003c/td>\u003ctd>40 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>60°\u003c/td>\u003ctd>20 × 1.732 = 35 mm\u003c/td>\u003ctd>69 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>70°\u003c/td>\u003ctd>20 × 2.747 = 55 mm\u003c/td>\u003ctd>110 mm\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Then add the probe’s own length in front of and behind the beam exit point. If a stiffener, nozzle or lifting lug stands 60 mm from the weld, a full-skip 70 degree scan is not possible there, and the report should mark that length as limited. Phased array gives several angles from one probe position, which helps in tight space. It does not cancel the geometry.\u003c/p>\u003cp>Scan first with a straight beam. Laminations or stepwise cracking in the plate will block angled sound and can be damage in their own right. Then scan for flaws running along the weld and, with the beam turned, for flaws across it. Cracks across the weld are typical of some stress corrosion cases and are easily forgotten.\u003c/p>\u003cp>The tubesheet side is the harder one. Fins and tubes sit close behind it, so there is little or no scanning surface beyond the weld. Rely on the plate side and say so in the coverage sketch. Weld root details matter as well. A corner joint made with a partial penetration or a backing strip gives a steady root echo along the whole length, which only a drawing or a mock-up can explain.\u003c/p>"
+    },
+    {
+      "heading": "Looking through the plug holes",
+      "html": "\u003cp>Remove plugs in a pattern, not only where they come out easily. Include both ends, both sides of each partition, the inlet nozzle area and any row with past leaks. A borescope with a side view can show the corner weld, the partition weld and the tube ends. Clean first: scale bridges cracks. Take pictures with the plug hole number in the file name. A borescope finds open cracks and gross corrosion. It does not find tight cracks reliably, so a clean picture never replaces the ultrasonic scan.\u003c/p>\u003cp>Tube ends seen from the plug side deserve a note too. Inlet erosion or a leaking expansion joint at the tube end can look like a header leak from outside. The \u003ca href=\"/tubes/tube-to-tubesheet-weld-inspection-techniques\">tube joint guide\u003c/a> explains which test suits that weld. For thinning of the tubes, use a method suited to finned carbon steel, not the header scan.\u003c/p>"
+    },
+    {
+      "heading": "Plug seats, threads and gaskets",
+      "html": "\u003cp>Most header leaks are at plugs, and most plug leaks are not cracks. An industry article in Heat Exchanger World lists wrong gasket material, damaged spot faces, thread wear and poor torque control among the main causes. Inspect the seat before reaching for a bigger wrench.\u003c/p>\u003cul>\u003cli>Look for dents, pits and turning marks on the spot face. A radial scratch is a direct leak path.\u003c/li>\u003cli>Check threads with a gauge. Galling is common where plug and header are both stainless or nickel alloy.\u003c/li>\u003cli>Penetrant test the ring around the hole, then between holes. A crack from hole to hole takes away ligament.\u003c/li>\u003cli>Fit new gaskets of the specified metal and hardness. Do not reuse crushed ones.\u003c/li>\u003cli>Record torque, lubricant and sequence. A changed lubricant changes the bolt-up load at the same torque.\u003c/li>\u003c/ul>\u003cp>Enlarging a damaged hole to the next thread size removes metal from the ligament. It needs a design check by the owner’s engineer before drilling, however small the change looks.\u003c/p>"
+    },
+    {
+      "heading": "Access and safety at the header",
+      "html": "\u003cp>The header sits high up, beside fans that can start remotely. Isolate and lock the fan drives, and allow for natural rotation in wind. Treat trapped liquid behind plugs as pressurised until proven otherwise; loosen each plug slowly from one side. In sour service, iron sulphide scale can self-heat when it dries, and gas can collect inside the box. The site permit has to cover both.\u003c/p>\u003cp>Plan the inspection by header face. A platform on the plug side often gives no reach to the bottom plate, so the lower corner welds go unscanned year after year. If scaffolding is needed for that, put it in the scope early. Mark any weld length that cannot be reached on the header sketch, with the reason, so that it is not mistaken for a length that was scanned and found sound. Give the owner a proposal for reaching it next time.\u003c/p>"
+    },
+    {
+      "heading": "What to do with a crack",
+      "html": "\u003col>\u003cli>Confirm it with a second technique or a different angle, and mark both ends on the metal.\u003c/li>\u003cli>Extend the scan to the whole weld run and the matching weld at the opposite corner and other header.\u003c/li>\u003cli>Check hardness of the weld and heat-affected zone where cracking from hydrogen sulphide is possible.\u003c/li>\u003cli>Decide with the materials engineer whether a sample or replica is needed before grinding removes the evidence.\u003c/li>\u003cli>Have the owner’s engineer decide on repair, reduced operation or replacement. Any fitness-for-service work is theirs.\u003c/li>\u003cli>After repair, repeat the same scan and store the settings for the next opening.\u003c/li>\u003c/ol>\u003cp>Grinding a shallow surface crack can look like the end of the matter. It is not if the cause is still there. A header that cracked in one corner under sour service has three more long corner welds with the same steel, same fluid and often the same welder. Keep the crack map, thickness grid and bow readings together so the next team can see growth. The wider bundle work belongs in the tube bundle program.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can header box cracks be found without shutting down?",
+      "a": "Some can. Outside ultrasonic scans are possible at moderate surface temperature with suitable probes. Internal viewing, plug seat checks and most surface tests need the unit isolated. Confirm the temperature range of the procedure first."
+    },
+    {
+      "q": "Is magnetic particle testing of the outside enough?",
+      "a": "No, unless the only concern is outside fatigue. Cracking driven by the process begins on the wet inside surface and may be deep before it reaches the outer weld."
+    },
+    {
+      "q": "Why does the plug sheet look bowed?",
+      "a": "Pressure bends flat plate, and uneven pass temperatures add rotation. A small steady bow may date from fabrication. A change between two inspections is the figure to report to the engineer."
+    },
+    {
+      "q": "Do duplex headers avoid cracking?",
+      "a": "They resist many forms of corrosion, but welds with too much ferrite can crack when hydrogen enters the metal in severe sour service. Ask for the fabrication ferrite readings and weld repair list."
+    },
+    {
+      "q": "How many plugs should come out?",
+      "a": "Enough to view every type of location: ends, inlet, partitions and past leak areas. The owner may set a larger number by risk. Report which holes were used so the next campaign can choose others."
+    },
+    {
+      "q": "Can a leaking plug be welded shut?",
+      "a": "Seal welding is sometimes proposed. It heats a plate full of holes, blocks access to that tube and may need stress relief in sour service. Treat it as an engineered repair, with a proper review first."
+    }
+  ],
+  "related": [
+    "/tubes/tube-to-tubesheet-weld-inspection-techniques",
+    "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision"
+  ],
+  "references": [
+    {
+      "label": "Becht: duplex stainless steel reactor effluent air coolers in hydroprocessing units",
+      "url": "https://becht.com/becht-blog/entry/risk-assessment-of-refinery-hydroprocessing-unit-reactor-effluent-air-coolers-reacs-made-of-duplex-stainless-steel-dss/"
+    },
+    {
+      "label": "Heat Exchanger World: header plug leaks, causes and resolution",
+      "url": "https://heat-exchanger-world.com/air-cooled-heat-exchangers-header-plug-leaks-common-causes-and-resolution/"
+    },
+    {
+      "label": "R&D Journal (SciELO South Africa): cover type header box design procedure",
+      "url": "https://www.scielo.org.za/j/rd/a/ggNZWSzgRTxhp8gtV93ystL/?lang=en"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Air Cooler Header Box Inspection for Cracks and Distortion",
-  description: "Practical guide for heat exchanger inspectors: how to apply header box inspection in real inspection work, what auditors expect, and where most programs fa...",
-  keywords: ["header box inspection","air cooler header","fin fan header","API 661 header"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://heat-exchanger-ndt.vercel.app/tubes/air-cooler-header-box-inspection-for-cracks" },
-  openGraph: {
-    title: "Air Cooler Header Box Inspection for Cracks and Distortion",
-    description: "Practical guide for heat exchanger inspectors: how to apply header box inspection in real inspection work, what auditors expect, and where most programs fa...",
-    type: 'article',
-    url: "https://heat-exchanger-ndt.vercel.app/tubes/air-cooler-header-box-inspection-for-cracks",
-    siteName: "Heat Exchanger NDT",
-    locale: 'en_US',
-    publishedTime: "2025-12-07T00:00:00.000Z",
-    modifiedTime: "2025-12-07T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://heat-exchanger-ndt.vercel.app/tubes/air-cooler-header-box-inspection-for-cracks", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Air Cooler Header Box Inspection for Cracks and Distortion",
-  "description": "Practical guide for heat exchanger inspectors: how to apply header box inspection in real inspection work, what auditors expect, and where most programs fa...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://heat-exchanger-ndt.vercel.app"
-  },
-  "datePublished": "2025-12-07T00:00:00.000Z",
-  "dateModified": "2025-12-07T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://heat-exchanger-ndt.vercel.app/tubes/air-cooler-header-box-inspection-for-cracks"
-  },
-  "keywords": "header box inspection, air cooler header, fin fan header, API 661 header"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/tubes" className="hover:underline">tubes</a>
-        <span> / </span>
-        <span>Air Cooler Header Box Inspection for Cracks and Distortion</span>
-      </nav>
-      <h1>Air Cooler Header Box Inspection for Cracks and Distortion</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions heat exchanger inspectors, refinery turnaround engineers need to make when working on heat exchanger NDT and tube inspection. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of header box inspection that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any heat exchanger inspectors how often header box inspection drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most header box inspection programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Tube population</th><td>Can every result be placed on the same tube map used by maintenance?</td></tr><tr><th>Preparation and coverage</th><td>How will unexamined or restricted areas be distinguished from examined areas?</td></tr><tr><th>Results and follow-up</th><td>Who selects follow-up work and how is it linked to the original examination?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to header box inspection usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible header box inspection report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of header box inspection should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize header box inspection in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/certification-tracking-for-aerospace-quality-control" rel="noopener">the certification tracking for aerospace quality control ERP page on Atlantis NDT</a> to align their practice with what is already published in the wider community.</p><h3>How header box inspection fits into the bigger picture</h3>
-<p>It is easy to study header box inspection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place header box inspection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iaea.org/topics/non-destructive-testing" rel="noopener nofollow">the IAEA non-destructive testing programme</a> to align their practice with what is already published in the wider community. For most heat exchanger inspectors the question is not "what is header box inspection?" but "where does header box inspection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in header box inspection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on air cooler header</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>API 661 header engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in header box inspection usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How air cooler header fits into the bigger picture</h3>
-<p>It is easy to study air cooler header as an isolated subject — most courses do exactly that — but the engineering value only appears when you place air cooler header alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iaea.org/topics/non-destructive-testing" rel="noopener nofollow">the IAEA non-destructive testing programme</a> to align their practice with what is already published in the wider community. For most heat exchanger inspectors the question is not "what is air cooler header?" but "where does air cooler header sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in air cooler header, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on Heat Exchanger NDT</h2>
-<ul>
-<li><a href="/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision">IRIS vs ECT vs RFET: Tube Inspection Method Decision Matrix</a></li>
-<li><a href="/tubes/cleaning-tubes-before-ndt-why-it-decides-everything">Cleaning Tubes Before NDT: Why It Decides Everything</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

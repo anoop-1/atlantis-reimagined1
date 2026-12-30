@@ -13,7 +13,7 @@ export default function FeaturedArticles() {
         <a href="/compliance" className="text-sm text-red-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/compliance/industrial-radiography-safety-program-essentials" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/compliance/incident-investigation-after-ndt-source-loss" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2024-09-15</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Industrial Radiography Safety Program Essentials</div>
           <div className="mt-2 text-sm text-gray-600">Industrial Radiography Safety Program Essentials</div>
@@ -33,12 +33,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Lockout-Tagout for UT and MT on Rotating Equipment</div>
           <div className="mt-2 text-sm text-gray-600">Lockout-Tagout for UT and MT on Rotating Equipment</div>
         </a>
-        <a href="/compliance/inspector-fatigue-and-pod-the-data-no-one-shares" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/compliance" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2026-04-25</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Inspector Fatigue and Probability of Detection: The Data No One Shares</div>
           <div className="mt-2 text-sm text-gray-600">Inspector Fatigue and Probability of Detection: The Data No One Shares</div>
         </a>
-        <a href="/compliance/iso-45001-and-ndt-safety-program-alignment" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/compliance" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2025-05-21</div>
           <div className="mt-1 text-base font-semibold text-gray-900">ISO 45001 and the NDT Safety Program: How to Align Them</div>
           <div className="mt-2 text-sm text-gray-600">ISO 45001 and the NDT Safety Program: How to Align Them</div>
@@ -53,12 +53,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Confined Space Entry for NDT: Permits, Rescue, and Reality</div>
           <div className="mt-2 text-sm text-gray-600">Confined Space Entry for NDT: Permits, Rescue, and Reality</div>
         </a>
-        <a href="/compliance/crew-rotation-fatigue-and-fitness-for-duty-ndt" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/compliance" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2026-03-14</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Crew Rotation, Fatigue, and Fitness-for-Duty on Long NDT Campaigns</div>
           <div className="mt-2 text-sm text-gray-600">Crew Rotation, Fatigue, and Fitness-for-Duty on Long NDT Campaigns</div>
         </a>
-        <a href="/compliance/incident-reporting-near-miss-culture-for-ndt-teams" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/compliance/incident-investigation-after-ndt-source-loss" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2026-05-11</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Incident Reporting and Near-Miss Culture for NDT Teams</div>
           <div className="mt-2 text-sm text-gray-600">Incident Reporting and Near-Miss Culture for NDT Teams</div>

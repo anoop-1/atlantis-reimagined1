@@ -13,12 +13,12 @@ export default function FeaturedArticles() {
         <a href="/offshore" className="text-sm text-blue-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/offshore/class-survey-ndt-scope-abs-dnv-lloyd" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/offshore/in-water-survey-vs-drydock-survey-ndt-coverage" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2024-10-10</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Class Survey NDT Scope: ABS vs DNV vs Lloyd\'s Register Compared</div>
           <div className="mt-2 text-sm text-gray-600">Class Survey NDT Scope: ABS vs DNV vs Lloyd\'s Register Side-by-Side</div>
         </a>
-        <a href="/offshore/tanker-ballast-tank-inspection-coating-and-thickness" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/vessels" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2025-03-01</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Tanker Ballast Tank Inspection: Coating, Thickness, and Step-Wash</div>
           <div className="mt-2 text-sm text-gray-600">Tanker Ballast Tank Inspection: Coating, Thickness, and Step-Wash</div>
@@ -43,12 +43,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">FPSO Turret Inspection and the Swivel Stack Reality</div>
           <div className="mt-2 text-sm text-gray-600">FPSO Turret Inspection and the Swivel Stack Reality</div>
         </a>
-        <a href="/offshore/subsea-flowline-rigid-vs-flexible-inspection" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/offshore/flexible-riser-inspection-techniques-emerging" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2025-08-29</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Subsea Flowline Rigid vs Flexible: Inspection Approach Differences</div>
           <div className="mt-2 text-sm text-gray-600">Subsea Flowline Rigid vs Flexible: Inspection Approach Differences</div>
         </a>
-        <a href="/offshore/cargo-tank-coating-inspection-on-chemical-tankers" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/vessels" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2025-12-15</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Cargo Tank Coating Inspection on Chemical Tankers</div>
           <div className="mt-2 text-sm text-gray-600">Cargo Tank Coating Inspection on Chemical Tankers</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Mooring Chain Inspection: Onshore vs In-Situ Approaches</div>
           <div className="mt-2 text-sm text-gray-600">Mooring Chain Inspection: Onshore vs In-Situ Approaches</div>
         </a>
-        <a href="/offshore/ballast-water-treatment-system-ndt-considerations" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/offshore" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2026-05-03</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Ballast Water Treatment System NDT Considerations</div>
           <div className="mt-2 text-sm text-gray-600">Ballast Water Treatment System NDT Considerations</div>

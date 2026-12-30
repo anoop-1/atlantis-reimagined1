@@ -1,0 +1,177 @@
+{
+ "advanced-ndt-techniques": {
+  "path": "/deepdives",
+  "h1": "Advanced NDT technique guides",
+  "intro": "Each guide takes one technique and asks what it sees, what it misses and what a site needs in place before it earns its keep. They are written for engineers choosing between scanners, arrays, guided waves and electromagnetic methods, and for Level II and III staff who have to defend that choice in a procedure."
+ },
+ "aerospace-ndt-standards": {
+  "path": "/standards",
+  "h1": "Aerospace NDT standards and process control",
+  "intro": "Aerospace inspection is governed by the customer's specification as much as by the method. These guides cover qualification schemes, audit preparation and the process checks behind eddy current, penetrant and magnetic particle work on airframe, landing gear and engine parts."
+ },
+ "api-certification-guide": {
+  "path": "/study",
+  "h1": "API inspector exam study guides",
+  "intro": "Choose the right API exam, plan the open-book part and keep the certificate valid. The guides explain how the programmes differ and what kind of work each one suits. API sets the rules and runs the exams, so check its current pages before you apply."
+ },
+ "asset-integrity-hub": {
+  "path": "/blog",
+  "h1": "Asset integrity articles",
+  "intro": "Practical articles for integrity engineers: reviewing damage mechanisms, setting operating windows, choosing measures that show real progress and checking inspection data before anyone relies on it."
+ },
+ "coating-inspection-guide": {
+  "path": "/inspections",
+  "h1": "Coating inspection guides",
+  "intro": "Coating work is won or lost before and during application. These guides follow the job in order: surface profile, dew point, film thickness, holiday testing and the failures that show up later."
+ },
+ "composite-testing-hub": {
+  "path": "/techniques",
+  "h1": "Composite inspection techniques",
+  "intro": "Laminates, honeycomb panels, bonded joints and overwrapped vessels hide damage in different places. Each guide starts from the structure and works towards the technique that can see its typical defects."
+ },
+ "construction-ndt-guide": {
+  "path": "/practice",
+  "h1": "Concrete and structural testing guides",
+  "intro": "Find reinforcement, map a deteriorating deck, look for voids around post-tensioning, judge a structure after fire or check a bolted connection. Each guide says what the method measures directly and what still needs a core or an engineer."
+ },
+ "corrosion-management-ndt": {
+  "path": "/management",
+  "h1": "Corrosion management guides",
+  "intro": "Measuring metal loss is easier than explaining it. These guides link the corrosion mechanism, the places it attacks and the inspection data needed to follow it over time."
+ },
+ "heat-exchanger-ndt": {
+  "path": "/tubes",
+  "h1": "Heat exchanger tube inspection guides",
+  "intro": "Tube material, cleanliness and the likely damage decide which inspection works. These guides cover technique choice, cleaning, signal interpretation and the joints and headers that tube probes cannot reach."
+ },
+ "industrial-inspection-resources": {
+  "path": "/topics",
+  "h1": "Running an inspection programme",
+  "intro": "Contracts, staffing, qualification schemes and procedures for owners and managers who buy or organise inspection. The guides concentrate on who is responsible for what and which records prove it."
+ },
+ "lng-inspection-hub": {
+  "path": "/guides",
+  "h1": "LNG inspection guides",
+  "intro": "Cryogenic service changes materials, access and timing. These guides cover storage tanks, piping welds, loading arms, vaporizers and transport equipment, with the records a facility needs for each."
+ },
+ "manufacturing-ndt-quality": {
+  "path": "/practices",
+  "h1": "NDT in manufacturing",
+  "intro": "Production inspection has to find the defects the process makes, at the speed the line runs. The guides cover castings, forgings, tube mills, additive parts and first articles."
+ },
+ "marine-offshore-ndt": {
+  "path": "/offshore",
+  "h1": "Offshore structure and mooring inspection",
+  "intro": "Guides for engineers planning work on jackets, risers, turrets, chains and hulls. Survey credit depends on the class society and an approved supplier, so confirm both before planning a campaign."
+ },
+ "middle-east-ndt-resource": {
+  "path": "/region",
+  "h1": "Inspection work in the Gulf region",
+  "intro": "Gulf projects combine international codes with owner specifications. These guides cover sour service, tanks, buried and insulated pipelines and welder qualification. The owner's current specification always takes priority."
+ },
+ "mining-ndt-hub": {
+  "path": "/mining",
+  "h1": "Mining equipment inspection guides",
+  "intro": "Mining equipment cracks where load, wear and weld repairs meet. The guides cover haul trucks, mills, draglines, hoist ropes and liner bolts, with the areas to scan and the records to keep."
+ },
+ "ndt-automation-future": {
+  "path": "/future",
+  "h1": "Automation and data in NDT",
+  "intro": "Automated systems collect more data than a person can, but someone still has to answer for the result. These guides cover crawlers, drones, assisted interpretation, data hosting and how to check that a system works."
+ },
+ "ndt-careers-portal": {
+  "path": "/paths",
+  "h1": "NDT career guides",
+  "intro": "Moving from welding into inspection, preparing a resume, interviewing for supervisor roles, choosing offshore or onshore work and planning a move abroad. The guides stick to what a candidate can check and prepare."
+ },
+ "ndt-equipment-reviews": {
+  "path": "/reviews",
+  "h1": "NDT equipment selection guides",
+  "intro": "Selection guides for probes, blocks, couplants, magnetising equipment and digital detectors. They start from the job and the procedure. They do not rank brands, and no manufacturer pays to appear."
+ },
+ "ndt-knowledge-hub": {
+  "path": "/guides",
+  "h1": "NDT fundamentals and how-to guides",
+  "intro": "Learn to read a procedure, an A-scan or a radiograph, choose a method and carry out a sound visual inspection. The guides suit trainees and engineers who work beside NDT teams."
+ },
+ "ndt-safety-compliance": {
+  "path": "/compliance",
+  "h1": "Safety guides for NDT crews",
+  "intro": "NDT crews meet hazards their method training may not cover: confined spaces, stored energy, fumes, sources and transport. The guides explain what to settle before work starts. Local law and the site permit system decide the rules."
+ },
+ "ndt-software-solutions": {
+  "path": "/solutions",
+  "h1": "Inspection data and software guides",
+  "intro": "Decide how long to keep files, who may change them, how photographs stay linked to findings and how results reach the maintenance system. The guides help buyers ask precise questions of any vendor."
+ },
+ "ndt-standards-library": {
+  "path": "/library",
+  "h1": "Choosing and reading inspection codes",
+  "intro": "Several codes can look relevant to the same pipe or vessel. These guides explain scope, how the NDT rules differ and where to confirm the edition that your contract names."
+ },
+ "ndt-training-academy": {
+  "path": "/curriculum",
+  "h1": "Designing NDT training",
+  "intro": "For employers and instructors building courses: syllabus design, practical stations, vision checks, on-the-job records and the balance between online and hands-on learning."
+ },
+ "nuclear-ndt-resource": {
+  "path": "/techniques",
+  "h1": "Nuclear in-service inspection guides",
+  "intro": "Nuclear inspection rests on qualified procedures, defined examination categories and traceable records. The guides explain the framework for engineers new to the subject. The licensee's programme governs actual work."
+ },
+ "oil-gas-inspection-guide": {
+  "path": "/sectors",
+  "h1": "Upstream and midstream equipment guides",
+  "intro": "Wellheads, separators, tank batteries, metering skids and gas plants, each with the damage to expect, the points to measure and the record that supports the next decision."
+ },
+ "petrochemical-ndt-hub": {
+  "path": "/processes",
+  "h1": "Process unit inspection guides",
+  "intro": "Each process unit has its own damage. These guides start with temperature, chemistry and material, then set out where to look in coke drums, reactors, amine systems and high-temperature piping."
+ },
+ "pipeline-integrity-guide": {
+  "path": "/case-studies",
+  "h1": "Pipeline integrity guides",
+  "intro": "Tool selection, data validation, direct assessment, coating faults and repair choice for pipeline integrity staff. Worked examples are illustrative and are labelled that way."
+ },
+ "power-generation-ndt": {
+  "path": "/plant",
+  "h1": "Power plant inspection guides",
+  "intro": "Boiler tubes, heat recovery steam generators, steam lines, turbine blade roots and generators. Each guide ties the inspection to the way the component ages and to the outage time available."
+ },
+ "pressure-vessel-ndt": {
+  "path": "/operation",
+  "h1": "In-service pressure vessel inspection",
+  "intro": "Where to measure, when to open the vessel, how to examine nozzles and what can be done on stream. The guides are for owners and inspection engineers working under a pressure vessel code."
+ },
+ "rail-ndt-resource": {
+  "path": "/rail",
+  "h1": "Rail and rolling stock inspection guides",
+  "intro": "Axles, wheelsets, rail heads and field welds fail in different ways. These guides explain the scan set-ups, their blind areas and the records needed when a defect is found."
+ },
+ "renewable-energy-ndt": {
+  "path": "/renewables",
+  "h1": "Wind, solar and hydrogen inspection guides",
+  "intro": "Blades, gearboxes, grouted foundations, solar modules and hydrogen vessels each need a different approach. The guides show what inspection can confirm and what needs monitoring or laboratory work."
+ },
+ "subsea-inspection-guide": {
+  "path": "/deepwater",
+  "h1": "Subsea inspection guides",
+  "intro": "Visibility, positioning and tool access set the limits under water. These guides cover vehicle choice, cathodic protection surveys, flooded member checks, bolting, jumpers and spools."
+ },
+ "tank-inspection-resource": {
+  "path": "/tanks",
+  "h1": "Storage tank inspection guides",
+  "intro": "Floors, roof seals, containment and relocated tanks, for owners planning an inspection or an outage. The guides separate what is visible in service from what needs the tank emptied."
+ },
+ "weld-quality-resource": {
+  "path": "/methods",
+  "h1": "Weld inspection and quality guides",
+  "intro": "Material and joint design decide how a weld can be inspected. These guides cover duplex, orbital and pipeline girth welds, distortion and the weld map that ties the records together."
+ },
+ "welding-inspection-hub": {
+  "path": "/inspect",
+  "h1": "Welding inspection guides",
+  "intro": "From procedure qualification to macro etch, clad components and underwater welds. Each guide explains what the inspector checks and what the result does and does not prove."
+ }
+}

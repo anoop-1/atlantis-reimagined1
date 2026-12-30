@@ -112,8 +112,8 @@ export default function ArticlePage() {
 
 <h2>Related on NDT Equipment Reviews</h2>
 <ul>
-<li><a href="/reviews/epoch-6lt-vs-epoch-650-real-world-comparison">Epoch 6LT vs Epoch 650: A Real-World Comparison for Field UT</a></li>
-<li><a href="/reviews/omniscan-x3-vs-x3-64-which-channel-count-fits">OmniScan X3 vs X3 64: Which Channel Count Actually Fits Your Work?</a></li>
+<li><a href="/reviews/calibration-blocks-buying-guide-2026">Epoch 6LT vs Epoch 650: A Real-World Comparison for Field UT</a></li>
+<li><a href="/reviews/phased-array-probe-buying-guide-frequency-and-aperture">OmniScan X3 vs X3 64: Which Channel Count Actually Fits Your Work?</a></li>
 </ul>
 ` }} />
     </article>

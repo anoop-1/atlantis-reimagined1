@@ -1,0 +1,108 @@
+{
+ "site": "power-generation-ndt",
+ "path": "/plant/boiler-tube-inspection-program-for-fossil-plants",
+ "title": "Boiler Tube Inspection Program for a Fossil Plant Outage",
+ "description": "Plan boiler tube inspection zone by zone: which damage to expect, where to take thickness readings, what they miss, and how to use the results.",
+ "h1": "How to build a boiler tube inspection program around the way tubes fail",
+ "summary": "Build the program from damage mechanisms, not from a fixed grid. Split the boiler into zones, name the damage each zone can suffer, choose a technique that can see it, and compare every thickness reading with the last one. Thickness readings find erosion and fireside wastage. They do not find corrosion fatigue, hydrogen damage or creep, which need their own checks.",
+ "offer": "inspection",
+ "handoff": "Outside help is worth arranging when the outage needs more thickness readings than plant staff can take before scaffolds come down, or when attachment welds and steamside oxide need technicians with those procedures. Bring the zone list, tube drawings and the last set of readings.",
+ "sections": [
+  {
+   "heading": "Start with the zone list, then decide the readings",
+   "html": "<p>This page is for the boiler engineer who has to hand an inspection scope to the outage planner. The useful starting document is a one-page zone list. Each line names a part of the boiler, the damage expected there, the check that finds it and the person who will act on the result.</p><p>A flat grid of thickness readings over every wall looks thorough, but it spends most of the outage measuring sound tube. It also gives false comfort, because several of the damage types that cause leaks leave the wall at full thickness until late in life.</p><p>An Electric Power Research Institute (EPRI) program run at 16 utilities found that most serious availability losses came from repeat failures, not random ones. The causes it named included weak failure analysis, poor choice of corrective action and no system for reporting and tracking failures. So the first input to the scope is your own leak history: tube, elevation, mechanism and what was done about it.</p><table><caption>Zone list for a drum boiler outage scope</caption><thead><tr><th>Zone</th><th>Damage to expect</th><th>First check</th><th>What that check misses</th></tr></thead><tbody><tr><td>Waterwalls near burners</td><td>Fireside wastage, fire cracking</td><td>Visual after cleaning, then ultrasonic thickness on the fire side</td><td>Tight circumferential cracks in the crown</td></tr><tr><td>Waterwalls at sootblowers</td><td>Steam erosion in a ring around the wall box</td><td>Thickness close to the blower opening</td><td>Loss on tubes outside the ring if the blower is misaligned</td></tr><tr><td>Buckstay, windbox and seal attachments</td><td>Corrosion fatigue from the water side</td><td>Shear wave ultrasonics or a tube sample</td><td>Thickness readings show full wall until the crack is deep</td></tr><tr><td>High heat flux waterwall with deposits</td><td>Under-deposit corrosion, hydrogen damage</td><td>Internal borescope, tube sample, specialist ultrasonics</td><td>Outside visual shows nothing</td></tr><tr><td>Superheater and reheater outlet legs</td><td>Long-term overheating (creep), fireside corrosion</td><td>Wall thickness plus steamside oxide thickness</td><td>Hot tubes between the ones measured</td></tr><tr><td>Economizer and primary superheater banks</td><td>Fly ash erosion at gaps, bends and baffles</td><td>Visual with a side light, touch, thickness on polished spots</td><td>Inner rows that cannot be reached</td></tr><tr><td>Dissimilar metal welds</td><td>Cracking along the ferritic side of the weld</td><td>Visual, surface test, specialist ultrasonics</td><td>Early damage below the surface</td></tr></tbody></table>"
+  },
+  {
+   "heading": "How the tube is loaded and why damage shows up on one side",
+   "html": "<p>A boiler tube is a small pressure vessel heated from one side. The fire side runs hotter than the casing side, so metal loss, overheating and deposits collect on the fire-side crown. A reading taken on the membrane side or the back of the tube can be perfectly good while the crown is thin.</p><p>Waterwall tubes are welded to each other through membrane bars and to the outside world through buckstay clips, scallop bars and seal boxes. Those attachments stop the tube from moving freely as the unit starts and stops. An EPRI survey of ten subcritical drum boilers reported that corrosion fatigue starts on the inner, water-touched surface where the fatigue stress is high, usually at attachments. The crack grows outward, so the outside surface looks sound.</p><p>Superheater and reheater tubes carry steam, which cools metal less well than boiling water. As the unit runs, oxide grows on the bore and slows heat transfer, and the tube metal gets hotter. The same oxide layer is useful evidence, because its thickness records the temperature the tube has lived at.</p>"
+  },
+  {
+   "heading": "Set up the thickness survey so it can be repeated",
+   "html": "<p>Ultrasonic thickness testing (UT) times a sound pulse through the wall and back. The physics is simple. The program fails on location control: if this year’s reading is 50 mm away from the last one, the difference between them says little about wastage.</p><ol><li>Fix a numbering rule for tubes and elevations, written on the drawing and on the wall. State which side is tube 1.</li><li>Clean to bare, sound metal. Loose scale and slag give no reading or a wrong one. Do not grind away wall to get a signal.</li><li>Take three positions on a waterwall tube: crown, and about 45 degrees to each side. Report the lowest, and record all three.</li><li>Use a transducer small enough for the tube curvature, and check the gauge on a block of similar steel and thickness before, during and after the shift.</li><li>Repeat any reading that is lower than expected or higher than last time. A wall does not grow, so a gain means a location, scale or gauge error.</li><li>Mark the spots that need repair on the tube and photograph them with the number in view.</li></ol><p>EPRI guidance on overlay repairs describes screening every fifth or tenth tube and measuring more fully where thin areas appear. That two-step pattern works well for waterwalls that have no known problem. Where last outage already found wastage, skip the screen and measure every tube in the patch.</p><table><caption>Example: reading count for one furnace wall (illustrative figures)</caption><thead><tr><th>Part of the wall</th><th>Tubes</th><th>Elevations</th><th>Positions</th><th>Readings</th></tr></thead><tbody><tr><td>Screen: every fifth tube of 200</td><td>40</td><td>10</td><td>1</td><td>400</td></tr><tr><td>Burner belt: every tube in the known patch</td><td>60</td><td>6</td><td>3</td><td>1,080</td></tr><tr><td>Total</td><td></td><td></td><td></td><td>1,480</td></tr></tbody></table><p>If one team records 150 readings an hour in this example, the wall takes about ten hours of measuring, before cleaning, access moves and repeats. Put that number beside the scaffold dates early. The <a href=\"/tools/outage-inspection-priority-work-pack\">outage inspection priority work pack</a> helps when the total is larger than the window.</p>"
+  },
+  {
+   "heading": "Checks for damage that keeps full wall thickness",
+   "html": "<h3>Corrosion fatigue at attachments</h3><p>Choose locations by restraint and history: buckstay corners, windbox attachments, lower furnace seals and places with a past leak. Shear wave ultrasonics from the casing side or beside the attachment can detect cracks on the inner surface, but the technician needs a sample tube with a known notch to set the search. A tube cut from the worst location is still the clearest answer, because it shows crack depth and spacing directly.</p><h3>Hydrogen damage</h3><p>Hydrogen damage forms under heavy deposits on the water side. The steel loses strength while the wall may still measure thick, and EPRI warns that an ordinary thickness test cannot detect it. Specialist methods compare sound speed or scattering with good tube. If one tube in a panel fails this way, treat its neighbours in the same heat zone as suspect until they are checked.</p><h3>Overheated superheater and reheater tubes</h3><p>EPRI’s staged method for these tubes screens with two ultrasonic measurements: the thickest steamside oxide and the thinnest wall. The two numbers feed a life calculation. Where the calculation gives a short answer, sacrificial tube samples and laboratory rupture tests confirm it.</p><p>Oxide needs a high frequency. One patented method uses a 50 MHz contact transducer and reports measuring scale as thin as 5 mils, about 0.13 mm. A standard thickness gauge cannot do this. It also needs a clean, smooth outer surface, so allow preparation time.</p>"
+  },
+  {
+   "heading": "Turn two readings into a decision, with the error included",
+   "html": "<p>The next calculation is the heart of the program. It is worth doing by hand for a few tubes before trusting a spreadsheet, because it shows how sensitive the answer is to small measuring errors.</p><table><caption>Example: one waterwall tube, illustrative figures only</caption><thead><tr><th>Step</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Loss between outages</td><td>5.6 mm minus 5.0 mm</td><td>0.6 mm</td></tr><tr><td>Rate over 24,000 operating hours</td><td>0.6 ÷ 24</td><td>0.025 mm per 1,000 h</td></tr><tr><td>Expected loss to the next outage, 16,000 h</td><td>0.025 × 16</td><td>0.4 mm</td></tr><tr><td>Expected wall at the next outage</td><td>5.0 minus 0.4</td><td>4.6 mm</td></tr><tr><td>Owner’s action thickness for this tube</td><td>Given by the engineer</td><td>4.4 mm</td></tr><tr><td>Margin on the plain numbers</td><td>4.6 minus 4.4</td><td>0.2 mm</td></tr></tbody></table><p>Now allow for 0.15 mm of error in each reading. In the bad direction, the old wall was 5.75 mm and today’s is 4.85 mm. The loss is 0.9 mm in 24,000 hours, or 0.0375 mm per 1,000 hours. Over the next 16,000 hours that is 0.6 mm, leaving 4.25 mm. The same tube is now below the action thickness.</p><p>So the honest result is “repeat the reading, then plan to repair”, not “0.2 mm to spare”. A tube that passes on both calculations can wait. A tube that fails on both goes on the replacement list today.</p><p>The rate is only as good as the past. A change of coal, burner settings or sootblower pressure can alter it, so note such changes beside the numbers.</p>"
+  },
+  {
+   "heading": "Where the minimum wall figure comes from",
+   "html": "<p>The inspector does not choose the rejection thickness. It comes from the construction code calculation for that tube’s diameter, material, pressure and metal temperature, adjusted by the owner’s engineer and any rule of the jurisdiction or insurer.</p><p>Rules of thumb do circulate. An EPRI report on weld overlays quotes one boiler manufacturer as recommending repair or replacement below 85 percent of minimum wall in supercritical waterwalls and below 70 percent in subcritical ones. Those are one maker’s figures for one tube type. They are not a general acceptance rule, and they should not be copied into your procedure without your own engineer’s agreement.</p><p>Ask for the action thickness by zone and tube specification in writing before the outage. Two numbers help: a flag thickness that triggers closer readings, and a lower one that triggers repair. Without them, technicians will be asked to judge at two in the morning, with the furnace scaffold booked to move.</p>"
+  },
+  {
+   "heading": "What to do with a bad tube",
+   "html": "<ul><li><strong>Confirm it.</strong> A second technician repeats the reading, cleans again and checks the neighbours.</li><li><strong>Find the edge.</strong> Measure up, down and sideways until the wall is back to normal. The repair length comes from the edge of the damage, not from the thinnest point.</li><li><strong>Name the mechanism.</strong> A thin tube beside a sootblower and a thin tube at a burner need different fixes. If the cause is unclear, cut a sample and mark flow direction and fire side before it leaves the furnace.</li><li><strong>Choose the repair.</strong> The same EPRI report treats pad welding as a temporary measure and says it should not be used for damage that starts inside the tube. Replacing a length of tube is the lasting repair.</li><li><strong>Test the new welds.</strong> The repair procedure and the applicable code set the method and extent.</li><li><strong>Fix the cause.</strong> Move the shield, reset the blower or correct the chemistry, or the same number will be on next outage’s list.</li></ul><p>Cracks at attachments, creep damage or a tube that has lost strength are engineering questions, not repair-shop ones. The owner’s engineer decides whether the unit can run with them.</p>"
+  },
+  {
+   "heading": "The record that makes the next outage cheaper",
+   "html": "<p>A useful tube record answers one question without a phone call: is this the same place as last time? Keep the raw readings, not only the lowest value on each wall.</p><ul><li>Unit, zone, tube number, elevation and position around the tube.</li><li>Reading, date, operating hours and starts since the last outage.</li><li>Gauge, transducer, calibration block and check times.</li><li>Technician’s name and certification level.</li><li>Surface condition, plus any place that could not be reached and why.</li><li>Action taken: accepted, re-read, repaired or replaced, with the new tube’s material and thickness.</li></ul><p>A tube that has been replaced must have its history reset, or the software will report negative wastage. Trend software only repeats the thicknesses, hours and limits typed into it. It cannot tell that the wrong tube was measured. For the shift-by-shift side of the paperwork, see the <a href=\"/guides/rolling-report-handover-outage-dossier\">rolling report and handover guide</a>.</p>"
+  },
+  {
+   "heading": "Limits to state in the scope",
+   "html": "<p>Write down what the program will not find. Thickness spots cover a tiny share of the surface, so a narrow groove between two spots can be missed. Inner rows of a tight bank may be out of reach. Shear wave results depend on the angle of the crack and on the skill of the operator.</p><p>Gas-touched tubes in a combined-cycle unit behave differently because most of them are finned and packed tightly. They are covered separately in the page on <a href=\"/plant/hrsg-tube-inspection-for-combined-cycle-plants\">HRSG tube inspection</a>. Condenser tubing, which is thin and often nonmagnetic, suits <a href=\"/plant/condenser-tube-inspection-for-power-plants\">eddy current testing from the bore</a> instead.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How often should boiler tubes be inspected?",
+   "a": "There is no single interval that fits every boiler. Most plants tie it to planned outages and set the scope by leak history, measured wastage rates, fuel changes and the rules of the jurisdiction or insurer."
+  },
+  {
+   "q": "Can one thickness survey cover the whole boiler?",
+   "a": "No. It covers erosion and wastage at the spots measured. Corrosion fatigue, hydrogen damage and creep need other techniques or a tube sample."
+  },
+  {
+   "q": "Why is a new reading sometimes thicker than the old one?",
+   "a": "The spot has moved, scale has been included in the reading, the gauge was set up differently or the tube has been replaced. Clean the spot, check the gauge and repeat before using either number."
+  },
+  {
+   "q": "When is a tube sample worth cutting?",
+   "a": "Cut one when the mechanism is unclear, when deposits need weighing, when a life calculation gives a short answer, or when an inner-surface crack signal has to be confirmed. Mark the fire side and the top end first."
+  },
+  {
+   "q": "Who decides whether a thin tube stays in service?",
+   "a": "The owner’s engineer, working from the code calculation and any jurisdiction or insurer rules. The technician reports the thickness, its location and how sure the reading is."
+  },
+  {
+   "q": "Do superheater tubes need more than wall thickness?",
+   "a": "Yes. Steamside oxide thickness shows how hot the tube has run. Wall and oxide together give the engineer a much better basis for a life estimate than either alone."
+  }
+ ],
+ "related": [
+  "/plant/hrsg-tube-inspection-for-combined-cycle-plants",
+  "/plant/steam-piping-creep-damage-monitoring-program",
+  "/guides/outage-inspection-priority-work-pack"
+ ],
+ "references": [
+  {
+   "label": "OSTI: Boiler tube failure reduction program (EPRI GS-7454)",
+   "url": "https://www.osti.gov/biblio/5289829"
+  },
+  {
+   "label": "OSTI: Life assessment of superheater/reheater tubes in fossil boilers",
+   "url": "https://www.osti.gov/biblio/79834"
+  },
+  {
+   "label": "OSTI: Corrosion fatigue of water-touched boiler tubes, survey volume",
+   "url": "https://www.osti.gov/biblio/10154568"
+  },
+  {
+   "label": "EPRI 1009755: Application and Repair of Overlay Welds",
+   "url": "https://restservice.epri.com/publicdownload/000000000001009755/0/Product"
+  },
+  {
+   "label": "US patent 4669310: ultrasonic measurement of internal oxide scale",
+   "url": "https://patents.google.com/patent/US4669310"
+  }
+ ],
+ "queries": [
+  "boiler tube inspection program",
+  "boiler tube thickness testing",
+  "waterwall tube inspection",
+  "superheater tube oxide thickness measurement"
+ ],
+ "reviewed": "2026-12-25"
+}

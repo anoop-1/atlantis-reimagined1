@@ -28,12 +28,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Cathodic Protection Survey for Deepwater Assets: CP Monitoring Best Practice</div>
           <div className="mt-2 text-sm text-gray-600">Cathodic Protection Survey for Deepwater Assets: CP Monitoring Best Practice</div>
         </a>
-        <a href="/deepwater/subsea-weld-flaw-sizing-with-paut-and-tofd" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
+        <a href="/deepwater/subsea-pipeline-fjellsiganger-inspection-flooded-member" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-cyan-600">2025-11-19</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Subsea Weld Flaw Sizing With PAUT and TOFD: Field Workflow</div>
           <div className="mt-2 text-sm text-gray-600">Subsea Weld Flaw Sizing With PAUT and TOFD: Field Workflow</div>
         </a>
-        <a href="/deepwater/fpso-hull-inspection-program-class-survey-coordination" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
+        <a href="/deepwater" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-cyan-600">2026-03-09</div>
           <div className="mt-1 text-base font-semibold text-gray-900">FPSO Hull Inspection Program: Coordinating With Class Surveys</div>
           <div className="mt-2 text-sm text-gray-600">FPSO Hull Inspection Program: Coordinating With Class Surveys</div>
@@ -43,17 +43,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Subsea Jumper and Spool Inspection: A 2026 Workflow</div>
           <div className="mt-2 text-sm text-gray-600">Subsea Jumper and Spool Inspection: A 2026 Workflow</div>
         </a>
-        <a href="/deepwater/subsea-manifold-anode-program-design" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
+        <a href="/deepwater/cathodic-protection-survey-deepwater-cp-monitoring" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-cyan-600">2025-08-16</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Subsea Manifold Anode Program Design and Inspection</div>
           <div className="mt-2 text-sm text-gray-600">Subsea Manifold Anode Program Design and Inspection</div>
         </a>
-        <a href="/deepwater/rov-pilot-handoff-from-vessel-to-onshore-team" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
+        <a href="/deepwater/rov-inspection-class-iii-vs-class-iv-which-tooling" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-cyan-600">2025-11-08</div>
           <div className="mt-1 text-base font-semibold text-gray-900">ROV Pilot Hand-Off: From Vessel to Onshore Engineering Team</div>
           <div className="mt-2 text-sm text-gray-600">ROV Pilot Hand-Off: From Vessel to Onshore Engineering Team</div>
         </a>
-        <a href="/deepwater/mattress-and-stabilization-cover-inspection-pipelines" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
+        <a href="/deepwater/cathodic-protection-survey-deepwater-cp-monitoring" className="block p-4 bg-white border border-gray-200 rounded hover:border-cyan-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-cyan-600">2026-02-25</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Mattress and Stabilization Cover Inspection for Subsea Pipelines</div>
           <div className="mt-2 text-sm text-gray-600">Mattress and Stabilization Cover Inspection for Subsea Pipelines</div>

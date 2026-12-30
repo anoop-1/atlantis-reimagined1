@@ -1,43 +1,46 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export const metadata: Metadata = {
-  alternates: { canonical: "https://renewable-energy-ndt.vercel.app/renewables" },
-  title: 'Renewable Energy NDT — In-Depth Articles',
-  description: 'Long-form practical articles on renewable energy NDT for wind, solar, hydrogen, and geothermal NDT engineers.',
+const hub = {
+  "path": "/renewables",
+  "h1": "Wind, solar and hydrogen inspection guides",
+  "intro": "Blades, gearboxes, grouted foundations, solar modules and hydrogen vessels each need a different approach. The guides show what inspection can confirm and what needs monitoring or laboratory work.",
+  "items": [
+    {
+      "href": "/renewables/hydrogen-storage-vessel-inspection-considerations",
+      "title": "Hydrogen Storage Vessel Inspection Considerations Across Pressure Classes",
+      "description": "Practical guide for wind: how to apply hydrogen storage in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/renewables/pv-module-electroluminescence-and-infrared-inspection",
+      "title": "PV Module Electroluminescence and Infrared Inspection in the Field",
+      "description": "Practical guide for wind: how to apply EL inspection in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/renewables/wind-blade-leading-edge-erosion-detection-and-repair",
+      "title": "Wind Blade Leading Edge Erosion: Detection and Repair",
+      "description": "Working notes for wind on leading edge erosion: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/renewables/wind-turbine-foundation-grout-inspection-offshore",
+      "title": "Wind Turbine Foundation Grout Inspection (Offshore Monopiles)",
+      "description": "A field-oriented walkthrough of monopile grout for wind, with decision matrices, code references, and the documentation auditors actually want."
+    },
+    {
+      "href": "/renewables/wind-turbine-gearbox-and-bearing-condition-monitoring",
+      "title": "Wind Turbine Gearbox and Bearing Condition Monitoring With NDT Overlap",
+      "description": "A field-oriented walkthrough of wind gearbox for wind, with decision matrices, code references, and the documentation auditors actually want."
+    }
+  ]
 };
 
-export default function ContainerIndex() {
-  return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">Renewable Energy NDT — In-Depth Articles</h1>
-      <p className="text-gray-600 mt-3">Practical long-form guides on renewable energy NDT, written for wind, solar, hydrogen, and geothermal NDT engineers.</p>
-      <ul className="mt-8">
-        <li className="border-b border-gray-200 py-6">
-          <a href="/renewables/wind-turbine-foundation-grout-inspection-offshore" className="text-xl font-semibold text-gray-900 hover:text-green-600">Wind Turbine Foundation Grout Inspection (Offshore Monopiles)</a>
-          <p className="text-sm text-gray-500 mt-2">By Sven Mortensen, IIMS &middot; 2024-10-12</p>
-          <p className="text-gray-700 mt-3">Wind Turbine Foundation Grout Inspection (Offshore Monopiles)</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/renewables/green-hydrogen-pipeline-inspection-considerations" className="text-xl font-semibold text-gray-900 hover:text-green-600">Green Hydrogen Pipeline Inspection: New Considerations</a>
-          <p className="text-sm text-gray-500 mt-2">By Sven Mortensen, IIMS &middot; 2025-03-12</p>
-          <p className="text-gray-700 mt-3">Green Hydrogen Pipeline Inspection: New Considerations</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/renewables/csp-receiver-tube-inspection-concentrated-solar" className="text-xl font-semibold text-gray-900 hover:text-green-600">CSP Receiver Tube Inspection for Concentrated Solar Plants</a>
-          <p className="text-sm text-gray-500 mt-2">By Lior Adani, Solar Eng &middot; 2025-08-23</p>
-          <p className="text-gray-700 mt-3">CSP Receiver Tube Inspection for Concentrated Solar Plants</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/renewables/geothermal-well-casing-corrosion-and-inspection" className="text-xl font-semibold text-gray-900 hover:text-green-600">Geothermal Well Casing Corrosion and Inspection Strategy</a>
-          <p className="text-sm text-gray-500 mt-2">By Lior Adani, Geothermal Eng &middot; 2025-12-17</p>
-          <p className="text-gray-700 mt-3">Geothermal Well Casing Corrosion and Inspection Strategy</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/renewables/wind-blade-leading-edge-erosion-detection-and-repair" className="text-xl font-semibold text-gray-900 hover:text-green-600">Wind Blade Leading Edge Erosion: Detection and Repair</a>
-          <p className="text-sm text-gray-500 mt-2">By Sven Mortensen, IIMS &middot; 2026-04-21</p>
-          <p className="text-gray-700 mt-3">Wind Blade Leading Edge Erosion: Detection and Repair</p>
-        </li>
-      </ul>
-    </div>
-  );
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Renewable Energy NDT" },
+  description: "Blades, gearboxes, grouted foundations, solar modules and hydrogen vessels each need a different approach. The guides show what inspection can confirm and.",
+  alternates: { canonical: "https://renewable-energy-ndt.vercel.app/renewables" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

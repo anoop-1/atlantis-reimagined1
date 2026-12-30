@@ -1,121 +1,109 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "pipeline-integrity-guide",
+  "path": "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
+  "title": "MFL vs UT vs EMAT: How to Choose an In-Line Inspection Tool",
+  "description": "Match magnetic flux leakage, ultrasonic and EMAT in-line inspection tools to the threat, the fluid and the line, with a worked speed check.",
+  "h1": "MFL, UT or EMAT: choosing an in-line inspection tool by threat",
+  "summary": "Choose the tool by the defect you need to find. Magnetic flux leakage (MFL) suits general metal loss in gas or liquid lines. Ultrasonic wall measurement (UT) gives direct thickness but needs liquid between sensor and steel. Electromagnetic acoustic transducers (EMAT) look for cracks and coating disbondment without liquid. Many lines need two technologies because no single run covers every threat.",
+  "offer": "consulting",
+  "handoff": "Bring in outside help when the threat list is disputed, when two vendors offer different technologies for the same threat, or when nobody in the team can check a performance specification. An independent review of the specification before the contract is signed is the usual scope.",
+  "sections": [
+    {
+      "heading": "Start with the threat, then rule tools out",
+      "html": "\u003cp>This guide is for the integrity engineer who has to specify a run and defend the choice. The order of work is simple. List the credible threats for the segment, write down the shape and direction of the defect each one makes, and then ask which sensor responds to that shape.\u003c/p>\u003cp>Direction matters more than size at this stage. A wide, shallow corrosion patch and a narrow axial groove can have the same depth, yet one tool will report the first clearly and pass over the second. A crack may have almost no lost volume, so a tool that measures lost volume has little to work with.\u003c/p>\u003ctable>\u003ccaption>Threat to first-choice technology\u003c/caption>\u003cthead>\u003ctr>\u003cth>Threat\u003c/th>\u003cth>Typical defect shape\u003c/th>\u003cth>First tool to consider\u003c/th>\u003cth>What it can leave behind\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>General external or internal corrosion\u003c/td>\u003ctd>Patches and pits with volume\u003c/td>\u003ctd>Axial-field MFL, or UT wall measurement in liquid\u003c/td>\u003ctd>Narrow axial grooves (MFL); very small pits (either)\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Selective corrosion along a long seam\u003c/td>\u003ctd>Narrow, axial, beside the weld\u003c/td>\u003ctd>Circumferential-field MFL\u003c/td>\u003ctd>Tight cracks with no gap\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Stress corrosion cracking in gas\u003c/td>\u003ctd>Axial crack colonies on the outside\u003c/td>\u003ctd>EMAT crack tool\u003c/td>\u003ctd>Short or shallow cracks below the stated threshold\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Fatigue cracks at a seam in a liquid line\u003c/td>\u003ctd>Axial, planar, in or near the weld\u003c/td>\u003ctd>Angle-beam UT crack tool\u003c/td>\u003ctd>Unfavourably tilted planes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Dents and ovality\u003c/td>\u003ctd>Shape change, no metal loss\u003c/td>\u003ctd>Geometry (caliper) tool\u003c/td>\u003ctd>Cracks inside the dent\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Ground movement\u003c/td>\u003ctd>Bending strain over many joints\u003c/td>\u003ctd>Inertial mapping unit\u003c/td>\u003ctd>Strain present before the first run, unless the shape shows it\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "How each sensor sees the pipe wall",
+      "html": "\u003ch3>Magnetic flux leakage\u003c/h3>\u003cp>Strong magnets drive the pipe wall close to magnetic saturation. Where metal is missing, some of the field leaks out and sensors record it. Depth is not measured directly. It is inferred from the size and shape of the leakage signal, so the sizing model and the calibration pulls behind it decide how good the answer is.\u003c/p>\u003cp>The direction of the field sets the blind spot. An axial field is disturbed by features that lie across it, so a long thin axial slot barely shows. Circumferential-field tools turn the magnets by a quarter turn and respond to exactly those slots, but they are weaker on features that are narrow the other way.\u003c/p>\u003ch3>Ultrasonic wall measurement and crack detection\u003c/h3>\u003cp>A wall-measurement tool sends pulses straight into the pipe and times the echoes from the inner and outer surfaces. The result is remaining thickness, not an estimate from lost volume. The same data shows laminations and says plainly whether loss is internal or external.\u003c/p>\u003cp>A crack-detection tool fires the sound at an angle so that it travels through the wall as a shear wave and reflects from planar faces. Wall-measurement and crack sensors may ride on one carrier, but they are separate measurements with separate specifications.\u003c/p>\u003ch3>EMAT\u003c/h3>\u003cp>An EMAT coil and magnet create the sound inside the steel itself. No liquid is needed, which is why the technology matters for dry gas lines. The waves run around the wall between a sender and a receiver. A crack reflects part of the energy, while bonded coating soaks some of it up, so an unusually strong transmitted signal can point to coating that has come away.\u003c/p>"
+    },
+    {
+      "heading": "What the fluid and the line will allow",
+      "html": "\u003cp>Once the threat has picked a technology, the pipeline gets a vote. These checks stop a sound choice from failing in the field.\u003c/p>\u003cul>\u003cli>\u003cstrong>Couplant.\u003c/strong> Conventional UT needs a clean, single-phase liquid. In a gas line that means running the tool in a slug of water or other liquid between sealing pigs, with the supply, disposal and drying that follow.\u003c/li>\u003cli>\u003cstrong>Wax and scale.\u003c/strong> Deposits scatter ultrasound and lift MFL sensors off the wall. Cleaning must be judged by what the last pigs bring back, not by the number of pigs run.\u003c/li>\u003cli>\u003cstrong>Wall thickness.\u003c/strong> Heavy wall is hard to magnetise. Ask the vendor for the field strength expected in the thickest joint, not the average one.\u003c/li>\u003cli>\u003cstrong>Bore and bends.\u003c/strong> Compare minimum bore, bend radius, back-to-back bends, unbarred tees and valve type with the tool data sheet. EMAT and combined tools can be longer and stiffer than a basic MFL tool.\u003c/li>\u003cli>\u003cstrong>Traps.\u003c/strong> Measure the barrel and the oversize section. A tool that fits the line may still not fit the launcher.\u003c/li>\u003c/ul>\u003cp>Record each check as passed, failed or unknown. Unknown is a legitimate entry and it should trigger a gauge pig, a bore survey or a records search. The site guide on \u003ca href=\"/guides/pipeline-inspection-scope-boundaries\">setting inspection scope boundaries\u003c/a> covers how to fix the start and end points of the run.\u003c/p>"
+    },
+    {
+      "heading": "Worked example: will the tool travel too fast?",
+      "html": "\u003cp>Sensors sample at a fixed rate and magnetisation takes time, so every tool has a speed window. In gas the line speed is often above it. The figures below are an illustrative example, not a real line.\u003c/p>\u003ctable>\u003ccaption>Example: gas speed in a DN600 line\u003c/caption>\u003cthead>\u003ctr>\u003cth>Step\u003c/th>\u003cth>Value\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Inside diameter\u003c/td>\u003ctd>0.5906 m, giving a flow area of 0.2740 m²\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Standard flow\u003c/td>\u003ctd>6.0 million m³ a day at 101.325 kPa and 15 °C\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Line condition\u003c/td>\u003ctd>6.0 MPa absolute, 15 °C, compressibility factor 0.87\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Actual flow\u003c/td>\u003ctd>6.0 million × (0.101325 ÷ 6.0) × 0.87 ÷ 86,400 = 1.020 m³/s\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Gas speed\u003c/td>\u003ctd>1.020 ÷ 0.2740 = 3.72 m/s\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Assumed upper tool speed\u003c/td>\u003ctd>3.0 m/s\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Flow that brings the gas to 3.0 m/s\u003c/td>\u003ctd>6.0 × 3.0 ÷ 3.72 = about 4.8 million m³ a day\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The operator in this example has three choices: cut flow by about a fifth during the run, raise line pressure, or use a tool with gas bypass that travels slower than the product. Repeat the sum at the low-pressure end, because gas speeds up as pressure falls. A tool that is inside its window at the launcher may be outside it before the receiver.\u003c/p>\u003cp>Run time is the second half of the check. At 2.0 m/s, a 120 km section takes 16.7 hours, and at 3.0 m/s it takes 11.1 hours. Battery life and data storage need margin beyond that for time spent in the trap and for a stop along the way.\u003c/p>"
+    },
+    {
+      "heading": "Reading a performance specification without being misled",
+      "html": "\u003cp>Three standards frame the conversation in North America. NACE SP0102 covers how in-line inspection (ILI) is planned and run. API Standard 1163 covers how ILI systems are qualified and how their results are verified. ASNT ILI-PQ covers the qualification of the people who run tools and analyse data. For gas lines, 49 CFR 192.493 requires all three, so check which editions the current rule names before writing them into a contract.\u003c/p>\u003cp>A vendor specification usually states four things: the smallest feature the tool should detect, the probability of detecting it, the chance of naming it correctly, and the sizing tolerance with its certainty. Read them together. A tight depth tolerance means little if it applies only to features longer and wider than the ones you fear.\u003c/p>\u003ctable>\u003ccaption>Questions to put to the vendor\u003c/caption>\u003cthead>\u003ctr>\u003cth>Statement in the specification\u003c/th>\u003cth>Follow-up question\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Depth tolerance as a percentage of wall\u003c/td>\u003ctd>For which feature classes, and at what certainty? Does it widen at seam and girth welds?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Minimum crack depth and length\u003c/td>\u003ctd>Is this for single cracks, colonies or both? What happens to closely spaced cracks?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Probability of detection\u003c/td>\u003ctd>Was it shown by pull tests, field digs or calculation? How many features?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Speed range\u003c/td>\u003ctd>What is reported when speed leaves the range: reduced accuracy, or no data?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Sensor loss limit\u003c/td>\u003ctd>How many neighbouring sensors may fail before the run is repeated?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Pipe grade and wall range\u003c/td>\u003ctd>Is my thickest and thinnest joint inside it?\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Get the answers in writing and attach them to the order. They become the yardstick for the \u003ca href=\"/case-studies/ili-data-validation-workflow-anomaly-truth-table\">validation digs after the run\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "When one technology is not enough",
+      "html": "\u003cp>Combined threats usually need combined data. A coal-tar-coated gas line with a history of external corrosion and stress corrosion cracking is a common case. MFL finds the corrosion. EMAT looks for the cracks. Neither report alone explains a corroded area that also holds a crack colony.\u003c/p>\u003ctable>\u003ccaption>Pairings and what the second data set adds\u003c/caption>\u003cthead>\u003ctr>\u003cth>Pair\u003c/th>\u003cth>Extra information gained\u003c/th>\u003cth>Watch for\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Axial MFL and circumferential MFL\u003c/td>\u003ctd>Better shape for long narrow corrosion near the seam\u003c/td>\u003ctd>Two depth values for one feature; agree which governs\u003c/td>\u003c/tr>\u003ctr>\u003ctd>MFL and geometry\u003c/td>\u003ctd>Shows metal loss that lies inside a dent\u003c/td>\u003ctd>Clock-position offset between tool modules\u003c/td>\u003c/tr>\u003ctr>\u003ctd>UT wall and UT crack\u003c/td>\u003ctd>Separates laminations from surface-breaking planes\u003c/td>\u003ctd>Echo loss at rough internal corrosion\u003c/td>\u003c/tr>\u003ctr>\u003ctd>EMAT and MFL\u003c/td>\u003ctd>Helps sort crack-like signals from corrosion edges\u003c/td>\u003ctd>Different odometer slip on separate runs\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Any tool and inertial mapping\u003c/td>\u003ctd>Places features on the ground for digs and finds bending strain\u003c/td>\u003ctd>Survey control points must be tied in\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Data sets only combine when both are tied to the same girth welds. The guide to \u003ca href=\"/guides/reconcile-chainage-coordinates-feature-identity\">reconciling chainage, coordinates and feature identity\u003c/a> explains the joint-by-joint match.\u003c/p>"
+    },
+    {
+      "heading": "What no in-line tool will tell you",
+      "html": "\u003cp>A clean report means that nothing above the reporting threshold was recognised in the pipe that was actually covered. It does not mean the pipe is free of defects. Cracks shorter or shallower than the threshold remain. So do features under failed sensors, in sections run too fast, and in fittings the tool crossed without full contact.\u003c/p>\u003cp>Material strength and toughness are normally outside the scope as well, unless a dedicated tool was run for them. If the failure pressure calculation relies on assumed properties, the ILI result inherits that assumption. Planar defects that could fail before the next inspection may call for a pressure test instead, as discussed in the page on \u003ca href=\"/case-studies/ili-data-validation-workflow-anomaly-truth-table\">pressure testing and integrity verification\u003c/a>.\u003c/p>\u003cp>Lines that cannot be pigged at all need another route, such as a tethered or robotic tool, a pressure test, or \u003ca href=\"/case-studies/direct-assessment-eca-dca-ica-which-when\">direct assessment\u003c/a> where the rules allow it for the threat in question.\u003c/p>"
+    },
+    {
+      "heading": "Selection record to keep on file",
+      "html": "\u003cp>An auditor will not ask which tool was cheapest. The question will be why this tool was suitable for this threat. Keep a short record that answers it:\u003c/p>\u003col>\u003cli>Segment limits, diameter, grade, seam type, wall range and coating.\u003c/li>\u003cli>Threats considered, with the evidence for keeping or dismissing each one.\u003c/li>\u003cli>Defect shape and direction for each threat, and the sensor chosen for it.\u003c/li>\u003cli>Pipeline checks: bore, bends, traps, wall range, cleanliness, speed and couplant.\u003c/li>\u003cli>The vendor performance specification, with any exclusions marked.\u003c/li>\u003cli>Threats the run does not address, and the other assessment that covers them.\u003c/li>\u003cli>Acceptance limits for the run: sensor loss, speed excursions, distance error.\u003c/li>\u003cli>The name of the person who approved the choice, and the date.\u003c/li>\u003c/ol>\u003cp>Item six is the one most often missing. Write it even when the answer is awkward.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can UT tools run in a gas pipeline?",
+      "a": "Conventional ultrasonic tools can, but only inside a liquid batch that keeps the sensors wetted. That brings water supply, disposal, drying and elevation-pressure questions. EMAT was developed for gas lines largely because it avoids the liquid."
+    },
+    {
+      "q": "Does MFL detect cracks?",
+      "a": "Not reliably. MFL responds to lost volume. Some cracks with an open gap that lie across the magnetic field may give a signal, but a tight crack may give none. Use a crack-detection technology when cracking is a credible threat."
+    },
+    {
+      "q": "Is UT more accurate than MFL for corrosion depth?",
+      "a": "UT measures remaining wall directly, so it avoids the sizing model that MFL depends on. That advantage disappears if deposits block the sound or if a steep-sided pit sends the echo away from the sensor. Compare the two specifications for your own defect shapes."
+    },
+    {
+      "q": "Does EMAT measure coating condition?",
+      "a": "It can indicate areas where coating has come away from the steel, because bonded coating damps the sound. It does not show whether cathodic protection reaches the steel there, and it does not replace a look at the pipe in a dig."
+    },
+    {
+      "q": "How often should the tool choice be reviewed?",
+      "a": "Before every run. New leak history, a change of product, a pressure increase or a crack found in a dig can add a threat that the last tool was never meant to find."
+    },
+    {
+      "q": "What if two tools report different depths for the same corrosion?",
+      "a": "First confirm it is the same feature by joint, distance from the girth weld and clock position. Then check whether its shape sits inside both specifications. If the difference still matters to the response, expose it and measure it."
+    }
+  ],
+  "related": [
+    "/case-studies/ili-data-validation-workflow-anomaly-truth-table",
+    "/case-studies/pipeline-coating-disbondment-detection-tools"
+  ],
+  "references": [
+    {
+      "label": "49 CFR 192.493, In-line inspection of pipelines (Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.493"
+    },
+    {
+      "label": "PHMSA fact sheet: In-line inspections (smart pig)",
+      "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fssmartpig"
+    },
+    {
+      "label": "US Department of Energy OSTI report on in-line detection of stress corrosion cracks with EMAT ultrasonics",
+      "url": "https://www.osti.gov/biblio/5537726"
+    },
+    {
+      "label": "Oil & Gas Journal: In-line EMAT expands integrity management capabilities",
+      "url": "https://www.ogj.com/pipelines-transportation/pipelines/article/17208850/inline-emat-expands-im-capabilities"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "In-Line Inspection Tool Selection: MFL vs UT vs EMAT",
-  description: "Working notes for pipeline integrity engineers on in-line inspection: how to choose the technique, document the decision, and survive the next audit.",
-  keywords: ["in-line inspection","MFL ILI","UT crawler","EMAT pipeline"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://pipeline-integrity-guide.vercel.app/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat" },
-  openGraph: {
-    title: "In-Line Inspection Tool Selection: MFL vs UT vs EMAT",
-    description: "Working notes for pipeline integrity engineers on in-line inspection: how to choose the technique, document the decision, and survive the next audit.",
-    type: 'article',
-    url: "https://pipeline-integrity-guide.vercel.app/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
-    siteName: "Pipeline Integrity Guide",
-    locale: 'en_US',
-    publishedTime: "2024-08-19T00:00:00.000Z",
-    modifiedTime: "2024-08-19T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://pipeline-integrity-guide.vercel.app/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "In-Line Inspection Tool Selection: MFL vs UT vs EMAT",
-  "description": "Working notes for pipeline integrity engineers on in-line inspection: how to choose the technique, document the decision, and survive the next audit.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://pipeline-integrity-guide.vercel.app"
-  },
-  "datePublished": "2024-08-19T00:00:00.000Z",
-  "dateModified": "2024-08-19T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://pipeline-integrity-guide.vercel.app/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat"
-  },
-  "keywords": "in-line inspection, MFL ILI, UT crawler, EMAT pipeline"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/case-studies" className="hover:underline">case studies</a>
-        <span> / </span>
-        <span>In-Line Inspection Tool Selection: MFL vs UT vs EMAT</span>
-      </nav>
-      <h1>In-Line Inspection Tool Selection: MFL vs UT vs EMAT</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions pipeline integrity engineers, midstream operators, regulators need to make when working on pipeline integrity & inspection. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of in-line inspection that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any pipeline integrity engineers how often in-line inspection drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most in-line inspection programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Construction or repair weld</th><td>How will each report be linked to the joint and any repair cycle?</td></tr><tr><th>Localized field examination</th><td>Can the field team locate the same feature referenced by the engineering review?</td></tr><tr><th>Programme review</th><td>Which decisions remain with the operator and responsible integrity engineer?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to in-line inspection usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible in-line inspection report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of in-line inspection should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize in-line inspection in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How in-line inspection fits into the bigger picture</h3>
-<p>It is easy to study in-line inspection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place in-line inspection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nrc.gov/reactors/operating/ops-experience.html" rel="noopener nofollow">NRC operating experience reports</a> to align their practice with what is already published in the wider community. For most pipeline integrity engineers the question is not "what is in-line inspection?" but "where does in-line inspection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in in-line inspection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on MFL ILI</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>EMAT pipeline engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in in-line inspection usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-
-<h2>Related on Pipeline Integrity Guide</h2>
-<ul>
-<li><a href="/case-studies/direct-assessment-eca-dca-ica-which-when">Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared</a></li>
-<li><a href="/case-studies/crack-management-program-pipeline-asme-b31-8s">Pipeline Crack Management Program: Aligning with ASME B31.8S</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

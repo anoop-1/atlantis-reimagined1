@@ -18,7 +18,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">GPR vs Rebar Locator: When Each One Earns the Hourly Rate</div>
           <div className="mt-2 text-sm text-gray-600">GPR vs Rebar Locator: When Each One Earns the Hourly Rate</div>
         </a>
-        <a href="/practice/concrete-strength-with-rebound-hammer-vs-ut-velocity" className="block p-4 bg-white border border-gray-200 rounded hover:border-lime-500 hover:shadow transition">
+        <a href="/practice/post-fire-concrete-inspection-strategy" className="block p-4 bg-white border border-gray-200 rounded hover:border-lime-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-lime-600">2025-01-30</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Concrete Strength: Rebound Hammer vs Ultrasonic Pulse Velocity</div>
           <div className="mt-2 text-sm text-gray-600">Concrete Strength: Rebound Hammer vs Ultrasonic Pulse Velocity</div>
@@ -33,17 +33,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Post-Tensioned Cable Inspection: Impact-Echo and UT Strategies</div>
           <div className="mt-2 text-sm text-gray-600">Post-Tensioned Cable Inspection: Impact-Echo and UT Strategies</div>
         </a>
-        <a href="/practice/steel-structure-weld-inspection-aws-d1-5" className="block p-4 bg-white border border-gray-200 rounded hover:border-lime-500 hover:shadow transition">
+        <a href="/practice/high-strength-bolt-inspection-on-structural-connections" className="block p-4 bg-white border border-gray-200 rounded hover:border-lime-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-lime-600">2026-04-02</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Steel Structure Weld Inspection Under AWS D1.5 (Bridge Welding Code)</div>
           <div className="mt-2 text-sm text-gray-600">Steel Structure Weld Inspection Under AWS D1.5 (Bridge Welding Code)</div>
         </a>
-        <a href="/practice/concrete-cover-meter-vs-gpr-accuracy-realities" className="block p-4 bg-white border border-gray-200 rounded hover:border-lime-500 hover:shadow transition">
+        <a href="/practice/gpr-vs-rebar-locator-when-which" className="block p-4 bg-white border border-gray-200 rounded hover:border-lime-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-lime-600">2025-05-20</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Concrete Cover Meter vs GPR: Accuracy Realities for Reinforcement Surveys</div>
           <div className="mt-2 text-sm text-gray-600">Concrete Cover Meter vs GPR: Accuracy Realities for Reinforcement Surveys</div>
         </a>
-        <a href="/practice/masonry-and-stone-structure-ndt-techniques" className="block p-4 bg-white border border-gray-200 rounded hover:border-lime-500 hover:shadow transition">
+        <a href="/practice" className="block p-4 bg-white border border-gray-200 rounded hover:border-lime-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-lime-600">2025-09-08</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Masonry and Stone Structure NDT Techniques for Heritage Buildings</div>
           <div className="mt-2 text-sm text-gray-600">Masonry and Stone Structure NDT Techniques for Heritage Buildings</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">High-Strength Bolt Inspection on Structural Connections</div>
           <div className="mt-2 text-sm text-gray-600">High-Strength Bolt Inspection on Structural Connections</div>
         </a>
-        <a href="/practice/tunnel-lining-inspection-impact-echo-and-radar" className="block p-4 bg-white border border-gray-200 rounded hover:border-lime-500 hover:shadow transition">
+        <a href="/practice/post-tensioned-cable-inspection-impact-echo-and-ut" className="block p-4 bg-white border border-gray-200 rounded hover:border-lime-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-lime-600">2026-05-06</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Tunnel Lining Inspection: Impact-Echo and Radar in Practice</div>
           <div className="mt-2 text-sm text-gray-600">Tunnel Lining Inspection: Impact-Echo and Radar in Practice</div>

@@ -1,5 +1,118 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/career/salary-guide",
+      "destination": "/career",
+      "permanent": true
+    },
+    {
+      "source": "/career/work-visa",
+      "destination": "/career",
+      "permanent": true
+    },
+    {
+      "source": "/certification/cswip-middle-east",
+      "destination": "/certification",
+      "permanent": true
+    },
+    {
+      "source": "/cities",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/cities/abu-dhabi",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/cities/doha",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/cities/dubai",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/cities/jubail",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/cities/riyadh",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/countries/kuwait",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/countries/oman",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/countries/qatar",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/countries/saudi-arabia",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/countries/uae",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/industry/adnoc",
+      "destination": "/industry",
+      "permanent": true
+    },
+    {
+      "source": "/industry/aramco",
+      "destination": "/industry",
+      "permanent": true
+    },
+    {
+      "source": "/region/aramco-cssp-vs-adnoc-mp-getting-approved-vendor",
+      "destination": "/industry",
+      "permanent": true
+    },
+    {
+      "source": "/region/aramco-ipd-stage-gate-vendor-readiness-checklist",
+      "destination": "/industry",
+      "permanent": true
+    },
+    {
+      "source": "/region/aramco-saes-w-welding-and-ndt-deep-dive",
+      "destination": "/region/gcc-welder-qualification-recognition-across-borders",
+      "permanent": true
+    },
+    {
+      "source": "/region/gcc-inspection-mobilization-visa-permits-and-customs",
+      "destination": "/countries",
+      "permanent": true
+    },
+    {
+      "source": "/region/inspection-procurement-the-gcc-way",
+      "destination": "/industry",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

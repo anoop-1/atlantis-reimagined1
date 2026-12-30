@@ -13,7 +13,7 @@ export default function FeaturedArticles() {
         <a href="/region" className="text-sm text-amber-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/region/aramco-cssp-vs-adnoc-mp-getting-approved-vendor" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/industry" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2024-08-12</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Aramco CSSP vs ADNOC MP: Getting on the Approved-Vendor List</div>
           <div className="mt-2 text-sm text-gray-600">Aramco CSSP vs ADNOC MP: Getting on the Approved-Vendor List</div>
@@ -33,12 +33,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Sour Service H2S Inspection Program: A GCC Operator Perspective</div>
           <div className="mt-2 text-sm text-gray-600">Sour Service H2S Inspection Program: A GCC Operator Perspective</div>
         </a>
-        <a href="/region/inspection-procurement-the-gcc-way" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/industry" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2026-04-16</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Inspection Procurement the GCC Way: What Western Vendors Get Wrong</div>
           <div className="mt-2 text-sm text-gray-600">Inspection Procurement the GCC Way: What Western Vendors Get Wrong</div>
         </a>
-        <a href="/region/aramco-saes-w-welding-and-ndt-deep-dive" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/region/gcc-welder-qualification-recognition-across-borders" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-05-13</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Aramco SAES-W Welding and NDT: A Deep Dive</div>
           <div className="mt-2 text-sm text-gray-600">Aramco SAES-W Welding and NDT: A Deep Dive</div>
@@ -48,7 +48,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">GCC Tank Inspection: SAES-D vs API 653 — Where the Standards Diverge</div>
           <div className="mt-2 text-sm text-gray-600">GCC Tank Inspection: SAES-D vs API 653 — Where the Standards Diverge</div>
         </a>
-        <a href="/region/gcc-inspection-mobilization-visa-permits-and-customs" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/countries" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-12-19</div>
           <div className="mt-1 text-base font-semibold text-gray-900">GCC Inspection Mobilization: Visa, Permits, and Customs Realities</div>
           <div className="mt-2 text-sm text-gray-600">GCC Inspection Mobilization: Visa, Permits, and Customs Realities</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">SAES-L Inspection of Buried Pipeline Coatings: 2026 Update</div>
           <div className="mt-2 text-sm text-gray-600">SAES-L Inspection of Buried Pipeline Coatings: 2026 Update</div>
         </a>
-        <a href="/region/aramco-ipd-stage-gate-vendor-readiness-checklist" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/industry" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2026-05-10</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Aramco IPD Stage-Gate Vendor Readiness Checklist for NDT Contractors</div>
           <div className="mt-2 text-sm text-gray-600">Aramco IPD Stage-Gate Vendor Readiness Checklist for NDT Contractors</div>

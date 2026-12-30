@@ -13,7 +13,7 @@ export default function FeaturedArticles() {
         <a href="/methods" className="text-sm text-amber-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/methods/aws-d1-1-weld-acceptance-cracks-vs-incomplete-fusion" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/defects" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2024-10-08</div>
           <div className="mt-1 text-base font-semibold text-gray-900">AWS D1.1 Weld Acceptance: Cracks vs Incomplete Fusion vs Slag</div>
           <div className="mt-2 text-sm text-gray-600">AWS D1.1 Weld Acceptance: Cracks vs Incomplete Fusion vs Slag</div>
@@ -23,12 +23,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Phased Array vs Radiography on Girth Welds: Which Finds More Defects?</div>
           <div className="mt-2 text-sm text-gray-600">Phased Array vs Radiography on Girth Welds: Which Finds More Defects?</div>
         </a>
-        <a href="/methods/visual-weld-inspection-vt-pitfalls-cwi-experience" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/methods" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-06-17</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Visual Weld Inspection (VT) Pitfalls: A CWI Field Perspective</div>
           <div className="mt-2 text-sm text-gray-600">Visual Weld Inspection (VT) Pitfalls: A CWI Field Perspective</div>
         </a>
-        <a href="/methods/welder-qualification-vs-procedure-qualification-records" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/methods/weld-mapping-as-a-quality-discipline" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-11-08</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Welder Qualification vs Procedure Qualification Records: Who Owns What?</div>
           <div className="mt-2 text-sm text-gray-600">Welder Qualification vs Procedure Qualification Records: Who Owns What?</div>
@@ -43,7 +43,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Weld Mapping as a Quality Discipline, Not a Paperwork Burden</div>
           <div className="mt-2 text-sm text-gray-600">Weld Mapping as a Quality Discipline, Not a Paperwork Burden</div>
         </a>
-        <a href="/methods/weld-repair-vs-replace-decisions-on-pressure-piping" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/defects" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2025-09-11</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Weld Repair vs Replace Decisions on Pressure Piping</div>
           <div className="mt-2 text-sm text-gray-600">Weld Repair vs Replace Decisions on Pressure Piping</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Weld Distortion vs Residual Stress: Two Different Problems With Different Cures</div>
           <div className="mt-2 text-sm text-gray-600">Weld Distortion vs Residual Stress: Two Different Problems With Different Cures</div>
         </a>
-        <a href="/methods/weld-inspection-for-cryogenic-services-9-percent-nickel" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
+        <a href="/methods/duplex-stainless-weld-inspection-watchouts" className="block p-4 bg-white border border-gray-200 rounded hover:border-amber-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-amber-600">2026-05-05</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Weld Inspection for Cryogenic Services: 9% Nickel and Beyond</div>
           <div className="mt-2 text-sm text-gray-600">Weld Inspection for Cryogenic Services: 9% Nickel and Beyond</div>

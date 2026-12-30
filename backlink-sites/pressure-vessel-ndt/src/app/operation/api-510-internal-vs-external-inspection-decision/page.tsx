@@ -1,124 +1,114 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "pressure-vessel-ndt",
+  "path": "/operation/api-510-internal-vs-external-inspection-decision",
+  "title": "API 510 Internal vs External Inspection: How to Decide",
+  "description": "When API 510 calls for an internal inspection, when an on-stream inspection can replace it, and how to record the decision, with two worked interval examples.",
+  "h1": "Internal, on-stream or external: the API 510 decision",
+  "summary": "An external inspection never replaces an internal one. Under API 510 the external visual and the internal inspection are separate duties with separate intervals. What can replace the internal is an on-stream inspection: a planned set of examinations made from outside that gives the same information. It is allowed when entry is physically impossible, or when a list of conditions is met in full.",
+  "offer": "inspection",
+  "handoff": "Planning help is worth having when the case rests on thickness mapping from outside, or when a risk-based assessment is proposed in place of the condition list. The inspector still approves the interval.",
+  "sections": [
+    {
+      "heading": "Three inspections that are often mixed up",
+      "html": "\u003cp>Picture an inspector planning next year’s shutdown with twenty vessels on the list and time to open eight. The question for each one is whether it must be opened, whether it can be examined while running, or whether only the routine walk-round is due. The three terms have different meanings.\u003c/p>\u003ctable>\u003ccaption>What each inspection is for\u003c/caption>\u003cthead>\u003ctr>\u003cth>Inspection\u003c/th>\u003cth>Carried out from\u003c/th>\u003cth>Main question\u003c/th>\u003cth>Vessel state\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>External\u003c/td>\u003ctd>Outside, mostly by eye\u003c/td>\u003ctd>Are the shell, supports, insulation, connections and foundations sound?\u003c/td>\u003ctd>Preferably running\u003c/td>\u003c/tr>\u003ctr>\u003ctd>On-stream\u003c/td>\u003ctd>Outside, using thickness and other examinations\u003c/td>\u003ctd>Is the pressure boundary still thick enough and free of the damage expected from the inside?\u003c/td>\u003ctd>Running, or idle but closed\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Internal\u003c/td>\u003ctd>Inside the vessel\u003c/td>\u003ctd>What has the process done to the wall, welds, lining and internals?\u003c/td>\u003ctd>Isolated, cleaned and opened\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The confusion usually starts with “external UT”. A few thickness readings taken during the walk-round do not turn it into an on-stream inspection. That name applies only when the examinations have been planned to stand in for the internal and the inspector has accepted them on that basis.\u003c/p>"
+    },
+    {
+      "heading": "Two clocks run at the same time",
+      "html": "\u003cp>The figures here come from the public 2006 edition of API 510. The current document is the 11th edition of October 2022 with later errata. Check your copy before setting a date, because the wording has been revised since.\u003c/p>\u003cul>\u003cli>\u003cstrong>External clock.\u003c/strong> Each above-ground vessel gets a visual external inspection at an interval not longer than the lesser of five years or the required internal or on-stream interval, unless a risk-based inspection assessment supports something else.\u003c/li>\u003cli>\u003cstrong>Internal or on-stream clock.\u003c/strong> The interval may not exceed one half of the remaining life or ten years, whichever is less.\u003c/li>\u003cli>\u003cstrong>Short life rule.\u003c/strong> With less than four years of remaining life, the interval may be the full remaining life, up to a maximum of two years.\u003c/li>\u003cli>\u003cstrong>Idle time.\u003c/strong> For a vessel in non-continuous service that is isolated and protected from corrosion while idle, the count is in years of actual operation. Its external inspection still follows the calendar.\u003c/li>\u003c/ul>\u003cp>Local law or the insurer may be stricter. A state or provincial rule on operating certificates comes before the code interval.\u003c/p>"
+    },
+    {
+      "heading": "The conditions for staying outside",
+      "html": "\u003cp>If a person cannot physically get in, on-stream inspection is the only choice and the code accepts it. If entry is possible, every condition below has to be true. One failure sends the vessel back to an internal at the next inspection, unless a risk-based assessment provides another route.\u003c/p>\u003ctable>\u003ccaption>Conditions in the 2006 text, and the evidence that proves each\u003c/caption>\u003cthead>\u003ctr>\u003cth>Condition\u003c/th>\u003cth>Evidence to have in hand\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>General corrosion rate known to be under 0.005 in. (0.125 mm) per year\u003c/td>\u003ctd>Two or more comparable surveys, with rates point by point\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Remaining life over ten years\u003c/td>\u003ctd>Calculation using required thickness, not nominal\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Corrosive character of the contents, including trace components, established by at least five years of the same or similar service\u003c/td>\u003ctd>Process history and sample data; signed review of changes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>No questionable condition found in the external inspection\u003c/td>\u003ctd>The report itself, with items closed\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Operating temperature below the lower limit of the creep range for the material\u003c/td>\u003ctd>Actual metal temperature, including hot spots and upsets\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Not subject to environmental cracking or hydrogen damage from the fluid\u003c/td>\u003ctd>Damage review by a corrosion specialist\u003c/td>\u003c/tr>\u003ctr>\u003ctd>No liner that is not integrally bonded, such as strip lining or plate lining\u003c/td>\u003ctd>Fabrication drawing and data report\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The third row is where many cases fail. A new crude, a changed amine or a different water wash can restart the five-year period even though the vessel is unchanged.\u003c/p>"
+    },
+    {
+      "heading": "Two vessels worked through",
+      "html": "\u003cp>Both vessels are examples with made-up readings. Remaining life is the present thickness minus the required thickness, divided by the corrosion rate.\u003c/p>\u003ctable>\u003ccaption>Example: same list, opposite answers (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Item\u003c/th>\u003cth>Vessel A: dry gas filter shell\u003c/th>\u003cth>Vessel B: sour water flash drum\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Present thickness\u003c/td>\u003ctd>0.500 in.\u003c/td>\u003ctd>0.620 in.\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Required thickness\u003c/td>\u003ctd>0.380 in.\u003c/td>\u003ctd>0.500 in.\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Corrosion rate\u003c/td>\u003ctd>0.004 in./year\u003c/td>\u003ctd>0.012 in./year\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Remaining life\u003c/td>\u003ctd>0.120 ÷ 0.004 = 30 years\u003c/td>\u003ctd>0.120 ÷ 0.012 = 10 years\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Half life\u003c/td>\u003ctd>15 years\u003c/td>\u003ctd>5 years\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Longest interval\u003c/td>\u003ctd>10 years (the cap)\u003c/td>\u003ctd>5 years\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Rate under 0.005 in./year?\u003c/td>\u003ctd>Yes\u003c/td>\u003ctd>No\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Life over ten years?\u003c/td>\u003ctd>Yes\u003c/td>\u003ctd>No, it equals ten\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cracking service?\u003c/td>\u003ctd>No\u003c/td>\u003ctd>Possible, wet hydrogen sulfide\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Result\u003c/td>\u003ctd>On-stream can be considered once the other conditions are proved\u003c/td>\u003ctd>Internal inspection\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Both vessels have the same margin, 0.120 in. of spare metal. Rate and service separate them, not thickness. Vessel B would also need an examination for cracks on its inside welds, which no thickness survey can provide.\u003c/p>"
+    },
+    {
+      "heading": "What only an internal inspection shows",
+      "html": "\u003cp>Going inside costs days of cleaning, isolation and gas testing, and it exposes people to a confined space. It also reveals things that an outside probe either cannot see or can see only by luck.\u003c/p>\u003cul>\u003cli>Isolated pits, grooving at a liquid level and attack under deposits, seen across the whole surface instead of at chosen points.\u003c/li>\u003cli>Cracks that start on the process side, using wet fluorescent magnetic particle or penetrant testing on cleaned welds.\u003c/li>\u003cli>Blisters, bulged or leaking linings, disbonded cladding and damaged coating.\u003c/li>\u003cli>Loose trays, broken distributors, plugged drains and missing impingement plates. These often explain why one area corrodes faster.\u003c/li>\u003cli>Deposits that can be sampled and tell the corrosion specialist what is really happening.\u003c/li>\u003c/ul>\u003cp>Opening has its own drawbacks. Wet air on sulfide scale can form acids that crack sensitised stainless steel, and a dry clean vessel may rust once exposed. Some hydrogen-charged steels need care in cooling and depressurising. Those are reasons to plan the opening well, not reasons to skip an internal that is due.\u003c/p>"
+    },
+    {
+      "heading": "Judging the borderline vessel",
+      "html": "\u003cp>Clear cases take five minutes. The hard ones meet the condition list on paper but leave the inspector uneasy. Test the evidence with a few direct questions before agreeing to stay outside.\u003c/p>\u003cul>\u003cli>Was the corrosion rate measured where the damage is worst, or where the ladder happened to reach?\u003c/li>\u003cli>Does the last internal report describe pitting or cracking that the thickness data does not show?\u003c/li>\u003cli>Has any repair been made inside, such as weld overlay or a patch, that needs to be looked at directly?\u003c/li>\u003cli>Have the feed, water wash, inhibitor or operating temperature changed since the rate was worked out?\u003c/li>\u003cli>Is the required thickness a real calculation for each component, including heads and nozzles?\u003c/li>\u003c/ul>\u003cp>Two or more weak answers are a good reason to open the vessel, even if every box could be ticked. The opposite also happens. A vessel may be on the shutdown list only because it was opened last time. If its rate is low, its service is clean and well understood, and the previous internals found nothing, the time may be better spent on a drum with a cracking history.\u003c/p>\u003cp>Cost should enter the discussion openly. Write down what the opening would involve, including cleaning, scaffolding, entry and drying, and what question it would answer. A decision to stay outside that is based only on saving days will not survive an audit.\u003c/p>"
+    },
+    {
+      "heading": "Building an on-stream plan that earns the name",
+      "html": "\u003cp>An on-stream inspection should answer the questions that the last internal answered. Start with that report and list each finding. Then name the outside examination that would show the same thing today.\u003c/p>\u003ctable>\u003ccaption>Matching outside techniques to inside questions\u003c/caption>\u003cthead>\u003ctr>\u003cth>Inside question\u003c/th>\u003cth>Outside option\u003c/th>\u003cth>Remaining gap\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>General thinning\u003c/td>\u003ctd>Ultrasonic readings at fixed locations\u003c/td>\u003ctd>Areas between the locations\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Local thinning at a known spot\u003c/td>\u003ctd>Encoded corrosion mapping\u003c/td>\u003ctd>Loss beyond the mapped boundary\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Weld cracks from the inside\u003c/td>\u003ctd>Angle-beam or phased array ultrasonics on selected welds\u003c/td>\u003ctd>Shallow or tight cracks; welds with poor access\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Lining or coating condition\u003c/td>\u003ctd>Thermography on hot vessels, process indicators\u003c/td>\u003ctd>Early disbonding\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Tray or internals damage\u003c/td>\u003ctd>Gamma scan by a licensed contractor, pressure drop trend\u003c/td>\u003ctd>Cause and exact extent\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Where the gap column matters to safe operation, the on-stream route is not a true substitute. The guide to \u003ca href=\"/operation/corrosion-monitoring-locations-cml-selection-guide\">choosing monitoring locations\u003c/a> covers the thickness part of the plan.\u003c/p>"
+    },
+    {
+      "heading": "Sister vessels and risk-based intervals",
+      "html": "\u003cp>Similar vessels in the same service are often used to support each other. That argument holds only when construction, material, conditions and feed truly match. Inspect the one expected to be worst, usually the first in the flow path, and check the claim with thickness data from the others.\u003c/p>\u003cp>A risk-based inspection (RBI) assessment can replace the fixed limits for the internal or on-stream interval, and can decide whether an internal is needed at all. It has to follow a recognised method, be documented, and be reviewed again when conditions change. RBI does not make missing data harmless. A vessel with unknown corrosion should come out with a higher ranking and an earlier inspection.\u003c/p>"
+    },
+    {
+      "heading": "Writing the decision down",
+      "html": "\u003cp>A later auditor should be able to follow the choice without a phone call. One page is enough if it holds the following.\u003c/p>\u003col>\u003cli>Vessel number, service, material, design conditions and actual operating conditions.\u003c/li>\u003cli>Edition of API 510 used, and any local legal requirement.\u003c/li>\u003cli>Date and main findings of the last internal, on-stream and external inspections.\u003c/li>\u003cli>Governing location, corrosion rate chosen, required thickness and remaining life.\u003c/li>\u003cli>A yes or no against every substitution condition, each with its source document.\u003c/li>\u003cli>Expected damage mechanisms and the examination assigned to each.\u003c/li>\u003cli>Known gaps and how they are to be managed.\u003c/li>\u003cli>Next due dates for the external and for the internal or on-stream inspection.\u003c/li>\u003cli>Inspector’s approval, plus the corrosion specialist’s name where consulted.\u003c/li>\u003c/ol>\u003cp>Deferral is a separate act. If the shutdown moves past the due date, do not rewrite the decision sheet to make the date fit. Raise a deferral with its own risk review and approval. State the new date, any extra examination before it, and the condition that would cancel the extension.\u003c/p>"
+    },
+    {
+      "heading": "What to do when the outside check finds something",
+      "html": "\u003cp>A low reading during an on-stream inspection changes the case. Confirm it, extend the survey around it, and work out remaining life again with the new rate. If the rate passes 0.005 in. per year or the life drops to ten years or less, the conditions no longer hold and the next inspection should be internal.\u003c/p>\u003cp>Crack signals are more urgent. The owner’s engineer decides whether the vessel may stay in service, and the pressure or temperature may need lowering while that is studied. Rate changes that threaten the pressure rating are discussed in the article on \u003ca href=\"/design\">rerating\u003c/a>.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can an external inspection replace an internal inspection?",
+      "a": "No. They are separate requirements. An on-stream inspection can replace the internal when the code conditions are met or entry is physically impossible."
+    },
+    {
+      "q": "What is the maximum internal inspection interval in API 510?",
+      "a": "In the 2006 edition it is the lesser of half the remaining life or ten years, unless a risk-based assessment supports another interval. Check the current edition and local law before using the figure."
+    },
+    {
+      "q": "Does an on-stream inspection have to be done with the vessel running?",
+      "a": "No. The name means the vessel is not entered. It may be in operation or shut down when the examinations are made from outside."
+    },
+    {
+      "q": "Who approves an on-stream inspection in place of an internal?",
+      "a": "The authorized pressure vessel inspector, working within the owner’s inspection organisation, with a corrosion specialist consulted on damage and corrosion rates."
+    },
+    {
+      "q": "What if there are no earlier thickness records?",
+      "a": "Then the corrosion rate is not known and the substitution conditions cannot be shown to hold. Take a baseline, use the code’s provisions for vessels with no history, and plan an internal or an early repeat survey."
+    },
+    {
+      "q": "Does a small vessel with only a handhole need an internal?",
+      "a": "If a person cannot enter, the on-stream route applies. A camera through the handhole is still useful evidence and should be included when the vessel is open."
+    }
+  ],
+  "related": [
+    "/operation/corrosion-monitoring-locations-cml-selection-guide",
+    "/design",
+    "/operation/on-stream-inspection-with-pulsed-eddy-current"
+  ],
+  "references": [
+    {
+      "label": "API 510, Pressure Vessel Inspection Code, 9th edition 2006 (public copy)",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+    },
+    {
+      "label": "ReliaMag, API 510, 570 and 653 inspection intervals",
+      "url": "https://reliamag.com/guides/api-510-570-653-inspection-intervals/"
+    },
+    {
+      "label": "American Petroleum Institute, API 510 body of knowledge, September 2026 examinations",
+      "url": "https://www.api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/510/2026/Sept%202026%20510%20BOK_final.pdf"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "API 510 Internal vs External Inspection: Choosing the Right Approach",
-  description: "API 510 Internal vs External Inspection explained for API 510 inspectors — covering API 510 internal inspection, common pitfalls, and the data your audit p...",
-  keywords: ["API 510 internal inspection","on-stream inspection","pressure vessel inspection","ASME VIII"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://pressure-vessel-ndt.vercel.app/operation/api-510-internal-vs-external-inspection-decision" },
-  openGraph: {
-    title: "API 510 Internal vs External Inspection: Choosing the Right Approach",
-    description: "API 510 Internal vs External Inspection explained for API 510 inspectors — covering API 510 internal inspection, common pitfalls, and the data your audit p...",
-    type: 'article',
-    url: "https://pressure-vessel-ndt.vercel.app/operation/api-510-internal-vs-external-inspection-decision",
-    siteName: "Pressure Vessel NDT",
-    locale: 'en_US',
-    publishedTime: "2024-09-25T00:00:00.000Z",
-    modifiedTime: "2024-09-25T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://pressure-vessel-ndt.vercel.app/operation/api-510-internal-vs-external-inspection-decision", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "API 510 Internal vs External Inspection: Choosing the Right Approach",
-  "description": "API 510 Internal vs External Inspection explained for API 510 inspectors — covering API 510 internal inspection, common pitfalls, and the data your audit p...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://pressure-vessel-ndt.vercel.app"
-  },
-  "datePublished": "2024-09-25T00:00:00.000Z",
-  "dateModified": "2024-09-25T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://pressure-vessel-ndt.vercel.app/operation/api-510-internal-vs-external-inspection-decision"
-  },
-  "keywords": "API 510 internal inspection, on-stream inspection, pressure vessel inspection, ASME VIII"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/operation" className="hover:underline">operation</a>
-        <span> / </span>
-        <span>API 510 Internal vs External Inspection: Choosing the Right Approach</span>
-      </nav>
-      <h1>API 510 Internal vs External Inspection: Choosing the Right Approach</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions API 510 inspectors, fixed-equipment engineers, OEM QA leads need to make when working on pressure vessel inspection. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of api 510 internal inspection that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any API 510 inspectors how often api 510 internal inspection drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most api 510 internal inspection programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Thickness work</th><td>Who confirms that the new measurements can be compared with earlier records?</td></tr><tr><th>Weld examination</th><td>What evidence will show the actual coverage and any limitation?</td></tr><tr><th>Repair support</th><td>Who accepts the repair package and determines subsequent operating decisions?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to api 510 internal inspection usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible api 510 internal inspection report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of api 510 internal inspection should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize api 510 internal inspection in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How API 510 internal inspection fits into the bigger picture</h3>
-<p>It is easy to study API 510 internal inspection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place API 510 internal inspection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nadcap.com/" rel="noopener nofollow">the NADCAP audit programme overview</a> to align their practice with what is already published in the wider community. For most API 510 inspectors the question is not "what is API 510 internal inspection?" but "where does API 510 internal inspection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in API 510 internal inspection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on on-stream inspection</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>ASME VIII engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in API 510 internal inspection usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How on-stream inspection fits into the bigger picture</h3>
-<p>It is easy to study on-stream inspection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place on-stream inspection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nadcap.com/" rel="noopener nofollow">the NADCAP audit programme overview</a> to align their practice with what is already published in the wider community. For most API 510 inspectors the question is not "what is on-stream inspection?" but "where does on-stream inspection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in on-stream inspection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on Pressure Vessel NDT</h2>
-<ul>
-<li><a href="/operation/asme-section-viii-fabrication-ndt-requirements-walkthrough">ASME Section VIII Fabrication NDT Requirements: A Walkthrough</a></li>
-<li><a href="/operation/reformer-tubes-creep-damage-monitoring-strategies">Reformer Tubes Creep Damage Monitoring: Strategies That Work</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

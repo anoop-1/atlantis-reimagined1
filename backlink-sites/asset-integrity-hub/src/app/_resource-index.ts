@@ -1,12 +1,12 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
-    "href": "/blog/building-an-asset-integrity-management-system-12-month-roadmap",
+    "href": "/blog/measuring-asset-integrity-kpis-that-actually-matter",
     "title": "Building an Asset Integrity Management System: A 12-Month Roadmap",
     "group": "Articles"
   },
   {
-    "href": "/blog/closing-the-loop-from-ndt-finding-to-integrity-action",
+    "href": "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
     "title": "Closing the Loop: From an NDT Finding to a Recorded Integrity Action",
     "group": "Articles"
   },
@@ -26,21 +26,6 @@ export const resources = [
     "group": "Articles"
   },
   {
-    "href": "/blog/fitness-for-service-api-579-when-to-use-which-level",
-    "title": "Fitness-for-Service (API 579): When to Use Level 1, 2, or 3",
-    "group": "Articles"
-  },
-  {
-    "href": "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
-    "title": "Inspection Data Quality: When It Quietly Fails Your RBI Model",
-    "group": "Articles"
-  },
-  {
-    "href": "/blog/integrity-management-software-pitfalls-buyers-miss",
-    "title": "Integrity Management Software: Five Pitfalls Buyers Almost Always Miss",
-    "group": "Articles"
-  },
-  {
     "href": "/blog/integrity-operating-windows-ow-best-practices-refineries",
     "title": "Integrity Operating Windows (IOWs): Best Practices for Refineries",
     "group": "Articles"
@@ -51,18 +36,8 @@ export const resources = [
     "group": "Articles"
   },
   {
-    "href": "/blog/measuring-asset-integrity-kpis-that-actually-matter",
-    "title": "Measuring Asset Integrity: KPIs That Actually Matter",
-    "group": "Articles"
-  },
-  {
     "href": "/blog/ndt-erp-for-asset-integrity-programs-2026",
     "title": "NDT ERP Software for Asset Integrity Programs (2026)",
-    "group": "Articles"
-  },
-  {
-    "href": "/blog/risk-based-inspection-vs-time-based-which-cuts-cost-more",
-    "title": "Risk-Based Inspection vs Time-Based: Which Cuts Cost More?",
     "group": "Articles"
   },
   {
@@ -102,7 +77,7 @@ export const resources = [
   },
   {
     "href": "/blog",
-    "title": "Blog | Asset Integrity Digital Hub - NDT & Digital Transformation",
+    "title": "Asset integrity articles",
     "group": "Subject resources"
   },
   {

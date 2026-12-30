@@ -58,10 +58,10 @@ export default function Page() {
           <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
           <ul className="space-y-2">
               <li><a href="/types" className="text-blue-600 hover:underline">Corrosion Types</a></li>
-              <li><a href="/types/pitting" className="text-blue-600 hover:underline">Pitting Corrosion Detection</a></li>
-              <li><a href="/types/cui" className="text-blue-600 hover:underline">Corrosion Under Insulation (CUI)</a></li>
-              <li><a href="/types/scc" className="text-blue-600 hover:underline">Stress Corrosion Cracking (SCC)</a></li>
-              <li><a href="/types/erosion" className="text-blue-600 hover:underline">Erosion-Corrosion</a></li>
+              <li><a href="/types" className="text-blue-600 hover:underline">Pitting Corrosion Detection</a></li>
+              <li><a href="/management/cui-inspection-strategy-when-to-strip-insulation" className="text-blue-600 hover:underline">Corrosion Under Insulation (CUI)</a></li>
+              <li><a href="/management/msl-stress-corrosion-cracking-austenitic-stainless" className="text-blue-600 hover:underline">Stress Corrosion Cracking (SCC)</a></li>
+              <li><a href="/management/erosion-corrosion-vs-flow-accelerated-corrosion" className="text-blue-600 hover:underline">Erosion-Corrosion</a></li>
           </ul>
         </section>
 

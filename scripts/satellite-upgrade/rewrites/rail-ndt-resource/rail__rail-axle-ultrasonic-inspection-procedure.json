@@ -1,0 +1,108 @@
+{
+ "site": "rail-ndt-resource",
+ "path": "/rail/rail-axle-ultrasonic-inspection-procedure",
+ "title": "Rail Axle Ultrasonic Inspection: Writing the Procedure",
+ "description": "How to write a railway axle ultrasonic procedure: crack sites, near-end, far-end, high-angle and bore scans, probe geometry, reference axles and records.",
+ "h1": "How to write an ultrasonic inspection procedure for railway axles",
+ "summary": "A sound axle procedure starts from a crack map, combines near-end, high-angle and far-end scans, and proves each on a reference axle with notches at real crack sites. No single scan covers a solid axle well. Unexplained echoes mean the axle is held, the seat exposed and a surface method used.",
+ "offer": "consulting",
+ "handoff": "Outside help is useful when a new axle drawing has no technique sheet, or when operators disagree on seat echoes. Send the drawing, the current procedure and stored traces from a known sound axle.",
+ "related": [
+  "/rail/rolling-stock-wheel-set-ndt-paut-and-mt",
+  "/rail/rail-bearing-and-axlebox-ndt-program",
+  "/wheel-inspection"
+ ],
+ "references": [
+  {
+   "label": "TWI: Review of rail axle inspection methods (2003)",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/review-of-rail-axle-inspection-methods-september-2003"
+  },
+  {
+   "label": "TWI: Inspection reliability and periodicity for rail axle inspection (2006)",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/inspection-reliability-and-periodicity-for-rail-axle-inspection-june-2006"
+  },
+  {
+   "label": "ASNT Materials Evaluation: railcar axle inspection review (2024)",
+   "url": "https://source.asnt.org/20s0u1v/31"
+  },
+  {
+   "label": "TWI: AxleInspect phased array system for solid axles",
+   "url": "https://www.twi-global.com/media-and-events/insights/development-of-phased-array-ultrasonic-testing-inspection-system-for-testing-solid-railway-axles"
+  },
+  {
+   "label": "EN 16910-1:2018, NDT requirements for wheelsets in maintenance",
+   "url": "https://www.evs.ee/en/evs-en-16910-1-2018"
+  }
+ ],
+ "queries": [
+  "railway axle ultrasonic testing procedure",
+  "rail axle ultrasonic inspection",
+  "near end scan axle ut",
+  "hollow axle ultrasonic inspection"
+ ],
+ "sections": [
+  {
+   "heading": "What the procedure has to settle first",
+   "html": "<p>Start with a drawing, not a flaw detector. Mark every place on the axle where a fatigue crack can start, then ask which beam reaches it with the wheels and bearings in the condition you will find them. A scan that cannot be drawn on that sheet should not be in the procedure.</p><p>Four decisions follow from the drawing: which surfaces are free to couple on, which scans are combined, what artificial defect sets sensitivity, and what happens to an axle that gives an unexplained echo. The rest of the document supports those four.</p><p>Write one procedure per axle family. Two axles with the same journal size can have different seat lengths, relief grooves and end drilling, and each change moves the echo pattern. If the drawing number on the job card is not in the scope table, testing stops until a technique sheet exists.</p>"
+  },
+  {
+   "heading": "Where solid and hollow axles crack",
+   "html": "<p>A rotating axle sees bending that reverses once per turn, so cracks run across the axle, starting from the outside surface. They favour changes in diameter, the edges of press fits, and surface damage on the body.</p><table><caption>Crack sites on a typical outside-journal axle and the access left when wheels stay on</caption><thead><tr><th>Location</th><th>What starts the crack</th><th>Access with wheelset assembled</th></tr></thead><tbody><tr><td>Journal fillet and backing ring area</td><td>Fretting, water entry, bending at the radius</td><td>Hidden; reached from the axle end</td></tr><tr><td>Wheel seat, near the inner or outer edge</td><td>Fretting under the press fit</td><td>Hidden; reached from the end or from the body</td></tr><tr><td>Relief groove or transition beside the seat</td><td>Stress concentration, corrosion</td><td>Partly visible; reached from the body</td></tr><tr><td>Mid-span body</td><td>Corrosion pits, impact dents, tool marks</td><td>Open to surface methods once clean</td></tr><tr><td>Gear, brake disc or motor bearing seats on powered axles</td><td>Fretting and extra geometry</td><td>Often hidden on both sides</td></tr><tr><td>Hollow axle outer surface</td><td>Same as solid</td><td>Reached through the bore</td></tr></tbody></table><p>Published work from TWI notes that many axles are withdrawn for corrosion pits and ballast dents rather than for confirmed cracks. The procedure should therefore separate surface damage found by eye from crack indications found by ultrasound, because the two lead to different workshop action.</p>"
+  },
+  {
+   "heading": "Choosing between the four scans",
+   "html": "<p>Ultrasonic testing (UT) of a solid axle is a set of partial views. None of the manual scans is strong everywhere, and combining them on paper is not the same as combining their coverage.</p><table><caption>What each ultrasonic scan sees and where it is weak</caption><thead><tr><th>Scan</th><th>Probe position</th><th>Strong for</th><th>Weak for</th></tr></thead><tbody><tr><td>Far-end</td><td>0° longitudinal on the end face, range set to the full length</td><td>Large cracks anywhere, with quick coverage from one end</td><td>Small mid-span cracks; crowded geometry echoes</td></tr><tr><td>Near-end</td><td>Angled or refracted longitudinal beam on the end face</td><td>Journal fillet, bearing area, outer part of the seat</td><td>Anything shadowed by drilled holes or beyond the first big diameter step</td></tr><tr><td>High-angle</td><td>Shear wave from the body surface</td><td>Seat edges and transitions under a fitted wheel</td><td>Painted, pitted or curved surfaces with poor coupling</td></tr><tr><td>Bore</td><td>Angle probes on a rotating head inside a hollow axle</td><td>Transverse cracks on the outside surface along the length</td><td>Solid axles; dirty or damaged bores</td></tr></tbody></table><p>TWI collected expert estimates of crack depths needed for reliable detection. In its 2006 paper, 90% probability of detection was put at about 3 mm depth for near-end and high-angle scans and about 12 mm for the far-end scan. Those are estimates for the conditions studied. They are a warning against using the far-end scan alone, not numbers to copy into an acceptance table.</p>"
+  },
+  {
+   "heading": "Working out probe angles and stand-off",
+   "html": "<p>Do the geometry before buying wedges. For an end-face scan, treat the axle as a cylinder and measure the angle from the axle centreline. If the probe sits a distance r from the centre and the target is on the opposite side at radius R and axial distance L, the beam angle is the arctangent of (R + r) / L. For a target on the same side it is the arctangent of (R - r) / L.</p><p>For a high-angle scan on a plain body of diameter D, a shear beam at refracted angle θ meets the far wall after an axial distance of D × tan θ. The path length is D / cos θ.</p><table><caption>Example: beam geometry for an illustrative axle, all dimensions invented</caption><thead><tr><th>Case</th><th>Inputs</th><th>Result</th></tr></thead><tbody><tr><td>End scan to opposite journal fillet</td><td>r = 45 mm, R = 65 mm, L = 250 mm</td><td>23.7° from the axis, 273 mm path</td></tr><tr><td>End scan to same-side fillet</td><td>r = 45 mm, R = 65 mm, L = 250 mm</td><td>4.6° from the axis, 251 mm path</td></tr><tr><td>Body scan at 45°</td><td>D = 160 mm</td><td>160 mm stand-off, 226 mm path</td></tr><tr><td>Body scan at 50°</td><td>D = 160 mm</td><td>191 mm stand-off, 249 mm path</td></tr></tbody></table><p>Check the result against obstacles. Cap screw holes, centre holes and stamped characters take away part of an end face, so a probe position that works at one clock angle may be blocked at the next. State the allowed probe radius and the number of positions, and show the blocked sectors.</p><p>For a body scan, confirm there is room for the probe between the wheel hub, brake discs and gearbox. If only one direction is possible, say so in the coverage statement.</p>"
+  },
+  {
+   "heading": "Reference axle, sensitivity and range",
+   "html": "<p>Calibration on a small block proves the instrument. It does not prove the inspection. Use a reference axle, or a full-section piece with the same end drilling, seats and transitions, and put saw cuts or spark-eroded notches at the sites on the crack map.</p><ul><li>Machine notches transverse to the axis, with depths and lengths measured and recorded.</li><li>Place at least one notch under a fitted ring or wheel seat, because a press fit changes the echo from the interface.</li><li>Put one notch close to a geometry echo, so that operators practise separating the two.</li><li>Set the range so the far wall or end echo stays on screen as a live check on coupling.</li><li>Record a gain level for the reference notch, then a separate scanning gain.</li><li>Repeat the check at the start and end of the shift, after any probe or cable change, and whenever the end echo drops without cause.</li></ul><p>A full-length scan also limits pulse rate. For a 2.2 m axle and a steel velocity of 5.92 mm per microsecond, the pulse needs about 743 microseconds to travel out and back. Several echoes may still be ringing when the next pulse fires, so a rate near the theoretical limit of roughly 1,350 per second would create ghosts. Set it far lower and prove it: a true echo stays put when the pulse rate changes.</p><p>Frequency is a compromise. ASNT’s review of railcar axle testing gives 2.25 to 5 MHz as the usual band. In TWI’s trial, 5 MHz probes resolved shallower defects than 2 MHz, but coarse-grained axles can swallow the higher frequency.</p>"
+  },
+  {
+   "heading": "Scan sequence on the shop floor",
+   "html": "<ol><li>Identify the axle: serial number, end, drawing, material, wheels on or off.</li><li>Clean both end faces to bare metal. Remove raised stamping burrs that lift the probe, but never dress out identity marks.</li><li>Look over the body under good light and mark pits, dents, arc strikes and grinding.</li><li>Check that the back-wall response lies inside the range set on the reference axle. An axle that transmits poorly needs its own correction or another method.</li><li>Run the far-end scan from both ends. Compare the screen with the stored trace for that drawing.</li><li>Run the near-end scan through a full turn at each permitted probe radius.</li><li>Run the high-angle scan along the body towards each seat, with overlap between passes of at least the proportion written in the technique sheet.</li><li>Re-check sensitivity. If it has fallen beyond the allowed tolerance, test again every axle since the last good check.</li></ol><p>Keep the operator’s time realistic. TWI added a caution to its laboratory figures because the trial had no time limit; a shop line does. Fix a maximum number of axles per operator per shift from your own trials, and rotate people between screen work and handling.</p>"
+  },
+  {
+   "heading": "Telling a crack from a press-fit echo",
+   "html": "<p>Fretted seats scatter sound. So do lubricant-filled gaps, ring edges and machined grooves. Give operators a fixed routine so the decision is not a matter of confidence.</p><ul><li><strong>Turn the axle or move the probe round.</strong> A machined step shows at all clock positions. A crack usually rises and falls over an arc.</li><li><strong>Plot the range.</strong> Convert the path and angle to a point on the drawing. If it falls on a step, compare amplitude with the opposite end.</li><li><strong>Approach from another side.</strong> A transverse crack at a seat edge should answer the near-end and the high-angle scan, though not always at equal height.</li><li><strong>Look at the end echo.</strong> A deep crack shadows what lies behind it.</li><li><strong>Change frequency or angle.</strong> Mode-converted signals move in a way that a direct reflector does not.</li></ul><p>If two of these checks disagree, the result is “unresolved”, and the axle is held. The usual next step is to press off the wheel or bearing and use magnetic particle testing on the exposed seat. Eddy current and alternating current field measurement are other surface options. The companion page on <a href=\"/rail/rolling-stock-wheel-set-ndt-paut-and-mt\">wheelset phased array and magnetic particle zones</a> covers that stage.</p>"
+  },
+  {
+   "heading": "Phased array: when it earns its place",
+   "html": "<p>A phased array probe sweeps many beam angles from one spot, so one encoded turn on the end face can cover several transitions. TWI’s AxleInspect prototype used this idea on solid axles, with a 360° encoded scan and end faces of about 110 to 160 mm diameter. The published description covers laboratory trials with artificial defects and says validation work was still needed.</p><p>The gain is a stored picture that a second person can review. The cost is a larger set-up burden: each focal law needs proof, and a sector scan displays many geometry lines that look alarming to a new operator. Keep manual scans in the procedure until your own comparison, on the same axles, shows what the array adds and what it drops.</p>"
+  },
+  {
+   "heading": "Decisions, intervals and the record",
+   "html": "<p>Do not write a repair allowance for a transverse fatigue crack in an ultrasonic procedure. The usual workshop outcome is quarantine, confirmation and a decision under the axle owner’s maintenance rules. In North America, check the current Association of American Railroads (AAR) manual and 49 CFR Part 215 for freight cars. In Europe, EN 16910-1 sets out requirements for non-destructive testing (NDT) of wheelsets during maintenance.</p><p>Inspection intervals belong to the owner’s engineer. One route calculates crack growth from the size the inspection can find to the size that fails, then fits more than one inspection into that window. Another uses the full detection curve and accepts that small cracks are sometimes found and large ones sometimes missed. Both need an honest detection figure for the actual procedure.</p><ul><li>Axle serial number, drawing, end identification and assembly state</li><li>Procedure and technique sheet revision</li><li>Instrument, probes, wedges, cables and their serial numbers</li><li>Reference axle number and gain for each scan</li><li>Areas not covered, with the reason</li><li>Every reportable echo with clock position, axial position, range and amplitude against reference</li><li>Stored traces where the equipment allows it</li><li>Name and certification level of the operator, and of the reviewer</li></ul><p>Manual axle testing traditionally left no trace beyond a signature. A stored end-echo pattern for each axle fixes that cheaply, and the next inspection can compare against it.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can an axle be tested with the wheels and bearings still fitted?",
+   "a": "Yes, in part. End-face and body scans can look under fitted parts, but bearing caps normally have to come off and some sectors may stay blocked. The report should show which areas were not reached."
+  },
+  {
+   "q": "Is the far-end scan enough for routine work?",
+   "a": "It is fast, but it is the least sensitive of the manual scans. TWI’s expert estimates put its reliable detection depth several times deeper than that of near-end and high-angle scans. Use it as one part of a set."
+  },
+  {
+   "q": "Does magnetic particle testing make ultrasound unnecessary?",
+   "a": "Only on surfaces that are bare and accessible. Magnetic particles cannot show a crack under a pressed-on wheel. Ultrasound covers hidden seats, while magnetic particle testing gives better sensitivity on exposed steel."
+  },
+  {
+   "q": "What reference defect should be used?",
+   "a": "Transverse notches at real crack sites in a section matching the axle drawing. Choose the depth from the owner’s crack-growth work and the governing standard, then prove that operators can find it repeatedly."
+  },
+  {
+   "q": "Why do two axles of one type give different end echoes?",
+   "a": "Grain size, heat treatment, end-face finish and coupling all change transmission. If the difference exceeds the correction allowed in the procedure, treat it as a test limitation and not as a pass."
+  },
+  {
+   "q": "How are hollow axles tested?",
+   "a": "A rotating head carrying angle probes runs through the bore and looks outwards. The scan is normally automated and recorded, and TWI describes it as better than end scans for surface-breaking defects near mid-span."
+  }
+ ],
+ "reviewed": "2026-12-25"
+}

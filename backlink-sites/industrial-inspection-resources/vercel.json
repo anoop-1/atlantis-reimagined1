@@ -1,4 +1,37 @@
 {
   "framework": "nextjs",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/topics/benchmarking-cost-per-weld-inspected-2026",
+      "destination": "/topics/inspection-contract-clauses-that-protect-the-owner",
+      "permanent": true
+    },
+    {
+      "source": "/topics/cross-sector-ndt-program-benchmarks-2026",
+      "destination": "/topics",
+      "permanent": true
+    },
+    {
+      "source": "/topics/integrity-data-management-platforms-buyer-guide",
+      "destination": "/topics",
+      "permanent": true
+    },
+    {
+      "source": "/topics/mobilization-demobilization-cost-discipline",
+      "destination": "/topics/inspection-contract-clauses-that-protect-the-owner",
+      "permanent": true
+    },
+    {
+      "source": "/topics/training-budget-allocation-ndt-team",
+      "destination": "/topics/multi-method-ndt-team-staffing-model",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

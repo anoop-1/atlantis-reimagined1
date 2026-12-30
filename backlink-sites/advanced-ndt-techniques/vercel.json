@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/deepdives/digital-radiography-cr-vs-dr-which-system",
+      "destination": "/deepdives",
+      "permanent": true
+    },
+    {
+      "source": "/deepdives/eddy-current-array-for-heat-exchanger-tubes",
+      "destination": "/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
+      "permanent": true
+    },
+    {
+      "source": "/deepdives/industrial-ct-scanning-buyers-mindset",
+      "destination": "/deepdives",
+      "permanent": true
+    },
+    {
+      "source": "/deepdives/paut-vs-tofd-when-to-combine",
+      "destination": "/deepdives/automated-ut-scanner-deployment-2026",
+      "permanent": true
+    },
+    {
+      "source": "/deepdives/time-of-flight-diffraction-tofd-on-thin-wall-pipe",
+      "destination": "/deepdives/automated-ut-scanner-deployment-2026",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

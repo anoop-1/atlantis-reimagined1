@@ -13,14 +13,9 @@ const routes = [
   "/resource-library",
   "/study",
   "/study/api-510-vs-api-570-which-cert-first",
-  "/study/api-570-piping-inspector-study-plan-2026",
-  "/study/api-579-fitness-for-service-personnel-cert",
-  "/study/api-580-rbi-prep-from-an-actual-exam-taker",
-  "/study/api-653-aboveground-tank-inspector-prep",
   "/study/api-936-refractory-personnel-prep-real-syllabus",
   "/study/api-icp-recertification-2-cycle-cycle",
   "/study/api-source-inspection-personnel-program-explained",
-  "/study/open-book-questions-api-510-test-strategy",
-  "/study/study-plan-for-passing-multiple-api-exams-in-12-months"
+  "/study/open-book-questions-api-510-test-strategy"
 ];
 export default function sitemap(): MetadataRoute.Sitemap { return routes.map(route => ({ url: "https://api-certification-guide.vercel.app" + route })); }

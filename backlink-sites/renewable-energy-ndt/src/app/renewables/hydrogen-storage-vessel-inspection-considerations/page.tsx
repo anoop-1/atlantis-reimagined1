@@ -117,7 +117,7 @@ export default function ArticlePage() {
 <h2>Related on Renewable Energy NDT</h2>
 <ul>
 <li><a href="/renewables/wind-turbine-foundation-grout-inspection-offshore">Wind Turbine Foundation Grout Inspection (Offshore Monopiles)</a></li>
-<li><a href="/renewables/green-hydrogen-pipeline-inspection-considerations">Green Hydrogen Pipeline Inspection: New Considerations</a></li>
+<li><a href="/renewables/hydrogen-storage-vessel-inspection-considerations">Green Hydrogen Pipeline Inspection: New Considerations</a></li>
 </ul>
 ` }} />
     </article>

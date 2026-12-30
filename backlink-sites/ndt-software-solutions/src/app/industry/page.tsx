@@ -58,9 +58,9 @@ export default function Page() {
           <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
           <ul className="space-y-2">
               <li><a href="/comparisons" className="text-blue-600 hover:underline">NDT Software Comparison 2026</a></li>
-              <li><a href="/comparisons/reporting-software" className="text-blue-600 hover:underline">Best NDT Reporting Software 2026</a></li>
-              <li><a href="/comparisons/erp-software" className="text-blue-600 hover:underline">NDT ERP Software Comparison</a></li>
-              <li><a href="/comparisons/digital-twin-platforms" className="text-blue-600 hover:underline">Digital Twin Platforms for NDT</a></li>
+              <li><a href="/comparisons" className="text-blue-600 hover:underline">Best NDT Reporting Software 2026</a></li>
+              <li><a href="/comparisons" className="text-blue-600 hover:underline">NDT ERP Software Comparison</a></li>
+              <li><a href="/comparisons" className="text-blue-600 hover:underline">Digital Twin Platforms for NDT</a></li>
               <li><a href="/features" className="text-blue-600 hover:underline">NDT Software Features</a></li>
           </ul>
         </section>

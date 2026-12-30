@@ -1,5 +1,113 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/career/cwi",
+      "destination": "/career",
+      "permanent": true
+    },
+    {
+      "source": "/career/salary",
+      "destination": "/career",
+      "permanent": true
+    },
+    {
+      "source": "/defects/cracks",
+      "destination": "/defects",
+      "permanent": true
+    },
+    {
+      "source": "/defects/lack-of-fusion",
+      "destination": "/defects",
+      "permanent": true
+    },
+    {
+      "source": "/defects/porosity",
+      "destination": "/defects",
+      "permanent": true
+    },
+    {
+      "source": "/inspect/aws-d17-1-aerospace-fusion-welding-walkthrough",
+      "destination": "/standards",
+      "permanent": true
+    },
+    {
+      "source": "/inspect/cwi-vs-cswip-vs-iwi-which-cert-for-which-market",
+      "destination": "/career",
+      "permanent": true
+    },
+    {
+      "source": "/inspect/iwip-and-iwip-c-paths-vs-cwi-comparison",
+      "destination": "/career",
+      "permanent": true
+    },
+    {
+      "source": "/inspect/visual-weld-acceptance-by-code-asme-vs-aws",
+      "destination": "/defects",
+      "permanent": true
+    },
+    {
+      "source": "/inspect/welding-distortion-control-on-thin-plate-fabrication",
+      "destination": "/inspect/gtaw-vs-gmaw-process-influence-on-weld-quality",
+      "permanent": true
+    },
+    {
+      "source": "/ndt-methods/mt-weld",
+      "destination": "/ndt-methods",
+      "permanent": true
+    },
+    {
+      "source": "/ndt-methods/paut-weld",
+      "destination": "/ndt-methods",
+      "permanent": true
+    },
+    {
+      "source": "/ndt-methods/rt-weld",
+      "destination": "/ndt-methods",
+      "permanent": true
+    },
+    {
+      "source": "/ndt-methods/tofd-weld",
+      "destination": "/ndt-methods",
+      "permanent": true
+    },
+    {
+      "source": "/ndt-methods/ut-weld",
+      "destination": "/ndt-methods",
+      "permanent": true
+    },
+    {
+      "source": "/processes",
+      "destination": "/inspect",
+      "permanent": true
+    },
+    {
+      "source": "/processes/smaw-ndt",
+      "destination": "/inspect",
+      "permanent": true
+    },
+    {
+      "source": "/standards/api-1104",
+      "destination": "/standards",
+      "permanent": true
+    },
+    {
+      "source": "/standards/asme-ix",
+      "destination": "/standards",
+      "permanent": true
+    },
+    {
+      "source": "/standards/aws-d1-1",
+      "destination": "/standards",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

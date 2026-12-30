@@ -115,8 +115,8 @@ export default function ArticlePage() {
 
 <h2>Related on Industrial Inspection Resources</h2>
 <ul>
-<li><a href="/topics/cross-sector-ndt-program-benchmarks-2026">Cross-Sector NDT Program Benchmarks (2026)</a></li>
-<li><a href="/topics/integrity-data-management-platforms-buyer-guide">Integrity Data Management Platforms: A Buyer Guide for 2026</a></li>
+<li><a href="/topics">Cross-Sector NDT Program Benchmarks (2026)</a></li>
+<li><a href="/topics">Integrity Data Management Platforms: A Buyer Guide for 2026</a></li>
 </ul>
 ` }} />
     </article>

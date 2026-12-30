@@ -1,128 +1,118 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "construction-ndt-guide",
+  "path": "/practice/bridge-deck-deterioration-mapping-methods",
+  "title": "Bridge Deck Deterioration Mapping: Which Test Finds What",
+  "description": "How to map delamination, corrosion activity and poor concrete on a bridge deck, set the grid, overlay the maps and turn them into repair areas.",
+  "h1": "Mapping bridge deck deterioration: methods, grids and repair areas",
+  "summary": "No single test maps every kind of bridge deck damage. Sounding, impact-echo and infrared find delamination. Half-cell potential shows where corrosion is likely. Radar shows zones where moisture, chloride or cover makes corrosion more probable. Survey on one shared grid, overlay the layers, core the places where they disagree, and only then draw the repair boundary.",
+  "offer": "reporting",
+  "handoff": "Bring in support when several contractors deliver maps on different grids, or when the owner needs survey layers, cores and repair quantities held in one report that can be compared with the next survey.",
+  "sections": [
+    {
+      "heading": "Match each layer of damage to a test that responds to it",
+      "html": "\u003cp>A bridge engineer planning a deck survey is usually trying to decide between patching, an overlay and replacement. That choice depends on three separate conditions. The steel may be corroding. The concrete above it may have split away from the slab along the plane of the bars, which is delamination. The concrete itself may be weak or cracked. A deck can have one without the others.\u003c/p>\u003ctable>\u003ccaption>What each deck survey responds to\u003c/caption>\u003cthead>\u003ctr>\u003cth>Method\u003c/th>\u003cth>Responds to\u003c/th>\u003cth>Does not show\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Chain drag and hammer sounding\u003c/td>\u003ctd>Shallow separations that ring hollow\u003c/td>\u003ctd>Early or deep delamination; anything under a thick asphalt overlay\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Impact-echo\u003c/td>\u003ctd>Depth of a separation or of the slab bottom\u003c/td>\u003ctd>Corrosion that has not yet cracked the concrete\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Infrared thermography\u003c/td>\u003ctd>Shallow delamination that heats or cools faster than sound deck\u003c/td>\u003ctd>Depth of the defect; anything on a dull, windy or wet day\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Half-cell potential\u003c/td>\u003ctd>Probability that steel is corroding at the time of test\u003c/td>\u003ctd>Rate of corrosion or steel lost\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Electrical resistivity\u003c/td>\u003ctd>How easily corrosion current can flow in the concrete\u003c/td>\u003ctd>Whether corrosion has started\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Ground penetrating radar\u003c/td>\u003ctd>Signal loss at the top bars, cover depth, slab layout\u003c/td>\u003ctd>Delamination as such, unless it is open or water-filled\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Ultrasonic surface waves\u003c/td>\u003ctd>Stiffness of the near-surface concrete\u003c/td>\u003ctd>Bar condition\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The Strategic Highway Research Program compared these techniques in project R06A. Its report, \u003cem>Nondestructive Testing to Identify Concrete Bridge Deck Deterioration\u003c/em>, is the reference to read before writing a survey scope.\u003c/p>"
+    },
+    {
+      "heading": "How a deck gets from salt to spall",
+      "html": "\u003cp>Chlorides from de-icing salt or sea spray work down through the cover and arrive first at cracks, joints and low-cover areas. Once enough reaches the top mat, the protective film on the steel breaks down. Rust takes up more room than the steel it replaces, so the concrete splits. The split often links bar to bar as a flat sheet. Traffic then breaks the sheet out as a spall.\u003c/p>\u003cp>This sequence explains why the maps do not match each other. Radar and half-cell can flag an area before there is any separation. Sounding only reacts once the split exists. A repair boundary drawn from sounding alone leaves salty, actively corroding concrete beside the new patch, and that edge often becomes the next failure.\u003c/p>\u003cul>\u003cli>Look first along expansion joints, drains, kerb lines, construction joints and wheel paths.\u003c/li>\u003cli>On continuous spans, look at the negative-moment zone over piers, where the top surface is in tension and cracks run across the deck.\u003c/li>\u003cli>On decks with stay-in-place metal forms, the soffit is hidden, so topside data carries the whole decision.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "Set one grid before anybody unloads equipment",
+      "html": "\u003cp>The most common reason a set of deck maps cannot be used is that each crew chose its own origin. Paint one grid, tie it to a joint and a kerb, and make every method report to it.\u003c/p>\u003ctable>\u003ccaption>Example: test effort on a deck 30 m long with a 9 m surveyed width (270 m², illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Method\u003c/th>\u003cth>Spacing\u003c/th>\u003cth>Count\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Half-cell potential\u003c/td>\u003ctd>1.2 m along × 1.125 m across\u003c/td>\u003ctd>26 × 9 = 234 points\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Impact-echo\u003c/td>\u003ctd>0.6 m × 0.6 m\u003c/td>\u003ctd>51 × 16 = 816 points\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Radar, lines along the deck\u003c/td>\u003ctd>0.6 m between lines\u003c/td>\u003ctd>16 lines × 30 m = 480 m of scan\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Chain drag\u003c/td>\u003ctd>Continuous\u003c/td>\u003ctd>270 m² swept, boundaries marked\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Halving the impact-echo spacing to 0.3 m would take the count to 101 × 31, or 3,131 points. Close spacing is best kept for the areas the first pass flags. A delaminated patch smaller than the grid can sit between points and never be tested, so write the smallest patch the survey is meant to find into the scope.\u003c/p>\u003cp>Radar lines should cross the top bars at close to a right angle. On many decks the top steel is transverse, so lines run with traffic. Check the drawings, because skewed decks differ.\u003c/p>"
+    },
+    {
+      "heading": "Impact-echo: turn a frequency into a depth",
+      "html": "\u003cp>A small steel ball or automated tapper strikes the surface. The stress wave bounces between the surface and the first reflector and sets up a resonance. For a plate, thickness is roughly 0.96 times the wave speed divided by twice the peak frequency.\u003c/p>\u003ctable>\u003ccaption>Example: reading peaks on a 200 mm deck with a measured wave speed of 4,000 m/s\u003c/caption>\u003cthead>\u003ctr>\u003cth>Peak frequency\u003c/th>\u003cth>Calculated depth\u003c/th>\u003cth>Reading\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>9.6 kHz\u003c/td>\u003ctd>200 mm\u003c/td>\u003ctd>Slab bottom, no split detected\u003c/td>\u003c/tr>\u003ctr>\u003ctd>24 kHz\u003c/td>\u003ctd>80 mm\u003c/td>\u003ctd>Separation near the level of the top bars\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Both peaks present\u003c/td>\u003ctd>200 mm and 80 mm\u003c/td>\u003ctd>Partial separation or edge of a delamination\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Low, 2 to 3 kHz, drum-like\u003c/td>\u003ctd>Formula does not apply\u003c/td>\u003ctd>Shallow, wide delamination flexing like a drum skin\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The last row catches people out. A severe shallow delamination vibrates as a thin plate, and putting its low frequency into the formula returns a depth far greater than the deck. Measure wave speed at a place where the thickness is known from a core or an edge, and repeat it on each pour.\u003c/p>\u003cp>Impact-echo is slower than sounding, but it does not depend on the ear of the operator, and traffic noise affects it less. Background is on the \u003ca href=\"/methods\">impact-echo method page\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Half-cell, resistivity and radar: read them as likelihood",
+      "html": "\u003cp>A half-cell survey measures the voltage between the reinforcement and a reference electrode placed on the surface. ASTM C876, written for uncoated reinforcing steel, sets out the test. Its 2009 edition describes a spacing of 1.2 m as satisfactory for rapid work on large horizontal surfaces, and asks for closer points where neighbouring readings differ sharply. Readings are commonly grouped by likelihood of active corrosion. Take the bands from the edition named in the contract, together with its notes on where they do not apply.\u003c/p>\u003cul>\u003cli>It needs a wired connection to the steel and proof that the mat is electrically continuous.\u003c/li>\u003cli>Epoxy-coated bars break that continuity, and the usual interpretation does not hold for them. Galvanised bars shift the readings.\u003c/li>\u003cli>Asphalt overlays, membranes and sealers insulate the surface.\u003c/li>\u003cli>Very wet concrete can give strongly negative values because oxygen is short, not because corrosion is fast. Gradients over a short distance say more than one low number.\u003c/li>\u003c/ul>\u003cp>Radar is treated the same way. Software picks the strength of the reflection at each top bar, corrects it for bar depth, and contours the result. Weak reflections point to conductive, salty, moist concrete. But deep bars also reflect weakly. A map without depth correction can simply be a cover map in disguise. Ask to see both plots side by side.\u003c/p>\u003cp>Surface moisture changes radar attenuation from one visit to the next. Survey after a dry spell, note the weather, and compare years with care.\u003c/p>"
+    },
+    {
+      "heading": "Infrared works in a window of hours",
+      "html": "\u003cp>Delaminated concrete is separated from the mass of the slab by a thin gap. In morning sun the thin top layer warms faster and shows as a hot patch. After sunset it cools faster and shows cold. Between the two there is a period when the patch and the deck read the same temperature and the defect disappears.\u003c/p>\u003ctable>\u003ccaption>Conditions to record with every infrared pass\u003c/caption>\u003cthead>\u003ctr>\u003cth>Condition\u003c/th>\u003cth>Why it matters\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Sun and cloud over the previous hours\u003c/td>\u003ctd>No heating means no contrast\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Wind\u003c/td>\u003ctd>Strips heat from the surface and flattens the difference\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Standing water or damp\u003c/td>\u003ctd>Evaporation cools the deck and hides the pattern\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Shade from barriers, signs, parked plant\u003c/td>\u003ctd>Leaves false cold shapes that move with the sun\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Oil, paint, patches, debris\u003c/td>\u003ctd>Changes how the surface emits heat\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Take ordinary photographs at the same time as the thermal images. Many odd shapes on a thermal map turn out to be a visible stain or a patch of different concrete. The strength of the method is speed: a vehicle-mounted camera can screen a deck with far less lane closure than point tests.\u003c/p>"
+    },
+    {
+      "heading": "Overlay the layers and count the areas honestly",
+      "html": "\u003cp>Do not add percentages from different maps. The same square metre may be on both. Work out the overlap first.\u003c/p>\u003ctable>\u003ccaption>Example: combining two maps on the 270 m² deck (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Area\u003c/th>\u003cth>m²\u003c/th>\u003cth>Share\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Delaminated by impact-echo\u003c/td>\u003ctd>21.6\u003c/td>\u003ctd>8.0%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>High attenuation by radar\u003c/td>\u003ctd>51.3\u003c/td>\u003ctd>19.0%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Flagged by both\u003c/td>\u003ctd>14.0\u003c/td>\u003ctd>5.2%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Delaminated only\u003c/td>\u003ctd>7.6\u003c/td>\u003ctd>2.8%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Attenuated only\u003c/td>\u003ctd>37.3\u003c/td>\u003ctd>13.8%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Flagged by either\u003c/td>\u003ctd>58.9\u003c/td>\u003ctd>21.8%\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Adding the first two rows would have claimed 72.9 m². The true footprint is 58.9 m². It is the 37.3 m² of attenuated but still intact deck that shapes the decision. It is not spalling now, yet it may be where patches placed today will fail at the edges.\u003c/p>\u003cp>Repair quantities are larger again. Contractors cut square boxes, not contour lines, and each box runs past the edge of the unsound concrete. Give the owner both numbers: the measured damage and the squared-off repair area.\u003c/p>"
+    },
+    {
+      "heading": "Use cores to settle arguments, not to decorate the report",
+      "html": "\u003cp>Place each core to answer a question. Four kinds of location earn their hole.\u003c/p>\u003col>\u003cli>Where all methods agree the deck is bad. It confirms the depth of separation and lets you see the bar.\u003c/li>\u003cli>Where all methods agree it is good. It provides wave speed, thickness and a background chloride value.\u003c/li>\u003cli>Where radar is poor and impact-echo is sound. Chloride content by depth shows whether trouble is on its way.\u003c/li>\u003cli>Where impact-echo is poor and radar looks fine. The split may be from an old overlay bond failure, not corrosion.\u003c/li>\u003c/ol>\u003cp>Scan before coring so that the drill misses the bars, the tendons and any conduit. The choice of scanner is covered in \u003ca href=\"/practice/gpr-vs-rebar-locator-when-which\">radar or rebar locator\u003c/a>. Log every core against the grid, photograph it wet and dry, and list the agreements and the misses. A map that disagreed with three cores out of ten can still be used, provided the report says so.\u003c/p>"
+    },
+    {
+      "heading": "Deliverables that will still be useful in five years",
+      "html": "\u003cul>\u003cli>Raw files for each method, with the grid origin and direction described in words.\u003c/li>\u003cli>Contour maps at one scale, one north arrow and one colour logic, where the same colour always means worse.\u003c/li>\u003cli>Threshold values used for each map and the reason they were chosen.\u003c/li>\u003cli>Weather, surface state and traffic arrangement for each shift.\u003c/li>\u003cli>A table of cores: position, prediction, finding.\u003c/li>\u003cli>A list of zones not tested, such as shoulders under stored material.\u003c/li>\u003c/ul>\u003cp>Thresholds deserve the most attention. Moving a radar cut-off by a small amount can double the \"poor\" area on the same data. If the next survey uses a different cut-off, the owner will see deterioration that did not happen. Keep the numbers with the map. For the wider inspection setting, see \u003ca href=\"/structural\">bridge inspection\u003c/a>.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is chain dragging still acceptable for bridge decks?",
+      "a": "Yes, for finding developed delamination on bare concrete. It is quick and needs little equipment. It depends on the operator and misses early or deep separation, so pair it with another method when the result drives a rehabilitation choice."
+    },
+    {
+      "q": "Can a deck be mapped through an asphalt overlay?",
+      "a": "Partly. Radar passes through asphalt. Sounding, half-cell and most point tests do not work well unless holes are made or the overlay is removed. Overlay debonding can also be mistaken for deck delamination."
+    },
+    {
+      "q": "Which method predicts future deterioration?",
+      "a": "None predicts it alone. Half-cell, resistivity, chloride profiles and radar attenuation describe conditions that favour corrosion. Repeating the same survey at the same grid gives a trend, which is more useful than a single map."
+    },
+    {
+      "q": "How many cores does a deck survey need?",
+      "a": "There is no universal number. Take enough to test each category on the map: agreed bad, agreed good, and each type of disagreement. The owner’s specification may set a minimum."
+    },
+    {
+      "q": "Why do radar and sounding maps look so different?",
+      "a": "They measure different things. Radar reacts to moisture, chloride and cover depth. Sounding reacts to a physical gap. Early in a deck’s decline radar may show wide areas while sounding shows almost nothing."
+    },
+    {
+      "q": "Can the survey be done without closing the bridge?",
+      "a": "Vehicle-mounted radar and infrared can run at reduced or traffic speed on many decks. Contact tests need lane closures. A common plan is a fast screening pass followed by short closures over flagged areas."
+    }
+  ],
+  "related": [
+    "/structural",
+    "/methods",
+    "/practice/gpr-vs-rebar-locator-when-which"
+  ],
+  "references": [
+    {
+      "label": "Transportation Research Board: Nondestructive Testing to Identify Concrete Bridge Deck Deterioration",
+      "url": "https://www.trb.org/Main/Blurbs/167278.aspx"
+    },
+    {
+      "label": "National Academies Press: SHRP 2 bridge deck report, online edition",
+      "url": "https://www.nap.edu/read/22771/chapter/1"
+    },
+    {
+      "label": "AASHTO SHRP2: R06A fact sheet",
+      "url": "https://shrp2.transportation.org/Documents/Renewal/R06A_SHRP2_Factsheet.pdf"
+    },
+    {
+      "label": "FHWA InfoTechnology: GPR for delamination and corrosion in bridges",
+      "url": "https://infotechnology.fhwa.dot.gov/?p=94"
+    },
+    {
+      "label": "ASTM C876-09 preview: corrosion potentials of uncoated reinforcing steel in concrete",
+      "url": "https://cdn.standards.iteh.ai/samples/68545/34abc66162bc44aca84d22a3f09653d1/ASTM-C876-09.pdf"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Bridge Deck Deterioration Mapping: Methods That Actually Work",
-  description: "A field-oriented walkthrough of bridge deck NDT for structural inspectors, with decision matrices, code references, and the documentation auditors actually...",
-  keywords: ["bridge deck NDT","half cell potential","IR thermography bridge","FHWA inspection"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://construction-ndt-guide.vercel.app/practice/bridge-deck-deterioration-mapping-methods" },
-  openGraph: {
-    title: "Bridge Deck Deterioration Mapping: Methods That Actually Work",
-    description: "A field-oriented walkthrough of bridge deck NDT for structural inspectors, with decision matrices, code references, and the documentation auditors actually...",
-    type: 'article',
-    url: "https://construction-ndt-guide.vercel.app/practice/bridge-deck-deterioration-mapping-methods",
-    siteName: "Construction NDT Guide",
-    locale: 'en_US',
-    publishedTime: "2025-07-08T00:00:00.000Z",
-    modifiedTime: "2025-07-08T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://construction-ndt-guide.vercel.app/practice/bridge-deck-deterioration-mapping-methods", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Bridge Deck Deterioration Mapping: Methods That Actually Work",
-  "description": "A field-oriented walkthrough of bridge deck NDT for structural inspectors, with decision matrices, code references, and the documentation auditors actually...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://construction-ndt-guide.vercel.app"
-  },
-  "datePublished": "2025-07-08T00:00:00.000Z",
-  "dateModified": "2025-07-08T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://construction-ndt-guide.vercel.app/practice/bridge-deck-deterioration-mapping-methods"
-  },
-  "keywords": "bridge deck NDT, half cell potential, IR thermography bridge, FHWA inspection"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/practice" className="hover:underline">practice</a>
-        <span> / </span>
-        <span>Bridge Deck Deterioration Mapping: Methods That Actually Work</span>
-      </nav>
-      <h1>Bridge Deck Deterioration Mapping: Methods That Actually Work</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions structural inspectors, concrete QC engineers, infrastructure QA need to make when working on construction & infrastructure NDT. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of bridge deck ndt that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any structural inspectors how often bridge deck ndt drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most bridge deck ndt programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Weld population</th><td>Can the bidder match the requested examination to the same weld list used by the project?</td></tr><tr><th>Extent and access</th><td>What happens if the actual access or weld population differs from the RFQ?</td></tr><tr><th>Reporting and changes</th><td>How will the buyer distinguish planned examinations from approved variations?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to bridge deck ndt usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible bridge deck ndt report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of bridge deck ndt should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize bridge deck ndt in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/digital-twin-vendor-comparison" rel="noopener">an independent digital twin vendor comparison</a> to align their practice with what is already published in the wider community.</p><h3>How bridge deck NDT fits into the bigger picture</h3>
-<p>It is easy to study bridge deck NDT as an isolated subject — most courses do exactly that — but the engineering value only appears when you place bridge deck NDT alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/asnt-snt-tc-1a-vs-cp-189-comparison" rel="noopener">the SNT-TC-1A vs CP-189 qualification comparison</a> to align their practice with what is already published in the wider community. For most structural inspectors the question is not "what is bridge deck NDT?" but "where does bridge deck NDT sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in bridge deck NDT, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on half cell potential</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>FHWA inspection engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in bridge deck NDT usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How half cell potential fits into the bigger picture</h3>
-<p>It is easy to study half cell potential as an isolated subject — most courses do exactly that — but the engineering value only appears when you place half cell potential alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/asnt-snt-tc-1a-vs-cp-189-comparison" rel="noopener">the SNT-TC-1A vs CP-189 qualification comparison</a> to align their practice with what is already published in the wider community. For most structural inspectors the question is not "what is half cell potential?" but "where does half cell potential sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in half cell potential, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on IR thermography bridge</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on Construction NDT Guide</h2>
-<ul>
-<li><a href="/practice/gpr-vs-rebar-locator-when-which">GPR vs Rebar Locator: When Each One Earns the Hourly Rate</a></li>
-<li><a href="/practice/concrete-strength-with-rebound-hammer-vs-ut-velocity">Concrete Strength: Rebound Hammer vs Ultrasonic Pulse Velocity</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

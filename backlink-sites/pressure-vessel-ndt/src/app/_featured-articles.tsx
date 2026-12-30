@@ -18,12 +18,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">API 510 Internal vs External Inspection: Choosing the Right Approach</div>
           <div className="mt-2 text-sm text-gray-600">API 510 Internal vs External Inspection: Choosing the Right Approach</div>
         </a>
-        <a href="/operation/asme-section-viii-fabrication-ndt-requirements-walkthrough" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/fabrication" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2025-02-19</div>
           <div className="mt-1 text-base font-semibold text-gray-900">ASME Section VIII Fabrication NDT Requirements: A Walkthrough</div>
           <div className="mt-2 text-sm text-gray-600">ASME Section VIII Fabrication NDT Requirements: A Walkthrough</div>
         </a>
-        <a href="/operation/reformer-tubes-creep-damage-monitoring-strategies" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/operation" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2025-07-15</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Reformer Tubes Creep Damage Monitoring: Strategies That Work</div>
           <div className="mt-2 text-sm text-gray-600">Reformer Tubes Creep Damage Monitoring: Strategies That Work</div>
@@ -33,7 +33,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Corrosion Monitoring Locations (CMLs): A Selection Guide for Pressure Vessels</div>
           <div className="mt-2 text-sm text-gray-600">Corrosion Monitoring Locations (CMLs): A Selection Guide for Pressure Vessels</div>
         </a>
-        <a href="/operation/long-range-ut-screening-pressure-vessels" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/operation/on-stream-inspection-with-pulsed-eddy-current" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2026-04-22</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Long-Range UT Screening for Pressure Vessels: When It Adds Real Value</div>
           <div className="mt-2 text-sm text-gray-600">Long-Range UT Screening for Pressure Vessels: When It Adds Real Value</div>
@@ -48,7 +48,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">On-Stream Vessel Inspection With Pulsed Eddy Current: Where It Actually Works</div>
           <div className="mt-2 text-sm text-gray-600">On-Stream Vessel Inspection With Pulsed Eddy Current: Where It Actually Works</div>
         </a>
-        <a href="/operation/pressure-vessel-thermal-relief-valve-and-prv-tie-ins" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/operation" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2025-11-17</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Pressure Vessel Thermal Relief and PRV Tie-In Inspection</div>
           <div className="mt-2 text-sm text-gray-600">Pressure Vessel Thermal Relief and PRV Tie-In Inspection</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Low-Temperature Vessel Impact Test Requirements: ASME UCS-66 Walkthrough</div>
           <div className="mt-2 text-sm text-gray-600">Low-Temperature Vessel Impact Test Requirements: ASME UCS-66 Walkthrough</div>
         </a>
-        <a href="/operation/rerating-pressure-vessels-when-it-is-worth-it" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/design" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2026-05-11</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Rerating Pressure Vessels: When It Is Worth It (and When It Is Not)</div>
           <div className="mt-2 text-sm text-gray-600">Rerating Pressure Vessels: When It Is Worth It (and When It Is Not)</div>

@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     locale: 'en_US',
     publishedTime: "2024-11-04",
     modifiedTime: "2024-11-04",
-    authors: ["Daniel Petrov, CWI, ASNT NDT Level III"],
   },
 };
 
@@ -24,8 +23,9 @@ const jsonLd = {
   "headline": "QA/QC ERP for Structural Weld Inspection Under AWS D1.1",
   "description": "How construction NDT and QA/QC teams manage AWS D1.1 weld inspection records, NDE dispositions, and CWI sign-offs inside an ERP.",
   "author": {
-    "@type": "Person",
-    "name": "Daniel Petrov, CWI, ASNT NDT Level III"
+    "@type": "Organization",
+    "name": "Atlantis NDT",
+    "url": "https://atlantisndt.com"
   },
   "datePublished": "2024-11-04",
   "dateModified": "2024-11-04",
@@ -49,7 +49,7 @@ export default function ArticlePage() {
         <span>Construction QA/QC ERP for Structural Weld Inspection</span>
       </nav>
       <h1>Construction QA/QC ERP for Structural Weld Inspection</h1>
-      <p className="text-sm text-gray-500 mb-8">By Daniel Petrov, CWI, ASNT NDT Level III &middot; Published 2024-11-04</p>
+      <p className="text-sm text-gray-500 mb-8">Published by Atlantis NDT &middot; Published 2024-11-04</p>
       <div dangerouslySetInnerHTML={{ __html: `<p>A QA/QC ERP for structural weld inspection manages the full chain of a construction project's weld quality record — weld procedure qualification, welder continuity, in-process visual inspection, and nondestructive examination results under AWS D1.1 (or AWS D1.5 for bridges) — as a single structured data set tied to the project's weld map, rather than as loose inspection forms filed by date. On a structural steel project with thousands of welds across multiple floors or spans, that structure is what lets a QA manager answer, on demand, which welds are still open, which failed and were repaired, and which are fully dispositioned and closed.</p>
 
 <h2>The Scale Problem on Structural Steel Projects</h2>

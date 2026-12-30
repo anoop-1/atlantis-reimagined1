@@ -57,10 +57,10 @@ export default function Page() {
         <section className="mt-12 border-t pt-8">
           <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
           <ul className="space-y-2">
-              <li><a href="/industries/automotive" className="text-blue-600 hover:underline">Automotive NDT</a></li>
-              <li><a href="/industries/semiconductor" className="text-blue-600 hover:underline">Semiconductor Inspection</a></li>
-              <li><a href="/industries/electronics" className="text-blue-600 hover:underline">Electronics Manufacturing Testing</a></li>
-              <li><a href="/industries/heavy-equipment" className="text-blue-600 hover:underline">Heavy Equipment NDT</a></li>
+              <li><a href="/industries" className="text-blue-600 hover:underline">Automotive NDT</a></li>
+              <li><a href="/industries" className="text-blue-600 hover:underline">Semiconductor Inspection</a></li>
+              <li><a href="/industries" className="text-blue-600 hover:underline">Electronics Manufacturing Testing</a></li>
+              <li><a href="/industries" className="text-blue-600 hover:underline">Heavy Equipment NDT</a></li>
               <li><a href="/processes" className="text-blue-600 hover:underline">Manufacturing Processes NDT</a></li>
           </ul>
         </section>

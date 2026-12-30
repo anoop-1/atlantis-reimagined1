@@ -13,12 +13,12 @@ export default function FeaturedArticles() {
         <a href="/library" className="text-sm text-gray-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/library/asme-section-v-2025-edition-changes" className="block p-4 bg-white border border-gray-200 rounded hover:border-gray-500 hover:shadow transition">
+        <a href="/asme" className="block p-4 bg-white border border-gray-200 rounded hover:border-gray-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-gray-600">2024-08-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">ASME Section V 2025 Edition: What Changed and What It Means</div>
           <div className="mt-2 text-sm text-gray-600">ASME Section V 2025 Edition: What Changed and What It Means</div>
         </a>
-        <a href="/library/iso-9712-vs-en-iso-vs-asnt-cross-recognition" className="block p-4 bg-white border border-gray-200 rounded hover:border-gray-500 hover:shadow transition">
+        <a href="/international" className="block p-4 bg-white border border-gray-200 rounded hover:border-gray-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-gray-600">2025-01-31</div>
           <div className="mt-1 text-base font-semibold text-gray-900">ISO 9712 vs EN-ISO vs ASNT: Cross-Recognition Realities</div>
           <div className="mt-2 text-sm text-gray-600">ISO 9712 vs EN-ISO vs ASNT: Cross-Recognition Realities</div>
@@ -33,17 +33,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">AWS D1.1 vs D1.5 vs D1.6: Pick the Correct Welding Code</div>
           <div className="mt-2 text-sm text-gray-600">AWS D1.1 vs D1.5 vs D1.6: Pick the Correct Welding Code</div>
         </a>
-        <a href="/library/api-vs-asme-vs-iso-pressure-equipment-rules-quick-map" className="block p-4 bg-white border border-gray-200 rounded hover:border-gray-500 hover:shadow transition">
+        <a href="/library/choosing-the-right-pipe-code-asme-b31-1-vs-b31-3-vs-b31-8" className="block p-4 bg-white border border-gray-200 rounded hover:border-gray-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-gray-600">2026-03-22</div>
           <div className="mt-1 text-base font-semibold text-gray-900">API vs ASME vs ISO Pressure-Equipment Rules: A Quick Map</div>
           <div className="mt-2 text-sm text-gray-600">API vs ASME vs ISO Pressure-Equipment Rules: A Quick Map</div>
         </a>
-        <a href="/library/asme-bpvc-section-ix-welding-requirements-walkthrough" className="block p-4 bg-white border border-gray-200 rounded hover:border-gray-500 hover:shadow transition">
+        <a href="/asme" className="block p-4 bg-white border border-gray-200 rounded hover:border-gray-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-gray-600">2025-05-23</div>
           <div className="mt-1 text-base font-semibold text-gray-900">ASME BPVC Section IX Welding Requirements: A Practical Walkthrough</div>
           <div className="mt-2 text-sm text-gray-600">ASME BPVC Section IX Welding Requirements: A Practical Walkthrough</div>
         </a>
-        <a href="/library/astm-e2375-bulk-ultrasonic-examination-of-pipe" className="block p-4 bg-white border border-gray-200 rounded hover:border-gray-500 hover:shadow transition">
+        <a href="/library/iso-17640-vs-en-iso-17640-piping-paut" className="block p-4 bg-white border border-gray-200 rounded hover:border-gray-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-gray-600">2025-09-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">ASTM E2375: Bulk Ultrasonic Examination of Pipe — How to Use It</div>
           <div className="mt-2 text-sm text-gray-600">ASTM E2375: Bulk Ultrasonic Examination of Pipe — How to Use It</div>

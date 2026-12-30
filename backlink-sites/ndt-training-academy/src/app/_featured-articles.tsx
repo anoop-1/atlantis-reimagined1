@@ -18,12 +18,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Designing a Level II UT Course Syllabus That Actually Prepares Students</div>
           <div className="mt-2 text-sm text-gray-600">Designing a Level II UT Course Syllabus That Actually Prepares Students</div>
         </a>
-        <a href="/curriculum/practical-vs-theory-hours-snt-tc-1a-vs-cp-189" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
+        <a href="/curriculum/scheduling-and-tracking-on-the-job-training-hours" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-indigo-600">2025-02-18</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Practical vs Theory Hours: SNT-TC-1A vs CP-189</div>
           <div className="mt-2 text-sm text-gray-600">Practical vs Theory Hours: SNT-TC-1A vs CP-189</div>
         </a>
-        <a href="/curriculum/building-an-ndt-school-business-model" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
+        <a href="/curriculum" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-indigo-600">2025-07-12</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Building an NDT School: Business Model and Curriculum Choices</div>
           <div className="mt-2 text-sm text-gray-600">Building an NDT School: Business Model and Curriculum Choices</div>
@@ -38,7 +38,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Eye Exam and Jaeger Near Vision: What the NDT Standards Require</div>
           <div className="mt-2 text-sm text-gray-600">Eye Exam and Jaeger Near Vision: What the NDT Standards Require</div>
         </a>
-        <a href="/curriculum/designing-a-paut-level-ii-practical-program" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
+        <a href="/curriculum/designing-a-level-ii-ut-course-syllabus" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-indigo-600">2025-05-11</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Designing a PAUT Level II Practical Program That Produces Field-Ready Inspectors</div>
           <div className="mt-2 text-sm text-gray-600">Designing a PAUT Level II Practical Program That Produces Field-Ready Inspectors</div>
@@ -48,7 +48,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">MT and PT Practical Stations for Classroom Courses</div>
           <div className="mt-2 text-sm text-gray-600">MT and PT Practical Stations for Classroom Courses</div>
         </a>
-        <a href="/curriculum/how-to-write-an-snt-tc-1a-employer-written-practice" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
+        <a href="/curriculum" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-indigo-600">2025-12-17</div>
           <div className="mt-1 text-base font-semibold text-gray-900">How to Write an SNT-TC-1A Employer Written Practice</div>
           <div className="mt-2 text-sm text-gray-600">How to Write an SNT-TC-1A Employer Written Practice</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Scheduling and Tracking On-the-Job Training Hours for NDT Candidates</div>
           <div className="mt-2 text-sm text-gray-600">Scheduling and Tracking On-the-Job Training Hours for NDT Candidates</div>
         </a>
-        <a href="/curriculum/pcn-vs-cswip-vs-asnt-for-european-students" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
+        <a href="/curriculum" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-indigo-600">2026-05-08</div>
           <div className="mt-1 text-base font-semibold text-gray-900">PCN vs CSWIP vs ASNT for European NDT Students</div>
           <div className="mt-2 text-sm text-gray-600">PCN vs CSWIP vs ASNT for European NDT Students</div>

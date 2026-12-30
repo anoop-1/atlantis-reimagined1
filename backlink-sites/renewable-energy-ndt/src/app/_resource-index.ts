@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/tower-blade-balance-plant-record-boundaries",
@@ -16,12 +16,12 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/renewables/csp-receiver-tube-inspection-concentrated-solar",
+    "href": "/solar",
     "title": "CSP Receiver Tube Inspection for Concentrated Solar Plants",
     "group": "Subject resources"
   },
   {
-    "href": "/renewables/floating-offshore-wind-inspection-emerging-practice",
+    "href": "/renewables/wind-turbine-foundation-grout-inspection-offshore",
     "title": "Floating Offshore Wind Inspection: Emerging Practice for FOWT Programs",
     "group": "Subject resources"
   },
@@ -31,18 +31,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/renewables/geothermal-well-casing-corrosion-and-inspection",
-    "title": "Geothermal Well Casing Corrosion and Inspection Strategy",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/renewables/green-hydrogen-pipeline-inspection-considerations",
-    "title": "Green Hydrogen Pipeline Inspection: New Considerations",
-    "group": "Subject resources"
-  },
-  {
     "href": "/renewables/hydrogen-storage-vessel-inspection-considerations",
-    "title": "Hydrogen Storage Vessel Inspection Considerations Across Pressure Classes",
+    "title": "Green Hydrogen Pipeline Inspection: New Considerations",
     "group": "Subject resources"
   },
   {
@@ -62,27 +52,12 @@ export const resources = [
   },
   {
     "href": "/renewables",
-    "title": "Renewable Energy NDT — In-Depth Articles",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/solar",
-    "title": "Solar Energy System Integrity",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/renewables/tidal-and-wave-energy-asset-inspection-introduction",
-    "title": "Tidal and Wave Energy Asset Inspection: An Introduction",
+    "title": "Wind, solar and hydrogen inspection guides",
     "group": "Subject resources"
   },
   {
     "href": "/renewables/wind-blade-leading-edge-erosion-detection-and-repair",
     "title": "Wind Blade Leading Edge Erosion: Detection and Repair",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/renewables/wind-turbine-foundation-grout-inspection-offshore",
-    "title": "Wind Turbine Foundation Grout Inspection (Offshore Monopiles)",
     "group": "Subject resources"
   },
   {

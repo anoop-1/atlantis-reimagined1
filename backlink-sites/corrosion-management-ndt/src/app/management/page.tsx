@@ -1,81 +1,46 @@
+// Generated from scripts/satellite-upgrade/hubs.json.
 import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
+
+const hub = {
+  "path": "/management",
+  "h1": "Corrosion management guides",
+  "intro": "Measuring metal loss is easier than explaining it. These guides link the corrosion mechanism, the places it attacks and the inspection data needed to follow it over time.",
+  "items": [
+    {
+      "href": "/management/corrosion-rate-vs-thickness-trends-what-the-data-says",
+      "title": "Corrosion Rate vs Thickness Trends: What the Data Can and Cannot Tell You",
+      "description": "How to tell real metal loss from scatter in UT thickness data, with worked short-term, long-term and best-fit corrosion rates and a review routine."
+    },
+    {
+      "href": "/management/cui-inspection-strategy-when-to-strip-insulation",
+      "title": "CUI Inspection Strategy: When to Strip the Insulation and When to Leave It On",
+      "description": "A strip, window or screen decision guide for corrosion under insulation: what each method misses, worked sampling sums, and what to record at the end."
+    },
+    {
+      "href": "/management/erosion-corrosion-vs-flow-accelerated-corrosion",
+      "title": "Erosion-Corrosion vs Flow-Accelerated Corrosion: Telling Them Apart on a Thinned Pipe",
+      "description": "How to tell erosion-corrosion from flow-accelerated corrosion by water chemistry, surface pattern and location, and how to grid and trend the wall."
+    },
+    {
+      "href": "/management/microbiologically-influenced-corrosion-mic-detection",
+      "title": "Microbiologically Influenced Corrosion: Finding the Pits and Proving the Cause",
+      "description": "How to detect microbiologically influenced corrosion: where pits form, why spot UT misses them, how to sample before air spoils it, and how to weigh evidence."
+    },
+    {
+      "href": "/management/msl-stress-corrosion-cracking-austenitic-stainless",
+      "title": "Stress Corrosion Cracking of Austenitic Stainless Steel: Chloride or Polythionic Acid?",
+      "description": "Chloride versus polythionic acid stress corrosion cracking in austenitic stainless steel: when each occurs, where to look, which NDT finds it and what to do."
+    }
+  ]
+};
 
 export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Corrosion Monitoring Resources" },
+  description: "Measuring metal loss is easier than explaining it. These guides link the corrosion mechanism, the places it attacks and the inspection data needed to follow.",
   alternates: { canonical: "https://corrosion-management-ndt.vercel.app/management" },
-  title: 'Corrosion Management Plans — RBI, CML & Remaining Life Assessment',
-  description: 'Corrosion Management Plans — RBI, CML & Remaining Life Assessment',
-
-  openGraph: { title: 'Corrosion Management Plans — RBI, CML & Remaining Life Assessment', type: 'article' },
 };
 
 export default function Page() {
-  return (
-    <article className="max-w-4xl mx-auto px-4 py-12">
-      <nav className="text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:text-blue-600">Home</a>
-        <span className="mx-2">/</span>
-        <span className="text-gray-700">Corrosion Management Plans</span>
-      </nav>
-
-      <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-        Corrosion Management Plans
-      </h1>
-
-      <div className="prose prose-lg max-w-none">
-        <p className="text-lg text-gray-600 mb-8">
-          Corrosion Management Plans — RBI, CML & Remaining Life Assessment
-        </p>
-
-        <section className="mb-8">
-          <h2 className="text-2xl font-semibold text-gray-800 mb-4">Overview</h2>
-          <p>
-            This comprehensive resource covers everything you need to know about corrosion management plans.
-            Whether you&apos;re an NDT professional, engineer, or asset manager, this guide provides actionable insights
-            backed by industry standards and best practices.
-          </p>
-          <p>When a technical requirement needs external support, review <a href="https://atlantisndt.com/digital-twin-reporting">the relevant service scope</a> and confirm capabilities for the actual application.</p>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="text-2xl font-semibold text-gray-800 mb-4">Key Topics Covered</h2>
-          <div className="bg-gray-50 p-6 rounded-lg">
-            <p>Provider selection should consider application-specific qualifications, agreed deliverables and availability. A general guide is not evidence of approval for a particular job.</p>
-          </div>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="text-2xl font-semibold text-gray-800 mb-4">Industry Standards & Compliance</h2>
-          <p>The governing documents, approved procedure and responsible technical authority determine project requirements. A provider link does not demonstrate compliance or establish customer approval.</p>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="text-2xl font-semibold text-gray-800 mb-4">Professional Resources</h2>
-          <p>Use an anonymised job example to discuss <a href="https://atlantisndt.com/digital-twin-reporting">workflow or service requirements</a>. Agreement on a deliverable is more useful than a broad capability claim.</p>
-        </section>
-
-
-        <section className="mt-12 border-t pt-8">
-          <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
-          <ul className="space-y-2">
-              <li><a href="/types" className="text-blue-600 hover:underline">Corrosion Types</a></li>
-              <li><a href="/types/pitting" className="text-blue-600 hover:underline">Pitting Corrosion Detection</a></li>
-              <li><a href="/types/cui" className="text-blue-600 hover:underline">Corrosion Under Insulation (CUI)</a></li>
-              <li><a href="/types/scc" className="text-blue-600 hover:underline">Stress Corrosion Cracking (SCC)</a></li>
-              <li><a href="/types/erosion" className="text-blue-600 hover:underline">Erosion-Corrosion</a></li>
-          </ul>
-        </section>
-
-        <section className="mt-8 bg-blue-50 p-6 rounded-lg">
-          <h3 className="text-lg font-semibold text-blue-800 mb-2">Need Professional NDT Services?</h3>
-          <p className="text-blue-700">
-            <a href="https://atlantisndt.com/digital-twin-reporting" target="_blank" rel="noopener" className="font-semibold hover:underline">The provider</a> provides
-            NDT consulting, training, and digital twin solutions. Discuss the required personnel qualifications, scope and delivery availability directly with the provider.
-            <a href="https://atlantisndt.com/contact?service=digital-twins&amp;subject=Corrosion+Monitoring+Resources%3A+Digital+Twin+NDT+reporting&amp;satellite=corrosion-management-ndt&amp;cta=article&amp;utm_source=corrosion-management-ndt&amp;utm_medium=referral&amp;utm_campaign=satellite-product-funnels&amp;utm_content=article" target="_blank" rel="noopener" className="ml-2 inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 text-sm">
-              Contact the provider →
-            </a>
-          </p>
-        </section>
-      </div>
-    </article>
-  );
+  return <GuideHub hub={hub} />;
 }

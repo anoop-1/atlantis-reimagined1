@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/blog/automating-ndt-reporting-with-inspection-erp",
@@ -32,7 +32,7 @@ export const resources = [
   },
   {
     "href": "/deepdives",
-    "title": "Advanced NDT Techniques — In-Depth Articles",
+    "title": "Advanced NDT technique guides",
     "group": "Subject resources"
   },
   {
@@ -52,52 +52,32 @@ export const resources = [
   },
   {
     "href": "/deepdives/automated-ut-scanner-deployment-2026",
-    "title": "Automated UT Scanner Deployment: A 2026 Playbook",
+    "title": "Deploying an automated ultrasonic scanner: a site plan that survives the first shift",
     "group": "Subject resources"
   },
   {
-    "href": "/deepdives/digital-radiography-cr-vs-dr-which-system",
-    "title": "Digital Radiography: CR vs DR — Which System Fits Which Site?",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepdives/eddy-current-array-for-heat-exchanger-tubes",
-    "title": "Eddy Current Array for Heat Exchanger Tubes: A Field Workflow",
+    "href": "/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
+    "title": "Low-frequency eddy current on thick aluminium and clad metal",
     "group": "Subject resources"
   },
   {
     "href": "/deepdives/electromagnetic-acoustic-transducer-emat-realistic-uses",
-    "title": "EMAT Transducers: Realistic Uses Beyond the Sales Pitch",
+    "title": "EMAT inspection: realistic uses, and the jobs to leave to piezoelectric probes",
     "group": "Subject resources"
   },
   {
     "href": "/deepdives/full-matrix-capture-fmc-tfm-when-it-justifies-its-cost",
-    "title": "Full Matrix Capture (FMC) / TFM: When It Justifies Its Cost",
+    "title": "Full matrix capture and TFM: when the extra effort pays back",
     "group": "Subject resources"
   },
   {
     "href": "/deepdives/guided-wave-screening-program-design",
-    "title": "Guided Wave Screening Program Design for Long Pipelines",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepdives/industrial-ct-scanning-buyers-mindset",
-    "title": "Industrial CT Scanning: A Buyer's Mindset for 2026",
+    "title": "Designing a guided wave screening program for long pipelines",
     "group": "Subject resources"
   },
   {
     "href": "/industries-and-applications",
     "title": "Industries and applications",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
-    "title": "Low-Frequency Eddy Current for Thick Aluminum and Clad Components",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepdives/paut-vs-tofd-when-to-combine",
-    "title": "PAUT vs TOFD: When to Combine vs When to Pick One",
     "group": "Subject resources"
   },
   {
@@ -113,11 +93,6 @@ export const resources = [
   {
     "href": "/software",
     "title": "Software and Data Management",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/deepdives/time-of-flight-diffraction-tofd-on-thin-wall-pipe",
-    "title": "Time-of-Flight Diffraction (TOFD) on Thin-Wall Pipe: Where It Struggles",
     "group": "Subject resources"
   },
   {

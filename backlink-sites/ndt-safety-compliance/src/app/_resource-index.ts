@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/inspection-mobilization-record-review",
@@ -21,8 +21,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/compliance/crew-rotation-fatigue-and-fitness-for-duty-ndt",
-    "title": "Crew Rotation, Fatigue, and Fitness-for-Duty on Long NDT Campaigns",
+    "href": "/compliance",
+    "title": "Safety guides for NDT crews",
     "group": "Subject resources"
   },
   {
@@ -36,38 +36,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/compliance/incident-reporting-near-miss-culture-for-ndt-teams",
-    "title": "Incident Reporting and Near-Miss Culture for NDT Teams",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/compliance/industrial-radiography-safety-program-essentials",
-    "title": "Industrial Radiography Safety Program Essentials",
-    "group": "Subject resources"
-  },
-  {
     "href": "/industries-and-applications",
     "title": "Industries and applications",
     "group": "Subject resources"
   },
   {
-    "href": "/compliance/inspector-fatigue-and-pod-the-data-no-one-shares",
-    "title": "Inspector Fatigue and Probability of Detection: The Data No One Shares",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/compliance/iso-45001-and-ndt-safety-program-alignment",
-    "title": "ISO 45001 and the NDT Safety Program: How to Align Them",
-    "group": "Subject resources"
-  },
-  {
     "href": "/compliance/lockout-tagout-for-ut-and-mt-on-rotating-equipment",
     "title": "Lockout-Tagout for UT and MT on Rotating Equipment",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/compliance",
-    "title": "NDT Safety & Compliance — In-Depth Articles",
     "group": "Subject resources"
   },
   {

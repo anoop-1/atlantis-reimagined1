@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/renewables/csp-receiver-tube-inspection-concentrated-solar",
+      "destination": "/solar",
+      "permanent": true
+    },
+    {
+      "source": "/renewables/floating-offshore-wind-inspection-emerging-practice",
+      "destination": "/renewables/wind-turbine-foundation-grout-inspection-offshore",
+      "permanent": true
+    },
+    {
+      "source": "/renewables/geothermal-well-casing-corrosion-and-inspection",
+      "destination": "/geothermal",
+      "permanent": true
+    },
+    {
+      "source": "/renewables/green-hydrogen-pipeline-inspection-considerations",
+      "destination": "/renewables/hydrogen-storage-vessel-inspection-considerations",
+      "permanent": true
+    },
+    {
+      "source": "/renewables/tidal-and-wave-energy-asset-inspection-introduction",
+      "destination": "/renewables",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

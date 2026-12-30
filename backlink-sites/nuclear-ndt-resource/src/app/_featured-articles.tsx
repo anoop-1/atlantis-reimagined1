@@ -23,12 +23,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Reactor Vessel Head Penetration Inspection: PDI Qualification Explained</div>
           <div className="mt-2 text-sm text-gray-600">Reactor Vessel Head Penetration Inspection: PDI Qualification Explained</div>
         </a>
-        <a href="/techniques/piping-weld-inspection-class-1-vs-class-2-rules" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
+        <a href="/techniques/asme-section-xi-isi-program-essentials" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-indigo-600">2025-08-04</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Piping Weld Inspection: ASME XI Class 1 vs Class 2 Rules</div>
           <div className="mt-2 text-sm text-gray-600">Piping Weld Inspection: ASME XI Class 1 vs Class 2 Rules</div>
         </a>
-        <a href="/techniques/small-modular-reactor-smr-ndt-emerging-considerations" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
+        <a href="/techniques" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-indigo-600">2026-02-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Small Modular Reactor (SMR) NDT: Emerging Considerations</div>
           <div className="mt-2 text-sm text-gray-600">Small Modular Reactor (SMR) NDT: Emerging Considerations</div>
@@ -48,17 +48,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Steam Generator Tube Inspection: Eddy Current Strategies for PWR Plants</div>
           <div className="mt-2 text-sm text-gray-600">Steam Generator Tube Inspection: Eddy Current Strategies for PWR Plants</div>
         </a>
-        <a href="/techniques/reactor-coolant-pump-inspection-asme-xi-rules" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
+        <a href="/techniques/asme-section-xi-isi-program-essentials" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-indigo-600">2025-12-12</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Reactor Coolant Pump Inspection: Where ASME XI Rules End and Vendor Rules Begin</div>
           <div className="mt-2 text-sm text-gray-600">Reactor Coolant Pump Inspection: Where ASME XI Rules End and Vendor Rules Begin</div>
         </a>
-        <a href="/techniques/spent-fuel-pool-liner-leak-detection-and-inspection" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
+        <a href="/techniques/asme-section-xi-iwe-iwl-containment-inspection" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-indigo-600">2026-03-17</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Spent Fuel Pool Liner Leak Detection and Inspection</div>
           <div className="mt-2 text-sm text-gray-600">Spent Fuel Pool Liner Leak Detection and Inspection</div>
         </a>
-        <a href="/techniques/pdi-paut-procedure-qualification-deep-dive-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
+        <a href="/techniques/phased-array-qualification-for-nuclear-applications" className="block p-4 bg-white border border-gray-200 rounded hover:border-indigo-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-indigo-600">2026-05-07</div>
           <div className="mt-1 text-base font-semibold text-gray-900">PDI PAUT Procedure Qualification: A Deep Dive for 2026 Programs</div>
           <div className="mt-2 text-sm text-gray-600">PDI PAUT Procedure Qualification: A Deep Dive for 2026 Programs</div>

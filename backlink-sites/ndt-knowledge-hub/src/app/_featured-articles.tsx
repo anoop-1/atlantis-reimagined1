@@ -18,7 +18,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">NDT Method Selection: A Decision Framework for Inspection Engineers</div>
           <div className="mt-2 text-sm text-gray-600">NDT Method Selection: A Decision Framework for Inspection Engineers (2026)</div>
         </a>
-        <a href="/guides/how-to-pass-asnt-level-iii-basic-exam-study-plan" className="block p-4 bg-white border border-gray-200 rounded hover:border-primary-500 hover:shadow transition">
+        <a href="/certifications/asnt-level-iii" className="block p-4 bg-white border border-gray-200 rounded hover:border-primary-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-primary-600">2025-02-04</div>
           <div className="mt-1 text-base font-semibold text-gray-900">How to Pass the ASNT Level III Basic Exam: 90-Day Study Plan</div>
           <div className="mt-2 text-sm text-gray-600">How to Pass the ASNT Level III Basic Exam: 90-Day Study Plan</div>
@@ -28,17 +28,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Reading NDT Procedures: A Practical Walkthrough of ASME Section V</div>
           <div className="mt-2 text-sm text-gray-600">Reading NDT Procedures: A Practical Walkthrough of ASME Section V</div>
         </a>
-        <a href="/guides/common-ndt-acronyms-explained-glossary-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-primary-500 hover:shadow transition">
+        <a href="/guides" className="block p-4 bg-white border border-gray-200 rounded hover:border-primary-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-primary-600">2026-01-09</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Common NDT Acronyms Explained: A Field Engineer Glossary</div>
           <div className="mt-2 text-sm text-gray-600">Common NDT Acronyms Explained: A Field Engineer Glossary (2026)</div>
         </a>
-        <a href="/guides/ndt-career-paths-from-level-i-to-level-iii-engineer" className="block p-4 bg-white border border-gray-200 rounded hover:border-primary-500 hover:shadow transition">
+        <a href="/guides/ndt-career-path" className="block p-4 bg-white border border-gray-200 rounded hover:border-primary-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-primary-600">2026-03-18</div>
           <div className="mt-1 text-base font-semibold text-gray-900">NDT Career Paths: From Level I Trainee to Level III Engineer</div>
           <div className="mt-2 text-sm text-gray-600">NDT Career Paths: From Level I Trainee to Level III Engineer</div>
         </a>
-        <a href="/guides/ndt-procedure-writing-from-blank-page-to-approved-doc" className="block p-4 bg-white border border-gray-200 rounded hover:border-primary-500 hover:shadow transition">
+        <a href="/guides/reading-ndt-procedures-asme-section-v-walkthrough" className="block p-4 bg-white border border-gray-200 rounded hover:border-primary-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-primary-600">2025-05-08</div>
           <div className="mt-1 text-base font-semibold text-gray-900">NDT Procedure Writing: From Blank Page to Approved Document</div>
           <div className="mt-2 text-sm text-gray-600">NDT Procedure Writing: From Blank Page to Approved Document</div>
@@ -53,7 +53,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Reading UT A-Scans Without Getting Fooled by Geometry</div>
           <div className="mt-2 text-sm text-gray-600">Reading UT A-Scans Without Getting Fooled by Geometry</div>
         </a>
-        <a href="/guides/building-a-personal-ndt-study-library-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-primary-500 hover:shadow transition">
+        <a href="/guides" className="block p-4 bg-white border border-gray-200 rounded hover:border-primary-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-primary-600">2026-02-19</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Building a Personal NDT Study Library on a Limited Budget (2026)</div>
           <div className="mt-2 text-sm text-gray-600">Building a Personal NDT Study Library on a Limited Budget (2026)</div>

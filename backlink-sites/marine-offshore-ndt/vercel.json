@@ -1,5 +1,108 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/career",
+      "destination": "/offshore",
+      "permanent": true
+    },
+    {
+      "source": "/career/offshore-salary",
+      "destination": "/offshore",
+      "permanent": true
+    },
+    {
+      "source": "/components/ballast-tank",
+      "destination": "/components",
+      "permanent": true
+    },
+    {
+      "source": "/components/hull-thickness",
+      "destination": "/components",
+      "permanent": true
+    },
+    {
+      "source": "/components/mooring-chain",
+      "destination": "/offshore/mooring-chain-inspection-onshore-vs-in-situ",
+      "permanent": true
+    },
+    {
+      "source": "/offshore/ballast-water-treatment-system-ndt-considerations",
+      "destination": "/offshore",
+      "permanent": true
+    },
+    {
+      "source": "/offshore/cargo-tank-coating-inspection-on-chemical-tankers",
+      "destination": "/vessels",
+      "permanent": true
+    },
+    {
+      "source": "/offshore/class-survey-ndt-scope-abs-dnv-lloyd",
+      "destination": "/offshore/in-water-survey-vs-drydock-survey-ndt-coverage",
+      "permanent": true
+    },
+    {
+      "source": "/offshore/rov-inspection",
+      "destination": "/offshore",
+      "permanent": true
+    },
+    {
+      "source": "/offshore/subsea-flowline-rigid-vs-flexible-inspection",
+      "destination": "/offshore/flexible-riser-inspection-techniques-emerging",
+      "permanent": true
+    },
+    {
+      "source": "/offshore/tanker-ballast-tank-inspection-coating-and-thickness",
+      "destination": "/vessels",
+      "permanent": true
+    },
+    {
+      "source": "/offshore/underwater-ndt",
+      "destination": "/offshore",
+      "permanent": true
+    },
+    {
+      "source": "/standards/dnv",
+      "destination": "/standards",
+      "permanent": true
+    },
+    {
+      "source": "/standards/iacs",
+      "destination": "/standards",
+      "permanent": true
+    },
+    {
+      "source": "/techniques/acfm",
+      "destination": "/techniques",
+      "permanent": true
+    },
+    {
+      "source": "/techniques/mfl-pipeline",
+      "destination": "/techniques",
+      "permanent": true
+    },
+    {
+      "source": "/vessels/container-ship",
+      "destination": "/vessels",
+      "permanent": true
+    },
+    {
+      "source": "/vessels/lng-carrier",
+      "destination": "/vessels",
+      "permanent": true
+    },
+    {
+      "source": "/vessels/tanker-hull",
+      "destination": "/vessels",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

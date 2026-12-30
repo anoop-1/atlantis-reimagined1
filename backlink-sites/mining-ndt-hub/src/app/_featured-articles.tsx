@@ -23,12 +23,12 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Mill Shell Girth Weld Inspection on SAG and Ball Mills</div>
           <div className="mt-2 text-sm text-gray-600">Mill Shell Girth Weld Inspection on SAG and Ball Mills</div>
         </a>
-        <a href="/mining/conveyor-pulley-inspection-mt-ut-vt" className="block p-4 bg-white border border-gray-200 rounded hover:border-stone-500 hover:shadow transition">
+        <a href="/mining" className="block p-4 bg-white border border-gray-200 rounded hover:border-stone-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-stone-600">2025-07-31</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Conveyor Pulley Inspection: MT, UT, and VT in Sequence</div>
           <div className="mt-2 text-sm text-gray-600">Conveyor Pulley Inspection: MT, UT, and VT in Sequence</div>
         </a>
-        <a href="/mining/tailings-dam-instrumentation-and-ndt-overlap" className="block p-4 bg-white border border-gray-200 rounded hover:border-stone-500 hover:shadow transition">
+        <a href="/mining" className="block p-4 bg-white border border-gray-200 rounded hover:border-stone-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-stone-600">2025-12-05</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Tailings Dam Instrumentation and Where NDT Fits In</div>
           <div className="mt-2 text-sm text-gray-600">Tailings Dam Instrumentation and Where NDT Fits In</div>
@@ -48,17 +48,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Dragline Boom and Bucket Inspection Program</div>
           <div className="mt-2 text-sm text-gray-600">Dragline Boom and Bucket Inspection Program</div>
         </a>
-        <a href="/mining/mine-conveyor-belt-splice-inspection" className="block p-4 bg-white border border-gray-200 rounded hover:border-stone-500 hover:shadow transition">
+        <a href="/mining" className="block p-4 bg-white border border-gray-200 rounded hover:border-stone-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-stone-600">2025-12-14</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Mine Conveyor Belt Splice Inspection: Mechanical vs Vulcanized</div>
           <div className="mt-2 text-sm text-gray-600">Mine Conveyor Belt Splice Inspection: Mechanical vs Vulcanized</div>
         </a>
-        <a href="/mining/haul-truck-tray-and-tub-crack-mapping" className="block p-4 bg-white border border-gray-200 rounded hover:border-stone-500 hover:shadow transition">
+        <a href="/mining/haul-truck-frame-crack-inspection-program" className="block p-4 bg-white border border-gray-200 rounded hover:border-stone-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-stone-600">2026-03-19</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Haul Truck Tray and Tub Crack Mapping Over Equipment Life</div>
           <div className="mt-2 text-sm text-gray-600">Haul Truck Tray and Tub Crack Mapping Over Equipment Life</div>
         </a>
-        <a href="/mining/mine-thickener-and-tank-inspection-mining-tailings" className="block p-4 bg-white border border-gray-200 rounded hover:border-stone-500 hover:shadow transition">
+        <a href="/mining" className="block p-4 bg-white border border-gray-200 rounded hover:border-stone-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-stone-600">2026-05-13</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Mine Thickener and Tank Inspection: Mining Tailings Practice</div>
           <div className="mt-2 text-sm text-gray-600">Mine Thickener and Tank Inspection: Mining Tailings Practice</div>

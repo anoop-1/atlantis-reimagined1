@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/blog/digital-twin-for-composite-structure-integrity",
@@ -36,7 +36,7 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/techniques/cfrp-phased-array-vs-thermography-which-finds-disbonds",
+    "href": "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
     "title": "CFRP Phased Array vs Thermography: Which Finds Disbonds Faster?",
     "group": "Subject resources"
   },
@@ -61,13 +61,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/techniques/composite-repair-patch-inspection-and-validation",
-    "title": "Composite Repair Patch Inspection and Validation",
-    "group": "Subject resources"
-  },
-  {
     "href": "/techniques",
-    "title": "Composite Testing Hub — In-Depth Articles",
+    "title": "Composite inspection techniques",
     "group": "Subject resources"
   },
   {
@@ -76,7 +71,7 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/techniques/pulse-thermography-vs-lock-in-thermography-quick-decision-guide",
+    "href": "/techniques/shearography-on-composite-pressure-vessels",
     "title": "Pulse Thermography vs Lock-In Thermography: A Quick Decision Guide",
     "group": "Subject resources"
   },
@@ -86,28 +81,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
-    "title": "Sandwich Panel Honeycomb Core Defects and How to Detect Them",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/techniques/shearography-on-composite-pressure-vessels",
-    "title": "Shearography on Composite Pressure Vessels: When It Earns Its Keep",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/techniques/visual-inspection-of-composite-tooling-cure-defects",
-    "title": "Visual Inspection of Composite Tooling and Cure Defects",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/techniques/wind-blade-inspection-from-rope-access-to-drones",
-    "title": "Wind Blade Inspection: From Rope Access to Drones",
-    "group": "Subject resources"
-  },
-  {
     "href": "/techniques/wind-blade-trailing-edge-bond-line-inspection",
-    "title": "Wind Blade Trailing Edge Bond Line Inspection",
+    "title": "Wind Blade Inspection: From Rope Access to Drones",
     "group": "Subject resources"
   },
   {

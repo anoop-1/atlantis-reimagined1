@@ -1,0 +1,112 @@
+{
+ "site": "rail-ndt-resource",
+ "path": "/rail/thermite-weld-inspection-on-continuous-welded-rail",
+ "title": "Thermite Weld Inspection on Continuous Welded Rail",
+ "description": "Inspect thermite rail welds before and after traffic: defect positions, 70, 45 and 0 degree probe set-ups, foot coverage limits, decisions and records.",
+ "h1": "Thermite weld inspection on continuous welded rail",
+ "summary": "Inspect a thermite rail weld after final grinding and cooling: check the record, alignment and collar by eye, then test head, web and foot with 0°, 45° or 37.5°, and 70° probes from both sides. The outer foot is hardest to reach, so report it clearly when it was not covered.",
+ "offer": "inspection",
+ "handoff": "Bring in outside testers when a possession has more welds than the local crew can test, or when a batch shows repeated foot echoes. Provide rail section, weld list, kit batches and the acceptance standard.",
+ "related": [
+  "/rail/rail-flaw-detection-vehicle-types-and-tradeoffs",
+  "/rail/rail-track-bolt-and-fishplate-inspection",
+  "/track-assessment"
+ ],
+ "references": [
+  {
+   "label": "FRA Track Inspector Rail Defect Reference Manual (2015)",
+   "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/15669/Final%20FRA%20Rail%20Manual%20July%2029%202015_031716.pdf"
+  },
+  {
+   "label": "49 CFR 213.113, Defective rails",
+   "url": "https://www.law.cornell.edu/cfr/text/49/213.113"
+  },
+  {
+   "label": "EN 16729-5:2023, Non-destructive testing on welds in track",
+   "url": "https://standards.iteh.ai/catalog/standards/cen/d8cbeb0a-6019-4212-b329-d2241a40baf1/en-16729-5-2023"
+  },
+  {
+   "label": "RAILECT project: phased array testing of thermite rail welds",
+   "url": "https://cordis.europa.eu/project/id/222425/reporting"
+  },
+  {
+   "label": "Texas public project specification: rail weld ultrasonic testing",
+   "url": "https://ftp.dot.state.tx.us/pub/txdot-info/hou/projects/hempstead-road-uprr/track/rail-weld.pdf"
+  },
+  {
+   "label": "ARTC work instruction ETN-01-06: aluminothermic weld defects",
+   "url": "https://extranet.artc.com.au/docs/eng/track-civil/workinstruct/rail/ETN-01-06.pdf"
+  }
+ ],
+ "queries": [
+  "thermite weld inspection",
+  "thermite weld ultrasonic testing",
+  "aluminothermic rail weld defects",
+  "rail weld ultrasonic testing procedure"
+ ],
+ "sections": [
+  {
+   "heading": "The order of checks on a new field weld",
+   "html": "<p>A thermite weld is a small casting made outdoors, joined to rolled steel on both sides. Inspect it in the order that lets each step help the next: identity, profile grinding, visual, alignment, then ultrasound. Testing a hot or badly ground weld wastes time and gives echoes nobody can defend.</p><ol><li>Match the weld number, track, rail, kilometre or milepost, kit batch and welder to the weld record.</li><li>Let the weld cool to the temperature allowed for the probes and couplant.</li><li>Check that risers, fins and mould sand are gone from the running surface, fishing area and foot edges.</li><li>Finish-grind the head, then measure alignment.</li><li>Look at the whole collar with a light and mirror, including the underside of the foot.</li><li>Test by ultrasound from the head, the web and the reachable upper faces of the foot.</li><li>Mark, record and release, or mark and hold.</li></ol><p>The procedure of the track owner sets the limits. In Europe, EN 16729-5 describes visual and ultrasonic testing of welds in track for rail profiles to EN 13674-1. It does not say how many welds to test and does not approve the welding process, so the contract has to do both.</p>"
+  },
+  {
+   "heading": "How a thermite weld goes wrong",
+   "html": "<p>Defects follow the pour. Preheat, gap, mould fit, tapping time and cooling each leave a recognisable fault, and each fault prefers one part of the section.</p><table><caption>Defect, cause and usual position in the weld</caption><thead><tr><th>Defect</th><th>Likely cause</th><th>Where to look</th></tr></thead><tbody><tr><td>Lack of fusion</td><td>Low or uneven preheat, rail ends cut out of square, misaligned mould</td><td>Along the fusion faces, usually in the foot or head</td></tr><tr><td>Porosity</td><td>Moisture in the mould, luting, crucible or kit; early tapping</td><td>Head, web or foot, open to the surface or hidden</td></tr><tr><td>Slag or sand inclusion</td><td>Luting or mould sand falling into the gap, dirty crucible, poor preheat</td><td>Foot and web</td></tr><tr><td>Shrinkage cavity or crack</td><td>Rail movement or vibration while the metal freezes, or low preheat</td><td>Upright and across the rail, in the lower web and foot</td></tr><tr><td>Hot tear</td><td>Shearing the head metal before the steel is solid enough</td><td>Open tear on the gauge or field side of the head</td></tr><tr><td>Finning and cold lap</td><td>Poor mould fit, broken or misaligned mould, luting failure</td><td>Foot edges and collar toes</td></tr><tr><td>Fatigue crack</td><td>Any of the above after traffic, or a sharp collar toe</td><td>From head, web or foot, sometimes into the parent rail</td></tr></tbody></table><p>The causes and positions for casting faults follow a work instruction from the Australian Rail Track Corporation (ARTC). They are common patterns, not proof of cause for a given weld.</p><p>The Federal Railroad Administration (FRA) rail manual adds that a crack starting in the weld can move into the adjoining rail. For that reason, an in-service test should extend past the collar and not stop at the visible weld edge.</p>"
+  },
+  {
+   "heading": "Grinding, alignment and the visual check",
+   "html": "<p>The visual check finds more than surface marks. A foot with a missing section of collar, a step between rail ends or metal that has run out through the luting all point to a poor pour inside. Record these signs before the grinder removes them.</p><p>Measure vertical and horizontal alignment with the straightedge length and tolerance named in the owner’s standard. A dipped weld is a dynamic load source at every wheel. A peaked weld may be ground, but repeated correction removes head metal and can expose porosity.</p><p>Look for blueing or a hard, glazed patch on the head. Heavy grinding heat can form a brittle surface layer that later cracks. Also look for arc strikes and copper from bonding leads close to the weld. Signal bonds and other attachments near a weld can start cracks of their own.</p>"
+  },
+  {
+   "heading": "Probe positions that cover the section",
+   "html": "<p>Three beam directions form the core of a hand ultrasonic test (UT). One published public rail specification in Texas calls for 70°, 37.5° or 45°, and 0° probes on every thermite weld before the track opens. The jobs are different: 70° for transverse flaws across the head, 37.5° or 45° for the fillet, web and base, and 0° for head, web and base, with a side-of-head position for vertical splits.</p><table><caption>Example: where the beam lands for a 172 mm high rail section (geometry only)</caption><thead><tr><th>Beam</th><th>Target</th><th>Distance from probe exit point to target</th><th>Sound path</th></tr></thead><tbody><tr><td>70° from the running surface</td><td>Flaw 10 mm deep in head</td><td>27 mm</td><td>29 mm</td></tr><tr><td>70° from the running surface</td><td>Flaw 30 mm deep in head</td><td>82 mm</td><td>88 mm</td></tr><tr><td>45° from the running surface</td><td>Foot below the web</td><td>172 mm</td><td>243 mm</td></tr><tr><td>37.5° from the running surface</td><td>Foot below the web</td><td>132 mm</td><td>217 mm</td></tr><tr><td>0° from the running surface</td><td>Foot below the web</td><td>Directly below</td><td>172 mm</td></tr></tbody></table><p>Scan each angled probe towards the weld from both sides. Lack of fusion lies along a rail end face, so a beam from one direction may glance off while the beam from the other side returns. For the head, run the gauge, centre and field positions separately. One central pass does not fill the full width.</p><p>The outer foot is the weak spot. A beam from the running surface travels down the web and lights up only the strip of foot below it. The two foot flanges need a probe on their sloping upper faces or a dedicated fixture. If ballast, a sleeper or the collar prevents that, write “foot flanges not tested” in the report.</p>"
+  },
+  {
+   "heading": "Tandem and phased array options",
+   "html": "<p>A single probe is poor at finding a smooth vertical face deep in the web, because the beam reflects forward instead of back. A tandem pair solves this: one probe sends, a second probe further along the head receives the reflection that has bounced off the foot. A frame keeps the two moving in opposite steps so that the test point travels up and down the weld centre line.</p><p>Phased array can form many of these paths without moving two probes by hand. The European RAILECT project built a clamp-on phased array prototype for one rail profile and reported a test time below 20 minutes per weld. It compared results with radiography and manual ultrasound. The project page also states that welds of this type were often checked only by eye, which leaves internal faults unknown.</p><p>Radiography shows porosity and slag well in a workshop sample, but it needs access on both sides, an exclusion zone and possession time. It is also weak on tight cracks that do not line up with the beam. Most railways therefore keep it for procedure trials and disputes.</p>"
+  },
+  {
+   "heading": "Setting sensitivity for cast metal",
+   "html": "<p>The weld metal is coarse and scatters sound. A gain that suits rolled rail may lose a real flaw behind the centre line, while a gain set for the worst weld fills the screen with grass. Calibrate on a rail piece containing a thermite weld from the same process, with drilled holes in head, web and foot on the far side of the weld.</p><ul><li>Check probe exit point and actual angle; wear on a rail wedge changes both.</li><li>Set the range so the foot corner echo appears before the last fifth of the screen.</li><li>Compare response through parent rail with response through weld metal, and record the transfer difference.</li><li>Use a 0° foot echo as a coupling check at each side of the collar.</li><li>Repeat the reference check at the start, the end, after a break and after any knock or cable fault.</li></ul><p>Collar edges give steady echoes. Learn them on a sound weld from the same mould type and keep a sketch with the technique sheet. A flaw usually shows from only part of the width, shifts when the probe is angled slightly, or appears on one side of the weld and not the other.</p>"
+  },
+  {
+   "heading": "Accept, repair or cut out",
+   "html": "<p>Do not borrow a limit from another railway. The Texas specification mentioned above calibrates on a 1/32 inch flat-bottom hole and rejects a single reflective surface of 1/16 inch or larger, or three or more 1/32 inch surfaces in the scan range. Those values belong to that contract, method and calibration.</p><p>After the weld enters service in the United States, a different rule applies. Under 49 CFR 213.113 a defective weld is a field or plant weld with discontinuities or pockets that individually exceed 5% of the rail head area, or 10% in the aggregate, oriented in or near the transverse plane. A weld defect that runs lengthwise through the weld section is treated as a split web instead. The remedial action depends on size and is listed in the table in paragraph (c). Read that table directly; no figure is repeated here.</p><table><caption>Example: field decisions for a new weld before it is released</caption><thead><tr><th>Finding</th><th>First action</th><th>Usual next step</th></tr></thead><tbody><tr><td>Clear echo in the foot fusion face from both directions</td><td>Hold the weld and mark it</td><td>Cut out and re-weld; keep the piece for sectioning</td></tr><tr><td>Single small echo in head, seen from one side</td><td>Repeat with second operator and other angle</td><td>Compare with contract limit; re-test after some traffic if accepted</td></tr><tr><td>Surface pores after grinding</td><td>Measure group size, dress lightly</td><td>Accept, head repair or replace as the owner’s standard allows</td></tr><tr><td>Loss of foot echo through the web</td><td>Check coupling, then scan the web from its side</td><td>Treat as a possible cavity until disproved</td></tr><tr><td>Alignment out of tolerance, no echo</td><td>Re-measure when cool</td><td>Grind, re-align or cut out</td></tr></tbody></table><p>A cut-out creates two new problems: a closure rail with two welds instead of one, and a change in rail length that affects stress-free temperature. Tell the track engineer before the saw starts, not after.</p>"
+  },
+  {
+   "heading": "Testing welds already in traffic",
+   "html": "<p>For older welds, the main threats are fatigue from the collar toe, web cracks along old shrinkage and transverse growth in the head. A detector car sees much of the head and web, but it has only a moment over each weld and will treat collar echoes as normal. Hand testing is worth planning where a line has a history of weld breaks, where kits from one batch have failed, or where a car reports repeated loss of bottom echo.</p><p>Rank welds by consequence and evidence: bridges and tunnels, tight curves, dipped welds, welds poured in poor weather, welds near insulated joints and welds with a missing record. A rail break in cold weather opens a gap, so finish the priority list before the coldest months.</p><p>Operators who test only parent rail need extra practice on cast welds. The guide on <a href=\"/rail/rail-flaw-detection-vehicle-types-and-tradeoffs\">rail flaw detection vehicles</a> explains what a car hands over to a walking crew, and what it cannot resolve at speed.</p>"
+  },
+  {
+   "heading": "Record for each weld",
+   "html": "<ul><li>Weld number, line, track, rail side, position and coordinates</li><li>Rail section and grade on each side, kit type and batch, welder, date and rail temperature</li><li>Alignment readings with the straightedge length used</li><li>Visual findings, with photographs of both collar sides and the foot</li><li>Instrument, probes, actual angles, reference piece and gain</li><li>Each beam direction and surface scanned, and the parts that could not be reached</li><li>Position, depth, length, amplitude and beam direction for each echo</li><li>Decision, limit applied, paint mark, operator and time released to traffic</li></ul><p>Keep the kit batch and weather in the same file as the test result. When three welds from one shift show the same foot echo, that link leads to the cause within minutes. Without it, each weld looks like bad luck.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How soon after pouring can ultrasonic testing start?",
+   "a": "Once the weld has been ground and has cooled below the limit of the probe and couplant. Sound velocity also changes with temperature, so a weld that is still warm shifts the plotted position."
+  },
+  {
+   "q": "Does a good visual result mean the weld is sound?",
+   "a": "No. Lack of fusion in the foot, web cavities and most porosity cannot be seen from outside. The visual check finds mould and pour faults that tell you where to look harder."
+  },
+  {
+   "q": "Which defect matters most in a thermite weld?",
+   "a": "Planar faults such as lack of fusion and cracks across the rail, because they grow under bending. In the foot they are also under tension when the wheel is over the weld and hard to reach by probe."
+  },
+  {
+   "q": "Can one 0° probe test the weld?",
+   "a": "It can show cavities, horizontal faults and loss of the foot echo. It cannot be relied on for vertical or transverse planes, which reflect little sound back to it. Angled probes are needed as well."
+  },
+  {
+   "q": "Can a flaw detection vehicle replace the hand test?",
+   "a": "Not for acceptance of a new weld. A car screens long lengths from the running surface and misses the outer foot. Hand testing takes time at one place and uses more directions."
+  },
+  {
+   "q": "Should the test cover rail beyond the collar?",
+   "a": "Yes. The heat-affected zone sits outside the visible collar and cracks may run into the parent rail. The technique sheet should give the scanned length on both sides."
+  }
+ ],
+ "reviewed": "2026-12-25"
+}

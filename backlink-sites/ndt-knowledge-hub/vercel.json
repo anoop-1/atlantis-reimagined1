@@ -2,5 +2,38 @@
   "buildCommand": "npm run build",
   "outputDirectory": ".next",
   "framework": "nextjs",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/guides/building-a-personal-ndt-study-library-2026",
+      "destination": "/guides",
+      "permanent": true
+    },
+    {
+      "source": "/guides/common-ndt-acronyms-explained-glossary-2026",
+      "destination": "/guides",
+      "permanent": true
+    },
+    {
+      "source": "/guides/how-to-pass-asnt-level-iii-basic-exam-study-plan",
+      "destination": "/certifications/asnt-level-iii",
+      "permanent": true
+    },
+    {
+      "source": "/guides/ndt-career-paths-from-level-i-to-level-iii-engineer",
+      "destination": "/guides/ndt-career-path",
+      "permanent": true
+    },
+    {
+      "source": "/guides/ndt-procedure-writing-from-blank-page-to-approved-doc",
+      "destination": "/guides/reading-ndt-procedures-asme-section-v-walkthrough",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

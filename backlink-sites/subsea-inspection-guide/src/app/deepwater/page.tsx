@@ -1,23 +1,46 @@
-export const metadata = { title: "Deepwater Operations and NDT", alternates: { canonical: "https://subsea-inspection-guide.vercel.app/deepwater" } };
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export default function Deepwater() {
-  return (
-    <div>
-      <h1 className="text-4xl font-bold text-cyan-800 mb-8">Deepwater Operations and NDT</h1>
-      <article className="prose prose-lg max-w-none">
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Deepwater operations at depths exceeding 1,000 meters present unique NDT challenges. Pressure effects on materials alter stress-strain behavior and crack propagation characteristics. Temperature variations at depth affect material toughness and create fatigue stressing through thermal cycling. Seawater corrosiveness exceeds atmospheric conditions, requiring assessment methodologies accounting for accelerated degradation in subsea environments. <a href="https://atlantisndt.com/consulting" rel="noopener" className="text-cyan-600 hover:text-cyan-800 font-semibold">NDT consulting services</a> bring experience with deepwater-specific challenges developed through offshore platform inspection and subsea equipment assessment.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          ROV positioning accuracy and environmental visibility constraints limit inspection options in deepwater settings. Equipment must operate reliably in zero-visibility conditions with only sonar and video guidance. Inspection procedures account for limited data quality and emphasize redundant techniques ensuring defensible assessment results. <a href="https://atlantisndt.com/training" rel="noopener" className="text-cyan-600 hover:text-cyan-800 font-semibold">NDT training programs</a> include offshore safety certifications and practical instruction in ROV-based inspection techniques.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Equipment degradation modeling for deepwater conditions incorporates depth-dependent pressure effects, seawater chemistry variations, and environmental exposure history. <a href="https://atlantisndt.com/digital-twin-reporting" rel="noopener" className="text-cyan-600 hover:text-cyan-800 font-semibold">Digital twin solutions</a> integrate deepwater environmental monitoring with material degradation models, enabling predictive assessment of equipment remaining useful life.
-        </p>
-        <p className="text-gray-700 leading-relaxed">
-          Deepwater NDT represents the frontier of modern inspection technology, where physics-based modeling, advanced sensor systems, and rigorous quality assurance combine to enable safe, economically efficient operations in Earth's most challenging environments.
-        </p>
-      </article>
-    </div>
-  );
+const hub = {
+  "path": "/deepwater",
+  "h1": "Subsea inspection guides",
+  "intro": "Visibility, positioning and tool access set the limits under water. These guides cover vehicle choice, cathodic protection surveys, flooded member checks, bolting, jumpers and spools.",
+  "items": [
+    {
+      "href": "/deepwater/cathodic-protection-survey-deepwater-cp-monitoring",
+      "title": "Cathodic Protection Survey for Deepwater Assets: CP Monitoring Best Practice",
+      "description": "Working notes for subsea engineers on cathodic protection subsea: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/deepwater/rov-inspection-class-iii-vs-class-iv-which-tooling",
+      "title": "ROV Inspection Class III vs Class IV: Which Tooling Fits Which Scope",
+      "description": "Practical guide for subsea engineers: how to apply ROV inspection class in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/deepwater/subsea-bolts-inspection-and-replacement-strategy",
+      "title": "Subsea Bolts: Inspection and Replacement Strategy for Critical Connectors",
+      "description": "A field-oriented walkthrough of subsea bolts for subsea engineers, with decision matrices, code references, and the documentation auditors actually want."
+    },
+    {
+      "href": "/deepwater/subsea-jumper-and-spool-inspection-2026-workflow",
+      "title": "Subsea Jumper and Spool Inspection: A 2026 Workflow",
+      "description": "A field-oriented walkthrough of subsea jumper for subsea engineers, with decision matrices, code references, and the documentation auditors actually want."
+    },
+    {
+      "href": "/deepwater/subsea-pipeline-fjellsiganger-inspection-flooded-member",
+      "title": "Subsea Pipeline FMD: Detecting Flooded Members With Reliability",
+      "description": "Subsea Pipeline FMD explained for subsea engineers — covering flooded member detection, common pitfalls, and the data your audit packet needs."
+    }
+  ]
+};
+
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Subsea Inspection Planning" },
+  description: "Visibility, positioning and tool access set the limits under water. These guides cover vehicle choice, cathodic protection surveys, flooded member checks.",
+  alternates: { canonical: "https://subsea-inspection-guide.vercel.app/deepwater" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

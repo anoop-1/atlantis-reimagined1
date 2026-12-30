@@ -1,23 +1,46 @@
-export const metadata = { title: "In-Service Operation and Inspection", alternates: { canonical: "https://pressure-vessel-ndt.vercel.app/operation" } };
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export default function Operation() {
-  return (
-    <div>
-      <h1 className="text-4xl font-bold text-red-800 mb-8">In-Service Operation and Inspection</h1>
-      <article className="prose prose-lg max-w-none">
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Pressure vessels in service experience multiple degradation mechanisms. Internal corrosion from tank contents, external corrosion from atmospheric exposure or soil contact, fatigue from pressure cycling, and creep at elevated temperatures all contribute to material loss and property degradation. Effective in-service inspection programs establish baseline conditions and detect degradation before failures occur.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Phased array ultrasonic examination establishes wall thickness baselines and identifies areas of metal loss requiring closer evaluation. Radiographic examination of critical welds confirms continued weld integrity. Wall thickness trending over multiple inspection campaigns establishes metal loss rates and enables prediction of remaining useful life. <a href="https://atlantisndt.com/digital-twin-reporting" rel="noopener" className="text-red-600 hover:text-red-800 font-semibold">Digital twin solutions</a> integrate inspection data with operating history and environmental factors to predict degradation progression.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Risk-based inspection approaches prioritize inspection efforts on highest-consequence vessels. Vessels with potential for large product release or environmental impact receive intensive inspection while lower-consequence equipment operates under relaxed inspection frequency. This optimization enables economically efficient inspection programs while maintaining safety standards. <a href="https://ndt-connect.com" rel="noopener" className="text-red-600 hover:text-red-800 font-semibold">NDTConnect platform</a> systematizes inspection documentation and supports trending of vessel condition across facility networks.
-        </p>
-        <p className="text-gray-700 leading-relaxed">
-          Fitness-for-service analysis using API 579 methodology enables continued operation of vessels with detected defects where engineering analysis demonstrates adequate safety margins. This approach optimizes capital efficiency by deferring replacement of viable equipment while planning strategic replacement when degradation reaches limits of acceptable operation.
-        </p>
-      </article>
-    </div>
-  );
+const hub = {
+  "path": "/operation",
+  "h1": "In-service pressure vessel inspection",
+  "intro": "Where to measure, when to open the vessel, how to examine nozzles and what can be done on stream. The guides are for owners and inspection engineers working under a pressure vessel code.",
+  "items": [
+    {
+      "href": "/operation/corrosion-monitoring-locations-cml-selection-guide",
+      "title": "Choosing condition monitoring locations on a pressure vessel",
+      "description": "How to place condition monitoring locations on a pressure vessel: zones, point density, grids, repeatable readings, corrosion rates and when to drop points."
+    },
+    {
+      "href": "/operation/low-temperature-vessel-impact-test-requirements",
+      "title": "Impact test requirements for low-temperature pressure vessels",
+      "description": "How to tell whether a carbon steel pressure vessel needs Charpy impact tests: MDMT, UCS-66 curves, exemptions, thickness, test plates and checks in service."
+    },
+    {
+      "href": "/operation/api-510-internal-vs-external-inspection-decision",
+      "title": "Internal, on-stream or external: the API 510 decision",
+      "description": "When API 510 calls for an internal inspection, when an on-stream inspection can replace it, and how to record the decision, with two worked interval examples."
+    },
+    {
+      "href": "/operation/pressure-vessel-nozzle-weld-inspection-deep-dive",
+      "title": "Nozzle weld inspection on in-service pressure vessels",
+      "description": "Nozzle weld inspection explained for in-service vessels: set-on and set-in joints, repads, crack sites, UT beam geometry, MT and PT, and coverage records."
+    },
+    {
+      "href": "/operation/on-stream-inspection-with-pulsed-eddy-current",
+      "title": "On-stream vessel inspection with pulsed eddy current",
+      "description": "How pulsed eddy current screens insulated vessels in service: averaging area, lift-off, grid set-up, what it misses, what to report and when to use UT."
+    }
+  ]
+};
+
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Pressure Vessel NDT" },
+  description: "Where to measure, when to open the vessel, how to examine nozzles and what can be done on stream. The guides are for owners and inspection engineers working.",
+  alternates: { canonical: "https://pressure-vessel-ndt.vercel.app/operation" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

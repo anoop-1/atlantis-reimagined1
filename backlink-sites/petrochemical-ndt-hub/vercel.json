@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/processes/crude-furnace-tube-inspection-laser-and-paut",
+      "destination": "/processes/coker-drum-inspection-program-bulge-and-crack",
+      "permanent": true
+    },
+    {
+      "source": "/processes/fcc-unit-inspection-priority-equipment-and-damage-mechanisms",
+      "destination": "/processes/coker-drum-inspection-program-bulge-and-crack",
+      "permanent": true
+    },
+    {
+      "source": "/processes/naphthenic-acid-corrosion-inspection-strategy",
+      "destination": "/processes/sulfidation-corrosion-crude-units-monitoring-program",
+      "permanent": true
+    },
+    {
+      "source": "/processes/sru-and-tail-gas-unit-inspection-corrosion-realities",
+      "destination": "/processes/amine-unit-corrosion-monitoring-and-ut-strategies",
+      "permanent": true
+    },
+    {
+      "source": "/processes/turnaround-inspection-planning-petrochemical-shutdown",
+      "destination": "/processes",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

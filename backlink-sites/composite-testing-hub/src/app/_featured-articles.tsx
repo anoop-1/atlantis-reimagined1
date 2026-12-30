@@ -13,12 +13,12 @@ export default function FeaturedArticles() {
         <a href="/techniques" className="text-sm text-fuchsia-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/techniques/cfrp-phased-array-vs-thermography-which-finds-disbonds" className="block p-4 bg-white border border-gray-200 rounded hover:border-fuchsia-500 hover:shadow transition">
+        <a href="/techniques/sandwich-panel-honeycomb-core-defects-and-detection" className="block p-4 bg-white border border-gray-200 rounded hover:border-fuchsia-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-fuchsia-600">2024-09-18</div>
           <div className="mt-1 text-base font-semibold text-gray-900">CFRP Phased Array vs Thermography: Which Finds Disbonds Faster?</div>
           <div className="mt-2 text-sm text-gray-600">CFRP Phased Array vs Thermography: Which Finds Disbonds Faster?</div>
         </a>
-        <a href="/techniques/wind-blade-inspection-from-rope-access-to-drones" className="block p-4 bg-white border border-gray-200 rounded hover:border-fuchsia-500 hover:shadow transition">
+        <a href="/techniques/wind-blade-trailing-edge-bond-line-inspection" className="block p-4 bg-white border border-gray-200 rounded hover:border-fuchsia-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-fuchsia-600">2025-03-25</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Wind Blade Inspection: From Rope Access to Drones</div>
           <div className="mt-2 text-sm text-gray-600">Wind Blade Inspection: From Rope Access to Drones</div>
@@ -33,7 +33,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Shearography on Composite Pressure Vessels: When It Earns Its Keep</div>
           <div className="mt-2 text-sm text-gray-600">Shearography on Composite Pressure Vessels: When It Earns Its Keep</div>
         </a>
-        <a href="/techniques/pulse-thermography-vs-lock-in-thermography-quick-decision-guide" className="block p-4 bg-white border border-gray-200 rounded hover:border-fuchsia-500 hover:shadow transition">
+        <a href="/techniques/shearography-on-composite-pressure-vessels" className="block p-4 bg-white border border-gray-200 rounded hover:border-fuchsia-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-fuchsia-600">2026-04-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Pulse Thermography vs Lock-In Thermography: A Quick Decision Guide</div>
           <div className="mt-2 text-sm text-gray-600">Pulse Thermography vs Lock-In Thermography: A Quick Decision Guide</div>
@@ -43,7 +43,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Composite Bolted Joint Inspection in Aerospace Structures</div>
           <div className="mt-2 text-sm text-gray-600">Composite Bolted Joint Inspection in Aerospace Structures</div>
         </a>
-        <a href="/techniques/visual-inspection-of-composite-tooling-cure-defects" className="block p-4 bg-white border border-gray-200 rounded hover:border-fuchsia-500 hover:shadow transition">
+        <a href="/techniques" className="block p-4 bg-white border border-gray-200 rounded hover:border-fuchsia-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-fuchsia-600">2025-08-31</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Visual Inspection of Composite Tooling and Cure Defects</div>
           <div className="mt-2 text-sm text-gray-600">Visual Inspection of Composite Tooling and Cure Defects</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches</div>
           <div className="mt-2 text-sm text-gray-600">Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches</div>
         </a>
-        <a href="/techniques/composite-repair-patch-inspection-and-validation" className="block p-4 bg-white border border-gray-200 rounded hover:border-fuchsia-500 hover:shadow transition">
+        <a href="/techniques/sandwich-panel-honeycomb-core-defects-and-detection" className="block p-4 bg-white border border-gray-200 rounded hover:border-fuchsia-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-fuchsia-600">2026-05-03</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Composite Repair Patch Inspection and Validation</div>
           <div className="mt-2 text-sm text-gray-600">Composite Repair Patch Inspection and Validation</div>
