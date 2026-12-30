@@ -9,28 +9,28 @@ const hub = {
   "items": [
     {
       "href": "/processes/amine-unit-corrosion-monitoring-and-ut-strategies",
-      "title": "Amine Unit Corrosion Monitoring: UT Strategies and CML Selection",
-      "description": "A field-oriented walkthrough of amine corrosion for refinery / petrochemical inspection teams, with decision matrices, code references, and the documentati..."
+      "title": "Amine unit corrosion monitoring: where to put CMLs and when thickness UT is not enough",
+      "description": "Where amine units thin and where they crack, how to place CMLs so UT finds local attack, and how to examine welds without heat treatment to API RP 945."
     },
     {
       "href": "/processes/coker-drum-inspection-program-bulge-and-crack",
-      "title": "Coker Drum Inspection Program: Bulge Tracking and Crack Mapping",
-      "description": "Practical guide for refinery / petrochemical inspection teams: how to apply coker drum in real inspection work, what auditors expect, and where most progra..."
+      "title": "Coke drum inspection: tracking bulges and mapping the cracks they cause",
+      "description": "How to run a coke drum inspection program: laser bulge surveys on one datum, crack mapping at girth and skirt welds, survey timing and what to record."
     },
     {
       "href": "/processes/high-temperature-hydrogen-attack-htha-inspection-strategy",
-      "title": "High Temperature Hydrogen Attack (HTHA): Inspection Strategy for Refineries",
-      "description": "A field-oriented walkthrough of HTHA inspection for refinery / petrochemical inspection teams, with decision matrices, code references, and the documentati..."
+      "title": "HTHA inspection strategy: screen the conditions first, then scan the welds",
+      "description": "An HTHA inspection strategy for refinery engineers: check real hydrogen conditions, rank non-PWHT welds, choose TOFD or phased array and know what UT misses."
     },
     {
       "href": "/processes/hydroprocessing-reactor-internals-inspection-2026",
-      "title": "Hydroprocessing Reactor Internals Inspection: A 2026 Walkthrough",
-      "description": "Practical guide for refinery / petrochemical inspection teams: how to apply hydroprocessing reactor in real inspection work, what auditors expect, and wher..."
+      "title": "Hydroprocessing reactor internals inspection: a walkthrough for the catalyst change-out",
+      "description": "A step-by-step hydroprocessing reactor internals inspection: safe entry, trays, quench zones, support beams, overlay cracks and disbonding, with record tables."
     },
     {
       "href": "/processes/sulfidation-corrosion-crude-units-monitoring-program",
-      "title": "Sulfidation Corrosion in Crude Units: Building a Monitoring Program",
-      "description": "Practical guide for refinery / petrochemical inspection teams: how to apply sulfidation corrosion in real inspection work, what auditors expect, and where ..."
+      "title": "Sulfidation corrosion in crude units: a monitoring program for hot piping",
+      "description": "Build a sulfidation corrosion program for crude unit piping: map hot circuits, find low-silicon carbon steel, measure every component and set the next check."
     }
   ]
 };

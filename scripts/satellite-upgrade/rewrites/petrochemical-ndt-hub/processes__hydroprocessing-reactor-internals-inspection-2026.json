@@ -1,106 +1,107 @@
 {
-  "site": "petrochemical-ndt-hub",
-  "path": "/processes/hydroprocessing-reactor-internals-inspection-2026",
-  "title": "Hydroprocessing Reactor Internals Inspection Walkthrough",
-  "description": "A step-by-step hydroprocessing reactor internals inspection: safe entry, trays, quench zones, support beams, overlay cracks and disbonding, with record tables.",
-  "h1": "Hydroprocessing reactor internals inspection: a walkthrough for the catalyst change-out",
-  "summary": "Inspect the reactor in the order the catalyst comes out: inlet diffuser and distributor tray first, then each quench zone and bed support, then the outlet collector. At every level check the internals for flow faults and the stainless overlay for cracks. Protect sensitised stainless steel from air and water before opening, and never treat an inerted vessel as an ordinary entry.",
-  "offer": "inspection",
-  "handoff": "Outside help is worth arranging early for external ultrasonic mapping of the overlay bond, and for sizing cracks at support rings and nozzle corners. Supply the overlay procedure, the original baseline scans and the list of locations with past grinding.",
-  "sections": [
-    {
-      "heading": "Before the head comes off",
-      "html": "<p>This walkthrough is for the inspector who will enter a hydrotreater or hydrocracker reactor during a catalyst change. The window is short, the crane is shared, and much of the work must be settled before the flange is opened. Four decisions come first.</p>\n<ol><li><strong>Who controls the atmosphere?</strong> Spent catalyst can heat up in air, so unloading is often done under nitrogen. An inert vessel kills without warning.</li><li><strong>How will the stainless steel be protected?</strong> Agree the wash or purge before air gets in.</li><li><strong>What did the last run show?</strong> Pressure drop, radial temperature spread in each bed and hot spots tell you which tray or bed to look at first.</li><li><strong>What is the baseline?</strong> Bring the earlier overlay maps, crack list, tray level sheets and photographs.</li></ol>\n<p>In 2005 two workers were asphyxiated at the open top of a reactor being purged with nitrogen at the Valero refinery in Delaware City. The CSB investigated. The lesson for inspectors is direct: the danger starts at the manway, not inside. Do not lean over an opening to look down.</p>"
-    },
-    {
-      "heading": "Protecting sensitised stainless steel",
-      "html": "<p>Internals and overlay are usually austenitic stainless steel. Long service at reactor temperature, or heat treatment during fabrication, can sensitise it: the grain boundaries lose chromium and become easy to attack. During operation an iron sulphide scale forms. Oxygen and moisture turn that scale into polythionic acid, and the acid can crack the steel along those boundaries in the course of one shutdown.</p>\n<p>NACE SP0170 covers protection of austenitic stainless steel from this attack during a refinery shutdown. The usual tools are keeping oxygen out with nitrogen, keeping water out with dry conditions, neutralising with an alkaline wash, or using grades that resist sensitising. Take the solution strength and contact time from the site procedure based on the edition in force.</p>\n<p>For the inspector there are two consequences. Penetrant testing and cleaning bring water and air to the surface, so they must fit the protection plan. And a crack found today may be younger than the shutdown. Note when each surface was first exposed, whether it was washed, and when it was examined.</p>"
-    },
-    {
-      "heading": "Going down through the vessel",
-      "html": "<p>Work from the top. Each level is lost to view once scaffolding or the next bed blocks it, so finish the record before moving on.</p><table><caption>Internals by level: what to check and why it matters</caption><thead><tr><th>Level</th><th>Look for</th><th>Effect if missed</th></tr></thead><tbody><tr><td>Inlet diffuser</td><td>Loose bolts, erosion, a tilted or cracked cone</td><td>Feed jet strikes the tray and disturbs the liquid</td></tr><tr><td>Scale basket or filter tray, where fitted</td><td>Plugging, torn mesh, debris type</td><td>Pressure drop returns early in the next run</td></tr><tr><td>Distributor tray</td><td>Level, blocked chimneys or caps, leaking joints, missing clamps</td><td>Poor wetting and hot spots in the bed below</td></tr><tr><td>Thermowells and their supports</td><td>Bends, cracks at brackets, rubbing marks</td><td>Wrong temperatures, or a leak path at the nozzle</td></tr><tr><td>Quench pipe and mixing box</td><td>Blocked holes, cracked welds, gaps at panels</td><td>Hot and cold streams stay separate</td></tr><tr><td>Bed support beams, ring and grids</td><td>Sagging, torn screens, cracks at the ring weld</td><td>Catalyst migrates or the bed drops</td></tr><tr><td>Outlet collector</td><td>Damaged screen, gaps at the floor, buried debris</td><td>Catalyst passes to exchangers and valves</td></tr><tr><td>Unloading nozzle and seals</td><td>Missing packing, damaged sleeves</td><td>Bypassing beside the bed</td></tr></tbody></table><p>Count fasteners and clamps against the drawing. A missing nut is a finding twice over: one joint is loose, and one piece of metal is somewhere below. Photograph each quadrant with a marker showing level and direction. An unlabelled photograph of a tray could be any tray.</p>"
-    },
-    {
-      "heading": "Example: how far out of level is too far",
-      "html": "<p>A distributor tray relies on liquid standing at an even depth. The tray supplier or process licensor sets the tolerance. The sums below only show why it is tight. Take a tray with a design liquid depth of 75 mm over its flow holes, and eight level readings round the edge and centre. Values are illustrative.</p><table><caption>Example: tray level readings and their effect on flow</caption><thead><tr><th>Point</th><th>Tray height against mean</th><th>Liquid depth over the hole</th><th>Relative flow</th></tr></thead><tbody><tr><td>Lowest</td><td>4 mm low</td><td>79 mm</td><td>1.026</td></tr><tr><td>Mean</td><td>0</td><td>75 mm</td><td>1.000</td></tr><tr><td>Highest</td><td>5 mm high</td><td>70 mm</td><td>0.966</td></tr></tbody></table><p>Flow through a simple hole changes with the square root of the depth above it. The low side passes √(79 ÷ 75) = 1.026 times the mean flow. The high side passes √(70 ÷ 75) = 0.966. The low side therefore gets about 6 percent more liquid than the high side, from a total slope of only 9 mm. With a shallower pool the same slope does more harm.</p>\n<p>Measure with a water level or laser, and take readings on the tray panels as well as at the ring. A level ring with a sagging panel passes one check and fails the other. Measure again after repairs and after people have finished walking on the tray.</p>"
-    },
-    {
-      "heading": "Support beams, rings and the welds that hold them",
-      "html": "<p>The bed support carries catalyst, liquid and the pressure drop of the run. A plugged bed can load it well beyond normal. String a line or shoot a laser along the bottom of each main beam, record the sag at mid-span, and compare it with the last shutdown. Growth matters more than one value. Ask the designer for the allowable figure.</p>\n<p>Next go to where the support meets the shell. Support rings and brackets are welded to, or built up on, the overlay. Their inside corners are among the places published reviews single out for cracking, along with the grooves of ring-joint flanges, the inner corners of large nozzles, the head-to-shell weld and the skirt junction. Stress from the bed load, a sharp corner and a brittle weld phase meet there.</p>\n<p>Clean the corner to bright metal. Look with a strong side light, then apply penetrant where the protection plan allows it. Magnetic particle testing does not work on austenitic overlay. Mark the full length of each indication, not only its brightest part. For a deeper question, ultrasonics from the outside can show whether a crack has crossed into the base metal.</p>"
-    },
-    {
-      "heading": "Reading the overlay: cracks and disbonding",
-      "html": "<p>Two overlay problems must be kept apart. A <strong>crack</strong> runs in from the wetted surface. <strong>Disbonding</strong> is a separation along the line where overlay meets base metal, parallel to the wall. Cooling drives it. The steel holds hydrogen from the run, the hydrogen collects at the interface as solubility falls, and the bond can open in the hours after shutdown. A fast cool-down leaves more hydrogen behind.</p>\n<p>Disbonding is sometimes noticed as a slight bulge or a dull sound under a light tap. The dependable way to map it is straight-beam ultrasonics from the outside, with the interface echo plotted as a C-scan, which is a plan view of the wall. Do not schedule that scan too early. If the separation forms after cool-down, a scan taken while the wall is still warm may miss it.</p>\n<p>In published discussion, refiners say disbonded areas are usually monitored rather than repaired at once, and that vanadium-modified base metal is less prone to the problem. Shallow overlay cracks may be ground out and watched. Deeper ones that stop short of the base metal are repaired to a qualified procedure. Cracks at the interface or in the base metal become a much larger job, because weld repair of these steels brings heat treatment with it.</p>"
-    },
-    {
-      "heading": "Example: comparing two bond maps",
-      "html": "<table><caption>Example: one disbonded area in two shutdowns (invented values)</caption><thead><tr><th>Measure</th><th>Previous</th><th>Now</th><th>Change</th></tr></thead><tbody><tr><td>Length along the vessel</td><td>40 mm</td><td>60 mm</td><td>+20 mm</td></tr><tr><td>Width round the vessel</td><td>25 mm</td><td>35 mm</td><td>+10 mm</td></tr><tr><td>Box area, length × width</td><td>1,000 mm²</td><td>2,100 mm²</td><td>2.1 times</td></tr><tr><td>Depth of the echo from outside</td><td>202 mm</td><td>202 mm</td><td>None</td></tr></tbody></table><p>The area has doubled, although neither dimension looks dramatic. The steady depth supports a flat separation at the interface. If part of the echo had moved outward, toward the base metal, the owner's engineer would need to know at once, because that suggests cracking has left the bond line.</p>\n<p>Before reporting growth, check the set-up. A different probe, a different sizing rule or a new scan grid can produce the same change. Repeat a known stable area with today's equipment. If it has also \"grown\", the method has changed and the steel has not.</p>"
-    },
-    {
-      "heading": "The pressure shell behind the internals",
-      "html": "<p>Older chromium-molybdenum reactor steels can lose toughness after long exposure between about 370 and 570 °C. This is temper embrittlement. It does not show on a surface test. Its practical result is a minimum temperature the shell must reach before pressure is raised. Confirm that the start-up procedure still carries the right value, and that any test coupons kept in the reactor are accounted for.</p>\n<p>Main seams and nozzle welds are examined for cracks from outside with phased array or time-of-flight diffraction, on an interval set under the site's vessel inspection program. The wall is thick, so procedure and calibration block must suit it. One published review quotes sizing accuracy of about 1 mm for diffraction methods. Treat that as achievable with a proven procedure, not as given.</p>\n<p>Connected piping and exchangers in hot hydrogen raise a different question, handled in the page on <a href=\"/processes/high-temperature-hydrogen-attack-htha-inspection-strategy\">high temperature hydrogen attack</a>.</p>"
-    },
-    {
-      "heading": "Closing the reactor with a complete file",
-      "html": "<p>Hold the closing inspection before new catalyst is loaded, bed by bed. Once a bed is full, everything beneath it is out of reach for years.</p>\n<ul><li>Loose items and tools counted out against the entry log.</li><li>Tray level sheet signed after the last repair.</li><li>Screens and seals checked with a feeler smaller than the smallest catalyst or support ball.</li><li>Every indication shown on one developed drawing, with method, size and decision.</li><li>Ring grooves examined and gaskets fitted new.</li><li>Areas not examined listed by level and direction, with the reason.</li></ul>\n<p>Put flow problems and metal problems in separate parts of the report. The process engineer needs the first, the pressure equipment engineer the second. Decisions made under time pressure belong in a <a href=\"/guides/turnaround-emergent-scope-decision-log\">log of emergent scope</a>. Any case for running with a crack is a fitness-for-service assessment by the owner's engineer.</p>"
-    },
-    {
-      "heading": "Honest limits of an internal look",
-      "html": "<p>Overlay hides the base metal from the inside. Lifting the tray panels is the only way to see their support ledges. Remote cameras used under nitrogen show position and gross damage but not hairline cracks. Penetrant finds only what is open, clean and dry. A reactor with no findings has been shown clear only where, and to the depth that, each method could see. Say which areas those were.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "Can an inspector enter a reactor that is under nitrogen?",
-      "a": "Only as a specialist inert entry with supplied air, trained crew, continuous monitoring and rescue arrangements. Many sites leave inert entry to catalyst handling specialists and send the inspector in after the vessel is certified for normal entry."
-    },
-    {
-      "q": "How level must a distributor tray be?",
-      "a": "The tray supplier or licensor sets the tolerance. Small slopes matter because the liquid layer is thin. Measure panels and ring, compare with the tolerance on the drawing, and measure again after repair work."
-    },
-    {
-      "q": "Is overlay disbonding a reason to repair?",
-      "a": "Usually it is mapped and monitored first. The concern rises if the area grows, joins with others, sits near a nozzle or support, or shows signs of moving into the base metal. The owner's engineer decides."
-    },
-    {
-      "q": "Why is an alkaline wash used at shutdown?",
-      "a": "It neutralises acids that form when iron sulphide scale meets air and moisture. Those acids can crack sensitised stainless steel. NACE SP0170 describes the protection options. Follow the site procedure for strength and contact time."
-    },
-    {
-      "q": "Which method finds cracks in stainless overlay?",
-      "a": "Visual examination and penetrant testing on a cleaned surface. Magnetic particle testing is not suitable on austenitic metal. Ultrasonics from outside is used to judge depth and whether the crack has reached the base metal."
-    },
-    {
-      "q": "When should the overlay bond be scanned?",
-      "a": "After the vessel has cooled and hydrogen has had time to collect at the interface, since separation can appear hours after shutdown. Agree the waiting time with the materials engineer and use it every time."
-    }
-  ],
-  "related": [
-    "/processes/high-temperature-hydrogen-attack-htha-inspection-strategy",
-    "/guides/turnaround-emergent-scope-decision-log",
-    "/safety"
-  ],
-  "references": [
-    {
-      "label": "TWI: hydroprocessing reactor integrity, the basics (2004)",
-      "url": "https://www.twi-global.com/technical-knowledge/published-papers/hydroprocessing-reactor-integrity-the-basics-november-2004"
-    },
-    {
-      "label": "AFPM question and answer: mechanical defects in weld overlay",
-      "url": "https://afpm.org/data-reports/technical-papers/qa-search/question-30-what-are-common-mechanical-defects-occur-weld"
-    },
-    {
-      "label": "NACE SP0170: protection of austenitic stainless steels from polythionic acid cracking during shutdown",
-      "url": "https://standards.globalspec.com/std/13183719/nace-sp0170"
-    },
-    {
-      "label": "US Chemical Safety Board: Valero Delaware City refinery asphyxiation incident",
-      "url": "https://www.csb.gov/valero-delaware-city-refinery-asphyxiation-incident/"
-    }
-  ],
-  "queries": [
-    "hydroprocessing reactor internals inspection",
-    "reactor weld overlay disbonding inspection",
-    "hydrotreater distributor tray levelness"
-  ]
+ "site": "petrochemical-ndt-hub",
+ "path": "/processes/hydroprocessing-reactor-internals-inspection-2026",
+ "title": "Hydroprocessing Reactor Internals Inspection Walkthrough",
+ "description": "A step-by-step hydroprocessing reactor internals inspection: safe entry, trays, quench zones, support beams, overlay cracks and disbonding, with record tables.",
+ "h1": "Hydroprocessing reactor internals inspection: a walkthrough for the catalyst change-out",
+ "summary": "Inspect the reactor in the order the catalyst comes out: inlet diffuser and distributor tray first, then each quench zone and bed support, then the outlet collector. At every level check the internals for flow faults and the stainless overlay for cracks. Protect sensitised stainless steel from air and water before opening, and never treat an inerted vessel as an ordinary entry.",
+ "offer": "inspection",
+ "handoff": "Outside help is worth arranging early for external ultrasonic mapping of the overlay bond, and for sizing cracks at support rings and nozzle corners. Supply the overlay procedure, the original baseline scans and the list of locations with past grinding.",
+ "sections": [
+  {
+   "heading": "Before the head comes off",
+   "html": "<p>This walkthrough is for the inspector who will enter a hydrotreater or hydrocracker reactor during a catalyst change. The window is short, the crane is shared, and much of the work must be settled before the flange is opened. Four decisions come first.</p>\n<ol><li><strong>Who controls the atmosphere?</strong> Spent catalyst can heat up in air, so unloading is often done under nitrogen. An inert vessel kills without warning.</li><li><strong>How will the stainless steel be protected?</strong> Agree the wash or purge before air gets in.</li><li><strong>What did the last run show?</strong> Pressure drop, radial temperature spread in each bed and hot spots tell you which tray or bed to look at first.</li><li><strong>What is the baseline?</strong> Bring the earlier overlay maps, crack list, tray level sheets and photographs.</li></ol>\n<p>In November 2005 two contract workers died in a reactor being purged with nitrogen at the Valero refinery in Delaware City. The CSB found that they had been working near the open top manway. The first ended up inside, and the second died trying to rescue him. Its report adds that nitrogen may also have made the air just outside the opening unsafe. The lesson for inspectors is direct: the danger starts at the manway. Do not lean over an opening to look down.</p>"
+  },
+  {
+   "heading": "Protecting sensitised stainless steel",
+   "html": "<p>Internals and overlay are usually austenitic stainless steel. Long service at reactor temperature, or heat treatment during fabrication, can sensitise it: the grain boundaries lose chromium and become easy to attack. During operation an iron sulphide scale forms. Oxygen and moisture turn that scale into polythionic acid, and the acid can crack the steel along those boundaries in the course of one shutdown.</p>\n<p>NACE SP0170 covers protection of austenitic stainless steel from this attack during a refinery shutdown. The usual tools are keeping oxygen out with nitrogen, keeping water out with dry conditions, neutralising with an alkaline wash, or using grades that resist sensitising. Take the solution strength and contact time from the site procedure based on the edition in force.</p>\n<p>For the inspector there are two consequences. Penetrant testing and cleaning bring water and air to the surface, so they must fit the protection plan. And a crack found today may be younger than the shutdown. Note when each surface was first exposed, whether it was washed, and when it was examined.</p>"
+  },
+  {
+   "heading": "Going down through the vessel",
+   "html": "<p>Work from the top. Each level is lost to view once scaffolding or the next bed blocks it, so finish the record before moving on.</p><table><caption>Internals by level: what to check and why it matters</caption><thead><tr><th>Level</th><th>Look for</th><th>Effect if missed</th></tr></thead><tbody><tr><td>Inlet diffuser</td><td>Loose bolts, erosion, a tilted or cracked cone</td><td>Feed jet strikes the tray and disturbs the liquid</td></tr><tr><td>Scale basket or filter tray, where fitted</td><td>Plugging, torn mesh, debris type</td><td>Pressure drop returns early in the next run</td></tr><tr><td>Distributor tray</td><td>Level, blocked chimneys or caps, leaking joints, missing clamps</td><td>Poor wetting and hot spots in the bed below</td></tr><tr><td>Thermowells and their supports</td><td>Bends, cracks at brackets, rubbing marks</td><td>Wrong temperatures, or a leak path at the nozzle</td></tr><tr><td>Quench pipe and mixing box</td><td>Blocked holes, cracked welds, gaps at panels</td><td>Hot and cold streams stay separate</td></tr><tr><td>Bed support beams, ring and grids</td><td>Sagging, torn screens, cracks at the ring weld</td><td>Catalyst migrates or the bed drops</td></tr><tr><td>Outlet collector</td><td>Damaged screen, gaps at the floor, buried debris</td><td>Catalyst passes to exchangers and valves</td></tr><tr><td>Unloading nozzle and seals</td><td>Missing packing, damaged sleeves</td><td>Bypassing beside the bed</td></tr></tbody></table><p>Count fasteners and clamps against the drawing. A missing nut is a finding twice over: one joint is loose, and one piece of metal is somewhere below. Photograph each quadrant with a marker showing level and direction. An unlabelled photograph of a tray could be any tray.</p>"
+  },
+  {
+   "heading": "Example: how far out of level is too far",
+   "html": "<p>A distributor tray relies on liquid standing at an even depth. The tray supplier or process licensor sets the tolerance. The sums below only show why it is tight. Take a tray with a design liquid depth of 75 mm over its flow holes, and eight level readings round the edge and centre. Values are illustrative.</p><table><caption>Example: tray level readings and their effect on flow</caption><thead><tr><th>Point</th><th>Tray height against mean</th><th>Liquid depth over the hole</th><th>Relative flow</th></tr></thead><tbody><tr><td>Lowest</td><td>4 mm low</td><td>79 mm</td><td>1.026</td></tr><tr><td>Mean</td><td>0</td><td>75 mm</td><td>1.000</td></tr><tr><td>Highest</td><td>5 mm high</td><td>70 mm</td><td>0.966</td></tr></tbody></table><p>Flow through a simple hole changes with the square root of the depth above it. The low side passes √(79 ÷ 75) = 1.026 times the mean flow. The high side passes √(70 ÷ 75) = 0.966. The low side therefore gets about 6 percent more liquid than the high side, from a total slope of only 9 mm. With a shallower pool the same slope does more harm.</p>\n<p>Measure with a water level or laser, and take readings on the tray panels as well as at the ring. A level ring with a sagging panel passes one check and fails the other. Measure again after repairs and after people have finished walking on the tray.</p>"
+  },
+  {
+   "heading": "Support beams, rings and the welds that hold them",
+   "html": "<p>The bed support carries catalyst, liquid and the pressure drop of the run. A plugged bed can load it well beyond normal. String a line or shoot a laser along the bottom of each main beam, record the sag at mid-span, and compare it with the last shutdown. Growth matters more than one value. Ask the designer for the allowable figure.</p>\n<p>Next go to where the support meets the shell. Support rings and brackets are welded to, or built up on, the overlay. Their inside corners are among the places published reviews single out for cracking, along with the grooves of ring-joint flanges and the inner corners of large nozzles. Stress from the bed load, a sharp corner and a brittle weld phase meet there.</p>\n<p>Clean the corner to bright metal. Look with a strong side light, then apply penetrant where the protection plan allows it. Magnetic particle testing does not work on austenitic overlay. Mark the full length of each indication, not only its brightest part. For a deeper question, ultrasonics from the outside can show whether a crack has crossed into the base metal.</p>"
+  },
+  {
+   "heading": "Reading the overlay: cracks and disbonding",
+   "html": "<p>Two overlay problems must be kept apart. A <strong>crack</strong> runs in from the wetted surface. <strong>Disbonding</strong> is a separation along the line where overlay meets base metal, parallel to the wall. Cooling drives it. The steel holds hydrogen from the run, the hydrogen collects at the interface as solubility falls, and the bond can open in the hours after shutdown. A fast cool-down leaves more hydrogen behind.</p>\n<p>Disbonding is sometimes noticed as a slight bulge or a dull sound under a light tap. The dependable way to map it is straight-beam ultrasonics from the outside, with the interface echo plotted as a C-scan, which is a plan view of the wall. Do not schedule that scan too early. If the separation forms after cool-down, a scan taken while the wall is still warm may miss it.</p>\n<p>In published discussion, refiners say disbonded areas are usually monitored rather than repaired at once, and that vanadium-modified base metal is less prone to the problem. Shallow overlay cracks may be ground out and watched. Deeper ones that stop short of the base metal are repaired to a qualified procedure. Cracks at the interface or in the base metal become a much larger job, because weld repair of these steels brings heat treatment with it.</p>"
+  },
+  {
+   "heading": "Example: comparing two bond maps",
+   "html": "<table><caption>Example: one disbonded area in two shutdowns (invented values)</caption><thead><tr><th>Measure</th><th>Previous</th><th>Now</th><th>Change</th></tr></thead><tbody><tr><td>Length along the vessel</td><td>40 mm</td><td>60 mm</td><td>+20 mm</td></tr><tr><td>Width round the vessel</td><td>25 mm</td><td>35 mm</td><td>+10 mm</td></tr><tr><td>Box area, length × width</td><td>1,000 mm²</td><td>2,100 mm²</td><td>2.1 times</td></tr><tr><td>Depth of the echo from outside</td><td>202 mm</td><td>202 mm</td><td>None</td></tr></tbody></table><p>The area has doubled, although neither dimension looks dramatic. The steady depth supports a flat separation at the interface. If part of the echo had moved outward, toward the base metal, the owner's engineer would need to know at once, because that suggests cracking has left the bond line.</p>\n<p>Before reporting growth, check the set-up. A different probe, a different sizing rule or a new scan grid can produce the same change. Repeat a known stable area with today's equipment. If it has also \"grown\", the method has changed and the steel has not.</p>"
+  },
+  {
+   "heading": "The pressure shell behind the internals",
+   "html": "<p>Older chromium-molybdenum reactor steels can lose toughness after long exposure between about 370 and 570 °C. This is temper embrittlement. It does not show on a surface test. Its practical result is a minimum temperature the shell must reach before pressure is raised. Confirm that the start-up procedure still carries the right value, and that any test coupons kept in the reactor are accounted for.</p>\n<p>Main seams and nozzle welds are examined for cracks from outside with phased array or time-of-flight diffraction, on an interval set under the site's vessel inspection program. The wall is thick, so procedure and calibration block must suit it. One published review quotes sizing accuracy of about 1 mm for diffraction methods. Treat that as achievable with a proven procedure, not as given.</p>\n<p>Connected piping and exchangers in hot hydrogen raise a different question, handled in the page on <a href=\"/processes/high-temperature-hydrogen-attack-htha-inspection-strategy\">high temperature hydrogen attack</a>.</p>"
+  },
+  {
+   "heading": "Closing the reactor with a complete file",
+   "html": "<p>Hold the closing inspection before new catalyst is loaded, bed by bed. Once a bed is full, everything beneath it is out of reach for years.</p>\n<ul><li>Loose items and tools counted out against the entry log.</li><li>Tray level sheet signed after the last repair.</li><li>Screens and seals checked with a feeler smaller than the smallest catalyst or support ball.</li><li>Every indication shown on one developed drawing, with method, size and decision.</li><li>Ring grooves examined and gaskets fitted new.</li><li>Areas not examined listed by level and direction, with the reason.</li></ul>\n<p>Put flow problems and metal problems in separate parts of the report. The process engineer needs the first, the pressure equipment engineer the second. Decisions made under time pressure belong in a <a href=\"/guides/turnaround-emergent-scope-decision-log\">log of emergent scope</a>. Any case for running with a crack is a fitness-for-service assessment by the owner's engineer.</p>"
+  },
+  {
+   "heading": "Honest limits of an internal look",
+   "html": "<p>Overlay hides the base metal from the inside. Lifting the tray panels is the only way to see their support ledges. Remote cameras used under nitrogen show position and gross damage but not hairline cracks. Penetrant finds only what is open, clean and dry. A reactor with no findings has been shown clear only where, and to the depth that, each method could see. Say which areas those were.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can an inspector enter a reactor that is under nitrogen?",
+   "a": "Only as a specialist inert entry with supplied air, trained crew, continuous monitoring and rescue arrangements. Many sites leave inert entry to catalyst handling specialists and send the inspector in after the vessel is certified for normal entry."
+  },
+  {
+   "q": "How level must a distributor tray be?",
+   "a": "The tray supplier or licensor sets the tolerance. Small slopes matter because the liquid layer is thin. Measure panels and ring, compare with the tolerance on the drawing, and measure again after repair work."
+  },
+  {
+   "q": "Is overlay disbonding a reason to repair?",
+   "a": "Usually it is mapped and monitored first. The concern rises if the area grows, joins with others, sits near a nozzle or support, or shows signs of moving into the base metal. The owner's engineer decides."
+  },
+  {
+   "q": "Why is an alkaline wash used at shutdown?",
+   "a": "It neutralises acids that form when iron sulphide scale meets air and moisture. Those acids can crack sensitised stainless steel. NACE SP0170 describes the protection options. Follow the site procedure for strength and contact time."
+  },
+  {
+   "q": "Which method finds cracks in stainless overlay?",
+   "a": "Visual examination and penetrant testing on a cleaned surface. Magnetic particle testing is not suitable on austenitic metal. Ultrasonics from outside is used to judge depth and whether the crack has reached the base metal."
+  },
+  {
+   "q": "When should the overlay bond be scanned?",
+   "a": "After the vessel has cooled and hydrogen has had time to collect at the interface, since separation can appear hours after shutdown. Agree the waiting time with the materials engineer and use it every time."
+  }
+ ],
+ "related": [
+  "/processes/high-temperature-hydrogen-attack-htha-inspection-strategy",
+  "/guides/turnaround-emergent-scope-decision-log",
+  "/safety"
+ ],
+ "references": [
+  {
+   "label": "TWI: hydroprocessing reactor integrity, the basics (2004)",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/hydroprocessing-reactor-integrity-the-basics-november-2004"
+  },
+  {
+   "label": "AFPM question and answer: mechanical defects in weld overlay",
+   "url": "https://afpm.org/data-reports/technical-papers/qa-search/question-30-what-are-common-mechanical-defects-occur-weld"
+  },
+  {
+   "label": "NACE SP0170: protection of austenitic stainless steels from polythionic acid cracking during shutdown",
+   "url": "https://standards.globalspec.com/std/13183719/nace-sp0170"
+  },
+  {
+   "label": "US Chemical Safety Board: Valero Delaware City refinery asphyxiation incident",
+   "url": "https://www.csb.gov/valero-delaware-city-refinery-asphyxiation-incident/"
+  }
+ ],
+ "queries": [
+  "hydroprocessing reactor internals inspection",
+  "reactor weld overlay disbonding inspection",
+  "hydrotreater distributor tray levelness"
+ ],
+ "reviewed": "2026-12-30"
 }

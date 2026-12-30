@@ -8,9 +8,29 @@ const hub = {
   "intro": "Practical articles for integrity engineers: reviewing damage mechanisms, setting operating windows, choosing measures that show real progress and checking inspection data before anyone relies on it.",
   "items": [
     {
+      "href": "/blog/measuring-asset-integrity-kpis-that-actually-matter",
+      "title": "Asset integrity KPIs: what to count, how to count it and what to drop",
+      "description": "Ten asset integrity indicators with formulas, honest counting rules, worked examples for overdue and deferred work, and the measures to drop."
+    },
+    {
       "href": "/blog/damage-mechanism-review-dmr-step-by-step",
-      "title": "Damage Mechanism Review (DMR): Step-by-Step for Refining Units",
-      "description": "Practical guide for reliability engineers: how to apply damage mechanism review in real inspection work, what auditors expect, and where most programs fall..."
+      "title": "Damage mechanism review: how to run one on a refining unit",
+      "description": "How to run a damage mechanism review on a refining unit: data to gather, corrosion circuits, the workshop, a worked hydrotreater table and the report."
+    },
+    {
+      "href": "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
+      "title": "Inspection data quality: how bad readings quietly mislead an RBI model",
+      "description": "Six data errors that make risk-based inspection results look safe, with worked corrosion-rate examples, screening tests and a rule for grading confidence."
+    },
+    {
+      "href": "/blog/integrity-operating-windows-ow-best-practices-refineries",
+      "title": "Integrity operating windows: choosing, setting and acting on the limits",
+      "description": "How to choose integrity operating windows for a refining unit, set critical, standard and informational levels, work out response times and act on exceedances."
+    },
+    {
+      "href": "/blog/turnaround-readiness-review-30-day-window",
+      "title": "Turnaround readiness for inspection: what to settle in the final 30 days",
+      "description": "A 30-day turnaround readiness check for inspection leads: gates by day, crew-hour math, access and cleaning, discovery repairs and a clear go or no-go list."
     },
     {
       "href": "/blog/digital-twin-roi-calculator",
@@ -23,24 +43,9 @@ const hub = {
       "description": "Analysis of the real costs of spreadsheet-based operations for inspection companies. Why specialized ERP delivers better ROI than spreadsheets."
     },
     {
-      "href": "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
-      "title": "Inspection Data Quality: When It Quietly Fails Your RBI Model",
-      "description": "A field-oriented walkthrough of inspection data quality for reliability engineers, with decision matrices, code references, and the documentation auditors ..."
-    },
-    {
-      "href": "/blog/integrity-operating-windows-ow-best-practices-refineries",
-      "title": "Integrity Operating Windows (IOWs): Best Practices for Refineries",
-      "description": "Practical guide for reliability engineers: how to apply integrity operating window in real inspection work, what auditors expect, and where most programs f..."
-    },
-    {
       "href": "/blog/level-iii-authority-as-a-contracted-function",
       "title": "Level III Authority as a Contracted Function: When It Makes Sense",
       "description": "Three situations put companies in the market for outside Level III authority — and the decision is different from hiring, because what is being bought is signature authority with a deadline attached."
-    },
-    {
-      "href": "/blog/measuring-asset-integrity-kpis-that-actually-matter",
-      "title": "Measuring Asset Integrity: KPIs That Actually Matter",
-      "description": "Working notes for reliability engineers on integrity KPI: how to choose the technique, document the decision, and survive the next audit."
     },
     {
       "href": "/blog/ndt-erp-for-asset-integrity-programs-2026",
@@ -51,11 +56,6 @@ const hub = {
       "href": "/blog/asset-integrity-digital-twin-rbi-in-3d-model",
       "title": "Running RBI in a 3D Digital Twin: A Practical API 580 Guide",
       "description": "How asset integrity teams run API 580/581 RBI and API 579 FFS inside a 3D digital twin, from CML mapping to turnaround scoping."
-    },
-    {
-      "href": "/blog/turnaround-readiness-review-30-day-window",
-      "title": "Turnaround Readiness Review: What Matters in the Final 30-Day Window",
-      "description": "Working notes for reliability engineers on turnaround readiness: how to choose the technique, document the decision, and survive the next audit."
     },
     {
       "href": "/blog/what-owners-should-demand-from-inspection-contractor-data",

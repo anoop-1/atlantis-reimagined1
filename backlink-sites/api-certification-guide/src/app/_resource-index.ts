@@ -37,7 +37,7 @@ export const resources = [
   },
   {
     "href": "/study/open-book-questions-api-510-test-strategy",
-    "title": "A Study Plan for Passing Multiple API Exams in 12 Months",
+    "title": "How to work the open-book half of the API 510 exam",
     "group": "Subject resources"
   },
   {
@@ -47,17 +47,17 @@ export const resources = [
   },
   {
     "href": "/study/api-510-vs-api-570-which-cert-first",
-    "title": "API 510 vs API 570: Which Certification Should You Take First?",
+    "title": "API 510 or API 570: which certificate should you take first?",
     "group": "Subject resources"
   },
   {
     "href": "/study/api-icp-recertification-2-cycle-cycle",
-    "title": "API 580 RBI Prep From an Actual Exam-Taker",
+    "title": "API recertification: the three-year renewal and the six-year web quiz",
     "group": "Subject resources"
   },
   {
     "href": "/study/api-936-refractory-personnel-prep-real-syllabus",
-    "title": "API 936 Refractory Personnel Prep: The Real Syllabus",
+    "title": "API 936 refractory personnel exam: what is really on the syllabus",
     "group": "Subject resources"
   },
   {
@@ -67,7 +67,7 @@ export const resources = [
   },
   {
     "href": "/study/api-source-inspection-personnel-program-explained",
-    "title": "API Source Inspection Personnel Program (SIPC) Explained",
+    "title": "API source inspector programs: SIFE, SIEE and SIRE explained",
     "group": "Subject resources"
   },
   {

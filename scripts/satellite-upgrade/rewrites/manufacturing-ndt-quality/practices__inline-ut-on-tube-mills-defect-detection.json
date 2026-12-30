@@ -1,104 +1,105 @@
 {
-  "site": "manufacturing-ndt-quality",
-  "path": "/practices/inline-ut-on-tube-mills-defect-detection",
-  "title": "Inline UT on Tube Mills: What It Catches and Misses",
-  "description": "What inline ultrasonic testing detects on welded and seamless tube, what gets past it, and how to set notches, speed, seam tracking and reject marking.",
-  "h1": "Inline Ultrasonic Testing on Tube Mills: What It Catches, What It Misses",
-  "summary": "Inline ultrasonic testing on a tube mill reliably finds longitudinal reflectors such as lack of fusion, hook cracks and trim faults when they are as reflective as the reference notch. It can pass a tight cold weld that reflects little sound. Treat it as fast process control, and keep flattening tests, metallography and a final test after sizing and pressure testing.",
-  "offer": "inspection",
-  "handoff": "A mill may want outside help to review a system set-up against the product standard, to check suspect tube by hand with ultrasonic testing, or to give a second opinion on disputed seam indications.",
-  "sections": [
-    {
-      "heading": "The short answer for a mill quality manager",
-      "html": "<p>An inline ultrasonic system does two jobs. It warns the welder operator that the process is drifting, and it marks lengths that contain reflectors above a set level. Those jobs need different settings. The first wants a sensitive trend display. The second wants a stable alarm, a proven delay to the marker and a rule for every reject.</p><p>Problems start when one alarm is asked to do both, or when an inline pass is sold as proof of weld strength. Ultrasonic testing, or UT, measures reflected sound. It does not measure bond strength. Electric resistance welded (ERW) tube can contain a joint with thin oxide and poor toughness that returns a small echo.</p><table><caption>What an inline seam test sees on ERW tube</caption><thead><tr><th>Condition</th><th>How it forms</th><th>Inline UT response</th></tr></thead><tbody><tr><td>Open lack of fusion</td><td>Low heat, low squeeze, strip edges not parallel</td><td>Strong when it lies along the weld plane and is as deep as the reference</td></tr><tr><td>Cold weld with contact</td><td>Edges forged together with little bonding</td><td>Weak or variable; a clean, tight interface may pass</td></tr><tr><td>Penetrator (trapped oxide)</td><td>Oxide not squeezed out of the weld</td><td>Seen when large or grouped; small isolated ones can be lost</td></tr><tr><td>Hook crack</td><td>Strip inclusions turned upward at the squeeze</td><td>Often good, but inclined face favours one beam direction</td></tr><tr><td>Lamination near the edge</td><td>Rolled-in fault in the strip</td><td>Needs a straight beam; angle beams may show little</td></tr><tr><td>Scarfing gouge or bead left on</td><td>Trim tool wear, chatter or loss</td><td>Seen as thickness change or a false seam alarm</td></tr><tr><td>Stitching or pin holes</td><td>Unstable welding power</td><td>Depends on pulse spacing at line speed</td></tr></tbody></table>"
-    },
-    {
-      "heading": "Where the test head sits changes the result",
-      "html": "<p>A mill has several possible test points. Each sees a different product.</p><p><strong>Soon after welding and trimming.</strong> The feedback is quick. The operator learns of a fault while the coil is still running. The tube may still be hot, the inside may hold trim swarf, and the weld has not been sized. Hot metal affects coupling water, probe life and sound velocity.</p><p><strong>After cooling, before the cut-off.</strong> This is the usual position. Temperature is steadier and the seam is close to where the forming section left it. The tube is still continuous, so there are no end effects.</p><p><strong>Off line, on finished lengths.</strong> The tube has been sized, straightened, heat treated and perhaps pressure tested. A crack opened by those steps exists now and did not exist earlier. End zones become a problem because probes must land and lift off, leaving a short untested length that needs hand testing or cropping.</p><p>Many product standards care about the last point more than the first. Read the clause that says when the test of record takes place. An inline result obtained before heat treatment or the hydrostatic test may be good process control and still not satisfy the order. The <a href=\"/automation\">automation page</a> lists other stages where a test head can be fitted.</p>"
-    },
-    {
-      "heading": "Know what the standards ask for, and what they leave open",
-      "html": "<p>ASTM E273 is a practice for the weld zone of welded pipe and tube. It describes contact and unfocused immersion methods for outside diameters of 2 in. (50 mm) and larger, with walls from 1/8 in. to 11/16 in. Focused immersion and phased array may go beyond that range. It calls for examining the weld from both sides, and for beads to be trimmed or rolled where they would give false reflections. It sets no acceptance limits. Buyer and mill must do that.</p><p>ISO 10893-11 deals with automated ultrasonic testing of the weld seam in steel tubes. API 5L covers line pipe and has its own reference reflectors. A 2026 technical paper from the equipment maker Karl Deutsch, on phased array testing of ERW tube, cites all three documents. It reports longitudinal notches called N5 and N10 and a 3.2 mm hole as the reference reflectors used.</p><table><caption>Example: notch depth for a percentage-of-wall notch</caption><thead><tr><th>Wall</th><th>5% notch</th><th>10% notch</th><th>12.5% wall loss for comparison</th></tr></thead><tbody><tr><td>4.0 mm</td><td>0.20 mm</td><td>0.40 mm</td><td>0.50 mm</td></tr><tr><td>6.4 mm</td><td>0.32 mm</td><td>0.64 mm</td><td>0.80 mm</td></tr><tr><td>9.5 mm</td><td>0.48 mm</td><td>0.95 mm</td><td>1.19 mm</td></tr><tr><td>12.7 mm</td><td>0.64 mm</td><td>1.27 mm</td><td>1.59 mm</td></tr></tbody></table><p>The arithmetic is only wall times percentage. Standards add minimum and maximum depths, widths and lengths, so check the text before ordering a reference tube.</p><p>A notch is a clean machined slot at right angles to the surface. Real seam faults are rough, inclined, partly closed or filled with oxide. An alarm set at notch height means \"reflects at least this much\". It does not mean \"at least this deep\". Keep that sentence next to the display.</p>"
-    },
-    {
-      "heading": "Check that the beam reaches the inside surface",
-      "html": "<p>Angle beams in tube travel round the wall by skipping between the outside and inside surfaces. In thick-walled small tube, a beam that is too shallow never touches the inside. It passes from outside to outside, and an inside notch goes unseen.</p><p>The limit follows from geometry. The sine of the largest useful refracted angle equals 1 minus twice the wall divided by the outside diameter.</p><table><caption>Largest refracted angle that still reaches the inside surface</caption><thead><tr><th>Outside diameter</th><th>Wall</th><th>1 - 2t/D</th><th>Largest angle</th></tr></thead><tbody><tr><td>50 mm</td><td>3 mm</td><td>0.88</td><td>61.6 degrees</td></tr><tr><td>60 mm</td><td>6 mm</td><td>0.80</td><td>53.1 degrees</td></tr><tr><td>50 mm</td><td>8 mm</td><td>0.68</td><td>42.8 degrees</td></tr><tr><td>40 mm</td><td>10 mm</td><td>0.50</td><td>30.0 degrees</td></tr></tbody></table><p>A 45 degree shear beam works for the first two tubes. It misses the inside surface of the third. The crossover for 45 degrees is a wall-to-diameter ratio of about 0.146. Beyond that, the set-up needs a smaller shear angle, and longitudinal waves may then travel in the wall at the same time. That is specialist work and needs proof on a tube with inside and outside notches.</p><p>Beam direction counts as well. Test the seam from both sides in the clockwise and anticlockwise directions. A hook crack leaning away from one probe faces the other. Add a straight beam where strip-edge laminations matter.</p>"
-    },
-    {
-      "heading": "Match pulse rate to line speed",
-      "html": "<p>An inline system samples the tube. If the mill speeds up and the pulse rate stays fixed, the samples spread apart and short faults fall between them.</p><p><strong>Example, illustrative figures.</strong> The aim is at least three pulses from each beam on a 3.2 mm target. The largest pitch is 3.2 / 3 = 1.07 mm. A phased array unit fires 2,000 pulses per second and shares them between four beam laws, so each law gets 500.</p><ul><li>Maximum speed: 500 x 1.0667 = 533 mm per second.</li><li>In mill terms: 533 x 60 / 1,000 = 32 m per minute.</li><li>With eight laws, each law gets 250 pulses, and the limit falls to 16 m per minute.</li></ul><p>Beam width gives some help and electronics take some away, because alarm logic may ask for several hits in a row before it reacts. That filter removes water-bubble noise. It also removes short penetrators. Record the hit count in the technique sheet, and prove it at production speed. A static check on the bench shows amplitude and nothing about sampling.</p>"
-    },
-    {
-      "heading": "Keep the probes on the seam",
-      "html": "<p>The weld line wanders and rolls as the tube twists. An inline head that watches the ten o'clock position while the seam has moved to eleven is testing good strip.</p><p>There are three ways to deal with roll. An operator can steer the head by hand. A tracker can follow the bead, the heat line or a painted mark. A wide phased array scan can cover enough of the circumference to accept some movement. The Karl Deutsch paper takes the third route, with an operator joystick for larger deviation, and measures bead thickness during the same pass.</p><p>Whichever is used, write down the covered arc and the greatest roll it allows. Then test it. Rotate the reference tube off centre by the stated tolerance and confirm the notch still alarms on both sides.</p><p><strong>Trim condition.</strong> An inside bead that is left high reflects sound from its flanks and looks like a crack. A gouge reflects as well. A thickness trace across the weld separates these from a true seam fault and warns of a worn tool. Swarf lying inside a tube gives moving, erratic echoes that do not repeat on a second pass.</p><p><strong>Coupling.</strong> Watch a coupling signal on every channel. A blocked water line gives a quiet screen, and a quiet screen looks exactly like perfect tube. Loss of coupling must raise its own alarm and tag the length as untested.</p>"
-    },
-    {
-      "heading": "Get the reject to the right place",
-      "html": "<p>Finding the fault is half the task. The marker and cut-off have to act on the same piece of tube.</p><p><strong>Example.</strong> The test head is 18 m before the cut-off and the line runs at 30 m per minute. The tube takes 18 / 30 = 0.6 minutes, or 36 seconds, to arrive. If the speed changes during that time, a fixed timer marks the wrong place. An encoder counts distance instead. With an encoder error of 0.2%, the position error over 18 m is 36 mm, which sets the least margin to add each side of the mark.</p><p>Reference checks set the size of a recall. If a check fails, everything since the last good check is in doubt.</p><table><caption>Example: tube at risk after a failed check at 30 m per minute</caption><thead><tr><th>Interval between checks</th><th>Length to hold</th><th>12 m tubes to retest</th></tr></thead><tbody><tr><td>1 hour</td><td>1,800 m</td><td>150</td></tr><tr><td>2 hours</td><td>3,600 m</td><td>300</td></tr><tr><td>4 hours</td><td>7,200 m</td><td>600</td></tr></tbody></table><p>Those figures assume the mill ran without a stop. They explain why bundles should stay on the mill floor until the closing check is done. Product standards state a longest interval, and a shorter one is often the better bargain.</p>"
-    },
-    {
-      "heading": "Prove the weld with tests that UT cannot replace",
-      "html": "<p>Because a tight cold weld can hide, the mill needs evidence of bond quality from destructive tests. Flattening, flaring, reverse bend and impact tests each load the seam in a different way. Choose them from the product standard. A polished section across the weld shows the flow lines, the squeeze and the heat pattern, and often explains an ultrasonic trend before anything is rejected.</p><p>Link the data. Plot seam amplitude against welding power, frequency, speed and squeeze position. A slow rise that stays below the alarm is a better signal than the first reject. When a trend starts, cut a section from that length even though it passed.</p><p>Published work on old seams supports the caution. A report for the US pipeline regulator PHMSA compared field techniques on ERW pipe. It noted that cold welds and hook cracks can give similar amplitude signals, so ordinary readings often do not separate the two. Imaging methods did better at naming the flaw type. A mill faces the same difficulty at far higher speed.</p><ul><li><strong>Alarm confirmed by hand UT:</strong> cut the area out, section one sample, and correct the process.</li><li><strong>Alarm not confirmed:</strong> check for swarf, bead shape and coupling loss, then look at the raw data before release.</li><li><strong>Repeated alarms at a fixed spacing:</strong> look for a roll mark or a damaged forming roll with that circumference.</li><li><strong>Alarms that begin with a new coil:</strong> examine the strip edge and the inclusion content.</li></ul>"
-    },
-    {
-      "heading": "Seamless mills need a different scan plan",
-      "html": "<p>Seamless tube has no seam to follow, so the whole circumference must be tested. Either the tube spins past the probes, the probes spin round the tube, or a ring of phased array elements steers the beam electronically. Coverage is a helix. The advance per turn must be smaller than the effective probe width, with overlap.</p><p>The faults differ too. Expect inside laps and plug scores from piercing, outside laps and seams from the billet, and eccentric walls. Longitudinal notches prove the search for laps. Transverse notches need a beam along the axis. Wall measurement belongs in the same pass because eccentricity can be the most frequent reason for rejection. If the order asks only for longitudinal testing, say so on the certificate, because a reader may assume more.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "Can inline ultrasonic testing detect a cold weld in ERW tube?",
-      "a": "Only sometimes. An open or oxide-filled interface reflects well. A tight, partly bonded one may reflect almost nothing and still fail a flattening test. Mechanical tests and metallographic sections remain necessary."
-    },
-    {
-      "q": "Does an inline test replace the final test in the product standard?",
-      "a": "It depends on the order. Many standards fix the point at which the test of record is made, often after heat treatment or hydrostatic testing. Check the clause and agree it with the buyer."
-    },
-    {
-      "q": "What does an N10 notch mean?",
-      "a": "It is a machined slot with a depth of ten percent of the nominal wall, subject to limits in the standard. It sets the sensitivity. It is not a measure of the smallest or the deepest fault that will be found."
-    },
-    {
-      "q": "Is phased array better than single probes on a tube mill?",
-      "a": "It can cover a wider arc, change angles between sizes and tolerate some seam roll. The same physics applies to tight interfaces, and more beam laws can lower the allowable line speed."
-    },
-    {
-      "q": "How often should the system be checked on a reference tube?",
-      "a": "Use the interval in the product standard as the longest one, and check after any size change, probe change or stop for a fault. Work out how much tube would need retesting before choosing the interval."
-    },
-    {
-      "q": "Why do false alarms rise when the scarfing tool wears?",
-      "a": "A ragged or uneven inside bead reflects sound in the same region as a seam fault. Trending the thickness across the weld shows tool wear early and lets the crew change it before good tube is rejected."
-    }
-  ],
-  "related": [
-    "/automation",
-    "/practices/magnetic-particle-on-castings-fluorescent-vs-dry",
-    "/guides/production-ndt-first-article-to-batch",
-    "/standards"
-  ],
-  "references": [
-    {
-      "label": "ASTM E273, ultrasonic testing of the weld zone of welded pipe and tubing",
-      "url": "https://store.astm.org/e0273-25.html"
-    },
-    {
-      "label": "Karl Deutsch: Online Testing of ERW Welded Tubes with PAUT (2026 paper)",
-      "url": "https://www.karldeutsch.de/wp-content/uploads/2026/05/2026-04-09_Online-Testing-of-ERW-Welded-Tubes-with-PAUT_Full-Paper.pdf"
-    },
-    {
-      "label": "PHMSA research report on ERW seam flaw characterisation, Phase 2 Task 2",
-      "url": "https://primis.phmsa.dot.gov/rd/FileGet/11628/Ph2Task2_FINAL.pdf"
-    },
-    {
-      "label": "Evident: In-Line ERW Tube Inspection System",
-      "url": "https://ims.evidentscientific.com/en/products/tube-inspection/in-line-erw"
-    }
-  ],
-  "queries": [
-    "inline ultrasonic testing tube mill",
-    "erw weld seam ultrasonic inspection",
-    "cold weld detection erw tube",
-    "n5 n10 notch tube testing"
-  ]
+ "site": "manufacturing-ndt-quality",
+ "path": "/practices/inline-ut-on-tube-mills-defect-detection",
+ "title": "Inline UT on Tube Mills: What It Catches and Misses",
+ "description": "What inline ultrasonic testing detects on welded and seamless tube, what gets past it, and how to set notches, speed, seam tracking and reject marking.",
+ "h1": "Inline Ultrasonic Testing on Tube Mills: What It Catches, What It Misses",
+ "summary": "Inline ultrasonic testing on a tube mill reliably finds longitudinal reflectors such as lack of fusion, hook cracks and trim faults when they are as reflective as the reference notch. It can pass a tight cold weld that reflects little sound. Treat it as fast process control, and keep flattening tests, metallography and a final test after sizing and pressure testing.",
+ "offer": "inspection",
+ "handoff": "A mill may want outside help to review a system set-up against the product standard, to check suspect tube by hand with ultrasonic testing, or to give a second opinion on disputed seam indications.",
+ "sections": [
+  {
+   "heading": "The short answer for a mill quality manager",
+   "html": "<p>An inline ultrasonic system does two jobs. It warns the welder operator that the process is drifting, and it marks lengths that contain reflectors above a set level. Those jobs need different settings. The first wants a sensitive trend display. The second wants a stable alarm, a proven delay to the marker and a rule for every reject.</p><p>Problems start when one alarm is asked to do both, or when an inline pass is sold as proof of weld strength. Ultrasonic testing, or UT, measures reflected sound. It does not measure bond strength. Electric resistance welded (ERW) tube can contain a joint with thin oxide and poor toughness that returns a small echo.</p><table><caption>What an inline seam test sees on ERW tube</caption><thead><tr><th>Condition</th><th>How it forms</th><th>Inline UT response</th></tr></thead><tbody><tr><td>Open lack of fusion</td><td>Low heat, low squeeze, strip edges not parallel</td><td>Strong when it lies along the weld plane and is as deep as the reference</td></tr><tr><td>Cold weld with contact</td><td>Edges forged together with little bonding</td><td>Weak or variable; a clean, tight interface may pass</td></tr><tr><td>Penetrator (trapped oxide)</td><td>Oxide not squeezed out of the weld</td><td>Seen when large or grouped; small isolated ones can be lost</td></tr><tr><td>Hook crack</td><td>Strip inclusions turned upward at the squeeze</td><td>Often good, but inclined face favours one beam direction</td></tr><tr><td>Lamination near the edge</td><td>Rolled-in fault in the strip</td><td>Needs a straight beam; angle beams may show little</td></tr><tr><td>Scarfing gouge or bead left on</td><td>Trim tool wear, chatter or loss</td><td>Seen as thickness change or a false seam alarm</td></tr><tr><td>Stitching or pin holes</td><td>Unstable welding power</td><td>Depends on pulse spacing at line speed</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Where the test head sits changes the result",
+   "html": "<p>A mill has several possible test points. Each sees a different product.</p><p><strong>Soon after welding and trimming.</strong> The feedback is quick. The operator learns of a fault while the coil is still running. The tube may still be hot, the inside may hold trim swarf, and the weld has not been sized. Hot metal affects coupling water, probe life and sound velocity.</p><p><strong>After cooling, before the cut-off.</strong> This is the usual position. Temperature is steadier and the seam is close to where the forming section left it. The tube is still continuous, so there are no end effects.</p><p><strong>Off line, on finished lengths.</strong> The tube has been sized, straightened, heat treated and perhaps pressure tested. A crack opened by those steps exists now and did not exist earlier. End zones become a problem because probes must land and lift off, leaving a short untested length that needs hand testing or cropping.</p><p>Many product standards care about the last point more than the first. Read the clause that says when the test of record takes place. An inline result obtained before heat treatment or the hydrostatic test may be good process control and still not satisfy the order. The <a href=\"/automation\">automation page</a> lists other stages where a test head can be fitted.</p>"
+  },
+  {
+   "heading": "Know what the standards ask for, and what they leave open",
+   "html": "<p>ASTM E273 is a practice for the weld zone of welded pipe and tube. It describes contact and unfocused immersion methods for outside diameters of 2 in. (50 mm) and larger, with walls from 1/8 in. to 1-1/16 in. (3 mm to 27 mm) Focused immersion and phased array may go beyond that range. It calls for examining the weld from both sides, and for beads to be trimmed or rolled where they would give false reflections. It sets no acceptance limits. Buyer and mill must do that.</p><p>ISO 10893-11 deals with automated ultrasonic testing of the weld seam in steel tubes. API 5L covers line pipe and has its own reference reflectors. A 2026 technical paper from the equipment maker Karl Deutsch, on phased array testing of ERW tube, cites all three documents. It reports longitudinal notches called N5 and N10 and a 3.2 mm hole as the reference reflectors used.</p><table><caption>Example: notch depth for a percentage-of-wall notch</caption><thead><tr><th>Wall</th><th>5% notch</th><th>10% notch</th><th>12.5% wall loss for comparison</th></tr></thead><tbody><tr><td>4.0 mm</td><td>0.20 mm</td><td>0.40 mm</td><td>0.50 mm</td></tr><tr><td>6.4 mm</td><td>0.32 mm</td><td>0.64 mm</td><td>0.80 mm</td></tr><tr><td>9.5 mm</td><td>0.48 mm</td><td>0.95 mm</td><td>1.19 mm</td></tr><tr><td>12.7 mm</td><td>0.64 mm</td><td>1.27 mm</td><td>1.59 mm</td></tr></tbody></table><p>The arithmetic is only wall times percentage. Standards add minimum and maximum depths, widths and lengths, so check the text before ordering a reference tube.</p><p>A notch is a clean machined slot at right angles to the surface. Real seam faults are rough, inclined, partly closed or filled with oxide. An alarm set at notch height means \"reflects at least this much\". It does not mean \"at least this deep\". Keep that sentence next to the display.</p>"
+  },
+  {
+   "heading": "Check that the beam reaches the inside surface",
+   "html": "<p>Angle beams in tube travel round the wall by skipping between the outside and inside surfaces. In thick-walled small tube, a beam that is too shallow never touches the inside. It passes from outside to outside, and an inside notch goes unseen.</p><p>The limit follows from geometry. The sine of the largest useful refracted angle equals 1 minus twice the wall divided by the outside diameter.</p><table><caption>Largest refracted angle that still reaches the inside surface</caption><thead><tr><th>Outside diameter</th><th>Wall</th><th>1 - 2t/D</th><th>Largest angle</th></tr></thead><tbody><tr><td>50 mm</td><td>3 mm</td><td>0.88</td><td>61.6 degrees</td></tr><tr><td>60 mm</td><td>6 mm</td><td>0.80</td><td>53.1 degrees</td></tr><tr><td>50 mm</td><td>8 mm</td><td>0.68</td><td>42.8 degrees</td></tr><tr><td>40 mm</td><td>10 mm</td><td>0.50</td><td>30.0 degrees</td></tr></tbody></table><p>A 45 degree shear beam works for the first two tubes. It misses the inside surface of the third. The crossover for 45 degrees is a wall-to-diameter ratio of about 0.146. Beyond that, the set-up needs a smaller shear angle, and longitudinal waves may then travel in the wall at the same time. That is specialist work and needs proof on a tube with inside and outside notches.</p><p>Beam direction counts as well. Test the seam from both sides in the clockwise and anticlockwise directions. A hook crack leaning away from one probe faces the other. Add a straight beam where strip-edge laminations matter.</p>"
+  },
+  {
+   "heading": "Match pulse rate to line speed",
+   "html": "<p>An inline system samples the tube. If the mill speeds up and the pulse rate stays fixed, the samples spread apart and short faults fall between them.</p><p><strong>Example, illustrative figures.</strong> The aim is at least three pulses from each beam on a 3.2 mm target. The largest pitch is 3.2 / 3 = 1.07 mm. A phased array unit fires 2,000 pulses per second and shares them between four beam laws, so each law gets 500.</p><ul><li>Maximum speed: 500 x 1.0667 = 533 mm per second.</li><li>In mill terms: 533 x 60 / 1,000 = 32 m per minute.</li><li>With eight laws, each law gets 250 pulses, and the limit falls to 16 m per minute.</li></ul><p>Beam width gives some help and electronics take some away, because alarm logic may ask for several hits in a row before it reacts. That filter removes water-bubble noise. It also removes short penetrators. Record the hit count in the technique sheet, and prove it at production speed. A static check on the bench shows amplitude and nothing about sampling.</p>"
+  },
+  {
+   "heading": "Keep the probes on the seam",
+   "html": "<p>The weld line wanders and rolls as the tube twists. An inline head that watches the ten o'clock position while the seam has moved to eleven is testing good strip.</p><p>There are three ways to deal with roll. An operator can steer the head by hand. A tracker can follow the bead, the heat line or a painted mark. A wide phased array scan can cover enough of the circumference to accept some movement. The Karl Deutsch paper takes the third route, with an operator joystick for larger deviation, and measures bead thickness during the same pass.</p><p>Whichever is used, write down the covered arc and the greatest roll it allows. Then test it. Rotate the reference tube off centre by the stated tolerance and confirm the notch still alarms on both sides.</p><p><strong>Trim condition.</strong> An inside bead that is left high reflects sound from its flanks and looks like a crack. A gouge reflects as well. A thickness trace across the weld separates these from a true seam fault and warns of a worn tool. Swarf lying inside a tube gives moving, erratic echoes that do not repeat on a second pass.</p><p><strong>Coupling.</strong> Watch a coupling signal on every channel. A blocked water line gives a quiet screen, and a quiet screen looks exactly like perfect tube. Loss of coupling must raise its own alarm and tag the length as untested.</p>"
+  },
+  {
+   "heading": "Get the reject to the right place",
+   "html": "<p>Finding the fault is half the task. The marker and cut-off have to act on the same piece of tube.</p><p><strong>Example.</strong> The test head is 18 m before the cut-off and the line runs at 30 m per minute. The tube takes 18 / 30 = 0.6 minutes, or 36 seconds, to arrive. If the speed changes during that time, a fixed timer marks the wrong place. An encoder counts distance instead. With an encoder error of 0.2%, the position error over 18 m is 36 mm, which sets the least margin to add each side of the mark.</p><p>Reference checks set the size of a recall. If a check fails, everything since the last good check is in doubt.</p><table><caption>Example: tube at risk after a failed check at 30 m per minute</caption><thead><tr><th>Interval between checks</th><th>Length to hold</th><th>12 m tubes to retest</th></tr></thead><tbody><tr><td>1 hour</td><td>1,800 m</td><td>150</td></tr><tr><td>2 hours</td><td>3,600 m</td><td>300</td></tr><tr><td>4 hours</td><td>7,200 m</td><td>600</td></tr></tbody></table><p>Those figures assume the mill ran without a stop. They explain why bundles should stay on the mill floor until the closing check is done. Product standards state a longest interval, and a shorter one is often the better bargain.</p>"
+  },
+  {
+   "heading": "Prove the weld with tests that UT cannot replace",
+   "html": "<p>Because a tight cold weld can hide, the mill needs evidence of bond quality from destructive tests. Flattening, flaring, reverse bend and impact tests each load the seam in a different way. Choose them from the product standard. A polished section across the weld shows the flow lines, the squeeze and the heat pattern, and often explains an ultrasonic trend before anything is rejected.</p><p>Link the data. Plot seam amplitude against welding power, frequency, speed and squeeze position. A slow rise that stays below the alarm is a better signal than the first reject. When a trend starts, cut a section from that length even though it passed.</p><p>Published work on old seams supports the caution. A report for the US pipeline regulator PHMSA compared field techniques on ERW pipe. It noted that cold welds and hook cracks can give similar amplitude signals, so ordinary readings often do not separate the two. Imaging methods did better at naming the flaw type. A mill faces the same difficulty at far higher speed.</p><ul><li><strong>Alarm confirmed by hand UT:</strong> cut the area out, section one sample, and correct the process.</li><li><strong>Alarm not confirmed:</strong> check for swarf, bead shape and coupling loss, then look at the raw data before release.</li><li><strong>Repeated alarms at a fixed spacing:</strong> look for a roll mark or a damaged forming roll with that circumference.</li><li><strong>Alarms that begin with a new coil:</strong> examine the strip edge and the inclusion content.</li></ul>"
+  },
+  {
+   "heading": "Seamless mills need a different scan plan",
+   "html": "<p>Seamless tube has no seam to follow, so the whole circumference must be tested. Either the tube spins past the probes, the probes spin round the tube, or a ring of phased array elements steers the beam electronically. Coverage is a helix. The advance per turn must be smaller than the effective probe width, with overlap.</p><p>The faults differ too. Expect inside laps and plug scores from piercing, outside laps and seams from the billet, and eccentric walls. Longitudinal notches prove the search for laps. Transverse notches need a beam along the axis. Wall measurement belongs in the same pass because eccentricity can be the most frequent reason for rejection. If the order asks only for longitudinal testing, say so on the certificate, because a reader may assume more.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can inline ultrasonic testing detect a cold weld in ERW tube?",
+   "a": "Only sometimes. An open or oxide-filled interface reflects well. A tight, partly bonded one may reflect almost nothing and still fail a flattening test. Mechanical tests and metallographic sections remain necessary."
+  },
+  {
+   "q": "Does an inline test replace the final test in the product standard?",
+   "a": "It depends on the order. Many standards fix the point at which the test of record is made, often after heat treatment or hydrostatic testing. Check the clause and agree it with the buyer."
+  },
+  {
+   "q": "What does an N10 notch mean?",
+   "a": "It is a machined slot with a depth of ten percent of the nominal wall, subject to limits in the standard. It sets the sensitivity. It is not a measure of the smallest or the deepest fault that will be found."
+  },
+  {
+   "q": "Is phased array better than single probes on a tube mill?",
+   "a": "It can cover a wider arc, change angles between sizes and tolerate some seam roll. The same physics applies to tight interfaces, and more beam laws can lower the allowable line speed."
+  },
+  {
+   "q": "How often should the system be checked on a reference tube?",
+   "a": "Use the interval in the product standard as the longest one, and check after any size change, probe change or stop for a fault. Work out how much tube would need retesting before choosing the interval."
+  },
+  {
+   "q": "Why do false alarms rise when the scarfing tool wears?",
+   "a": "A ragged or uneven inside bead reflects sound in the same region as a seam fault. Trending the thickness across the weld shows tool wear early and lets the crew change it before good tube is rejected."
+  }
+ ],
+ "related": [
+  "/automation",
+  "/practices/magnetic-particle-on-castings-fluorescent-vs-dry",
+  "/guides/production-ndt-first-article-to-batch",
+  "/standards"
+ ],
+ "references": [
+  {
+   "label": "ASTM E273, ultrasonic testing of the weld zone of welded pipe and tubing",
+   "url": "https://store.astm.org/e0273-25.html"
+  },
+  {
+   "label": "Karl Deutsch: Online Testing of ERW Welded Tubes with PAUT (2026 paper)",
+   "url": "https://www.karldeutsch.de/wp-content/uploads/2026/05/2026-04-09_Online-Testing-of-ERW-Welded-Tubes-with-PAUT_Full-Paper.pdf"
+  },
+  {
+   "label": "PHMSA research report on ERW seam flaw characterisation, Phase 2 Task 2",
+   "url": "https://primis.phmsa.dot.gov/rd/FileGet/11628/Ph2Task2_FINAL.pdf"
+  },
+  {
+   "label": "Evident: In-Line ERW Tube Inspection System",
+   "url": "https://ims.evidentscientific.com/en/products/tube-inspection/in-line-erw"
+  }
+ ],
+ "queries": [
+  "inline ultrasonic testing tube mill",
+  "erw weld seam ultrasonic inspection",
+  "cold weld detection erw tube",
+  "n5 n10 notch tube testing"
+ ],
+ "reviewed": "2026-12-30"
 }

@@ -42,7 +42,7 @@ export const resources = [
   },
   {
     "href": "/standards/nadcap-audit-readiness-aerospace-ndt-shop",
-    "title": "Aerospace NDT Data Record Retention: What 2026 Audits Actually Demand",
+    "title": "Nadcap audit readiness for an aerospace NDT shop",
     "group": "Subject resources"
   },
   {
@@ -67,12 +67,12 @@ export const resources = [
   },
   {
     "href": "/standards/engine-disk-bore-inspection-eddy-current-array",
-    "title": "Engine Blade Tip Inspection: Eddy Current vs FPI Comparison",
+    "title": "Engine disk bore inspection with eddy current array",
     "group": "Subject resources"
   },
   {
     "href": "/standards/fluorescent-penetrant-inspection-fpi-aerospace-process-control",
-    "title": "Fluorescent Penetrant Inspection (FPI) in Aerospace: Process Control That Works",
+    "title": "Fluorescent penetrant inspection process control for aerospace parts",
     "group": "Subject resources"
   },
   {
@@ -82,12 +82,12 @@ export const resources = [
   },
   {
     "href": "/standards/magnetic-particle-on-landing-gear-components",
-    "title": "Magnetic Particle Inspection on Landing Gear Components",
+    "title": "Magnetic particle testing on landing gear components",
     "group": "Subject resources"
   },
   {
     "href": "/standards/nas-410-vs-en-4179-aerospace-certification-paths",
-    "title": "NAS 410 Certification Guide — Aerospace NDT Qualification Requirements",
+    "title": "NAS 410 vs EN 4179: two routes to aerospace NDT approval",
     "group": "Subject resources"
   },
   {

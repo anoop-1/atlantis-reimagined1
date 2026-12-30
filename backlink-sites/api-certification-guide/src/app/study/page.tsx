@@ -9,28 +9,28 @@ const hub = {
   "items": [
     {
       "href": "/study/api-510-vs-api-570-which-cert-first",
-      "title": "API 510 vs API 570: Which Certification Should You Take First?",
-      "description": "API 510 vs API 570 explained for API 510/570/653 candidates — covering API 510 vs API 570, common pitfalls, and the data your audit packet needs."
+      "title": "API 510 or API 570: which certificate should you take first?",
+      "description": "Decide between API 510 and API 570 by the work you can document. Compares eligibility, exam content and calculations, two worked examples and a study plan."
     },
     {
       "href": "/study/api-936-refractory-personnel-prep-real-syllabus",
-      "title": "API 936 Refractory Personnel Prep: The Real Syllabus",
-      "description": "Practical guide for API 510/570/653 candidates: how to apply API 936 in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "API 936 refractory personnel exam: what is really on the syllabus",
+      "description": "What the API 936 refractory personnel exam covers, taken from the published body of knowledge: format, documents, lab tests, worked calculations and a plan."
     },
     {
       "href": "/study/api-icp-recertification-2-cycle-cycle",
-      "title": "API ICP Recertification: Surviving the 3-Year Cycle",
-      "description": "API ICP Recertification explained for API 510/570/653 candidates — covering API ICP recertification, common pitfalls, and the data your audit packet needs."
+      "title": "API recertification: the three-year renewal and the six-year web quiz",
+      "description": "What API asks for every three and six years: active inspection time, 24 CPD hours, the renewal window and the web quiz. With a sample ledger and a calendar."
     },
     {
       "href": "/study/api-source-inspection-personnel-program-explained",
-      "title": "API Source Inspection Personnel Program (SIPC) Explained",
-      "description": "Working notes for API 510/570/653 candidates on SIPC: how to choose the technique, document the decision, and survive the next audit."
+      "title": "API source inspector programs: SIFE, SIEE and SIRE explained",
+      "description": "How the three API source inspector certificates differ: fixed equipment, electrical and rotating. Format, eligibility, inspection plans and report examples."
     },
     {
       "href": "/study/open-book-questions-api-510-test-strategy",
-      "title": "Open-Book Questions in API 510: A Test-Day Strategy",
-      "description": "A field-oriented walkthrough of API 510 open book for API 510/570/653 candidates, with decision matrices, code references, and the documentation auditors a..."
+      "title": "How to work the open-book half of the API 510 exam",
+      "description": "A working method for the 60 open-book questions in the API 510 exam: time budget, code navigation, three worked problems and a drill plan that builds speed."
     }
   ]
 };

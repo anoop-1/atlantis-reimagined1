@@ -1,107 +1,108 @@
 {
-  "site": "asset-integrity-hub",
-  "path": "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
-  "title": "Inspection Data Quality: Errors That Mislead an RBI Model",
-  "description": "Six data errors that make risk-based inspection results look safe, with worked corrosion-rate examples, screening tests and a rule for grading confidence.",
-  "h1": "Inspection data quality: how bad readings quietly mislead an RBI model",
-  "summary": "An RBI model rarely crashes on bad inspection data. It returns a neat, low risk instead. The usual causes are a wrong starting thickness, readings at the wrong spot, averages that hide local loss, short gaps between readings, unproven inspection effectiveness and missing material facts. Test for those six before you trust an interval, and record how sure you are of each input.",
-  "offer": "reporting",
-  "handoff": "If the errors come from paper sheets and retyped numbers, look for a reporting tool that keeps location, date, instrument, technician and raw reading together, and flags a reading that disagrees with the previous one before the crew leaves.",
-  "queries": [
-    "inspection data quality RBI",
-    "corrosion rate errors thickness readings",
-    "RBI model input validation",
-    "thickness readings increasing over time"
-  ],
-  "related": [
-    "/blog/what-owners-should-demand-from-inspection-contractor-data",
-    "/blog/why-rbi-programmes-drift-and-how-to-tell-early",
-    "/blog/measuring-asset-integrity-kpis-that-actually-matter"
-  ],
-  "references": [
-    {
-      "label": "Inspectioneering: changes to API RP 581, risk-based inspection methodology",
-      "url": "https://inspectioneering.com/journal/2016-12-29/5947/examining-the-latest-changes-to-api-rp-581-risk-based-inspection"
-    },
-    {
-      "label": "40 CFR 68.73: mechanical integrity under the EPA risk management program",
-      "url": "https://www.law.cornell.edu/cfr/text/40/68.73"
-    },
-    {
-      "label": "API: Mechanical Integrity Booklet, 2025 (PDF)",
-      "url": "https://www.api.org/-/media/MISG/Mechanical-Integrity-Booklet_2025.pdf"
-    },
-    {
-      "label": "HSE research report 016: statistics for sample inspection of corrosion",
-      "url": "https://hse.gov.uk/Research/rrhtm/rr016.htm"
-    }
-  ],
-  "sections": [
-    {
-      "heading": "Why the failure is quiet",
-      "html": "<p>This article is for the RBI analyst who receives a spreadsheet of readings and must turn it into inspection intervals. Software for risk-based inspection checks that a cell holds a number. It has no way to know that the number belongs to a different elbow.</p><p>Errors also have a direction. Missing damage reports, readings on easy straight pipe and thick starting assumptions all push the risk down. A falsely high risk gets challenged, because it costs somebody work. A falsely low one is welcomed. After two or three cycles, the comfortable answer has become the accepted history of the line.</p><p>So do not ask whether the data is perfect. Ask which single error, if present, would move this item out of its risk category. Then check that one.</p>"
-    },
-    {
-      "heading": "Error 1: a starting thickness nobody measured",
-      "html": "<p>Many circuits have no baseline survey. The analyst enters nominal thickness from the pipe schedule. Real pipe can be thicker or thinner than nominal, so the first calculated loss is partly fiction.</p><table><caption>Example: one pipe, two starting points (illustrative figures)</caption><thead><tr><th></th><th>Nominal used</th><th>Actual original</th></tr></thead><tbody><tr><td>Starting thickness</td><td>7.1 mm</td><td>7.9 mm</td></tr><tr><td>Reading after 10 years</td><td>6.9 mm</td><td>6.9 mm</td></tr><tr><td>Calculated rate</td><td>0.02 mm per year</td><td>0.10 mm per year</td></tr><tr><td>Required thickness</td><td>3.5 mm</td><td>3.5 mm</td></tr><tr><td>Calculated life</td><td>3.4 &divide; 0.02 = 170 years</td><td>3.4 &divide; 0.10 = 34 years</td></tr></tbody></table><p>A fivefold error in rate came from a starting figure that looked official. When a reading is above nominal, that is proof that nominal was not the starting point. When you have no baseline, say so in the record, use a rate from similar service or expert judgement, and take the next reading sooner. The first measured value then becomes the baseline for a real rate.</p>"
-    },
-    {
-      "heading": "Error 2: the average that hides the thin spot",
-      "html": "<p>Suppose an elbow has eight readings. Seven are healthy and one, on the outer bend, is not. Feeding the average to the model is easy, and it is wrong for localized damage.</p><table><caption>Example: average against minimum on one elbow (illustrative figures)</caption><thead><tr><th></th><th>Average of eight</th><th>Lowest reading</th></tr></thead><tbody><tr><td>Original</td><td>8.2 mm</td><td>8.2 mm</td></tr><tr><td>Now, after 10 years</td><td>7.7 mm</td><td>6.1 mm</td></tr><tr><td>Rate</td><td>0.05 mm per year</td><td>0.21 mm per year</td></tr><tr><td>Life to a required 4.0 mm</td><td>3.7 &divide; 0.05 = 74 years</td><td>2.1 &divide; 0.21 = 10 years</td></tr></tbody></table><p>The first question is what kind of damage the mechanism produces. Even thinning can be described with averages and a spread. Erosion-corrosion, under-deposit attack and pitting cannot. For those, eight points may miss the worst place altogether, and a scan with a stated grid is the better input.</p><p>Statistics can estimate how bad an unmeasured area might be, but only when the readings are a fair sample of one population. HSE has published guidance on using statistics for sample inspection of corrosion. Mixing elbows with straight pipe, or two circuits with different chemistry, breaks the assumption before any formula is applied.</p>"
-    },
-    {
-      "heading": "Error 3: a rate made from noise",
-      "html": "<p>Every reading carries uncertainty from the instrument, surface, temperature, coupling and exact probe position. The shorter the gap between two readings, the more that uncertainty dominates.</p><p><strong>Example.</strong> The true rate is 0.10 mm per year, and each reading may be out by 0.2 mm either way. These figures are illustrative.</p><ul><li>Readings two years apart: true loss is 0.2 mm, but the measured loss could be anywhere from &minus;0.2 to 0.6 mm. The rate comes out between &minus;0.10 and 0.30 mm per year.</li><li>Readings ten years apart: true loss is 1.0 mm, and the measured loss lies between 0.6 and 1.4 mm. The rate comes out between 0.06 and 0.14 mm per year.</li></ul><p>So a two-year rate from single readings can be three times too high or can show the pipe getting thicker. Neither is useful. Do not simply throw the short-term rate away, though. A true change in service first appears there. If the short-term rate is much higher than the long-term one, repeat the reading, then ask operations what changed.</p>"
-    },
-    {
-      "heading": "Error 4: negative growth, deleted without a question",
-      "html": "<p>Metal does not grow. When a pipe reads thicker than last time, one of the two readings is wrong, or they were taken at different places. Many databases set the rate to zero and carry on. That choice turns a data fault into good news.</p><table><caption>What a thicker reading may mean</caption><thead><tr><th>Possible cause</th><th>Clue</th><th>Check</th></tr></thead><tbody><tr><td>Different spot</td><td>Several points on one component have moved</td><td>Compare the sketch and photograph; mark the location physically</td></tr><tr><td>Paint included in the reading</td><td>Small, steady increase after repainting</td><td>Repeat in a mode that ignores coating, or on bare metal</td></tr><tr><td>Hot surface</td><td>Readings taken on-stream this time, cold last time</td><td>Apply the procedure&rsquo;s temperature method</td></tr><tr><td>Doubled echo</td><td>Value is about twice the expected one on thin wall</td><td>Look at the screen trace, not only the number</td></tr><tr><td>Wrong sound velocity or calibration</td><td>All readings from one day are shifted</td><td>Review the calibration record and block</td></tr><tr><td>Component replaced</td><td>Whole spool is thicker</td><td>Find the work order; start a new baseline</td></tr><tr><td>Typing error</td><td>One digit out, such as 7.9 for 6.9</td><td>Return to the raw file</td></tr></tbody></table><p>Count the thicker readings by survey. If a third of the points went up, the survey is suspect, including the points that went down. The same shift may be hiding real loss. Reject or repeat the set instead of deleting only the values that look silly.</p>"
-    },
-    {
-      "heading": "Error 5: claiming a better inspection than was done",
-      "html": "<p>Under API RP 581, an inspection earns credit according to how well it can find and size the expected damage. Its effectiveness categories run from highly effective down to ineffective. A better grade reduces uncertainty, and the calculated risk falls.</p><p>This is where optimism enters. An external thickness survey may have been excellent work. For stress corrosion cracking it is worth almost nothing, because the method was not looking for cracks. Grade the inspection against the mechanism, never against the effort.</p><ul><li>Was the method capable of detecting this damage in this material and thickness?</li><li>How much of the susceptible area was covered, as a measured share and not an impression?</li><li>Was it done where the damage is expected?</li><li>Does the report state limits such as blocked access or a rough surface?</li><li>Was the technique shown to work on a sample with similar flaws?</li></ul><p>If the report cannot answer the coverage question, give the lower grade. Also check which edition of RP 581 the software follows. The third edition replaced the older table approach for thinning and changed the thinning calculation substantially, so a result copied from an earlier study is not directly comparable.</p>"
-    },
-    {
-      "heading": "Error 6: facts that were assumed once and never marked",
-      "html": "<p>Material grade, heat treatment after welding, lining condition, insulation type, operating temperature and inventory are typed in on day one. Some were known. Others were filled in to complete the form. Ten years later both look the same.</p><p>Look for tell-tale patterns: every vessel in a unit with the same temperature, every insulated line rated &ldquo;good&rdquo;, or heat treatment marked &ldquo;yes&rdquo; for the whole plant. For cracking, one wrong entry can be decisive. A carbon steel vessel in caustic service has a very different outlook depending on whether its welds were stress relieved.</p><p>Trace a sample of these fields to a document: the manufacturer&rsquo;s data report, a mill certificate, a material check or an inspection photograph. If no document exists, change the entry to &ldquo;assumed&rdquo;. The model may not accept the word, but the register can.</p>"
-    },
-    {
-      "heading": "An evening of screening tests",
-      "html": "<p>You can run these checks on an export before any modelling. Sort the results by risk and begin at the top.</p><ol><li>Readings greater than the previous value by more than the repeat tolerance.</li><li>Readings above nominal by an unlikely margin.</li><li>Points with identical values on successive dates. Someone may have copied them.</li><li>Rates of exactly zero.</li><li>Points not read for longer than their planned interval.</li><li>Components with one reading where the mechanism is localized.</li><li>Damage mechanisms with no inspection that could detect them.</li><li>Equipment whose last report has no date, technician, location or result.</li><li>Operating conditions unchanged since the first study.</li><li>Calculated lives over 50 years, which are nearly always a data comment and not a fact about steel.</li></ol><p>Test eight overlaps with basic record rules. In the United States, 40 CFR 68.73 calls for the date, the person, the equipment identifier, a description and the results of each inspection or test. Records that fail there should not support a longer interval.</p><p>Then go to the field. Repeat 20 readings chosen from high-risk circuits with a different technician. If 17 agree within the tolerance you set, that is 85 percent. Look at the three that failed one by one. A shared cause, such as poor location marks, tells you far more than the percentage.</p>"
-    },
-    {
-      "heading": "Grade confidence and let it change the plan",
-      "html": "<p>Give each key input a letter and keep it beside the value.</p><table><caption>A simple confidence scale</caption><thead><tr><th>Grade</th><th>Meaning</th><th>Effect on the plan</th></tr></thead><tbody><tr><td>A</td><td>Measured, repeatable, location proven, document on file</td><td>Use the value</td></tr><tr><td>B</td><td>Measured once, or from a clear document not checked in the field</td><td>Use it; confirm at the next opportunity</td></tr><tr><td>C</td><td>Taken from similar service or expert judgement</td><td>Use a cautious value and name the test that would confirm it</td></tr><tr><td>D</td><td>Unknown or in conflict</td><td>No interval extension until resolved</td></tr></tbody></table><p>Now run the high-consequence items twice, first with the entered value and then with the pessimistic end of the likely range. If the risk category stays put, the data is good enough for the decision. If it jumps, you have found where a day of inspection buys the most certainty.</p><p>This keeps effort in proportion. Cleaning every record in a refinery is a project without an end. Cleaning the inputs that could change a decision is a few weeks of work.</p>"
-    },
-    {
-      "heading": "Stopping the errors at the source",
-      "html": "<p>Most repairs belong with the crew and the report form. Ask for location marks that survive repainting, the raw file with each survey, a comparison with the previous reading before leaving the area, and a coverage statement for every scan. The article on <a href=\"/blog/what-owners-should-demand-from-inspection-contractor-data\">what owners should ask for in contractor data</a> turns that into contract wording.</p><p>A reporting system can reject a blank date or highlight a reading that rose. It cannot tell you that the technician stood at the wrong elbow. Corrosion rate and remaining life on any screen are arithmetic on the inputs people supplied. When a result falls below the required thickness, or a crack is reported, the matter goes to the owner&rsquo;s engineer.</p><p>If the data is sound and the risk picture is still wrong, look at the assumptions and governance instead. The article on <a href=\"/blog/why-rbi-programmes-drift-and-how-to-tell-early\">why RBI programs drift</a> covers that side.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "Should the RBI model use the long-term or short-term corrosion rate?",
-      "a": "Compare both and explain the choice. The higher rate is the cautious pick when they differ and the readings are sound. If the short-term figure rests on two noisy readings, repeat them before using it. A rate that rises after a feed change should be believed until shown otherwise."
-    },
-    {
-      "q": "How many thickness readings does a circuit need?",
-      "a": "It depends on the damage and on how much the readings vary. Even thinning can be described with modest numbers. Localized damage needs scanning at the likely places, because more scattered points still leave gaps. Increase coverage where readings disagree with each other."
-    },
-    {
-      "q": "Can negative corrosion rates be set to zero?",
-      "a": "Only in the calculation, and only with the reading flagged for repeat. Setting it to zero and moving on removes the evidence of a faulty survey. Keep the original value in the record, together with the reason it was not used."
-    },
-    {
-      "q": "Is old inspection data still worth loading?",
-      "a": "Usually yes, if the location and date are clear. A long time span makes rates far more reliable. Load the raw readings, mark their source, and grade them lower when the instrument, surface or position is unknown. Leave out values nobody can link to a component."
-    },
-    {
-      "q": "Who should own inspection data quality?",
-      "a": "Shared ownership tends to mean none. Name one person for the rules and the monthly checks. The contractor answers for the reading and location, the inspector for accepting the report, and the analyst for challenging values that do not fit the mechanism."
-    },
-    {
-      "q": "Does a digital twin or new software fix poor data?",
-      "a": "No. It makes faults easier to see, because a reading shown on a model in the wrong place looks odd to people who know the unit. The underlying values still need checking at the source. Moving bad records to a better screen only makes them more persuasive."
-    }
-  ]
+ "site": "asset-integrity-hub",
+ "path": "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
+ "title": "Inspection Data Quality: Errors That Mislead an RBI Model",
+ "description": "Six data errors that make risk-based inspection results look safe, with worked corrosion-rate examples, screening tests and a rule for grading confidence.",
+ "h1": "Inspection data quality: how bad readings quietly mislead an RBI model",
+ "summary": "An RBI model rarely crashes on bad inspection data. It returns a neat, low risk instead. The usual causes are a wrong starting thickness, readings at the wrong spot, averages that hide local loss, short gaps between readings, unproven inspection effectiveness and missing material facts. Test for those six before you trust an interval, and record how sure you are of each input.",
+ "offer": "reporting",
+ "handoff": "If the errors come from paper sheets and retyped numbers, look for a reporting tool that keeps location, date, instrument, technician and raw reading together, and flags a reading that disagrees with the previous one before the crew leaves.",
+ "queries": [
+  "inspection data quality RBI",
+  "corrosion rate errors thickness readings",
+  "RBI model input validation",
+  "thickness readings increasing over time"
+ ],
+ "related": [
+  "/blog/what-owners-should-demand-from-inspection-contractor-data",
+  "/blog/why-rbi-programmes-drift-and-how-to-tell-early",
+  "/blog/measuring-asset-integrity-kpis-that-actually-matter"
+ ],
+ "references": [
+  {
+   "label": "Inspectioneering: changes to API RP 581, risk-based inspection methodology",
+   "url": "https://inspectioneering.com/journal/2016-12-29/5947/examining-the-latest-changes-to-api-rp-581-risk-based-inspection"
+  },
+  {
+   "label": "40 CFR 68.73: mechanical integrity under the EPA risk management program",
+   "url": "https://www.law.cornell.edu/cfr/text/40/68.73"
+  },
+  {
+   "label": "API: Mechanical Integrity Booklet, 2025 (PDF)",
+   "url": "https://www.api.org/-/media/MISG/Mechanical-Integrity-Booklet_2025.pdf"
+  },
+  {
+   "label": "HSE research report 016: statistics for sample inspection of corrosion",
+   "url": "https://hse.gov.uk/Research/rrhtm/rr016.htm"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Why the failure is quiet",
+   "html": "<p>This article is for the RBI analyst who receives a spreadsheet of readings and must turn it into inspection intervals. Software for risk-based inspection checks that a cell holds a number. It has no way to know that the number belongs to a different elbow.</p><p>Errors also have a direction. Missing damage reports, readings on easy straight pipe and thick starting assumptions all push the risk down. A falsely high risk gets challenged, because it costs somebody work. A falsely low one is welcomed. After two or three cycles, the comfortable answer has become the accepted history of the line.</p><p>So do not ask whether the data is perfect. Ask which single error, if present, would move this item out of its risk category. Then check that one.</p>"
+  },
+  {
+   "heading": "Error 1: a starting thickness nobody measured",
+   "html": "<p>Many circuits have no baseline survey. The analyst enters nominal thickness from the pipe schedule. Real pipe can be thicker or thinner than nominal, so the first calculated loss is partly fiction.</p><table><caption>Example: one pipe, two starting points (illustrative figures)</caption><thead><tr><th></th><th>Nominal used</th><th>Actual original</th></tr></thead><tbody><tr><td>Starting thickness</td><td>7.1 mm</td><td>7.9 mm</td></tr><tr><td>Reading after 10 years</td><td>6.9 mm</td><td>6.9 mm</td></tr><tr><td>Calculated rate</td><td>0.02 mm per year</td><td>0.10 mm per year</td></tr><tr><td>Required thickness</td><td>3.5 mm</td><td>3.5 mm</td></tr><tr><td>Calculated life</td><td>3.4 &divide; 0.02 = 170 years</td><td>3.4 &divide; 0.10 = 34 years</td></tr></tbody></table><p>A fivefold error in rate came from a starting figure that looked official. When a reading is above nominal, that is proof that nominal was not the starting point. When you have no baseline, say so in the record, use a rate from similar service or expert judgement, and take the next reading sooner. The first measured value then becomes the baseline for a real rate.</p>"
+  },
+  {
+   "heading": "Error 2: the average that hides the thin spot",
+   "html": "<p>Suppose an elbow has eight readings. Seven are healthy and one, on the outer bend, is not. Feeding the average to the model is easy, and it is wrong for localized damage.</p><table><caption>Example: average against minimum on one elbow (illustrative figures)</caption><thead><tr><th></th><th>Average of eight</th><th>Lowest reading</th></tr></thead><tbody><tr><td>Original</td><td>8.2 mm</td><td>8.2 mm</td></tr><tr><td>Now, after 10 years</td><td>7.7 mm</td><td>6.1 mm</td></tr><tr><td>Rate</td><td>0.05 mm per year</td><td>0.21 mm per year</td></tr><tr><td>Life to a required 4.0 mm</td><td>3.7 &divide; 0.05 = 74 years</td><td>2.1 &divide; 0.21 = 10 years</td></tr></tbody></table><p>The first question is what kind of damage the mechanism produces. Even thinning can be described with averages and a spread. Erosion-corrosion, under-deposit attack and pitting cannot. For those, eight points may miss the worst place altogether, and a scan with a stated grid is the better input.</p><p>Statistics can estimate how bad an unmeasured area might be, but only when the readings are a fair sample of one population. HSE has published guidance on using statistics for sample inspection of corrosion. Mixing elbows with straight pipe, or two circuits with different chemistry, breaks the assumption before any formula is applied.</p>"
+  },
+  {
+   "heading": "Error 3: a rate made from noise",
+   "html": "<p>Every reading carries uncertainty from the instrument, surface, temperature, coupling and exact probe position. The shorter the gap between two readings, the more that uncertainty dominates.</p><p><strong>Example.</strong> The true rate is 0.10 mm per year, and each reading may be out by 0.2 mm either way. These figures are illustrative.</p><ul><li>Readings two years apart: true loss is 0.2 mm, but the measured loss could be anywhere from &minus;0.2 to 0.6 mm. The rate comes out between &minus;0.10 and 0.30 mm per year.</li><li>Readings ten years apart: true loss is 1.0 mm, and the measured loss lies between 0.6 and 1.4 mm. The rate comes out between 0.06 and 0.14 mm per year.</li></ul><p>So a two-year rate from single readings can be three times too high or can show the pipe getting thicker. Neither is useful. Do not simply throw the short-term rate away, though. A true change in service first appears there. If the short-term rate is much higher than the long-term one, repeat the reading, then ask operations what changed.</p>"
+  },
+  {
+   "heading": "Error 4: negative growth, deleted without a question",
+   "html": "<p>Metal does not grow. When a pipe reads thicker than last time, one of the two readings is wrong, or they were taken at different places. Many databases set the rate to zero and carry on. That choice turns a data fault into good news.</p><table><caption>What a thicker reading may mean</caption><thead><tr><th>Possible cause</th><th>Clue</th><th>Check</th></tr></thead><tbody><tr><td>Different spot</td><td>Several points on one component have moved</td><td>Compare the sketch and photograph; mark the location physically</td></tr><tr><td>Paint included in the reading</td><td>Small, steady increase after repainting</td><td>Repeat in a mode that ignores coating, or on bare metal</td></tr><tr><td>Hot surface</td><td>Readings taken on-stream this time, cold last time</td><td>Apply the procedure&rsquo;s temperature method</td></tr><tr><td>Doubled echo</td><td>Value is about twice the expected one on thin wall</td><td>Look at the screen trace, not only the number</td></tr><tr><td>Wrong sound velocity or calibration</td><td>All readings from one day are shifted</td><td>Review the calibration record and block</td></tr><tr><td>Component replaced</td><td>Whole spool is thicker</td><td>Find the work order; start a new baseline</td></tr><tr><td>Typing error</td><td>One digit out, such as 7.9 for 6.9</td><td>Return to the raw file</td></tr></tbody></table><p>Count the thicker readings by survey. If a third of the points went up, the survey is suspect, including the points that went down. The same shift may be hiding real loss. Reject or repeat the set instead of deleting only the values that look silly.</p>"
+  },
+  {
+   "heading": "Error 5: claiming a better inspection than was done",
+   "html": "<p>Under API RP 581, an inspection earns credit according to how well it can find and size the expected damage. Its effectiveness categories run from highly effective down to ineffective. A better grade reduces uncertainty, and the calculated risk falls.</p><p>This is where optimism enters. An external thickness survey may have been excellent work. For stress corrosion cracking it is worth almost nothing, because the method was not looking for cracks. Grade the inspection against the mechanism, never against the effort.</p><ul><li>Was the method capable of detecting this damage in this material and thickness?</li><li>How much of the susceptible area was covered, as a measured share and not an impression?</li><li>Was it done where the damage is expected?</li><li>Does the report state limits such as blocked access or a rough surface?</li><li>Was the technique shown to work on a sample with similar flaws?</li></ul><p>If the report cannot answer the coverage question, give the lower grade. Also check which edition of RP 581 the software follows. The third edition replaced the older table approach for thinning and changed the thinning calculation substantially, so a result copied from an earlier study is not directly comparable.</p>"
+  },
+  {
+   "heading": "Error 6: facts that were assumed once and never marked",
+   "html": "<p>Material grade, heat treatment after welding, lining condition, insulation type, operating temperature and inventory are typed in on day one. Some were known. Others were filled in to complete the form. Ten years later both look the same.</p><p>Look for tell-tale patterns: every vessel in a unit with the same temperature, every insulated line rated &ldquo;good&rdquo;, or heat treatment marked &ldquo;yes&rdquo; for the whole plant. For cracking, one wrong entry can be decisive. A carbon steel vessel in caustic service has a very different outlook depending on whether its welds were stress relieved.</p><p>Trace a sample of these fields to a document: the manufacturer&rsquo;s data report, a mill certificate, a material check or an inspection photograph. If no document exists, change the entry to &ldquo;assumed&rdquo;. The model may not accept the word, but the register can.</p>"
+  },
+  {
+   "heading": "An evening of screening tests",
+   "html": "<p>You can run these checks on an export before any modelling. Sort the results by risk and begin at the top.</p><ol><li>Readings greater than the previous value by more than the repeat tolerance.</li><li>Readings above nominal by an unlikely margin.</li><li>Points with identical values on successive dates. Someone may have copied them.</li><li>Rates of exactly zero.</li><li>Points not read for longer than their planned interval.</li><li>Components with one reading where the mechanism is localized.</li><li>Damage mechanisms with no inspection that could detect them.</li><li>Equipment whose last report has no date, technician, location or result.</li><li>Operating conditions unchanged since the first study.</li><li>Calculated lives over 50 years, which are nearly always a data comment and not a fact about steel.</li></ol><p>Test eight overlaps with basic record rules. In the United States, 40 CFR 68.73 calls for the date, the person, the equipment identifier, a description and the results of each inspection or test. Records that fail there should not support a longer interval.</p><p>Then go to the field. Repeat 20 readings chosen from high-risk circuits with a different technician. If 17 agree within the tolerance you set, that is 85 percent. Look at the three that failed one by one. A shared cause, such as poor location marks, tells you far more than the percentage.</p>"
+  },
+  {
+   "heading": "Grade confidence and let it change the plan",
+   "html": "<p>Give each key input a letter and keep it beside the value.</p><table><caption>A simple confidence scale</caption><thead><tr><th>Grade</th><th>Meaning</th><th>Effect on the plan</th></tr></thead><tbody><tr><td>A</td><td>Measured, repeatable, location proven, document on file</td><td>Use the value</td></tr><tr><td>B</td><td>Measured once, or from a clear document not checked in the field</td><td>Use it; confirm at the next opportunity</td></tr><tr><td>C</td><td>Taken from similar service or expert judgement</td><td>Use a cautious value and name the test that would confirm it</td></tr><tr><td>D</td><td>Unknown or in conflict</td><td>No interval extension until resolved</td></tr></tbody></table><p>Now run the high-consequence items twice, first with the entered value and then with the pessimistic end of the likely range. If the risk category stays put, the data is good enough for the decision. If it jumps, you have found where a day of inspection buys the most certainty.</p><p>This keeps effort in proportion. Cleaning every record in a refinery is a project without an end. Cleaning the inputs that could change a decision is a few weeks of work.</p>"
+  },
+  {
+   "heading": "Stopping the errors at the source",
+   "html": "<p>Most repairs belong with the crew and the report form. Ask for location marks that survive repainting, the raw file with each survey, a comparison with the previous reading before leaving the area, and a coverage statement for every scan. The article on <a href=\"/blog/what-owners-should-demand-from-inspection-contractor-data\">what owners should ask for in contractor data</a> turns that into contract wording.</p><p>A reporting system can reject a blank date or highlight a reading that rose. It cannot tell you that the technician stood at the wrong elbow. Corrosion rate and remaining life on any screen are arithmetic on the inputs people supplied. When a result falls below the required thickness, or a crack is reported, the matter goes to the owner&rsquo;s engineer.</p><p>If the data is sound and the risk picture is still wrong, look at the assumptions and governance instead. The article on <a href=\"/blog/why-rbi-programmes-drift-and-how-to-tell-early\">why RBI programs drift</a> covers that side.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Should the RBI model use the long-term or short-term corrosion rate?",
+   "a": "Compare both and explain the choice. The higher rate is the cautious pick when they differ and the readings are sound. If the short-term figure rests on two noisy readings, repeat them before using it. A rate that rises after a feed change should be believed until shown otherwise."
+  },
+  {
+   "q": "How many thickness readings does a circuit need?",
+   "a": "It depends on the damage and on how much the readings vary. Even thinning can be described with modest numbers. Localized damage needs scanning at the likely places, because more scattered points still leave gaps. Increase coverage where readings disagree with each other."
+  },
+  {
+   "q": "Can negative corrosion rates be set to zero?",
+   "a": "Only in the calculation, and only with the reading flagged for repeat. Setting it to zero and moving on removes the evidence of a faulty survey. Keep the original value in the record, together with the reason it was not used."
+  },
+  {
+   "q": "Is old inspection data still worth loading?",
+   "a": "Usually yes, if the location and date are clear. A long time span makes rates far more reliable. Load the raw readings, mark their source, and grade them lower when the instrument, surface or position is unknown. Leave out values nobody can link to a component."
+  },
+  {
+   "q": "Who should own inspection data quality?",
+   "a": "Shared ownership tends to mean none. Name one person for the rules and the monthly checks. The contractor answers for the reading and location, the inspector for accepting the report, and the analyst for challenging values that do not fit the mechanism."
+  },
+  {
+   "q": "Does a digital twin or new software fix poor data?",
+   "a": "No. It makes faults easier to see, because a reading shown on a model in the wrong place looks odd to people who know the unit. The underlying values still need checking at the source. Moving bad records to a better screen only makes them more persuasive."
+  }
+ ],
+ "reviewed": "2026-12-30"
 }

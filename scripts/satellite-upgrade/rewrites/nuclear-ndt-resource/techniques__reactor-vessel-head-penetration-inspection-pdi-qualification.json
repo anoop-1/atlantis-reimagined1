@@ -1,103 +1,104 @@
 {
-  "site": "nuclear-ndt-resource",
-  "path": "/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification",
-  "title": "Reactor Vessel Head Penetration Inspection Explained",
-  "description": "How reactor vessel head penetration nozzles are inspected: where they crack, visual and ultrasonic exams, Code Case N-729, qualification and coverage records.",
-  "h1": "Reactor vessel head penetration inspection: exams, coverage and what qualification really means",
-  "summary": "Upper head penetrations are inspected in two ways. A bare-metal visual exam looks for boric acid at each nozzle on the outer surface. A volumetric or surface exam, normally from below, looks for cracks in the nozzle and its attachment weld. In the United States, ASME Code Case N-729, as conditioned by the NRC, sets the requirement and its qualification rules.",
-  "offer": "consulting",
-  "handoff": "Head exams need a vendor whose technique, equipment and people are qualified to the plant's requirement, under the licensee's program. Independent help is limited to paper: checking that a nozzle-by-nozzle coverage table is complete, or that a report can be followed by someone who was not there.",
-  "sections": [
-    {
-      "heading": "The question you are really answering",
-      "html": "<p>A pressurised water reactor head may have dozens of nozzles passing through a thick low-alloy steel dome. Suppose you are the plant engineer who must accept the vendor's report. Two questions decide it. Has any nozzle or weld cracked? And has any leak wetted the head steel, where boric acid can eat it away?</p><p>The first is about cracks measured in millimetres. The second is about losing the pressure boundary itself. The visual exam and the crack exam answer different questions, so a good result from one never cancels the need for the other.</p><table><caption>Two exams, two questions</caption><thead><tr><th></th><th>Bare-metal visual</th><th>Volumetric or surface exam</th></tr></thead><tbody><tr><td>Looks at</td><td>Top surface of the head around every nozzle</td><td>Nozzle wall and wetted weld surface, from below or inside the nozzle</td></tr><tr><td>Finds</td><td>Deposits, stains, wastage</td><td>Cracks, and with some techniques a leak path between nozzle and head</td></tr><tr><td>Misses</td><td>A crack that has not leaked</td><td>Damage outside the examined zone</td></tr><tr><td>Needs</td><td>Insulation lifted or a gap for a camera</td><td>Head on its stand, robot, high dose planning</td></tr><tr><td>Typical doubt</td><td>Is this deposit from a flange above?</td><td>Is this echo a crack or weld geometry?</td></tr></tbody></table>"
-    },
-    {
-      "heading": "How a nozzle is built, and why it cracks",
-      "html": "<p>Control rod drive nozzles are nickel alloy tubes with a slight interference fit in the bored head. Each is held by a partial-penetration weld on the inside of the dome, known as a J-groove weld. The nozzles near the edge of the dome enter at a steep angle. Their welds are uneven, deeper on one side than the other.</p><p>As the weld cools it pulls the tube oval and leaves high tensile stress in it. Older heads used Alloy 600 with Alloy 82 and 182 weld metal. In hot primary water, those materials can crack with no extra load at all. The mechanism is primary water stress corrosion cracking. Temperature, stress, material heat and time all matter, which is why requirements tie inspection effort to head temperature and operating history. Replacement heads generally use Alloy 690 and its weld metals, which resist this cracking far better.</p><ul><li><strong>Axial cracks in the tube.</strong> The commonest form near the weld. They can leak but are less likely to separate the nozzle.</li><li><strong>Circumferential cracks above the weld.</strong> More serious. If one grew far enough, the nozzle could be ejected by pressure.</li><li><strong>Cracks in the J-groove weld.</strong> They may run through weld metal and open a leak path without entering the tube.</li><li><strong>Leakage into the annulus.</strong> Water flashes in the narrow gap, leaves boric acid, and may begin to corrode low-alloy steel.</li></ul>"
-    },
-    {
-      "heading": "The rule: from an order to Code Case N-729",
-      "html": "<p>The NRC first controlled these exams by order, after degradation of vessel heads became a concern. According to its own page on the subject, a 2008 rule added paragraph (g)(6)(ii)(D) to 10 CFR 50.55a. That required Code Case N-729-1 to be in use by the end of 2008. A 2017 rule moved plants to revision N-729-4, starting with the first refuelling outage after 17 August 2017. A later revision, N-729-6, is the one discussed in the NRC's 2024 notice.</p><table><caption>Reading order for the requirement</caption><thead><tr><th>Document</th><th>What to take from it</th><th>Common mistake</th></tr></thead><tbody><tr><td>Current 10 CFR 50.55a, paragraph (g)(6)(ii)(D)</td><td>Which revision is mandatory and which conditions apply</td><td>Using the code case without the conditions</td></tr><tr><td>The code case, Table 1</td><td>Item, method, extent and frequency for your head material</td><td>Reading the Alloy 600 line for an Alloy 690 head</td></tr><tr><td>The code case figures</td><td>The exam volume or surface for each nozzle angle</td><td>Applying a centre nozzle sketch to an outer one</td></tr><tr><td>Plant relief requests</td><td>Approved departures and their expiry</td><td>Carrying an expired relief into a new interval</td></tr><tr><td>Last outage report</td><td>Known indications, limited nozzles, repairs</td><td>Assuming every nozzle was fully examined</td></tr></tbody></table><p>NRC conditions have dealt with frequency, coverage, ultrasonic qualification and reinspection intervals. This article gives no frequency table, because the answer depends on material, head temperature, earlier cracking and the revision in force. Work it out from the documents above and have a second person check it.</p>"
-    },
-    {
-      "heading": "What \"PDI qualified\" does and does not mean here",
-      "html": "<p>People often say a head exam is \"PDI qualified\". The phrase needs care. The Performance Demonstration Initiative is the industry program through which United States plants carry out ASME Section XI, Appendix VIII. That appendix is divided into supplements, each for a type of component. Demonstration on piping welds says nothing about a J-groove nozzle.</p><p>For head penetrations the code case brought its own demonstration rules, shaped by NRC conditions. A dedicated Appendix VIII route came later. The NRC notice of 30 August 2024 allows licensees to use Supplement 15 of Appendix VIII, from the 2021 Edition, for the volumetric exams that Table 1 of N-729-6 requires. The notice describes that use as optional and says the agency expects to make it a requirement later. So two plants may hold different and equally valid evidence today.</p><p>Ask the vendor for the evidence in plain form:</p><ol><li>Which rule was the demonstration made to, and in which revision?</li><li>What nozzle diameters, wall thicknesses and materials did it include?</li><li>Were the flaws in the tube only, or also in the weld?</li><li>Was it for detection, length sizing, depth sizing, or all three?</li><li>Which equipment, software version and probe were used, and are these the same ones on the truck?</li><li>Does each named analyst hold a current personal qualification?</li></ol><p>A certificate with one of these left blank is a question, not an answer. Section 50.55a also requires Appendix VIII personnel to have eight hours of hands-on practice each year on specimens containing cracks. Ask for that record too.</p>"
-    },
-    {
-      "heading": "How the ultrasonic exam works from below",
-      "html": "<p>Most nozzles are examined from the inside surface with a rotating probe or a thin blade probe that slides into the gap between the nozzle and a thermal sleeve. Time-of-flight diffraction is common. One transducer sends, another receives, and the crack tips scatter weak signals between the surface wave and the back wall echo. Pairs are set for axial and for circumferential cracks.</p><p>Eddy current coils on the same head cover the inside surface and help separate a shallow scratch from a crack. The wetted surface of the J-groove weld is a separate job, usually by eddy current or liquid penetrant, because sound sent from the tube does not examine the whole weld.</p><table><caption>What each technique contributes</caption><thead><tr><th>Technique</th><th>Strength</th><th>Blind spot</th></tr></thead><tbody><tr><td>Time-of-flight diffraction from inside the tube</td><td>Depth and length of tube cracks</td><td>Shallow flaws hidden by the surface wave; weld interior</td></tr><tr><td>Zero-degree ultrasound</td><td>Shows the weld outline and may show a leak path in the fit</td><td>Tells little about cracks</td></tr><tr><td>Eddy current inside the tube</td><td>Surface cracks, fine detail</td><td>No depth beyond the near surface</td></tr><tr><td>Eddy current on the weld</td><td>Fast surface map of the J-groove</td><td>Rough or ground surface causes noise</td></tr><tr><td>Liquid penetrant on the weld</td><td>Clear picture of open cracks</td><td>Dose, surface preparation, false marks from weld ripple</td></tr></tbody></table><p>Weld interface echoes are the main source of argument. The shape of the J-groove changes around an outer nozzle, so the pattern moves. An analyst needs the weld map from the zero-degree data beside the crack channels, along with the previous outage data for the same nozzle.</p>"
-    },
-    {
-      "heading": "Counting coverage nozzle by nozzle",
-      "html": "<p>Never accept a single percentage for the whole head. A figure of 98 per cent could mean every nozzle was nearly complete, or that one was not examined. Ask for a table with one line for each penetration, including the vent line. This one is illustrative.</p><table><caption>Example: coverage status for a head with 61 rod drive nozzles and one vent line</caption><thead><tr><th>Status</th><th>Number</th><th>Action before the head goes back</th></tr></thead><tbody><tr><td>Required volume fully examined</td><td>57</td><td>None; review complete</td></tr><tr><td>Limited at the lower end by a threaded guide funnel</td><td>3</td><td>Calculate the missed length, compare with stress analysis or relief</td></tr><tr><td>Data rejected for lost coupling</td><td>1</td><td>Rescan</td></tr><tr><td>Vent line examined by a separate tool</td><td>1</td><td>Confirm its own procedure and result</td></tr><tr><td><strong>Total</strong></td><td><strong>62</strong></td><td>Matches the drawing count</td></tr></tbody></table><p>The sum is simple and catches real mistakes: 57 + 3 + 1 + 1 = 62. If the drawing shows 63 penetrations, someone has forgotten an instrument nozzle. For the limited ones the engineer needs the missed length in millimetres, measured from the weld toe. \"Partial\" is not a dimension.</p><p>Coverage below the weld matters because high stress extends some distance down the tube. The required zone is defined in the code case by distance or by stress, and a short nozzle may simply end before that distance.</p>"
-    },
-    {
-      "heading": "Doing the visual exam properly",
-      "html": "<p>Boric acid is white and can look like dust. Fresh leakage at a nozzle tends to form a deposit that seems to grow out of the gap, sometimes with a rusty tint. A run of stain from above usually points to a flange or vent. The rule of thumb is to trace it to its source, then clean and look again.</p><ul><li>View the full circle at each nozzle. A camera on a crawler often sees the downhill side and loses the uphill side.</li><li>Prove resolution and lighting with a test card at working distance.</li><li>Number the images by nozzle and direction, and keep a mark or landmark in the frame.</li><li>Record nozzles that could not be seen all round, with the reason.</li><li>Take a sample of any deposit for analysis before it is cleaned away.</li></ul><p>A clean video from this outage becomes the baseline for the next. Old deposits left in place make the following exam almost worthless, since nobody can tell what is new.</p>"
-    },
-    {
-      "heading": "If a crack or a leak is found",
-      "html": "<p>Stop the sequence and protect the evidence. Keep the raw data, repeat the scan with the same and a different probe, and check the opposite side of the weld. Then widen the work: neighbouring nozzles, the visual result above, and the weld surface.</p><p>The plant's engineer decides on repair and on evaluation. Known repairs include removing the lower part of the nozzle and moving the pressure boundary weld up into the bore. Others embed the flaw under a resistant weld layer. Each changes the geometry, so future exams need a new technique and possibly new qualification evidence. Budget for that when the repair is chosen. A confirmed crack can also shorten the interval to the next exam and alter which line of the table applies.</p><p>Any sign of missing head metal is a different order of problem. It needs the head surface exposed and measured, and early contact with the regulator by the licensee.</p>"
-    },
-    {
-      "heading": "What the technique cannot promise, and when to call for help",
-      "html": "<p>Ultrasound from the tube gives strong evidence on the tube and weak evidence on the weld interior. Shallow surface flaws may be lost in the entry signal. A demonstration on mock-ups shows that a technique can find the flaws in those mock-ups, within the ranges tested. It is not proof about a crack of a kind that was never included.</p><p>Get a specialist view when a nozzle has been repaired, when the analyst teams disagree, when a new material appears, or when coverage falls short at the most highly stressed outer nozzles. For how demonstrations and sizing tests are judged, continue with the <a href=\"/techniques/phased-array-qualification-for-nuclear-applications\">phased array and Appendix VIII article</a>. Tube exams on the other side of the primary circuit are covered in the <a href=\"/techniques/steam-generator-tube-inspection-eddy-current-strategies\">steam generator article</a>.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "How often is a reactor vessel upper head examined?",
-      "a": "It depends on the nozzle material, head temperature, operating time, earlier findings and the Code Case N-729 revision required by 10 CFR 50.55a. Work it out from the current rule and the code case table for your own head."
-    },
-    {
-      "q": "Is an Alloy 690 head exempt from inspection?",
-      "a": "No. It resists primary water cracking far better than Alloy 600, so the exam schedule differs, but the code case still contains requirements for it."
-    },
-    {
-      "q": "What is a J-groove weld?",
-      "a": "It is the partial-penetration weld that joins the nozzle to the inside of the vessel head. It seals the pressure boundary and leaves high residual stress in the nozzle next to it."
-    },
-    {
-      "q": "Does Appendix VIII apply to head penetrations?",
-      "a": "Supplement 15 of Appendix VIII addresses them. An NRC notice in August 2024 made its use an option for volumetric exams under N-729-6 and signalled that it may become mandatory. Check the present text of the rule."
-    },
-    {
-      "q": "Can a visual exam alone show the nozzles are sound?",
-      "a": "No. It can show there is no sign of leakage. A crack that has not yet leaked leaves nothing to see on the outer surface."
-    },
-    {
-      "q": "What is a leak path assessment?",
-      "a": "It uses ultrasonic data from the fit between nozzle and head to look for changes left by leaking water. It supports the crack exam and helps judge whether a weld has leaked."
-    }
-  ],
-  "related": [
-    "/techniques/phased-array-qualification-for-nuclear-applications",
-    "/techniques/asme-section-xi-isi-program-essentials",
-    "/techniques/steam-generator-tube-inspection-eddy-current-strategies"
-  ],
-  "references": [
-    {
-      "label": "NRC: regulations on reactor vessel upper head inspection",
-      "url": "https://www.nrc.gov/reactors/operating/ops-experience/vessel-head-degradation/nrc-regulations-upper-head-inspection"
-    },
-    {
-      "label": "Federal Register, 30 August 2024: ASME Code editions and 10 CFR 50.55a",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-30/html/2024-19235.htm"
-    },
-    {
-      "label": "Federal Register, 4 May 2020: amendments to 10 CFR 50.55a",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2020-05-04/html/2020-08855.htm"
-    },
-    {
-      "label": "10 CFR 50.55a, Codes and standards (Cornell LII copy)",
-      "url": "https://www.law.cornell.edu/cfr/text/10/50.55a"
-    }
-  ],
-  "queries": [
-    "reactor vessel head penetration inspection",
-    "code case n-729 inspection",
-    "crdm nozzle j-groove weld cracking",
-    "appendix viii supplement 15"
-  ]
+ "site": "nuclear-ndt-resource",
+ "path": "/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification",
+ "title": "Reactor Vessel Head Penetration Inspection Explained",
+ "description": "How reactor vessel head penetration nozzles are inspected: where they crack, visual and ultrasonic exams, Code Case N-729, qualification and coverage records.",
+ "h1": "Reactor vessel head penetration inspection: exams, coverage and what qualification really means",
+ "summary": "Upper head penetrations are inspected in two ways. A bare-metal visual exam looks for boric acid at each nozzle on the outer surface. A volumetric or surface exam, normally from below, looks for cracks in the nozzle and its attachment weld. In the United States, ASME Code Case N-729, as conditioned by the NRC, sets the requirement and its qualification rules.",
+ "offer": "consulting",
+ "handoff": "Head exams need a vendor whose technique, equipment and people are qualified to the plant's requirement, under the licensee's program. Independent help is limited to paper: checking that a nozzle-by-nozzle coverage table is complete, or that a report can be followed by someone who was not there.",
+ "sections": [
+  {
+   "heading": "The question you are really answering",
+   "html": "<p>A pressurised water reactor head may have dozens of nozzles passing through a thick low-alloy steel dome. Suppose you are the plant engineer who must accept the vendor's report. Two questions decide it. Has any nozzle or weld cracked? And has any leak wetted the head steel, where boric acid can eat it away?</p><p>The first is about cracks measured in millimetres. The second is about losing the pressure boundary itself. The visual exam and the crack exam answer different questions, so a good result from one never cancels the need for the other.</p><table><caption>Two exams, two questions</caption><thead><tr><th></th><th>Bare-metal visual</th><th>Volumetric or surface exam</th></tr></thead><tbody><tr><td>Looks at</td><td>Top surface of the head around every nozzle</td><td>Nozzle wall and wetted weld surface, from below or inside the nozzle</td></tr><tr><td>Finds</td><td>Deposits, stains, wastage</td><td>Cracks, and with some techniques a leak path between nozzle and head</td></tr><tr><td>Misses</td><td>A crack that has not leaked</td><td>Damage outside the examined zone</td></tr><tr><td>Needs</td><td>Insulation lifted or a gap for a camera</td><td>Head on its stand, robot, high dose planning</td></tr><tr><td>Typical doubt</td><td>Is this deposit from a flange above?</td><td>Is this echo a crack or weld geometry?</td></tr></tbody></table>"
+  },
+  {
+   "heading": "How a nozzle is built, and why it cracks",
+   "html": "<p>Control rod drive nozzles are nickel alloy tubes with a slight interference fit in the bored head. Each is held by a partial-penetration weld on the inside of the dome, known as a J-groove weld. The nozzles near the edge of the dome enter at a steep angle. Their welds are uneven, deeper on one side than the other.</p><p>As the weld cools it pulls the tube oval and leaves high tensile stress in it. Older heads used Alloy 600 with Alloy 82 and 182 weld metal. In hot primary water, those materials can crack with no extra load at all. The mechanism is primary water stress corrosion cracking. Temperature, stress, material heat and time all matter, which is why requirements tie inspection effort to head temperature and operating history. Replacement heads generally use Alloy 690 and its weld metals, which resist this cracking far better.</p><ul><li><strong>Axial cracks in the tube.</strong> The commonest form near the weld. They can leak but are less likely to separate the nozzle.</li><li><strong>Circumferential cracks above the weld.</strong> More serious. If one grew far enough, the nozzle could be ejected by pressure.</li><li><strong>Cracks in the J-groove weld.</strong> They may run through weld metal and open a leak path without entering the tube.</li><li><strong>Leakage into the annulus.</strong> Water flashes in the narrow gap, leaves boric acid, and may begin to corrode low-alloy steel.</li></ul>"
+  },
+  {
+   "heading": "The rule: from an order to Code Case N-729",
+   "html": "<p>The NRC first controlled these exams by order, after degradation of vessel heads became a concern. According to its own page on the subject, a 2008 rule added paragraph (g)(6)(ii)(D) to 10 CFR 50.55a. That required Code Case N-729-1 to be in use by the end of 2008. A 2017 rule moved plants to revision N-729-4, starting with the first refuelling outage after 17 August 2017. A rule published on 4 May 2020 brought in revision N-729-6, with conditions. That is the revision discussed in the NRC's 2024 notice. A further proposed rule appeared in February 2026, so check whether the text has moved again.</p><table><caption>Reading order for the requirement</caption><thead><tr><th>Document</th><th>What to take from it</th><th>Common mistake</th></tr></thead><tbody><tr><td>Current 10 CFR 50.55a, paragraph (g)(6)(ii)(D)</td><td>Which revision is mandatory and which conditions apply</td><td>Using the code case without the conditions</td></tr><tr><td>The code case, Table 1</td><td>Item, method, extent and frequency for your head material</td><td>Reading the Alloy 600 line for an Alloy 690 head</td></tr><tr><td>The code case figures</td><td>The exam volume or surface for each nozzle angle</td><td>Applying a centre nozzle sketch to an outer one</td></tr><tr><td>Plant relief requests</td><td>Approved departures and their expiry</td><td>Carrying an expired relief into a new interval</td></tr><tr><td>Last outage report</td><td>Known indications, limited nozzles, repairs</td><td>Assuming every nozzle was fully examined</td></tr></tbody></table><p>NRC conditions have dealt with frequency, coverage, ultrasonic qualification and reinspection intervals. This article gives no frequency table, because the answer depends on material, head temperature, earlier cracking and the revision in force. Work it out from the documents above and have a second person check it.</p>"
+  },
+  {
+   "heading": "What \"PDI qualified\" does and does not mean here",
+   "html": "<p>People often say a head exam is \"PDI qualified\". The phrase needs care. The Performance Demonstration Initiative is the industry program through which United States plants carry out ASME Section XI, Appendix VIII. That appendix is divided into supplements, each for a type of component. Demonstration on piping welds says nothing about a J-groove nozzle.</p><p>For head penetrations the code case brought its own demonstration rules, shaped by NRC conditions. A dedicated Appendix VIII route came later. The NRC notice of 30 August 2024 allows licensees to use Supplement 15 of Appendix VIII, from the 2021 Edition, for the volumetric exams that Table 1 of N-729-6 requires. The notice describes that use as optional and says the agency expects to make it a requirement later. It also says the supplement becomes a requirement once a plant adopts the 2021 Edition as its code of record. So two plants may hold different and equally valid evidence today.</p><p>Ask the vendor for the evidence in plain form:</p><ol><li>Which rule was the demonstration made to, and in which revision?</li><li>What nozzle diameters, wall thicknesses and materials did it include?</li><li>Were the flaws in the tube only, or also in the weld?</li><li>Was it for detection, length sizing, depth sizing, or all three?</li><li>Which equipment, software version and probe were used, and are these the same ones on the truck?</li><li>Does each named analyst hold a current personal qualification?</li></ol><p>A certificate with one of these left blank is a question, not an answer. Section 50.55a also requires Appendix VIII personnel to have eight hours of hands-on practice each year on specimens containing cracks. Plants on later code editions may use the Appendix VII practice rules instead. Ask for that record too.</p>"
+  },
+  {
+   "heading": "How the ultrasonic exam works from below",
+   "html": "<p>Most nozzles are examined from the inside surface with a rotating probe or a thin blade probe that slides into the gap between the nozzle and a thermal sleeve. Time-of-flight diffraction is common. One transducer sends, another receives, and the crack tips scatter weak signals between the surface wave and the back wall echo. Pairs are set for axial and for circumferential cracks.</p><p>Eddy current coils on the same head cover the inside surface and help separate a shallow scratch from a crack. The wetted surface of the J-groove weld is a separate job, usually by eddy current or liquid penetrant, because sound sent from the tube does not examine the whole weld.</p><table><caption>What each technique contributes</caption><thead><tr><th>Technique</th><th>Strength</th><th>Blind spot</th></tr></thead><tbody><tr><td>Time-of-flight diffraction from inside the tube</td><td>Depth and length of tube cracks</td><td>Shallow flaws hidden by the surface wave; weld interior</td></tr><tr><td>Zero-degree ultrasound</td><td>Shows the weld outline and may show a leak path in the fit</td><td>Tells little about cracks</td></tr><tr><td>Eddy current inside the tube</td><td>Surface cracks, fine detail</td><td>No depth beyond the near surface</td></tr><tr><td>Eddy current on the weld</td><td>Fast surface map of the J-groove</td><td>Rough or ground surface causes noise</td></tr><tr><td>Liquid penetrant on the weld</td><td>Clear picture of open cracks</td><td>Dose, surface preparation, false marks from weld ripple</td></tr></tbody></table><p>Weld interface echoes are the main source of argument. The shape of the J-groove changes around an outer nozzle, so the pattern moves. An analyst needs the weld map from the zero-degree data beside the crack channels, along with the previous outage data for the same nozzle.</p>"
+  },
+  {
+   "heading": "Counting coverage nozzle by nozzle",
+   "html": "<p>Never accept a single percentage for the whole head. A figure of 98 per cent could mean every nozzle was nearly complete, or that one was not examined. Ask for a table with one line for each penetration, including the vent line. This one is illustrative.</p><table><caption>Example: coverage status for a head with 61 rod drive nozzles and one vent line</caption><thead><tr><th>Status</th><th>Number</th><th>Action before the head goes back</th></tr></thead><tbody><tr><td>Required volume fully examined</td><td>57</td><td>None; review complete</td></tr><tr><td>Limited at the lower end by a threaded guide funnel</td><td>3</td><td>Calculate the missed length, compare with stress analysis or relief</td></tr><tr><td>Data rejected for lost coupling</td><td>1</td><td>Rescan</td></tr><tr><td>Vent line examined by a separate tool</td><td>1</td><td>Confirm its own procedure and result</td></tr><tr><td><strong>Total</strong></td><td><strong>62</strong></td><td>Matches the drawing count</td></tr></tbody></table><p>The sum is simple and catches real mistakes: 57 + 3 + 1 + 1 = 62. If the drawing shows 63 penetrations, someone has forgotten an instrument nozzle. For the limited ones the engineer needs the missed length in millimetres, measured from the weld toe. \"Partial\" is not a dimension.</p><p>Coverage below the weld matters because high stress extends some distance down the tube. The required zone is defined in the code case by distance or by stress, and a short nozzle may simply end before that distance.</p>"
+  },
+  {
+   "heading": "Doing the visual exam properly",
+   "html": "<p>Boric acid is white and can look like dust. Fresh leakage at a nozzle tends to form a deposit that seems to grow out of the gap, sometimes with a rusty tint. A run of stain from above usually points to a flange or vent. The rule of thumb is to trace it to its source, then clean and look again.</p><ul><li>View the full circle at each nozzle. A camera on a crawler often sees the downhill side and loses the uphill side.</li><li>Prove resolution and lighting with a test card at working distance.</li><li>Number the images by nozzle and direction, and keep a mark or landmark in the frame.</li><li>Record nozzles that could not be seen all round, with the reason.</li><li>Take a sample of any deposit for analysis before it is cleaned away.</li></ul><p>A clean video from this outage becomes the baseline for the next. Old deposits left in place make the following exam almost worthless, since nobody can tell what is new.</p>"
+  },
+  {
+   "heading": "If a crack or a leak is found",
+   "html": "<p>Stop the sequence and protect the evidence. Keep the raw data, repeat the scan with the same and a different probe, and check the opposite side of the weld. Then widen the work: neighbouring nozzles, the visual result above, and the weld surface.</p><p>The plant's engineer decides on repair and on evaluation. Known repairs include removing the lower part of the nozzle and moving the pressure boundary weld up into the bore. Others embed the flaw under a resistant weld layer. Each changes the geometry, so future exams need a new technique and possibly new qualification evidence. Budget for that when the repair is chosen. A confirmed crack can also shorten the interval to the next exam and alter which line of the table applies.</p><p>Any sign of missing head metal is a different order of problem. It needs the head surface exposed and measured, and early contact with the regulator by the licensee.</p>"
+  },
+  {
+   "heading": "What the technique cannot promise, and when to call for help",
+   "html": "<p>Ultrasound from the tube gives strong evidence on the tube and weak evidence on the weld interior. Shallow surface flaws may be lost in the entry signal. A demonstration on mock-ups shows that a technique can find the flaws in those mock-ups, within the ranges tested. It is not proof about a crack of a kind that was never included.</p><p>Get a specialist view when a nozzle has been repaired, when the analyst teams disagree, when a new material appears, or when coverage falls short at the most highly stressed outer nozzles. For how demonstrations and sizing tests are judged, continue with the <a href=\"/techniques/phased-array-qualification-for-nuclear-applications\">phased array and Appendix VIII article</a>. Tube exams on the other side of the primary circuit are covered in the <a href=\"/techniques/steam-generator-tube-inspection-eddy-current-strategies\">steam generator article</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How often is a reactor vessel upper head examined?",
+   "a": "It depends on the nozzle material, head temperature, operating time, earlier findings and the Code Case N-729 revision required by 10 CFR 50.55a. Work it out from the current rule and the code case table for your own head."
+  },
+  {
+   "q": "Is an Alloy 690 head exempt from inspection?",
+   "a": "No. It resists primary water cracking far better than Alloy 600, so the exam schedule differs, but the code case still contains requirements for it."
+  },
+  {
+   "q": "What is a J-groove weld?",
+   "a": "It is the partial-penetration weld that joins the nozzle to the inside of the vessel head. It seals the pressure boundary and leaves high residual stress in the nozzle next to it."
+  },
+  {
+   "q": "Does Appendix VIII apply to head penetrations?",
+   "a": "Supplement 15 of Appendix VIII addresses them. An NRC notice in August 2024 made its use an option for volumetric exams under N-729-6 and signalled that it may become mandatory. Check the present text of the rule."
+  },
+  {
+   "q": "Can a visual exam alone show the nozzles are sound?",
+   "a": "No. It can show there is no sign of leakage. A crack that has not yet leaked leaves nothing to see on the outer surface."
+  },
+  {
+   "q": "What is a leak path assessment?",
+   "a": "It uses ultrasonic data from the fit between nozzle and head to look for changes left by leaking water. It supports the crack exam and helps judge whether a weld has leaked."
+  }
+ ],
+ "related": [
+  "/techniques/phased-array-qualification-for-nuclear-applications",
+  "/techniques/asme-section-xi-isi-program-essentials",
+  "/techniques/steam-generator-tube-inspection-eddy-current-strategies"
+ ],
+ "references": [
+  {
+   "label": "NRC: regulations on reactor vessel upper head inspection",
+   "url": "https://www.nrc.gov/reactors/operating/ops-experience/vessel-head-degradation/nrc-regulations-upper-head-inspection"
+  },
+  {
+   "label": "Federal Register, 30 August 2024: ASME Code editions and 10 CFR 50.55a",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-30/html/2024-19235.htm"
+  },
+  {
+   "label": "Federal Register, 4 May 2020: amendments to 10 CFR 50.55a",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2020-05-04/html/2020-08855.htm"
+  },
+  {
+   "label": "10 CFR 50.55a, Codes and standards (Cornell LII copy)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/50.55a"
+  }
+ ],
+ "queries": [
+  "reactor vessel head penetration inspection",
+  "code case n-729 inspection",
+  "crdm nozzle j-groove weld cracking",
+  "appendix viii supplement 15"
+ ],
+ "reviewed": "2026-12-30"
 }

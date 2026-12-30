@@ -1,138 +1,118 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "coating-inspection-guide",
+  "path": "/inspections/dew-point-vs-substrate-temp-painting-decision-rule",
+  "title": "Dew Point vs Steel Temperature: When Painting Can Start",
+  "description": "How to decide if steel is dry enough to paint: the 5°F (3°C) margin, worked dew point tables, falling evening temperatures and what to log each time.",
+  "h1": "Dew point and steel temperature: the go or no-go rule for painting",
+  "summary": "Paint only when the steel is at least 5°F (3°C) warmer than the dew point, and stays so through blasting, application and early cure. Measure the coldest steel, not the air. Check the product’s own temperature and humidity limits too. If the margin is shrinking as the day cools, stop before it reaches the limit.",
+  "offer": "inspection",
+  "handoff": "Ask for outside inspection when work must run overnight, in enclosed tanks or near the climate limits, and nobody independent is logging conditions. Share the product data sheets, the planned shift times and the heating or drying arrangement.",
+  "sections": [
+    {
+      "heading": "The decision at the start of the shift",
+      "html": "\u003cp>Dew point is the temperature at which air can no longer hold its moisture. Steel at or below that temperature gets wet, often as a film too thin to notice. Paint over it and the coating bonds to water.\u003c/p>\u003cp>The usual rule asks for steel at least 5°F (3°C) above the dew point. Guidance from the gauge maker DeFelsko links that margin to ASTM D3276 and ISO 8502-4. A NASA coating standard for launch structures asks for the same margin and adds that the steel temperature should be rising.\u003c/p>\u003ctable>\u003ccaption>Start-of-shift decision\u003c/caption>\u003cthead>\u003ctr>\u003cth>Question\u003c/th>\u003cth>Yes\u003c/th>\u003cth>No\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Is the coldest steel at least 5°F (3°C) above dew point?\u003c/td>\u003ctd>Next question\u003c/td>\u003ctd>Do not blast to final grade or paint\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Will it stay there until the film has set?\u003c/td>\u003ctd>Next question\u003c/td>\u003ctd>Shorten the area, heat, dry the air, or wait\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Are air, steel and paint inside the data sheet limits?\u003c/td>\u003ctd>Next question\u003c/td>\u003ctd>Hold and tell the coating supplier\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Is relative humidity inside the product range?\u003c/td>\u003ctd>Record and release\u003c/td>\u003ctd>Hold; some products need less, some need more\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "Why three degrees and not zero",
+      "html": "\u003cp>In a perfect world, steel half a degree above dew point would stay dry. Site readings are not that good. The margin covers several things at once.\u003c/p>\u003cul>\u003cli>\u003cstrong>Instrument error.\u003c/strong> The same guidance shows that a one-degree error on each thermometer of a wet-and-dry pair near 75°F can shift calculated humidity by almost nine points.\u003c/li>\u003cli>\u003cstrong>Evaporating solvent.\u003c/strong> It takes heat from the surface and cools it.\u003c/li>\u003cli>\u003cstrong>Cold paint or cold air from the blast nozzle.\u003c/strong> Either can chill the steel after the reading was taken.\u003c/li>\u003cli>\u003cstrong>Places nobody measured.\u003c/strong> The back of a flange or the plate next to cold liquid may be cooler than the spot under the probe.\u003c/li>\u003c/ul>\u003cp>The margin is a safety allowance, so spending it on purpose defeats it. A reading of 5.1°F above dew point at sunset is not a comfortable pass.\u003c/p>"
+    },
+    {
+      "heading": "Dew point figures to check your meter against",
+      "html": "\u003cp>The table was calculated with the Magnus formula, a standard approximation for dew point over water. Use it to spot a faulty meter, not to replace one.\u003c/p>\u003ctable>\u003ccaption>Dew point and lowest steel temperature with a 3°C margin\u003c/caption>\u003cthead>\u003ctr>\u003cth>Air\u003c/th>\u003cth>Relative humidity\u003c/th>\u003cth>Dew point\u003c/th>\u003cth>Steel must be at least\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>10°C (50°F)\u003c/td>\u003ctd>85%\u003c/td>\u003ctd>7.6°C\u003c/td>\u003ctd>10.6°C\u003c/td>\u003c/tr>\u003ctr>\u003ctd>20°C (68°F)\u003c/td>\u003ctd>50%\u003c/td>\u003ctd>9.3°C\u003c/td>\u003ctd>12.3°C\u003c/td>\u003c/tr>\u003ctr>\u003ctd>20°C (68°F)\u003c/td>\u003ctd>70%\u003c/td>\u003ctd>14.4°C\u003c/td>\u003ctd>17.4°C\u003c/td>\u003c/tr>\u003ctr>\u003ctd>20°C (68°F)\u003c/td>\u003ctd>80%\u003c/td>\u003ctd>16.4°C\u003c/td>\u003ctd>19.4°C\u003c/td>\u003c/tr>\u003ctr>\u003ctd>20°C (68°F)\u003c/td>\u003ctd>85%\u003c/td>\u003ctd>17.4°C\u003c/td>\u003ctd>20.4°C\u003c/td>\u003c/tr>\u003ctr>\u003ctd>30°C (86°F)\u003c/td>\u003ctd>70%\u003c/td>\u003ctd>23.9°C\u003c/td>\u003ctd>26.9°C\u003c/td>\u003c/tr>\u003ctr>\u003ctd>30°C (86°F)\u003c/td>\u003ctd>85%\u003c/td>\u003ctd>27.2°C\u003c/td>\u003ctd>30.2°C\u003c/td>\u003c/tr>\u003ctr>\u003ctd>35°C (95°F)\u003c/td>\u003ctd>70%\u003c/td>\u003ctd>28.7°C\u003c/td>\u003ctd>31.7°C\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Look at the rows with 85% humidity. Many specifications allow painting up to 85%. Yet at that humidity, steel at the same temperature as the air fails the 3°C rule in all three rows. The two limits are separate, and the stricter one governs. With steel at air temperature, the margin runs out at roughly 82 to 83% humidity.\u003c/p>"
+    },
+    {
+      "heading": "Taking the three readings properly",
+      "html": "\u003ch3>Air temperature and humidity\u003c/h3>\u003cp>Measure beside the work, out of direct sun and away from heaters. With a sling psychrometer, whirl it until the wet bulb stops falling, then read the wet bulb first. Iowa’s highway department describes two to three turns a second for about a minute and a half. Its example has a dry bulb of 71°F and a wet bulb of 64°F, giving a dew point of 60°F. The steel must then be at least 65°F.\u003c/p>\u003cp>Near or below freezing, the wet bulb becomes unreliable. Use an electronic meter rated for the cold.\u003c/p>\u003ch3>Steel temperature\u003c/h3>\u003cp>A magnetic dial thermometer needs a few minutes to settle. A contact probe is quicker. An infrared gun reads an average over a spot that grows with distance, and shiny blasted steel can fool it, so check it against a contact reading.\u003c/p>\u003ch3>Where to put the probe\u003c/h3>\u003cp>Look for the coldest steel in the area to be coated. That is often the shaded side, the bottom plate, thick sections that warm slowly, and any wall with cold liquid behind it.\u003c/p>"
+    },
+    {
+      "heading": "Example: an evening that looked fine at four o’clock",
+      "html": "\u003cp>\u003cstrong>Example.\u003c/strong> These readings are invented to show the pattern. A crew wants to spray the shaded side of a vessel. The two-pack epoxy needs several hours to set.\u003c/p>\u003ctable>\u003ccaption>Example log, shaded side\u003c/caption>\u003cthead>\u003ctr>\u003cth>Time\u003c/th>\u003cth>Air\u003c/th>\u003cth>Humidity\u003c/th>\u003cth>Dew point\u003c/th>\u003cth>Steel\u003c/th>\u003cth>Margin\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>16:00\u003c/td>\u003ctd>25°C\u003c/td>\u003ctd>60%\u003c/td>\u003ctd>16.7°C\u003c/td>\u003ctd>23.0°C\u003c/td>\u003ctd>6.3°C\u003c/td>\u003c/tr>\u003ctr>\u003ctd>18:00\u003c/td>\u003ctd>20°C\u003c/td>\u003ctd>80%\u003c/td>\u003ctd>16.4°C\u003c/td>\u003ctd>20.0°C\u003c/td>\u003ctd>3.6°C\u003c/td>\u003c/tr>\u003ctr>\u003ctd>20:00\u003c/td>\u003ctd>18°C\u003c/td>\u003ctd>80%\u003c/td>\u003ctd>14.5°C\u003c/td>\u003ctd>16.5°C\u003c/td>\u003ctd>2.0°C\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>At four o’clock the margin is wide. Two hours later it still passes, though only just. By eight it has failed, with paint applied at six still soft. Notice that dew point barely moved in the first two hours. The steel did the falling.\u003c/p>\u003cp>The right call was made by looking at the trend. Either spray a smaller area by late afternoon, or heat and enclose the vessel so the steel stays warm until the film has set. NASA’s wording, that the temperature should be rising, points to the same lesson. Morning work has the opposite pattern: the air warms and gains moisture while thick steel is still cold from the night.\u003c/p>"
+    },
+    {
+      "heading": "Cold contents, thick plate and closed tanks",
+      "html": "\u003cp>Some surfaces never follow the air. A tank wall below the liquid line sits close to product temperature all day. Thick flanges and ship frames warm slowly after a cold night, so a humid morning breeze can wet them hours after sunrise.\u003c/p>\u003ch3>Example: painting the outside of a tank that is still in use\u003c/h3>\u003cp>Liquid in the tank is at 13°C. Air is at 25°C with 60% relative humidity, which gives a dew point near 16.7°C. The wall below the liquid line will sweat, and no change to the paint will alter that. To hold a 3°C margin on 13°C steel, the dew point must fall to 10°C. At 25°C air temperature that means about 39% humidity. The choices are to lower the liquid level, enclose and dry the area, or wait for drier weather. All figures are illustrative.\u003c/p>\u003ch3>Inside a lining job\u003c/h3>\u003cp>Dehumidified air is normally kept running from the final blast until the lining has cured enough. Place loggers where the air is worst, not beside the supply duct. Good spots are the floor-to-shell corner, behind internal frames, and the point farthest from the inlet. Log overnight as well. A generator that stops at two in the morning can leave dry-looking steel with new rust and nobody to explain it.\u003c/p>\u003cul>\u003cli>Read the steel on the shaded and sunny sides of the shell.\u003c/li>\u003cli>Check the floor separately, because the ground keeps it cool.\u003c/li>\u003cli>After any stoppage, inspect the blast again before mixing.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "Limits that sit beside the dew point rule",
+      "html": "\u003cp>Passing the margin does not release the job by itself. The product data sheet may be tighter. These are common figures from published guidance, and the sheet for the actual product wins.\u003c/p>\u003ctable>\u003ccaption>Other climate limits to check\u003c/caption>\u003cthead>\u003ctr>\u003cth>Condition\u003c/th>\u003cth>Common figure\u003c/th>\u003cth>Why it matters\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Lowest surface temperature, conventional two-pack coatings\u003c/td>\u003ctd>About 50°F (10°C)\u003c/td>\u003ctd>Below this, cure slows or stops\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Lowest surface temperature, many other coatings\u003c/td>\u003ctd>About 40°F (5°C)\u003c/td>\u003ctd>Poor film formation\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Highest surface temperature\u003c/td>\u003ctd>Often about 125°F (50°C)\u003c/td>\u003ctd>Dry spray, solvent trapped, pinholes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Highest relative humidity\u003c/td>\u003ctd>Often 85%\u003c/td>\u003ctd>Flash rust, slow drying, haze on some epoxies\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Solvent-based inorganic zinc, NASA example\u003c/td>\u003ctd>Not below 40% humidity\u003c/td>\u003ctd>The coating needs moisture to cure\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Wind while spraying, NASA example\u003c/td>\u003ctd>Not above 15 mph (25 km/h)\u003c/td>\u003ctd>Overspray and dry film\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Inorganic zinc catches people out. Dry air that is ideal for an epoxy can leave a zinc coat uncured. On such jobs, humidity has a lower limit as well as an upper one.\u003c/p>"
+    },
+    {
+      "heading": "How often to measure, and who can stop work",
+      "html": "\u003cp>Four-hour intervals are a common starting point. Shorten that when weather is changing, when the margin is under about 5°C, or when work moves to a new face. Take one set before final blasting, one immediately before mixing paint, and others during application and early cure.\u003c/p>\u003cp>Settle the authority to stop beforehand. A useful site rule names two levels: a warning level where the crew stops opening new kits, and a stop level where spraying ends. \u003cstrong>Example:\u003c/strong> warn at 4.5°C, stop at 3°C. A written warning level avoids an argument with a full spray pot waiting.\u003c/p>"
+    },
+    {
+      "heading": "If the margin was lost",
+      "html": "\u003ch3>Before paint went on\u003c/h3>\u003cp>Blasted steel that has been wet needs a fresh look even after it dries. Flash rust or staining may put it outside the specified cleanliness. Sweep blast or re-clean as the specification requires, then inspect again. The article on \u003ca href=\"/inspections/ssp-sp10-vs-sp5-blast-profile-decisions\">near-white and white metal blasting\u003c/a> covers that judgement.\u003c/p>\u003ch3>After paint went on\u003c/h3>\u003cp>Mark the boundary of the area coated while the margin was short. Photograph the surface for haze, water spots, craters or loss of gloss. Report it and ask the coating manufacturer in writing what checks would support acceptance. Those may include a cure test, a pull-off adhesion test on an agreed area, or removal. The inspector reports the facts, and the owner’s representative decides whether the area stays.\u003c/p>"
+    },
+    {
+      "heading": "Checking the instruments themselves",
+      "html": "\u003cp>A dew point meter that is wrong by two degrees uses up most of the margin without telling anyone. A few minutes of comparison at the start of a job is worth the time.\u003c/p>\u003ctable>\u003ccaption>Simple checks before trusting a reading\u003c/caption>\u003cthead>\u003ctr>\u003cth>Instrument\u003c/th>\u003cth>What goes wrong\u003c/th>\u003cth>Quick check\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Sling psychrometer\u003c/td>\u003ctd>Dirty or dry wick, too little airflow\u003c/td>\u003ctd>Fit a clean wick, wet it with distilled water, and spin until two readings agree\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Electronic humidity probe\u003c/td>\u003ctd>Drift, solvent exposure, no time to settle after leaving a warm van\u003c/td>\u003ctd>Compare with a second meter in the same air after both have settled\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Magnetic surface thermometer\u003c/td>\u003ctd>Slow response, poor contact on rough steel\u003c/td>\u003ctd>Leave it several minutes and tap it before reading\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Infrared thermometer\u003c/td>\u003ctd>Low readings or reflections from bright blasted steel\u003c/td>\u003ctd>Compare against a contact probe on the same spot\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Charts and calculators also have to match the units used. \u003cstrong>Example in Fahrenheit:\u003c/strong> air at 77°F and 60% humidity gives a dew point of about 62°F. The steel must then read at least 67°F under a five-degree rule. If the thermometer shows 68°F and its stated accuracy is ±2°F, the true margin could be only four degrees. That is a reason to wait or take a better reading.\u003c/p>"
+    },
+    {
+      "heading": "A log that proves the decision",
+      "html": "\u003cp>For each set, write the time, exact place, dry bulb, wet bulb or humidity, dew point, steel temperature, margin and product being applied. Add instrument serial numbers and the name of the person reading.\u003c/p>\u003cp>Then add one line about what was decided. “Margin 3.4°C and falling, stopped mixing at 18:15” is worth more than a page of figures with no action. Keep readings from cure too, since the film is still at risk after the crew has gone home. The guide to \u003ca href=\"/guides/coating-hold-point-evidence-and-open-observations\">hold point evidence\u003c/a> shows how to tie these readings to a release.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is it 5°F or 3°C? They are not the same.",
+      "a": "5°F is about 2.8°C, so 3°C is slightly stricter. Use the unit in the contract and do not convert back and forth in the log."
+    },
+    {
+      "q": "Can painting continue above 85% relative humidity?",
+      "a": "Only if the specification and the product data sheet allow it. Some moisture-tolerant products do. The steel still has to meet the dew point margin unless the manufacturer states otherwise in writing."
+    },
+    {
+      "q": "Does the rule apply to blasting as well?",
+      "a": "Yes for the final blast before coating. Condensation on fresh steel causes flash rust. Rough cleaning that will be blasted again is less sensitive."
+    },
+    {
+      "q": "Will heating the steel fix the problem?",
+      "a": "It can, if the heat is even and clean. Direct-fired heaters add water vapour and sometimes soot. Dehumidified air or indirect heat is usually safer in enclosed spaces."
+    },
+    {
+      "q": "Can I use a weather app for dew point?",
+      "a": "No. It reports a station some distance away. Conditions inside a tank or under a deck can be quite different, and the app cannot tell you the steel temperature."
+    },
+    {
+      "q": "How long after painting do the readings still matter?",
+      "a": "Until the film has reached the stage the data sheet calls safe from moisture. That depends on product and temperature, so take the time from the sheet."
+    }
+  ],
+  "related": [
+    "/inspections/ssp-sp10-vs-sp5-blast-profile-decisions",
+    "/guides/coating-hold-point-evidence-and-open-observations",
+    "/blog/coating-inspection-records-that-survive-a-warranty-dispute"
+  ],
+  "references": [
+    {
+      "label": "DeFelsko: measuring environmental conditions for coating work",
+      "url": "https://defelsko.com/resources/measuring-environmental-conditions"
+    },
+    {
+      "label": "Iowa DOT Instructional Memorandum 378: dew point and steel temperature",
+      "url": "https://ia.iowadot.gov/erl/archiveoct2019/IM/content/378.htm"
+    },
+    {
+      "label": "NASA-STD-5008B: protective coating of carbon steel at launch facilities",
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B-w/CHANGE-2/2/2024-09-30-NASA-STD-5008B-w-Change-2-Final-Revalidation.pdf"
+    }
+  ],
+  "modified": "2026-12-30"
+};
 
 export const metadata: Metadata = {
-  title: "Dew Point vs Substrate Temperature: The Painting Decision Rule Every Inspector Should Know",
-  description: "Dew Point vs Substrate Temperature explained for AMPP coatings inspectors — covering dew point coating, common pitfalls, and the data your audit packet needs.",
-  keywords: ["dew point coating","substrate temperature","coating environmental","ASTM D3276"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://coating-inspection-guide.vercel.app/inspections/dew-point-vs-substrate-temp-painting-decision-rule" },
-  openGraph: {
-    title: "Dew Point vs Substrate Temperature: The Painting Decision Rule Every Inspector Should Know",
-    description: "Dew Point vs Substrate Temperature explained for AMPP coatings inspectors — covering dew point coating, common pitfalls, and the data your audit packet needs.",
-    type: 'article',
-    url: "https://coating-inspection-guide.vercel.app/inspections/dew-point-vs-substrate-temp-painting-decision-rule",
-    siteName: "Coating Inspection Guide",
-    locale: 'en_US',
-    publishedTime: "2025-09-02T00:00:00.000Z",
-    modifiedTime: "2025-09-02T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://coating-inspection-guide.vercel.app/inspections/dew-point-vs-substrate-temp-painting-decision-rule", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Dew Point vs Substrate Temperature: The Painting Decision Rule Every Inspector Should Know",
-  "description": "Dew Point vs Substrate Temperature explained for AMPP coatings inspectors — covering dew point coating, common pitfalls, and the data your audit packet needs.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://coating-inspection-guide.vercel.app"
-  },
-  "datePublished": "2025-09-02T00:00:00.000Z",
-  "dateModified": "2025-09-02T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://coating-inspection-guide.vercel.app/inspections/dew-point-vs-substrate-temp-painting-decision-rule"
-  },
-  "keywords": "dew point coating, substrate temperature, coating environmental, ASTM D3276"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/inspections" className="hover:underline">inspections</a>
-        <span> / </span>
-        <span>Dew Point vs Substrate Temperature: The Painting Decision Rule Every Inspector Should Know</span>
-      </nav>
-      <h1>Dew Point vs Substrate Temperature: The Painting Decision Rule Every Inspector Should Know</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions AMPP coatings inspectors, blast/paint QC managers need to make when working on coating and corrosion inspection. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of dew point coating that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any AMPP coatings inspectors how often dew point coating drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most dew point coating programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Specification and stage</th><td>Does the report make clear which stage was observed and which was not?</td></tr><tr><th>Location and measurement record</th><td>Can a reviewer locate the area and understand the conditions associated with the result?</td></tr><tr><th>Disposition and handover</th><td>Who decides the disposition and how is the completed follow-up recorded?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to dew point coating usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible dew point coating report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of dew point coating should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize dew point coating in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/project-management-ndt-inspection-companies-calgary" rel="noopener">the project management ndt inspection companies calgary resource on Atlantis NDT</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/erp/document-control-for-pipeline-integrity-services" rel="noopener">Atlantis NDT's document control for pipeline integrity services ERP write-up</a> to align their practice with what is already published in the wider community.</p><h3>How dew point coating fits into the bigger picture</h3>
-<p>It is easy to study dew point coating as an isolated subject — most courses do exactly that — but the engineering value only appears when you place dew point coating alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iso.org/standard/55000" rel="noopener nofollow">ISO 55000 asset management family</a> to align their practice with what is already published in the wider community. For most AMPP coatings inspectors the question is not "what is dew point coating?" but "where does dew point coating sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in dew point coating, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on substrate temperature</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>ASTM D3276 engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in dew point coating usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How substrate temperature fits into the bigger picture</h3>
-<p>It is easy to study substrate temperature as an isolated subject — most courses do exactly that — but the engineering value only appears when you place substrate temperature alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iso.org/standard/55000" rel="noopener nofollow">ISO 55000 asset management family</a> to align their practice with what is already published in the wider community. For most AMPP coatings inspectors the question is not "what is substrate temperature?" but "where does substrate temperature sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in substrate temperature, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on coating environmental</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>dew point coating engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-
-<h2>Related on Coating Inspection Guide</h2>
-<ul>
-<li><a href="/inspections/ssp-sp10-vs-sp5-blast-profile-decisions">SSPC-SP10 vs SP5 Blast Profile Decisions on Carbon Steel</a></li>
-<li><a href="/inspections/tsa-thermal-spray-aluminum-inspection-cui">Wet Film Thickness vs Dry Film Thickness: When Each Fails You</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

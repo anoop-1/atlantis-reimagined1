@@ -1,125 +1,123 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "composite-testing-hub",
+  "path": "/techniques/composite-overwrapped-pressure-vessel-copv-inspection",
+  "title": "COPV Inspection: Overwrap, Liner and Requalification",
+  "description": "How to inspect a composite overwrapped pressure vessel: vessel types, overwrap and liner damage, methods for each, requalification rules and records.",
+  "h1": "Inspecting composite overwrapped pressure vessels: what to look for, with what, and when to stop",
+  "summary": "Start a composite overwrapped pressure vessel inspection with the label, because the design standard or permit on it sets the interval, the test and the end of life. Then examine the overwrap for cuts, impact and heat, and the liner for cracks and buckles, using methods suited to each. If impact damage cannot be ruled out, keep the vessel out of service until it can.",
+  "offer": "consulting",
+  "handoff": "Bring in a specialist when the label or permit is unclear, when an impact cannot be assessed from outside, or when a fleet needs one written inspection procedure and one set of record fields.",
+  "sections": [
+    {
+      "heading": "Read the label before touching the wrap",
+      "html": "\u003cp>A composite overwrapped pressure vessel, or COPV, is a thin liner that holds the gas, wrapped in resin-bonded fibre that holds the load. The site engineer who looks after a rack of them has one early job: find out which rules each one was built to. Two vessels of the same size and colour can have different test pressures, different intervals and different retirement dates.\u003c/p>\u003cp>Photograph the label and copy these items into the record: serial number, manufacturer, date of manufacture, service pressure, design standard or permit number, and end-of-life date. If the label cannot be read, the vessel should not be filled until its identity is proved from the manufacturer’s records.\u003c/p>\u003ctable>\u003ccaption>The four common construction types\u003c/caption>\u003cthead>\u003ctr>\u003cth>Type\u003c/th>\u003cth>Liner\u003c/th>\u003cth>Fibre\u003c/th>\u003cth>What that means for inspection\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Type 1\u003c/td>\u003ctd>Metal cylinder\u003c/td>\u003ctd>None\u003c/td>\u003ctd>Ordinary metal cylinder methods apply\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Type 2\u003c/td>\u003ctd>Metal\u003c/td>\u003ctd>Hoop wrap on the straight part only\u003c/td>\u003ctd>Domes are bare metal and open to direct examination\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Type 3\u003c/td>\u003ctd>Thin metal\u003c/td>\u003ctd>Full wrap\u003c/td>\u003ctd>Liner fatigue cracks matter, and the wrap hides the outside of the liner\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Type 4\u003c/td>\u003ctd>Plastic\u003c/td>\u003ctd>Full wrap\u003c/td>\u003ctd>No eddy current on the liner; watch for liner buckling and leakage at the bosses\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>US vehicle fuel rules use these same four types. Linerless vessels also exist and are covered in the industry guides for overwraps.\u003c/p>"
+    },
+    {
+      "heading": "How these vessels get hurt",
+      "html": "\u003cp>Fibre under constant tension is strong and unforgiving. A steel cylinder dents and tells you about it. A wound vessel can absorb a blow, break fibres beneath the surface and spring back with a scuff that wipes clean.\u003c/p>\u003cul>\u003cli>\u003cstrong>Impact.\u003c/strong> Dropped tools, falls during handling, road debris. The damage cone widens with depth, so the inner layers are often worse than the outer ones.\u003c/li>\u003cli>\u003cstrong>Cuts and abrasion.\u003c/strong> Straps, brackets and grit wear through the resin, then through load-carrying strands.\u003c/li>\u003cli>\u003cstrong>Heat and fire.\u003c/strong> Resin chars or softens. Discoloured wrap may have lost strength well beyond the brown patch.\u003c/li>\u003cli>\u003cstrong>Chemicals and sunlight.\u003c/strong> Acids are a particular concern for glass fibre, and ultraviolet light dulls and erodes the resin.\u003c/li>\u003cli>\u003cstrong>Sustained load.\u003c/strong> Fibre can break after long periods at pressure, a process called stress rupture. No field inspection measures how much of that life is used.\u003c/li>\u003cli>\u003cstrong>Liner faults.\u003c/strong> Fatigue cracks from pressure cycling, pits from wet gas, buckles after rapid emptying, and thinning.\u003c/li>\u003c/ul>\u003cp>ASTM E2981, the overwrap guide, sorts surface conditions into manufacturing features, scratches and abrasion, mechanical damage, and discolouration. Using those same four headings in your report makes one inspector’s notes comparable with the next.\u003c/p>"
+    },
+    {
+      "heading": "Outside first: a visual inspection that finds things",
+      "html": "\u003cp>Remove the vessel from its frame if the frame hides more than the straps should. Clean it with what the manufacturer permits, dry it, and use a low-angle light. Run a gloved hand over the surface; a raised strand or soft spot is often felt before it is seen. Straps and brackets must be moved, because the wear is under them.\u003c/p>\u003ctable>\u003ccaption>Example: laying out a grid so that nothing is skipped. Figures are illustrative.\u003c/caption>\u003cthead>\u003ctr>\u003cth>Item\u003c/th>\u003cth>Working\u003c/th>\u003cth>Result\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Vessel outside diameter 400 mm\u003c/td>\u003ctd>3.1416 × 400 mm\u003c/td>\u003ctd>Circumference 1,257 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Columns 100 mm wide\u003c/td>\u003ctd>1,257 ÷ 100 = 12.6\u003c/td>\u003ctd>13 columns, the last one 57 mm wide\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cylinder length 1,000 mm, rows 100 mm high\u003c/td>\u003ctd>1,000 ÷ 100\u003c/td>\u003ctd>10 rows\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cells to sign off on the cylinder\u003c/td>\u003ctd>13 × 10\u003c/td>\u003ctd>130, plus the two domes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>One clock hour around the vessel\u003c/td>\u003ctd>1,257 ÷ 12\u003c/td>\u003ctd>105 mm\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Measure depth, length and direction of every cut. Direction matters: a cut across the hoop fibres severs more load than one of equal length running along them. Compare depth with the overwrap thickness given by the manufacturer, not with the total wall.\u003c/p>\u003cp>Damage levels and depth limits come from the document that governs that vessel, such as the Compressed Gas Association’s pamphlet C-6.2 for fibre-reinforced high-pressure cylinders, the manufacturer’s manual, or the permit itself. One expired US special permit for a linerless glass-fibre cylinder rejected cuts deeper than ten percent of the overwrap. That number belonged to that design and should not be borrowed for another.\u003c/p>"
+    },
+    {
+      "heading": "When a scuff needs more than eyes",
+      "html": "\u003cp>NASA’s work on flight vessels shows why a small mark deserves suspicion. In one of its reported examples, a dent about 0.25 inch across matched a damaged zone about 1.3 inches across when viewed by shearography. That is 5.2 times the width and, if both were circles, about 27 times the area.\u003c/p>\u003cp>The table compares the follow-up methods named in the ASTM guides, with the practical catch for each.\u003c/p>\u003ctable>\u003ccaption>Follow-up methods for the overwrap\u003c/caption>\u003cthead>\u003ctr>\u003cth>Method\u003c/th>\u003cth>Shows\u003c/th>\u003cth>Practical catch\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Shearography\u003c/td>\u003ctd>Impact damage, tape delamination, strain concentration\u003c/td>\u003ctd>Needs a small pressure change or heat; gives no residual strength\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Flash thermography\u003c/td>\u003ctd>Shallow delamination, porosity and voids\u003c/td>\u003ctd>Shallow reach; NASA reported about an hour per bottle\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Heat-soak thermography\u003c/td>\u003ctd>Deeper damage than flash\u003c/td>\u003ctd>Must keep the surface temperature within the maker’s limit\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Ultrasound\u003c/td>\u003ctd>Delamination depth\u003c/td>\u003ctd>Couplant on a rough wound surface, and strong scatter\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Acoustic emission\u003c/td>\u003ctd>Active damage while pressure rises\u003c/td>\u003ctd>Vessel must be pressurised under a controlled test plan\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Radiography\u003c/td>\u003ctd>Liner shape, thickness change, some cracks\u003c/td>\u003ctd>Orientation of cracks, and radiation controls\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>NASA also found single broken fibres very hard to image and could not tie the size of an indication to a set loss of strength. So use these tools to answer \"is there damage and how far does it extend\", and leave \"is it strong enough\" to the design authority. Loading and image reading for the first method are covered on the \u003ca href=\"/techniques/shearography-on-composite-pressure-vessels\">shearography page\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Looking inside: the liner",
+      "html": "\u003cp>Get in with a borescope through the boss after the vessel is emptied, purged and proved safe. Look for pits at the lowest point, lines of fine cracks near the knuckle where the dome meets the cylinder, bright rubbed areas, buckles, and residue that suggests wet gas.\u003c/p>\u003cp>ASTM E2982 covers thin metallic liners. It includes acoustic emission, eddy current, laser profilometry, leak testing, penetrant and radiography. It leaves out ultrasound, and the reason is easy to see with walls generally under 2.3 mm. The guide is aimed at small flaws, about 1.3 mm long, and it sets no accept or reject limits.\u003c/p>\u003cul>\u003cli>\u003cstrong>Eddy current\u003c/strong> from inside finds surface-breaking cracks in aluminium and other conductive liners. Calibrate on a notch of the size that matters, in the same alloy.\u003c/li>\u003cli>\u003cstrong>Laser profilometry\u003c/strong> maps buckles, ovality and thinning.\u003c/li>\u003cli>\u003cstrong>Penetrant\u003c/strong> is mainly for the bare liner before winding, since cleaning residue out of a finished vessel is difficult.\u003c/li>\u003cli>\u003cstrong>Leak testing\u003c/strong> finds a through-crack but gives no warning before one.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "Requalification: three rule sets that are often mixed up",
+      "html": "\u003cp>The interval depends on where the vessel is used and what it was approved under. Three US examples show how far the answers can differ.\u003c/p>\u003ctable>\u003ccaption>Examples of US requirements. Always check the current text for your vessel.\u003c/caption>\u003cthead>\u003ctr>\u003cth>Situation\u003c/th>\u003cth>What the source says\u003c/th>\u003cth>Where to look\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Vehicle natural gas fuel container\u003c/td>\u003ctd>The label must call for visual inspection after an accident or fire, and at least every 36 months or 36,000 miles for vehicles up to 4,536 kg, or at least every 12 months for heavier ones. It must also carry a \"do not use after\" date.\u003c/td>\u003ctd>49 CFR 571.304\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Transport cylinder under a special permit\u003c/td>\u003ctd>The permit itself sets test type, interval, damage limits and life. One older permit used a five-year visual and proof test with a 15-year life.\u003c/td>\u003ctd>The permit number on the label\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Transport cylinder under a published specification\u003c/td>\u003ctd>Requalification must be done by an approved facility using the method listed for that specification.\u003c/td>\u003ctd>49 CFR 180.205\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>A vessel at a fixed site may fall under none of these and be ruled by the pressure equipment law of the state or country. Ask the authority in writing. A guessed interval is worse than none, because it looks official.\u003c/p>\u003ch3>Example: checking the dates\u003c/h3>\u003cp>A cylinder was made in June 2012 with a 15-year life and a five-year test. Tests were due by June 2017 and June 2022. Life ends in June 2027. If it is now December 2026, about six months remain, and a new five-year test would not extend the life date. Order the replacement instead. The dates are illustrative.\u003c/p>"
+    },
+    {
+      "heading": "What to do with each finding",
+      "html": "\u003col>\u003cli>\u003cstrong>Unknown impact, fire exposure or missing label:\u003c/strong> depressurise by the site procedure, tag it out, and hold it.\u003c/li>\u003cli>\u003cstrong>Damage inside the governing limits:\u003c/strong> record it with a photograph and scale. Seal exposed fibre only if the manufacturer allows a surface repair and names the resin.\u003c/li>\u003cli>\u003cstrong>Damage beyond the limits:\u003c/strong> condemn it as the rules require, make it unable to hold pressure, and keep the serial number on file.\u003c/li>\u003cli>\u003cstrong>Damage that has changed since last time:\u003c/strong> treat it as active, whatever its size, and refer it.\u003c/li>\u003c/ol>\u003cp>Structural repair of wound fibre is not a field job. A patch of new cloth does not replace a severed continuous strand. Whether a damaged vessel can be used at reduced pressure is a design question for the manufacturer or the owner’s engineer.\u003c/p>"
+    },
+    {
+      "heading": "Pressure is the hazard, even during the inspection",
+      "html": "\u003cp>Compressed gas stores a great deal more energy than water at the same pressure, so gas tests need distance, barriers and a written plan. Never tap, scrape or grind a pressurised wrap. Keep people away during the first refill after any inspection that moved or reworked the vessel. Oxygen vessels need oxygen-clean tools and no oil-based couplant or penetrant. Before looking inside, prove by test that the space is free of toxic and flammable gas.\u003c/p>"
+    },
+    {
+      "heading": "The record that makes the next inspection easier",
+      "html": "\u003cp>Keep one file per serial number for the life of the vessel. It should hold the label photograph, fill and cycle counts where they are known, every damage entry by grid cell and clock position, images with the load used, liner findings, test pressures, and who accepted the result against which document. A \u003ca href=\"/blog/managing-composite-inspection-data-in-erp\">note on managing composite inspection data\u003c/a> covers how to keep those fields searchable across a fleet.\u003c/p>\u003cp>Finish with a plain statement of what was not examined: the area under a fixed strap, the boss threads, or the liner behind a baffle. Say as well that no method used measures stress rupture life.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a COPV with a visible scratch stay in service?",
+      "a": "It depends on depth, length, direction and the limits for that design. Measure the scratch, compare it with the manufacturer’s manual or permit, and hold the vessel if fibre is cut and no limit is available."
+    },
+    {
+      "q": "Does passing a hydrostatic test prove the wrap is undamaged?",
+      "a": "No. It shows the vessel held that pressure on that day. Impact damage can survive one test and still shorten life, so a pressure test does not replace examination of the surface."
+    },
+    {
+      "q": "Why is ultrasound left out of the ASTM liner guide?",
+      "a": "The guide deals with liners that are generally thinner than 2.3 mm and with very small cracks. Eddy current, penetrant and profile measurement suit that geometry better."
+    },
+    {
+      "q": "Can the service life on the label be extended?",
+      "a": "Only by the route the regulator or permit allows. Some US permits have allowed life extension with acoustic emission testing and strict conditions. An inspection company cannot extend a life on its own authority."
+    },
+    {
+      "q": "What should happen after a vehicle accident?",
+      "a": "Have the fuel container inspected before it is used again. US rules require the label to say so for natural gas containers. Tell the inspector about fire, impact direction and any change in tank position."
+    },
+    {
+      "q": "Are Type 4 vessels easier to inspect because they do not rust?",
+      "a": "They avoid metal fatigue and corrosion in the liner, but the plastic can buckle, separate from the wrap or leak around the metal bosses. The overwrap needs exactly the same care."
+    }
+  ],
+  "related": [
+    "/techniques/shearography-on-composite-pressure-vessels",
+    "/methods",
+    "/industries-and-applications",
+    "/blog/managing-composite-inspection-data-in-erp"
+  ],
+  "references": [
+    {
+      "label": "ASTM E2981: examination of composite overwraps in filament-wound pressure vessels",
+      "url": "https://store.astm.org/e2981-21.html"
+    },
+    {
+      "label": "ASTM E2982: examination of thin-walled metallic liners in filament-wound pressure vessels",
+      "url": "https://store.astm.org/e2982-21.html"
+    },
+    {
+      "label": "NASA: nondestructive methods supporting COPV assessments (AIAA-2007-2324)",
+      "url": "https://ntrs.nasa.gov/api/citations/20070010588/downloads/20070010588.pdf"
+    },
+    {
+      "label": "49 CFR 571.304: compressed natural gas fuel container integrity",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.304"
+    },
+    {
+      "label": "49 CFR 180.205: requalification of specification cylinders",
+      "url": "https://www.law.cornell.edu/cfr/text/49/180.205"
+    },
+    {
+      "label": "PHMSA special permit SP 13957 (expired; example of permit-specific limits)",
+      "url": "https://www.phmsa.dot.gov/hazmat/documents/offer/SP13957.pdf/offerserver/SP13957"
+    }
+  ],
+  "modified": "2026-12-30"
+};
 
 export const metadata: Metadata = {
-  title: "Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches",
-  description: "Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches explained for aerospace composite QA — covering COPV inspection, common pitfalls, and th...",
-  keywords: ["COPV inspection","composite pressure vessel","COPV NDT","hydrogen storage vessel"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://composite-testing-hub.vercel.app/techniques/composite-overwrapped-pressure-vessel-copv-inspection" },
-  openGraph: {
-    title: "Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches",
-    description: "Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches explained for aerospace composite QA — covering COPV inspection, common pitfalls, and th...",
-    type: 'article',
-    url: "https://composite-testing-hub.vercel.app/techniques/composite-overwrapped-pressure-vessel-copv-inspection",
-    siteName: "Composite Testing Hub",
-    locale: 'en_US',
-    publishedTime: "2026-03-08T00:00:00.000Z",
-    modifiedTime: "2026-03-08T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://composite-testing-hub.vercel.app/techniques/composite-overwrapped-pressure-vessel-copv-inspection", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches",
-  "description": "Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches explained for aerospace composite QA — covering COPV inspection, common pitfalls, and th...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://composite-testing-hub.vercel.app"
-  },
-  "datePublished": "2026-03-08T00:00:00.000Z",
-  "dateModified": "2026-03-08T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://composite-testing-hub.vercel.app/techniques/composite-overwrapped-pressure-vessel-copv-inspection"
-  },
-  "keywords": "COPV inspection, composite pressure vessel, COPV NDT, hydrogen storage vessel"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/techniques" className="hover:underline">techniques</a>
-        <span> / </span>
-        <span>Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches</span>
-      </nav>
-      <h1>Composite Overwrapped Pressure Vessel (COPV) Inspection Approaches</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions aerospace composite QA, wind blade inspectors, motorsports QA need to make when working on composite NDT and testing. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of copv inspection that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any aerospace composite QA how often copv inspection drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most copv inspection programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Construction record</th><td>Which differences between the actual component and the reference sample matter to the review?</td></tr><tr><th>Access and surface</th><td>What areas cannot be examined as intended, and who reviews that limitation?</td></tr><tr><th>Damage question</th><td>What decision will the report support, and what is outside the examination scope?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to copv inspection usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible copv inspection report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of copv inspection should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize copv inspection in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-training-pengerang" rel="noopener">the ndt training pengerang training programme</a> to align their practice with what is already published in the wider community.</p><h3>How COPV inspection fits into the bigger picture</h3>
-<p>It is easy to study COPV inspection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place COPV inspection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iaea.org/topics/non-destructive-testing" rel="noopener nofollow">the IAEA non-destructive testing programme</a> to align their practice with what is already published in the wider community. For most aerospace composite QA the question is not "what is COPV inspection?" but "where does COPV inspection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in COPV inspection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on composite pressure vessel</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>hydrogen storage vessel engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in COPV inspection usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How composite pressure vessel fits into the bigger picture</h3>
-<p>It is easy to study composite pressure vessel as an isolated subject — most courses do exactly that — but the engineering value only appears when you place composite pressure vessel alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iaea.org/topics/non-destructive-testing" rel="noopener nofollow">the IAEA non-destructive testing programme</a> to align their practice with what is already published in the wider community. For most aerospace composite QA the question is not "what is composite pressure vessel?" but "where does composite pressure vessel sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in composite pressure vessel, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on Composite Testing Hub</h2>
-<ul>
-<li><a href="/techniques/sandwich-panel-honeycomb-core-defects-and-detection">CFRP Phased Array vs Thermography: Which Finds Disbonds Faster?</a></li>
-<li><a href="/techniques/wind-blade-trailing-edge-bond-line-inspection">Wind Blade Inspection: From Rope Access to Drones</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

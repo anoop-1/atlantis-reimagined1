@@ -1,103 +1,104 @@
 {
-  "site": "asset-integrity-hub",
-  "path": "/blog/measuring-asset-integrity-kpis-that-actually-matter",
-  "title": "Asset Integrity KPIs That Show Whether Risk Is Falling",
-  "description": "Ten asset integrity indicators with formulas, honest counting rules, worked examples for overdue and deferred work, and the measures to drop.",
-  "h1": "Asset integrity KPIs: what to count, how to count it and what to drop",
-  "summary": "Report a small set of asset integrity indicators that change a decision: high-risk inspections done on time, deferrals without technical approval, open findings past their date, operating limit exceedances not assessed, and leaks from corrosion or cracking. Count deferred work as not done, carry overdue items forward, and split every figure by risk so a good average cannot hide one dangerous item.",
-  "offer": "erp",
-  "handoff": "Outside help makes sense when the figures live in several spreadsheets and nobody trusts the totals. Ask for one register that holds due dates, deferrals, findings and approvals, so the indicators are counted from the work itself.",
-  "queries": [
-    "asset integrity KPIs",
-    "mechanical integrity metrics refinery",
-    "overdue inspection KPI calculation",
-    "leading and lagging integrity indicators"
-  ],
-  "related": [
-    "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
-    "/blog/turnaround-readiness-review-30-day-window",
-    "/blog/integrity-operating-windows-ow-best-practices-refineries"
-  ],
-  "references": [
-    {
-      "label": "CCPS: Process Safety Metrics, version 3.2 (PDF)",
-      "url": "https://www.aiche.org/sites/default/files/docs/pages/ccps_process_safety_metrics_-_v3.2.pdf"
-    },
-    {
-      "label": "HSE: Developing process safety indicators, HSG254 (PDF)",
-      "url": "https://books.hse.gov.uk/gempdf/hsg254.pdf"
-    },
-    {
-      "label": "40 CFR 68.73: mechanical integrity under the EPA risk management program",
-      "url": "https://www.law.cornell.edu/cfr/text/40/68.73"
-    },
-    {
-      "label": "California Title 8, section 5189.1: process safety management for petroleum refineries",
-      "url": "https://dir.ca.gov/title8/5189_1.html"
-    }
-  ],
-  "sections": [
-    {
-      "heading": "The five numbers to put in front of site leadership",
-      "html": "<p>You are the integrity manager with one slide in the monthly meeting. Use it for measures that make someone move people, money or a shutdown date. These five do that:</p><ol><li>High-risk inspections completed by their due date.</li><li>Inspections deferred, split into approved and not approved.</li><li>Findings open past the date set by the engineer or inspector.</li><li>Integrity operating limit exceedances with no written assessment.</li><li>Loss of containment from corrosion, cracking or other equipment damage, of any size.</li></ol><p>The first four look forward, because they show whether the controls are being applied. The fifth looks back, because it shows that a control failed. The UK Health and Safety Executive (HSE) uses the same split in its guide HSG254. Leading indicators check that key actions are being carried out as intended. Lagging indicators come from events, near misses included, that reveal a weakness.</p><p>Everything else can stay on the inspection department&rsquo;s own board.</p>"
-    },
-    {
-      "heading": "Count overdue inspections so they cannot disappear",
-      "html": "<p>On-time inspection is the most quoted figure and the easiest to bend. The Center for Chemical Process Safety (CCPS) gives a plain formula. Divide the safety-critical inspections due in the period and completed on time by all safety-critical inspections due in that period, then multiply by 100. Inspections missed in one period carry over to the next.</p><p>That carry-over rule matters, as two months of figures show.</p><table><caption>Example: the same month counted two ways (illustrative figures)</caption><thead><tr><th></th><th>January</th><th>February</th></tr></thead><tbody><tr><td>Newly due</td><td>200</td><td>150</td></tr><tr><td>Carried in from last month</td><td>0</td><td>12</td></tr><tr><td>Completed</td><td>188</td><td>153</td></tr><tr><td>Counted with carry-over</td><td>188 &divide; 200 = 94.0%</td><td>153 &divide; 162 = 94.4%</td></tr><tr><td>Counted without carry-over</td><td>94.0%</td><td>153 &divide; 150 = 102%</td></tr><tr><td>Still outstanding at month end</td><td>12</td><td>9</td></tr></tbody></table><p>A result above 100 percent is the sign of a broken denominator. More important is what sits in the 9. If they are nine utility air receivers, the plant has a planning problem. If one is a hydrofluoric acid line past its date, leadership should hear about that line by name.</p><p>So print the percentage, then list the outstanding high-risk items beneath it with days overdue. A list of three tag numbers gets more action than any percentage.</p>"
-    },
-    {
-      "heading": "Deferral is where good figures are manufactured",
-      "html": "<p>A deferral moves a due date after a technical review. An overdue item has no such review. Both mean the inspection did not happen when planned. Here is how removing deferrals from the count changes the message.</p><table><caption>Example: one quarter, 40 inspections planned (illustrative figures)</caption><thead><tr><th>Outcome</th><th>Number</th></tr></thead><tbody><tr><td>Done by the original date</td><td>30</td></tr><tr><td>Deferred</td><td>8</td></tr><tr><td>Overdue, no approval</td><td>2</td></tr><tr><td>Reported score with deferrals removed</td><td>30 &divide; 32 = 94%</td></tr><tr><td>Score against the original plan</td><td>30 &divide; 40 = 75%</td></tr></tbody></table><p>Report the 75 percent, and show the deferrals as their own line. Then test their quality. Ask how many carry a written basis, an approver outside the production line, interim controls and a new date. Ask how many are on their second deferral. Second deferrals deserve a separate count, because the first technical argument assumed the inspection would take place on the new date.</p><p>Legal duties vary by country and by equipment type. Some inspections cannot be moved by an internal decision. Check the jurisdiction before a deferral is even offered as an option.</p>"
-    },
-    {
-      "heading": "Ten indicators, with their formulas and their traps",
-      "html": "<table><caption>Integrity indicators worth calculating</caption><thead><tr><th>Indicator</th><th>How to count it</th><th>How it misleads</th></tr></thead><tbody><tr><td>High-risk inspections on time</td><td>Done by original date &divide; due including carry-over</td><td>Averaged with low-risk items</td></tr><tr><td>Overdue age</td><td>Days late, listed by item; report the oldest</td><td>Mean age falls when many new items become overdue</td></tr><tr><td>Unapproved deferrals</td><td>Items past date with no signed review</td><td>Reviews signed after the date</td></tr><tr><td>Findings past due</td><td>Open beyond target date &divide; all currently due</td><td>Target dates moved instead of met</td></tr><tr><td>Temporary repairs past date</td><td>Clamps, wraps and plugs beyond approved life</td><td>Repairs missing from the register; walk the unit once a year with the list in hand to find them</td></tr><tr><td>Limit exceedances not assessed</td><td>Exceedances with no written review after a set number of days</td><td>Limits widened to stop the count</td></tr><tr><td>Equipment run with a known deficiency</td><td>Time with safety-critical equipment in a failed state &divide; time in production</td><td>Failures nobody has declared</td></tr><tr><td>Unexpected damage found</td><td>Findings of a mechanism or rate the plan did not predict</td><td>Read as bad news, so people stop reporting it</td></tr><tr><td>Leaks from equipment damage</td><td>Every leak from corrosion, cracking or fatigue, by circuit</td><td>Only those above a reporting threshold</td></tr><tr><td>Relief devices failing the as-received test</td><td>Failed pre-test &divide; tested</td><td>Devices cleaned before the test</td></tr></tbody></table><p>Rows four and seven follow metrics that CCPS publishes for action items and for plant run with equipment in a failed state. The rest are site measures. Write your definition of each on one page and keep it fixed for a year. A trend is worthless if the rule changed in June.</p>"
-    },
-    {
-      "heading": "“Unexpected damage found” deserves more attention than it gets",
-      "html": "<p>Most integrity indicators measure activity. This one measures whether the plan understands the plant. Each time an inspection finds something, ask whether the inspection plan named that mechanism, at that place, at about that rate. Record yes or no.</p><p>Suppose a year of work produces 60 findings and 48 were predicted. The plan explained 80 percent of what was found. The other 12 are the most useful data the department owns. Sort them by cause: missing mechanism, wrong circuit, wrong rate, unknown material, or exposure outside the operating window. Each cause points to a different repair of the program.</p><p>Never set a target of zero here. A target of zero teaches inspectors to write &ldquo;as expected&rdquo;. Praise the report and fix the plan. The page on <a href=\"/blog/inspection-data-quality-when-it-quietly-fails-rbi\">data quality in RBI</a> covers the case where the surprise was in the records rather than in the steel.</p>"
-    },
-    {
-      "heading": "Small numbers jump about on their own",
-      "html": "<p>Sites react to leak counts as if each change had a cause. Often it is chance. Take a plant whose underlying average is four corrosion leaks a year. If leaks occur independently, simple probability says about 93 years in 100 would show anything from one to seven. A fall from five to three proves nothing. Neither does a rise from three to six.</p><ul><li>Plot a rolling 12-month count over several years, not this year against last year.</li><li>Investigate each leak on its own merits. Do not wait for a trend.</li><li>Add minor weeps and pinholes. They share the same causes and give a larger count to learn from.</li><li>State the exposure if it changed, such as a new unit starting up.</li></ul><p>The same caution applies to a percentage built on few items. Four out of five is 80 percent and five out of five is 100 percent. One vessel made the difference.</p><p>For groups with fewer than about twenty items, print the count beside the percentage, or use the count alone. &ldquo;Four of five heaters inspected; the vacuum heater is 40 days late&rdquo; is shorter than a chart and leaves no room for argument. Keep percentages for large groups such as relief devices or piping circuits, where one item cannot swing the result.</p>"
-    },
-    {
-      "heading": "Set tolerances and name the response in advance",
-      "html": "<p>An indicator without a trigger is decoration. HSG254 asks for a tolerance on each leading indicator, meaning the point at which a deviation is raised with senior management. It also says the management team sets that point, not the person who does the work.</p><table><caption>Example tolerances for discussion (illustrative, set your own)</caption><thead><tr><th>Indicator</th><th>Tolerance</th><th>If it is crossed</th></tr></thead><tbody><tr><td>Overdue, high-risk</td><td>Zero</td><td>Unit manager and integrity manager agree restriction, inspection or shutdown date the same day</td></tr><tr><td>Deferral without approval</td><td>Zero</td><td>Item returns to overdue; reported by tag</td></tr><tr><td>Findings past due</td><td>A small number, all low risk</td><td>Owner explains to the monthly meeting in person</td></tr><tr><td>Exceedance not assessed</td><td>None older than an agreed number of days</td><td>Corrosion engineer relieved of other work until cleared</td></tr><tr><td>Unexpected damage</td><td>No limit</td><td>Reason sorted and plan changed within the month</td></tr></tbody></table><p>A tolerance of zero has to be meant. If zero is broken every month and nothing follows, change the resources or change the number, and be open about which.</p>"
-    },
-    {
-      "heading": "Measures to retire",
-      "html": "<p>Drop the figures that reward volume. They fill a page and hide the point.</p><ul><li><strong>Thickness readings taken.</strong> Ten thousand readings on benign lines do not offset one missed injection point.</li><li><strong>Inspection cost per barrel.</strong> It improves when work is skipped.</li><li><strong>Average remaining life.</strong> Equipment fails at its worst point. Show the shortest lives and how certain they are.</li><li><strong>Percentage of equipment in the software.</strong> Useful during set-up, then finished.</li><li><strong>Training hours.</strong> Ask whether the technique was demonstrated on the damage expected.</li><li><strong>A single integrity score.</strong> Blending ten measures with weights lets a strong one cancel a dangerous one.</li></ul>"
-    },
-    {
-      "heading": "A monthly rhythm that takes little effort",
-      "html": "<p>Freeze the data on the same day each month. Let the inspection planner produce the counts and the integrity manager write three sentences: what moved, why, and what decision is wanted. Site leadership then answers that request in the meeting.</p><p>Once a quarter, pick five inspections marked complete and trace them. Look for the report, the date, the name of the person, the equipment identifier, a description of the work and the result. Those are the items the federal mechanical integrity rules in the United States expect in the record. If one of five cannot be found, the headline percentage is not worth presenting. Record the result of the trace beside the figure, so readers know how far to trust it.</p><p>Once a year, ask whether each indicator led to any decision. If it never did, stop reporting it. Replace it with a measure of whatever surprised the site during that year. California refineries have an extra reason to keep the method written down, because state rules require a program that tracks and documents process safety performance indicators.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "What is a good target for on-time inspection?",
-      "a": "For high-risk equipment, everything by its original date, with any miss reported by tag. For lower-risk work, set a tolerance that management will defend in public. Copying a figure from another company tells you little, because the counting rules for deferral and carry-over are rarely the same."
-    },
-    {
-      "q": "Are API RP 754 tiers enough for integrity reporting?",
-      "a": "They serve a different purpose. The tier system classifies process safety events and supports comparison across companies. Tier 3 and Tier 4 measures are chosen by the site and can include inspection results and overdue work. Use the tiers for events, and build the integrity set from the controls on your own equipment."
-    },
-    {
-      "q": "Should contractors be measured with the same indicators?",
-      "a": "Give them measures they control: reports delivered complete, readings repeated within tolerance, damage reported on the shift it was found, and rework. Whether an inspection happened on time usually depends on access, isolation and permits, which belong to the owner."
-    },
-    {
-      "q": "How do you stop people gaming the figures?",
-      "a": "Fix the definitions, keep original due dates visible, and sample completed work. Most of all, avoid linking pay to a single percentage. When a missed inspection harms the messenger, it turns into a deferral or a closed work order with no report."
-    },
-    {
-      "q": "How many indicators should a site report?",
-      "a": "About five to leadership and perhaps ten inside the department. If the meeting runs out of time before the third chart, there are too many. Rotate detail in and out, but keep the core set unchanged so that the trend stays readable."
-    },
-    {
-      "q": "Can software produce these automatically?",
-      "a": "It can count dates, statuses and approvals if people enter them as the work happens. It cannot judge whether a deferral argument was sound, or whether a finding was truly expected. Check a sample by hand before a new dashboard replaces the old report."
-    }
-  ]
+ "site": "asset-integrity-hub",
+ "path": "/blog/measuring-asset-integrity-kpis-that-actually-matter",
+ "title": "Asset Integrity KPIs That Show Whether Risk Is Falling",
+ "description": "Ten asset integrity indicators with formulas, honest counting rules, worked examples for overdue and deferred work, and the measures to drop.",
+ "h1": "Asset integrity KPIs: what to count, how to count it and what to drop",
+ "summary": "Report a small set of asset integrity indicators that change a decision: high-risk inspections done on time, deferrals without technical approval, open findings past their date, operating limit exceedances not assessed, and leaks from corrosion or cracking. Count deferred work as not done, carry overdue items forward, and split every figure by risk so a good average cannot hide one dangerous item.",
+ "offer": "erp",
+ "handoff": "Outside help makes sense when the figures live in several spreadsheets and nobody trusts the totals. Ask for one register that holds due dates, deferrals, findings and approvals, so the indicators are counted from the work itself.",
+ "queries": [
+  "asset integrity KPIs",
+  "mechanical integrity metrics refinery",
+  "overdue inspection KPI calculation",
+  "leading and lagging integrity indicators"
+ ],
+ "related": [
+  "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
+  "/blog/turnaround-readiness-review-30-day-window",
+  "/blog/integrity-operating-windows-ow-best-practices-refineries"
+ ],
+ "references": [
+  {
+   "label": "CCPS: Process Safety Metrics, version 3.2 (PDF)",
+   "url": "https://www.aiche.org/sites/default/files/docs/pages/ccps_process_safety_metrics_-_v3.2.pdf"
+  },
+  {
+   "label": "HSE: Developing process safety indicators, HSG254 (PDF)",
+   "url": "https://books.hse.gov.uk/gempdf/hsg254.pdf"
+  },
+  {
+   "label": "40 CFR 68.73: mechanical integrity under the EPA risk management program",
+   "url": "https://www.law.cornell.edu/cfr/text/40/68.73"
+  },
+  {
+   "label": "California Title 8, section 5189.1: process safety management for petroleum refineries",
+   "url": "https://dir.ca.gov/title8/5189_1.html"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The five numbers to put in front of site leadership",
+   "html": "<p>You are the integrity manager with one slide in the monthly meeting. Use it for measures that make someone move people, money or a shutdown date. These five do that:</p><ol><li>High-risk inspections completed by their due date.</li><li>Inspections deferred, split into approved and not approved.</li><li>Findings open past the date set by the engineer or inspector.</li><li>Integrity operating limit exceedances with no written assessment.</li><li>Loss of containment from corrosion, cracking or other equipment damage, of any size.</li></ol><p>The first four look forward, because they show whether the controls are being applied. The fifth looks back, because it shows that a control failed. The UK Health and Safety Executive (HSE) uses the same split in its guide HSG254. Leading indicators check that key actions are being carried out as intended. Lagging indicators come from events, near misses included, that reveal a weakness.</p><p>Everything else can stay on the inspection department&rsquo;s own board.</p>"
+  },
+  {
+   "heading": "Count overdue inspections so they cannot disappear",
+   "html": "<p>On-time inspection is the most quoted figure and the easiest to bend. The Center for Chemical Process Safety (CCPS) gives a plain formula. Divide the safety-critical inspections due in the period and completed on time by all safety-critical inspections due in that period, then multiply by 100. Inspections missed in one period carry over to the next.</p><p>That carry-over rule matters, as two months of figures show.</p><table><caption>Example: the same month counted two ways (illustrative figures)</caption><thead><tr><th></th><th>January</th><th>February</th></tr></thead><tbody><tr><td>Newly due</td><td>200</td><td>150</td></tr><tr><td>Carried in from last month</td><td>0</td><td>12</td></tr><tr><td>Completed</td><td>188</td><td>153</td></tr><tr><td>Counted with carry-over</td><td>188 &divide; 200 = 94.0%</td><td>153 &divide; 162 = 94.4%</td></tr><tr><td>Counted without carry-over</td><td>94.0%</td><td>153 &divide; 150 = 102%</td></tr><tr><td>Still outstanding at month end</td><td>12</td><td>9</td></tr></tbody></table><p>A result above 100 percent is the sign of a broken denominator. More important is what sits in the 9. If they are nine utility air receivers, the plant has a planning problem. If one is a hydrofluoric acid line past its date, leadership should hear about that line by name.</p><p>So print the percentage, then list the outstanding high-risk items beneath it with days overdue. A list of three tag numbers gets more action than any percentage.</p>"
+  },
+  {
+   "heading": "Deferral is where good figures are manufactured",
+   "html": "<p>A deferral moves a due date after a technical review. An overdue item has no such review. Both mean the inspection did not happen when planned. Here is how removing deferrals from the count changes the message.</p><table><caption>Example: one quarter, 40 inspections planned (illustrative figures)</caption><thead><tr><th>Outcome</th><th>Number</th></tr></thead><tbody><tr><td>Done by the original date</td><td>30</td></tr><tr><td>Deferred</td><td>8</td></tr><tr><td>Overdue, no approval</td><td>2</td></tr><tr><td>Reported score with deferrals removed</td><td>30 &divide; 32 = 94%</td></tr><tr><td>Score against the original plan</td><td>30 &divide; 40 = 75%</td></tr></tbody></table><p>Report the 75 percent, and show the deferrals as their own line. Then test their quality. Ask how many carry a written basis, an approver outside the production line, interim controls and a new date. Ask how many are on their second deferral. Second deferrals deserve a separate count, because the first technical argument assumed the inspection would take place on the new date.</p><p>Legal duties vary by country and by equipment type. Some inspections cannot be moved by an internal decision. Check the jurisdiction before a deferral is even offered as an option.</p>"
+  },
+  {
+   "heading": "Ten indicators, with their formulas and their traps",
+   "html": "<table><caption>Integrity indicators worth calculating</caption><thead><tr><th>Indicator</th><th>How to count it</th><th>How it misleads</th></tr></thead><tbody><tr><td>High-risk inspections on time</td><td>Done by original date &divide; due including carry-over</td><td>Averaged with low-risk items</td></tr><tr><td>Overdue age</td><td>Days late, listed by item; report the oldest</td><td>Mean age falls when many new items become overdue</td></tr><tr><td>Unapproved deferrals</td><td>Items past date with no signed review</td><td>Reviews signed after the date</td></tr><tr><td>Findings past due</td><td>Open beyond target date &divide; all currently due</td><td>Target dates moved instead of met</td></tr><tr><td>Temporary repairs past date</td><td>Clamps, wraps and plugs beyond approved life</td><td>Repairs missing from the register; walk the unit once a year with the list in hand to find them</td></tr><tr><td>Limit exceedances not assessed</td><td>Exceedances with no written review after a set number of days</td><td>Limits widened to stop the count</td></tr><tr><td>Equipment run with a known deficiency</td><td>Time with safety-critical equipment in a failed state &divide; time in production</td><td>Failures nobody has declared</td></tr><tr><td>Unexpected damage found</td><td>Findings of a mechanism or rate the plan did not predict</td><td>Read as bad news, so people stop reporting it</td></tr><tr><td>Leaks from equipment damage</td><td>Every leak from corrosion, cracking or fatigue, by circuit</td><td>Only those above a reporting threshold</td></tr><tr><td>Relief devices failing the as-received test</td><td>Failed pre-test &divide; tested</td><td>Devices cleaned before the test</td></tr></tbody></table><p>Rows four and seven follow metrics that CCPS publishes for action items and for plant run with equipment in a failed state. The rest are site measures. Write your definition of each on one page and keep it fixed for a year. A trend is worthless if the rule changed in June.</p>"
+  },
+  {
+   "heading": "“Unexpected damage found” deserves more attention than it gets",
+   "html": "<p>Most integrity indicators measure activity. This one measures whether the plan understands the plant. Each time an inspection finds something, ask whether the inspection plan named that mechanism, at that place, at about that rate. Record yes or no.</p><p>Suppose a year of work produces 60 findings and 48 were predicted. The plan explained 80 percent of what was found. The other 12 are the most useful data the department owns. Sort them by cause: missing mechanism, wrong circuit, wrong rate, unknown material, or exposure outside the operating window. Each cause points to a different repair of the program.</p><p>Never set a target of zero here. A target of zero teaches inspectors to write &ldquo;as expected&rdquo;. Praise the report and fix the plan. The page on <a href=\"/blog/inspection-data-quality-when-it-quietly-fails-rbi\">data quality in RBI</a> covers the case where the surprise was in the records rather than in the steel.</p>"
+  },
+  {
+   "heading": "Small numbers jump about on their own",
+   "html": "<p>Sites react to leak counts as if each change had a cause. Often it is chance. Take a plant whose underlying average is four corrosion leaks a year. If leaks occur independently, simple probability says about 93 years in 100 would show anything from one to seven. A fall from five to three proves nothing. Neither does a rise from three to six.</p><ul><li>Plot a rolling 12-month count over several years, not this year against last year.</li><li>Investigate each leak on its own merits. Do not wait for a trend.</li><li>Add minor weeps and pinholes. They share the same causes and give a larger count to learn from.</li><li>State the exposure if it changed, such as a new unit starting up.</li></ul><p>The same caution applies to a percentage built on few items. Four out of five is 80 percent and five out of five is 100 percent. One vessel made the difference.</p><p>For groups with fewer than about twenty items, print the count beside the percentage, or use the count alone. &ldquo;Four of five heaters inspected; the vacuum heater is 40 days late&rdquo; is shorter than a chart and leaves no room for argument. Keep percentages for large groups such as relief devices or piping circuits, where one item cannot swing the result.</p>"
+  },
+  {
+   "heading": "Set tolerances and name the response in advance",
+   "html": "<p>An indicator without a trigger is decoration. HSG254 asks for a tolerance on each leading indicator, meaning the point at which a deviation is raised with senior management. It also says the management team sets that point, not the person who does the work.</p><table><caption>Example tolerances for discussion (illustrative, set your own)</caption><thead><tr><th>Indicator</th><th>Tolerance</th><th>If it is crossed</th></tr></thead><tbody><tr><td>Overdue, high-risk</td><td>Zero</td><td>Unit manager and integrity manager agree restriction, inspection or shutdown date the same day</td></tr><tr><td>Deferral without approval</td><td>Zero</td><td>Item returns to overdue; reported by tag</td></tr><tr><td>Findings past due</td><td>A small number, all low risk</td><td>Owner explains to the monthly meeting in person</td></tr><tr><td>Exceedance not assessed</td><td>None older than an agreed number of days</td><td>Corrosion engineer relieved of other work until cleared</td></tr><tr><td>Unexpected damage</td><td>No limit</td><td>Reason sorted and plan changed within the month</td></tr></tbody></table><p>A tolerance of zero has to be meant. If zero is broken every month and nothing follows, change the resources or change the number, and be open about which.</p>"
+  },
+  {
+   "heading": "Measures to retire",
+   "html": "<p>Drop the figures that reward volume. They fill a page and hide the point.</p><ul><li><strong>Thickness readings taken.</strong> Ten thousand readings on benign lines do not offset one missed injection point.</li><li><strong>Inspection cost per barrel.</strong> It improves when work is skipped.</li><li><strong>Average remaining life.</strong> Equipment fails at its worst point. Show the shortest lives and how certain they are.</li><li><strong>Percentage of equipment in the software.</strong> Useful during set-up, then finished.</li><li><strong>Training hours.</strong> Ask whether the technique was demonstrated on the damage expected.</li><li><strong>A single integrity score.</strong> Blending ten measures with weights lets a strong one cancel a dangerous one.</li></ul>"
+  },
+  {
+   "heading": "A monthly rhythm that takes little effort",
+   "html": "<p>Freeze the data on the same day each month. Let the inspection planner produce the counts and the integrity manager write three sentences: what moved, why, and what decision is wanted. Site leadership then answers that request in the meeting.</p><p>Once a quarter, pick five inspections marked complete and trace them. Look for the report, the date, the name of the person, the equipment identifier, a description of the work and the result. Those are the items the federal mechanical integrity rules in the United States expect in the record. If one of five cannot be found, the headline percentage is not worth presenting. Record the result of the trace beside the figure, so readers know how far to trust it.</p><p>Once a year, ask whether each indicator led to any decision. If it never did, stop reporting it. Replace it with a measure of whatever surprised the site during that year. California refineries have an extra reason to keep the method written down, because state rules require a program that tracks and documents process safety performance indicators.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a good target for on-time inspection?",
+   "a": "For high-risk equipment, everything by its original date, with any miss reported by tag. For lower-risk work, set a tolerance that management will defend in public. Copying a figure from another company tells you little, because the counting rules for deferral and carry-over are rarely the same."
+  },
+  {
+   "q": "Are API RP 754 tiers enough for integrity reporting?",
+   "a": "They serve a different purpose. The tier system classifies process safety events and supports comparison across companies. API describes Tier 3 and Tier 4 indicators as specific to each facility and meant for internal use, so a site can place inspection results and overdue work there. Use the tiers for events, and build the integrity set from the controls on your own equipment."
+  },
+  {
+   "q": "Should contractors be measured with the same indicators?",
+   "a": "Give them measures they control: reports delivered complete, readings repeated within tolerance, damage reported on the shift it was found, and rework. Whether an inspection happened on time usually depends on access, isolation and permits, which belong to the owner."
+  },
+  {
+   "q": "How do you stop people gaming the figures?",
+   "a": "Fix the definitions, keep original due dates visible, and sample completed work. Most of all, avoid linking pay to a single percentage. When a missed inspection harms the messenger, it turns into a deferral or a closed work order with no report."
+  },
+  {
+   "q": "How many indicators should a site report?",
+   "a": "About five to leadership and perhaps ten inside the department. If the meeting runs out of time before the third chart, there are too many. Rotate detail in and out, but keep the core set unchanged so that the trend stays readable."
+  },
+  {
+   "q": "Can software produce these automatically?",
+   "a": "It can count dates, statuses and approvals if people enter them as the work happens. It cannot judge whether a deferral argument was sound, or whether a finding was truly expected. Check a sample by hand before a new dashboard replaces the old report."
+  }
+ ],
+ "reviewed": "2026-12-30"
 }

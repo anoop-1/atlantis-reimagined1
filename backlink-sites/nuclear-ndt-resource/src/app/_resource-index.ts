@@ -17,12 +17,12 @@ export const resources = [
   },
   {
     "href": "/techniques/asme-section-xi-isi-program-essentials",
-    "title": "ASME Section XI ISI Program Essentials for Class 1 Components",
+    "title": "ASME Section XI ISI program essentials: from code of record to a closed Class 1 outage scope",
     "group": "Subject resources"
   },
   {
     "href": "/techniques/asme-section-xi-iwe-iwl-containment-inspection",
-    "title": "ASME Section XI IWE/IWL Containment Inspection: A Field Walkthrough",
+    "title": "ASME Section XI IWE and IWL containment inspection: a walkdown guide for the responsible engineer",
     "group": "Subject resources"
   },
   {
@@ -42,7 +42,7 @@ export const resources = [
   },
   {
     "href": "/techniques/phased-array-qualification-for-nuclear-applications",
-    "title": "PDI PAUT Procedure Qualification: A Deep Dive for 2026 Programs",
+    "title": "Phased array qualification for nuclear welds: performance demonstration, practice blocks and sizing error",
     "group": "Subject resources"
   },
   {
@@ -52,7 +52,7 @@ export const resources = [
   },
   {
     "href": "/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification",
-    "title": "Reactor Vessel Head Penetration Inspection: PDI Qualification Explained",
+    "title": "Reactor vessel head penetration inspection: exams, coverage and what qualification really means",
     "group": "Subject resources"
   },
   {
@@ -62,7 +62,7 @@ export const resources = [
   },
   {
     "href": "/techniques/steam-generator-tube-inspection-eddy-current-strategies",
-    "title": "Steam Generator Tube Inspection: Eddy Current Strategies for PWR Plants",
+    "title": "Steam generator tube inspection: building an eddy current strategy for a PWR outage",
     "group": "Subject resources"
   },
   {

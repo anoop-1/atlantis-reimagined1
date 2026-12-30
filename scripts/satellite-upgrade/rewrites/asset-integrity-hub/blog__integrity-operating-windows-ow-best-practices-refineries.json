@@ -1,111 +1,112 @@
 {
-  "site": "asset-integrity-hub",
-  "path": "/blog/integrity-operating-windows-ow-best-practices-refineries",
-  "title": "Integrity Operating Windows: Setting Limits Refineries Use",
-  "description": "How to choose integrity operating windows for a refining unit, set critical, standard and informational levels, work out response times and act on exceedances.",
-  "h1": "Integrity operating windows: choosing, setting and acting on the limits",
-  "summary": "An integrity operating window, or IOW, is a limit on a process variable that keeps equipment from degrading faster than the inspection plan assumes. Pick only variables that drive a known damage mechanism, give each limit a level and a response time, and send every exceedance to the person who owns the inspection plan, not just to the control room log.",
-  "offer": "inspection",
-  "handoff": "An outside inspection team helps when an exceedance calls for a prompt check at the exposed location, for example close-grid ultrasonic thickness readings downstream of a failed wash-water supply. Give them the exposed circuit, the likely damage and the last readings.",
-  "queries": [
-    "integrity operating window examples refinery",
-    "API 584 critical standard informational limits",
-    "IOW exceedance response",
-    "how to set integrity operating windows"
-  ],
-  "related": [
-    "/blog/damage-mechanism-review-dmr-step-by-step",
-    "/blog/measuring-asset-integrity-kpis-that-actually-matter",
-    "/digital-twins/oil-gas"
-  ],
-  "references": [
-    {
-      "label": "API: Recommended Practice 584, second edition",
-      "url": "https://www.api.org/products-and-services/standards/important-standards-announcements/rp584"
-    },
-    {
-      "label": "Inspenet: integrity operating windows and the API RP 584 levels",
-      "url": "https://inspenet.com/en/articles/asset-integrity-integrity-operation/"
-    },
-    {
-      "label": "AFPM Q&A: ammonium salts, wash water and API 932-B in hydroprocessing effluent systems",
-      "url": "https://afpm.org/print/pdf/node/43082"
-    },
-    {
-      "label": "OSHA: 29 CFR 1910.119, process safety management of highly hazardous chemicals",
-      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
-    },
-    {
-      "label": "API: Mechanical Integrity Booklet, 2025 (PDF)",
-      "url": "https://www.api.org/-/media/MISG/Mechanical-Integrity-Booklet_2025.pdf"
-    }
-  ],
-  "sections": [
-    {
-      "heading": "The short answer: link three things",
-      "html": "<p>This guide is for the process or corrosion engineer who owns the IOW list for a unit. A window works when it joins a process variable, a damage mechanism and an inspection interval. Take away any one and it stops being useful.</p><ul><li>No mechanism: the limit is a product quality or efficiency target. Leave it in the process book.</li><li>No measurable variable: the operator cannot act. Find a surrogate or a sample point.</li><li>No tie to inspection: an exceedance is logged and forgotten, while the next inspection date stays where it was.</li></ul><p>API RP 584 is the reference for the subject. Its second edition is listed with a December 2021 date. It does not hand you a finished list for your unit, so copying another site&rsquo;s table is a poor start.</p>"
-    },
-    {
-      "heading": "How an IOW differs from the other limits on the screen",
-      "html": "<p>A refinery already has design limits, relief settings, safe operating limits, alarms and targets. An IOW often sits inside them. Running at 20 &deg;C below the design temperature can be perfectly safe today and still double the rate of attack over a year.</p><table><caption>Limits that are often confused</caption><thead><tr><th>Limit</th><th>Question it answers</th><th>Time scale</th><th>Who reacts first</th></tr></thead><tbody><tr><td>Design pressure or temperature</td><td>Is the equipment being used as it was built to be used?</td><td>Immediate</td><td>Operator and engineer</td></tr><tr><td>Safe operating limit</td><td>What happens if this deviates, and how is it corrected?</td><td>Minutes to hours</td><td>Operator</td></tr><tr><td>Integrity operating window</td><td>Is damage running faster than the plan assumes?</td><td>Hours to months</td><td>Operator for urgent levels; specialist for the rest</td></tr><tr><td>Economic or quality target</td><td>Is the product right and the unit efficient?</td><td>Shift to month</td><td>Process engineer</td></tr></tbody></table><p>Safe upper and lower limits, and an evaluation of the consequences of deviation, are part of the process safety information that OSHA requires for covered processes. Where an integrity limit is also a safe limit, show it in one place only. Two documents with two numbers will drift apart.</p>"
-    },
-    {
-      "heading": "Three levels, and how to pick one",
-      "html": "<p>RP 584 is commonly summarized with three levels. The difference is how quickly somebody must do something.</p><table><caption>Choosing the level</caption><thead><tr><th>Level</th><th>Meaning</th><th>Response</th><th>Illustration</th></tr></thead><tbody><tr><td>Critical</td><td>Exceeding it could damage equipment quickly</td><td>Predetermined operator action, at once</td><td>Tube metal temperature on a fired heater moving into a range where life is short</td></tr><tr><td>Standard</td><td>Exceeding it for a stated period speeds up damage or starts a new mechanism</td><td>Planned action within a stated time; specialist told</td><td>Loss of wash-water flow ahead of an effluent air cooler</td></tr><tr><td>Informational</td><td>A slow trend that specialists use to predict condition</td><td>Reviewed on a routine; no operator action</td><td>Slow rise in iron content of overhead water</td></tr></tbody></table><p>The team that manages the windows has to agree the response times. Do not let the level be set by how annoying the alarm would be. Ask instead: if nobody notices until the monthly meeting, how much metal or life has gone?</p><p>Keep the critical list short. An operator with 60 critical integrity limits has none. If the response is &ldquo;call the corrosion engineer in the morning&rdquo;, the limit is not critical.</p>"
-    },
-    {
-      "heading": "Working out a response time from the damage rate",
-      "html": "<p>Response time can be calculated, at least roughly. Start with the wall loss the plan can absorb before the next inspection, then compare it with the rate expected outside the window.</p><table><caption>Example: what a 30-day overhead pH excursion costs (illustrative figures)</caption><thead><tr><th>Quantity</th><th>Value</th></tr></thead><tbody><tr><td>Rate inside the window</td><td>0.10 mm per year</td></tr><tr><td>Estimated rate outside the window</td><td>2.5 mm per year</td></tr><tr><td>Duration of the excursion</td><td>30 days</td></tr><tr><td>Metal lost</td><td>2.5 &times; 30 &divide; 365 = 0.21 mm</td></tr><tr><td>Equivalent time at the normal rate</td><td>0.21 &divide; 0.10 = about two years</td></tr></tbody></table><p>One month used up two years of planned loss. If the interval assumed 0.10 mm per year, it is now wrong, although nothing leaked and nobody had an incident to report. If the team will tolerate no more than 0.05 mm of extra loss, the time allowed is 0.05 &divide; 2.5 &times; 365, or about 7 days. That gives you a defensible response time.</p><p>The weak figure is the outside-window rate. Treat it as a range and use the pessimistic end. For cracking there may be no usable rate at all. In that case the response should be immediate correction plus an inspection for cracks, not a sum.</p>"
-    },
-    {
-      "heading": "Worked window: ammonium bisulfide in a hydrotreater effluent",
-      "html": "<p>Nitrogen and sulfur in the feed become ammonia and hydrogen sulfide in the reactor. On cooling they combine as ammonium bisulfide. Water is injected to dissolve the salt. Too little water leaves a strong, corrosive solution in the air cooler.</p><p>An AFPM technical panel gives the rule of thumb for carbon steel systems: keep the salt at or below about 4 percent by weight in the cold separator water, and keep tube velocity below 20 feet per second. Treat these as panel guidance and not as a code limit. Your own limit must come from the current API RP 932-B, your metallurgy and your specialist.</p><table><caption>Example: wash water needed to hold 4 percent (illustrative figures)</caption><thead><tr><th>Step</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Nitrogen converted to ammonia</td><td>Assumed</td><td>200 kg/h</td></tr><tr><td>Bisulfide formed, with enough hydrogen sulfide</td><td>200 &times; 51.1 &divide; 14.0</td><td>730 kg/h</td></tr><tr><td>Total solution at 4 percent</td><td>730 &divide; 0.04</td><td>18,250 kg/h</td></tr><tr><td>Water required</td><td>18,250 &minus; 730</td><td>17,520 kg/h</td></tr><tr><td>Strength if water falls to 15,000 kg/h</td><td>730 &divide; 15,730</td><td>4.6 percent</td></tr></tbody></table><p>This tells you which tags matter. Water flow alone is not enough, because a high-nitrogen feed at the same water rate breaks the limit. The window needs feed nitrogen, feed rate and water flow, confirmed by a separator water sample. It should also cover water quality. The panel advises wash water low in oxygen and chloride.</p><p>The sum also ignores uneven flow. If one air cooler bank gets half its share of water, the average looks fine while that bank corrodes.</p>"
-    },
-    {
-      "heading": "Candidate windows by unit",
-      "html": "<p>Use the list as a set of prompts. Every number is left out on purpose, because it depends on your materials and chemistry.</p><table><caption>Starting points for a refinery list</caption><thead><tr><th>Area</th><th>Variables to consider</th><th>Mechanism behind them</th></tr></thead><tbody><tr><td>Crude unit overhead</td><td>Water pH, chloride, iron, wash and inhibitor flow, tower top temperature against salt point</td><td>Hydrochloric acid corrosion, salt deposits</td></tr><tr><td>Hot crude and vacuum circuits</td><td>Metal temperature, total sulfur, acid number, velocity</td><td>Sulfidation, naphthenic acid corrosion</td></tr><tr><td>Reactor feed and effluent, hot end</td><td>Temperature, hydrogen partial pressure</td><td>High-temperature hydrogen attack</td></tr><tr><td>Amine unit</td><td>Rich and lean loading, heat-stable salts, reboiler temperature, line velocity</td><td>Amine corrosion and cracking</td></tr><tr><td>Sour water stripper overhead</td><td>Reflux strength, velocity, temperature</td><td>Ammonium bisulfide corrosion</td></tr><tr><td>Fired heaters</td><td>Tube metal temperature, firing balance, pass flow</td><td>Creep, coking, oxidation</td></tr></tbody></table><p>A completed <a href=\"/blog/damage-mechanism-review-dmr-step-by-step\">damage mechanism review</a> should supply this list for your unit. If it does not exist, start there. Windows written without it tend to follow whatever instruments happen to be installed.</p>"
-    },
-    {
-      "heading": "What to do on the day a limit is broken",
-      "html": "<p>Write the reaction before you need it. For each window, a single card should name the action, the time allowed, the person told and the follow-up check.</p><ol><li>Confirm the reading. Check the instrument, the sample or a second tag. Do not assume a bad signal because the news is unwelcome.</li><li>Bring the variable back, using the action on the card.</li><li>Record start, end, peak value and average value outside the limit.</li><li>List the circuits exposed, including bypasses.</li><li>Estimate the metal or life used, with the assumption stated.</li><li>Decide whether to inspect, where, by what method and by when.</li><li>Update the interval or record why it stands.</li><li>Look for the cause. A third repeat means the limit, the equipment or the feed plan is wrong.</li></ol><p>Step seven is the one most often missed. The authorized inspector and the RBI analyst should see the exceedance record without asking for it.</p>"
-    },
-    {
-      "heading": "Mistakes that empty the program of value",
-      "html": "<ul><li><strong>Limits set to match present operation.</strong> The unit runs hot, so the window is widened. That is a change to the inspection basis and needs a management of change review.</li><li><strong>Averages.</strong> A daily mean hides four bad hours each night. Store the time above the limit.</li><li><strong>A thermocouple in the wrong place.</strong> A reading in the bulk stream does not show a cold wall where salt settles.</li><li><strong>Monthly samples for a fast mechanism.</strong> If damage takes days, a sample every 30 days is history, not control.</li><li><strong>Alarms without a reason.</strong> Operators respect a limit when the display says what it protects.</li><li><strong>No route for good news.</strong> A year of clean operation, with readings to match, is evidence that may support the planned interval.</li></ul><p>Software can count exceedances and total the hours. It cannot tell whether the corrosion rate typed in for the out-of-window condition was sensible. That rate is an engineering input with a name against it.</p>"
-    },
-    {
-      "heading": "Changing a limit without losing the reasoning",
-      "html": "<p>Sooner or later production will ask for a wider window. The request may be sound. Handle it as a change to the inspection basis, and answer five points in writing before the number moves.</p><ol><li>Which mechanism does this limit control, and which circuits share it?</li><li>What rate or probability of cracking is expected at the new value, and where does that figure come from?</li><li>Which existing inspection results support it?</li><li>Which intervals, monitoring points and risk rankings change as a result?</li><li>What reading, at what date, would show that the decision was wrong?</li></ol><p>The fifth answer is the most valuable, because it turns an opinion into a test. Give a trial period an end date, and return to the old limit if nobody has collected the evidence by then.</p>"
-    },
-    {
-      "heading": "Reviewing the list",
-      "html": "<p>Go through the windows once a year with operations, and whenever feed, catalyst, metallurgy or chemistry changes. Ask for three numbers: windows never exceeded, windows exceeded every month, and exceedances with no recorded assessment. The first group may hold dead limits. The second may be set wrongly. The third shows whether anyone uses the system. The page on <a href=\"/blog/measuring-asset-integrity-kpis-that-actually-matter\">integrity indicators</a> shows how to report them.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "How many IOWs should a refinery unit have?",
-      "a": "Enough to cover each mechanism that depends on operation, and no more. Start from the mechanism table, not from the tag list. A handful of critical limits and a longer set of standard and informational ones is a workable shape. If operators cannot say what a limit protects, remove it or explain it."
-    },
-    {
-      "q": "Does OSHA require integrity operating windows by name?",
-      "a": "The federal process safety standard does not use the term. It does require safe limits and consequences of deviation in the process safety information, and operating limits in the operating procedures. RP 584 is one recognized way to handle limits that affect equipment condition. State rules can go further."
-    },
-    {
-      "q": "Who owns the IOW list?",
-      "a": "One named person, usually the corrosion or process engineer for the unit. Operations owns the response to urgent limits. Inspection owns the reaction in the inspection plan. Changing any limit should pass through management of change with all three involved."
-    },
-    {
-      "q": "Can an IOW replace thickness readings?",
-      "a": "No. A window controls the assumed cause of damage, while a reading shows the effect. If the readings and the windows disagree, believe the metal first and look for an exposure or a mechanism that the list left out."
-    },
-    {
-      "q": "Should a short exceedance always trigger an inspection?",
-      "a": "Not always. Estimate what it used up. A brief excursion above a standard thinning limit may cost very little. For a mechanism that cracks steel, even a short exposure can justify an inspection at the next chance. Record the reasoning either way."
-    },
-    {
-      "q": "What if the variable cannot be measured online?",
-      "a": "Use a laboratory sample, a calculated tag or a related variable, and state the uncertainty. Set the sampling frequency from the speed of damage. If no measure is practical, treat the condition as present and let inspection carry the load."
-    }
-  ]
+ "site": "asset-integrity-hub",
+ "path": "/blog/integrity-operating-windows-ow-best-practices-refineries",
+ "title": "Integrity Operating Windows: Setting Limits Refineries Use",
+ "description": "How to choose integrity operating windows for a refining unit, set critical, standard and informational levels, work out response times and act on exceedances.",
+ "h1": "Integrity operating windows: choosing, setting and acting on the limits",
+ "summary": "An integrity operating window, or IOW, is a limit on a process variable that keeps equipment from degrading faster than the inspection plan assumes. Pick only variables that drive a known damage mechanism, give each limit a level and a response time, and send every exceedance to the person who owns the inspection plan, not just to the control room log.",
+ "offer": "inspection",
+ "handoff": "An outside inspection team helps when an exceedance calls for a prompt check at the exposed location, for example close-grid ultrasonic thickness readings downstream of a failed wash-water supply. Give them the exposed circuit, the likely damage and the last readings.",
+ "queries": [
+  "integrity operating window examples refinery",
+  "API 584 critical standard informational limits",
+  "IOW exceedance response",
+  "how to set integrity operating windows"
+ ],
+ "related": [
+  "/blog/damage-mechanism-review-dmr-step-by-step",
+  "/blog/measuring-asset-integrity-kpis-that-actually-matter",
+  "/digital-twins/oil-gas"
+ ],
+ "references": [
+  {
+   "label": "API: Recommended Practice 584, second edition",
+   "url": "https://www.api.org/products-and-services/standards/important-standards-announcements/rp584"
+  },
+  {
+   "label": "Inspenet: integrity operating windows and the API RP 584 levels",
+   "url": "https://inspenet.com/en/articles/asset-integrity-integrity-operation/"
+  },
+  {
+   "label": "AFPM Q&A: ammonium salts, wash water and API 932-B in hydroprocessing effluent systems",
+   "url": "https://afpm.org/print/pdf/node/43082"
+  },
+  {
+   "label": "OSHA: 29 CFR 1910.119, process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "label": "API: Mechanical Integrity Booklet, 2025 (PDF)",
+   "url": "https://www.api.org/-/media/MISG/Mechanical-Integrity-Booklet_2025.pdf"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The short answer: link three things",
+   "html": "<p>This guide is for the process or corrosion engineer who owns the IOW list for a unit. A window works when it joins a process variable, a damage mechanism and an inspection interval. Take away any one and it stops being useful.</p><ul><li>No mechanism: the limit is a product quality or efficiency target. Leave it in the process book.</li><li>No measurable variable: the operator cannot act. Find a surrogate or a sample point.</li><li>No tie to inspection: an exceedance is logged and forgotten, while the next inspection date stays where it was.</li></ul><p>API RP 584 is the reference for the subject. Its second edition is listed with a December 2021 date. It does not hand you a finished list for your unit, so copying another site&rsquo;s table is a poor start.</p>"
+  },
+  {
+   "heading": "How an IOW differs from the other limits on the screen",
+   "html": "<p>A refinery already has design limits, relief settings, safe operating limits, alarms and targets. An IOW often sits inside them. Running at 20 &deg;C below the design temperature can be perfectly safe today and still double the rate of attack over a year.</p><table><caption>Limits that are often confused</caption><thead><tr><th>Limit</th><th>Question it answers</th><th>Time scale</th><th>Who reacts first</th></tr></thead><tbody><tr><td>Design pressure or temperature</td><td>Is the equipment being used as it was built to be used?</td><td>Immediate</td><td>Operator and engineer</td></tr><tr><td>Safe operating limit</td><td>What happens if this deviates, and how is it corrected?</td><td>Minutes to hours</td><td>Operator</td></tr><tr><td>Integrity operating window</td><td>Is damage running faster than the plan assumes?</td><td>Hours to months</td><td>Operator for urgent levels; specialist for the rest</td></tr><tr><td>Economic or quality target</td><td>Is the product right and the unit efficient?</td><td>Shift to month</td><td>Process engineer</td></tr></tbody></table><p>Safe upper and lower limits, and an evaluation of the consequences of deviation, are part of the process safety information that OSHA requires for covered processes. Where an integrity limit is also a safe limit, show it in one place only. Two documents with two numbers will drift apart.</p>"
+  },
+  {
+   "heading": "Three levels, and how to pick one",
+   "html": "<p>RP 584 is commonly summarized with three levels. The difference is how quickly somebody must do something.</p><table><caption>Choosing the level</caption><thead><tr><th>Level</th><th>Meaning</th><th>Response</th><th>Illustration</th></tr></thead><tbody><tr><td>Critical</td><td>Exceeding it could damage equipment quickly</td><td>Predetermined operator action, at once</td><td>Tube metal temperature on a fired heater moving into a range where life is short</td></tr><tr><td>Standard</td><td>Exceeding it for a stated period speeds up damage or starts a new mechanism</td><td>Planned action within a stated time; specialist told</td><td>Loss of wash-water flow ahead of an effluent air cooler</td></tr><tr><td>Informational</td><td>A slow trend that specialists use to predict condition</td><td>Reviewed on a routine; no operator action</td><td>Slow rise in iron content of overhead water</td></tr></tbody></table><p>The team that manages the windows has to agree the response times. Do not let the level be set by how annoying the alarm would be. Ask instead: if nobody notices until the monthly meeting, how much metal or life has gone?</p><p>Keep the critical list short. An operator with 60 critical integrity limits has none. If the response is &ldquo;call the corrosion engineer in the morning&rdquo;, the limit is not critical.</p>"
+  },
+  {
+   "heading": "Working out a response time from the damage rate",
+   "html": "<p>Response time can be calculated, at least roughly. Start with the wall loss the plan can absorb before the next inspection, then compare it with the rate expected outside the window.</p><table><caption>Example: what a 30-day overhead pH excursion costs (illustrative figures)</caption><thead><tr><th>Quantity</th><th>Value</th></tr></thead><tbody><tr><td>Rate inside the window</td><td>0.10 mm per year</td></tr><tr><td>Estimated rate outside the window</td><td>2.5 mm per year</td></tr><tr><td>Duration of the excursion</td><td>30 days</td></tr><tr><td>Metal lost</td><td>2.5 &times; 30 &divide; 365 = 0.21 mm</td></tr><tr><td>Equivalent time at the normal rate</td><td>0.21 &divide; 0.10 = about two years</td></tr></tbody></table><p>One month used up two years of planned loss. If the interval assumed 0.10 mm per year, it is now wrong, although nothing leaked and nobody had an incident to report. If the team will tolerate no more than 0.05 mm of extra loss, the time allowed is 0.05 &divide; 2.5 &times; 365, or about 7 days. That gives you a defensible response time.</p><p>The weak figure is the outside-window rate. Treat it as a range and use the pessimistic end. For cracking there may be no usable rate at all. In that case the response should be immediate correction plus an inspection for cracks, not a sum.</p>"
+  },
+  {
+   "heading": "Worked window: ammonium bisulfide in a hydrotreater effluent",
+   "html": "<p>Nitrogen and sulfur in the feed become ammonia and hydrogen sulfide in the reactor. On cooling they combine as ammonium bisulfide. Water is injected to dissolve the salt. Too little water leaves a strong, corrosive solution in the air cooler.</p><p>An AFPM technical panel gives the rule of thumb for carbon steel systems: keep the salt at or below about 4 percent by weight in the cold separator water, and keep tube velocity below 20 feet per second. Treat these as panel guidance and not as a code limit. Your own limit must come from the current API RP 932-B, your metallurgy and your specialist.</p><table><caption>Example: wash water needed to hold 4 percent (illustrative figures)</caption><thead><tr><th>Step</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Nitrogen converted to ammonia</td><td>Assumed</td><td>200 kg/h</td></tr><tr><td>Bisulfide formed, with enough hydrogen sulfide</td><td>200 &times; 51.1 &divide; 14.0</td><td>730 kg/h</td></tr><tr><td>Total solution at 4 percent</td><td>730 &divide; 0.04</td><td>18,250 kg/h</td></tr><tr><td>Water required</td><td>18,250 &minus; 730</td><td>17,520 kg/h</td></tr><tr><td>Strength if water falls to 15,000 kg/h</td><td>730 &divide; 15,730</td><td>4.6 percent</td></tr></tbody></table><p>This tells you which tags matter. Water flow alone is not enough, because a high-nitrogen feed at the same water rate breaks the limit. The window needs feed nitrogen, feed rate and water flow, confirmed by a separator water sample. It should also cover water quality. The panel advises wash water free of dissolved oxygen and chloride.</p><p>The sum also ignores uneven flow. If one air cooler bank gets half its share of water, the average looks fine while that bank corrodes.</p>"
+  },
+  {
+   "heading": "Candidate windows by unit",
+   "html": "<p>Use the list as a set of prompts. Every number is left out on purpose, because it depends on your materials and chemistry.</p><table><caption>Starting points for a refinery list</caption><thead><tr><th>Area</th><th>Variables to consider</th><th>Mechanism behind them</th></tr></thead><tbody><tr><td>Crude unit overhead</td><td>Water pH, chloride, iron, wash and inhibitor flow, tower top temperature against salt point</td><td>Hydrochloric acid corrosion, salt deposits</td></tr><tr><td>Hot crude and vacuum circuits</td><td>Metal temperature, total sulfur, acid number, velocity</td><td>Sulfidation, naphthenic acid corrosion</td></tr><tr><td>Reactor feed and effluent, hot end</td><td>Temperature, hydrogen partial pressure</td><td>High-temperature hydrogen attack</td></tr><tr><td>Amine unit</td><td>Rich and lean loading, heat-stable salts, reboiler temperature, line velocity</td><td>Amine corrosion and cracking</td></tr><tr><td>Sour water stripper overhead</td><td>Reflux strength, velocity, temperature</td><td>Ammonium bisulfide corrosion</td></tr><tr><td>Fired heaters</td><td>Tube metal temperature, firing balance, pass flow</td><td>Creep, coking, oxidation</td></tr></tbody></table><p>A completed <a href=\"/blog/damage-mechanism-review-dmr-step-by-step\">damage mechanism review</a> should supply this list for your unit. If it does not exist, start there. Windows written without it tend to follow whatever instruments happen to be installed.</p>"
+  },
+  {
+   "heading": "What to do on the day a limit is broken",
+   "html": "<p>Write the reaction before you need it. For each window, a single card should name the action, the time allowed, the person told and the follow-up check.</p><ol><li>Confirm the reading. Check the instrument, the sample or a second tag. Do not assume a bad signal because the news is unwelcome.</li><li>Bring the variable back, using the action on the card.</li><li>Record start, end, peak value and average value outside the limit.</li><li>List the circuits exposed, including bypasses.</li><li>Estimate the metal or life used, with the assumption stated.</li><li>Decide whether to inspect, where, by what method and by when.</li><li>Update the interval or record why it stands.</li><li>Look for the cause. A third repeat means the limit, the equipment or the feed plan is wrong.</li></ol><p>Step seven is the one most often missed. The authorized inspector and the RBI analyst should see the exceedance record without asking for it.</p>"
+  },
+  {
+   "heading": "Mistakes that empty the program of value",
+   "html": "<ul><li><strong>Limits set to match present operation.</strong> The unit runs hot, so the window is widened. That is a change to the inspection basis and needs a management of change review.</li><li><strong>Averages.</strong> A daily mean hides four bad hours each night. Store the time above the limit.</li><li><strong>A thermocouple in the wrong place.</strong> A reading in the bulk stream does not show a cold wall where salt settles.</li><li><strong>Monthly samples for a fast mechanism.</strong> If damage takes days, a sample every 30 days is history, not control.</li><li><strong>Alarms without a reason.</strong> Operators respect a limit when the display says what it protects.</li><li><strong>No route for good news.</strong> A year of clean operation, with readings to match, is evidence that may support the planned interval.</li></ul><p>Software can count exceedances and total the hours. It cannot tell whether the corrosion rate typed in for the out-of-window condition was sensible. That rate is an engineering input with a name against it.</p>"
+  },
+  {
+   "heading": "Changing a limit without losing the reasoning",
+   "html": "<p>Sooner or later production will ask for a wider window. The request may be sound. Handle it as a change to the inspection basis, and answer five points in writing before the number moves.</p><ol><li>Which mechanism does this limit control, and which circuits share it?</li><li>What rate or probability of cracking is expected at the new value, and where does that figure come from?</li><li>Which existing inspection results support it?</li><li>Which intervals, monitoring points and risk rankings change as a result?</li><li>What reading, at what date, would show that the decision was wrong?</li></ol><p>The fifth answer is the most valuable, because it turns an opinion into a test. Give a trial period an end date, and return to the old limit if nobody has collected the evidence by then.</p>"
+  },
+  {
+   "heading": "Reviewing the list",
+   "html": "<p>Go through the windows once a year with operations, and whenever feed, catalyst, metallurgy or chemistry changes. Ask for three numbers: windows never exceeded, windows exceeded every month, and exceedances with no recorded assessment. The first group may hold dead limits. The second may be set wrongly. The third shows whether anyone uses the system. The page on <a href=\"/blog/measuring-asset-integrity-kpis-that-actually-matter\">integrity indicators</a> shows how to report them.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many IOWs should a refinery unit have?",
+   "a": "Enough to cover each mechanism that depends on operation, and no more. Start from the mechanism table, not from the tag list. A handful of critical limits and a longer set of standard and informational ones is a workable shape. If operators cannot say what a limit protects, remove it or explain it."
+  },
+  {
+   "q": "Does OSHA require integrity operating windows by name?",
+   "a": "The federal process safety standard does not use the term. It does require safe limits and consequences of deviation in the process safety information, and operating limits in the operating procedures. RP 584 is one recognized way to handle limits that affect equipment condition. State rules can go further."
+  },
+  {
+   "q": "Who owns the IOW list?",
+   "a": "One named person, usually the corrosion or process engineer for the unit. Operations owns the response to urgent limits. Inspection owns the reaction in the inspection plan. Changing any limit should pass through management of change with all three involved."
+  },
+  {
+   "q": "Can an IOW replace thickness readings?",
+   "a": "No. A window controls the assumed cause of damage, while a reading shows the effect. If the readings and the windows disagree, believe the metal first and look for an exposure or a mechanism that the list left out."
+  },
+  {
+   "q": "Should a short exceedance always trigger an inspection?",
+   "a": "Not always. Estimate what it used up. A brief excursion above a standard thinning limit may cost very little. For a mechanism that cracks steel, even a short exposure can justify an inspection at the next chance. Record the reasoning either way."
+  },
+  {
+   "q": "What if the variable cannot be measured online?",
+   "a": "Use a laboratory sample, a calculated tag or a related variable, and state the uncertainty. Set the sampling frequency from the speed of damage. If no measure is practical, treat the condition as present and let inspection carry the load."
+  }
+ ],
+ "reviewed": "2026-12-30"
 }

@@ -1,121 +1,110 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "composite-testing-hub",
+  "path": "/techniques/shearography-on-composite-pressure-vessels",
+  "title": "Shearography on Composite Pressure Vessels Explained",
+  "description": "How shearography finds impact damage and delamination in wound pressure vessels: loading, shear setting, fringe reading, coverage, limits and records.",
+  "h1": "Shearography on wound pressure vessels: loading, reading the fringes and knowing the limits",
+  "summary": "Shearography compares two laser images of a vessel, one before and one after a small load, and shows where the surface slope changed. On a wound vessel it is good at finding impact damage and delamination over wide areas without contact. It does not measure remaining strength, and a poor load choice can hide a real defect.",
+  "offer": "consulting",
+  "handoff": "Ask for outside support when a loading procedure has to be proved on a new vessel design, or when fringe images need an independent reading before a vessel is returned to use.",
+  "sections": [
+    {
+      "heading": "What the picture shows, and what it does not",
+      "html": "\u003cp>A laser spreads light over the vessel and the rough surface returns a grainy speckle pattern. Optics in the camera overlay that pattern on a copy of itself shifted sideways by a few millimetres. This shift is the shear. The instrument stores the overlay, the vessel is loaded slightly, and a second overlay is taken. Subtracting one from the other leaves dark and bright fringes wherever the surface has tilted.\u003c/p>\u003cp>So the image is a map of slope change, not of depth, thickness or height. A delamination makes the skin above it bulge a little more than its surroundings. The bulge rises on one side and falls on the other, which gives the familiar pair of lobes side by side, often compared with a butterfly.\u003c/p>\u003cp>For the technician or engineer deciding whether to use it, the short answer is this: choose shearography when the question is \"where is this wrap damaged?\" and the vessel can be given a small, safe load. Choose something else when the question is \"how deep?\" or \"how strong?\".\u003c/p>"
+    },
+    {
+      "heading": "Why a filament-wound wall suits the method",
+      "html": "\u003cp>Winding leaves a repeating pattern of crossed bands, resin-rich valleys and changing thickness near the domes. Ultrasound scatters from all of it. Shearography is less troubled, because the whole outer surface moves together under a uniform load and only local differences stand out. The camera also filters out rigid movement of the vessel to a large degree, since both halves of the overlay move by the same amount. That makes the method usable outside a laboratory.\u003c/p>\u003cul>\u003cli>\u003cstrong>Delamination between wound layers\u003c/strong> appears as a compact double lobe.\u003c/li>\u003cli>\u003cstrong>Impact damage\u003c/strong> gives a bright, sometimes irregular disturbance, usually wider than the mark on the surface.\u003c/li>\u003cli>\u003cstrong>Cut or missing bands\u003c/strong> show as a line or step that follows the winding angle.\u003c/li>\u003cli>\u003cstrong>Wrap separated from the liner\u003c/strong> produces a broad, low disturbance.\u003c/li>\u003cli>\u003cstrong>Normal construction\u003c/strong> gives regular features: band crossings, dome build-up, and the strain change at a girth weld in a metal liner.\u003c/li>\u003c/ul>\u003cp>NASA saw several of these when it assessed flight vessels, including impact damage, minor tape delamination and the strain concentration at a girth weld. ASTM E2581, the standard practice for the method on polymer composites, names filament-wound pressure vessels within its scope and sets no accept or reject limits.\u003c/p>"
+    },
+    {
+      "heading": "Choosing the load",
+      "html": "\u003cp>The load is the heart of the technique. It should be just large enough to make the target defect move, and small enough to leave the vessel unharmed. Pressure is the natural choice for a vessel, because it loads the wrap in the way service does.\u003c/p>\u003ctable>\u003ccaption>Ways to load a wound vessel for shearography\u003c/caption>\u003cthead>\u003ctr>\u003cth>Loading\u003c/th>\u003cth>How it is applied\u003c/th>\u003cth>Good for\u003c/th>\u003cth>Watch out for\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Internal pressure step\u003c/td>\u003ctd>Raise or lower gas pressure by a small, measured amount\u003c/td>\u003ctd>Whole-body view, damage at any clock position\u003c/td>\u003ctd>Pressure safety, and slow drift as gas temperature settles\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Radiant heat\u003c/td>\u003ctd>Lamp for a few seconds, then record while cooling\u003c/td>\u003ctd>Shallow delamination, vessels that cannot be pressurised\u003c/td>\u003ctd>Uneven heating reads as false fringes; stay below the resin limit\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Vacuum hood\u003c/td>\u003ctd>Window sealed to the surface\u003c/td>\u003ctd>Flat or gently curved patches\u003c/td>\u003ctd>Hard to seal on small diameters and domes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Vibration\u003c/td>\u003ctd>Small shaker or ultrasonic exciter\u003c/td>\u003ctd>Loose, shallow defects\u003c/td>\u003ctd>Needs a time-averaged recording and more tuning\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>NASA’s tests used less than 5 psi on carbon-wrapped bottles, and moved a Kevlar test tank between 70 and 90 psi. Those are examples of how small the step can be compared with working pressure, not settings to copy. The approved step for your vessel comes from a written procedure, the manufacturer, or trials on a sacrificial vessel with known damage.\u003c/p>\u003cp>Take images on the way down as well as on the way up. Unloading is often quieter, and it is safer to approach once the vessel is at the lower pressure.\u003c/p>"
+    },
+    {
+      "heading": "Sensitivity in numbers",
+      "html": "\u003cp>For light arriving and leaving roughly square to the surface, one full fringe corresponds to a slope change equal to the laser wavelength divided by twice the shear distance. The example turns that into something physical.\u003c/p>\u003ctable>\u003ccaption>Example: how small a bulge makes one fringe. Figures are illustrative.\u003c/caption>\u003cthead>\u003ctr>\u003cth>Quantity\u003c/th>\u003cth>Working\u003c/th>\u003cth>Result\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Green laser wavelength\u003c/td>\u003ctd>Given\u003c/td>\u003ctd>532 nm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Shear distance at the surface\u003c/td>\u003ctd>Chosen\u003c/td>\u003ctd>10 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Slope change for one fringe\u003c/td>\u003ctd>0.000532 mm ÷ (2 × 10 mm)\u003c/td>\u003ctd>0.0000266, or 26.6 micrometres per metre\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Delamination 30 mm wide, straight-sided bulge\u003c/td>\u003ctd>Half width\u003c/td>\u003ctd>15 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Height that gives that slope\u003c/td>\u003ctd>15 mm × 0.0000266\u003c/td>\u003ctd>0.0004 mm, or 0.4 micrometre\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Less than half a micrometre of lift is visible. Doubling the shear distance doubles the sensitivity but blurs small features and merges neighbours. A common starting point is a shear a little smaller than half the smallest defect width, adjusted on a reference piece. Record the shear distance and direction. Without them, nobody can repeat or size the indication.\u003c/p>\u003cp>Direction counts too. The camera sees slope along the shear axis only. A long, thin delamination lying parallel to that axis may be faint, so take a second set with the shear turned by ninety degrees.\u003c/p>"
+    },
+    {
+      "heading": "Planning coverage around a cylinder",
+      "html": "\u003cp>Curvature limits each view. Towards the edge of the visible arc the surface turns away, light falls off and the calculated slope no longer means the same thing. Use only the central part and overlap the neighbours.\u003c/p>\u003ctable>\u003ccaption>Example: number of views on a vessel. Figures are illustrative.\u003c/caption>\u003cthead>\u003ctr>\u003cth>Step\u003c/th>\u003cth>Working\u003c/th>\u003cth>Result\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Circumference, 500 mm diameter\u003c/td>\u003ctd>3.1416 × 500\u003c/td>\u003ctd>1,571 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Usable view 300 mm round × 400 mm along, 20% overlap\u003c/td>\u003ctd>300 × 0.8 and 400 × 0.8\u003c/td>\u003ctd>Steps of 240 mm and 320 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Positions around\u003c/td>\u003ctd>1,571 ÷ 240 = 6.5\u003c/td>\u003ctd>7\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Positions along a 1,200 mm cylinder\u003c/td>\u003ctd>1 + (1,200 − 400) ÷ 320 = 3.5\u003c/td>\u003ctd>4\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Views on the cylinder\u003c/td>\u003ctd>7 × 4\u003c/td>\u003ctd>28\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Domes, six views each\u003c/td>\u003ctd>2 × 6\u003c/td>\u003ctd>12, making 40 in total\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Each view needs its own load step or a share in one. If a single pressure step serves all forty, the camera must be moved and the baseline retaken every time, which is not possible with one loading. Plan the pressure cycles with the camera moves, and check that the total number of cycles is acceptable for the vessel.\u003c/p>"
+    },
+    {
+      "heading": "A working sequence for the day",
+      "html": "\u003col>\u003cli>Check the label, the last inspection record and any reported impact. Do not pressurise a vessel whose damage is unknown until the responsible engineer agrees.\u003c/li>\u003cli>Clean and dry the surface. Gloss may need a removable matt coating that the manufacturer accepts.\u003c/li>\u003cli>Mark a clock position and distance grid that will appear in the images.\u003c/li>\u003cli>Image a reference panel or a vessel with known damage, using the same laser, shear and stand-off.\u003c/li>\u003cli>Let the vessel temperature settle, then record a pair with no load change. This shows the noise you must read through.\u003c/li>\u003cli>Apply the load step, record, and repeat from the same start point. A real defect returns in the same place with the same shape.\u003c/li>\u003cli>Turn the shear direction and repeat over anything doubtful.\u003c/li>\u003cli>Mark the outline on the vessel, photograph it in white light, and save the raw phase files.\u003c/li>\u003c/ol>\u003ch3>Two hazards to control before the first image\u003c/h3>\u003cp>Pressure comes first. Keep people outside the agreed distance while the load changes, read the gauge remotely, and use a regulator and relief valve that cannot exceed the approved step. The laser comes second. Expanding the beam lowers its intensity, but a glossy wrap or a polished boss can still reflect it. Follow the laser class on the equipment label, screen the area, and supply eyewear rated for that wavelength where the safety assessment calls for it. Tell nearby crews when shots are planned, because their vibration can also spoil the image.\u003c/p>"
+    },
+    {
+      "heading": "Reading indications without fooling yourself",
+      "html": "\u003cp>Three questions sort most images. Does the feature repeat? Does it scale when the load step is doubled? Does it move when the lamp or the camera moves? Repeat and scale suggest structure. Movement suggests set-up.\u003c/p>\u003cul>\u003cli>\u003cstrong>Broad parallel fringes across the view\u003c/strong> come from the whole vessel growing or tilting. Remove them in software only after saving the original.\u003c/li>\u003cli>\u003cstrong>Shimmering patches\u003c/strong> come from warm air or draughts.\u003c/li>\u003cli>\u003cstrong>Loss of speckle contrast\u003c/strong> means the surface moved too far between images. Use a smaller step.\u003c/li>\u003cli>\u003cstrong>Regular spots at band crossings\u003c/strong> are construction. Compare with another vessel of the same batch.\u003c/li>\u003c/ul>\u003cp>Size is read from the distance between the outer edges of the two lobes, less the shear distance, then corrected with the reference defect. Quote it as an estimate. Deep defects look smaller and weaker than shallow ones of equal size because the thicker layer above them bends less.\u003c/p>"
+    },
+    {
+      "heading": "Pulse thermography or lock-in thermography as the second look",
+      "html": "\u003cp>Heat-based imaging is the usual partner, since it reacts to blocked heat flow and not to movement. There are two families. Pulse, or flash, thermography fires a short burst and films the cooling. Lock-in thermography warms the surface in a slow repeating wave and measures the delay of the response.\u003c/p>\u003ctable>\u003ccaption>Example: time and depth for a carbon laminate, taking a through-thickness diffusivity of 0.4 mm² per second. Figures are illustrative.\u003c/caption>\u003cthead>\u003ctr>\u003cth>Case\u003c/th>\u003cth>Working\u003c/th>\u003cth>Result\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Pulse, defect 2 mm deep\u003c/td>\u003ctd>2² ÷ 0.4\u003c/td>\u003ctd>Contrast develops at around 10 seconds\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Pulse, defect 4 mm deep\u003c/td>\u003ctd>4² ÷ 0.4\u003c/td>\u003ctd>Around 40 seconds, with much weaker contrast\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Lock-in at 0.1 Hz\u003c/td>\u003ctd>√(0.4 ÷ (π × 0.1))\u003c/td>\u003ctd>Thermal diffusion length 1.1 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Lock-in at 0.01 Hz\u003c/td>\u003ctd>√(0.4 ÷ (π × 0.01))\u003c/td>\u003ctd>3.6 mm, but each cycle takes 100 seconds\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Choose pulse for shallow defects and speed. Choose lock-in for uneven heating, poor surface finish or deeper targets, because its phase image is less affected by paint and lamp position. Choose neither if the wrap is thick and the damage sits near the liner. In NASA’s trials, a slow heat soak of a large Kevlar vessel, holding the surface rise under 10 °C, showed deeper defects than flash did.\u003c/p>"
+    },
+    {
+      "heading": "Reporting, and the decision that follows",
+      "html": "\u003cp>The report should let another person repeat the test. Include vessel identity, method document, laser wavelength, stand-off, shear distance and direction, load type with start and end values, temperature, reference used and its smallest visible defect, raw and processed images, grid location and estimated size. The overwrap and liner checks that belong around it are set out in the guide to \u003ca href=\"/techniques/composite-overwrapped-pressure-vessel-copv-inspection\">COPV inspection\u003c/a>.\u003c/p>\u003cp>An indication is a reason to act, not a verdict. NASA stated that the size of its indications could not be tied to a specific loss of strength. If the governing document has a limit for the damage, compare against it. If it has none, hold the vessel and refer it to the manufacturer or the owner’s engineer.\u003c/p>\u003ch3>Limits to state every time\u003c/h3>\u003cul>\u003cli>Broken single fibres and stress rupture are not detected.\u003c/li>\u003cli>Damage near the liner of a thick wall may not move the surface.\u003c/li>\u003cli>Areas under straps, labels and steep dome curves were seen poorly or not at all.\u003c/li>\u003cli>A clean image applies to the load used, on the day it was used.\u003c/li>\u003c/ul>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does shearography need contact or couplant?",
+      "a": "No. The camera and laser stand off from the surface. The vessel only needs a clean, fairly matt finish, a steady position and a way to apply a small load."
+    },
+    {
+      "q": "Can shearography be done on an empty vessel?",
+      "a": "Yes, with heat, vibration or a vacuum hood. Internal pressure usually gives a more even picture, but it brings pressure safety controls with it."
+    },
+    {
+      "q": "How is shearography different from holography?",
+      "a": "Holography maps displacement and is very sensitive to vibration. Shearography maps the slope of that displacement and compares the surface with itself, so ordinary workshop movement disturbs it less."
+    },
+    {
+      "q": "Will paint hide the damage?",
+      "a": "A sound, thin, matt paint normally helps. Flaking paint moves on its own and creates false indications, and thick filler can bridge a shallow defect. Note the coating in the report."
+    },
+    {
+      "q": "Can the depth of a delamination be read from the fringes?",
+      "a": "Not directly. Two defects of different size and depth can give similar fringes. Use ultrasound or thermography timing if depth affects the decision."
+    },
+    {
+      "q": "How should inspectors be qualified?",
+      "a": "Under the certification scheme the contract or authority names, with training and practice on wound vessels as well as flat panels. Ask to see results on a reference vessel with known damage."
+    }
+  ],
+  "related": [
+    "/techniques/composite-overwrapped-pressure-vessel-copv-inspection",
+    "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
+    "/methods"
+  ],
+  "references": [
+    {
+      "label": "ASTM E2581: shearography of polymer matrix composites, sandwich core and filament-wound pressure vessels",
+      "url": "https://store.astm.org/e2581-14r23.html"
+    },
+    {
+      "label": "NASA: nondestructive methods supporting COPV assessments (AIAA-2007-2324)",
+      "url": "https://ntrs.nasa.gov/api/citations/20070010588/downloads/20070010588.pdf"
+    },
+    {
+      "label": "NASA White Sands: page on the ASTM E2581 shearography practice",
+      "url": "https://www.nasa.gov/centers-and-facilities/white-sands/standard-practice-for-shearography-of-polymer-matrix-composites-sandwich-core-materials-and-filament-wound-pressure-vessels-in-aerospace-applications-astm-e2581/"
+    }
+  ],
+  "modified": "2026-12-30"
+};
 
 export const metadata: Metadata = {
-  title: "Shearography on Composite Pressure Vessels: When It Earns Its Keep",
-  description: "Practical guide for aerospace composite QA: how to apply shearography in real inspection work, what auditors expect, and where most programs fall short.",
-  keywords: ["shearography","composite pressure vessel","COPV inspection","laser shearography"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://composite-testing-hub.vercel.app/techniques/shearography-on-composite-pressure-vessels" },
-  openGraph: {
-    title: "Shearography on Composite Pressure Vessels: When It Earns Its Keep",
-    description: "Practical guide for aerospace composite QA: how to apply shearography in real inspection work, what auditors expect, and where most programs fall short.",
-    type: 'article',
-    url: "https://composite-testing-hub.vercel.app/techniques/shearography-on-composite-pressure-vessels",
-    siteName: "Composite Testing Hub",
-    locale: 'en_US',
-    publishedTime: "2025-12-15T00:00:00.000Z",
-    modifiedTime: "2025-12-15T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://composite-testing-hub.vercel.app/techniques/shearography-on-composite-pressure-vessels", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Shearography on Composite Pressure Vessels: When It Earns Its Keep",
-  "description": "Practical guide for aerospace composite QA: how to apply shearography in real inspection work, what auditors expect, and where most programs fall short.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://composite-testing-hub.vercel.app"
-  },
-  "datePublished": "2025-12-15T00:00:00.000Z",
-  "dateModified": "2025-12-15T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://composite-testing-hub.vercel.app/techniques/shearography-on-composite-pressure-vessels"
-  },
-  "keywords": "shearography, composite pressure vessel, COPV inspection, laser shearography"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/techniques" className="hover:underline">techniques</a>
-        <span> / </span>
-        <span>Shearography on Composite Pressure Vessels: When It Earns Its Keep</span>
-      </nav>
-      <h1>Shearography on Composite Pressure Vessels: When It Earns Its Keep</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions aerospace composite QA, wind blade inspectors, motorsports QA need to make when working on composite NDT and testing. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of shearography that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any aerospace composite QA how often shearography drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most shearography programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Construction record</th><td>Which differences between the actual component and the reference sample matter to the review?</td></tr><tr><th>Access and surface</th><td>What areas cannot be examined as intended, and who reviews that limitation?</td></tr><tr><th>Damage question</th><td>What decision will the report support, and what is outside the examination scope?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to shearography usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible shearography report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of shearography should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize shearography in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How shearography fits into the bigger picture</h3>
-<p>It is easy to study shearography as an isolated subject — most courses do exactly that — but the engineering value only appears when you place shearography alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iaea.org/topics/non-destructive-testing" rel="noopener nofollow">the IAEA non-destructive testing programme</a> to align their practice with what is already published in the wider community. For most aerospace composite QA the question is not "what is shearography?" but "where does shearography sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in shearography, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on composite pressure vessel</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>laser shearography engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in shearography usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-
-<h2>Related on Composite Testing Hub</h2>
-<ul>
-<li><a href="/techniques/sandwich-panel-honeycomb-core-defects-and-detection">CFRP Phased Array vs Thermography: Which Finds Disbonds Faster?</a></li>
-<li><a href="/techniques/wind-blade-trailing-edge-bond-line-inspection">Wind Blade Inspection: From Rope Access to Drones</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

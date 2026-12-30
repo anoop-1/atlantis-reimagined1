@@ -1,128 +1,130 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "api-certification-guide",
+  "path": "/study/api-source-inspection-personnel-program-explained",
+  "title": "API Source Inspector Programs: SIFE, SIEE and SIRE Explained",
+  "description": "How the three API source inspector certificates differ: fixed equipment, electrical and rotating. Format, eligibility, inspection plans and report examples.",
+  "h1": "API source inspector programs: SIFE, SIEE and SIRE explained",
+  "summary": "API runs three source inspector certificates. SIFE covers fixed equipment, SIEE covers electrical equipment and SIRE covers rotating equipment. Each exam has 110 closed-book questions in 3.25 hours, at a test centre or with a remote proctor. SIFE and SIRE are open to people seeking experience. SIEE has education and experience conditions you must meet first.",
+  "offer": "training",
+  "handoff": "Bring in help when your purchase orders carry inspection requirements that nobody can turn into a workable plan. Training suits inspectors who know a shop floor but have never written a hold point or a nonconformance report.",
+  "sections": [
+    {
+      "heading": "Three certificates, one job",
+      "html": "\u003cp>A source inspector checks equipment at the supplier’s works before it ships. The task is surveillance: does the supplier follow its own procedures, the purchase order and the named codes? The supplier still owns quality control. The inspector confirms and reports.\u003c/p>\u003cp>You may see the program called “SIPC” on older pages. The API site does not use that name. Search for the three codes below instead, or you may buy material for something else.\u003c/p>\u003ctable>\u003ccaption>The three programs side by side\u003c/caption>\u003cthead>\u003ctr>\u003cth>Code\u003c/th>\u003cth>Equipment\u003c/th>\u003cth>Who may apply\u003c/th>\u003cth>Document window seen\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>SIFE\u003c/td>\u003ctd>Vessels, piping, valves, structural items and similar fixed equipment\u003c/td>\u003ctd>Anyone with, or seeking, industry experience\u003c/td>\u003ctd>November 2025 to July 2027\u003c/td>\u003c/tr>\u003ctr>\u003ctd>SIEE\u003c/td>\u003ctd>Motors, switchgear, cable and other electrical equipment\u003c/td>\u003ctd>Applicants who meet an education and experience table\u003c/td>\u003ctd>A set for August 2026, then November 2026 to July 2028\u003c/td>\u003c/tr>\u003ctr>\u003ctd>SIRE\u003c/td>\u003ctd>Pumps, compressors, gears and other rotating equipment\u003c/td>\u003ctd>Anyone with, or seeking, industry experience\u003c/td>\u003ctd>November 2025 to July 2027\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Choose by the purchase orders you handle. A person who visits vessel shops nine days in ten should start with SIFE. Its report and planning habits transfer to the other two.\u003c/p>"
+    },
+    {
+      "heading": "What the exam day looks like",
+      "html": "\u003cp>All three share one layout. There are 110 multiple-choice questions, of which 100 are scored and 10 are trial items. The time limit is 3.25 hours. That is 195 minutes, or about 1.8 minutes for each question.\u003c/p>\u003cp>Nothing may be brought in. Because there is no open-book half, the exam rewards recall and shop sense rather than table look-up. Long calculation chains are unlikely in that time, but basic dimensional and thickness arithmetic is fair game.\u003c/p>\u003cp>Remote proctoring remains available for these programs. If you use it, run the system check on the same computer, network and room that you will use on the day. An office firewall is a common cause of trouble.\u003c/p>"
+    },
+    {
+      "heading": "SIEE is the one with an entry gate",
+      "html": "\u003cp>Read the electrical page before you plan anything. API asks for prequalification there. The table gives three routes from that page.\u003c/p>\u003ctable>\u003ccaption>Sample SIEE entry routes\u003c/caption>\u003cthead>\u003ctr>\u003cth>Education\u003c/th>\u003cth>Electrical experience\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>High school diploma\u003c/td>\u003ctd>5 years\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Two-year electrical or electronic technology degree\u003c/td>\u003ctd>3 years\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Bachelor degree in electrical or electronic engineering\u003c/td>\u003ctd>2 years\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Military service and certain API certificates can also count. The page explains how. Collect proof of your job duties early, since a title alone may not show electrical inspection work.\u003c/p>"
+    },
+    {
+      "heading": "How much inspection a purchase order needs",
+      "html": "\u003cp>The SIFE study guide on the API site sets out five levels of effort. The level should follow risk: what happens if this item fails, how hard it is to make, and how well this supplier has performed.\u003c/p>\u003ctable>\u003ccaption>Five effort levels, with an example for each\u003c/caption>\u003cthead>\u003ctr>\u003cth>Level\u003c/th>\u003cth>What the inspector does\u003c/th>\u003cth>Example item\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>None\u003c/td>\u003ctd>Relies on the supplier and receiving checks\u003c/td>\u003ctd>Standard gaskets from stock\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Final only\u003c/td>\u003ctd>One visit before shipment\u003c/td>\u003ctd>Carbon steel spare valves\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Intermediate\u003c/td>\u003ctd>Attends chosen hold points and the final visit\u003c/td>\u003ctd>Shell and tube exchanger in a common alloy\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Advanced\u003c/td>\u003ctd>Visits often, such as weekly\u003c/td>\u003ctd>Heavy-wall reactor section\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Resident\u003c/td>\u003ctd>Stays in the shop full time\u003c/td>\u003ctd>Large package with several critical vessels\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The example items are illustrative. A gasket for a severe service might deserve far more than none. Price is a poor guide, because a cheap part in the wrong alloy can stop a unit.\u003c/p>"
+    },
+    {
+      "heading": "From purchase order to inspection plan",
+      "html": "\u003cp>The inspection and test plan, or ITP, lists each step, the document that governs it, and who attends. Three words need care. At a hold point, work stops until the inspector attends or releases it in writing. At a witness point, the supplier gives notice and may go on if nobody comes. At a review point, the inspector checks the record later. Purchase orders sometimes define these differently, so the order wins.\u003c/p>\u003ctable>\u003ccaption>Example extract of an ITP for a small pressure vessel\u003c/caption>\u003cthead>\u003ctr>\u003cth>Step\u003c/th>\u003cth>Governing document\u003c/th>\u003cth>Supplier\u003c/th>\u003cth>Source inspector\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Pre-inspection meeting\u003c/td>\u003ctd>Purchase order\u003c/td>\u003ctd>Attends\u003c/td>\u003ctd>Attends\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Material certificates against drawing\u003c/td>\u003ctd>ASME Section II and the data sheet\u003c/td>\u003ctd>Prepares\u003c/td>\u003ctd>Review\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Welding procedures and welder records\u003c/td>\u003ctd>ASME Section IX\u003c/td>\u003ctd>Prepares\u003c/td>\u003ctd>Review\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Nozzle fit-up before welding\u003c/td>\u003ctd>Approved drawing\u003c/td>\u003ctd>Checks\u003c/td>\u003ctd>Witness\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Alloy verification of welds and parts\u003c/td>\u003ctd>API RP 578 and the order\u003c/td>\u003ctd>Performs\u003c/td>\u003ctd>Witness\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Final weld examination records\u003c/td>\u003ctd>ASME Sections V and VIII\u003c/td>\u003ctd>Performs\u003c/td>\u003ctd>Review\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Pressure test\u003c/td>\u003ctd>ASME Section VIII and test procedure\u003c/td>\u003ctd>Performs\u003c/td>\u003ctd>Hold\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Dimensions, marking and packing\u003c/td>\u003ctd>Drawing and shipping procedure\u003c/td>\u003ctd>Performs\u003c/td>\u003ctd>Hold\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Count the visits this creates. If nozzle fit-up and alloy checks can share a day, the extract needs four trips: the meeting, one combined visit, the pressure test and the release. Three might be possible if the pressure test and final dimensions fall together. Agree it at the meeting, not by email the night before.\u003c/p>"
+    },
+    {
+      "heading": "Dimensional checks you should be able to do in your head",
+      "html": "\u003cp>Much of the job is comparing a measured value with a drawing. Practise it until it is quick.\u003c/p>\u003ch3>Example: ovality of a shell\u003c/h3>\u003cp>A shell ring has a nominal inside diameter of 60 in. You measure 60.20 in. at the widest point and 59.75 in. at the narrowest. The difference is 0.45 in. As a share of nominal, 0.45 ÷ 60 = 0.75 percent. Compare that with the tolerance on the drawing and in the construction code. Do not quote a limit from memory in your report.\u003c/p>\u003ch3>Example: coating thickness\u003c/h3>\u003cp>Three gauge readings make one spot. If they read 9.1, 10.4 and 9.9 mils, the spot average is 29.4 ÷ 3 = 9.8 mils. With a specified range of 8 to 12 mils the spot passes. One low reading inside a passing spot may still be acceptable under the coating standard, so check SSPC-PA 2 rather than guess.\u003c/p>"
+    },
+    {
+      "heading": "Writing a nonconformance report that gets closed",
+      "html": "\u003cp>A nonconformance report, or NCR, records something that does not meet the order. The study guide lists what it should hold. The common failure is an opinion without a requirement. “Weld looks poor” cannot be closed. “Undercut measured at 1/16 in. on nozzle N3, exceeding the limit in the approved weld map” can.\u003c/p>\u003ctable>\u003ccaption>Example NCR content\u003c/caption>\u003cthead>\u003ctr>\u003cth>Field\u003c/th>\u003cth>Example entry\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Date and contract\u003c/td>\u003ctd>12 March, order number and item tag\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Item\u003c/td>\u003ctd>Nozzle N3 on vessel V-101\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Description\u003c/td>\u003ctd>Orientation is 45 degrees; the drawing shows 135 degrees\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Evidence\u003c/td>\u003ctd>Two photographs with tape and match mark\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Requirement\u003c/td>\u003ctd>Approved general arrangement drawing, revision 3\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Impact\u003c/td>\u003ctd>Connecting pipe will not fit at site\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Supplier proposal\u003c/td>\u003ctd>Cut out and reinstall under the approved repair procedure\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Decision\u003c/td>\u003ctd>Accepted by the purchaser’s responsible engineer, with date\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Close-out\u003c/td>\u003ctd>Re-inspection result and examination records attached\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>There are three usual outcomes: use as is, repair or rework, and scrap. The responsible engineer approves a deviation. The inspector does not, however small it seems. Go back afterwards and verify the fix.\u003c/p>"
+    },
+    {
+      "heading": "What to put in a visit report",
+      "html": "\u003cul>\u003cli>Date of visit, supplier, order number and equipment tag.\u003c/li>\u003cli>Purpose of the visit and people met.\u003c/li>\u003cli>Which plan step was covered, with the result.\u003c/li>\u003cli>Drawings, procedures and data sheets used, each with its revision.\u003c/li>\u003cli>Open actions, with an owner and a date.\u003c/li>\u003cli>NCR numbers raised, updated or closed.\u003c/li>\u003cli>Photographs with captions that say what the reader should notice.\u003c/li>\u003c/ul>\u003cp>Write it the same day. Lead with the action the buyer must take. A manager reads the first four lines, and an auditor may read the rest years later.\u003c/p>"
+    },
+    {
+      "heading": "Study order for SIFE",
+      "html": "\u003cp>The published study guide dates from 2015, so use it for method and the current effectivity sheet for document editions. API also publishes RP 588, a recommended practice for source inspection and quality surveillance of fixed equipment, first issued in 2019. Read it early because it describes the job itself.\u003c/p>\u003col>\u003cli>Read the current body of knowledge and mark each topic red, amber or green.\u003c/li>\u003cli>Read RP 588 and the study guide’s chapters on planning and reporting.\u003c/li>\u003cli>Learn how plate, pipe, forgings and castings are made, and one typical fault of each.\u003c/li>\u003cli>Revise welding with RP 577, then the parts of ASME Section IX about variables and records.\u003c/li>\u003cli>Revise examination methods: what each finds and what it misses.\u003c/li>\u003cli>Cover valves, flanges, pressure tests and coatings.\u003c/li>\u003cli>Finish with timed sets of 55 questions in 97 minutes, which is half an exam.\u003c/li>\u003c/ol>\u003cp>Vessel inspectors have a head start on codes and a gap on manufacturing. Machinists have the opposite. Be honest in step one, and spend your time on red topics.\u003c/p>"
+    },
+    {
+      "heading": "Paperwork to read before the first visit",
+      "html": "\u003cp>A visit starts at your desk. Two hours of reading can save a wasted trip, because many problems are visible in the documents.\u003c/p>\u003ctable>\u003ccaption>Pre-visit document review\u003c/caption>\u003cthead>\u003ctr>\u003cth>Document\u003c/th>\u003cth>Question to ask\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Purchase order and specifications\u003c/td>\u003ctd>Which code edition and which extra requirements apply?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Approved drawings\u003c/td>\u003ctd>Is the shop working to the same revision?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Welding procedures\u003c/td>\u003ctd>Do the qualified thickness and material ranges cover the job?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Examination procedures\u003c/td>\u003ctd>Were they accepted by the party the order names?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Supplier schedule\u003c/td>\u003ctd>Do hold points fall on days when you can attend?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Past reports on this supplier\u003c/td>\u003ctd>Which faults came back before?\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Example: the drawing calls for a 1.5 in. shell, and the welding procedure is qualified up to 1.25 in. That gap is found on paper in five minutes. Found after welding, it means a stopped job, a new qualification test and perhaps new welds.\u003c/p>"
+    },
+    {
+      "heading": "Situations the exam and the job both present",
+      "html": "\u003ch3>The supplier has already closed the item\u003c/h3>\u003cp>You arrive for a witness step and find it done the day before. Ask when notice was sent. If notice was proper, review the record and note that you did not attend. If no notice was given, record that fact, because it is a departure from the plan. Then ask the buyer whether the step must be repeated.\u003c/p>\u003ch3>The shop manager asks you to accept a small deviation\u003c/h3>\u003cp>A flange face has a scratch, and the truck is waiting. You can measure it, photograph it and send it in. You cannot accept it. The engineer for the purchaser makes that decision, even when it delays loading by a day.\u003c/p>\u003ch3>A certificate looks wrong\u003c/h3>\u003cp>The heat number on the plate does not match the certificate. Stop the use of that plate until the match is proven. Alloy verification can tell you the type of material, but it does not restore lost traceability.\u003c/p>\u003ch3>You see unsafe work\u003c/h3>\u003cp>Leave the area, tell the supplier’s supervisor and tell your own coordinator. No inspection step is worth staying for. Record it separately from quality findings, so that neither gets buried.\u003c/p>"
+    },
+    {
+      "heading": "Renewal and what comes after",
+      "html": "\u003cp>Each certificate lasts three years. The renewal window opens 90 days before expiry, and 90 days of grace follow. The program pages say employment is not verified at present, and they warn that a heavy workload is no excuse for missing the date. Set a calendar alarm rather than wait for an email.\u003c/p>\u003cp>A source inspector certificate does not make you an in-service inspector. For equipment already running, the relevant programs are 510, 570 and 653. Compare the first two in the \u003ca href=\"/study/api-510-vs-api-570-which-cert-first\">API 510 and 570 guide\u003c/a>. If your shop visits involve heater or reactor linings, look at the \u003ca href=\"/study/api-936-refractory-personnel-prep-real-syllabus\">refractory program\u003c/a> too.\u003c/p>\u003cp>Nor does it qualify you to carry out nondestructive testing or to approve design changes. Those limits protect you. Keep them visible in your reports.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which API source inspector exam should I take first?",
+      "a": "Take the one that matches your purchase orders. For most people working with vessels, piping and valves, that is SIFE."
+    },
+    {
+      "q": "Is any part of the SIFE exam open book?",
+      "a": "No. All 110 questions are closed book, and the same is true for SIEE and SIRE."
+    },
+    {
+      "q": "Can a new graduate sit SIFE?",
+      "a": "The program page admits people seeking industry experience, so a graduate can apply. Employers may still want supervised shop visits before sending you alone."
+    },
+    {
+      "q": "Does a source inspector sign the ASME data report?",
+      "a": "No. The manufacturer completes that form and the authorized inspector acts under the ASME system. A source inspector works for the purchaser and reviews the paperwork."
+    },
+    {
+      "q": "What is the difference between a hold point and a witness point?",
+      "a": "Work stops at a hold point until it is released. At a witness point the supplier gives notice and can usually continue if the inspector does not attend. Check the definitions in the order."
+    },
+    {
+      "q": "What does SIPC stand for?",
+      "a": "It is not a name API uses for these certificates on its site. The current program codes are SIFE, SIEE and SIRE."
+    }
+  ],
+  "related": [
+    "/study/api-936-refractory-personnel-prep-real-syllabus",
+    "/study/api-510-vs-api-570-which-cert-first",
+    "/guides/owner-inspector-examiner-engineering-handoff-records"
+  ],
+  "references": [
+    {
+      "label": "API SIFE certification page",
+      "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/apisife"
+    },
+    {
+      "label": "API SIEE certification page",
+      "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/apisiee"
+    },
+    {
+      "label": "API SIRE certification page",
+      "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/apisire"
+    },
+    {
+      "label": "API guide for source inspection of fixed equipment",
+      "url": "https://www.api.org/~/media/Files/Certification/ICP/ICP-Certification-Programs/SI_Suite_Documents/SIFE/SIFE_StudyGuide_English_Update-9-17-2015.pdf"
+    },
+    {
+      "label": "API RP 588 listing, BSI Knowledge",
+      "url": "https://knowledge.bsigroup.com/products/recommended-practice-for-source-inspection-and-quality-surveillance-of-fixed-equipment"
+    }
+  ],
+  "modified": "2026-12-30"
+};
 
 export const metadata: Metadata = {
-  title: "API Source Inspection Personnel Program (SIPC) Explained",
-  description: "Working notes for API 510/570/653 candidates on SIPC: how to choose the technique, document the decision, and survive the next audit.",
-  keywords: ["SIPC","API source inspection","API SIPC program","API source inspector"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://api-certification-guide.vercel.app/study/api-source-inspection-personnel-program-explained" },
-  openGraph: {
-    title: "API Source Inspection Personnel Program (SIPC) Explained",
-    description: "Working notes for API 510/570/653 candidates on SIPC: how to choose the technique, document the decision, and survive the next audit.",
-    type: 'article',
-    url: "https://api-certification-guide.vercel.app/study/api-source-inspection-personnel-program-explained",
-    siteName: "API Certification Guide",
-    locale: 'en_US',
-    publishedTime: "2026-03-02T00:00:00.000Z",
-    modifiedTime: "2026-03-02T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://api-certification-guide.vercel.app/study/api-source-inspection-personnel-program-explained", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "API Source Inspection Personnel Program (SIPC) Explained",
-  "description": "Working notes for API 510/570/653 candidates on SIPC: how to choose the technique, document the decision, and survive the next audit.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://api-certification-guide.vercel.app"
-  },
-  "datePublished": "2026-03-02T00:00:00.000Z",
-  "dateModified": "2026-03-02T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://api-certification-guide.vercel.app/study/api-source-inspection-personnel-program-explained"
-  },
-  "keywords": "SIPC, API source inspection, API SIPC program, API source inspector"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/study" className="hover:underline">study</a>
-        <span> / </span>
-        <span>API Source Inspection Personnel Program (SIPC) Explained</span>
-      </nav>
-      <h1>API Source Inspection Personnel Program (SIPC) Explained</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions API 510/570/653 candidates, fixed-equipment inspectors need to make when working on API ICP certification preparation. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of sipc that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any API 510/570/653 candidates how often sipc drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most sipc programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Pressure equipment</th><td>Is the requested deliverable an examination report, an inspection review or an engineering assessment?</td></tr><tr><th>Piping circuits</th><td>Who determines the required locations and interprets the results within the piping programme?</td></tr><tr><th>Storage tanks</th><td>Are cleaning, access, specialist examinations and final review separately assigned?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to sipc usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible sipc report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of sipc should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize sipc in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/cmms-for-uae" rel="noopener">Atlantis NDT's cmms for uae ERP write-up</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/digital-twin-roadmap-oil-gas-companies-asset-integrity" rel="noopener">the digital twin roadmap for oil & gas asset integrity</a> to align their practice with what is already published in the wider community.</p><h3>How SIPC fits into the bigger picture</h3>
-<p>It is easy to study SIPC as an isolated subject — most courses do exactly that — but the engineering value only appears when you place SIPC alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nrc.gov/reactors/operating/ops-experience.html" rel="noopener nofollow">the NRC operating experience archive</a> to align their practice with what is already published in the wider community. For most API 510/570/653 candidates the question is not "what is SIPC?" but "where does SIPC sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in SIPC, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on API source inspection</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>API source inspector engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in SIPC usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How API source inspection fits into the bigger picture</h3>
-<p>It is easy to study API source inspection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place API source inspection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nrc.gov/reactors/operating/ops-experience.html" rel="noopener nofollow">the NRC operating experience archive</a> to align their practice with what is already published in the wider community. For most API 510/570/653 candidates the question is not "what is API source inspection?" but "where does API source inspection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in API source inspection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on API SIPC program</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on API Certification Guide</h2>
-<ul>
-<li><a href="/study/api-510-vs-api-570-which-cert-first">API 570 Piping Inspector Study Plan (2026)</a></li>
-<li><a href="/study/open-book-questions-api-510-test-strategy">API 653 Aboveground Tank Inspector Prep: What the Exam Actually Tests</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }
