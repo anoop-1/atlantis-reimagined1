@@ -1,0 +1,101 @@
+{
+ "site": "composite-testing-hub",
+ "path": "/techniques/sandwich-panel-honeycomb-core-defects-and-detection",
+ "title": "Honeycomb Sandwich Panel Defects and How to Find Them",
+ "description": "Which NDT method finds disbonds, crushed core, water and node failures in honeycomb sandwich panels, with scan set-up, limits and what to record.",
+ "h1": "Honeycomb sandwich panels: the defects that matter and the method that finds each one",
+ "summary": "No single test clears a honeycomb panel. Tap testing suits thin skins, through-transmission ultrasound maps both bond lines when both faces can be reached, thermography and shearography cover area quickly from one side, and radiography shows water and damaged core. Match the method to the defect, the skin thickness and the access before anyone starts scanning.",
+ "offer": "inspection",
+ "handoff": "Outside help is worth having when the skins are too thick for tap testing, only one face can be reached, or a disbond map has to be accepted by someone who was not at the panel.",
+ "sections": [
+  {
+   "heading": "Pick the method from the defect, not from the tool on the shelf",
+   "html": "<p>A sandwich panel is two thin skins bonded to a light core. The skins carry bending, the core carries shear, and the adhesive between them carries everything from one to the other. A panel can lose most of its local strength while both faces look perfect, because the adhesive and the core are out of sight.</p><p>The person this page is written for has a panel in front of them, a damage report or a scheduled check, and a limited set of tools. The table is the short answer. The sections after it explain why each row reads as it does.</p><table><caption>First choice of method by honeycomb defect</caption><thead><tr><th>Defect</th><th>Where it sits</th><th>First choice</th><th>What tends to miss it</th></tr></thead><tbody><tr><td>Near-side skin-to-core disbond</td><td>Adhesive under the face being tested</td><td>Tap test on thin skins; bond tester, thermography or shearography on thicker ones</td><td>Visual inspection</td></tr><tr><td>Far-side disbond</td><td>Adhesive under the opposite face</td><td>Through-transmission ultrasound, or repeat the one-sided test from the other face</td><td>Most one-sided tests on deep core</td></tr><tr><td>Crushed or buckled core</td><td>Cell walls, usually just under an impact</td><td>Radiography; through-transmission as a screening map</td><td>Tap test if the skin has sprung back and still touches</td></tr><tr><td>Water in cells</td><td>Bottom of cells, often near edges and inserts</td><td>Radiography; thermography while the panel is changing temperature</td><td>Bond tester</td></tr><tr><td>Core-to-core or node separation</td><td>Between cells, or at a splice or septum</td><td>Low-frequency pulse-echo with a special probe, or radiography</td><td>Tap test and most bond testers</td></tr><tr><td>Skin delamination or porosity</td><td>Inside the laminate itself</td><td>Pulse-echo ultrasound where the skin is thick enough</td><td>Tap test</td></tr></tbody></table>"
+  },
+  {
+   "heading": "How the panel is put together, and where that leaves weak places",
+   "html": "<p>The core may be aramid paper, aluminium, glass fabric or foam. In honeycomb, each cell wall meets the skin on edge, so the real bonded area is a thin line of adhesive around every cell. During cure the film adhesive should wick up the walls and form a small fillet. That fillet does the work. Starved adhesive, blown core or a skin that bridged over a step will leave cells with no fillet at all.</p><p>A few features deserve attention on the drawing before any test is planned:</p><ul><li><strong>Core splices</strong>, where two blocks are joined with foaming adhesive that can leave voids.</li><li><strong>Potted inserts and hard points</strong>, which change the tap note and block ultrasound without being defects.</li><li><strong>Ramped edges and closeouts</strong>, where the core thins and moisture first gets in.</li><li><strong>Ply drops</strong>, which step the skin thickness and shift every signal level.</li><li><strong>A septum</strong>, a thin layer dividing the core at mid-height, which hides the lower half from a one-sided test.</li></ul><p>Mark these on the face of the panel with a removable marker. Much of the argument about a sandwich indication disappears when the insert pattern is already drawn next to it. The <a href=\"/defects\">defects index</a> covers the laminate flaws that occur in solid parts as well.</p>"
+  },
+  {
+   "heading": "Tap testing: useful, cheap to repeat and easy to over-trust",
+   "html": "<p>Tapping works because a disbonded skin behaves like a small drum. The contact between hammer and skin lasts longer when the skin is not supported by the core, and the note goes dull. Instrumented hammers measure that contact time, so they remove some of the dependence on hearing.</p><p>A US Federal Aviation Administration (FAA) study of honeycomb structures, listed below, describes tapping as most effective on honeycomb with thin face sheets, and notes that low-frequency bond testing and mechanical impedance analysis are often used on thicker laminates. Prove the limit on a reference panel with your own skin thickness. Older Boeing work for NASA was harsher and called tap testing unreliable for the disbonds in its specimens. Treat a clean tap test as evidence about near-surface disbonds on thin skins, in a quiet place, and nothing more.</p><h3>Making a tap test repeatable</h3><ol><li>Tap a known-good area of the same panel and a reference disbond first.</li><li>Lay a grid with a pitch smaller than half the smallest disbond that matters.</li><li>Work away from noise, and stop when the hangar gets loud.</li><li>Circle the edge of each dull area from the outside in, then from the inside out, and record both lines.</li></ol>"
+  },
+  {
+   "heading": "Ultrasound through the panel and from one side",
+   "html": "<p>In through-transmission, a probe on one face sends sound to a probe on the other. A good bond carries sound down the cell walls. A gap at either bond line, or crushed core between them, cuts the signal. The result is a clear plan map of trouble, but the map has no depth: it cannot say which of the two bond lines has failed. Water jets or squirters keep contact steady on a production rig, while air-coupled probes avoid wetting the part and are used on in-service control surfaces.</p><p>Pulse-echo needs only one face. On thin honeycomb skins it struggles, because the front echo swamps the bond line echo. It earns its place on thicker skins, for delamination and porosity in the laminate, and as the follow-up that decides which side of a through-transmission indication is open.</p><p>Resonance and pitch-catch bond testers sit between the two. They work at low frequency, need little or no couplant, and respond to a change in local stiffness. They must be set up on the same skin, core and adhesive, since a change of core density alone will move the needle.</p><table><caption>Example: setting the scan index and estimating time. Figures are illustrative.</caption><thead><tr><th>Step</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Smallest disbond to be found</td><td>Set by the engineer</td><td>25 mm across</td></tr><tr><td>At least three scan lines across it</td><td>25 mm ÷ 3 = 8.3 mm</td><td>Index of 8 mm</td></tr><tr><td>Panel 1.2 m long by 0.8 m wide</td><td>800 mm ÷ 8 mm = 100 steps</td><td>101 scan lines</td></tr><tr><td>Distance travelled</td><td>101 × 1.2 m</td><td>About 121 m</td></tr><tr><td>Time at 100 mm per second</td><td>121 m ÷ 0.1 m/s = 1,212 s</td><td>About 20 minutes, before set-up and turnaround</td></tr></tbody></table><p>Halving the index doubles the time. That is a fair trade on a small flight control and a poor one on a floor panel, so agree the smallest disbond first and let the index follow from it.</p>"
+  },
+  {
+   "heading": "Heat and light: thermography and shearography on honeycomb",
+   "html": "<p>Flash thermography warms the face and watches it cool. Heat flows into a bonded core quickly and stays in the skin over a gap, so a near-side disbond shows as a warm patch. The cell pattern itself is often visible, which is a handy check that the camera is really seeing down to the core. Far-side disbonds are a poor target, because little heat crosses a tall, light core.</p><p>Shearography loads the panel slightly, often with a vacuum window or gentle heat, and picks up the tiny bulge over an unsupported skin. It is quick on large, lightly curved faces. The page on <a href=\"/techniques/shearography-on-composite-pressure-vessels\">shearography of wound vessels</a> explains the fringe pattern and the loading choices in more detail.</p><h3>Phased array or thermography for a disbond?</h3><p>For thin skins over honeycomb, thermography is usually the better first look: no couplant, no contact, and an area covered in seconds. Phased array ultrasound is the stronger tool where the skin is thick solid carbon laminate, where the question is depth, or where the bond is between two solid laminates and not to a core. On a stiffened solid skin, use phased array to give the depth of the disbond and thermography only to find where to look. Neither will prove that a bond which is touching has any strength.</p>"
+  },
+  {
+   "heading": "Water, crushed core and what an X-ray can add",
+   "html": "<p>Water travels from cell to cell through damaged walls and porous edges. It adds mass, corrodes aluminium core, and can lift a skin when it freezes or boils during a hot repair. That last point makes a moisture check a safety step before any heated cure.</p><p>Radiography sees water as lighter-exposed cells with a level or curved edge, and it also shows buckled walls, blown core and splice voids. In the NASA-sponsored Boeing trials, groups of as few as four or five water-filled cells were detected. Adhesive smears and potting compound can look similar, so compare with the drawing and, if possible, tilt the panel and shoot again. Liquid moves; resin does not. X-ray work also needs people authorised under local radiation rules, an exclusion zone and access to both faces.</p><table><caption>Example: how little water fifty cells hold. Figures are illustrative.</caption><thead><tr><th>Quantity</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Hexagonal cell, 4.8 mm across flats</td><td>0.866 × 4.8² mm²</td><td>20 mm² of area</td></tr><tr><td>Core 20 mm deep</td><td>20 mm² × 20 mm</td><td>0.4 mL in a full cell</td></tr><tr><td>Fifty cells, all full</td><td>50 × 0.4 mL</td><td>20 mL, about 20 g</td></tr><tr><td>Fifty cells, half full</td><td>20 g ÷ 2</td><td>About 10 g</td></tr></tbody></table><p>Ten grams will not show on a workshop scale under a large panel. It can still matter on a balanced control surface: FAA guidance on composite structure notes that disbonding and water ingress in sandwich parts can change stiffness and mass enough to affect flutter.</p>"
+  },
+  {
+   "heading": "Checking a repair patch before the panel goes back",
+   "html": "<p>A bonded or scarfed repair creates new bond lines at the least convenient place, over damage. Inspect in this order: the prepared area before the patch goes on, the cured patch, and the ring of old structure around it that was heated during cure.</p><ul><li>Confirm the damage was fully removed. Scan beyond the visible edge, because core crush spreads wider than the skin mark.</li><li>Dry the core and prove it dry before the heated cure.</li><li>Read the cure chart: temperature at the coldest and hottest thermocouples, vacuum level, and time.</li><li>After cure, look for voids at the patch edge and at each ply step, using the same method and settings that sized the original damage.</li><li>Re-test a band outside the heater blanket for skin that lifted during cure.</li></ul><p>An image of a sound patch shows that surfaces are in contact. It does not measure adhesion. FAA advisory material requires bonded repairs to be substantiated and treats adhesion failures as unacceptable, so process control, surface preparation records and witness coupons carry the argument about strength. Inspection carries the argument about voids.</p>"
+  },
+  {
+   "heading": "From a disbond outline to a decision",
+   "html": "<p>A finding is complete when the engineer can act without phoning the inspector. Give the face tested, the bond line affected, the outline with dimensions, the distance to the nearest edge, insert and fastener, and whether the area is dry. State the smallest disbond the set-up showed on the reference panel. The <a href=\"/guides/reference-panel-geometry-records-for-repeat-review\">guide to reference panel records</a> lists what to keep about that panel.</p><ul><li><strong>Inside the limits of the repair manual or drawing:</strong> record, mark, seal any opening, and set the repeat check the manual asks for.</li><li><strong>Outside the limits:</strong> stop, protect the area from moisture, and send the outline to the design authority or the owner’s engineer.</li><li><strong>Uncertain:</strong> repeat with a second method that works on different physics, for example shearography after a tap test.</li></ul><p>Disbond growth is judged by overlaying outlines, so use fixed datum points and the same scan index each time.</p>"
+  },
+  {
+   "heading": "What a clean result leaves unsaid",
+   "html": "<p>A sandwich inspection finds gaps, not weakness. A bond with poor chemistry but full contact transmits sound, conducts heat and holds its shape under a light vacuum. Skins that were dented and sprang back may hide crushed core that a tap test accepts. A far-side defect found on a one-sided check is luck. Write the untested bond line, the masked insert areas and the smallest reference defect into the report, so that nobody later reads silence as proof.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a coin tap test find a disbond on the far side of a honeycomb panel?",
+   "a": "Rarely. The tap excites the skin being struck, and a deep core isolates it from the opposite face. Tap the other face directly, or use through-transmission ultrasound if both faces can be reached."
+  },
+  {
+   "q": "Does through-transmission show the depth of a sandwich defect?",
+   "a": "No. It shows where sound was lost between the two faces. Follow up from each side with a one-sided test to find out which bond line, or which part of the core, is responsible."
+  },
+  {
+   "q": "How do I tell potting compound from water on a radiograph?",
+   "a": "Check the drawing for inserts and splices, then change the panel attitude and take a second exposure. Water shifts and keeps a level surface. Cured resin stays where it was."
+  },
+  {
+   "q": "Why does my bond tester alarm over a repaired area that looks fine?",
+   "a": "The repair has a different stiffness. Extra plies, filler or a denser core plug all change the response. Build a reference with the same repair scheme, or switch to a method that maps geometry instead of stiffness."
+  },
+  {
+   "q": "Is a small disbond always a reason to scrap the panel?",
+   "a": "No. Many structural repair manuals allow small disbonds by size, spacing and location. The limit belongs to the design authority for that part, so quote the document and compare the measured outline with it."
+  },
+  {
+   "q": "Should the panel be dried before inspection?",
+   "a": "Dry the surface so couplant and heat behave consistently, but do not bake the panel before checking for water. Baking can move the moisture you are looking for and may lift a weak skin."
+  }
+ ],
+ "related": [
+  "/defects",
+  "/methods",
+  "/techniques/shearography-on-composite-pressure-vessels",
+  "/guides/reference-panel-geometry-records-for-repeat-review"
+ ],
+ "references": [
+  {
+   "label": "FAA DOT/FAA/TC-15/63: conventional and advanced NDI for flaws in composite honeycomb aircraft structures",
+   "url": "https://rosap.ntl.bts.gov/view/dot/57662/dot_57662_DS1.pdf"
+  },
+  {
+   "label": "NASA CR-165746: in-service inspection methods for graphite-epoxy structures",
+   "url": "https://ntrs.nasa.gov/api/citations/19820004269/downloads/19820004269.pdf"
+  },
+  {
+   "label": "FAA Advisory Circular 20-107B, Composite Aircraft Structure",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC20-107B.pdf"
+  }
+ ],
+ "queries": [
+  "honeycomb sandwich panel defects",
+  "honeycomb disbond inspection methods",
+  "water in honeycomb core detection",
+  "tap test honeycomb limits"
+ ],
+ "reviewed": "2026-12-30"
+}

@@ -1,119 +1,118 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "petrochemical-ndt-hub",
+  "path": "/processes/hydroprocessing-reactor-internals-inspection-2026",
+  "title": "Hydroprocessing Reactor Internals Inspection Walkthrough",
+  "description": "A step-by-step hydroprocessing reactor internals inspection: safe entry, trays, quench zones, support beams, overlay cracks and disbonding, with record tables.",
+  "h1": "Hydroprocessing reactor internals inspection: a walkthrough for the catalyst change-out",
+  "summary": "Inspect the reactor in the order the catalyst comes out: inlet diffuser and distributor tray first, then each quench zone and bed support, then the outlet collector. At every level check the internals for flow faults and the stainless overlay for cracks. Protect sensitised stainless steel from air and water before opening, and never treat an inerted vessel as an ordinary entry.",
+  "offer": "inspection",
+  "handoff": "Outside help is worth arranging early for external ultrasonic mapping of the overlay bond, and for sizing cracks at support rings and nozzle corners. Supply the overlay procedure, the original baseline scans and the list of locations with past grinding.",
+  "sections": [
+    {
+      "heading": "Before the head comes off",
+      "html": "\u003cp>This walkthrough is for the inspector who will enter a hydrotreater or hydrocracker reactor during a catalyst change. The window is short, the crane is shared, and much of the work must be settled before the flange is opened. Four decisions come first.\u003c/p>\n\u003col>\u003cli>\u003cstrong>Who controls the atmosphere?\u003c/strong> Spent catalyst can heat up in air, so unloading is often done under nitrogen. An inert vessel kills without warning.\u003c/li>\u003cli>\u003cstrong>How will the stainless steel be protected?\u003c/strong> Agree the wash or purge before air gets in.\u003c/li>\u003cli>\u003cstrong>What did the last run show?\u003c/strong> Pressure drop, radial temperature spread in each bed and hot spots tell you which tray or bed to look at first.\u003c/li>\u003cli>\u003cstrong>What is the baseline?\u003c/strong> Bring the earlier overlay maps, crack list, tray level sheets and photographs.\u003c/li>\u003c/ol>\n\u003cp>In November 2005 two contract workers died in a reactor being purged with nitrogen at the Valero refinery in Delaware City. The CSB found that they had been working near the open top manway. The first ended up inside, and the second died trying to rescue him. Its report adds that nitrogen may also have made the air just outside the opening unsafe. The lesson for inspectors is direct: the danger starts at the manway. Do not lean over an opening to look down.\u003c/p>"
+    },
+    {
+      "heading": "Protecting sensitised stainless steel",
+      "html": "\u003cp>Internals and overlay are usually austenitic stainless steel. Long service at reactor temperature, or heat treatment during fabrication, can sensitise it: the grain boundaries lose chromium and become easy to attack. During operation an iron sulphide scale forms. Oxygen and moisture turn that scale into polythionic acid, and the acid can crack the steel along those boundaries in the course of one shutdown.\u003c/p>\n\u003cp>NACE SP0170 covers protection of austenitic stainless steel from this attack during a refinery shutdown. The usual tools are keeping oxygen out with nitrogen, keeping water out with dry conditions, neutralising with an alkaline wash, or using grades that resist sensitising. Take the solution strength and contact time from the site procedure based on the edition in force.\u003c/p>\n\u003cp>For the inspector there are two consequences. Penetrant testing and cleaning bring water and air to the surface, so they must fit the protection plan. And a crack found today may be younger than the shutdown. Note when each surface was first exposed, whether it was washed, and when it was examined.\u003c/p>"
+    },
+    {
+      "heading": "Going down through the vessel",
+      "html": "\u003cp>Work from the top. Each level is lost to view once scaffolding or the next bed blocks it, so finish the record before moving on.\u003c/p>\u003ctable>\u003ccaption>Internals by level: what to check and why it matters\u003c/caption>\u003cthead>\u003ctr>\u003cth>Level\u003c/th>\u003cth>Look for\u003c/th>\u003cth>Effect if missed\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Inlet diffuser\u003c/td>\u003ctd>Loose bolts, erosion, a tilted or cracked cone\u003c/td>\u003ctd>Feed jet strikes the tray and disturbs the liquid\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Scale basket or filter tray, where fitted\u003c/td>\u003ctd>Plugging, torn mesh, debris type\u003c/td>\u003ctd>Pressure drop returns early in the next run\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Distributor tray\u003c/td>\u003ctd>Level, blocked chimneys or caps, leaking joints, missing clamps\u003c/td>\u003ctd>Poor wetting and hot spots in the bed below\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Thermowells and their supports\u003c/td>\u003ctd>Bends, cracks at brackets, rubbing marks\u003c/td>\u003ctd>Wrong temperatures, or a leak path at the nozzle\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Quench pipe and mixing box\u003c/td>\u003ctd>Blocked holes, cracked welds, gaps at panels\u003c/td>\u003ctd>Hot and cold streams stay separate\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Bed support beams, ring and grids\u003c/td>\u003ctd>Sagging, torn screens, cracks at the ring weld\u003c/td>\u003ctd>Catalyst migrates or the bed drops\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Outlet collector\u003c/td>\u003ctd>Damaged screen, gaps at the floor, buried debris\u003c/td>\u003ctd>Catalyst passes to exchangers and valves\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Unloading nozzle and seals\u003c/td>\u003ctd>Missing packing, damaged sleeves\u003c/td>\u003ctd>Bypassing beside the bed\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Count fasteners and clamps against the drawing. A missing nut is a finding twice over: one joint is loose, and one piece of metal is somewhere below. Photograph each quadrant with a marker showing level and direction. An unlabelled photograph of a tray could be any tray.\u003c/p>"
+    },
+    {
+      "heading": "Example: how far out of level is too far",
+      "html": "\u003cp>A distributor tray relies on liquid standing at an even depth. The tray supplier or process licensor sets the tolerance. The sums below only show why it is tight. Take a tray with a design liquid depth of 75 mm over its flow holes, and eight level readings round the edge and centre. Values are illustrative.\u003c/p>\u003ctable>\u003ccaption>Example: tray level readings and their effect on flow\u003c/caption>\u003cthead>\u003ctr>\u003cth>Point\u003c/th>\u003cth>Tray height against mean\u003c/th>\u003cth>Liquid depth over the hole\u003c/th>\u003cth>Relative flow\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Lowest\u003c/td>\u003ctd>4 mm low\u003c/td>\u003ctd>79 mm\u003c/td>\u003ctd>1.026\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Mean\u003c/td>\u003ctd>0\u003c/td>\u003ctd>75 mm\u003c/td>\u003ctd>1.000\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Highest\u003c/td>\u003ctd>5 mm high\u003c/td>\u003ctd>70 mm\u003c/td>\u003ctd>0.966\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Flow through a simple hole changes with the square root of the depth above it. The low side passes √(79 ÷ 75) = 1.026 times the mean flow. The high side passes √(70 ÷ 75) = 0.966. The low side therefore gets about 6 percent more liquid than the high side, from a total slope of only 9 mm. With a shallower pool the same slope does more harm.\u003c/p>\n\u003cp>Measure with a water level or laser, and take readings on the tray panels as well as at the ring. A level ring with a sagging panel passes one check and fails the other. Measure again after repairs and after people have finished walking on the tray.\u003c/p>"
+    },
+    {
+      "heading": "Support beams, rings and the welds that hold them",
+      "html": "\u003cp>The bed support carries catalyst, liquid and the pressure drop of the run. A plugged bed can load it well beyond normal. String a line or shoot a laser along the bottom of each main beam, record the sag at mid-span, and compare it with the last shutdown. Growth matters more than one value. Ask the designer for the allowable figure.\u003c/p>\n\u003cp>Next go to where the support meets the shell. Support rings and brackets are welded to, or built up on, the overlay. Their inside corners are among the places published reviews single out for cracking, along with the grooves of ring-joint flanges and the inner corners of large nozzles. Stress from the bed load, a sharp corner and a brittle weld phase meet there.\u003c/p>\n\u003cp>Clean the corner to bright metal. Look with a strong side light, then apply penetrant where the protection plan allows it. Magnetic particle testing does not work on austenitic overlay. Mark the full length of each indication, not only its brightest part. For a deeper question, ultrasonics from the outside can show whether a crack has crossed into the base metal.\u003c/p>"
+    },
+    {
+      "heading": "Reading the overlay: cracks and disbonding",
+      "html": "\u003cp>Two overlay problems must be kept apart. A \u003cstrong>crack\u003c/strong> runs in from the wetted surface. \u003cstrong>Disbonding\u003c/strong> is a separation along the line where overlay meets base metal, parallel to the wall. Cooling drives it. The steel holds hydrogen from the run, the hydrogen collects at the interface as solubility falls, and the bond can open in the hours after shutdown. A fast cool-down leaves more hydrogen behind.\u003c/p>\n\u003cp>Disbonding is sometimes noticed as a slight bulge or a dull sound under a light tap. The dependable way to map it is straight-beam ultrasonics from the outside, with the interface echo plotted as a C-scan, which is a plan view of the wall. Do not schedule that scan too early. If the separation forms after cool-down, a scan taken while the wall is still warm may miss it.\u003c/p>\n\u003cp>In published discussion, refiners say disbonded areas are usually monitored rather than repaired at once, and that vanadium-modified base metal is less prone to the problem. Shallow overlay cracks may be ground out and watched. Deeper ones that stop short of the base metal are repaired to a qualified procedure. Cracks at the interface or in the base metal become a much larger job, because weld repair of these steels brings heat treatment with it.\u003c/p>"
+    },
+    {
+      "heading": "Example: comparing two bond maps",
+      "html": "\u003ctable>\u003ccaption>Example: one disbonded area in two shutdowns (invented values)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Measure\u003c/th>\u003cth>Previous\u003c/th>\u003cth>Now\u003c/th>\u003cth>Change\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Length along the vessel\u003c/td>\u003ctd>40 mm\u003c/td>\u003ctd>60 mm\u003c/td>\u003ctd>+20 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Width round the vessel\u003c/td>\u003ctd>25 mm\u003c/td>\u003ctd>35 mm\u003c/td>\u003ctd>+10 mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Box area, length × width\u003c/td>\u003ctd>1,000 mm²\u003c/td>\u003ctd>2,100 mm²\u003c/td>\u003ctd>2.1 times\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Depth of the echo from outside\u003c/td>\u003ctd>202 mm\u003c/td>\u003ctd>202 mm\u003c/td>\u003ctd>None\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The area has doubled, although neither dimension looks dramatic. The steady depth supports a flat separation at the interface. If part of the echo had moved outward, toward the base metal, the owner's engineer would need to know at once, because that suggests cracking has left the bond line.\u003c/p>\n\u003cp>Before reporting growth, check the set-up. A different probe, a different sizing rule or a new scan grid can produce the same change. Repeat a known stable area with today's equipment. If it has also \"grown\", the method has changed and the steel has not.\u003c/p>"
+    },
+    {
+      "heading": "The pressure shell behind the internals",
+      "html": "\u003cp>Older chromium-molybdenum reactor steels can lose toughness after long exposure between about 370 and 570 °C. This is temper embrittlement. It does not show on a surface test. Its practical result is a minimum temperature the shell must reach before pressure is raised. Confirm that the start-up procedure still carries the right value, and that any test coupons kept in the reactor are accounted for.\u003c/p>\n\u003cp>Main seams and nozzle welds are examined for cracks from outside with phased array or time-of-flight diffraction, on an interval set under the site's vessel inspection program. The wall is thick, so procedure and calibration block must suit it. One published review quotes sizing accuracy of about 1 mm for diffraction methods. Treat that as achievable with a proven procedure, not as given.\u003c/p>\n\u003cp>Connected piping and exchangers in hot hydrogen raise a different question, handled in the page on \u003ca href=\"/processes/high-temperature-hydrogen-attack-htha-inspection-strategy\">high temperature hydrogen attack\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Closing the reactor with a complete file",
+      "html": "\u003cp>Hold the closing inspection before new catalyst is loaded, bed by bed. Once a bed is full, everything beneath it is out of reach for years.\u003c/p>\n\u003cul>\u003cli>Loose items and tools counted out against the entry log.\u003c/li>\u003cli>Tray level sheet signed after the last repair.\u003c/li>\u003cli>Screens and seals checked with a feeler smaller than the smallest catalyst or support ball.\u003c/li>\u003cli>Every indication shown on one developed drawing, with method, size and decision.\u003c/li>\u003cli>Ring grooves examined and gaskets fitted new.\u003c/li>\u003cli>Areas not examined listed by level and direction, with the reason.\u003c/li>\u003c/ul>\n\u003cp>Put flow problems and metal problems in separate parts of the report. The process engineer needs the first, the pressure equipment engineer the second. Decisions made under time pressure belong in a \u003ca href=\"/guides/turnaround-emergent-scope-decision-log\">log of emergent scope\u003c/a>. Any case for running with a crack is a fitness-for-service assessment by the owner's engineer.\u003c/p>"
+    },
+    {
+      "heading": "Honest limits of an internal look",
+      "html": "\u003cp>Overlay hides the base metal from the inside. Lifting the tray panels is the only way to see their support ledges. Remote cameras used under nitrogen show position and gross damage but not hairline cracks. Penetrant finds only what is open, clean and dry. A reactor with no findings has been shown clear only where, and to the depth that, each method could see. Say which areas those were.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can an inspector enter a reactor that is under nitrogen?",
+      "a": "Only as a specialist inert entry with supplied air, trained crew, continuous monitoring and rescue arrangements. Many sites leave inert entry to catalyst handling specialists and send the inspector in after the vessel is certified for normal entry."
+    },
+    {
+      "q": "How level must a distributor tray be?",
+      "a": "The tray supplier or licensor sets the tolerance. Small slopes matter because the liquid layer is thin. Measure panels and ring, compare with the tolerance on the drawing, and measure again after repair work."
+    },
+    {
+      "q": "Is overlay disbonding a reason to repair?",
+      "a": "Usually it is mapped and monitored first. The concern rises if the area grows, joins with others, sits near a nozzle or support, or shows signs of moving into the base metal. The owner's engineer decides."
+    },
+    {
+      "q": "Why is an alkaline wash used at shutdown?",
+      "a": "It neutralises acids that form when iron sulphide scale meets air and moisture. Those acids can crack sensitised stainless steel. NACE SP0170 describes the protection options. Follow the site procedure for strength and contact time."
+    },
+    {
+      "q": "Which method finds cracks in stainless overlay?",
+      "a": "Visual examination and penetrant testing on a cleaned surface. Magnetic particle testing is not suitable on austenitic metal. Ultrasonics from outside is used to judge depth and whether the crack has reached the base metal."
+    },
+    {
+      "q": "When should the overlay bond be scanned?",
+      "a": "After the vessel has cooled and hydrogen has had time to collect at the interface, since separation can appear hours after shutdown. Agree the waiting time with the materials engineer and use it every time."
+    }
+  ],
+  "related": [
+    "/processes/high-temperature-hydrogen-attack-htha-inspection-strategy",
+    "/guides/turnaround-emergent-scope-decision-log",
+    "/safety"
+  ],
+  "references": [
+    {
+      "label": "TWI: hydroprocessing reactor integrity, the basics (2004)",
+      "url": "https://www.twi-global.com/technical-knowledge/published-papers/hydroprocessing-reactor-integrity-the-basics-november-2004"
+    },
+    {
+      "label": "AFPM question and answer: mechanical defects in weld overlay",
+      "url": "https://afpm.org/data-reports/technical-papers/qa-search/question-30-what-are-common-mechanical-defects-occur-weld"
+    },
+    {
+      "label": "NACE SP0170: protection of austenitic stainless steels from polythionic acid cracking during shutdown",
+      "url": "https://standards.globalspec.com/std/13183719/nace-sp0170"
+    },
+    {
+      "label": "US Chemical Safety Board: Valero Delaware City refinery asphyxiation incident",
+      "url": "https://www.csb.gov/valero-delaware-city-refinery-asphyxiation-incident/"
+    }
+  ],
+  "modified": "2026-12-30"
+};
 
 export const metadata: Metadata = {
-  title: "Hydroprocessing Reactor Internals Inspection: A 2026 Walkthrough",
-  description: "Practical guide for refinery / petrochemical inspection teams: how to apply hydroprocessing reactor in real inspection work, what auditors expect, and wher...",
-  keywords: ["hydroprocessing reactor","reactor internals","hydrotreater inspection","hydrocracker"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://petrochemical-ndt-hub.vercel.app/processes/hydroprocessing-reactor-internals-inspection-2026" },
-  openGraph: {
-    title: "Hydroprocessing Reactor Internals Inspection: A 2026 Walkthrough",
-    description: "Practical guide for refinery / petrochemical inspection teams: how to apply hydroprocessing reactor in real inspection work, what auditors expect, and wher...",
-    type: 'article',
-    url: "https://petrochemical-ndt-hub.vercel.app/processes/hydroprocessing-reactor-internals-inspection-2026",
-    siteName: "Petrochemical NDT Hub",
-    locale: 'en_US',
-    publishedTime: "2025-08-14T00:00:00.000Z",
-    modifiedTime: "2025-08-14T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://petrochemical-ndt-hub.vercel.app/processes/hydroprocessing-reactor-internals-inspection-2026", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Hydroprocessing Reactor Internals Inspection: A 2026 Walkthrough",
-  "description": "Practical guide for refinery / petrochemical inspection teams: how to apply hydroprocessing reactor in real inspection work, what auditors expect, and wher...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://petrochemical-ndt-hub.vercel.app"
-  },
-  "datePublished": "2025-08-14T00:00:00.000Z",
-  "dateModified": "2025-08-14T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://petrochemical-ndt-hub.vercel.app/processes/hydroprocessing-reactor-internals-inspection-2026"
-  },
-  "keywords": "hydroprocessing reactor, reactor internals, hydrotreater inspection, hydrocracker"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/processes" className="hover:underline">processes</a>
-        <span> / </span>
-        <span>Hydroprocessing Reactor Internals Inspection: A 2026 Walkthrough</span>
-      </nav>
-      <h1>Hydroprocessing Reactor Internals Inspection: A 2026 Walkthrough</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions refinery / petrochemical inspection teams, fixed-equipment engineers need to make when working on petrochemical & refinery NDT. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of hydroprocessing reactor that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any refinery / petrochemical inspection teams how often hydroprocessing reactor drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most hydroprocessing reactor programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Service context</th><td>What context does the responsible engineer need before defining the examination?</td></tr><tr><th>Evidence and locations</th><td>Can the proposed examination area be related to the evidence prompting it?</td></tr><tr><th>Decision and escalation</th><td>Who decides whether additional examination or assessment is needed?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to hydroprocessing reactor usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible hydroprocessing reactor report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of hydroprocessing reactor should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize hydroprocessing reactor in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/inventory-management-ndt-inspection-companies-kuala-lumpur" rel="noopener">the inventory management ndt inspection companies kuala lumpur resource on Atlantis NDT</a> to align their practice with what is already published in the wider community.</p><h3>How hydroprocessing reactor fits into the bigger picture</h3>
-<p>It is easy to study hydroprocessing reactor as an isolated subject — most courses do exactly that — but the engineering value only appears when you place hydroprocessing reactor alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nadcap.com/" rel="noopener nofollow">the NADCAP audit programme overview</a> to align their practice with what is already published in the wider community. For most refinery / petrochemical inspection teams the question is not "what is hydroprocessing reactor?" but "where does hydroprocessing reactor sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in hydroprocessing reactor, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on reactor internals</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>hydrocracker engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-
-<h2>Related on Petrochemical NDT Hub</h2>
-<ul>
-<li><a href="/processes/high-temperature-hydrogen-attack-htha-inspection-strategy">High Temperature Hydrogen Attack (HTHA): Inspection Strategy for Refineries</a></li>
-<li><a href="/processes/coker-drum-inspection-program-bulge-and-crack">FCC Unit Inspection: Priority Equipment and Damage Mechanisms</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

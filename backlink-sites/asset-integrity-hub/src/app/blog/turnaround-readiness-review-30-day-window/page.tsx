@@ -1,128 +1,114 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "asset-integrity-hub",
+  "path": "/blog/turnaround-readiness-review-30-day-window",
+  "title": "Turnaround Readiness Review: The Final 30 Days for Inspection",
+  "description": "A 30-day turnaround readiness check for inspection leads: gates by day, crew-hour math, access and cleaning, discovery repairs and a clear go or no-go list.",
+  "h1": "Turnaround readiness for inspection: what to settle in the final 30 days",
+  "summary": "Thirty days before feed-out, an inspection lead should be able to show that every item has a method, a prepared access point, a named crew, a written acceptance basis and a person who will decide on findings. Anything still open gets an owner and a date, or leaves the scope by a recorded decision. Use the last week to test the plan, not to extend it.",
+  "offer": "inspection",
+  "handoff": "If the crew-hour sum shows a gap on certain shifts, bring in extra ultrasonic, magnetic particle or penetrant technicians for those shifts only. Send the item list, access plan, procedures and required certifications before asking for a crew count.",
+  "related": [
+    "/blog/measuring-asset-integrity-kpis-that-actually-matter",
+    "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
+    "/blog/what-owners-should-demand-from-inspection-contractor-data"
+  ],
+  "references": [
+    {
+      "label": "California Title 8, section 5189.1: process safety management for petroleum refineries",
+      "url": "https://dir.ca.gov/title8/5189_1.html"
+    },
+    {
+      "label": "40 CFR 68.73: mechanical integrity under the EPA risk management program",
+      "url": "https://www.law.cornell.edu/cfr/text/40/68.73"
+    },
+    {
+      "label": "OSHA: 29 CFR 1910.119, process safety management of highly hazardous chemicals",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+    },
+    {
+      "label": "API: Recommended Practice 755, second edition, fatigue risk management",
+      "url": "https://www.api.org/products-and-services/standards/important-standards-announcements/recommended-practice-755"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Four questions that decide whether you are ready",
+      "html": "\u003cp>This page is written for the inspection lead on a unit shutdown, not for the turnaround manager. The scope was frozen months ago. What remains is the gap between a line on a list and a technician with the right probe standing at a clean weld. Test the plan with four questions:\u003c/p>\u003col>\u003cli>Can each item be reached, and will it be clean enough to inspect?\u003c/li>\u003cli>Is there enough qualified labour on the shift when the item becomes free?\u003c/li>\u003cli>When a finding appears at two in the morning, who decides, and against what document?\u003c/li>\u003cli>Which findings are likely, and are the material and the repair procedure already on site?\u003c/li>\u003c/ol>\u003cp>A &ldquo;yes&rdquo; needs evidence. A scaffold request number is evidence. &ldquo;Maintenance are aware&rdquo; is not.\u003c/p>"
+    },
+    {
+      "heading": "The day-by-day gates",
+      "html": "\u003ctable>\u003ccaption>Inspection gates for the last 30 days\u003c/caption>\u003cthead>\u003ctr>\u003cth>Day\u003c/th>\u003cth>Must be true\u003c/th>\u003cth>Evidence to ask for\u003c/th>\u003cth>If it is not true\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>30\u003c/td>\u003ctd>Every item has a method, extent, surface condition and report form\u003c/td>\u003ctd>Item list with no blank cells\u003c/td>\u003ctd>Close within three days or take it to the scope board\u003c/td>\u003c/tr>\u003ctr>\u003ctd>25\u003c/td>\u003ctd>Procedures approved and matched to material, thickness and temperature\u003c/td>\u003ctd>Signed procedure list against items\u003c/td>\u003ctd>Raise the missing ones first; they take longest\u003c/td>\u003c/tr>\u003ctr>\u003ctd>21\u003c/td>\u003ctd>Crew names, certificates and eyesight records reviewed\u003c/td>\u003ctd>Matrix of person against method\u003c/td>\u003ctd>Ask for replacements while they still exist\u003c/td>\u003c/tr>\u003ctr>\u003ctd>14\u003c/td>\u003ctd>Scaffold, insulation removal and cleaning requests match the inspection list\u003c/td>\u003ctd>Side-by-side comparison of tag numbers\u003c/td>\u003ctd>Correct now; late scaffolds are the usual delay\u003c/td>\u003c/tr>\u003ctr>\u003ctd>10\u003c/td>\u003ctd>Calibration blocks, couplant, lamps and spare probes on site\u003c/td>\u003ctd>Physical check in the store\u003c/td>\u003ctd>Hire or borrow\u003c/td>\u003c/tr>\u003ctr>\u003ctd>7\u003c/td>\u003ctd>Finding route tested on two invented cases\u003c/td>\u003ctd>Time taken from call to decision\u003c/td>\u003ctd>Fix the names and telephone numbers\u003c/td>\u003c/tr>\u003ctr>\u003ctd>3\u003c/td>\u003ctd>Pre-shutdown on-stream readings finished\u003c/td>\u003ctd>Results loaded and compared with history\u003c/td>\u003ctd>Move the unfinished ones into the outage and count the hours\u003c/td>\u003c/tr>\u003ctr>\u003ctd>1\u003c/td>\u003ctd>First-shift packs printed and handed over\u003c/td>\u003ctd>Crew leads can say what they do in the first two hours\u003c/td>\u003ctd>Hold a walk-through that evening\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The order is deliberate. Procedures come before people, because a certificate means little until you know which procedure the person will use.\u003c/p>"
+    },
+    {
+      "heading": "Do the crew-hour sum instead of trusting the headcount",
+      "html": "\u003cp>Contractors are booked by the head. Work arrives by the hour. Convert the list before you agree that four technicians will do.\u003c/p>\u003ctable>\u003ccaption>Example: inspection load for one unit (illustrative figures)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Task\u003c/th>\u003cth>Quantity\u003c/th>\u003cth>Rate per crew\u003c/th>\u003cth>Crew-hours\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Thickness readings\u003c/td>\u003ctd>1,800\u003c/td>\u003ctd>40 per hour\u003c/td>\u003ctd>45\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Magnetic particle testing of welds\u003c/td>\u003ctd>120\u003c/td>\u003ctd>4 per hour\u003c/td>\u003ctd>30\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Angle-beam ultrasonic testing of welds\u003c/td>\u003ctd>36\u003c/td>\u003ctd>1.5 hours each\u003c/td>\u003ctd>54\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Penetrant testing of nozzles\u003c/td>\u003ctd>24\u003c/td>\u003ctd>1 hour each\u003c/td>\u003ctd>24\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\u003cstrong>Total\u003c/strong>\u003c/td>\u003ctd>\u003c/td>\u003ctd>\u003c/td>\u003ctd>\u003cstrong>153\u003c/strong>\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Take a 12-hour shift. Permits, gas tests, travel, breaks and waiting leave perhaps 7 working hours. The load is 153 &divide; 7, or about 22 crew-shifts. Two crews on days and two on nights give 4 crew-shifts a day, so the work needs 5.5 days. If the inspection window in the schedule is 4 days, the plan fails on paper. Three crews per shift give 6 a day and a duration of about 3.7 days.\u003c/p>\u003cp>That still assumes an even flow. Vessels tend to open together. Plot the hours by shift, because the peak on the second and third nights is what breaks the plan. Add the reporting time as well. A crew that writes reports after a 12-hour shift will write poor ones.\u003c/p>\u003cp>Long hours also dull judgement. API RP 755 deals with fatigue risk for refinery and petrochemical workers. Ask how the site applies its limits to contract inspectors, and build the roster inside them.\u003c/p>"
+    },
+    {
+      "heading": "Walk the access, one item at a time",
+      "html": "\u003cp>Take the drawings to the field with the scaffold planner and the cleaning supervisor. For each item, stand where the technician will stand and check five things.\u003c/p>\u003cul>\u003cli>\u003cstrong>Reach.\u003c/strong> Is the platform at the weld, or a metre below it? Can both sides of the weld be scanned?\u003c/li>\u003cli>\u003cstrong>Surface.\u003c/strong> Does the method need bright metal, a light brush or paint in good condition? Who prepares it, and who checks it?\u003c/li>\u003cli>\u003cstrong>Cleaning standard.\u003c/strong> &ldquo;Hydroblasted&rdquo; may leave scale that hides cracks. State the finish needed for the test.\u003c/li>\u003cli>\u003cstrong>Time slot.\u003c/strong> Is the area shared with hot work, lifting or tube bundle pulling?\u003c/li>\u003cli>\u003cstrong>Exit.\u003c/strong> For entry work, are rescue cover, lighting and ventilation booked for the inspector as well as the welder?\u003c/li>\u003c/ul>\u003cp>Mark the exact inspection spots with a drawing reference before insulation returns to the ground. After an outage, half of the arguments about results come down to &ldquo;which elbow?&rdquo;.\u003c/p>"
+    },
+    {
+      "heading": "Prepare for discovery work before it is discovered",
+      "html": "\u003cp>Some equipment will be worse than expected. Guess where, using the last two outages, the damage mechanism table, and any excursions since the last inspection. Then decide what to have in hand.\u003c/p>\u003ctable>\u003ccaption>Example: preparing for likely findings (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Possible finding\u003c/th>\u003cth>Prepared in advance\u003c/th>\u003cth>Decision needed\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Thin nozzle in a sour water drum\u003c/td>\u003ctd>Required thickness calculated; plate and nozzle material identified; weld procedure chosen\u003c/td>\u003ctd>Weld build-up, replace or evaluate further\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cracks at a drum internal attachment\u003c/td>\u003ctd>Grinding limits agreed; follow-up test method and extent written\u003c/td>\u003ctd>Grind and blend, repair, or extend the search to similar welds\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Tube thinning in one exchanger pass\u003c/td>\u003ctd>Plug count limit, plugs on site, process effect of lost tubes\u003c/td>\u003ctd>Plug, replace the bundle, or run to a fixed date\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Corrosion under insulation at a support\u003c/td>\u003ctd>Clamp or pipe spool drawing; lifting plan\u003c/td>\u003ctd>Replace now or make a temporary repair with an end date\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The most useful item in that table is the required thickness. If it is known before the vessel opens, a reading of 7.8 mm gets an answer in minutes. If it is not, someone starts a calculation at midnight while a crane stands idle.\u003c/p>\u003cp>Decide the expansion rule early too. If two of ten sampled welds show cracks, do you test the next ten or all of them? Write the rule while everyone is rested and no schedule is at stake.\u003c/p>"
+    },
+    {
+      "heading": "Rehearse the finding route",
+      "html": "\u003cp>On day 7, invent two findings and run them through the real people. One should be simple, such as a thickness below the alert value. The other should be awkward, such as a crack-like indication in a weld with no spare part.\u003c/p>\u003col>\u003cli>The technician reports by the agreed route, with location, size, method and a sketch.\u003c/li>\u003cli>The inspection lead confirms the reading, or orders a second one.\u003c/li>\u003cli>The authorized inspector and the engineer are contacted, at night, on the numbers in the plan.\u003c/li>\u003cli>The engineer states what information is still missing.\u003c/li>\u003cli>A decision is written down, with its basis and any time limit.\u003c/li>\u003cli>Planning turns it into a job with material, a permit and a follow-up inspection.\u003c/li>\u003c/ol>\u003cp>Time each step. If the telephone call takes 90 minutes to reach a decision maker, the problem is the roster. The person who finds a flaw should never be asked to decide whether the equipment is fit to return to service. Below-minimum thickness or a retained flaw is a question for the owner&rsquo;s engineer. The federal rules expect a deficiency outside acceptable limits to be corrected before further use, or in a safe and timely manner with the necessary measures in place.\u003c/p>"
+    },
+    {
+      "heading": "Late scope: a rule for saying no",
+      "html": "\u003cp>Requests keep arriving in the final month. Some are right. Most are small, and they all use the same scaffolders. Accept a late item only when one of these is true:\u003c/p>\u003cul>\u003cli>a leak, an excursion or a new reading has changed the known condition\u003c/li>\u003cli>a law, a certificate or an engineer&rsquo;s time limit expires before the next outage\u003c/li>\u003cli>the item was in the approved scope and was dropped by mistake\u003c/li>\u003c/ul>\u003cp>For everything else, record the request, the risk of waiting and who accepted it. Then consider on-stream inspection after start-up. Removals need the same discipline. When an inspection leaves the list to save time, it is a deferral, and it needs the review a deferral gets. The site indicators should show it, as described in the article on \u003ca href=\"/blog/measuring-asset-integrity-kpis-that-actually-matter\">integrity KPIs\u003c/a>.\u003c/p>\u003cp>In California refineries, corrective actions that need a shutdown must be completed at the first regularly scheduled turnaround unless the employer shows in writing that this is not feasible. Check the open recommendation list against the scope before the scope closes for good.\u003c/p>"
+    },
+    {
+      "heading": "The go or no-go sheet",
+      "html": "\u003cp>Bring one page to the final review. Each line is green or red. Amber is a way to avoid the subject.\u003c/p>\u003ctable>\u003ccaption>Final inspection readiness sheet\u003c/caption>\u003cthead>\u003ctr>\u003cth>Line\u003c/th>\u003cth>Green means\u003c/th>\u003cth>Typical red\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Scope\u003c/td>\u003ctd>No item without method, extent and location\u003c/td>\u003ctd>&ldquo;Inspect as required&rdquo;\u003c/td>\u003c/tr>\u003ctr>\u003ctd>People\u003c/td>\u003ctd>Names and certificates cover every shift\u003c/td>\u003ctd>Night shift has no angle-beam technician\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Access\u003c/td>\u003ctd>Requests match the list by tag\u003c/td>\u003ctd>Three scaffolds missing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Acceptance basis\u003c/td>\u003ctd>Document and required thickness in the pack\u003c/td>\u003ctd>&ldquo;To code&rdquo; with no code named\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Findings\u003c/td>\u003ctd>Route tested, decision makers rostered\u003c/td>\u003ctd>Engineer on leave, no deputy\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Records\u003c/td>\u003ctd>Form and numbering agreed; daily upload time set\u003c/td>\u003ctd>Reports due after start-up\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Return to service\u003c/td>\u003ctd>List of inspections that must close before start-up\u003c/td>\u003ctd>No link to the start-up review\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>A red line does not always stop a shutdown. It should always have a name, a remedy and a time. If the remedy is &ldquo;work around it&rdquo;, ask the person to describe how.\u003c/p>"
+    },
+    {
+      "heading": "Closing the loop before start-up",
+      "html": "\u003cp>Plan the finish while there is still time. List the inspections and repairs that hold start-up, and agree how each will be shown as closed. California&rsquo;s refinery rule requires a pre-start-up safety review for all turnaround work. Elsewhere, site rules and changes made during the outage decide its scope.\u003c/p>\u003cp>Readings should be checked against history during the outage, while the scaffold still stands. A thickness that has grown since the last visit, or a location with no reading, can be repeated in ten minutes today. In three weeks it costs a new scaffold or stays wrong until the next outage. The article on \u003ca href=\"/blog/inspection-data-quality-when-it-quietly-fails-rbi\">inspection data errors\u003c/a> lists the checks to run each evening.\u003c/p>\u003cp>Record how long tasks really took. The next inspection lead will then start the crew-hour sum with facts instead of the guesses used in the table above.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is 30 days too late to start a readiness review?",
+      "a": "It is too late to start planning, but not to check. Earlier reviews deal with long-lead material, contracts and scope. The final month tests whether the pieces fit together. If major procedures or crews are missing at day 30, tell the turnaround manager that day, with the items affected."
+    },
+    {
+      "q": "Who should attend the inspection readiness meeting?",
+      "a": "The inspection lead, authorized inspector, unit engineer, turnaround planner, scaffold and cleaning coordinators, NDE contractor supervisor and an operations representative. Keep it short, and work through the red lines only. People who can fix nothing on the list do not need to attend."
+    },
+    {
+      "q": "What can be inspected before the shutdown?",
+      "a": "External visual checks, many ultrasonic thickness readings and some weld examinations from outside, if temperature and access allow. Doing them early frees crew-hours and may warn of trouble. Confirm that the procedure covers the surface temperature, and leave time to act on what is found."
+    },
+    {
+      "q": "How much time should be allowed for discovery work?",
+      "a": "Use the site’s own record of findings per vessel from recent outages, not a general percentage. Multiply by the typical inspection and repair hours, then place that time on the shifts after the equipment opens. If there is no record, state the assumption and review it after two days."
+    },
+    {
+      "q": "What if a technician’s certificate does not cover the task?",
+      "a": "Do not use the person for it, even under pressure. The employer’s written practice and the procedure decide who may do which work. Move the task to a covered shift or bring in someone qualified. A result from an unqualified person may have to be repeated."
+    },
+    {
+      "q": "Should inspection reports be complete before start-up?",
+      "a": "The results that support return to service must be. That means readings, findings, decisions and repair checks for equipment going back into use. Remaining paperwork can follow by a fixed date, but the data itself should already be loaded, checked and backed up."
+    }
+  ],
+  "modified": "2026-12-30"
+};
 
 export const metadata: Metadata = {
-  title: "Turnaround Readiness Review: What Matters in the Final 30-Day Window",
-  description: "Working notes for reliability engineers on turnaround readiness: how to choose the technique, document the decision, and survive the next audit.",
-  keywords: ["turnaround readiness","TAR readiness review","TAR planning","pre-TAR"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://asset-integrity-hub.vercel.app/blog/turnaround-readiness-review-30-day-window" },
-  openGraph: {
-    title: "Turnaround Readiness Review: What Matters in the Final 30-Day Window",
-    description: "Working notes for reliability engineers on turnaround readiness: how to choose the technique, document the decision, and survive the next audit.",
-    type: 'article',
-    url: "https://asset-integrity-hub.vercel.app/blog/turnaround-readiness-review-30-day-window",
-    siteName: "Asset Integrity Hub",
-    locale: 'en_US',
-    publishedTime: "2025-12-21T00:00:00.000Z",
-    modifiedTime: "2025-12-21T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://asset-integrity-hub.vercel.app/blog/turnaround-readiness-review-30-day-window", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Turnaround Readiness Review: What Matters in the Final 30-Day Window",
-  "description": "Working notes for reliability engineers on turnaround readiness: how to choose the technique, document the decision, and survive the next audit.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://asset-integrity-hub.vercel.app"
-  },
-  "datePublished": "2025-12-21T00:00:00.000Z",
-  "dateModified": "2025-12-21T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://asset-integrity-hub.vercel.app/blog/turnaround-readiness-review-30-day-window"
-  },
-  "keywords": "turnaround readiness, TAR readiness review, TAR planning, pre-TAR"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/blog" className="hover:underline">blog</a>
-        <span> / </span>
-        <span>Turnaround Readiness Review: What Matters in the Final 30-Day Window</span>
-      </nav>
-      <h1>Turnaround Readiness Review: What Matters in the Final 30-Day Window</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions reliability engineers, integrity managers, plant superintendents need to make when working on asset integrity management. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of turnaround readiness that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any reliability engineers how often turnaround readiness drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most turnaround readiness programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Asset and location identity</th><td>Can a reviewer explain why two records refer to the same physical location?</td></tr><tr><th>Evidence and history</th><td>Can the model open the exact report behind a displayed value?</td></tr><tr><th>Integration boundary</th><td>Which system remains authoritative if the model and ERP disagree?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to turnaround readiness usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible turnaround readiness report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of turnaround readiness should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize turnaround readiness in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/inventory-management-ndt-inspection-companies-london" rel="noopener">the inventory management ndt inspection companies london resource on Atlantis NDT</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-training-ras-tanura" rel="noopener">Atlantis NDT training coverage for ndt training ras tanura</a> to align their practice with what is already published in the wider community.</p><h3>How turnaround readiness fits into the bigger picture</h3>
-<p>It is easy to study turnaround readiness as an isolated subject — most courses do exactly that — but the engineering value only appears when you place turnaround readiness alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/erp/apps/ndt-reports" rel="noopener">the inspection reporting software used in modern turnarounds</a> to align their practice with what is already published in the wider community. For most reliability engineers the question is not "what is turnaround readiness?" but "where does turnaround readiness sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in turnaround readiness, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on TAR readiness review</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>pre-TAR engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in turnaround readiness usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How TAR readiness review fits into the bigger picture</h3>
-<p>It is easy to study TAR readiness review as an isolated subject — most courses do exactly that — but the engineering value only appears when you place TAR readiness review alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/erp/apps/ndt-reports" rel="noopener">the inspection reporting software used in modern turnarounds</a> to align their practice with what is already published in the wider community. For most reliability engineers the question is not "what is TAR readiness review?" but "where does TAR readiness review sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in TAR readiness review, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on TAR planning</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on Asset Integrity Hub</h2>
-<ul>
-<li><a href="/blog/damage-mechanism-review-dmr-step-by-step">Risk-Based Inspection vs Time-Based Inspection: Which Cuts Cost More?</a></li>
-<li><a href="/blog/measuring-asset-integrity-kpis-that-actually-matter">Building an Asset Integrity Management System: A 12-Month Roadmap</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

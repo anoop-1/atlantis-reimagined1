@@ -1,0 +1,109 @@
+{
+ "site": "composite-testing-hub",
+ "path": "/techniques/wind-blade-trailing-edge-bond-line-inspection",
+ "title": "Wind Blade Trailing Edge Bond Line Inspection Guide",
+ "description": "How to inspect a wind turbine blade trailing edge bond line: failure causes, ultrasonic set-up, rope or drone access, sizing, records and repair triage.",
+ "h1": "Trailing edge bond line inspection on wind turbine blades",
+ "summary": "Inspect a blade trailing edge in two passes. Use close visual or drone images to find open cracks, then ultrasound from the shell surface to find voids, missing adhesive and disbonds that have not opened. Map each finding by distance from the root and by lost bond width. Ultrasound shows gaps in contact; it cannot prove that touching surfaces are strongly bonded.",
+ "offer": "reporting",
+ "handoff": "Get outside help if the bond geometry drawing is missing, a disbond needs sizing before a repair decision, or several contractors’ blade reports have to be read side by side.",
+ "sections": [
+  {
+   "heading": "The short version for a blade engineer planning a campaign",
+   "html": "<p>The trailing edge is the long, thin rear seam where the two blade shells meet. It is closed with thick paste adhesive, it is hard to see during manufacture, and it is flexed every time the blade turns. Cameras find it once it has cracked open. Ultrasound finds many of the flaws that come before that.</p><p>If the budget allows ultrasound on only part of the fleet, spend it on blades with visible trailing edge cracks, lightning or transport damage in that zone, a known adhesive problem in the build batch, and at the large-chord region and just outboard of the root. Published failure studies point to those places more often than to the tip.</p>"
+  },
+  {
+   "heading": "Inside the joint",
+   "html": "<p>Blade shells are moulded as two halves. Towards the rear, each shell is usually a light sandwich panel that tapers to solid glass laminate where the adhesive goes. Workers lay a bead of paste on one shell, close the mould and squeeze. Nobody sees whether the paste spread to the full width. Many designs add glass laminate over the outside of the seam.</p><ul><li><strong>Adhesive thickness varies.</strong> It fills whatever gap the shells leave, so it may be a few millimetres in one place and several times that in another.</li><li><strong>The width varies too.</strong> It is wide near the root and narrow towards the tip.</li><li><strong>The inner edge is hidden</strong> except where a person or a crawler camera can enter the root end.</li><li><strong>The core stops somewhere nearby.</strong> That edge gives an ultrasonic signal that a newcomer may call a disbond.</li></ul><p>Obtain the section drawings at several radius stations before scanning. Without them the inspector is guessing at the width that should be bonded, and lost width is the number that matters.</p>"
+  },
+  {
+   "heading": "How trailing edges fail",
+   "html": "<p>A 2022 open review of blade failure research, linked below, collects the main mechanisms. Edgewise bending is the main driver, with flapwise and torsion loads adding to it. Under load the rear panels can buckle in a wave, and that wave peels the joint apart. Longer blades carry higher gravity loads in the edgewise direction, which raises that risk.</p><table><caption>Crack and flaw patterns at the trailing edge</caption><thead><tr><th>Pattern</th><th>Likely origin</th><th>Seen from outside?</th></tr></thead><tbody><tr><td>Lengthwise crack along the seam</td><td>Peel from panel buckling, or poor bond area</td><td>Yes, once it reaches the surface</td></tr><tr><td>Crosswise cracks through the adhesive</td><td>Edgewise fatigue plus stress left by curing</td><td>Often only when they reach the coating</td></tr><tr><td>Crack at one shell face</td><td>Poor surface preparation or a dry area</td><td>No, until the edge opens</td></tr><tr><td>Crack in the middle of the adhesive</td><td>Trapped air or overload of a thick bond</td><td>No</td></tr><tr><td>Missing or narrow adhesive</td><td>Bead too small, or shells did not close</td><td>No</td></tr><tr><td>Laminate crack beside the joint</td><td>Bond crack that has moved into the shell</td><td>Usually</td></tr></tbody></table><p>Trapped air bubbles and poorly wetted areas act as starters. The review also describes a 14.3 m blade tested in fatigue with deliberate trailing edge debonds: those debonds grew, while debonds between skin and core in the same blade did not. That is a good reason to repeat the scan on a known trailing edge disbond and not to rely on a single measurement.</p>"
+  },
+  {
+   "heading": "Ultrasound: which set-up for which question",
+   "html": "<p>Glass laminate and paste adhesive absorb sound heavily, so frequencies are low compared with steel work. Sandia National Laboratories compared a wide set of methods on thick blade specimens. Phased array at 1.5 MHz came out as the most widely suitable, with a zone of roughly 5 to 10 mm beneath the surface where flaws were hard to see. A 1 MHz wheel probe suited the thick spar cap, and 500 kHz was used to reach the bond line.</p><table><caption>What each method offered on blade laminates and adhesive joints</caption><thead><tr><th>Method</th><th>Useful for</th><th>Weak point</th></tr></thead><tbody><tr><td>Phased array, about 1.5 MHz</td><td>Mapping voids, missing adhesive and laminate flaws</td><td>Near-surface blind zone; needs couplant and steady pressure</td></tr><tr><td>Single-element pulse-echo</td><td>Spot checks and sizing edges</td><td>Slow for long seams</td></tr><tr><td>Air-coupled pitch-catch, 120 to 225 kHz</td><td>Dry, one-sided scanning</td><td>Less sensitive</td></tr><tr><td>Flash or lamp thermography</td><td>Quick look at shallow flaws</td><td>Missed deep bond line inserts in the trial</td></tr><tr><td>Microwave</td><td>Some near-side flaws</td><td>Missed deeper and bond line flaws, grease and mould release</td></tr><tr><td>Tap test</td><td>Marking obvious open areas by hand</td><td>Depends on the operator; poor on thick shells</td></tr></tbody></table><p>Sandia’s later blind trials gave probability of detection figures for spar cap and shear web joints. The trailing edge appeared only as a feedback specimen, where inspectors were told the answers. So those published figures should not be quoted as trailing edge performance. If the owner needs a figure, it has to come from trials on trailing edge pieces.</p>"
+  },
+  {
+   "heading": "Setting the gates: a worked example",
+   "html": "<p>An ultrasonic gate is a time window that the instrument watches. A flaw outside the gated window does not appear on the scan image, so published trials explored several gates together with depth-corrected gain.</p><table><caption>Example: echo times from one shell. Sound speeds and thicknesses are illustrative; measure them on a sample.</caption><thead><tr><th>Interface</th><th>Working</th><th>Echo arrives at</th></tr></thead><tbody><tr><td>Shell to adhesive, laminate 8 mm at 2.8 mm per µs</td><td>2 × 8 ÷ 2.8</td><td>5.7 µs</td></tr><tr><td>Extra time through adhesive, 6 mm at 2.4 mm per µs</td><td>2 × 6 ÷ 2.4</td><td>5.0 µs more</td></tr><tr><td>Adhesive to opposite shell</td><td>5.7 + 5.0</td><td>10.7 µs</td></tr><tr><td>Back of the opposite shell, another 8 mm</td><td>10.7 + 5.7</td><td>16.4 µs</td></tr></tbody></table><p>Place one gate just around 5.7 µs. A strong echo there means air behind the near shell: no adhesive, or a disbond at that face. A second gate at 10.7 µs watches the far face. A third at 16.4 µs watches the outside of the other shell, and losing that echo is a warning that something above has blocked the sound.</p><p>If the first interface is open, everything beyond it is in shadow. Scan from the other shell as well. The thickness of the adhesive will shift the second and third gates along the blade, so check them at every section change.</p><h3>Temperature moves the gates</h3><p>Sound travels more slowly in warm resin and adhesive than in cold. A gate set in a cool workshop can therefore sit slightly early on a blade that has been in the sun. Keep the reference piece beside the blade until both feel the same, check its echo positions, and check again when sun or shade changes. Record the surface temperature with each set-up. If an expected echo has moved, reset the gate before judging any missing bond signal.</p>"
+  },
+  {
+   "heading": "Rope access, platform or drone",
+   "html": "<p>Drones have replaced a great deal of rope work for photographs. They have not replaced contact testing in ordinary practice. A drone gives sharp, repeatable images of a whole blade in one visit and keeps people off the rope. A technician can press a probe, feel a loose edge, clean a stain to see whether it is a crack, and mark the surface.</p><ul><li><strong>Send the drone first</strong> when the question is which blades have open cracks. Fix the camera distance and overlap so that images from different years can be compared.</li><li><strong>Send a technician</strong> when a visible crack needs its true length, when ultrasound is specified, or when the edge must be opened and cleaned.</li><li><strong>Use a platform</strong> for long scans or repairs, where stable posture affects the quality of the data.</li><li><strong>Use the inside</strong> near the root. A crawler camera or a person under confined space rules can see the inner edge of the adhesive.</li></ul><p>Whichever route is used, the rotor must be locked and isolated under the site’s rules, with wind limits, rescue cover and dropped-object controls in place. The <a href=\"/tools/composite-inspection-access-brief\">access brief tool</a> helps gather those points before mobilisation.</p>"
+  },
+  {
+   "heading": "Coverage and time on the blade",
+   "html": "<table><caption>Example: scanning 30 m of trailing edge. Figures are illustrative.</caption><thead><tr><th>Step</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Bond width to cover</td><td>From the drawing</td><td>80 mm</td></tr><tr><td>Probe covers 50 mm, passes overlap by 10 mm</td><td>50 + 40</td><td>90 mm in two passes</td></tr><tr><td>Distance on one shell</td><td>2 × 30 m</td><td>60 m</td></tr><tr><td>Both shells</td><td>2 × 60 m</td><td>120 m</td></tr><tr><td>Pure scan time at 2 m per minute</td><td>120 ÷ 2</td><td>60 minutes</td></tr></tbody></table><p>An hour of scanning is not an hour of work. Rope moves, cleaning, couplant, calibration checks and wind stops can take several times longer. Ask the contractor to state scanning time and access time separately. That shows whether slow progress comes from the technique or from the weather.</p><p>Rain erosion, old filler, vortex generators and bolted-on serrations break contact. List those gaps as untested length. A line reading \"trailing edge scanned\" hides them.</p>"
+  },
+  {
+   "heading": "Sizing, triage and repair",
+   "html": "<p>Report the radius station, the shell side, the length along the blade, and the bonded width lost. Suppose the adhesive should be 80 mm wide and 35 mm of it shows no bond. That is 44 percent lost and 45 mm remaining. The engineer can use that. \"Moderate disbond\" is of no use to anyone.</p><table><caption>A triage pattern to agree with the blade engineer</caption><thead><tr><th>Finding</th><th>Immediate step</th><th>Follow-up</th></tr></thead><tbody><tr><td>Open lengthwise crack, or shells that move by hand</td><td>Keep the turbine stopped and call the blade engineer</td><td>Size both ends by ultrasound before repair</td></tr><tr><td>Closed disbond with a large share of the width lost</td><td>Refer before restart</td><td>Repair or short-interval repeat, as the engineer directs</td></tr><tr><td>Isolated void with good bond around it</td><td>Record and mark</td><td>Repeat at the next planned access</td></tr><tr><td>Coating crack with sound bond below</td><td>Seal to keep water out</td><td>Compare images next season</td></tr><tr><td>Unclear signal near the core edge</td><td>Check the drawing, scan from the other shell</td><td>Close out with a written reason</td></tr></tbody></table><p>Size limits must come from the blade manufacturer or the engineer responsible for the blade. No general limit fits every design. Before a repair, find both ends of the disbond with ultrasound, because the visible crack is usually shorter than the hidden one. After it, scan again with the same gates and keep both files.</p>"
+  },
+  {
+   "heading": "What the file should hold, and where trust should stop",
+   "html": "<p>Keep the blade serial number, build batch if known, drawing issue, probe and settings, sound speed check, reference block, scan start and end stations, raw data, screen images, untested lengths and surface photographs. Tie them to one blade map so that the next scan can be laid over this one. The page on <a href=\"/blog/digital-twin-for-composite-structure-integrity\">digital records for composite structures</a> covers that overlay approach.</p><p>Ultrasound depends on contact. Contaminated adhesive that touches the shell passes sound and passes the test. So does adhesive that is under-cured. A clear scan therefore says \"no gap larger than the reference was found on this length\", and build records have to answer for the rest.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a drone detect a trailing edge disbond?",
+   "a": "A camera drone can show a crack that has opened or a step between the shells. It cannot see a closed disbond inside the joint. That needs ultrasound or another method that reaches through the shell."
+  },
+  {
+   "q": "How often should the trailing edge be scanned?",
+   "a": "Follow the blade manufacturer’s maintenance manual and the owner’s risk plan. Shorten the interval for a known disbond, after lightning or overspeed events, and when a batch problem is reported."
+  },
+  {
+   "q": "Why scan from both shells?",
+   "a": "An open gap reflects nearly all the sound. Anything behind it is hidden. Scanning from the other side shows whether the opposite face is bonded and gives a second measure of the lost width."
+  },
+  {
+   "q": "Can ultrasound tell good adhesive from weak adhesive?",
+   "a": "Not reliably. It detects voids, gaps and large porosity. Weak adhesion with full contact normally looks the same as a sound bond."
+  },
+  {
+   "q": "Is the Sandia detection data valid for my trailing edge?",
+   "a": "Only as background. The blind specimens represented spar cap and shear web joints. A trailing edge has different thickness, curvature and access, so run a trial on representative pieces."
+  },
+  {
+   "q": "Should cracks be sealed straight away?",
+   "a": "Keep water out, but size the crack first. Filler over an unmeasured crack removes the visual evidence and can block couplant for the ultrasonic check that follows."
+  }
+ ],
+ "related": [
+  "/tools/composite-inspection-access-brief",
+  "/guides/composite-inspection-access-brief",
+  "/blog/digital-twin-for-composite-structure-integrity",
+  "/defects"
+ ],
+ "references": [
+  {
+   "label": "Root Causes and Mechanisms of Failure of Wind Turbine Blades: Overview (open access)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9101399/"
+  },
+  {
+   "label": "Sandia National Laboratories: screening of NDI methods for wind turbine blades",
+   "url": "https://www.osti.gov/servlets/purl/1242772"
+  },
+  {
+   "label": "Sandia SAND2017-8032X: probability of detection for wind blade inspection",
+   "url": "https://www.osti.gov/servlets/purl/1374030"
+  },
+  {
+   "label": "Sandia presentation on conventional and advanced blade NDI results",
+   "url": "https://www.osti.gov/servlets/purl/1582288"
+  },
+  {
+   "label": "DTU: initiation of trailing edge failure in full-scale wind turbine blade test",
+   "url": "https://orbit.dtu.dk/en/publications/initiation-of-trailing-edge-failure-in-full-scale-wind-turbine-bl/"
+  }
+ ],
+ "queries": [
+  "wind blade trailing edge inspection",
+  "trailing edge disbond wind turbine blade",
+  "wind turbine blade bond line ultrasonic inspection",
+  "wind blade rope access vs drone inspection"
+ ],
+ "reviewed": "2026-12-30"
+}

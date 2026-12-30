@@ -12,7 +12,7 @@ export const resources = [
   },
   {
     "href": "/processes/amine-unit-corrosion-monitoring-and-ut-strategies",
-    "title": "Amine Unit Corrosion Monitoring: UT Strategies and CML Selection",
+    "title": "Amine unit corrosion monitoring: where to put CMLs and when thickness UT is not enough",
     "group": "Subject resources"
   },
   {
@@ -22,7 +22,7 @@ export const resources = [
   },
   {
     "href": "/processes/coker-drum-inspection-program-bulge-and-crack",
-    "title": "Coker Drum Inspection Program: Bulge Tracking and Crack Mapping",
+    "title": "Coke drum inspection: tracking bulges and mapping the cracks they cause",
     "group": "Subject resources"
   },
   {
@@ -32,12 +32,12 @@ export const resources = [
   },
   {
     "href": "/processes/high-temperature-hydrogen-attack-htha-inspection-strategy",
-    "title": "High Temperature Hydrogen Attack (HTHA): Inspection Strategy for Refineries",
+    "title": "HTHA inspection strategy: screen the conditions first, then scan the welds",
     "group": "Subject resources"
   },
   {
     "href": "/processes/hydroprocessing-reactor-internals-inspection-2026",
-    "title": "Hydroprocessing Reactor Internals Inspection: A 2026 Walkthrough",
+    "title": "Hydroprocessing reactor internals inspection: a walkthrough for the catalyst change-out",
     "group": "Subject resources"
   },
   {
@@ -47,7 +47,7 @@ export const resources = [
   },
   {
     "href": "/processes/sulfidation-corrosion-crude-units-monitoring-program",
-    "title": "Naphthenic Acid Corrosion Inspection Strategy for Crude Towers",
+    "title": "Sulfidation corrosion in crude units: a monitoring program for hot piping",
     "group": "Subject resources"
   },
   {

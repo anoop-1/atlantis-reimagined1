@@ -1,128 +1,114 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "nuclear-ndt-resource",
+  "path": "/techniques/phased-array-qualification-for-nuclear-applications",
+  "title": "Phased Array Qualification for Nuclear Weld Exams",
+  "description": "What Section XI Appendix VIII qualification asks of a phased array procedure, how it differs from a practice block, and how to work out RMS sizing error.",
+  "h1": "Phased array qualification for nuclear welds: performance demonstration, practice blocks and sizing error",
+  "summary": "A phased array procedure is qualified for a Section XI weld exam by performance demonstration under Appendix VIII, using controlled specimens with real or realistic cracks whose details the candidate does not know. A block you design yourself is useful for setting up, practising and checking a scan plan. It does not qualify the procedure, the equipment or the examiner.",
+  "offer": "training",
+  "handoff": "Appendix VIII demonstrations run through the industry's own program, not through a consultant. General phased array theory and scan-plan practice are different: outside training can prepare an examiner before the formal demonstration and help an engineer read the data afterwards.",
+  "sections": [
+    {
+      "heading": "A practice block is not a qualification",
+      "html": "\u003cp>The question often arrives like this. A procedure author has a phased array unit, a list of welds and a budget for a test block. Which flaws should go into the block so that the procedure is qualified? For exams that Appendix VIII governs, no choice of flaws will do it. The rules require a demonstration on specimens held under control, with flaw positions unknown to the person being tested.\u003c/p>\u003ctable>\u003ccaption>Three kinds of specimen and what each can support\u003c/caption>\u003cthead>\u003ctr>\u003cth>Specimen\u003c/th>\u003cth>Who knows the flaws\u003c/th>\u003cth>Good for\u003c/th>\u003cth>Does not show\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Calibration block\u003c/td>\u003ctd>Everyone; machined holes or notches\u003c/td>\u003ctd>Setting range, beam angles and sensitivity\u003c/td>\u003ctd>That cracks will be found\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Practice or mock-up block\u003c/td>\u003ctd>The site or vendor\u003c/td>\u003ctd>Scan plan checks, access rehearsal, training, comparing probes\u003c/td>\u003ctd>Independent proof of detection or sizing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Performance demonstration set\u003c/td>\u003ctd>Only the administrator\u003c/td>\u003ctd>Qualification of procedure, equipment and personnel for that supplement\u003c/td>\u003ctd>Ability on components outside its range\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Machined notches explain much of the confusion. A notch has a flat face and a clean corner, so it returns a strong echo. A stress corrosion crack is tight, branched and rough. A technique that finds every notch may still miss the crack beside it. That gap is the reason performance demonstration exists.\u003c/p>"
+    },
+    {
+      "heading": "Which rules apply to which weld",
+      "html": "\u003cp>Appendix VIII is divided into supplements by component. The NRC document used for this article, a relief request with supporting industry data, refers to three that matter for piping:\u003c/p>\u003cul>\u003cli>\u003cstrong>Supplement 2\u003c/strong> for wrought austenitic piping welds.\u003c/li>\u003cli>\u003cstrong>Supplement 10\u003c/strong> for dissimilar metal welds.\u003c/li>\u003cli>\u003cstrong>Supplement 14\u003c/strong> for a coordinated demonstration of 10, 2 and 3 from the inside surface.\u003c/li>\u003c/ul>\u003cp>Qualification does not carry across by itself. A procedure demonstrated on stainless piping is not qualified for a nickel alloy nozzle weld. Nor does an outside-surface demonstration cover an exam from inside. Range matters too: diameter, thickness, access from one or both sides, crown condition and the presence of a weld overlay are all limits printed in the qualified procedure.\u003c/p>\u003cp>In the United States, 10 CFR 50.55a makes Section XI binding and adds conditions. One of them is easy to overlook when booking people. Personnel qualified under Appendix VIII must receive eight hours of hands-on training every year on specimens that contain cracks. Licensees using the 2001 Edition or later may apply the annual practice rules in Appendix VII, VII-4240, instead. The regulation also carries single-side access conditions for older code editions. For head nozzles the position is different again, and is covered in the \u003ca href=\"/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification\">head penetration article\u003c/a>.\u003c/p>\u003cp>Not every ultrasonic exam in a nuclear plant is an Appendix VIII exam. Thickness readings, construction welds and balance-of-plant work follow other code sections or the plant's own procedures. Decide this first, since it sets the kind of evidence you need.\u003c/p>"
+    },
+    {
+      "heading": "What phased array adds, and what it leaves unchanged",
+      "html": "\u003cp>A phased array probe is a row or grid of small elements fired with controlled delays. It can steer and focus the beam without moving the probe. For a weld with a wide crown or a nearby fitting, one probe position can sweep a range of angles and reach a volume that would need several fixed probes.\u003c/p>\u003col>\u003cli>It improves \u003cstrong>coverage\u003c/strong> where the probe cannot travel far.\u003c/li>\u003cli>It improves \u003cstrong>imaging\u003c/strong>, because the root, the counterbore and a crack appear in their real relation to each other.\u003c/li>\u003cli>It allows \u003cstrong>encoded records\u003c/strong> that another analyst can review without going back into the dose field.\u003c/li>\u003cli>It does not change \u003cstrong>metal\u003c/strong>. Coarse austenitic grains still scatter and bend the beam, whatever the display shows.\u003c/li>\u003cli>It does not remove the need to show \u003cstrong>detection\u003c/strong> by test.\u003c/li>\u003c/ol>\u003cp>A published study for the NRC gives a balanced picture. NUREG/CR-7204 compared phased array with radiography on carbon steel pipe welds. Ultrasound found all the planar flaws that radiography saw except two small lack-of-fusion flaws. It also found planar flaws that radiography had missed. On the other side, it missed 35 unintended volumetric flaws, most under 4 mm. The authors noted that grinding the crown flush improved scanning, and that telling planar from volumetric flaws depended on the analyst. The work was on carbon steel only, so do not carry it over to stainless or nickel alloy welds.\u003c/p>"
+    },
+    {
+      "heading": "Write the essential variables first",
+      "html": "\u003cp>A demonstrated procedure is a fixed recipe. Change an ingredient and the evidence may no longer apply. Before spending on specimens, write the list of variables you will hold constant. It becomes both the procedure and the checklist for the exam crew.\u003c/p>\u003ctable>\u003ccaption>Variables to freeze, and why each one matters\u003c/caption>\u003cthead>\u003ctr>\u003cth>Variable\u003c/th>\u003cth>What to state\u003c/th>\u003cth>Effect if it drifts\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Probe\u003c/td>\u003ctd>Model, frequency, element count, pitch, array layout\u003c/td>\u003ctd>Beam shape and grating lobes change\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Wedge\u003c/td>\u003ctd>Angle, contour range, velocity, wear limit\u003c/td>\u003ctd>All calculated angles shift\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Focal law\u003c/td>\u003ctd>Active aperture, angle range and step, focal depth, wave mode\u003c/td>\u003ctd>Sensitivity and spot size change\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Instrument and software\u003c/td>\u003ctd>Model and version\u003c/td>\u003ctd>Different delay rounding or display processing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Scan\u003c/td>\u003ctd>Pattern, index step, overlap, speed, encoder resolution\u003c/td>\u003ctd>Gaps between passes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Calibration\u003c/td>\u003ctd>Block, reflector, correction curve, check interval\u003c/td>\u003ctd>Amplitudes cannot be compared\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Analysis\u003c/td>\u003ctd>Views used, order of review, threshold, sizing method\u003c/td>\u003ctd>Two analysts reach different answers\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Treat a software update as a change. Vendors alter default palettes, gates and filters, and an analyst trained on one display can read another wrongly. Record the version on every data sheet and block updates during the outage.\u003c/p>"
+    },
+    {
+      "heading": "Check that the aperture can focus at the depth you need",
+      "html": "\u003cp>An array can focus only inside its near field. Beyond that distance a longer delay law does nothing useful. A quick estimate for a flat active aperture is N = D\u003csup>2\u003c/sup>f / 4v, where D is the aperture, f the frequency and v the sound velocity. It ignores wedge path and rectangular shape, so use it for screening and then model the real probe.\u003c/p>\u003ctable>\u003ccaption>Example: near-field estimate at 5 MHz with shear waves at 3.23 mm/µs\u003c/caption>\u003cthead>\u003ctr>\u003cth>Active aperture\u003c/th>\u003cth>Working\u003c/th>\u003cth>Near-field length\u003c/th>\u003cth>Useful for focusing on a root at 60 mm sound path?\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>10 mm\u003c/td>\u003ctd>100 × 5 ÷ (4 × 3.23)\u003c/td>\u003ctd>38.7 mm\u003c/td>\u003ctd>No; the root lies beyond it\u003c/td>\u003c/tr>\u003ctr>\u003ctd>16 mm\u003c/td>\u003ctd>256 × 5 ÷ (4 × 3.23)\u003c/td>\u003ctd>99.1 mm\u003c/td>\u003ctd>Yes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>20 mm\u003c/td>\u003ctd>400 × 5 ÷ (4 × 3.23)\u003c/td>\u003ctd>154.8 mm\u003c/td>\u003ctd>Yes, but the probe is larger and needs flatter contact\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The small aperture still detects. It simply cannot concentrate energy at that depth, so claiming a focused beam in the procedure would be wrong. In austenitic welds a lower frequency and longitudinal waves are often chosen to get through the grains. Both choices lengthen the wavelength. Repeat the sum with the values you will really use.\u003c/p>\u003cp>Contact is the next limit. A long rigid wedge on a rough crown or a tapered nozzle lifts off, and some elements lose coupling. The image may still look tidy. Monitor coupling through a reference echo, and include surface preparation in the scan plan as a requirement with a flatness limit.\u003c/p>"
+    },
+    {
+      "heading": "Sizing error, worked by hand",
+      "html": "\u003cp>Depth sizing is judged by the root mean square (RMS) of the errors across a set of flaws. The NRC document cited here gives a depth-sizing limit of 0.125 in. RMS, and shows why it matters. For large-bore welds examined from the inside, the demonstrated values were 0.224 in. for Supplement 10 and 0.367 in. for Supplement 2. Both exceed the limit, which is why the licensee sought relief.\u003c/p>\u003ctable>\u003ccaption>Example: two analysts sizing the same five cracks (error in inches, measured minus true)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Crack\u003c/th>\u003cth>Analyst A error\u003c/th>\u003cth>A squared\u003c/th>\u003cth>Analyst B error\u003c/th>\u003cth>B squared\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>1\u003c/td>\u003ctd>+0.05\u003c/td>\u003ctd>0.0025\u003c/td>\u003ctd>+0.05\u003c/td>\u003ctd>0.0025\u003c/td>\u003c/tr>\u003ctr>\u003ctd>2\u003c/td>\u003ctd>-0.08\u003c/td>\u003ctd>0.0064\u003c/td>\u003ctd>-0.08\u003c/td>\u003ctd>0.0064\u003c/td>\u003c/tr>\u003ctr>\u003ctd>3\u003c/td>\u003ctd>+0.10\u003c/td>\u003ctd>0.0100\u003c/td>\u003ctd>+0.30\u003c/td>\u003ctd>0.0900\u003c/td>\u003c/tr>\u003ctr>\u003ctd>4\u003c/td>\u003ctd>-0.12\u003c/td>\u003ctd>0.0144\u003c/td>\u003ctd>-0.12\u003c/td>\u003ctd>0.0144\u003c/td>\u003c/tr>\u003ctr>\u003ctd>5\u003c/td>\u003ctd>+0.06\u003c/td>\u003ctd>0.0036\u003c/td>\u003ctd>+0.06\u003c/td>\u003ctd>0.0036\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\u003cstrong>Mean of squares\u003c/strong>\u003c/td>\u003ctd>\u003c/td>\u003ctd>0.00738\u003c/td>\u003ctd>\u003c/td>\u003ctd>0.02338\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\u003cstrong>RMS error\u003c/strong>\u003c/td>\u003ctd>\u003c/td>\u003ctd>\u003cstrong>0.086 in.\u003c/strong>\u003c/td>\u003ctd>\u003c/td>\u003ctd>\u003cstrong>0.153 in.\u003c/strong>\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The two agree on four cracks out of five. One bad call takes B past the limit, because squaring makes large errors dominate. The lesson for training is to hunt for the outlier. Analyst B does not need more practice on everything. Crack 3 needs to be reopened: was the tip signal confused with a weld interface, or was the crack skewed?\u003c/p>\u003cp>RMS also hides direction. An analyst who always undersizes can pass and still give the engineer unsafe numbers. Plot the errors with their signs. Small samples like this one are for practice only and prove nothing about qualification.\u003c/p>"
+    },
+    {
+      "heading": "Use your own block well",
+      "html": "\u003cp>Once it is clear that the block is for preparation, it can be designed for that purpose. Copy the access problem and the metal rather than collecting flaws.\u003c/p>\u003cul>\u003cli>Make it from the same product form and welding process as the plant weld, with the same crown and counterbore.\u003c/li>\u003cli>Include the obstruction: a fitting, a taper or a branch at true distance.\u003c/li>\u003cli>Add a few notches at the root and at the far side, to check coverage and the sound path.\u003c/li>\u003cli>If budget allows, add implanted or grown cracks in the heat affected zone and in weld metal, some skewed.\u003c/li>\u003cli>Leave clean lengths. Practice on a block with a flaw everywhere teaches people to call everything.\u003c/li>\u003cli>Keep the flaw drawing away from trainees, and change the orientation between sessions.\u003c/li>\u003cli>Document the block: material certificate, weld record, flaw sizes with method and tolerance.\u003c/li>\u003c/ul>\u003cp>Run the full job on it. Set up in the protective clothing that will be worn, collect data at field speed, send files to the analyst at the other end of the site, and time every step. Errors found in rehearsal are usually ordinary ones, such as a scan direction reversed or an encoder wheel slipping on couplant.\u003c/p>"
+    },
+    {
+      "heading": "Evidence to collect before the exam starts",
+      "html": "\u003cp>The plant reviewer should be able to match four things: the qualified procedure, the equipment on the bench, the named person and the weld. A mismatch in any one stops the exam.\u003c/p>\u003col>\u003cli>Procedure number and revision, with the qualification document that lists its supplement and range.\u003c/li>\u003cli>Weld drawing showing diameter, thickness, materials, access and crown, checked against that range.\u003c/li>\u003cli>Probe, wedge, instrument and software identity, checked against the essential variables.\u003c/li>\u003cli>Each examiner's qualification scope and expiry, vision record and annual crack-specimen practice.\u003c/li>\u003cli>Scan plan with the predicted coverage and the way limits will be reported.\u003c/li>\u003cli>Raw data storage, naming and the reviewer's access to it.\u003c/li>\u003c/ol>\u003cp>If the weld falls outside the range, say so early. The options are a different qualified procedure, an extension of the demonstration, or an alternative put to the regulator by the licensee. The \u003ca href=\"/techniques/asme-section-xi-isi-program-essentials\">ISI planning article\u003c/a> explains where that step sits in the outage schedule. The \u003ca href=\"/tools/nuclear-ndt-document-support-boundary\">document boundary tool\u003c/a> helps separate a format check from a nuclear approval.\u003c/p>"
+    },
+    {
+      "heading": "What passing does not promise",
+      "html": "\u003cp>A pass shows that a procedure and a person met the detection and sizing criteria on one set of specimens. Field conditions add heat, dose, poor posture, time pressure and surfaces nobody would choose for a test. Demonstrated skill also fades without use, which is the purpose of the yearly practice rule.\u003c/p>\u003cp>Cast stainless steel, thick dissimilar metal welds, overlays and flaws in unusual directions remain hard. Call the technique owner or a specialist in performance demonstration when any of them is in scope, and before a relief request is written. Accepting a flaw for continued service is an engineering decision by the owner. The scan supplies measurements with a stated error, and nothing more.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a plant qualify phased array on its own demonstration block?",
+      "a": "Not for an exam governed by Appendix VIII. That needs performance demonstration on controlled specimens with unknown flaws. The plant's own block is for set-up, rehearsal and training."
+    },
+    {
+      "q": "What is PDI in nuclear ultrasonic testing?",
+      "a": "PDI is the Performance Demonstration Initiative, the industry program used by United States plants to carry out Appendix VIII qualification of ultrasonic procedures, equipment and personnel."
+    },
+    {
+      "q": "What is the RMS depth-sizing limit?",
+      "a": "The NRC document cited here states 0.125 in. for depth sizing in piping weld demonstrations. Check the supplement and code edition that apply to your component, since criteria are set by supplement."
+    },
+    {
+      "q": "Does conventional UT qualification cover phased array?",
+      "a": "No. Phased array has its own essential variables, and the qualification belongs to a particular procedure, equipment set and person."
+    },
+    {
+      "q": "Do Appendix VIII examiners need annual practice?",
+      "a": "Yes, under 10 CFR 50.55a. The regulation requires eight hours of hands-on training each year on specimens that contain cracks. Plants on newer code editions may use the annual practice rules in Appendix VII instead."
+    },
+    {
+      "q": "Is phased array better than radiography for nuclear piping welds?",
+      "a": "They see different things. An NRC-sponsored study on carbon steel pipe found phased array stronger on planar flaws, while it missed many small volumetric ones. The code and the regulator decide which may be used."
+    }
+  ],
+  "related": [
+    "/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification",
+    "/techniques/asme-section-xi-isi-program-essentials",
+    "/techniques"
+  ],
+  "references": [
+    {
+      "label": "NRC-docketed relief request with industry sizing data for Appendix VIII supplements (ML13029A592)",
+      "url": "https://www.nrc.gov/docs/ML1302/ML13029A592.pdf"
+    },
+    {
+      "label": "NUREG/CR-7204: phased array ultrasonic testing compared with radiography on carbon steel piping",
+      "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+    },
+    {
+      "label": "10 CFR 50.55a, Codes and standards (Cornell LII copy)",
+      "url": "https://www.law.cornell.edu/cfr/text/10/50.55a"
+    },
+    {
+      "label": "Federal Register, 30 August 2024: ASME Code editions and 10 CFR 50.55a",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-30/html/2024-19235.htm"
+    }
+  ],
+  "modified": "2026-12-30"
+};
 
 export const metadata: Metadata = {
-  title: "Phased Array Qualification for Nuclear Applications: Building a Demonstration Block",
-  description: "Phased Array Qualification for Nuclear Applications explained for nuclear ISI engineers — covering PAUT nuclear, common pitfalls, and the data your audit p...",
-  keywords: ["PAUT nuclear","phased array qualification","demonstration block","PDI PAUT"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://nuclear-ndt-resource.vercel.app/techniques/phased-array-qualification-for-nuclear-applications" },
-  openGraph: {
-    title: "Phased Array Qualification for Nuclear Applications: Building a Demonstration Block",
-    description: "Phased Array Qualification for Nuclear Applications explained for nuclear ISI engineers — covering PAUT nuclear, common pitfalls, and the data your audit p...",
-    type: 'article',
-    url: "https://nuclear-ndt-resource.vercel.app/techniques/phased-array-qualification-for-nuclear-applications",
-    siteName: "Nuclear NDT Resource",
-    locale: 'en_US',
-    publishedTime: "2026-04-15T00:00:00.000Z",
-    modifiedTime: "2026-04-15T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://nuclear-ndt-resource.vercel.app/techniques/phased-array-qualification-for-nuclear-applications", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Phased Array Qualification for Nuclear Applications: Building a Demonstration Block",
-  "description": "Phased Array Qualification for Nuclear Applications explained for nuclear ISI engineers — covering PAUT nuclear, common pitfalls, and the data your audit p...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://nuclear-ndt-resource.vercel.app"
-  },
-  "datePublished": "2026-04-15T00:00:00.000Z",
-  "dateModified": "2026-04-15T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://nuclear-ndt-resource.vercel.app/techniques/phased-array-qualification-for-nuclear-applications"
-  },
-  "keywords": "PAUT nuclear, phased array qualification, demonstration block, PDI PAUT"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/techniques" className="hover:underline">techniques</a>
-        <span> / </span>
-        <span>Phased Array Qualification for Nuclear Applications: Building a Demonstration Block</span>
-      </nav>
-      <h1>Phased Array Qualification for Nuclear Applications: Building a Demonstration Block</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions nuclear ISI engineers, ASME XI inspectors, regulatory specialists need to make when working on nuclear NDT and ASME Section XI. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of paut nuclear that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any nuclear ISI engineers how often paut nuclear drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most paut nuclear programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Programme and scope</th><td>Which programme requirements apply specifically to the proposed deliverable?</td></tr><tr><th>Supplier and personnel evidence</th><td>Who determines whether the proposed supplier is eligible for this scope?</td></tr><tr><th>Information and acceptance</th><td>Who accepts the completed support work and authorizes any subsequent use?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to paut nuclear usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible paut nuclear report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of paut nuclear should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize paut nuclear in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp" rel="noopener">the Atlantis NDT ERP overview</a> to align their practice with what is already published in the wider community.</p><h3>How PAUT nuclear fits into the bigger picture</h3>
-<p>It is easy to study PAUT nuclear as an isolated subject — most courses do exactly that — but the engineering value only appears when you place PAUT nuclear alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/conventional-ut-vs-phased-array-which-method-to-choose" rel="noopener">the conventional UT vs PAUT decision guide</a> to align their practice with what is already published in the wider community. For most nuclear ISI engineers the question is not "what is PAUT nuclear?" but "where does PAUT nuclear sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in PAUT nuclear, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on phased array qualification</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>PDI PAUT engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in PAUT nuclear usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How phased array qualification fits into the bigger picture</h3>
-<p>It is easy to study phased array qualification as an isolated subject — most courses do exactly that — but the engineering value only appears when you place phased array qualification alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/conventional-ut-vs-phased-array-which-method-to-choose" rel="noopener">the conventional UT vs PAUT decision guide</a> to align their practice with what is already published in the wider community. For most nuclear ISI engineers the question is not "what is phased array qualification?" but "where does phased array qualification sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in phased array qualification, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on demonstration block</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on Nuclear NDT Resource</h2>
-<ul>
-<li><a href="/techniques/asme-section-xi-isi-program-essentials">ASME Section XI ISI Program Essentials for Class 1 Components</a></li>
-<li><a href="/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification">Reactor Vessel Head Penetration Inspection: PDI Qualification Explained</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

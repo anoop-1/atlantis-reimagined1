@@ -1,121 +1,122 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "coating-inspection-guide",
+  "path": "/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment",
+  "title": "Osmotic Blistering vs Cathodic Disbondment in Coatings",
+  "description": "Tell osmotic blisters from cathodic disbondment on steel: where each starts, what the liquid shows, which samples to take and what the repair must change.",
+  "h1": "Osmotic blistering or cathodic disbondment: how to tell them apart",
+  "summary": "Osmotic blisters grow where water is drawn through intact film toward something soluble underneath, such as salt or trapped solvent. Cathodic disbondment starts at a break in the film when protective current makes the steel surface strongly alkaline. Position, liquid pH and the state of the steel usually separate them, but take samples before cleaning or blasting.",
+  "offer": "inspection",
+  "handoff": "Get independent help when a lining fails inside its warranty period, or when blisters and cathodic protection problems appear together. Offer the original coating records, potential readings, photographs and any liquid samples kept.",
+  "sections": [
+    {
+      "heading": "First question: is there a break in the film?",
+      "html": "\u003cp>You have drained a tank, or dug up a pipe, and the coating is lifting. The owner wants a cause by the end of the week. Begin with the simplest observation. Osmotic blisters form under film that looks whole. Cathodic disbondment spreads outward from a scratch, pinhole, weld edge or other damage where steel is exposed.\u003c/p>\u003ctable>\u003ccaption>Two failures side by side\u003c/caption>\u003cthead>\u003ctr>\u003cth>Clue\u003c/th>\u003cth>Osmotic blistering\u003c/th>\u003cth>Cathodic disbondment\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Where it starts\u003c/td>\u003ctd>Under intact film, scattered or in patches\u003c/td>\u003ctd>At a holiday or damage, spreading outward\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Needs applied or galvanic current?\u003c/td>\u003ctd>No\u003c/td>\u003ctd>Yes, from cathodic protection or a nearby active metal\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Liquid beneath\u003c/td>\u003ctd>Often present; carries salt, glycol or solvent\u003c/td>\u003ctd>May be present; strongly alkaline\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Steel when freshly opened\u003c/td>\u003ctd>May be bright, dark or lightly rusted\u003c/td>\u003ctd>Often bright, sometimes with a dark or pale deposit\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Shape\u003c/td>\u003ctd>Domes, from pinhead size upward\u003c/td>\u003ctd>Loose film that peels back with a knife\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Pattern to look for\u003c/td>\u003ctd>Hand prints, drips, old pits, one work shift\u003c/td>\u003ctd>Near anodes, around damage, along weld edges\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Real jobs can show both. Blisters may break, expose steel, and then become the starting point for disbondment.\u003c/p>"
+    },
+    {
+      "heading": "How water gets under a sound coating",
+      "html": "\u003cp>Every organic coating lets a little water vapour through. That alone is normal. Trouble starts when the water meets something it can dissolve. A drop of strong solution forms at the steel, and more water moves toward it from the weaker solution outside. Pressure rises until the film lifts.\u003c/p>\u003cp>The pressure can be estimated for a dilute solution with a simple formula: pressure = 2 × concentration × 0.0831 × temperature in kelvin, for common salt.\u003c/p>\u003ctable>\u003ccaption>Example: driving pressure at 25°C (ideal estimate)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Liquid under the film\u003c/th>\u003cth>Liquid outside\u003c/th>\u003cth>Approximate difference\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Salt solution, 0.1 mole per litre (5 bar)\u003c/td>\u003ctd>Pure water (0 bar)\u003c/td>\u003ctd>5 bar\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Salt solution, 0.6 mole per litre (30 bar)\u003c/td>\u003ctd>Pure water (0 bar)\u003c/td>\u003ctd>30 bar\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Salt solution, 0.6 mole per litre (30 bar)\u003c/td>\u003ctd>Salt water of the same strength (30 bar)\u003c/td>\u003ctd>About zero\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>These are illustrative numbers from an idealised formula, not values to expect in a blister. They do explain something seen in practice. A lining over salty steel can blister faster in clean or demineralised water than in seawater, because the difference across the film is larger. The purest water in the plant may be the hardest on a poorly cleaned tank.\u003c/p>"
+    },
+    {
+      "heading": "Sources of soluble material to look for",
+      "html": "\u003cul>\u003cli>\u003cstrong>Salt left on the steel.\u003c/strong> Old immersed or coastal steel holds salt at the bottom of pits, even after blasting.\u003c/li>\u003cli>\u003cstrong>Contaminated abrasive or wash water.\u003c/strong> The whole area may then be affected evenly.\u003c/li>\u003cli>\u003cstrong>Trapped solvent.\u003c/strong> Heavy film, short overcoat times or poor tank ventilation leave water-soluble solvents such as glycol ethers inside the coating.\u003c/li>\u003cli>\u003cstrong>Hand marks and sweat.\u003c/strong> Blisters in the shape of fingers are rare but hard to argue with.\u003c/li>\u003cli>\u003cstrong>Salt between coats.\u003c/strong> If blisters lie between layers, the contamination arrived during the overcoat interval, not before the primer.\u003c/li>\u003c/ul>\u003cp>A temperature difference makes matters worse. When the liquid is warmer than the steel wall, water is driven toward the cold steel. This is often called cold-wall effect. Compare insulated and uninsulated parts of the same tank before blaming workmanship.\u003c/p>"
+    },
+    {
+      "heading": "How protective current can lift a coating",
+      "html": "\u003cp>Cathodic protection makes steel the cathode of a cell so that it does not rust. At any bare spot, oxygen and water react at the steel and leave hydroxide behind. The liquid there becomes strongly alkaline. At more negative potentials, hydrogen gas may form as well.\u003c/p>\u003cp>High alkalinity attacks the bond between coating and steel, and the oxide layer that the bond relies on. The loosened zone creeps out from the edge of the damage. A small loose rim around an old holiday can be tolerable, because current may still protect the steel. The serious case is film that has come loose but still covers the steel and blocks current from reaching it.\u003c/p>\u003ctable>\u003ccaption>Laboratory tests that rank coatings for this\u003c/caption>\u003cthead>\u003ctr>\u003cth>ASTM method\u003c/th>\u003cth>Setting\u003c/th>\u003cth>Use\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>G8\u003c/td>\u003ctd>Pipeline coatings at room temperature\u003c/td>\u003ctd>Compare how far film loosens from a made hole\u003c/td>\u003c/tr>\u003ctr>\u003ctd>G42\u003c/td>\u003ctd>Pipeline coatings at raised temperature\u003c/td>\u003ctd>Same comparison for hot lines\u003c/td>\u003c/tr>\u003ctr>\u003ctd>G95\u003c/td>\u003ctd>Attached cell method\u003c/td>\u003ctd>Listed as withdrawn; older data sheets may still quote it\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The result is usually a distance or area of loosened film after a fixed time. It ranks products under one set of conditions. It does not predict how many millimetres will loosen on your pipe each year.\u003c/p>"
+    },
+    {
+      "heading": "Sampling before anyone cleans the surface",
+      "html": "\u003cp>Evidence disappears quickly once a pressure washer starts. Ask for a hold on cleaning, and work through these steps on several places, including one that looks sound.\u003c/p>\u003col>\u003cli>Photograph the whole area, then each blister with a scale and a location mark.\u003c/li>\u003cli>Rate blister size and density with ASTM D714. It uses reference pictures for size and the words few, medium, medium dense and dense for number. The size scale runs backwards: 10 means none, and lower numbers mean larger blisters.\u003c/li>\u003cli>Dry the outside. Draw liquid from an unbroken blister with a clean syringe. Wear eye protection and gloves, because the liquid can be caustic and under pressure.\u003c/li>\u003cli>Test the pH at once with fresh paper. Exposure to air changes it.\u003c/li>\u003cli>Keep the rest in a clean sealed vial for ion and solvent analysis.\u003c/li>\u003cli>Open the blister and note which layer let go: steel to primer, or coat to coat.\u003c/li>\u003cli>Look at the steel colour in the first few seconds. Bright metal can rust while you change lenses.\u003c/li>\u003cli>Peel outward from a holiday with a blunt knife and measure how far the loose film extends.\u003c/li>\u003cli>Measure film thickness on sound coating nearby.\u003c/li>\u003c/ol>"
+    },
+    {
+      "heading": "Reading the evidence together",
+      "html": "\u003cp>No single clue is enough. A high pH strongly suggests cathodic activity, but a rusting pit inside a blister also has alkaline areas around it. A neutral or slightly acidic liquid with high conductivity points toward salt. A sweet or solvent smell suggests retained solvent, though smelling samples on purpose is not a safe test; send them to a laboratory.\u003c/p>\u003ctable>\u003ccaption>Example: three findings from one tank floor\u003c/caption>\u003cthead>\u003ctr>\u003cth>Location\u003c/th>\u003cth>Observation\u003c/th>\u003cth>Reasonable reading\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Centre plates\u003c/td>\u003ctd>Small dense blisters, film whole, liquid near pH 6, very conductive\u003c/td>\u003ctd>Osmotic; test steel for salt and review wash records\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Around two anodes\u003c/td>\u003ctd>Loose film 30 mm out from chips, liquid near pH 12, bright steel\u003c/td>\u003ctd>Cathodic disbondment; check potentials and anode position\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Below the manway\u003c/td>\u003ctd>Large blisters between coats only\u003c/td>\u003ctd>Contamination or solvent between coats; check overcoat log\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The case is invented. It shows why one label for the whole tank would be wrong. Three areas have three causes, and a single repair method would leave at least one of them in place. Write “consistent with” when the evidence supports a cause without proving it.\u003c/p>"
+    },
+    {
+      "heading": "Salt testing: turning a meter reading into a number",
+      "html": "\u003cp>Surface salt is often measured by the Bresle patch method. A patch is stuck to the steel, water is injected and worked for the set time, and conductivity is read. ISO 8502-6 covers extraction and ISO 8502-9 covers conductivity.\u003c/p>\u003cp>\u003cstrong>Example.\u003c/strong> A patch of 1,250 mm² is used with 3 ml of water. Conductivity rises by 20 microsiemens per centimetre above the blank. With a factor of 5, which ISO 8502-9 uses for a typical salt mix, the result is 24 mg/m², the same as 2.4 µg/cm². Some instruments and older procedures use 6 instead, so record the factor with the result. Mixing up the two units is a tenfold error, so always write them out.\u003c/p>\u003cp>Limits vary with service. Published guidance quotes 50 mg/m² for ship ballast tanks under the maritime performance standard, and 20 mg/m² in ISO 12944-9 for offshore systems. Confirm the figure and edition named in your contract. Conductivity counts all dissolved ions and does not identify chloride. Under a failed lining, test cleaned steel in the blistered zone and in a good zone. A clear difference between them says more than either value alone.\u003c/p>"
+    },
+    {
+      "heading": "A repair has to change the cause",
+      "html": "\u003ctable>\u003ccaption>Matching the repair to the cause\u003c/caption>\u003cthead>\u003ctr>\u003cth>Cause found\u003c/th>\u003cth>What must change\u003c/th>\u003cth>If it is ignored\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Salt on steel\u003c/td>\u003ctd>Wash, blast and retest until the salt limit is met\u003c/td>\u003ctd>Blisters return in the same places\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Trapped solvent\u003c/td>\u003ctd>Thinner coats, longer intervals, more ventilation\u003c/td>\u003ctd>New blisters in the thickest film\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Salt between coats\u003c/td>\u003ctd>Clean and test before each coat\u003c/td>\u003ctd>Coats separate again\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cold steel wall\u003c/td>\u003ctd>Insulation or a lining made for the temperature difference\u003c/td>\u003ctd>Early blistering on the same wall\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Too much protective current\u003c/td>\u003ctd>Review potentials and anode layout with a corrosion specialist\u003c/td>\u003ctd>New film loosens around each holiday\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Mechanical damage\u003c/td>\u003ctd>Repair holidays and protect from impact\u003c/td>\u003ctd>Loose rims grow slowly\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Blistered lining is not always an emergency. Small, unbroken, stable blisters over steel that is not rusting may be left and watched if the owner and the coating supplier agree. Opening them all can do more harm than waiting. Map them, measure a few and compare at the next outage.\u003c/p>\u003cp>Broken blisters with rust need steel thickness readings. Clean to sound metal, measure pit depth and remaining wall, and pass the figures to the owner’s inspector. Judging whether the steel can stay in service belongs to the owner’s engineer. After recoating, a \u003ca href=\"/inspections/holiday-detection-low-voltage-vs-high-voltage\">holiday test\u003c/a> checks the new film for openings but will not reveal salt sealed beneath it.\u003c/p>"
+    },
+    {
+      "heading": "Repair now, later, or not at all",
+      "html": "\u003cp>Not every blister needs a blasting crew this shutdown. Sort them by what they threaten.\u003c/p>\u003ctable>\u003ccaption>A triage to agree with the owner\u003c/caption>\u003cthead>\u003ctr>\u003cth>What is found\u003c/th>\u003cth>Sensible first response\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Broken blisters with pitting beneath\u003c/td>\u003ctd>Measure pit depth and remaining wall, then repair before return to service\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Intact blisters, bright steel, few in number\u003c/td>\u003ctd>Map, photograph and recheck at the next opening, if the lining maker agrees\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Dense blistering across a whole course\u003c/td>\u003ctd>Treat as a system failure; patches will chase the edge\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Lifting around breaks on a protected structure\u003c/td>\u003ctd>Review the protection potential before recoating\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Opening an intact blister ends its life as a barrier. Open only as many as the diagnosis needs, and plan how each opened spot will be closed. When blisters are left in place, record their size and count inside a marked frame, so that growth can be proved later instead of argued about.\u003c/p>"
+    },
+    {
+      "heading": "What a failure report should and should not say",
+      "html": "\u003cp>Give facts first: locations, counts, photographs, pH, laboratory results, thickness and potentials. Then give the reading of those facts, how sure you are, and what was not tested. List the original application records you asked for and never received.\u003c/p>\u003cp>Stay out of blame. “Salt was found under the primer in the centre plates” is a finding. “The contractor failed to wash the steel” is a claim about people, and the record may show that no wash was specified. The article on \u003ca href=\"/blog/coating-inspection-records-that-survive-a-warranty-dispute\">records in a warranty dispute\u003c/a> explains why that distinction pays off, and \u003ca href=\"/defects\">the defects page\u003c/a> covers other forms of coating breakdown.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can osmotic blistering happen without cathodic protection?",
+      "a": "Yes. It needs water, a film that passes some of it, and soluble material underneath. Fibreglass boat hulls blister in a similar way with no steel or current involved."
+    },
+    {
+      "q": "Does a high pH prove cathodic disbondment?",
+      "a": "No. It is strong evidence when found with bright steel at the edge of a holiday and a protection system in use. Ordinary corrosion also creates alkaline zones, so read pH with the other clues."
+    },
+    {
+      "q": "Should every blister be broken and repaired?",
+      "a": "Not by default. Repair broken ones and those with rust beneath. Intact, stable blisters may be monitored if the owner and coating supplier agree, especially when repair would disturb sound film."
+    },
+    {
+      "q": "Will a thicker coating stop blistering?",
+      "a": "It slows water down, but salt or solvent left below still draws it in. Very thick coats can also trap solvent and cause the problem they were meant to prevent."
+    },
+    {
+      "q": "How quickly can osmotic blisters appear?",
+      "a": "It ranges from weeks to years, depending on temperature, water purity, film and contamination. Early blistering in clean, warm water is a good reason to look at surface salt and solvent first."
+    },
+    {
+      "q": "Does turning down cathodic protection solve disbondment?",
+      "a": "It might reduce the rate, but it can also leave bare steel without enough protection. A corrosion specialist should review potentials before anyone changes the output."
+    }
+  ],
+  "related": [
+    "/inspections/holiday-detection-low-voltage-vs-high-voltage",
+    "/defects",
+    "/blog/coating-inspection-records-that-survive-a-warranty-dispute"
+  ],
+  "references": [
+    {
+      "label": "DeFelsko: interpreting soluble salt results by the Bresle method",
+      "url": "https://www.defelsko.com/resources/how-to-interpret-soluble-salt-test-results-understanding-iso-8502-6-9-bresle-method"
+    },
+    {
+      "label": "ASTM D714: evaluating degree of blistering of paints",
+      "url": "https://store.astm.org/d0714-25.html"
+    },
+    {
+      "label": "ASTM G8: cathodic disbonding of pipeline coatings",
+      "url": "https://store.astm.org/g0008-24.html"
+    },
+    {
+      "label": "ASTM G42: cathodic disbonding at elevated temperature",
+      "url": "https://store.astm.org/g0042-11r19e01.html"
+    },
+    {
+      "label": "Soft Matter (2021): research paper on osmotic blistering",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2021/sm/d1sm00986a"
+    }
+  ],
+  "modified": "2026-12-30"
+};
 
 export const metadata: Metadata = {
-  title: "Coating Failure Modes: Osmotic Blistering, Disbondment, and What Each Tells You",
-  description: "Working notes for AMPP coatings inspectors on coating failure: how to choose the technique, document the decision, and survive the next audit.",
-  keywords: ["coating failure","osmotic blistering","cathodic disbondment","paint failure analysis"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://coating-inspection-guide.vercel.app/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment" },
-  openGraph: {
-    title: "Coating Failure Modes: Osmotic Blistering, Disbondment, and What Each Tells You",
-    description: "Working notes for AMPP coatings inspectors on coating failure: how to choose the technique, document the decision, and survive the next audit.",
-    type: 'article',
-    url: "https://coating-inspection-guide.vercel.app/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment",
-    siteName: "Coating Inspection Guide",
-    locale: 'en_US',
-    publishedTime: "2026-04-19T00:00:00.000Z",
-    modifiedTime: "2026-04-19T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://coating-inspection-guide.vercel.app/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Coating Failure Modes: Osmotic Blistering, Disbondment, and What Each Tells You",
-  "description": "Working notes for AMPP coatings inspectors on coating failure: how to choose the technique, document the decision, and survive the next audit.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://coating-inspection-guide.vercel.app"
-  },
-  "datePublished": "2026-04-19T00:00:00.000Z",
-  "dateModified": "2026-04-19T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://coating-inspection-guide.vercel.app/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment"
-  },
-  "keywords": "coating failure, osmotic blistering, cathodic disbondment, paint failure analysis"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/inspections" className="hover:underline">inspections</a>
-        <span> / </span>
-        <span>Coating Failure Modes: Osmotic Blistering, Disbondment, and What Each Tells You</span>
-      </nav>
-      <h1>Coating Failure Modes: Osmotic Blistering, Disbondment, and What Each Tells You</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions AMPP coatings inspectors, blast/paint QC managers need to make when working on coating and corrosion inspection. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of coating failure that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any AMPP coatings inspectors how often coating failure drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most coating failure programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Specification and stage</th><td>Does the report make clear which stage was observed and which was not?</td></tr><tr><th>Location and measurement record</th><td>Can a reviewer locate the area and understand the conditions associated with the result?</td></tr><tr><th>Disposition and handover</th><td>Who decides the disposition and how is the completed follow-up recorded?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to coating failure usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible coating failure report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of coating failure should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize coating failure in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How coating failure fits into the bigger picture</h3>
-<p>It is easy to study coating failure as an isolated subject — most courses do exactly that — but the engineering value only appears when you place coating failure alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nrc.gov/reactors/operating/ops-experience.html" rel="noopener nofollow">NRC operating experience reports</a> to align their practice with what is already published in the wider community. For most AMPP coatings inspectors the question is not "what is coating failure?" but "where does coating failure sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in coating failure, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on osmotic blistering</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>paint failure analysis engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in coating failure usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-
-<h2>Related on Coating Inspection Guide</h2>
-<ul>
-<li><a href="/inspections/ssp-sp10-vs-sp5-blast-profile-decisions">SSPC-SP10 vs SP5 Blast Profile Decisions on Carbon Steel</a></li>
-<li><a href="/inspections/tsa-thermal-spray-aluminum-inspection-cui">Wet Film Thickness vs Dry Film Thickness: When Each Fails You</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }
