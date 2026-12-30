@@ -23,19 +23,19 @@ export const site = {
       "label": "Weld NDT Methods"
     },
     {
-      "href": "/ndt-methods/rt-weld",
+      "href": "/ndt-methods",
       "label": "Radiographic Testing for Welds"
     },
     {
-      "href": "/ndt-methods/ut-weld",
+      "href": "/ndt-methods",
       "label": "Ultrasonic Weld Testing"
     },
     {
-      "href": "/ndt-methods/mt-weld",
+      "href": "/ndt-methods",
       "label": "Magnetic Particle Weld Testing"
     },
     {
-      "href": "/ndt-methods/paut-weld",
+      "href": "/ndt-methods",
       "label": "Phased Array Weld Scanning"
     }
   ],

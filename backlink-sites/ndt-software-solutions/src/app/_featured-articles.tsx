@@ -13,12 +13,12 @@ export default function FeaturedArticles() {
         <a href="/solutions" className="text-sm text-blue-600 hover:underline">Browse all &rarr;</a>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="/solutions/ndt-reporting-software-buyer-checklist-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/buyer-guide" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2024-10-31</div>
           <div className="mt-1 text-base font-semibold text-gray-900">NDT Reporting Software Buyer Checklist (2026)</div>
           <div className="mt-2 text-sm text-gray-600">NDT Reporting Software Buyer Checklist (2026)</div>
         </a>
-        <a href="/solutions/on-prem-vs-saas-ndt-platforms-trade-offs" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/buyer-guide" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2025-03-22</div>
           <div className="mt-1 text-base font-semibold text-gray-900">On-Prem vs SaaS NDT Platforms: Real Trade-Offs</div>
           <div className="mt-2 text-sm text-gray-600">On-Prem vs SaaS NDT Platforms: Real Trade-Offs</div>
@@ -38,7 +38,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Data Retention Policy for NDT Files: 7 Years or Life of Asset?</div>
           <div className="mt-2 text-sm text-gray-600">Data Retention Policy for NDT Files: 7 Years or Life of Asset?</div>
         </a>
-        <a href="/solutions/integrating-paut-files-into-an-integrity-platform" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2025-05-15</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Integrating PAUT Files Into an Integrity Platform: Data Formats Compared</div>
           <div className="mt-2 text-sm text-gray-600">Integrating PAUT Files Into an Integrity Platform: Data Formats Compared</div>
@@ -48,7 +48,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Role-Based Access Control for Inspection Data: A Practical Setup</div>
           <div className="mt-2 text-sm text-gray-600">Role-Based Access Control for Inspection Data: A Practical Setup</div>
         </a>
-        <a href="/solutions/api-first-ndt-software-evaluation-criteria" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2025-12-11</div>
           <div className="mt-1 text-base font-semibold text-gray-900">API-First NDT Software: Evaluation Criteria for Future-Proof Choice</div>
           <div className="mt-2 text-sm text-gray-600">API-First NDT Software: Evaluation Criteria for Future-Proof Choice</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Inspection Photo Management Best Practices for Large Projects</div>
           <div className="mt-2 text-sm text-gray-600">Inspection Photo Management Best Practices for Large Projects</div>
         </a>
-        <a href="/solutions/choosing-a-cmms-aware-ndt-platform-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
+        <a href="/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo" className="block p-4 bg-white border border-gray-200 rounded hover:border-blue-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-blue-600">2026-05-07</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Choosing a CMMS-Aware NDT Platform in 2026</div>
           <div className="mt-2 text-sm text-gray-600">Choosing a CMMS-Aware NDT Platform in 2026</div>

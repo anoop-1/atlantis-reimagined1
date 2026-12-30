@@ -1,43 +1,46 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export const metadata: Metadata = {
-  alternates: { canonical: "https://rail-ndt-resource.vercel.app/rail" },
-  title: 'Rail NDT Resource — In-Depth Articles',
-  description: 'Long-form practical articles on rail NDT (track and rolling stock) for rail track engineers, rolling-stock NDT, rail mechanical leads.',
+const hub = {
+  "path": "/rail",
+  "h1": "Rail and rolling stock inspection guides",
+  "intro": "Axles, wheelsets, rail heads and field welds fail in different ways. These guides explain the scan set-ups, their blind areas and the records needed when a defect is found.",
+  "items": [
+    {
+      "href": "/rail/rail-corrosion-fatigue-detection-rcf-cracking",
+      "title": "Detecting rolling contact fatigue (RCF) cracks in rail",
+      "description": "Find and size rolling contact fatigue in rail: head checks, squats and shells, eddy current depth limits, ultrasonic masking and grinding calculations."
+    },
+    {
+      "href": "/rail/rail-axle-ultrasonic-inspection-procedure",
+      "title": "How to write an ultrasonic inspection procedure for railway axles",
+      "description": "How to write a railway axle ultrasonic procedure: crack sites, near-end, far-end, high-angle and bore scans, probe geometry, reference axles and records."
+    },
+    {
+      "href": "/rail/rail-flaw-detection-vehicle-types-and-tradeoffs",
+      "title": "Rail flaw detection vehicles: types and trade-offs",
+      "description": "Compare rail flaw detection vehicles by verification model, sensor reach, speed and invalid test length, with crew-capacity and test-interval examples."
+    },
+    {
+      "href": "/rail/rolling-stock-wheel-set-ndt-paut-and-mt",
+      "title": "Rolling stock wheelset NDT with phased array and MT",
+      "description": "Plan wheelset NDT zone by zone: phased array for shattered and vertical split rims, magnetic particle for plate and axle, scan sums and shop records."
+    },
+    {
+      "href": "/rail/thermite-weld-inspection-on-continuous-welded-rail",
+      "title": "Thermite weld inspection on continuous welded rail",
+      "description": "Inspect thermite rail welds before and after traffic: defect positions, 70, 45 and 0 degree probe set-ups, foot coverage limits, decisions and records."
+    }
+  ]
 };
 
-export default function ContainerIndex() {
-  return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">Rail NDT Resource — In-Depth Articles</h1>
-      <p className="text-gray-600 mt-3">Practical long-form guides on rail NDT (track and rolling stock), written for rail track engineers, rolling-stock NDT, rail mechanical leads.</p>
-      <ul className="mt-8">
-        <li className="border-b border-gray-200 py-6">
-          <a href="/rail/rail-flaw-detection-vehicle-types-and-tradeoffs" className="text-xl font-semibold text-gray-900 hover:text-orange-600">Rail Flaw Detection Vehicles: Types, Speeds, and Trade-Offs</a>
-          <p className="text-sm text-gray-500 mt-2">By Kelvin Owen, AREMA &middot; 2024-09-20</p>
-          <p className="text-gray-700 mt-3">Rail Flaw Detection Vehicles: Types, Speeds, and Trade-Offs</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/rail/rolling-stock-wheel-set-ndt-paut-and-mt" className="text-xl font-semibold text-gray-900 hover:text-orange-600">Rolling Stock Wheel Set NDT: PAUT and MT in Practice</a>
-          <p className="text-sm text-gray-500 mt-2">By Kelvin Owen, AREMA &middot; 2025-02-21</p>
-          <p className="text-gray-700 mt-3">Rolling Stock Wheel Set NDT: PAUT and MT in Practice</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/rail/thermite-weld-inspection-on-continuous-welded-rail" className="text-xl font-semibold text-gray-900 hover:text-orange-600">Thermite Weld Inspection on Continuous Welded Rail</a>
-          <p className="text-sm text-gray-500 mt-2">By Saskia Vandenburg, IWE &middot; 2025-07-25</p>
-          <p className="text-gray-700 mt-3">Thermite Weld Inspection on Continuous Welded Rail</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/rail/rail-corrosion-fatigue-detection-rcf-cracking" className="text-xl font-semibold text-gray-900 hover:text-orange-600">Rail Rolling Contact Fatigue (RCF): Detection and Mitigation</a>
-          <p className="text-sm text-gray-500 mt-2">By Kelvin Owen, AREMA &middot; 2025-12-04</p>
-          <p className="text-gray-700 mt-3">Rail Rolling Contact Fatigue (RCF): Detection and Mitigation</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/rail/rail-bridge-truss-inspection-aar-mra" className="text-xl font-semibold text-gray-900 hover:text-orange-600">Rail Bridge Truss Inspection: AAR and Operator Practice</a>
-          <p className="text-sm text-gray-500 mt-2">By Saskia Vandenburg, IWE &middot; 2026-04-18</p>
-          <p className="text-gray-700 mt-3">Rail Bridge Truss Inspection: AAR and Operator Practice</p>
-        </li>
-      </ul>
-    </div>
-  );
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Rail NDT Resources" },
+  description: "Axles, wheelsets, rail heads and field welds fail in different ways. These guides explain the scan set-ups, their blind areas and the records needed when a.",
+  alternates: { canonical: "https://rail-ndt-resource.vercel.app/rail" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

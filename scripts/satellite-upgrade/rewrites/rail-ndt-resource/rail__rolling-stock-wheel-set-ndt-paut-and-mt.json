@@ -1,0 +1,108 @@
+{
+ "site": "rail-ndt-resource",
+ "path": "/rail/rolling-stock-wheel-set-ndt-paut-and-mt",
+ "title": "Wheelset NDT: Phased Array and MT Inspection Plan",
+ "description": "Plan wheelset NDT zone by zone: phased array for shattered and vertical split rims, magnetic particle for plate and axle, scan sums and shop records.",
+ "h1": "Rolling stock wheelset NDT with phased array and MT",
+ "summary": "Use phased array ultrasound for buried rim flaws and magnetic particle testing for surface cracks in the plate, flange and exposed axle. Scan the rim from the tread and side face, because horizontal and vertical cracks reflect differently. Do the recorded tests after turning, and state every covered or unread zone.",
+ "offer": "inspection",
+ "handoff": "Outside testers can help when a shop is proving a new array set-up, clearing a suspect wheel batch or lacks one of the two methods. Have wheel drawings, numbers, turning records and the required standard ready.",
+ "related": [
+  "/rail/rail-axle-ultrasonic-inspection-procedure",
+  "/rail/rail-bearing-and-axlebox-ndt-program",
+  "/wheel-inspection"
+ ],
+ "references": [
+  {
+   "label": "FRA: Broken Rims in Railroad Wheels",
+   "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/14325/Broken%20Rims%20in%20Railroad%20Wheels_final.pdf"
+  },
+  {
+   "label": "FRA (2023): Vertical Split Rim, causes and prevention",
+   "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2023-09/Vertical%20Split%20Rim%20Causes%20and%20Prevention.pdf"
+  },
+  {
+   "label": "49 CFR 215.103, Defective wheel",
+   "url": "https://www.law.cornell.edu/cfr/text/49/215.103"
+  },
+  {
+   "label": "EN 16910-1:2018, NDT of wheelsets in maintenance",
+   "url": "https://www.evs.ee/en/evs-en-16910-1-2018"
+  },
+  {
+   "label": "Evident: Inspecting train wheels using phased array",
+   "url": "https://ims.evidentscientific.com/en/applications/inspecting-train-wheels-using-phased-array"
+  },
+  {
+   "label": "ASNT Materials Evaluation (2024): railway axle inspection review",
+   "url": "https://source.asnt.org/20s0u1v/31"
+  }
+ ],
+ "queries": [
+  "wheelset ndt",
+  "train wheel phased array inspection",
+  "vertical split rim ultrasonic testing",
+  "railway wheel magnetic particle testing"
+ ],
+ "sections": [
+  {
+   "heading": "Assign each zone to a method first",
+   "html": "<p>Phased array ultrasonic testing (PAUT) and magnetic particle testing (MT) are not rivals in a wheel shop. PAUT looks inside the rim. MT finds cracks open to, or just under, a magnetic steel surface. A sound shop plan gives each wheelset zone one main method, one backup and a named gap.</p><table><caption>Zone plan for a typical solid wheel and axle</caption><thead><tr><th>Zone</th><th>Main method</th><th>Why</th><th>Gap to declare</th></tr></thead><tbody><tr><td>Rim below the tread</td><td>PAUT or 0° UT from tread</td><td>Horizontal shelling cracks reflect well</td><td>Near-surface dead zone</td></tr><tr><td>Rim, vertical plane</td><td>UT from the rim side face</td><td>Crack faces the side probe</td><td>Areas under the clamp or paint build-up</td></tr><tr><td>Flange root and tread surface</td><td>MT or eddy current after turning</td><td>Short surface cracks</td><td>Depth of crack</td></tr><tr><td>Plate, both faces</td><td>MT or close visual</td><td>Fatigue at fillets, holes and stamp marks</td><td>Coated or shot-peened areas</td></tr><tr><td>Hub bore and wheel seat</td><td>Special UT from axle or hub</td><td>Covered by the press fit</td><td>MT cannot see this area while assembled</td></tr><tr><td>Axle body and fillets</td><td>MT with parts off, UT with parts on</td><td>Transverse fatigue</td><td>Backing ring, seats and discs</td></tr></tbody></table><p>In Europe, EN 16910-1 covers testing of wheelsets during in-service and off-vehicle maintenance, including ultrasonic, magnetic particle and eddy current methods, documents and traceability. It does not cover product quality at the wheel maker. Use the maintenance standard named by the vehicle keeper, and do not carry over new-wheel limits without asking.</p>"
+  },
+  {
+   "heading": "Two rim failures that need two beam directions",
+   "html": "<p>A shattered rim grows as a mostly horizontal crack under the tread. It starts at an inclusion in a forged wheel or a void in a cast wheel, with high wheel load helping it along. A Federal Railroad Administration (FRA) study placed typical origins about 0.5 to 0.75 inch below the tread in heavy haul service. It noted that flaws of only about 1 mm could be enough.</p><p>A vertical split rim (VSR) is different. The crack runs around the wheel in a near-vertical plane and can take the outer part of the rim with it. In the same study, origins were shallow, with a median depth of 0.17 inch below the worn tread, and 29 of 35 broken wheels had shells near the start point. A later FRA report from 2023 says the root cause was still not known, but it again links the failures to tread shells and spalls.</p><p>The test result makes the practical point. Tread probes found horizontal cracks in 27 of 35 broken wheels. A 0° probe on the front rim face found vertical cracking beyond the visible break in 16 of 35. A tread-only scan is therefore not a full rim test.</p>"
+  },
+  {
+   "heading": "Reading the wheel before it reaches the probe",
+   "html": "<p>Start with the condition limits that already stop the wheel. In the United States, 49 CFR 215.103 lists defects that bar a freight car wheel from service. They include a crack or break in flange, rim, plate or hub, worn flange and rim dimensions, large flat or shelled spots, signs of a loose wheel, and overheating marks that extend more than 4 inches into the plate on both sides.</p><p>Overheating deserves its own box on the job card. Heavy tread braking may change the residual stress in the rim from helpful compression to tension. Normal UT does not measure that change. A wheel can pass the flaw scan and still be unfit because of its heat history.</p><ul><li>Read wheel number, maker, steel class, date and axle number before cleaning hides or removes a mark.</li><li>Pull the wheel impact, hot box and brake alarms linked to that number.</li><li>Photograph shells, slides and thermal cracks before turning.</li><li>Decide whether the wheel will be turned, and plan the final UT after the cut.</li></ul>"
+  },
+  {
+   "heading": "Building the phased array scan of the rim",
+   "html": "<p>One manufacturer describes a workshop set-up with a 5 MHz, 128-element linear array on the tread after reprofiling, and a second array on the rim side face for rim manufacture. Its page reports sensitivity equal to flat-bottom holes from 1 to 3.2 mm from the tread. Treat such numbers as a starting point for your own trial, since the worn profile, coupling and speed decide the real result.</p><table><caption>Example: scan sums for a 920 mm diameter wheel</caption><thead><tr><th>Item</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Beams from 128 elements with a 16-element group</td><td>128 - 16 + 1</td><td>113 beams</td></tr><tr><td>Beam width across rim at 1 mm pitch</td><td>(113 - 1) × 1 mm</td><td>112 mm</td></tr><tr><td>Tread circumference</td><td>3.1416 × 920 mm</td><td>2,890 mm</td></tr><tr><td>Positions at one frame per 3 mm</td><td>2,890 / 3</td><td>about 963</td></tr><tr><td>Time for one turn at 150 mm/s</td><td>2,890 / 150</td><td>about 19 s</td></tr></tbody></table><p>Allow overlap at the start and finish of the turn. The encoder should run on the wheel, not on the drive roller, because roller slip shrinks or stretches the map. Confirm the full circle by finding the same engraved mark or reference reflector twice.</p><p>Choose the group size and focus from the depth that matters. Shallow VSR-related damage may sit inside the dead zone of a direct contact array. A water path, a delay wedge, a dual-element probe or a scan from the side face can recover that layer. Prove it on a wheel piece with shallow targets, not on a flat block.</p>"
+  },
+  {
+   "heading": "Reference reflectors and the reject level",
+   "html": "<p>A useful calibration wheel has the same rim shape as production and carries flat-bottom holes from tread and side directions at more than one depth. Add a shallow target and one near the flange side, where beams are often lost. Record the lowest response seen while the wheel turns at normal speed, not the best static signal.</p><p>The FRA study reports thresholds used in North America at the time, based on a distance-amplitude curve set on a 1/8 inch flat-bottom hole. For new wheels it lists rejection at 25% of that signal from June 2006. For reprofiled wheels it lists 25% at 0.5 to 0.875 inch deep and 50% below that. These are quoted as history. Check the current Association of American Railroads standard before setting a gate.</p><p>Remember what amplitude means here. A tilted 6 mm crack may return less sound than a flat 3 mm hole. When a signal is broad, changes with skew or reduces the echo from behind it, review the beam views and scan from the other face before calling it small.</p>"
+  },
+  {
+   "heading": "Magnetic particle testing on wheel and axle",
+   "html": "<p>MT needs the field to cross the crack. One current direction cannot do that for every crack in a wheel. Apply two fields at roughly right angles, and check each one with a flux indicator placed on the plate fillet, hub fillet and flange root, not only on the easy flat area.</p><table><caption>Set-up choices by part and likely crack direction</caption><thead><tr><th>Part</th><th>Field set-up</th><th>Crack it is meant to show</th><th>Typical false call</th></tr></thead><tbody><tr><td>Axle body</td><td>Encircling coil moved along the axle</td><td>Transverse fatigue</td><td>Tool marks and fretting edge</td></tr><tr><td>Axle body</td><td>Current along the axle or a second field</td><td>Lengthwise seams</td><td>Handling scratches</td></tr><tr><td>Wheel plate</td><td>Yoke or coil in two directions</td><td>Cracks around the plate fillet or from a hole</td><td>Forging marks, scale</td></tr><tr><td>Flange and tread edge</td><td>Yoke across the suspected line</td><td>Thermal and fatigue cracks</td><td>Rolled metal lip</td></tr><tr><td>Hub face</td><td>Field around and across the hub</td><td>Radial cracks at the bore edge</td><td>Gap at the axle fit</td></tr></tbody></table><p>Published descriptions of railway axle shops show the axle turned on rollers while a motor-driven coil with a bath ring moves along it, using wet fluorescent particles. Whichever set-up you use, keep the bath flowing until just before the current stops. Late flow can wash a weak indication away.</p><p>Remove leftover magnetism before bearings go back on. It attracts wear debris and can disturb later work. Measure at the journal ends and at diameter changes, where the residual field tends to collect.</p>"
+  },
+  {
+   "heading": "Which test comes before turning, and which comes after",
+   "html": "<ol><li>Check identity, alarms and visual condition as received.</li><li>Run a quick UT if there is a deep shell or rim noise. Turning a wheel that is already split wastes machine time and may be unsafe.</li><li>Turn the tread until shells and heat-damaged metal are removed or the diameter limit is reached.</li><li>Clean off coolant and chips, then perform the recorded rim scan on the fresh surface.</li><li>Test plate, flange and exposed axle surfaces by MT. Demagnetise and clean.</li><li>Close open indications with a second person before the wheelset is painted, pressed or stored.</li></ol><p>Turning helps detection because it gives steady coupling. It also moves the running surface nearer to deeper inclusions. A flaw that lay 28 mm down on a new wheel may be 18 mm down after wear and two cuts, which puts it inside the depth band where shattered rims typically start. Keep the depth reference clear: write whether each value is measured from the original tread or from the freshly cut one. Compare the current depth with the last file, corrected for metal removed.</p>"
+  },
+  {
+   "heading": "Decisions and wheelset record",
+   "html": "<p>Separate three questions: is it a crack, is it over the shop limit, and does it change what happens to sister wheels? A confirmed crack in a wheel under United States freight rules is not a sizing debate. A buried reflector is judged against the named UT standard. A group of similar reflectors from one heat needs a message to the vehicle keeper and wheel supplier.</p><table><caption>Example: disposition log for one shift</caption><thead><tr><th>Observation</th><th>Shop action</th><th>Information sent on</th></tr></thead><tbody><tr><td>Horizontal rim echo above limit</td><td>Quarantine, repeat from both faces, scrap if confirmed</td><td>Heat, maker, depth, map</td></tr><tr><td>Side-face echo near an old shell</td><td>Treat as possible VSR; no further turning</td><td>Impact and shell history</td></tr><tr><td>Plate MT line that vanishes after light dressing</td><td>Repeat MT and measure remaining thickness if allowed</td><td>Before and after photographs</td></tr><tr><td>Uncovered 60 mm arc in the scan</td><td>Re-scan; do not average or fill the map</td><td>None if closed</td></tr><tr><td>Axle seat not reached by MT</td><td>Use the axle UT procedure or remove the wheel</td><td>Limitation and next check</td></tr></tbody></table><p>Keep the raw PAUT file, encoder check, calibration wheel number, surface condition and software set-up beside the MT field check and light readings. Link all of it to both wheel numbers and the axle number. If wheels are swapped later, the history must follow the wheel and not the bogie.</p><p>The covered axle zones have their own method choices. See <a href=\"/rail/rail-axle-ultrasonic-inspection-procedure\">rail axle ultrasonic inspection</a> for press-fit echoes, reference axles and scan direction.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can PAUT replace magnetic particle testing on a wheelset?",
+   "a": "No. PAUT is good at buried rim flaws, while MT shows fine surface cracks over plate and axle areas that are awkward to scan. Shops generally need both or another proven surface method."
+  },
+  {
+   "q": "Can MT detect a shattered rim?",
+   "a": "Not at the early stage, because the crack is buried well below the tread. MT may show it only after it reaches a surface. Ultrasound is the method for early detection."
+  },
+  {
+   "q": "Why scan the rim side face as well as the tread?",
+   "a": "A vertical crack is almost edge-on to a tread beam and reflects little. The side-face beam meets it more squarely. The two scans look for different crack planes."
+  },
+  {
+   "q": "Should wheels be tested before or after turning?",
+   "a": "Do the recorded scan after turning, when the surface is clean and the final rim is known. Add an early scan when the wheel arrives with deep shells, a split or a severe impact alarm."
+  },
+  {
+   "q": "Does UT show that a wheel was overheated?",
+   "a": "A standard flaw scan does not. Use the visual limits, brake history and any residual stress method allowed by the vehicle keeper. Thermal cracks still need a surface test."
+  },
+  {
+   "q": "What should be repeated if calibration fails at the end of a shift?",
+   "a": "Hold all wheels tested since the last good check. Find the cause, restore the set-up and re-test them. The system file should list those wheels by number."
+  }
+ ],
+ "reviewed": "2026-12-25"
+}

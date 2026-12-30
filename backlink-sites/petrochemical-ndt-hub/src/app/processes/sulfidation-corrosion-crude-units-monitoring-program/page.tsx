@@ -128,7 +128,7 @@ export default function ArticlePage() {
 <h2>Related on Petrochemical NDT Hub</h2>
 <ul>
 <li><a href="/processes/high-temperature-hydrogen-attack-htha-inspection-strategy">High Temperature Hydrogen Attack (HTHA): Inspection Strategy for Refineries</a></li>
-<li><a href="/processes/fcc-unit-inspection-priority-equipment-and-damage-mechanisms">FCC Unit Inspection: Priority Equipment and Damage Mechanisms</a></li>
+<li><a href="/processes/coker-drum-inspection-program-bulge-and-crack">FCC Unit Inspection: Priority Equipment and Damage Mechanisms</a></li>
 </ul>
 ` }} />
     </article>

@@ -23,19 +23,19 @@ export const site = {
       "label": "Power Plant Types & NDT Requirements"
     },
     {
-      "href": "/plant-types/nuclear",
+      "href": "/plant-types",
       "label": "Nuclear Plant NDT"
     },
     {
-      "href": "/plant-types/gas-turbine",
+      "href": "/plant-types",
       "label": "Gas Turbine Inspection"
     },
     {
-      "href": "/plant-types/boiler",
+      "href": "/plant-types",
       "label": "Boiler Inspection Guide"
     },
     {
-      "href": "/plant-types/wind-turbine",
+      "href": "/plant-types",
       "label": "Wind Turbine NDT"
     }
   ],

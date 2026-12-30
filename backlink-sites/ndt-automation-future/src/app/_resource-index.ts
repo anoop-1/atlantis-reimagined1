@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/ndt-automation-pilot-selection",
@@ -21,7 +21,7 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/future/auto-paut-data-interpretation-where-its-reliable",
+    "href": "/future/human-in-the-loop-validation-of-automated-ndt-results",
     "title": "Auto-PAUT Data Interpretation: Where It Is Already Reliable",
     "group": "Subject resources"
   },
@@ -46,21 +46,6 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/future/digital-twin-for-ndt-data-architecture-2026",
-    "title": "Digital Twin for NDT Data: Architecture Choices for 2026",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/future/edge-computing-for-real-time-paut-data-2026",
-    "title": "Edge Computing for Real-Time PAUT Data Processing in 2026",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/future/human-in-the-loop-validation-of-automated-ndt-results",
-    "title": "Human-in-the-Loop Validation of Automated NDT Results",
-    "group": "Subject resources"
-  },
-  {
     "href": "/implementation",
     "title": "Implementation Strategies",
     "group": "Subject resources"
@@ -76,23 +61,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/future/mlops-for-ndt-data-from-experiment-to-production",
-    "title": "MLOps for NDT Data: From Experiment to Production",
-    "group": "Subject resources"
-  },
-  {
     "href": "/future",
-    "title": "NDT Automation Future — In-Depth Articles",
+    "title": "Automation and data in NDT",
     "group": "Subject resources"
   },
   {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/future/robotic-crawler-pipeline-inspection-trends",
-    "title": "Robotic Crawler Pipeline Inspection: Where the Industry Is Trending",
     "group": "Subject resources"
   },
   {

@@ -127,7 +127,7 @@ export default function ArticlePage() {
 
 <h2>Related on NDT Careers Portal</h2>
 <ul>
-<li><a href="/paths/ndt-salary-by-method-and-region-2026">NDT Salary by Method and Region: A 2026 Snapshot</a></li>
+<li><a href="/salary/by-method">NDT Salary by Method and Region: A 2026 Snapshot</a></li>
 <li><a href="/paths/transitioning-from-welder-to-ndt-inspector">Transitioning From Welder to NDT Inspector: A Practical Roadmap</a></li>
 </ul>
 ` }} />

@@ -58,10 +58,10 @@ export default function Page() {
           <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
           <ul className="space-y-2">
               <li><a href="/structural" className="text-blue-600 hover:underline">Structural NDT</a></li>
-              <li><a href="/structural/concrete" className="text-blue-600 hover:underline">Concrete NDT Methods</a></li>
-              <li><a href="/structural/steel-structures" className="text-blue-600 hover:underline">Steel Structure Testing</a></li>
-              <li><a href="/structural/bridges" className="text-blue-600 hover:underline">Bridge Inspection Guide</a></li>
-              <li><a href="/structural/rebar" className="text-blue-600 hover:underline">Rebar Detection & Assessment</a></li>
+              <li><a href="/structural" className="text-blue-600 hover:underline">Concrete NDT Methods</a></li>
+              <li><a href="/structural" className="text-blue-600 hover:underline">Steel Structure Testing</a></li>
+              <li><a href="/structural" className="text-blue-600 hover:underline">Bridge Inspection Guide</a></li>
+              <li><a href="/structural" className="text-blue-600 hover:underline">Rebar Detection & Assessment</a></li>
           </ul>
         </section>
 

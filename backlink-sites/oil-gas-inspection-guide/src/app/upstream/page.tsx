@@ -58,10 +58,10 @@ export default function Page() {
           <h2 className="text-xl font-semibold text-gray-800 mb-4">Related Resources</h2>
           <ul className="space-y-2">
               <li><a href="/api-codes" className="text-blue-600 hover:underline">API Inspection Codes Explained</a></li>
-              <li><a href="/api-codes/api-653-complete-guide" className="text-blue-600 hover:underline">API 653 Tank Inspection</a></li>
-              <li><a href="/api-codes/api-570-piping" className="text-blue-600 hover:underline">API 570 Piping Inspection</a></li>
-              <li><a href="/api-codes/api-510-pressure-vessels" className="text-blue-600 hover:underline">API 510 Pressure Vessel Inspection</a></li>
-              <li><a href="/api-codes/api-580-rbi" className="text-blue-600 hover:underline">API 580 Risk-Based Inspection</a></li>
+              <li><a href="/api-codes" className="text-blue-600 hover:underline">API 653 Tank Inspection</a></li>
+              <li><a href="/api-codes" className="text-blue-600 hover:underline">API 570 Piping Inspection</a></li>
+              <li><a href="/api-codes" className="text-blue-600 hover:underline">API 510 Pressure Vessel Inspection</a></li>
+              <li><a href="/api-codes" className="text-blue-600 hover:underline">API 580 Risk-Based Inspection</a></li>
           </ul>
         </section>
 

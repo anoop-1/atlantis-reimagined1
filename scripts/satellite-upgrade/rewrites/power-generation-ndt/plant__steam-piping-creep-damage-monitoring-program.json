@@ -1,0 +1,112 @@
+{
+ "site": "power-generation-ndt",
+ "path": "/plant/steam-piping-creep-damage-monitoring-program",
+ "title": "Steam Piping Creep Monitoring: Where, How and How Often",
+ "description": "Set up a creep monitoring program for main steam and hot reheat piping: rank the welds, know what replicas and ultrasonics miss, and set the next check.",
+ "h1": "Creep monitoring for main steam and hot reheat piping",
+ "summary": "A creep monitoring program for steam piping has three parts: a ranked list of welds, two kinds of test on the worst of them, and a rule for when to come back. Replicas show early damage at the surface. Ultrasonic testing looks below it. Neither proves that a weld is free of damage, so support condition and temperature history belong in the same file.",
+ "offer": "consulting",
+ "handoff": "Get independent technical support when the program has no written ranking method, when replica and ultrasonic results disagree, or when a procedure for Grade 91 welds has to be written and demonstrated. Remaining life and fitness-for-service stay with the owner’s engineer.",
+ "sections": [
+  {
+   "heading": "Three decisions the program owner has to make",
+   "html": "<p>Creep is slow stretching of metal under steady stress at high temperature. In steam piping it takes years, and then a weld can fail with little warning. If you own the program, you must decide which welds to test, with what, and when to test again. Everything else is administration.</p><p>Do not start by asking a contractor for “10 percent of welds”. Ten percent chosen by easy access tells you about the easy welds. One terminal weld at a turbine stop valve, loaded by a seized hanger, is worth more than twenty straight-run welds at floor level.</p>"
+  },
+  {
+   "heading": "What the B31.1 piping code expects of an owner",
+   "html": "<p>In the United States and elsewhere, power piping is often built to ASME B31.1. Its Chapter VII deals with operation and maintenance and defines <strong>covered piping systems</strong>. EPRI’s compliance guide and an article in POWER describe them as main steam, hot reheat, cold reheat and boiler feedwater piping of nominal pipe size 4 and larger, plus other piping of that size above 750 °F (about 400 °C) or 1,025 psi (about 7.1 MPa).</p><table><caption>Chapter VII as an owner’s to-do list, from the POWER summary</caption><thead><tr><th>Paragraph</th><th>Subject</th><th>What it means on site</th></tr></thead><tbody><tr><td>139</td><td>Written procedures</td><td>Someone can show how the system is run and looked after</td></tr><tr><td>140</td><td>Condition assessment</td><td>A documented review of each covered system</td></tr><tr><td>141</td><td>Records</td><td>Drawings, materials, repairs and reports kept for the life of the piping</td></tr><tr><td>142</td><td>People</td><td>Testing, welding and heat treatment by qualified staff</td></tr><tr><td>145</td><td>Creep range</td><td>A prioritized inspection schedule for hot piping</td></tr><tr><td>146</td><td>Dynamic events</td><td>Water or steam hammer is recorded and followed up</td></tr></tbody></table><p>The chapter does not give a fixed number of years between assessments. EPRI’s guide says the operating company sets the period from criticality, past results, transients and failure history. Check paragraph numbers and wording in the edition that applies to your plant, because this table follows a 2018 article.</p>"
+  },
+  {
+   "heading": "Rank the welds before you scaffold them",
+   "html": "<p>Give each weld a score for how likely damage is, and a separate one for what a failure would do. The factors below are ordinary engineering judgement. The points are an example, and your engineer should set the real ones.</p><table><caption>Example scoring sheet (invented points)</caption><thead><tr><th>Factor</th><th>0 points</th><th>1 point</th><th>2 points</th></tr></thead><tbody><tr><td>Steel</td><td>Low alloy, records complete</td><td>Low alloy, gaps in records</td><td>Grade 91 or similar, or unknown grade</td></tr><tr><td>Weld type</td><td>Girth weld, equal thickness</td><td>Girth weld at a thickness change</td><td>Branch, wye, long seam or terminal weld</td></tr><tr><td>Support</td><td>Hangers within range</td><td>One hanger off its mark</td><td>Seized, bottomed or missing support nearby</td></tr><tr><td>Temperature</td><td>Never above design</td><td>Short excursions</td><td>Long or repeated excursions</td></tr><tr><td>History</td><td>Tested, clean</td><td>Never tested</td><td>Past repair or indication</td></tr></tbody></table><table><caption>Example: three welds scored with that sheet</caption><thead><tr><th>Weld</th><th>Scores in order</th><th>Total</th><th>Plan</th></tr></thead><tbody><tr><td>MS-04, straight run, low alloy</td><td>0, 0, 0, 1, 0</td><td>1</td><td>Visual at next walkdown</td></tr><tr><td>HR-11, Grade 91 pipe to wye</td><td>2, 2, 0, 1, 1</td><td>6</td><td>Test this outage</td></tr><tr><td>MS-22, valve end, hanger seized</td><td>1, 2, 2, 0, 1</td><td>6</td><td>Free the hanger, then test this outage</td></tr></tbody></table><p>Two welds share a score of 6 for different reasons, so keep the factor scores as well as the total. Also place any weld beside a walkway or control area higher on the consequence list, whatever its likelihood score.</p>"
+  },
+  {
+   "heading": "Why the edge of a Grade 91 weld is the weak place",
+   "html": "<p>In low alloy steel, creep damage may gather in the coarse-grained part of the heat-affected zone (HAZ), in the weld metal or along an old long seam. In 9 to 12 percent chromium steels such as Grade 91, the usual problem is Type IV cracking. It sits in the fine-grained strip near the outer edge of the visible HAZ, next to the unaffected pipe.</p><p>A review by TWI reports that Type IV damage gives little visible stretching and that service failures typically came after six to ten years, some as early as 35,000 hours. The effect is not limited to those steels: in older tests on a 2.25 percent chromium steel at 550 °C, welded specimens fell more than 20 percent below the parent steel’s strength beyond 10,000 hours.</p><p>The awkward detail for inspection is depth. The same review says the cavities are most crowded near mid-thickness, not at the outer surface. A clean surface replica on a thick Grade 91 weld is therefore weaker evidence than it looks.</p><p>Temperature is the other lever. Creep life falls sharply with even a modest rise in metal temperature. Ten years of plant data often says more about risk than one season of testing.</p>"
+  },
+  {
+   "heading": "Replicas: good evidence from a very small spot",
+   "html": "<p>A replica is a plastic film pressed on to polished, etched metal. It copies the grain structure so that cavities can be seen under a microscope. ASTM E1351 describes the practice. TWI calls it the most commonly accepted way to detect creep damage, and says that magnetic particle and ordinary ultrasonic tests cannot see damage before a crack forms.</p><h3>Getting a replica worth reading</h3><ol><li>Etch the weld lightly first, to show where the weld, HAZ and parent pipe really are.</li><li>Place the replica across the outer HAZ edge on both sides of the weld, at the clock position with the highest bending load.</li><li>Remove the oxide and the soft, carbon-poor skin below it, then polish in stages without heating the metal.</li><li>Etch, clean and lift the film. Look at it with a field microscope before moving the scaffold.</li><li>Take hardness readings beside the replica, on the same prepared patch.</li><li>Check wall thickness where metal has been removed.</li></ol><p>Poor polishing creates marks that look like cavities, and over-etching widens small holes. A published paper on field metallography warns that a badly chosen spot or poor preparation gives a misleading result. Send doubtful films to a second reader without telling them the first answer.</p>"
+  },
+  {
+   "heading": "What to use below the surface",
+   "html": "<table><caption>Choosing a test for a hot steam weld</caption><thead><tr><th>Method</th><th>Useful for</th><th>Weak at</th></tr></thead><tbody><tr><td>Magnetic particle</td><td>Surface cracks at weld toes and supports</td><td>Anything buried, and early cavities</td></tr><tr><td>Replica and hardness</td><td>Early surface damage, soft or hard Grade 91</td><td>Mid-wall damage, and any place a few centimetres away</td></tr><tr><td>Shear wave or phased array ultrasonics</td><td>Cracks and dense damage inside the weld and HAZ</td><td>Scattered early cavities</td></tr><tr><td>Time-of-flight diffraction (TOFD)</td><td>Early cracks below the surface, and their height</td><td>Material close to both surfaces, awkward branch shapes</td></tr><tr><td>Outside diameter or strain gauges over years</td><td>Whole-pipe swelling in low alloy steel</td><td>Type IV damage, which strains only a narrow strip</td></tr></tbody></table><p>TWI’s creep guidance names TOFD as the option for early cracking below the surface. For any ultrasonic scan aimed at the HAZ, expect the weld cap to be ground flush, as POWER notes for shear wave work. The scan plan should show the beam meeting the HAZ edge at a useful angle on both sides.</p><p>Ask for a demonstration on a sample of the same thickness, with reflectors in the HAZ. A report that says “no recordable indications” means little if nobody knows what the set-up could have found. For a sense of how a small target affects the choice of beam and mock-up, compare the page on <a href=\"/plant/turbine-blade-root-inspection-eddy-current-and-paut\">turbine blade roots</a>.</p>"
+  },
+  {
+   "heading": "Supports and temperature: the cheapest data you have",
+   "html": "<p>Hangers carry the weight and allow the pipe to grow as it heats. When one seizes, the load moves to the next support and to the nearest terminal weld. POWER describes support walkdowns at least once a year, with the unit running, as good industry practice. Add a cold reading at the outage so that travel can be worked out.</p><h3>Example: reading one variable spring hanger</h3><p>The drawing gives a cold position of 40 mm and a hot position of 65 mm, so travel should be 25 mm. This year’s cold reading is 41 mm and the hot one is 44 mm, a travel of 3 mm. The pipe has not stopped growing. The support, or something beside it, is holding the line. Nearby welds move up the test list this outage, even if last year’s replicas were clean. The readings are illustrative.</p><p>Keep the walkdown sheet simple: support number, hot and cold position, stops in or out, rust line, rubbing marks and a photograph of the scale. From the control system, extract hours above design temperature in bands instead of one yearly average, which hides short hot periods.</p>"
+  },
+  {
+   "heading": "Setting the date for the next look",
+   "html": "<p>There is no universal interval. POWER gives the example of an owner choosing a limit of five years for piping identified as a safety risk. That is a company choice, and yours may need to be shorter.</p><table><caption>Example decision table to agree with the owner’s engineer</caption><thead><tr><th>What was found</th><th>Before restart</th><th>Next look</th></tr></thead><tbody><tr><td>No cavities, supports good, hardness normal</td><td>Nothing</td><td>Normal cycle</td></tr><tr><td>Isolated cavities on one replica</td><td>Second replica nearby, ultrasonic scan</td><td>Sooner than normal, same spot</td></tr><tr><td>Cavities lined up along grain boundaries</td><td>Volumetric test, engineer’s review</td><td>Set by calculation</td></tr><tr><td>Tiny cracks or an ultrasonic crack signal</td><td>Engineer decides on repair or restart</td><td>Not applicable until decided</td></tr><tr><td>Soft Grade 91, no cracks</td><td>Repeat hardness, map the extent, check records</td><td>Set by engineer after review</td></tr></tbody></table><p>For older low alloy steels, classification charts link cavity patterns to follow-up times. They were not made for 9 to 12 percent chromium steel, and a separate scheme for those steels was proposed only in 2023. Name the chart in the report, and do not carry its times across to Grade 91.</p>"
+  },
+  {
+   "heading": "The weld file and its limits",
+   "html": "<p>One file per weld works better than one report per outage. Put in the drawing number, steel certificate, heat treatment chart, past repairs, support readings and every test with its clock position. Mark the replica spot on the pipe with a low-stress stamp, or give two measured distances, so the next team polishes the same place.</p><ul><li>State the area tested in square centimetres, not just “weld tested”.</li><li>Keep the replica films and digital images, not only the class given to them.</li><li>List the ultrasonic set-up: angles, frequency, scan positions and any side not reached.</li><li>Record the grade confirmed on site by positive material identification.</li></ul><p>Software can plot hardness, hours and hanger travel. A life fraction on the screen is a calculation from the stress, temperature and material data someone entered. It is not a measurement, and it should not close out a finding.</p><p>If hot reheat welds must share the outage with boiler work, compare the two scopes using the <a href=\"/plant/boiler-tube-inspection-program-for-fossil-plants\">boiler tube program</a> page. A tube leak stops a unit. A steam pipe failure can injure people, so consequence should settle the order.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can ultrasonic testing find creep before cracks form?",
+   "a": "Ordinary ultrasonic testing generally cannot. It can detect dense damage and cracks inside the wall. Early scattered cavities are seen by microscope, on a replica or a removed sample."
+  },
+  {
+   "q": "Is a clean replica proof that the weld is sound?",
+   "a": "No. It describes the surface under the film. In Grade 91 the damage is often denser near mid-thickness, so add a volumetric test on high-ranked welds."
+  },
+  {
+   "q": "Which piping belongs in the program?",
+   "a": "Start with main steam and hot reheat, then add the other covered systems in ASME B31.1 Chapter VII. The creep part applies to metal hot enough for creep, while feedwater and cold reheat have other damage to watch."
+  },
+  {
+   "q": "Why check hardness on Grade 91?",
+   "a": "Low hardness can show wrong heat treatment and lower creep strength. High hardness can show missing tempering. Field readings scatter, so repeat them on a well-prepared surface before acting."
+  },
+  {
+   "q": "How many replicas does one weld need?",
+   "a": "Enough to cover the outer edge of the heat-affected zone on both sides, at the clock position with the highest bending. The number is an engineering choice tied to pipe size and loading."
+  },
+  {
+   "q": "Who works out the remaining life?",
+   "a": "The owner’s engineer or a specialist appointed by the owner. The inspection supplies measurements, locations and limits, not the life figure."
+  }
+ ],
+ "related": [
+  "/plant/hrsg-tube-inspection-for-combined-cycle-plants",
+  "/plant/boiler-tube-inspection-program-for-fossil-plants",
+  "/guides/outage-inspection-priority-work-pack"
+ ],
+ "references": [
+  {
+   "label": "EPRI 1018998: Guideline for compliance to B31.1 Chapter VII",
+   "url": "https://restservice.epri.com/publicdownload/000000000001018998/0/Product"
+  },
+  {
+   "label": "POWER: Implementing an ASME covered piping systems program",
+   "url": "https://www.powermag.com/implementing-an-asme-covered-piping-systems-program-2/"
+  },
+  {
+   "label": "TWI: Review of Type IV cracking in 9-12Cr steels",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/review-of-type-iv-cracking-of-weldments-in-9-12cr-creep-strength-enhanced-ferritic-steels"
+  },
+  {
+   "label": "TWI: What is creep damage and how is it detected?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-creep-damage-and-how-is-it-detected"
+  },
+  {
+   "label": "ASTM E1351: Production and evaluation of field metallographic replicas",
+   "url": "https://store.astm.org/e1351-01r20.html"
+  },
+  {
+   "label": "De Gruyter: Mobile metallography for creep damage assessment",
+   "url": "https://www.degruyterbrill.com/document/doi/10.1515/pm-2024-0069/pdf"
+  }
+ ],
+ "queries": [
+  "steam piping creep damage",
+  "high energy piping inspection program",
+  "grade 91 type iv cracking inspection",
+  "creep replica testing"
+ ],
+ "reviewed": "2026-12-25"
+}

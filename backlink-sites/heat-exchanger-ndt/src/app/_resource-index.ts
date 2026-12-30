@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/tube-inspection-scope-comparison",
@@ -12,12 +12,7 @@ export const resources = [
   },
   {
     "href": "/tubes/air-cooler-header-box-inspection-for-cracks",
-    "title": "Air Cooler Header Box Inspection for Cracks and Distortion",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tubes/air-cooler-tube-bundle-inspection-program",
-    "title": "Air Cooler Tube Bundle Inspection Program: Building One That Works",
+    "title": "Air cooler header boxes: finding cracks in the welds, plug sheet and ligaments",
     "group": "Subject resources"
   },
   {
@@ -27,22 +22,17 @@ export const resources = [
   },
   {
     "href": "/tubes/cleaning-tubes-before-ndt-why-it-decides-everything",
-    "title": "Cleaning Tubes Before NDT: Why It Decides Everything",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tubes/expansion-joint-inspection-on-shell-and-tube-exchangers",
-    "title": "Expansion Joint Inspection on Shell-and-Tube Exchangers",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tubes/fouling-vs-corrosion-tube-signal-interpretation",
-    "title": "Fouling vs Corrosion in Tube Signals: How to Tell Them Apart",
+    "title": "Tube cleaning before inspection: set the standard, then prove it",
     "group": "Subject resources"
   },
   {
     "href": "/tubes",
-    "title": "Heat Exchanger NDT — In-Depth Articles",
+    "title": "Heat exchanger tube inspection guides",
+    "group": "Subject resources"
+  },
+  {
+    "href": "/tubes/fouling-vs-corrosion-tube-signal-interpretation",
+    "title": "Fouling or metal loss: how to tell tube signals apart",
     "group": "Subject resources"
   },
   {
@@ -52,27 +42,12 @@ export const resources = [
   },
   {
     "href": "/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision",
-    "title": "IRIS vs ECT vs RFET: Tube Inspection Method Decision Matrix",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tubes/plugging-vs-retubing-heat-exchanger-economics",
-    "title": "Plugging vs Retubing: The Economics of Tube Failure Response",
+    "title": "IRIS, eddy current or remote field: which method for which tube bundle",
     "group": "Subject resources"
   },
   {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tubes/shell-and-tube-vs-plate-frame-inspection-realities",
-    "title": "Shell-and-Tube vs Plate-Frame Heat Exchanger Inspection Realities",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/tubes/tube-bundle-extraction-and-rebundling-decisions",
-    "title": "Tube Bundle Extraction and Rebundling: Decision Framework",
     "group": "Subject resources"
   },
   {
@@ -82,7 +57,7 @@ export const resources = [
   },
   {
     "href": "/tubes/tube-to-tubesheet-weld-inspection-techniques",
-    "title": "Tube-to-Tubesheet Weld Inspection: Methods That Hold Up to Audit",
+    "title": "Inspecting tube-to-tubesheet welds: matching the test to the joint",
     "group": "Subject resources"
   },
   {

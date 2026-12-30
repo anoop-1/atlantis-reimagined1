@@ -18,7 +18,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">CUI Inspection Strategy: When to Strip Insulation vs Use Pulsed Eddy Current</div>
           <div className="mt-2 text-sm text-gray-600">CUI Inspection Strategy: When to Strip Insulation vs Use Pulsed Eddy Current</div>
         </a>
-        <a href="/management/ph-monitoring-vs-corrosion-coupons-which-data-trust" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
+        <a href="/management/corrosion-rate-vs-thickness-trends-what-the-data-says" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-rose-600">2025-03-04</div>
           <div className="mt-1 text-base font-semibold text-gray-900">pH Monitoring vs Corrosion Coupons: Which Data Should You Trust?</div>
           <div className="mt-2 text-sm text-gray-600">pH Monitoring vs Corrosion Coupons: Which Data Should You Trust?</div>
@@ -28,17 +28,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Stress Corrosion Cracking in Austenitic Stainless: Detection and Mitigation</div>
           <div className="mt-2 text-sm text-gray-600">Stress Corrosion Cracking in Austenitic Stainless: Detection and Mitigation</div>
         </a>
-        <a href="/management/inhibitor-injection-program-effectiveness-monitoring" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
+        <a href="/management/corrosion-rate-vs-thickness-trends-what-the-data-says" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-rose-600">2025-12-22</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Inhibitor Injection Program Effectiveness: How to Actually Monitor It</div>
           <div className="mt-2 text-sm text-gray-600">Inhibitor Injection Program Effectiveness: How to Actually Monitor It</div>
         </a>
-        <a href="/management/building-corrosion-management-program-iso-55000" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
+        <a href="/management" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-rose-600">2026-04-30</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Building a Corrosion Management Program Under ISO 55000</div>
           <div className="mt-2 text-sm text-gray-600">Building a Corrosion Management Program Under ISO 55000</div>
         </a>
-        <a href="/management/sweet-vs-sour-corrosion-inspection-program-design" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
+        <a href="/management/microbiologically-influenced-corrosion-mic-detection" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-rose-600">2025-05-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Sweet vs Sour Corrosion: Designing Two Different Inspection Programs</div>
           <div className="mt-2 text-sm text-gray-600">Sweet vs Sour Corrosion: Designing Two Different Inspection Programs</div>
@@ -53,7 +53,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Erosion-Corrosion vs Flow-Accelerated Corrosion: How to Tell Them Apart</div>
           <div className="mt-2 text-sm text-gray-600">Erosion-Corrosion vs Flow-Accelerated Corrosion: How to Tell Them Apart</div>
         </a>
-        <a href="/management/galvanic-corrosion-prevention-design-and-inspection" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
+        <a href="/management" className="block p-4 bg-white border border-gray-200 rounded hover:border-rose-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-rose-600">2026-03-14</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Galvanic Corrosion Prevention: Design Choices and Inspection Strategy</div>
           <div className="mt-2 text-sm text-gray-600">Galvanic Corrosion Prevention: Design Choices and Inspection Strategy</div>

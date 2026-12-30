@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/repair-reexamination-evidence-chronology",
@@ -16,13 +16,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/methods/aws-d1-1-weld-acceptance-cracks-vs-incomplete-fusion",
+    "href": "/defects",
     "title": "AWS D1.1 Weld Acceptance: Cracks vs Incomplete Fusion vs Slag",
     "group": "Subject resources"
   },
   {
     "href": "/methods/duplex-stainless-weld-inspection-watchouts",
-    "title": "Duplex Stainless Steel Weld Inspection: Watchouts You Cannot Ignore",
+    "title": "Inspecting duplex stainless steel welds: what a sound-looking weld can hide",
     "group": "Subject resources"
   },
   {
@@ -32,12 +32,12 @@ export const resources = [
   },
   {
     "href": "/methods/orbital-welding-inspection-semiconductor-pharma-piping",
-    "title": "Orbital Welding Inspection for Semiconductor & Pharma Piping",
+    "title": "Orbital weld inspection for high-purity pharmaceutical and semiconductor tubing",
     "group": "Subject resources"
   },
   {
     "href": "/methods/phased-array-vs-radiography-girth-welds-which-finds-more",
-    "title": "Phased Array vs Radiography on Girth Welds: Which Finds More Defects?",
+    "title": "Phased array or radiography on girth welds: which one finds the flaws you have?",
     "group": "Subject resources"
   },
   {
@@ -46,43 +46,18 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/methods/visual-weld-inspection-vt-pitfalls-cwi-experience",
-    "title": "Visual Weld Inspection (VT) Pitfalls: A CWI Field Perspective",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/defects",
-    "title": "Weld Defects",
+    "href": "/methods",
+    "title": "Weld inspection and quality guides",
     "group": "Subject resources"
   },
   {
     "href": "/methods/weld-distortion-vs-residual-stress-different-problems",
-    "title": "Weld Distortion vs Residual Stress: Two Different Problems With Different Cures",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/weld-inspection-for-cryogenic-services-9-percent-nickel",
-    "title": "Weld Inspection for Cryogenic Services: 9% Nickel and Beyond",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods",
-    "title": "Weld Inspection Methods",
+    "title": "Weld distortion and residual stress: why fixing one can worsen the other",
     "group": "Subject resources"
   },
   {
     "href": "/methods/weld-mapping-as-a-quality-discipline",
-    "title": "Weld Mapping as a Quality Discipline, Not a Paperwork Burden",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/weld-repair-vs-replace-decisions-on-pressure-piping",
-    "title": "Weld Repair vs Replace Decisions on Pressure Piping",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/welder-qualification-vs-procedure-qualification-records",
-    "title": "Welder Qualification vs Procedure Qualification Records: Who Owns What?",
+    "title": "Weld mapping as a quality discipline, from joint number to handover",
     "group": "Subject resources"
   },
   {

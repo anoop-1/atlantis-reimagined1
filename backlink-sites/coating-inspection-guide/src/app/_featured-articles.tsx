@@ -18,7 +18,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">SSPC-SP10 vs SP5 Blast Profile Decisions on Carbon Steel</div>
           <div className="mt-2 text-sm text-gray-600">SSPC-SP10 vs SP5 Blast Profile Decisions on Carbon Steel</div>
         </a>
-        <a href="/inspections/wet-film-thickness-vs-dry-film-thickness-when-each-fails" className="block p-4 bg-white border border-gray-200 rounded hover:border-teal-500 hover:shadow transition">
+        <a href="/inspections/tsa-thermal-spray-aluminum-inspection-cui" className="block p-4 bg-white border border-gray-200 rounded hover:border-teal-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-teal-600">2025-02-10</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Wet Film Thickness vs Dry Film Thickness: When Each Fails You</div>
           <div className="mt-2 text-sm text-gray-600">Wet Film Thickness vs Dry Film Thickness: When Each Fails You</div>
@@ -38,7 +38,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Coating Failure Modes: Osmotic Blistering, Disbondment, and What Each Tells You</div>
           <div className="mt-2 text-sm text-gray-600">Coating Failure Modes: Osmotic Blistering, Disbondment, and What Each Tells You</div>
         </a>
-        <a href="/inspections/ndt-coating-inspector-day-one-jobsite-kit" className="block p-4 bg-white border border-gray-200 rounded hover:border-teal-500 hover:shadow transition">
+        <a href="/inspections/dew-point-vs-substrate-temp-painting-decision-rule" className="block p-4 bg-white border border-gray-200 rounded hover:border-teal-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-teal-600">2025-05-23</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Coating Inspector Day-One Jobsite Kit: What Belongs and What Does Not</div>
           <div className="mt-2 text-sm text-gray-600">Coating Inspector Day-One Jobsite Kit: What Belongs and What Does Not</div>
@@ -48,17 +48,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Dew Point vs Substrate Temperature: The Painting Decision Rule Every Inspector Should Know</div>
           <div className="mt-2 text-sm text-gray-600">Dew Point vs Substrate Temperature: The Painting Decision Rule Every Inspector Should Know</div>
         </a>
-        <a href="/inspections/fiber-glass-and-frp-coating-inspection-considerations" className="block p-4 bg-white border border-gray-200 rounded hover:border-teal-500 hover:shadow transition">
+        <a href="/inspections/coating-failure-modes-osmotic-blistering-cathodic-disbondment" className="block p-4 bg-white border border-gray-200 rounded hover:border-teal-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-teal-600">2025-11-22</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Fiberglass and FRP Coating Inspection Considerations</div>
           <div className="mt-2 text-sm text-gray-600">Fiberglass and FRP Coating Inspection Considerations</div>
         </a>
-        <a href="/inspections/tank-internal-lining-inspection-acceptance-criteria" className="block p-4 bg-white border border-gray-200 rounded hover:border-teal-500 hover:shadow transition">
+        <a href="/inspections/holiday-detection-low-voltage-vs-high-voltage" className="block p-4 bg-white border border-gray-200 rounded hover:border-teal-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-teal-600">2026-02-27</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Tank Internal Lining Inspection: Acceptance Criteria That Hold Up</div>
           <div className="mt-2 text-sm text-gray-600">Tank Internal Lining Inspection: Acceptance Criteria That Hold Up</div>
         </a>
-        <a href="/inspections/pipe-coating-fbe-vs-3lpe-vs-3lpp-when-each-fits" className="block p-4 bg-white border border-gray-200 rounded hover:border-teal-500 hover:shadow transition">
+        <a href="/inspections/holiday-detection-low-voltage-vs-high-voltage" className="block p-4 bg-white border border-gray-200 rounded hover:border-teal-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-teal-600">2026-05-09</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Pipe Coating: FBE vs 3LPE vs 3LPP — When Each Fits</div>
           <div className="mt-2 text-sm text-gray-600">Pipe Coating: FBE vs 3LPE vs 3LPP — When Each Fits</div>

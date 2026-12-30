@@ -1,43 +1,46 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export const metadata: Metadata = {
-  alternates: { canonical: "https://advanced-ndt-techniques.vercel.app/deepdives" },
-  title: 'Advanced NDT Techniques — In-Depth Articles',
-  description: 'Long-form practical articles on advanced NDT techniques for NDT Level III engineers, advanced technique specialists.',
+const hub = {
+  "path": "/deepdives",
+  "h1": "Advanced NDT technique guides",
+  "intro": "Each guide takes one technique and asks what it sees, what it misses and what a site needs in place before it earns its keep. They are written for engineers choosing between scanners, arrays, guided waves and electromagnetic methods, and for Level II and III staff who have to defend that choice in a procedure.",
+  "items": [
+    {
+      "href": "/deepdives/automated-ut-scanner-deployment-2026",
+      "title": "Deploying an automated ultrasonic scanner: a site plan that survives the first shift",
+      "description": "Plan an automated UT scanner job: choosing the carrier, working out scan time, checking the encoder, spotting bad data and agreeing what the client gets."
+    },
+    {
+      "href": "/deepdives/guided-wave-screening-program-design",
+      "title": "Designing a guided wave screening program for long pipelines",
+      "description": "Design a guided wave screening program for pipelines: pick suitable segments, space collars, set call levels, verify by direct examination and write the record."
+    },
+    {
+      "href": "/deepdives/electromagnetic-acoustic-transducer-emat-realistic-uses",
+      "title": "EMAT inspection: realistic uses, and the jobs to leave to piezoelectric probes",
+      "description": "What EMAT probes do well: hot or dirty steel, shear horizontal waves, dry scanning and crack tools. Includes lift-off arithmetic, limits and a buyer trial plan."
+    },
+    {
+      "href": "/deepdives/full-matrix-capture-fmc-tfm-when-it-justifies-its-cost",
+      "title": "Full matrix capture and TFM: when the extra effort pays back",
+      "description": "Decide when full matrix capture and the total focusing method beat phased array: near-field range, wave modes, file size, scan speed, checks and a trial plan."
+    },
+    {
+      "href": "/deepdives/low-frequency-eddy-current-thick-aluminum-and-clad",
+      "title": "Low-frequency eddy current on thick aluminium and clad metal",
+      "description": "How to set up low-frequency eddy current for hidden cracks and corrosion in aluminium joints, alclad skin and stainless overlay, with depth tables and limits."
+    }
+  ]
 };
 
-export default function ContainerIndex() {
-  return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">Advanced NDT Techniques — In-Depth Articles</h1>
-      <p className="text-gray-600 mt-3">Practical long-form guides on advanced NDT techniques, written for NDT Level III engineers, advanced technique specialists.</p>
-      <ul className="mt-8">
-        <li className="border-b border-gray-200 py-6">
-          <a href="/deepdives/paut-vs-tofd-when-to-combine" className="text-xl font-semibold text-gray-900 hover:text-violet-600">PAUT vs TOFD: When to Combine vs When to Pick One</a>
-          <p className="text-sm text-gray-500 mt-2">By Diego Costa, ASNT NDT Level III &middot; 2024-10-14</p>
-          <p className="text-gray-700 mt-3">PAUT vs TOFD: When to Combine vs When to Pick One</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/deepdives/guided-wave-screening-program-design" className="text-xl font-semibold text-gray-900 hover:text-violet-600">Guided Wave Screening Program Design for Long Pipelines</a>
-          <p className="text-sm text-gray-500 mt-2">By Astrid Vinge, MSc NDT &middot; 2025-02-22</p>
-          <p className="text-gray-700 mt-3">Guided Wave Screening Program Design for Long Pipelines</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/deepdives/eddy-current-array-for-heat-exchanger-tubes" className="text-xl font-semibold text-gray-900 hover:text-violet-600">Eddy Current Array for Heat Exchanger Tubes: A Field Workflow</a>
-          <p className="text-sm text-gray-500 mt-2">By Diego Costa, ASNT NDT Level III &middot; 2025-08-09</p>
-          <p className="text-gray-700 mt-3">Eddy Current Array for Heat Exchanger Tubes: A Field Workflow</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/deepdives/digital-radiography-cr-vs-dr-which-system" className="text-xl font-semibold text-gray-900 hover:text-violet-600">Digital Radiography: CR vs DR — Which System Fits Which Site?</a>
-          <p className="text-sm text-gray-500 mt-2">By Astrid Vinge, MSc NDT &middot; 2025-11-26</p>
-          <p className="text-gray-700 mt-3">Digital Radiography: CR vs DR — Which System Fits Which Site?</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/deepdives/automated-ut-scanner-deployment-2026" className="text-xl font-semibold text-gray-900 hover:text-violet-600">Automated UT Scanner Deployment: A 2026 Playbook</a>
-          <p className="text-sm text-gray-500 mt-2">By Diego Costa, ASNT NDT Level III &middot; 2026-04-08</p>
-          <p className="text-gray-700 mt-3">Automated UT Scanner Deployment: A 2026 Playbook</p>
-        </li>
-      </ul>
-    </div>
-  );
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Advanced NDT Techniques" },
+  description: "Each guide takes one technique and asks what it sees, what it misses and what a site needs in place before it earns its keep. They are written for engineers.",
+  alternates: { canonical: "https://advanced-ndt-techniques.vercel.app/deepdives" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

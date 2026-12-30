@@ -1,43 +1,46 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export const metadata: Metadata = {
-  alternates: { canonical: "https://industrial-inspection-resources.vercel.app/topics" },
-  title: 'Industrial Inspection Resources — In-Depth Articles',
-  description: 'Long-form practical articles on industrial inspection across sectors for multi-industry NDT managers, integrity consultants.',
+const hub = {
+  "path": "/topics",
+  "h1": "Running an inspection programme",
+  "intro": "Contracts, staffing, qualification schemes and procedures for owners and managers who buy or organise inspection. The guides concentrate on who is responsible for what and which records prove it.",
+  "items": [
+    {
+      "href": "/topics/building-an-in-house-vs-outsourced-ndt-program",
+      "title": "In-House vs Outsourced NDT Program: A Total-Cost View",
+      "description": "A field-oriented walkthrough of in house NDT for multi-industry NDT managers, with decision matrices, code references, and the documentation auditors actua..."
+    },
+    {
+      "href": "/topics/inspection-contract-clauses-that-protect-the-owner",
+      "title": "Inspection Contract Clauses That Quietly Protect the Owner",
+      "description": "Working notes for multi-industry NDT managers on inspection contract: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/topics/iso-9712-vs-asnt-snt-tc-1a-multi-region-teams",
+      "title": "ISO 9712 vs ASNT SNT-TC-1A for Multi-Region Teams",
+      "description": "Practical guide for multi-industry NDT managers: how to apply ISO 9712 in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/topics/multi-method-ndt-team-staffing-model",
+      "title": "Multi-Method NDT Team Staffing Model: How to Cover UT, RT, PT, MT, ECT",
+      "description": "Practical guide for multi-industry NDT managers: how to apply NDT staffing in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/topics/standard-operating-procedures-for-cross-discipline-teams",
+      "title": "Standard Operating Procedures for Cross-Discipline Inspection Teams",
+      "description": "Practical guide for multi-industry NDT managers: how to apply NDT SOP in real inspection work, what auditors expect, and where most programs fall short."
+    }
+  ]
 };
 
-export default function ContainerIndex() {
-  return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">Industrial Inspection Resources — In-Depth Articles</h1>
-      <p className="text-gray-600 mt-3">Practical long-form guides on industrial inspection across sectors, written for multi-industry NDT managers, integrity consultants.</p>
-      <ul className="mt-8">
-        <li className="border-b border-gray-200 py-6">
-          <a href="/topics/cross-sector-ndt-program-benchmarks-2026" className="text-xl font-semibold text-gray-900 hover:text-slate-600">Cross-Sector NDT Program Benchmarks (2026)</a>
-          <p className="text-sm text-gray-500 mt-2">By Caleb Yates, Integrity Consultant &middot; 2024-09-04</p>
-          <p className="text-gray-700 mt-3">Cross-Sector NDT Program Benchmarks (2026)</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/topics/building-an-in-house-vs-outsourced-ndt-program" className="text-xl font-semibold text-gray-900 hover:text-slate-600">In-House vs Outsourced NDT Program: A Total-Cost View</a>
-          <p className="text-sm text-gray-500 mt-2">By Caleb Yates, Integrity Consultant &middot; 2025-02-05</p>
-          <p className="text-gray-700 mt-3">In-House vs Outsourced NDT Program: A Total-Cost View</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/topics/integrity-data-management-platforms-buyer-guide" className="text-xl font-semibold text-gray-900 hover:text-slate-600">Integrity Data Management Platforms: A Buyer Guide for 2026</a>
-          <p className="text-sm text-gray-500 mt-2">By Nadine El-Sayed, Digital Twin Engineer &middot; 2025-06-25</p>
-          <p className="text-gray-700 mt-3">Integrity Data Management Platforms: A Buyer Guide for 2026</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/topics/training-budget-allocation-ndt-team" className="text-xl font-semibold text-gray-900 hover:text-slate-600">Training Budget Allocation for a Multi-Method NDT Team</a>
-          <p className="text-sm text-gray-500 mt-2">By Caleb Yates, Integrity Consultant &middot; 2025-10-08</p>
-          <p className="text-gray-700 mt-3">Training Budget Allocation for a Multi-Method NDT Team</p>
-        </li>
-<li className="border-b border-gray-200 py-6">
-          <a href="/topics/iso-9712-vs-asnt-snt-tc-1a-multi-region-teams" className="text-xl font-semibold text-gray-900 hover:text-slate-600">ISO 9712 vs ASNT SNT-TC-1A for Multi-Region Teams</a>
-          <p className="text-sm text-gray-500 mt-2">By Nadine El-Sayed, Digital Twin Engineer &middot; 2026-03-12</p>
-          <p className="text-gray-700 mt-3">ISO 9712 vs ASNT SNT-TC-1A for Multi-Region Teams</p>
-        </li>
-      </ul>
-    </div>
-  );
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Industrial Inspection Resources" },
+  description: "Contracts, staffing, qualification schemes and procedures for owners and managers who buy or organise inspection. The guides concentrate on who is.",
+  alternates: { canonical: "https://industrial-inspection-resources.vercel.app/topics" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

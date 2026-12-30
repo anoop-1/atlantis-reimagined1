@@ -1,18 +1,13 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
-    "href": "/guides/bog-compressor-inspection-and-monitoring",
-    "title": "BOG Compressor Inspection and Vibration Monitoring on LNG Trains",
+    "href": "/guides",
+    "title": "LNG inspection guides",
     "group": "Practical guides"
   },
   {
     "href": "/guides/cryogenic-tank-inspection-9-percent-nickel-steel",
-    "title": "Cryogenic Tank Inspection: 9% Nickel Steel and Its Inspection Quirks",
-    "group": "Practical guides"
-  },
-  {
-    "href": "/guides/gravity-base-structure-gbs-lng-inspection-considerations",
-    "title": "Gravity-Based Structure (GBS) LNG Inspection Considerations",
+    "title": "Cryogenic tank inspection for 9% nickel steel",
     "group": "Practical guides"
   },
   {
@@ -22,42 +17,27 @@ export const resources = [
   },
   {
     "href": "/guides/lng-loading-arm-inspection-program",
-    "title": "LNG Loading Arm Inspection Program: From Pin to Swivel",
+    "title": "LNG loading arm inspection program: from pivot pin to swivel",
     "group": "Practical guides"
   },
   {
     "href": "/guides/lng-piping-weld-acceptance-criteria",
-    "title": "LNG Piping Weld Acceptance Criteria: ASME B31.3 in Cold Service",
-    "group": "Practical guides"
-  },
-  {
-    "href": "/guides/lng-spill-protection-systems-inspection-and-test",
-    "title": "LNG Spill Protection Systems: Inspection and Testing Practice",
-    "group": "Practical guides"
-  },
-  {
-    "href": "/guides/lng-storage-tank-roof-inspection-from-inside-and-outside",
-    "title": "LNG Storage Tank Roof Inspection From Inside and Outside",
+    "title": "LNG piping weld acceptance criteria: ASME B31.3 in cold service",
     "group": "Practical guides"
   },
   {
     "href": "/guides/lng-trailer-and-isotainer-inspection-checklist",
-    "title": "LNG Trailer and ISO-Tainer Inspection Checklist",
+    "title": "LNG trailer and ISO tank container inspection checklist",
     "group": "Practical guides"
   },
   {
     "href": "/guides/lng-vaporizer-and-srv-inspection-program",
-    "title": "LNG Vaporizer and SRV Inspection Program",
+    "title": "LNG vaporizer and safety relief valve inspection program",
     "group": "Practical guides"
   },
   {
     "href": "/guides/fabrication-in-service-evidence-lng-handover",
     "title": "Separating Fabrication and In-Service Evidence in an LNG Asset Handover",
-    "group": "Practical guides"
-  },
-  {
-    "href": "/guides/small-scale-lng-asset-integrity-program",
-    "title": "Small-Scale LNG Asset Integrity: Building a Program Without Refinery Resources",
     "group": "Practical guides"
   },
   {
@@ -68,11 +48,6 @@ export const resources = [
   {
     "href": "/industries-and-applications",
     "title": "Industries and applications",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/guides",
-    "title": "LNG Inspection Hub — In-Depth Articles",
     "group": "Subject resources"
   },
   {

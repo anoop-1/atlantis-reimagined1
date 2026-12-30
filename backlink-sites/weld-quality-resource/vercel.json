@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/methods/aws-d1-1-weld-acceptance-cracks-vs-incomplete-fusion",
+      "destination": "/defects",
+      "permanent": true
+    },
+    {
+      "source": "/methods/visual-weld-inspection-vt-pitfalls-cwi-experience",
+      "destination": "/methods",
+      "permanent": true
+    },
+    {
+      "source": "/methods/weld-inspection-for-cryogenic-services-9-percent-nickel",
+      "destination": "/methods/duplex-stainless-weld-inspection-watchouts",
+      "permanent": true
+    },
+    {
+      "source": "/methods/weld-repair-vs-replace-decisions-on-pressure-piping",
+      "destination": "/defects",
+      "permanent": true
+    },
+    {
+      "source": "/methods/welder-qualification-vs-procedure-qualification-records",
+      "destination": "/methods/weld-mapping-as-a-quality-discipline",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

@@ -23,19 +23,19 @@ export const site = {
       "label": "NDT by Country"
     },
     {
-      "href": "/countries/uae",
+      "href": "/countries",
       "label": "NDT in UAE"
     },
     {
-      "href": "/countries/saudi-arabia",
+      "href": "/countries",
       "label": "NDT in Saudi Arabia"
     },
     {
-      "href": "/countries/qatar",
+      "href": "/countries",
       "label": "NDT in Qatar"
     },
     {
-      "href": "/countries/kuwait",
+      "href": "/countries",
       "label": "NDT in Kuwait"
     }
   ],

@@ -109,8 +109,8 @@ export default function ArticlePage() {
 
 <h2>Related on NDT Automation Future</h2>
 <ul>
-<li><a href="/future/robotic-crawler-pipeline-inspection-trends">Robotic Crawler Pipeline Inspection: Where the Industry Is Trending</a></li>
-<li><a href="/future/digital-twin-for-ndt-data-architecture-2026">Digital Twin for NDT Data: Architecture Choices for 2026</a></li>
+<li><a href="/future/crawler-localization-without-gps-underground">Robotic Crawler Pipeline Inspection: Where the Industry Is Trending</a></li>
+<li><a href="/future/cloud-vs-on-prem-ndt-data-the-2026-decision">Digital Twin for NDT Data: Architecture Choices for 2026</a></li>
 </ul>
 ` }} />
     </article>

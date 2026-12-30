@@ -1,5 +1,93 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/career/salary-guide",
+      "destination": "/plant",
+      "permanent": true
+    },
+    {
+      "source": "/components/boiler-tubes",
+      "destination": "/plant/boiler-tube-inspection-program-for-fossil-plants",
+      "permanent": true
+    },
+    {
+      "source": "/components/condenser-tubes",
+      "destination": "/components",
+      "permanent": true
+    },
+    {
+      "source": "/components/hrsg",
+      "destination": "/plant/hrsg-tube-inspection-for-combined-cycle-plants",
+      "permanent": true
+    },
+    {
+      "source": "/components/steam-turbine",
+      "destination": "/plant/turbine-blade-root-inspection-eddy-current-and-paut",
+      "permanent": true
+    },
+    {
+      "source": "/plant-types/boiler",
+      "destination": "/plant-types",
+      "permanent": true
+    },
+    {
+      "source": "/plant-types/gas-turbine",
+      "destination": "/plant-types",
+      "permanent": true
+    },
+    {
+      "source": "/plant-types/nuclear",
+      "destination": "/plant-types",
+      "permanent": true
+    },
+    {
+      "source": "/plant-types/wind-turbine",
+      "destination": "/plant-types",
+      "permanent": true
+    },
+    {
+      "source": "/plant/condenser-tube-inspection-for-power-plants",
+      "destination": "/components",
+      "permanent": true
+    },
+    {
+      "source": "/plant/cooling-tower-structural-inspection-fiberglass-and-concrete",
+      "destination": "/plant",
+      "permanent": true
+    },
+    {
+      "source": "/plant/gas-turbine-hot-section-inspection-borescope-and-fpi",
+      "destination": "/plant/turbine-blade-root-inspection-eddy-current-and-paut",
+      "permanent": true
+    },
+    {
+      "source": "/plant/inspection-of-wind-turbine-tower-flange-bolts",
+      "destination": "/plant-types",
+      "permanent": true
+    },
+    {
+      "source": "/plant/solar-pv-tracker-and-mounting-structure-inspection",
+      "destination": "/plant-types",
+      "permanent": true
+    },
+    {
+      "source": "/technology/digital-twins-power",
+      "destination": "/technology",
+      "permanent": true
+    },
+    {
+      "source": "/technology/rbi-power-plants",
+      "destination": "/technology",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

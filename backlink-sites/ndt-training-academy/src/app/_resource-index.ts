@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/online-blended-ndt-training-comparison",
@@ -26,8 +26,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/curriculum/building-an-ndt-school-business-model",
-    "title": "Building an NDT School: Business Model and Curriculum Choices",
+    "href": "/curriculum",
+    "title": "Designing NDT training",
     "group": "Subject resources"
   },
   {
@@ -41,18 +41,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/curriculum/designing-a-paut-level-ii-practical-program",
-    "title": "Designing a PAUT Level II Practical Program That Produces Field-Ready Inspectors",
-    "group": "Subject resources"
-  },
-  {
     "href": "/curriculum/eye-exam-jaeger-near-vision-ndt-acceptance",
     "title": "Eye Exam and Jaeger Near Vision: What the NDT Standards Require",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/curriculum/how-to-write-an-snt-tc-1a-employer-written-practice",
-    "title": "How to Write an SNT-TC-1A Employer Written Practice",
     "group": "Subject resources"
   },
   {
@@ -81,11 +71,6 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/curriculum",
-    "title": "NDT Training Academy — In-Depth Articles",
-    "group": "Subject resources"
-  },
-  {
     "href": "/regional/india",
     "title": "NDT Training in India | Hyderabad & Major Cities",
     "group": "Subject resources"
@@ -111,12 +96,7 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/curriculum/pcn-vs-cswip-vs-asnt-for-european-students",
-    "title": "PCN vs CSWIP vs ASNT for European NDT Students",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/curriculum/practical-vs-theory-hours-snt-tc-1a-vs-cp-189",
+    "href": "/curriculum/scheduling-and-tracking-on-the-job-training-hours",
     "title": "Practical vs Theory Hours: SNT-TC-1A vs CP-189",
     "group": "Subject resources"
   },
@@ -128,11 +108,6 @@ export const resources = [
   {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/curriculum/scheduling-and-tracking-on-the-job-training-hours",
-    "title": "Scheduling and Tracking On-the-Job Training Hours for NDT Candidates",
     "group": "Subject resources"
   },
   {

@@ -115,7 +115,7 @@ export default function ArticlePage() {
 
 <h2>Related on NDT Safety & Compliance</h2>
 <ul>
-<li><a href="/compliance/industrial-radiography-safety-program-essentials">Industrial Radiography Safety Program Essentials</a></li>
+<li><a href="/compliance/incident-investigation-after-ndt-source-loss">Industrial Radiography Safety Program Essentials</a></li>
 <li><a href="/compliance/transport-of-ndt-sources-iata-imdg">Transport of NDT Radioactive Sources: IATA and IMDG Practical Notes</a></li>
 </ul>
 ` }} />

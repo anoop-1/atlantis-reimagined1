@@ -1,0 +1,113 @@
+{
+ "site": "lng-inspection-hub",
+ "path": "/guides/lng-trailer-and-isotainer-inspection-checklist",
+ "title": "LNG Trailer and ISO Tank Inspection Checklist, MC 338 and UN",
+ "description": "LNG trailer and ISO tank checklist: which US test dates apply to MC 338 and UN portable tanks, a gate check, vacuum loss signs and worked holding time sums.",
+ "h1": "LNG trailer and ISO tank container inspection checklist",
+ "summary": "Identify the tank type from its plate before checking any date. In the US, an MC 338 LNG trailer needs an external visual inspection every year and a pressure test every five years. A UN portable tank follows a 2.5-year and five-year cycle. At the gate, look for frost, valve leaks, pressure rise and a working remote shutoff.",
+ "offer": "erp",
+ "handoff": "Get a registered inspector or approval agency involved when a test date has passed, the outer jacket is dented, or vacuum loss is suspected. For fleets, a shared register of plates, due dates and holding time results prevents most missed tests.",
+ "faq": [
+  {
+   "q": "How often does an MC 338 LNG trailer need inspection?",
+   "a": "In the US, the external visual inspection is yearly and the pressure test is every five years. Damage, leakage or a long period out of service can bring an inspection forward. Check the current text of 49 CFR 180.407."
+  },
+  {
+   "q": "Does an MC 338 need an annual leakage test?",
+   "a": "The compliance table in 180.407 excludes MC 338 from the general leakage row, and the Oregon roadside guide marks it as not applicable. A site or carrier may still require its own leak check."
+  },
+  {
+   "q": "What test dates apply to an LNG ISO tank?",
+   "a": "A UN portable tank has an intermediate inspection at about 2.5 years and a fuller one at five years. Tanks for refrigerated liquefied gases have special provisions, so read the approval certificate as well as 49 CFR 180.605."
+  },
+  {
+   "q": "Does frost on the jacket always mean vacuum loss?",
+   "a": "No. A small, stable patch at a pipe exit or support can be normal for that unit. Growth, a new location, or frost with a faster pressure rise points to a real insulation problem."
+  },
+  {
+   "q": "Can ultrasonic testing measure the inner tank from outside?",
+   "a": "No. Sound does not cross the vacuum space, so readings on the jacket describe the jacket only. Inner tank condition is judged from pressure tests, leak tests and holding time."
+  },
+  {
+   "q": "Can a tank with an expired test date be loaded?",
+   "a": "Under US rules, a specification cargo tank with an overdue test may not be filled and offered until the test is passed. Send it empty to a registered facility and record the reason for refusal."
+  }
+ ],
+ "related": [
+  "/guides/small-scale-lng-asset-integrity-program",
+  "/guides/lng-loading-arm-inspection-program",
+  "/safety",
+  "/guides/lng-spill-protection-systems-inspection-and-test"
+ ],
+ "references": [
+  {
+   "label": "49 CFR 180.407, test and inspection of cargo tanks",
+   "url": "https://www.law.cornell.edu/cfr/text/49/180.407"
+  },
+  {
+   "label": "49 CFR 180.605, periodic testing of portable tanks",
+   "url": "https://www.law.cornell.edu/cfr/text/49/180.605"
+  },
+  {
+   "label": "Oregon DOT: MC 338 roadside inspection procedure",
+   "url": "https://www.oregon.gov/odot/MCT/Roadside_Inspector_Documents/Inspection-Procedure_MC338.pdf"
+  },
+  {
+   "label": "49 CFR 173.318, cryogenic liquids in cargo tanks",
+   "url": "https://www.law.cornell.edu/cfr/text/49/173.318"
+  },
+  {
+   "label": "49 CFR 193.2621, testing transfer hoses",
+   "url": "https://www.law.cornell.edu/cfr/text/49/193.2621"
+  }
+ ],
+ "queries": [
+  "lng trailer inspection checklist",
+  "mc 338 inspection requirements",
+  "lng iso tank inspection",
+  "cryogenic trailer vacuum loss"
+ ],
+ "sections": [
+  {
+   "heading": "Read the plate first",
+   "html": "<p>This checklist is for the person at an LNG loading bay, or the fleet manager behind them, who must say yes or no to a tank that has just arrived. Two units can look alike from the ground and still sit under different rules. The plate settles it.</p>\n<table><caption>Two tank types, two rule sets in the United States</caption><thead><tr><th>Question</th><th>MC 338 cargo tank trailer</th><th>UN portable tank in an ISO frame</th></tr></thead><tbody>\n<tr><td>Main retest rule</td><td>49 CFR 180.407</td><td>49 CFR 180.605</td></tr>\n<tr><td>Yearly inspection</td><td>External visual, every 12 months</td><td>No yearly item in the periodic cycle; checks before each filling still apply</td></tr>\n<tr><td>Intermediate inspection</td><td>None listed</td><td>Every 2.5 years</td></tr>\n<tr><td>Pressure test</td><td>Every 5 years</td><td>Part of the 5-year inspection, with special provisions for refrigerated gas tanks</td></tr>\n<tr><td>Who signs</td><td>A registered inspector or tester</td><td>An approval agency witness, as the rule requires</td></tr>\n<tr><td>Extra frame check</td><td>King pin, landing gear, suspension, rear protection</td><td>Corner castings, frame welds, container safety plate</td></tr>\n</tbody></table>\n<p>The 12-month and 5-year entries for MC 338 match a roadside inspection guide issued by the Oregon Department of Transportation, which shows leakage and internal visual tests as not applicable to this tank type. An older fleet checklist that asks for an annual “K” leakage test on every cargo tank has probably been copied from another specification.</p>\n<p>Outside the US, road tankers and tank containers fall under ADR, the IMDG Code or national rules. Use the approval plate and certificate to find the right one.</p>"
+  },
+  {
+   "heading": "How the tank is built, and why it hides damage",
+   "html": "<p>An LNG road tank is a vessel inside a vessel. The inner tank, usually stainless steel, holds the liquid. Around it is insulation in a high vacuum, closed by an outer jacket. Low-conductivity supports hold the inner tank in place, and all pipes cross the vacuum space before leaving through a cabinet at the rear or side.</p>\n<p>This layout protects the inner tank and also hides it. An inspector sees the jacket, the piping and the instruments, but not the inner shell. Damage has to be read from its effects: heat getting in, pressure rising too fast, frost where the jacket should be at air temperature.</p>\n<p>The main ways these units go wrong are:</p>\n<ul>\n<li><strong>Vacuum loss</strong>, through a weld leak, a damaged pump-out port or slow gas release from the insulation.</li>\n<li><strong>Support damage</strong>, after a hard coupling, rail shunt or rollover, often with an unmarked jacket.</li>\n<li><strong>Piping fatigue</strong>, where pipes leave the jacket and shake on every journey.</li>\n<li><strong>Valve and seal wear</strong>, from cold cycling several times a week.</li>\n<li><strong>Frame and running gear wear</strong>, the same as on any heavy trailer, made worse by the high centre of gravity.</li>\n</ul>"
+  },
+  {
+   "heading": "Gate check: ten points before loading",
+   "html": "<p>The list takes a trained person a few minutes. A “no” at points 1 to 6 stops loading until a responsible person has cleared it.</p>\n<table><caption>Arrival checklist</caption><thead><tr><th>No.</th><th>Check</th><th>Stop if</th></tr></thead><tbody>\n<tr><td>1</td><td>Specification plate legible and tank type accepted at this bay</td><td>Plate missing, painted over or not matching the papers</td></tr>\n<tr><td>2</td><td>Test markings show month, year and test type, still in date</td><td>Any required test has expired</td></tr>\n<tr><td>3</td><td>Frost or sweating on the outer jacket</td><td>A patch is present away from the piping exit</td></tr>\n<tr><td>4</td><td>Tank pressure compared with the driver’s last log entry</td><td>Rise is faster than the unit’s normal pattern</td></tr>\n<tr><td>5</td><td>Relief valve outlets clear, caps fitted, no ice plug</td><td>Outlet blocked, or valve weeping</td></tr>\n<tr><td>6</td><td>Remote shutoff controls reachable and working</td><td>Internal or external stop valve does not close</td></tr>\n<tr><td>7</td><td>Previous cargo and tank temperature</td><td>Cargo is unknown, or tank is warm when a cold one was booked</td></tr>\n<tr><td>8</td><td>Coupling face, gasket and cap</td><td>Scored face or wrong gasket</td></tr>\n<tr><td>9</td><td>Fresh dents, scrapes, rear bumper and cabinet door</td><td>Damage is not in the inspection file</td></tr>\n<tr><td>10</td><td>Earth bond, wheel chocks, placards</td><td>Bond reading fails or placards are wrong</td></tr>\n</tbody></table>\n<p>Point 6 depends on size. The Oregon guide notes one remote control for MC 338 tanks up to 3,500 gallons and two for larger ones. Try each control rather than accepting the driver’s word, because a cable that is never pulled tends to seize.</p>\n<p>US rule text at 180.407 also says that a tank with an overdue test may not be filled and offered for transport until it has passed. A tank filled before the due date is a separate question for the carrier’s compliance officer, not the loading operator.</p>"
+  },
+  {
+   "heading": "Holding time: the number that shows insulation health",
+   "html": "<p>Holding time is how long the tank can keep its liquid before heat raises the pressure to the relief valve setting. Each MC 338 for flammable cryogenic liquid has a rated value and a marked one-way travel time under 49 CFR 173.318. Real holding time falls as vacuum decays, so the trend matters more than one reading.</p>\n<h3>Example: a rough estimate from two pressure readings</h3>\n<p>All figures here are illustrative. A trailer stands full at 10 psig and reads 22 psig after 24 hours. The rise is 12 ÷ 24 = 0.5 psi per hour. The relief valve is set at 70 psig, so 60 psi was available at the start. At a constant rate, that gives 60 ÷ 0.5 = 120 hours.</p>\n<table><caption>The same trailer over three years, at similar fill and weather</caption><thead><tr><th>Check</th><th>Rise in 24 h</th><th>Rate</th><th>Rough time from 10 to 70 psig</th></tr></thead><tbody>\n<tr><td>Year 1</td><td>7.2 psi</td><td>0.30 psi/h</td><td>200 h</td></tr>\n<tr><td>Year 2</td><td>8.4 psi</td><td>0.35 psi/h</td><td>171 h</td></tr>\n<tr><td>Year 3</td><td>12.0 psi</td><td>0.50 psi/h</td><td>120 h</td></tr>\n</tbody></table>\n<p>The step from year 2 to year 3 is the warning. The straight-line sum is only a screening tool: pressure does not rise evenly, still liquid forms warm layers on top, and a part-full tank behaves differently. It does not replace the regulatory method. Section 173.318 asks for the actual holding time to be worked out after each shipment of flammable cryogenic liquid. If the adjusted figure falls below 90 per cent of the marked rating, the tank may not be refilled with such a liquid until it is restored or re-marked. Use it to pick which trailers go to the workshop for a vacuum reading.</p>\n<p>Never compare a parked reading with one taken after driving. Movement mixes the liquid and can drop the pressure quickly, which makes a poor tank look healthy.</p>"
+  },
+  {
+   "heading": "Vacuum loss and jacket damage",
+   "html": "<p>Frost on the jacket is the plainest sign. Its shape helps. A small spot at a support or pipe exit may be a normal cold bridge, and older photographs will show it. A growing patch on open shell suggests lost vacuum or shifted insulation. Frost over the whole jacket with rapid pressure rise is an emergency: move people away, call the carrier and follow the site plan.</p>\n<p>Do not remove the vacuum port cover to “have a look”. Opening it ruins the vacuum, and the relief plate on the jacket is a safety device. A vacuum gauge reading should be taken by a workshop with the right fitting, and recorded with the tank’s temperature. Cold and warm readings on one unit can differ by a wide margin.</p>\n<p>For a dent, record length, depth and distance from the nearest ring or support. Then ask what lies behind it. A shallow dent on open shell may be cosmetic. The same dent over a support pad may have loaded the inner tank. Ultrasonic testing from outside reads only the jacket thickness, since the vacuum stops sound from reaching the inner shell. If inner damage is suspected, a pressure test and helium leak test by a qualified repair shop give better evidence.</p>"
+  },
+  {
+   "heading": "The five-year test on an MC 338",
+   "html": "<p>At the five-year point, 180.407 sets the test pressure at 1.25 times the maximum allowable working pressure, or the re-rated pressure if that applies. For a tank marked 70 psig, that is 70 × 1.25 = 87.5 psig. The rule gives a minimum hold of ten minutes for a water test and five minutes for a gas test, with soap solution on the joints.</p>\n<p>Water in an LNG tank is a serious nuisance, since any left behind will freeze in valves. A gas test avoids that but stores far more energy, so it needs an exclusion zone, a controlled pressure rise in steps and nobody close to the tank during the climb. The decision belongs to the test facility’s written procedure.</p>\n<p>Before the visit, agree on the following:</p>\n<ul>\n<li>who empties, purges and warms the tank, and what gas reading proves it safe;</li>\n<li>removal of pressure relief valves for separate testing, with as-found results asked for;</li>\n<li>which gaskets and valve seats will be renewed while the unit is down;</li>\n<li>how cleanliness and dryness are proved if the tank is opened;</li>\n<li>a vacuum reading before and after the test.</li>\n</ul>\n<p>Test dates also come early after certain events. Damage, leakage, or a year or more out of hazardous materials service all call for inspection or test before the tank goes back to work. For the year out of service, the rule names a pressure test.</p>"
+  },
+  {
+   "heading": "The 2.5-year and five-year cycle for ISO tanks",
+   "html": "<p>Under 49 CFR 180.605, a UN portable tank gets an intermediate inspection about every 2.5 years. It includes inside and outside examination, a leakproofness test and a check that the service equipment works. For some tanks holding a refrigerated gas, the inside examination can be waived, because the insulated design does not allow it. The five-year inspection adds the pressure test and relief device tests, again with set exceptions for refrigerated gases.</p>\n<p>For illustration, take a tank with an initial inspection in March 2024. The 2.5-year date falls in September 2026 and the five-year date in March 2029. The next intermediate is due in September 2031. Put all three in the register on day one. Fleets that enter only the next date lose the pattern when a unit is sold or leased.</p>\n<p>An exceptional inspection is needed after damage, corrosion or a leak, whatever the calendar says. The ISO frame brings its own duties. Look at the bottom corner castings, the welds where saddles meet the frame, and cracks in the walkway brackets. A magnetic particle or dye penetrant check on the saddle ends is worthwhile when paint is cracked along the weld toe.</p>\n<p>A container lifted by a crane with one twistlock still engaged may show little at the frame, yet strain the tank supports. Ask for the handling report and treat it as damage until checked.</p>"
+  },
+  {
+   "heading": "Piping cabinet: where most leaks are found",
+   "html": "<p>Open the cabinet with a gas detector running and stand to one side. Look first for frost with the valves shut, since a closed valve with a frosted downstream pipe is passing. Then work from the tank outward.</p>\n<table><caption>Reading the cabinet</caption><thead><tr><th>Item</th><th>Look for</th><th>Better evidence than a glance</th></tr></thead><tbody>\n<tr><td>First weld outside the jacket</td><td>Rust-coloured line, fine crack, flaking frost</td><td>Dye penetrant when warm and dry</td></tr>\n<tr><td>Extended valve stems</td><td>Ice up to the packing, bent stem</td><td>Gas reading at the gland during cooldown</td></tr>\n<tr><td>Pressure gauge and level gauge</td><td>Needle stuck, equalising valve left open</td><td>Comparison with a calibrated gauge</td></tr>\n<tr><td>Pressure-building coil</td><td>Dents, broken brackets</td><td>Operation test under supervision</td></tr>\n<tr><td>Relief valve manifold</td><td>Diverter between positions, missing seal</td><td>Tag matched to the test certificate</td></tr>\n<tr><td>Pump and seal</td><td>Oil, ice ring, noise</td><td>Seal gas reading and vibration trend</td></tr>\n</tbody></table>\n<p>Pipe brackets deserve more notice than they get. A loose bracket lets the pipe shake, and the crack appears at the next fixed point, not at the bracket. Tighten or replace it, then test that next weld.</p>"
+  },
+  {
+   "heading": "Hoses, arms and the site’s own equipment",
+   "html": "<p>A trailer check is only half of the loading system. For LNG plants under 49 CFR Part 193, rule 193.2621 asks for transfer hoses to be tested once each calendar year, at intervals of no more than 15 months, to the maximum pump pressure or relief valve setting. They also need a visual check before each use.</p>\n<p>Look for crushed corrugations, broken outer braid, twist, and corrosion at the end fitting. Store hoses capped and supported. Give each one a number and a use count, so that a failure can be traced to age, handling or one bay. Related ship-side equipment is covered in the <a href=\"/guides/lng-loading-arm-inspection-program\">LNG loading arm guide</a>, and smaller plants can fit both into the <a href=\"/guides/small-scale-lng-asset-integrity-program\">small-scale LNG integrity program</a>.</p>"
+  },
+  {
+   "heading": "Decide, record and release",
+   "html": "<p>Use three outcomes and avoid a fourth called “monitor”. <strong>Accept</strong>: all points clear, dates valid. <strong>Accept with a repair note</strong>: a defect that does not affect containment, control or road safety, with a named person and a date. <strong>Reject</strong>: anything that touches containment, relief, shutoff, test dates or unexplained frost.</p>\n<p>A useful gate record holds the tank number, plate type, the last test month for each required test, arrival pressure and time, photographs of any frost or damage, the outcome and a name. Arrival pressure with a time stamp is the entry most often missed. It is also the one that builds the insulation trend described above.</p>\n<p>Give rejected tanks a safe parking place and a written reason. A driver sent away with a rising pressure and no plan is a greater hazard than the original finding. If the tank must be vented or emptied, that is a planned task under site control, with the carrier’s agreement.</p>"
+  }
+ ],
+ "reviewed": "2026-12-25"
+}

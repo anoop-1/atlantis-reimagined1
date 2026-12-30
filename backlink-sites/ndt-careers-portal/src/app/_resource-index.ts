@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/ndt-career-training-route-map",
@@ -21,7 +21,7 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/paths/building-a-level-iii-consulting-practice",
+    "href": "/careers/level-iii-consultant",
     "title": "Building a Level III Consulting Practice: From Salaried to Self-Employed",
     "group": "Subject resources"
   },
@@ -46,12 +46,7 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/careers/level-iii-consultant",
-    "title": "Level III NDT Consultant - Requirements & Earning Potential",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/paths/mid-career-pivot-from-field-ndt-to-software",
+    "href": "/paths/ndt-resume-templates-that-actually-pass-screening",
     "title": "Mid-Career Pivot from Field NDT to NDT Software",
     "group": "Subject resources"
   },
@@ -72,17 +67,12 @@ export const resources = [
   },
   {
     "href": "/paths",
-    "title": "NDT Careers Portal — In-Depth Articles",
+    "title": "NDT career guides",
     "group": "Subject resources"
   },
   {
     "href": "/careers/ndt-inspector",
     "title": "NDT Inspector Career - Day in the Life & Skills Required",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/paths/ndt-resume-templates-that-actually-pass-screening",
-    "title": "NDT Resume Templates That Actually Pass Recruiter Screening",
     "group": "Subject resources"
   },
   {
@@ -93,11 +83,6 @@ export const resources = [
   {
     "href": "/salary/by-method",
     "title": "NDT Salary by Method - UT, RT, PT, MT, Thermography Pay Data",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/paths/ndt-salary-by-method-and-region-2026",
-    "title": "NDT Salary by Method and Region (2026 Snapshot)",
     "group": "Subject resources"
   },
   {
@@ -113,16 +98,6 @@ export const resources = [
   {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/paths/remote-ndt-jobs-are-they-real",
-    "title": "Remote NDT Jobs: Are They Real?",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/paths/side-income-options-for-a-working-ndt-inspector",
-    "title": "Side Income Options for a Working NDT Inspector",
     "group": "Subject resources"
   },
   {

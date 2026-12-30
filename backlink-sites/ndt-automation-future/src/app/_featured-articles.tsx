@@ -18,17 +18,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">AI Defect Detection on RT Films: State of the Art in 2026</div>
           <div className="mt-2 text-sm text-gray-600">AI Defect Detection on RT Films: State of the Art in 2026</div>
         </a>
-        <a href="/future/robotic-crawler-pipeline-inspection-trends" className="block p-4 bg-white border border-gray-200 rounded hover:border-purple-500 hover:shadow transition">
+        <a href="/future/crawler-localization-without-gps-underground" className="block p-4 bg-white border border-gray-200 rounded hover:border-purple-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-purple-600">2025-03-19</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Robotic Crawler Pipeline Inspection: Where the Industry Is Trending</div>
           <div className="mt-2 text-sm text-gray-600">Robotic Crawler Pipeline Inspection: Where the Industry Is Trending</div>
         </a>
-        <a href="/future/digital-twin-for-ndt-data-architecture-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-purple-500 hover:shadow transition">
+        <a href="/future/cloud-vs-on-prem-ndt-data-the-2026-decision" className="block p-4 bg-white border border-gray-200 rounded hover:border-purple-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-purple-600">2025-08-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Digital Twin for NDT Data: Architecture Choices for 2026</div>
           <div className="mt-2 text-sm text-gray-600">Digital Twin for NDT Data: Architecture Choices for 2026</div>
         </a>
-        <a href="/future/auto-paut-data-interpretation-where-its-reliable" className="block p-4 bg-white border border-gray-200 rounded hover:border-purple-500 hover:shadow transition">
+        <a href="/future/human-in-the-loop-validation-of-automated-ndt-results" className="block p-4 bg-white border border-gray-200 rounded hover:border-purple-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-purple-600">2025-12-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Auto-PAUT Data Interpretation: Where It Is Already Reliable</div>
           <div className="mt-2 text-sm text-gray-600">Auto-PAUT Data Interpretation: Where It Is Already Reliable</div>
@@ -38,7 +38,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Cloud vs On-Prem NDT Data: The 2026 Decision Most Operators Are Making</div>
           <div className="mt-2 text-sm text-gray-600">Cloud vs On-Prem NDT Data: The 2026 Decision Most Operators Are Making</div>
         </a>
-        <a href="/future/edge-computing-for-real-time-paut-data-2026" className="block p-4 bg-white border border-gray-200 rounded hover:border-purple-500 hover:shadow transition">
+        <a href="/future/cloud-vs-on-prem-ndt-data-the-2026-decision" className="block p-4 bg-white border border-gray-200 rounded hover:border-purple-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-purple-600">2025-05-14</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Edge Computing for Real-Time PAUT Data Processing in 2026</div>
           <div className="mt-2 text-sm text-gray-600">Edge Computing for Real-Time PAUT Data Processing in 2026</div>
@@ -53,7 +53,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Crawler Localization Without GPS: Underground and Confined-Space NDT</div>
           <div className="mt-2 text-sm text-gray-600">Crawler Localization Without GPS: Underground and Confined-Space NDT</div>
         </a>
-        <a href="/future/mlops-for-ndt-data-from-experiment-to-production" className="block p-4 bg-white border border-gray-200 rounded hover:border-purple-500 hover:shadow transition">
+        <a href="/future/human-in-the-loop-validation-of-automated-ndt-results" className="block p-4 bg-white border border-gray-200 rounded hover:border-purple-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-purple-600">2026-03-16</div>
           <div className="mt-1 text-base font-semibold text-gray-900">MLOps for NDT Data: From Experiment to Production</div>
           <div className="mt-2 text-sm text-gray-600">MLOps for NDT Data: From Experiment to Production</div>

@@ -1,128 +1,110 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "weld-quality-resource",
+  "path": "/methods/duplex-stainless-weld-inspection-watchouts",
+  "title": "Duplex Stainless Weld Inspection: Ferrite, Tint and UT",
+  "description": "How to inspect duplex stainless steel welds: ferrite checks, heat input records, heat tint, intermetallic phases, penetrant and ultrasonic limits, and repairs.",
+  "h1": "Inspecting duplex stainless steel welds: what a sound-looking weld can hide",
+  "summary": "A duplex weld can pass visual, penetrant and volumetric examination and still fail in service, because the usual problem is the wrong microstructure rather than a flaw. Inspect the process as it runs: filler, shielding gas, heat input, interpass temperature and root colour. Then check ferrite, look for cracks and fusion faults, and treat every repair as a new thermal cycle.",
+  "offer": "inspection",
+  "handoff": "Bring in outside help when nobody on site has qualified an ultrasonic technique on duplex weld metal, or when ferrite readings and procedure records disagree and an independent examination is needed.",
+  "sections": [
+    {
+      "heading": "What to check first on a duplex weld",
+      "html": "\u003cp>This page is for the shop or site inspector who signs off duplex piping, vessels and structural welds. Start with the welding record, not the weld cap. Compare the filler batch, shielding and backing gas, arc energy and interpass temperature with the qualified procedure. If any of those four is missing, a clean surface tells you little.\u003c/p>\u003cp>Duplex stainless steel is a two-phase alloy. It holds roughly equal parts ferrite and austenite. Ferrite brings strength and resistance to stress corrosion cracking. Austenite brings toughness and holds much of the nitrogen that protects against pitting. Welding melts and reheats that balance, and the cooling rate decides what comes back.\u003c/p>\u003cp>Cool too fast and too little austenite reforms. The weld or heat-affected zone (HAZ) turns out rich in ferrite, with chromium nitrides trapped inside it. Cool too slowly, or reheat too often, and brittle intermetallic phases such as sigma form. Neither condition makes a visible indication. That is why the inspector's most useful hour is spent beside the welder.\u003c/p>"
+    },
+    {
+      "heading": "How each condition forms and what shows it",
+      "html": "\u003cp>The table separates microstructure problems from ordinary welding flaws. The two groups need different evidence, and mixing them up is the most common gap in a duplex inspection plan.\u003c/p>\u003ctable>\u003ccaption>Duplex weld conditions matched to evidence\u003c/caption>\u003cthead>\u003ctr>\u003cth>Condition\u003c/th>\u003cth>Usual cause\u003c/th>\u003cth>Where it sits\u003c/th>\u003cth>What can show it\u003c/th>\u003cth>What will miss it\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>High ferrite\u003c/td>\u003ctd>Fast cooling, no filler, low nitrogen\u003c/td>\u003ctd>Root, cap toes, narrow HAZ\u003c/td>\u003ctd>Ferrite reading, metallography\u003c/td>\u003ctd>Visual, penetrant, ultrasonic\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Sigma and related phases\u003c/td>\u003ctd>High arc energy, hot interpass, repeated repair\u003c/td>\u003ctd>Reheated root and mid-wall beads\u003c/td>\u003ctd>Metallography, impact and corrosion tests\u003c/td>\u003ctd>A magnetic gauge used alone\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Loss of nitrogen at the root\u003c/td>\u003ctd>Poor gas mix or purge\u003c/td>\u003ctd>Inside surface\u003c/td>\u003ctd>Corrosion test, root colour as a warning\u003c/td>\u003ctd>External visual\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Hydrogen cracking\u003c/td>\u003ctd>Damp consumables, hydrogen in gas, high ferrite, restraint\u003c/td>\u003ctd>Weld metal and HAZ\u003c/td>\u003ctd>Penetrant if open, ultrasonic if buried\u003c/td>\u003ctd>Early examination before cracking finishes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Lack of side wall fusion\u003c/td>\u003ctd>Sluggish pool, tight bevel\u003c/td>\u003ctd>Fusion face\u003c/td>\u003ctd>Angle-beam ultrasonic\u003c/td>\u003ctd>Penetrant, often radiography\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Arc strikes\u003c/td>\u003ctd>Poor earthing, careless starts\u003c/td>\u003ctd>Parent metal beside the joint\u003c/td>\u003ctd>Visual, penetrant\u003c/td>\u003ctd>Examination limited to the weld width\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Arc strikes deserve special attention. A strike is a tiny weld with no filler and an extreme cooling rate. It leaves a small ferrite-rich spot with poor corrosion resistance. Grinding it smooth is part of the repair, but the procedure should also say whether the spot needs further examination.\u003c/p>"
+    },
+    {
+      "heading": "Watch heat input as a range, not a ceiling",
+      "html": "\u003cp>With carbon steel most people think only of a maximum. Duplex has a floor as well. The procedure should state both ends, together with a maximum interpass temperature. Lean, standard and super duplex grades do not share one set of limits, so take the figures from the approved procedure and the producer's datasheet for that grade.\u003c/p>\u003cp>Arc energy is simple to work out from a stopwatch, a tape and the meter readings. The example below uses illustrative figures for a manual tungsten arc pass.\u003c/p>\u003ctable>\u003ccaption>Example: arc energy and heat input for one pass (illustrative figures)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Step\u003c/th>\u003cth>Working\u003c/th>\u003cth>Result\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Voltage and current\u003c/td>\u003ctd>11 V and 120 A\u003c/td>\u003ctd>1,320 W\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Travel speed\u003c/td>\u003ctd>140 mm welded in 2 min\u003c/td>\u003ctd>70 mm/min\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Arc energy\u003c/td>\u003ctd>1,320 x 60 / (70 x 1,000)\u003c/td>\u003ctd>1.13 kJ/mm\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Heat input with a thermal efficiency of 0.6\u003c/td>\u003ctd>1.13 x 0.6\u003c/td>\u003ctd>0.68 kJ/mm\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Notice the last two lines. Some codes and procedures quote arc energy, others heat input after an efficiency factor. The same pass reads 1.13 or 0.68. Write down which one you calculated. A record that says only \"0.9 kJ/mm\" cannot be compared with anything.\u003c/p>\u003cp>Measure interpass temperature on the spot where the next bead will land, just before the arc starts. A contact thermometer on bright metal is easier to trust than an infrared gun, because shiny stainless steel reflects its surroundings. Temperature crayons must be low in halogens and kept off the weld itself.\u003c/p>\u003cp>Watch small-bore joints closely. A thin pipe has little metal to carry heat away, so interpass temperature climbs quickly even with a skilled welder. Two joints welded in rotation often solve the problem better than one joint welded without a pause.\u003c/p>"
+    },
+    {
+      "heading": "Take ferrite readings that mean something",
+      "html": "\u003cp>Three approaches are common. Point counting on a polished section gives a volume percentage and sees the whole through-wall structure, but it destroys the sample. A magnetic gauge reads the surface quickly and leaves the part intact. Calculated ferrite from chemistry predicts weld metal only and says nothing about the HAZ.\u003c/p>\u003cp>Do not swap units. \u003cstrong>Ferrite number\u003c/strong> (FN) is a magnetic scale used for weld metal. \u003cstrong>Percent ferrite\u003c/strong> is a volume fraction. The two are not equal for duplex alloys. The report must use the unit in the specification, and any conversion must be one the engineer has accepted.\u003c/p>\u003ch3>Before the reading\u003c/h3>\u003col>\u003cli>Check the gauge on reference standards that cover the duplex range, not only the low range used for austenitic weld metal.\u003c/li>\u003cli>Grind lightly and polish the spot. Ripples lift the probe and lower the reading.\u003c/li>\u003cli>Confirm that wall thickness, curvature and distance from the edge stay within the gauge maker's limits.\u003c/li>\u003cli>Mark locations on the weld map: cap centre, both toes, and the root where access allows.\u003c/li>\u003c/ol>\u003ch3>What the gauge cannot tell you\u003c/h3>\u003cp>The HAZ beside a duplex weld can be a fraction of a millimetre wide. A gauge probe averages a much bigger volume, so a \"HAZ reading\" is mostly parent metal or weld metal. Sigma is not magnetic. As it grows it consumes ferrite, so a low ferrite reading may be the only hint, and a normal reading does not clear the joint.\u003c/p>\u003cp>Example: five cap readings of 48, 52, 45, 55 and 50 average 50 percent. That is a tidy result. If the root reads 68 percent on the same joint, the average of all six is 53 and still looks tidy. Report each location. An average that hides the root has removed the one number worth acting on.\u003c/p>"
+    },
+    {
+      "heading": "Read the root colour and the purge record",
+      "html": "\u003cp>Heat tint is an oxide film. Under it lies a thin layer that has lost chromium. On duplex pipe in seawater, brine or produced water, that layer is where pitting often starts. The project needs an agreed colour reference, viewed under similar light, for the inside surface.\u003c/p>\u003cp>Ask for the purge gas type, the oxygen reading at the start of welding and the point where purging stopped. The purge should continue through enough passes to protect the root from reheating. An oxygen meter reading taken at the inlet proves nothing about the joint. Take it at the vent, or as close to the weld as the dam arrangement permits.\u003c/p>\u003cp>Cleaning is a corrosion step as well as a cosmetic one. Brushes must be stainless and used only on stainless steel. A coarse grinding disc can remove tint yet leave a rough, smeared surface that performs badly. Pickling restores the surface more fully, but it needs chemical controls, rinsing and disposal. Duplex resists pickling acids better than 316L, so time and strength have to be set for the grade.\u003c/p>"
+    },
+    {
+      "heading": "Surface and volumetric examination on two-phase metal",
+      "html": "\u003ch3>Magnetic particle testing\u003c/h3>\u003cp>Duplex is magnetic, so people sometimes propose magnetic particles. The two phases have different permeability, and the fusion line can hold powder with no flaw present. Penetrant testing is normally the cleaner choice for surface-breaking flaws. Use penetrant materials with controlled chloride and sulphur content where the specification asks for it, and remove all residue.\u003c/p>\u003ch3>Ultrasonic testing\u003c/h3>\u003cp>Weld metal in duplex has coarse, directional grains. Sound scatters, bends and changes speed with direction. Compared with carbon steel, expect more noise, lower penetration and position errors on far-side flaws. Some practical answers follow.\u003c/p>\u003cul>\u003cli>Build the calibration block from the same grade, product form and thickness, with a weld in it.\u003c/li>\u003cli>Compare shear waves with angled compression waves on that block before choosing.\u003c/li>\u003cli>Scan from both sides. A fusion flaw on the far side of the weld may be lost if the beam has to cross the weld metal.\u003c/li>\u003cli>Record the noise level. A sensitivity setting that lifts grain noise above the evaluation threshold is not a working technique.\u003c/li>\u003c/ul>\u003ch3>Radiography\u003c/h3>\u003cp>Film or digital radiography shows porosity, slag and root shape well. It is weak on tight side wall flaws that are not in line with the beam. Coarse grain can also cause mottling that resembles fine porosity. A second exposure with a slightly changed angle usually separates the two.\u003c/p>"
+    },
+    {
+      "heading": "Decide what to do with a finding",
+      "html": "\u003cp>Send each finding to the person who can close it. A crack or fusion flaw goes to the welding team as a repair. An abnormal ferrite value goes to the welding engineer, because removing 3 mm of weld does not tell anyone why the balance moved.\u003c/p>\u003ctable>\u003ccaption>Disposition route by type of finding\u003c/caption>\u003cthead>\u003ctr>\u003cth>Finding\u003c/th>\u003cth>Hold\u003c/th>\u003cth>Evidence to gather\u003c/th>\u003cth>Who decides\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Root ferrite above the specified range\u003c/td>\u003ctd>Joint and others by the same welder and gas batch\u003c/td>\u003ctd>Gas certificate, arc energy sheet, repeat readings\u003c/td>\u003ctd>Welding engineer\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Interpass limit exceeded once\u003c/td>\u003ctd>Joint\u003c/td>\u003ctd>Temperature log, position, number of passes affected\u003c/td>\u003ctd>Welding engineer, with a test ring if needed\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Dark blue or black root\u003c/td>\u003ctd>Joint\u003c/td>\u003ctd>Internal photograph, oxygen log\u003c/td>\u003ctd>Corrosion or materials engineer\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Linear penetrant indication\u003c/td>\u003ctd>Joint\u003c/td>\u003ctd>Length, position, photo, depth after light grinding\u003c/td>\u003ctd>Inspector to the code, then welding engineer\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Unmarked filler used\u003c/td>\u003ctd>All joints from that shift\u003c/td>\u003ctd>Alloy verification, issue log\u003c/td>\u003ctd>Quality manager\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Repairs need a limit. Each excavation and refill exposes nearby metal to another cycle in the range where intermetallic phases form. The repair procedure should state how many attempts are allowed at one place, the smallest cavity that can be refilled without chilling the weld, and which examinations are repeated. The \u003ca href=\"/guides/repair-reexamination-evidence-chronology\">repair evidence sequence\u003c/a> helps keep each attempt separate.\u003c/p>\u003cp>Do not accept a proposal to \"stress relieve\" the joint like carbon steel. Heating duplex through the middle temperature range promotes the very phases you want to avoid. If heat treatment is required, it is a full solution anneal with fast cooling, under a specific procedure.\u003c/p>"
+    },
+    {
+      "heading": "What the inspection file should contain",
+      "html": "\u003cul>\u003cli>Material grade by its designation, heat numbers and filler batch for each joint.\u003c/li>\u003cli>Shielding and backing gas certificates, with nitrogen content where the procedure relies on it.\u003c/li>\u003cli>Arc energy sheet for the root, second pass and a sample of fill passes, with the formula used.\u003c/li>\u003cli>Interpass temperatures with time and location.\u003c/li>\u003cli>Ferrite values by position, gauge serial number, reference standard and unit.\u003c/li>\u003cli>Internal photographs with the joint number in view.\u003c/li>\u003cli>Examination reports, with the ultrasonic reference block identified.\u003c/li>\u003cli>Repair history, including rejected attempts.\u003c/li>\u003c/ul>\u003cp>Link the file to the \u003ca href=\"/guides/weld-acceptance-document-map\">weld acceptance document map\u003c/a> so that each requirement has a source. Duplex projects often stack a construction code, a client specification and a sour service standard. The strictest line is not always in the longest document.\u003c/p>"
+    },
+    {
+      "heading": "Where these checks stop",
+      "html": "\u003cp>No portable method proves that a finished duplex weld is free from intermetallic phases. Field metallography sees the polished surface only. Hardness testing may pick up severe embrittlement but can miss smaller amounts that still reduce toughness. The real control is a qualified procedure, followed closely, with test pieces that were sectioned, etched, impact tested and corrosion tested.\u003c/p>\u003cp>If the records show that the thermal cycle went outside the procedure, more scanning will not repair the evidence. The owner's materials engineer may ask for a replica, a removed sample or a replacement joint. That decision depends on the fluid, the temperature and the consequence of a leak, and it does not belong to the inspector alone.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is ferrite testing required on every duplex weld?",
+      "a": "That depends on the construction code and the client specification. Many specifications ask for readings on the procedure test piece and on a percentage of production joints. Read the extent, the unit, the locations and the accepted range together, because a percentage without locations can be met by testing only easy caps."
+    },
+    {
+      "q": "Can I use a magnetic gauge meant for 308L welds?",
+      "a": "Only if its range and reference standards cover duplex levels. Gauges for ordinary austenitic weld metal are often set up for low ferrite. Outside its calibrated range the display may still show a number, but that number has no backing."
+    },
+    {
+      "q": "Does a weld need to be ferrite tested before or after pickling?",
+      "a": "Either order can work if the surface is smooth, clean and dry. Testing first lets you correct a local problem before chemical work. If grinding for the gauge breaks a pickled surface, restore that surface afterwards and record it."
+    },
+    {
+      "q": "Why does the procedure forbid welding thin duplex without filler?",
+      "a": "Duplex filler normally carries extra nickel to help austenite reform in the weld. Without filler, and with quick cooling, the fused metal can be mostly ferrite. Autogenous procedures do exist for some products, but they rely on nitrogen in the gas or a later solution anneal."
+    },
+    {
+      "q": "How long should I wait before looking for hydrogen cracks?",
+      "a": "Follow the delay in the specification. If it is silent, ask the welding engineer, because cracking can develop after the joint has cooled. Restraint, ferrite level, thickness and possible moisture all push toward waiting longer."
+    },
+    {
+      "q": "Is a straw-coloured root acceptable?",
+      "a": "It may be, but only against the colour chart named for the project. Light straw tint is often tolerated where dark blue is not. The service matters: a dry air line and a seawater line deserve different limits."
+    }
+  ],
+  "related": [
+    "/methods/orbital-welding-inspection-semiconductor-pharma-piping",
+    "/guides/repair-reexamination-evidence-chronology",
+    "/guides/weld-acceptance-document-map"
+  ],
+  "references": [
+    {
+      "label": "Practical Guidelines for the Fabrication of Duplex Stainless Steels",
+      "url": "https://www.edelstahl-rostfrei.de/fileadmin/user_upload/ISER/downloads/Guidelines_Fabrication_Duplex_EN.pdf"
+    },
+    {
+      "label": "ISO 8249:2018, ferrite number in weld metal (preview pages)",
+      "url": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+8249-2018.pdf"
+    },
+    {
+      "label": "University of North Texas Digital Library, Metallurgical Evaluation of Cast Duplex Stainless Steels and their Weldments",
+      "url": "https://digital.library.unt.edu/ark:/67531/metadc794320/m1/75/"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Duplex Stainless Steel Weld Inspection: Watchouts You Cannot Ignore",
-  description: "Working notes for CWIs on duplex stainless weld: how to choose the technique, document the decision, and survive the next audit.",
-  keywords: ["duplex stainless weld","duplex weld inspection","super duplex NDT","ferrite content"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://weld-quality-resource.vercel.app/methods/duplex-stainless-weld-inspection-watchouts" },
-  openGraph: {
-    title: "Duplex Stainless Steel Weld Inspection: Watchouts You Cannot Ignore",
-    description: "Working notes for CWIs on duplex stainless weld: how to choose the technique, document the decision, and survive the next audit.",
-    type: 'article',
-    url: "https://weld-quality-resource.vercel.app/methods/duplex-stainless-weld-inspection-watchouts",
-    siteName: "Weld Quality Resource",
-    locale: 'en_US',
-    publishedTime: "2025-12-16T00:00:00.000Z",
-    modifiedTime: "2025-12-16T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://weld-quality-resource.vercel.app/methods/duplex-stainless-weld-inspection-watchouts", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Duplex Stainless Steel Weld Inspection: Watchouts You Cannot Ignore",
-  "description": "Working notes for CWIs on duplex stainless weld: how to choose the technique, document the decision, and survive the next audit.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://weld-quality-resource.vercel.app"
-  },
-  "datePublished": "2025-12-16T00:00:00.000Z",
-  "dateModified": "2025-12-16T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://weld-quality-resource.vercel.app/methods/duplex-stainless-weld-inspection-watchouts"
-  },
-  "keywords": "duplex stainless weld, duplex weld inspection, super duplex NDT, ferrite content"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/methods" className="hover:underline">methods</a>
-        <span> / </span>
-        <span>Duplex Stainless Steel Weld Inspection: Watchouts You Cannot Ignore</span>
-      </nav>
-      <h1>Duplex Stainless Steel Weld Inspection: Watchouts You Cannot Ignore</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions CWIs, welding engineers, fabrication QC managers need to make when working on weld inspection and quality. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of duplex stainless weld that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any CWIs how often duplex stainless weld drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most duplex stainless weld programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Joint and instruction</th><td>Does the procedure apply to this joint as currently fabricated?</td></tr><tr><th>Acceptance source</th><td>Which document controls the decision and who confirms that interpretation?</td></tr><tr><th>Repair sequence</th><td>Can the reviewer follow the complete sequence without losing earlier findings?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to duplex stainless weld usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible duplex stainless weld report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of duplex stainless weld should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize duplex stainless weld in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/inventory-management-ndt-inspection-companies-kuala-lumpur" rel="noopener">the inventory management ndt inspection companies kuala lumpur resource on Atlantis NDT</a> to align their practice with what is already published in the wider community.</p><h3>How duplex stainless weld fits into the bigger picture</h3>
-<p>It is easy to study duplex stainless weld as an isolated subject — most courses do exactly that — but the engineering value only appears when you place duplex stainless weld alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nadcap.com/" rel="noopener nofollow">the NADCAP audit programme overview</a> to align their practice with what is already published in the wider community. For most CWIs the question is not "what is duplex stainless weld?" but "where does duplex stainless weld sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in duplex stainless weld, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on duplex weld inspection</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>ferrite content engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in duplex stainless weld usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How duplex weld inspection fits into the bigger picture</h3>
-<p>It is easy to study duplex weld inspection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place duplex weld inspection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nadcap.com/" rel="noopener nofollow">the NADCAP audit programme overview</a> to align their practice with what is already published in the wider community. For most CWIs the question is not "what is duplex weld inspection?" but "where does duplex weld inspection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in duplex weld inspection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on super duplex NDT</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on Weld Quality Resource</h2>
-<ul>
-<li><a href="/methods/aws-d1-1-weld-acceptance-cracks-vs-incomplete-fusion">AWS D1.1 Weld Acceptance: Cracks vs Incomplete Fusion vs Slag</a></li>
-<li><a href="/methods/phased-array-vs-radiography-girth-welds-which-finds-more">Phased Array vs Radiography on Girth Welds: Which Finds More Defects?</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

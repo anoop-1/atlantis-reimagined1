@@ -23,19 +23,19 @@ export const site = {
       "label": "Structural NDT"
     },
     {
-      "href": "/structural/concrete",
+      "href": "/structural",
       "label": "Concrete NDT Methods"
     },
     {
-      "href": "/structural/steel-structures",
+      "href": "/structural",
       "label": "Steel Structure Testing"
     },
     {
-      "href": "/structural/bridges",
+      "href": "/structural",
       "label": "Bridge Inspection Guide"
     },
     {
-      "href": "/structural/rebar",
+      "href": "/structural",
       "label": "Rebar Detection & Assessment"
     }
   ],

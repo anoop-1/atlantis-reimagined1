@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/component-serial-identity-maintenance-handoffs",
@@ -16,7 +16,7 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/rail/frog-and-switch-component-inspection-on-mainline-rail",
+    "href": "/track-assessment",
     "title": "Frog and Switch Component Inspection on Mainline Rail",
     "group": "Subject resources"
   },
@@ -32,42 +32,22 @@ export const resources = [
   },
   {
     "href": "/rail/rail-axle-ultrasonic-inspection-procedure",
-    "title": "Rail Axle Ultrasonic Inspection Procedure and Probe Selection",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/rail/rail-bearing-and-axlebox-ndt-program",
-    "title": "Rail Bearing and Axlebox NDT Program",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/rail/rail-bridge-truss-inspection-aar-mra",
-    "title": "Rail Bridge Truss Inspection: AAR and Operator Practice",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/rail/rail-coach-and-locomotive-shell-inspection",
-    "title": "Rail Coach and Locomotive Shell Inspection: Aluminum vs Steel",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/rail/rail-flaw-detection-vehicle-types-and-tradeoffs",
-    "title": "Rail Flaw Detection Vehicles: Types, Speeds, and Trade-Offs",
+    "title": "How to write an ultrasonic inspection procedure for railway axles",
     "group": "Subject resources"
   },
   {
     "href": "/rail",
-    "title": "Rail NDT Resource — In-Depth Articles",
+    "title": "Rail and rolling stock inspection guides",
+    "group": "Subject resources"
+  },
+  {
+    "href": "/rail/rail-flaw-detection-vehicle-types-and-tradeoffs",
+    "title": "Rail flaw detection vehicles: types and trade-offs",
     "group": "Subject resources"
   },
   {
     "href": "/rail/rail-corrosion-fatigue-detection-rcf-cracking",
-    "title": "Rail Rolling Contact Fatigue (RCF): Detection and Mitigation",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/rail/rail-track-bolt-and-fishplate-inspection",
-    "title": "Rail Track Bolt and Fishplate Inspection in Continuous Service",
+    "title": "Detecting rolling contact fatigue (RCF) cracks in rail",
     "group": "Subject resources"
   },
   {
@@ -77,17 +57,12 @@ export const resources = [
   },
   {
     "href": "/rail/rolling-stock-wheel-set-ndt-paut-and-mt",
-    "title": "Rolling Stock Wheel Set NDT: PAUT and MT in Practice",
+    "title": "Rolling stock wheelset NDT with phased array and MT",
     "group": "Subject resources"
   },
   {
     "href": "/rail/thermite-weld-inspection-on-continuous-welded-rail",
-    "title": "Thermite Weld Inspection on Continuous Welded Rail",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/track-assessment",
-    "title": "Track Assessment Programs",
+    "title": "Thermite weld inspection on continuous welded rail",
     "group": "Subject resources"
   },
   {

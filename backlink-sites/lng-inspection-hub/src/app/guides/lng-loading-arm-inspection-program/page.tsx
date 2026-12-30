@@ -1,136 +1,119 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "lng-inspection-hub",
+  "path": "/guides/lng-loading-arm-inspection-program",
+  "title": "LNG Loading Arm Inspection: Swivels, Pins, Bearings, ERS Tests",
+  "description": "LNG loading arm checks by component: swivel seals, structural bearings, pivot pins, balance system and emergency release, with a worked wear trend.",
+  "h1": "LNG loading arm inspection program: from pivot pin to swivel",
+  "summary": "Inspect an LNG loading arm as four separate machines: the product line and its swivels, the structure and its bearings, the balance and drive system, and the emergency release system. Check leakage and movement at every transfer, measure bearing clearance and pin condition on a fixed plan, and prove the shutdown and release functions by test, because looking at them proves nothing.",
+  "offer": "inspection",
+  "handoff": "Bring in outside help when a pin or bearing needs ultrasonic testing from a restricted face, when wear readings disagree with the maker’s limits, or when the arm must be taken down. Send the arm drawing, the last clearance readings and photographs of the access.",
+  "faq": [
+    {
+      "q": "How often should LNG loading arm swivel seals be replaced?",
+      "a": "Use the maker’s interval for that arm and size, counted in cycles as well as years. Bring the date forward if purge gas shows methane, nitrogen use rises, or frost returns at the same joint on several transfers."
+    },
+    {
+      "q": "Does the annual pressure test cover the whole arm?",
+      "a": "No. It proves the product line is tight at test pressure. Structural bearings, pivot pins, balance and the emergency release sequence each need their own check."
+    },
+    {
+      "q": "Can a pivot pin be tested without removing it?",
+      "a": "Often yes, by ultrasonic testing from the pin end if there is a clean, flat face. The result is only as good as the reference pin, and grease holes or grooves may leave a blind area that must be reported."
+    },
+    {
+      "q": "Does ISO 16904 apply to an old arm?",
+      "a": "The standard states that it does not apply to existing facilities. Its component definitions and test headings are still a helpful guide, but the legal and maker’s requirements for the installed arm come first."
+    },
+    {
+      "q": "What does a stepping movement in the arm mean?",
+      "a": "It often means dents in a bearing raceway, dried grease or ice. Repeat the movement warm and dry. If the step stays in the same angular position, measure the bearing clearance and sample the grease."
+    },
+    {
+      "q": "Who decides whether a worn bearing can stay in service?",
+      "a": "The arm maker or a qualified structural engineer, using the measured clearance, the trend and the loads. The inspection report should give the numbers and the measuring posture rather than a verdict on strength."
+    }
+  ],
+  "related": [
+    "/guides",
+    "/guides/lng-inspection-package-boundaries",
+    "/guides/lng-piping-weld-acceptance-criteria",
+    "/terminals"
+  ],
+  "references": [
+    {
+      "label": "HSE safety bulletin CEMHD1-2021: marine loading arm failure",
+      "url": "https://www.hse.gov.uk/safetybulletins/marine-loading-arm-failure.htm"
+    },
+    {
+      "label": "ISO 16904:2016, marine transfer arms for LNG",
+      "url": "https://www.iso.org/standard/57892.html"
+    },
+    {
+      "label": "33 CFR 127.407, testing of LNG transfer systems",
+      "url": "https://www.law.cornell.edu/cfr/text/33/127.407"
+    },
+    {
+      "label": "SIGTTO: LNG marine loading arms and manifold draining, purging and disconnection",
+      "url": "https://www.sigtto.org/publications/lng-marine-loading-arms-and-manifold-draining-purging-and-disconnection-procedure/"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start with the parts whose failure drops the arm",
+      "html": "\u003cp>This guide is for the terminal maintenance engineer who has to write or repair the inspection plan for a set of marine arms. The usual plan is heavy on leak checks and light on structure. That is the wrong way round for the worst outcome. A weeping swivel seal is visible, cold and quickly reported. A corroding pivot pin gives almost no sign until the arm moves in a way it should not.\u003c/p>\n\u003cp>The UK Health and Safety Executive (HSE) published a bulletin in 2021 about a hydraulic arm that failed while it was being moved toward a ship. The arm was an 8-inch unit with 11 years in service. Bearing corrosion had led to complete fracture of a pivot pin, and the fracture began at the pin’s outer surface. The highest pivot joint was hard to reach and had not been greased. The bulletin does not say the arm carried LNG, but the pin, bearing and counterweight layout is common to many arms.\u003c/p>\n\u003cp>The lesson is simple. List the pins and bearings that hold the arm up, and find out for each one how grease reaches it, when that was last seen to happen, and what method could find a crack in it. Any line with no answer is the first job in the program.\u003c/p>"
+    },
+    {
+      "heading": "Four systems, four different kinds of evidence",
+      "html": "\u003cp>ISO 16904 covers the design, minimum safety needs, inspection and test procedures for LNG marine transfer arms at conventional onshore terminals. It was written for new equipment and says it does not apply to existing facilities. Even so, its division of the arm into parts is a useful skeleton for an in-service plan.\u003c/p>\n\u003ctable>\u003ccaption>What each system needs from the inspector\u003c/caption>\u003cthead>\u003ctr>\u003cth>System\u003c/th>\u003cth>Main parts\u003c/th>\u003cth>How it degrades\u003c/th>\u003cth>Evidence that counts\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\n\u003ctr>\u003ctd>Product line\u003c/td>\u003ctd>Inboard and outboard pipe, product swivels, triple swivel assembly at the ship end, coupler\u003c/td>\u003ctd>Seal wear, ice damage, damaged flange faces, weld cracks at supports\u003c/td>\u003ctd>Leak test under pressure, gas readings, seal cavity readings, dye penetrant results\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Structure\u003c/td>\u003ctd>Riser, trunnion and apex bearings, pivot pins, support frame, base bolts\u003c/td>\u003ctd>Raceway wear, brinelling, pin corrosion and fatigue, loose bolts, coating loss\u003c/td>\u003ctd>Clearance readings, grease samples, ultrasonic pin test, bolt check\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Balance and drive\u003c/td>\u003ctd>Counterweights, wire ropes or rigid links, sheaves, cylinders, hoses\u003c/td>\u003ctd>Broken wires, link pin wear, cylinder leakage, drift\u003c/td>\u003ctd>Balance test when empty, rope survey, drift measurement\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Release and shutdown\u003c/td>\u003ctd>Emergency release coupler, isolation valves, position sensors, accumulators, logic\u003c/td>\u003ctd>Sticking, low stored pressure, sensor offset, wrong set points\u003c/td>\u003ctd>Timed function test, sensor calibration, stored-pressure record\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>\n\u003cp>Keep a separate history for each system. If one work order covers the lot, the record tends to read “arm inspected, satisfactory”, and nobody can later tell whether the trunnion bearing was ever measured.\u003c/p>"
+    },
+    {
+      "heading": "Swivels: read the seal before it reads as a leak",
+      "html": "\u003cp>A swivel joint lets one pipe turn against another while holding cold liquid. The product seal sits next to the liquid. Outboard of it is usually a second barrier that keeps rain and salt air away from the ball races, and many designs feed dry nitrogen between the two. Moisture is the enemy: water that enters a race freezes on the next cooldown, and the ice then scores the seal face and the balls.\u003c/p>\n\u003cp>That arrangement gives the inspector an early warning. A rise in nitrogen use, or methane found in the purge outlet, shows the product seal is passing before any frost plume appears outside. Record both at every transfer with the arm cold and at pressure. A warm reading on an idle arm is worth little, since seal materials shrink more than the metal around them during cooldown.\u003c/p>\n\u003cul>\n\u003cli>Note the position of each frost patch by clock face and joint number. A patch in the same place on three ships in a row is a trend.\u003c/li>\n\u003cli>Turn the joint slowly by hand or on low hydraulic flow when it is warm. Listen and feel for steps, not just stiffness.\u003c/li>\n\u003cli>Check that the purge flow meter returns to its usual reading after the arm is stowed.\u003c/li>\n\u003cli>Look for ice bridges that could lock a joint while the ship is still moving.\u003c/li>\n\u003c/ul>\n\u003cp>Seal change intervals differ by maker, size and number of cycles. Take the figure from the arm’s own manual, then shorten it if the purge readings say so.\u003c/p>"
+    },
+    {
+      "heading": "Structural bearings: turning clearance into a number",
+      "html": "\u003cp>Structural bearings carry the weight and wind load of the arm and are separate from the product seals on most modern designs. ISO 16904 describes brinelling as permanent dents in the raceway caused by too much ball or roller load. Dents make the arm step as it turns, and each step hammers the race again.\u003c/p>\n\u003cp>Clearance is measured by rocking. Place a dial gauge between the fixed and moving rings, load the arm one way, set zero, then load it the other way. Repeat at four positions around the ring, always with the arm in the same posture. Changing posture moves the load and makes two readings impossible to compare.\u003c/p>\n\u003ch3>Example: from dial gauge to arm movement\u003c/h3>\n\u003cp>These figures are illustrative. A trunnion bearing has an 800 mm raceway and a rocking clearance of 0.40 mm. The tilt is 0.40 ÷ 800 = 0.0005 radian. On an inboard arm 9,000 mm long, the far end moves 9,000 × 0.0005 = 4.5 mm. That is too small to notice by eye on a moving arm, which is why the gauge is needed.\u003c/p>\n\u003ctable>\u003ccaption>Example trend with an assumed maker’s limit of 0.60 mm\u003c/caption>\u003cthead>\u003ctr>\u003cth>Survey\u003c/th>\u003cth>Clearance\u003c/th>\u003cth>Change since last\u003c/th>\u003cth>Cycles since last\u003c/th>\u003cth>Change per 100 cycles\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\n\u003ctr>\u003ctd>Year 1\u003c/td>\u003ctd>0.18 mm\u003c/td>\u003ctd>start\u003c/td>\u003ctd>start\u003c/td>\u003ctd>none\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Year 3\u003c/td>\u003ctd>0.24 mm\u003c/td>\u003ctd>0.06 mm\u003c/td>\u003ctd>200\u003c/td>\u003ctd>0.03 mm\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Year 5\u003c/td>\u003ctd>0.40 mm\u003c/td>\u003ctd>0.16 mm\u003c/td>\u003ctd>200\u003c/td>\u003ctd>0.08 mm\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>\n\u003cp>The remaining allowance is 0.60 − 0.40 = 0.20 mm. At the latest rate that is 0.20 ÷ 0.08 × 100 = 250 cycles. The average over the whole period would give about 364 cycles, and would be the wrong number to use, because wear is speeding up. The sensible action is a repeat reading after 50 to 100 cycles, a grease sample for metal particles, and a spare bearing enquiry now.\u003c/p>"
+    },
+    {
+      "heading": "Pivot pins: what each method can and cannot see",
+      "html": "\u003cp>Most of a pin is hidden inside its bore, so surface methods only reach the ends. The likely crack sits at the shear plane, where the pin passes from the lug to the bearing, or at a groove or grease hole.\u003c/p>\n\u003ctable>\u003ccaption>Choosing a method for a pivot pin\u003c/caption>\u003cthead>\u003ctr>\u003cth>Method\u003c/th>\u003cth>Finds\u003c/th>\u003cth>Misses\u003c/th>\u003cth>Access needed\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\n\u003ctr>\u003ctd>Visual with the pin in place\u003c/td>\u003ctd>Rust staining, displaced seals, missing keeper plates, fresh metal dust\u003c/td>\u003ctd>Everything inside the bore\u003c/td>\u003ctd>Close view, usually from a lift or scaffold\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Straight-beam ultrasonic test from the pin end\u003c/td>\u003ctd>Large cracks across the pin axis\u003c/td>\u003ctd>Small cracks near geometry echoes, cracks hidden behind a grease drilling\u003c/td>\u003ctd>One clean, flat end face\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Angled or phased array beam from the end\u003c/td>\u003ctd>Smaller cracks starting at the outer surface near the shear plane\u003c/td>\u003ctd>Depends on the reference pin used; corrosion pits can mimic cracks\u003c/td>\u003ctd>End face large enough to move the probe\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Magnetic particle test after removal\u003c/td>\u003ctd>Fine surface cracks on ferritic steel pins\u003c/td>\u003ctd>Nothing useful on austenitic stainless pins, which need dye penetrant instead\u003c/td>\u003ctd>Pin drawn, cleaned and the arm supported\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>\n\u003cp>Ask for a reference pin of the same length, steel and drilling with a saw cut at the shear plane. Without one, an operator can only report that the back wall echo was seen. That shows the beam reached the far end, but it does not show that a crack covering a small part of the section would have been noticed.\u003c/p>\n\u003cp>Before testing, confirm that grease has actually reached the joint. Pump until clean grease appears at the seal, and catch the old grease. Red-brown grease points to rust in the bore, and a point that will not accept grease is a finding in its own right.\u003c/p>"
+    },
+    {
+      "heading": "Balance, ropes and links",
+      "html": "\u003cp>An arm is balanced empty so that small forces move it. Balance changes when insulation takes up water, parts are swapped for heavier ones, or a counterweight shifts. The check takes minutes: with the arm empty, dry and free of ice, move it to a mid position, release the drive and watch whether it stays. Repeat with the arm high and low, inboard and outboard.\u003c/p>\n\u003cp>On rope-balanced arms, inspect the rope where it bends over the sheave and where it enters the end fitting. Broken wires gather in both places. On rigid-link arms the rope is replaced by a pantograph rod with its own pins, and those pins belong on the same list as the main pivots.\u003c/p>\n\u003cp>Drift under hydraulic lock is a different fault. If a stowed arm creeps, compare the movement with ambient temperature first, since oil shrinks as it cools overnight. Movement that continues at steady temperature points to a cylinder seal or a leaking valve.\u003c/p>"
+    },
+    {
+      "heading": "Emergency release and shutdown: test the function",
+      "html": "\u003cp>The emergency release system (ERS) closes two valves and parts the coupler between them if the ship moves too far. ISO 16904 describes staged action, with an alarm and shutdown before release. No surface inspection can prove that sequence will happen. It needs a planned test with the arm drained, inerted, supported and barriered.\u003c/p>\n\u003col>\n\u003cli>Check the position sensors against measured arm positions, not only against the control screen.\u003c/li>\n\u003cli>Step the arm to each alarm limit and record the actual angle or extension at which the signal arrives.\u003c/li>\n\u003cli>Prove the shutdown signal reaches the pumps and valves on shore, and that the link with the ship gives the same result.\u003c/li>\n\u003cli>Time the valve closure and the coupler release, then compare with the acceptance test for that arm.\u003c/li>\n\u003cli>Isolate the hydraulic supply and confirm the stored pressure alone can still complete a release.\u003c/li>\n\u003cli>Reset, and have a second person verify that every pin, lock and inhibit has been returned to service.\u003c/li>\n\u003c/ol>\n\u003cp>The last step matters. Test pins left in place have the same effect as a failed release system, and the control panel may show nothing wrong. For wider shutdown boundaries, see the \u003ca href=\"/guides/lng-inspection-package-boundaries\">guide to LNG inspection package boundaries\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "What US waterfront rules ask for",
+      "html": "\u003cp>For US waterfront facilities handling LNG, 33 CFR 127.407 sets a pressure test of the transfer system, including loading arms, hoses and piping, and a check of relief valve set pressures. The triggers are alteration or repair, an increase in maximum allowable working pressure, and time. The time limit is once each calendar year, with no more than 15 months between tests, for parts not kept continuously at cryogenic temperature.\u003c/p>\n\u003cp>The test pressure is 1.1 times the maximum allowable working pressure, held for at least 30 minutes. As an illustration, an arm rated at 18.0 bar would be tested at 18.0 × 1.1 = 19.8 bar. Log pressure and metal temperature together, because a stainless line warming in the sun will raise the gauge and can hide a slow leak.\u003c/p>\n\u003cp>That test proves tightness on the day. It says nothing about pins, bearings or release timing, so it cannot stand in for the rest of the program. Elsewhere, check the national rules, the port’s own conditions and the arm maker’s manual. The HSE bulletin also points owners to the joint SIGTTO and OCIMF jetty maintenance guide and the OCIMF loading arm specification.\u003c/p>"
+    },
+    {
+      "heading": "Building the calendar and the record",
+      "html": "\u003cp>Use three triggers together: every transfer, elapsed time and number of cycles. A busy arm wears its swivels while a quiet one suffers from standing water and dried grease.\u003c/p>\n\u003ctable>\u003ccaption>A starting layout to adjust with the maker’s manual\u003c/caption>\u003cthead>\u003ctr>\u003cth>Trigger\u003c/th>\u003cth>Work\u003c/th>\u003cth>Record\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\n\u003ctr>\u003ctd>Every transfer\u003c/td>\u003ctd>Frost patches, purge reading, smooth movement, coupler face\u003c/td>\u003ctd>Joint number, reading, photograph if abnormal\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Routine greasing\u003c/td>\u003ctd>Grease every point until clean, sample the main bearings\u003c/td>\u003ctd>Point number, volume taken, colour of old grease\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Annual shutdown\u003c/td>\u003ctd>Pressure test, balance, sensors, timed release, bolt check, rope or link survey\u003c/td>\u003ctd>As-found value before any adjustment\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Cycle count or trend\u003c/td>\u003ctd>Bearing clearance, pin ultrasonic test, swivel overhaul\u003c/td>\u003ctd>Posture, load direction, reference pin, coverage limits\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>\n\u003cp>Record as-found values before anything is adjusted. A sensor corrected from a 3-degree error to zero should not appear in the file as “checked, zero error”. The error is the information that sets the next interval.\u003c/p>"
+    },
+    {
+      "heading": "Deciding what to do with a finding",
+      "html": "\u003cp>Stop using the arm if it moves without command, if a pin or keeper has shifted, if a crack is confirmed in a load-carrying part, or if the release system does not complete its sequence. Support the arm before anyone goes near the joint. An arm that has lost a pin may be standing only because of friction.\u003c/p>\n\u003cp>A small seal leak that stops when the arm warms up can often be managed to the end of a planned period, but only under the terminal’s own gas limits and with the decision signed by the responsible person. Raised clearance below the maker’s limit calls for shorter intervals. Clearance above it goes to the maker or a structural engineer. The inspector supplies the measurement and its uncertainty; the engineer decides whether the arm can keep working.\u003c/p>\n\u003cp>When the arm comes off the jetty, inspect the riser weld, base bolts and support steel before the new unit covers them. The \u003ca href=\"/guides/fabrication-in-service-evidence-lng-handover\">handover evidence guide\u003c/a> explains how to carry those baseline readings into service.\u003c/p>"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "LNG Loading Arm Inspection Program: From Pin to Swivel",
-  description: "LNG Loading Arm Inspection Program explained for LNG terminal engineers — covering LNG loading arm, common pitfalls, and the data your audit packet needs.",
-  keywords: ["LNG loading arm","cryogenic loading arm","OCIMF inspection","LNG marine loading"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://lng-inspection-hub.vercel.app/guides/lng-loading-arm-inspection-program" },
-  openGraph: {
-    title: "LNG Loading Arm Inspection Program: From Pin to Swivel",
-    description: "LNG Loading Arm Inspection Program explained for LNG terminal engineers — covering LNG loading arm, common pitfalls, and the data your audit packet needs.",
-    type: 'article',
-    url: "https://lng-inspection-hub.vercel.app/guides/lng-loading-arm-inspection-program",
-    siteName: "LNG Inspection Hub",
-    locale: 'en_US',
-    publishedTime: "2025-01-14T00:00:00.000Z",
-    modifiedTime: "2025-01-14T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://lng-inspection-hub.vercel.app/guides/lng-loading-arm-inspection-program", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "LNG Loading Arm Inspection Program: From Pin to Swivel",
-  "description": "LNG Loading Arm Inspection Program explained for LNG terminal engineers — covering LNG loading arm, common pitfalls, and the data your audit packet needs.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://lng-inspection-hub.vercel.app"
-  },
-  "datePublished": "2025-01-14T00:00:00.000Z",
-  "dateModified": "2025-01-14T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://lng-inspection-hub.vercel.app/guides/lng-loading-arm-inspection-program"
-  },
-  "keywords": "LNG loading arm, cryogenic loading arm, OCIMF inspection, LNG marine loading"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/guides" className="hover:underline">guides</a>
-        <span> / </span>
-        <span>LNG Loading Arm Inspection Program: From Pin to Swivel</span>
-      </nav>
-      <h1>LNG Loading Arm Inspection Program: From Pin to Swivel</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions LNG terminal engineers, cryogenic tank inspectors, midstream LNG QA need to make when working on LNG inspection and cryogenic NDT. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of lng loading arm that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any LNG terminal engineers how often lng loading arm drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most lng loading arm programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Asset boundary</th><td>Which components are included and where does this work package stop?</td></tr><tr><th>Lifecycle question</th><td>What has changed since the previous examination or original construction?</td></tr><tr><th>Review and handover</th><td>Who determines whether the evidence supports the intended operating or maintenance decision?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to lng loading arm usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible lng loading arm report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of lng loading arm should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize lng loading arm in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/apps/ndt-reports" rel="noopener">the NDT reporting software product page</a> to align their practice with what is already published in the wider community.</p><h3>How LNG loading arm fits into the bigger picture</h3>
-<p>It is easy to study LNG loading arm as an isolated subject — most courses do exactly that — but the engineering value only appears when you place LNG loading arm alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.imca-int.com/" rel="noopener nofollow">the IMCA technical resources for offshore work</a> to align their practice with what is already published in the wider community. For most LNG terminal engineers the question is not "what is LNG loading arm?" but "where does LNG loading arm sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in LNG loading arm, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on cryogenic loading arm</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>LNG marine loading engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in LNG loading arm usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How cryogenic loading arm fits into the bigger picture</h3>
-<p>It is easy to study cryogenic loading arm as an isolated subject — most courses do exactly that — but the engineering value only appears when you place cryogenic loading arm alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.imca-int.com/" rel="noopener nofollow">the IMCA technical resources for offshore work</a> to align their practice with what is already published in the wider community. For most LNG terminal engineers the question is not "what is cryogenic loading arm?" but "where does cryogenic loading arm sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in cryogenic loading arm, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on OCIMF inspection</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-
-<h2>Related on LNG Inspection Hub</h2>
-<ul>
-<li><a href="/guides/cryogenic-tank-inspection-9-percent-nickel-steel">Cryogenic Tank Inspection: 9% Nickel Steel and Its Inspection Quirks</a></li>
-<li><a href="/guides/lng-piping-weld-acceptance-criteria">LNG Piping Weld Acceptance Criteria: ASME B31.3 in Cold Service</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

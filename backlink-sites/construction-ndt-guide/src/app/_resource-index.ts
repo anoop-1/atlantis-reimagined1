@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/blog/digital-twin-for-structural-integrity-monitoring",
@@ -42,27 +42,22 @@ export const resources = [
   },
   {
     "href": "/practice/bridge-deck-deterioration-mapping-methods",
-    "title": "Bridge Deck Deterioration Mapping: Methods That Actually Work",
+    "title": "Mapping bridge deck deterioration: methods, grids and repair areas",
     "group": "Subject resources"
   },
   {
-    "href": "/structural/bridges",
+    "href": "/structural",
     "title": "Bridge Inspection Guide — NDT Methods for Steel & Concrete Bridges",
     "group": "Subject resources"
   },
   {
-    "href": "/practice/concrete-cover-meter-vs-gpr-accuracy-realities",
-    "title": "Concrete Cover Meter vs GPR: Accuracy Realities for Reinforcement Surveys",
+    "href": "/practice/gpr-vs-rebar-locator-when-which",
+    "title": "GPR or rebar locator: which one for which concrete scanning job",
     "group": "Subject resources"
   },
   {
-    "href": "/structural/concrete",
-    "title": "Concrete NDT Methods — UPV, GPR, Impact Echo & Rebound Hammer",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/practice/concrete-strength-with-rebound-hammer-vs-ut-velocity",
-    "title": "Concrete Strength: Rebound Hammer vs Ultrasonic Pulse Velocity",
+    "href": "/practice/post-fire-concrete-inspection-strategy",
+    "title": "Inspecting concrete after a fire: from first entry to repair depth",
     "group": "Subject resources"
   },
   {
@@ -71,13 +66,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/career",
+    "href": "/standards",
     "title": "Construction NDT Career — Building Inspector Certification & Salary",
     "group": "Subject resources"
   },
   {
     "href": "/practice",
-    "title": "Construction NDT Guide — In-Depth Articles",
+    "title": "Concrete and structural testing guides",
     "group": "Subject resources"
   },
   {
@@ -86,38 +81,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/standards",
-    "title": "Construction NDT Standards — ACI 228, ASTM & EN Standards",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/applications/dams",
-    "title": "Dam Safety Inspection — NDT Methods for Concrete & Earth Dams",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/practice/gpr-vs-rebar-locator-when-which",
-    "title": "GPR vs Rebar Locator: When Each One Earns the Hourly Rate",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/gpr",
-    "title": "Ground Penetrating Radar (GPR) — Rebar Location & Subsurface Mapping",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/applications/high-rise",
-    "title": "High-Rise Building NDT — Foundation to Roof Inspection Guide",
-    "group": "Subject resources"
-  },
-  {
     "href": "/practice/high-strength-bolt-inspection-on-structural-connections",
-    "title": "High-Strength Bolt Inspection on Structural Connections",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/impact-echo",
-    "title": "Impact Echo Testing — Concrete Thickness & Delamination Detection",
+    "title": "Inspecting high-strength bolts in structural steel connections",
     "group": "Subject resources"
   },
   {
@@ -126,58 +91,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/practice/masonry-and-stone-structure-ndt-techniques",
-    "title": "Masonry and Stone Structure NDT Techniques for Heritage Buildings",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/practice/post-fire-concrete-inspection-strategy",
-    "title": "Post-Fire Concrete Inspection Strategy: From Visual Through to Coring",
-    "group": "Subject resources"
-  },
-  {
     "href": "/practice/post-tensioned-cable-inspection-impact-echo-and-ut",
-    "title": "Post-Tensioned Cable Inspection: Impact-Echo and UT Strategies",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/structural/rebar",
-    "title": "Rebar Detection & Assessment — GPR & Covermeter Methods",
+    "title": "Inspecting post-tensioned tendons with impact-echo and ultrasonics",
     "group": "Subject resources"
   },
   {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/structural/steel-structures",
-    "title": "Steel Structure Testing — Weld Inspection, Bolt Testing & Fatigue",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/practice/steel-structure-weld-inspection-aws-d1-5",
-    "title": "Steel Structure Weld Inspection Under AWS D1.5 (Bridge Welding Code)",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/structural",
-    "title": "Structural NDT — Concrete, Steel, Bridges & Foundations",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/applications/tunnels",
-    "title": "Tunnel Inspection Guide — Lining Assessment & Ground Penetrating Radar",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/practice/tunnel-lining-inspection-impact-echo-and-radar",
-    "title": "Tunnel Lining Inspection: Impact-Echo and Radar in Practice",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/methods/upv",
-    "title": "Ultrasonic Pulse Velocity (UPV) — Concrete Quality Assessment",
     "group": "Subject resources"
   },
   {

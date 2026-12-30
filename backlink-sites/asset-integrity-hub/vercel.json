@@ -1,4 +1,37 @@
 {
   "framework": "nextjs",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/blog/building-an-asset-integrity-management-system-12-month-roadmap",
+      "destination": "/blog/measuring-asset-integrity-kpis-that-actually-matter",
+      "permanent": true
+    },
+    {
+      "source": "/blog/closing-the-loop-from-ndt-finding-to-integrity-action",
+      "destination": "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fitness-for-service-api-579-when-to-use-which-level",
+      "destination": "/blog/damage-mechanism-review-dmr-step-by-step",
+      "permanent": true
+    },
+    {
+      "source": "/blog/integrity-management-software-pitfalls-buyers-miss",
+      "destination": "/blog/inspection-data-quality-when-it-quietly-fails-rbi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/risk-based-inspection-vs-time-based-which-cuts-cost-more",
+      "destination": "/blog/damage-mechanism-review-dmr-step-by-step",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

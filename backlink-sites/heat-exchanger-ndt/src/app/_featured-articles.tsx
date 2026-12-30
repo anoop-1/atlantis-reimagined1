@@ -23,7 +23,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Cleaning Tubes Before NDT: Why It Decides Everything</div>
           <div className="mt-2 text-sm text-gray-600">Cleaning Tubes Before NDT: Why It Decides Everything</div>
         </a>
-        <a href="/tubes/air-cooler-tube-bundle-inspection-program" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/tubes/air-cooler-header-box-inspection-for-cracks" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2025-07-21</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Air Cooler Tube Bundle Inspection Program: Building One That Works</div>
           <div className="mt-2 text-sm text-gray-600">Air Cooler Tube Bundle Inspection Program: Building One That Works</div>
@@ -33,17 +33,17 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Fouling vs Corrosion in Tube Signals: How to Tell Them Apart</div>
           <div className="mt-2 text-sm text-gray-600">Fouling vs Corrosion in Tube Signals: How to Tell Them Apart</div>
         </a>
-        <a href="/tubes/plugging-vs-retubing-heat-exchanger-economics" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/tubes/iris-vs-ecit-vs-rfet-tube-inspection-decision" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2026-04-14</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Plugging vs Retubing: The Economics of Tube Failure Response</div>
           <div className="mt-2 text-sm text-gray-600">Plugging vs Retubing: The Economics of Tube Failure Response</div>
         </a>
-        <a href="/tubes/shell-and-tube-vs-plate-frame-inspection-realities" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/tubes" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2025-05-24</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Shell-and-Tube vs Plate-Frame Heat Exchanger Inspection Realities</div>
           <div className="mt-2 text-sm text-gray-600">Shell-and-Tube vs Plate-Frame Heat Exchanger Inspection Realities</div>
         </a>
-        <a href="/tubes/tube-bundle-extraction-and-rebundling-decisions" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/tubes/cleaning-tubes-before-ndt-why-it-decides-everything" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2025-09-16</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Tube Bundle Extraction and Rebundling: Decision Framework</div>
           <div className="mt-2 text-sm text-gray-600">Tube Bundle Extraction and Rebundling: Decision Framework</div>
@@ -58,7 +58,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Tube-to-Tubesheet Weld Inspection: Methods That Hold Up to Audit</div>
           <div className="mt-2 text-sm text-gray-600">Tube-to-Tubesheet Weld Inspection: Methods That Hold Up to Audit</div>
         </a>
-        <a href="/tubes/expansion-joint-inspection-on-shell-and-tube-exchangers" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
+        <a href="/tubes" className="block p-4 bg-white border border-gray-200 rounded hover:border-red-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-red-600">2026-05-02</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Expansion Joint Inspection on Shell-and-Tube Exchangers</div>
           <div className="mt-2 text-sm text-gray-600">Expansion Joint Inspection on Shell-and-Tube Exchangers</div>

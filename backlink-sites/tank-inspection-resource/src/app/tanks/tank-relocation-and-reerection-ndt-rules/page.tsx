@@ -1,125 +1,109 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "tank-inspection-resource",
+  "path": "/tanks/tank-relocation-and-reerection-ndt-rules",
+  "title": "Tank Relocation and Re-Erection: NDT Hold Points",
+  "description": "Moving a used storage tank: what to measure before cutting, how to plan the cuts, a shell thickness example, weld examination and hydrotest hold points.",
+  "h1": "Tank relocation and re-erection: inspection rules from survey to refill",
+  "summary": "A tank that is cut up, moved and rebuilt is a reconstructed tank, and API 653 has a chapter for it. Measure the plates and check the design for the new site before anyone cuts. Then control the cut lines, examine the new welds in stages and test with water before filling. Many costly surprises come from skipping the first step.",
+  "offer": "inspection",
+  "handoff": "You will probably need outside help at two points: a thickness and weld survey before the purchase or first cut, and staged weld examination during re-erection by people independent of the erector.",
+  "sections": [
+    {
+      "heading": "Decide first: is this tank worth moving?",
+      "html": "\u003cp>This guide is for the project engineer who has found a used tank and wants it standing somewhere else. API 653 defines reconstruction as the work needed to reassemble a tank that has been dismantled and relocated to a new site. The definition matters, because it brings in design checks, welding rules, examination and testing that a simple repair may not.\u003c/p>\u003cp>Before talking about cranes, answer four questions. Is the steel thick enough for the new product and height? Is its toughness suitable for the new climate? Do the soil, wind and earthquake loads suit the old shape? Are there papers that show what the plates are? A bad answer to any one can end the project cheaply. The same answer found after transport ends it expensively.\u003c/p>\u003cp>Moving a small tank in one piece is a different job. It avoids shell cuts, but lifting stresses, foundation work and floor examination remain. Ask the engineer and the local regulator which rules apply to that case.\u003c/p>"
+    },
+    {
+      "heading": "Stage map from old site to first fill",
+      "html": "\u003ctable>\u003ccaption>Hold points for a cut-and-move project\u003c/caption>\u003cthead>\u003ctr>\u003cth>Stage\u003c/th>\u003cth>Do not proceed until\u003c/th>\u003cth>Evidence\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>1. Survey in place\u003c/td>\u003ctd>Thickness, weld and dimension data cover every course\u003c/td>\u003ctd>Survey maps and photographs\u003c/td>\u003c/tr>\u003ctr>\u003ctd>2. Design check\u003c/td>\u003ctd>Engineer has set product, level, loads and required plate\u003c/td>\u003ctd>Signed calculation\u003c/td>\u003c/tr>\u003ctr>\u003ctd>3. Cutting plan\u003c/td>\u003ctd>Cut lines, marks and lifting points are agreed\u003c/td>\u003ctd>Marked-up shell development\u003c/td>\u003c/tr>\u003ctr>\u003ctd>4. Dismantling\u003c/td>\u003ctd>Tank is gas-free and marks have been checked\u003c/td>\u003ctd>Permit and plate list\u003c/td>\u003c/tr>\u003ctr>\u003ctd>5. Receipt\u003c/td>\u003ctd>Plates are matched, flat and undamaged\u003c/td>\u003ctd>Receipt sheet with rejects\u003c/td>\u003c/tr>\u003ctr>\u003ctd>6. Erection\u003c/td>\u003ctd>Foundation levels and fit-up are accepted\u003c/td>\u003ctd>Level survey, fit-up record\u003c/td>\u003c/tr>\u003ctr>\u003ctd>7. Weld examination\u003c/td>\u003ctd>Each weld type has been examined and repairs closed\u003c/td>\u003ctd>Reports tied to the weld map\u003c/td>\u003c/tr>\u003ctr>\u003ctd>8. Water test\u003c/td>\u003ctd>Shell, roof, floor and foundation are ready\u003c/td>\u003ctd>Test log and settlement readings\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Put these in the contract as hold points with a named person to release each one. Without that, stage 5 happens on a Saturday and stage 7 starts on Monday.\u003c/p>"
+    },
+    {
+      "heading": "Survey in place: the cheapest days on the project",
+      "html": "\u003cp>Measure while the tank stands. Access is known, course numbers are clear and the old owner can still answer questions. The 2003 text of API 653 bases design checks for a relocated tank on thickness measured within 180 days before relocation. Confirm that figure in the edition named in your contract.\u003c/p>\u003cul>\u003cli>\u003cstrong>Shell:\u003c/strong> ultrasonic thickness by course and quadrant, with extra readings at the liquid line, behind insulation and in the lowest strip.\u003c/li>\u003cli>\u003cstrong>Floor:\u003c/strong> usually replaced. Scan it only if someone proposes to reuse plates, and then examine both faces.\u003c/li>\u003cli>\u003cstrong>Roof and structure:\u003c/strong> thin plates, rafters, column bases and the shell-to-roof joint.\u003c/li>\u003cli>\u003cstrong>Welds:\u003c/strong> visual examination of all seams, and closer work where peaking, undercut or old repairs show.\u003c/li>\u003cli>\u003cstrong>Nozzles:\u003c/strong> neck and reinforcing plate thickness, and distance to neighbouring welds.\u003c/li>\u003cli>\u003cstrong>Shape:\u003c/strong> roundness, plumbness and edge settlement, to know whether plates have taken a permanent set.\u003c/li>\u003cli>\u003cstrong>Identity:\u003c/strong> nameplate, drawings, material certificates. If missing, plan for samples and tests.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "Worked example: the same shell with a heavier product",
+      "html": "\u003cp>The one-foot method estimates the thickness a course needs: t = 2.6 × D × (H − 1) × G ÷ (S × E). D is diameter in feet, H is the height in feet from the bottom of the course to the liquid level, G is specific gravity, S is allowable stress in psi and E is joint efficiency. The result is in inches.\u003c/p>\u003cp>Example, with illustrative figures. D is 100 ft, liquid height is 40 ft, courses are 8 ft high, S is taken as 23,000 psi and E as 0.85. No corrosion allowance is included. The governing standard sets the real S and E, and may call for another method.\u003c/p>\u003ctable>\u003ccaption>Example: required and measured thickness by course (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Course\u003c/th>\u003cth>H, ft\u003c/th>\u003cth>Needed at G = 0.85, in\u003c/th>\u003cth>Needed at G = 1.00, in\u003c/th>\u003cth>Measured, in\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>1 (bottom)\u003c/td>\u003ctd>40\u003c/td>\u003ctd>0.441\u003c/td>\u003ctd>0.519\u003c/td>\u003ctd>0.480\u003c/td>\u003c/tr>\u003ctr>\u003ctd>2\u003c/td>\u003ctd>32\u003c/td>\u003ctd>0.350\u003c/td>\u003ctd>0.412\u003c/td>\u003ctd>0.395\u003c/td>\u003c/tr>\u003ctr>\u003ctd>3\u003c/td>\u003ctd>24\u003c/td>\u003ctd>0.260\u003c/td>\u003ctd>0.306\u003c/td>\u003ctd>0.300\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>For the light product all three courses have about 0.04 inch in hand. For a water-weight product none of them does. Solving the formula for H gives a limit of about 37.1 ft at course 1, 38.7 ft above the floor from course 2 and 39.6 ft from course 3. The lowest governs, so the tank could hold the heavier liquid only to about 37 ft before any corrosion allowance.\u003c/p>\u003cp>That single table changes the purchase decision. It also shows why the water test must be calculated separately: water is often heavier than the product the shell was sized for.\u003c/p>"
+    },
+    {
+      "heading": "Brittle fracture and the move to a colder site",
+      "html": "\u003cp>Old plate may have no toughness data. A tank that ran safely in a warm port can be at risk on a cold plain, particularly during the water test or the first winter. API 653 has an assessment path that looks at thickness, temperature, stress and service history. In the 2003 text, shell plate no thicker than 1/2 inch is treated as low risk once the tank has passed the suitability evaluation, and so is a tank that has already held its maximum level at its lowest operating temperature.\u003c/p>\u003cp>That history was earned at the old site. A new minimum temperature, a heavier product or a higher fill needs a fresh look. In the United States, the SPCC rule also calls for a brittle fracture evaluation when a field-constructed container is repaired, altered, reconstructed or changed in service, where that could affect the risk. The engineer makes this call. The examiner supplies thickness, material identity and flaw data.\u003c/p>"
+    },
+    {
+      "heading": "Cutting and marking so that it goes back together",
+      "html": "\u003cp>A shell can be cut through its plates or by removing the old weld metal. Either way the new joint must not leave a crowded pattern of old and new seams. The standard sets minimum distances from cuts to existing welds. Take them from the dismantling and reconstruction sections of the governing edition, and draw them on the shell development.\u003c/p>\u003cp>Mark every piece twice, inside and out, with course, position, top edge and a match line crossing each cut. Paint alone can disappear in blasting, so add low-stress metal tags or a method your engineer accepts. Photograph the marks before the first cut.\u003c/p>\u003cp>Weight is easy to underestimate. Example: a piece 30 ft long and 8 ft high in 0.48 inch steel has an area of 240 ft². Steel weighs about 40.8 lb per square foot for each inch, so the piece weighs 240 × 40.8 × 0.48, or about 4,700 lb. Temporary lugs welded for that lift must later be removed, the spots ground smooth and then examined for cracks and torn metal.\u003c/p>"
+    },
+    {
+      "heading": "Weld examination at the new site",
+      "html": "\u003cp>New shell joints have to be butt welds with complete penetration and fusion. Welders and procedures need qualification for the plate as it is, which may mean testing old steel of uncertain chemistry. The extent of examination comes from the reconstruction chapter and API 650. The table shows what each step is looking for, not how much of it to do.\u003c/p>\u003ctable>\u003ccaption>Which method finds what on a re-erected tank\u003c/caption>\u003cthead>\u003ctr>\u003cth>Weld or area\u003c/th>\u003cth>Useful method\u003c/th>\u003cth>Looks for\u003c/th>\u003cth>Blind spot\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Prepared plate edges\u003c/td>\u003ctd>Visual, then penetrant or magnetic particle if in doubt\u003c/td>\u003ctd>Laminations, cut notches\u003c/td>\u003ctd>Deep laminations parallel to the surface\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Shell butt welds\u003c/td>\u003ctd>Radiography or ultrasonic testing, as the code allows\u003c/td>\u003ctd>Lack of fusion, porosity, cracks\u003c/td>\u003ctd>Film can miss tight flaws at a poor angle; ultrasonics depends on set-up\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Junctions of old and new seams\u003c/td>\u003ctd>Magnetic particle and volumetric testing\u003c/td>\u003ctd>Cracks at the crossing\u003c/td>\u003ctd>Rough old caps\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Shell-to-floor weld\u003c/td>\u003ctd>Visual, surface method, leak test\u003c/td>\u003ctd>Cracks, leak paths\u003c/td>\u003ctd>Does not measure strength\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Floor lap welds\u003c/td>\u003ctd>Vacuum box or tracer gas\u003c/td>\u003ctd>Through-thickness leaks\u003c/td>\u003ctd>Flaws that do not leak\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Nozzle reinforcing pads\u003c/td>\u003ctd>Air test through the tell-tale hole\u003c/td>\u003ctd>Leaks in pad welds\u003c/td>\u003ctd>Lack of fusion that is still tight\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Removed lug areas\u003c/td>\u003ctd>Magnetic particle or penetrant\u003c/td>\u003ctd>Surface cracks and tears\u003c/td>\u003ctd>Depth of any crack\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Ask for examination early in each course. If the first vertical seams show repeated lack of fusion, the cause can be corrected before the other seams repeat it. Join the weld map to the old plate numbers, because a crack at a new weld in one old plate may be a warning about its sister plates.\u003c/p>"
+    },
+    {
+      "heading": "Receiving plates: reject before you weld",
+      "html": "\u003cp>Transport damage is found at the laydown yard or at fit-up, and the yard is cheaper. Lay each plate on level supports and compare its number with the dispatch list. Check the curve with a template cut to the shell radius. Flat spots near the edges turn into peaking at the vertical seams later.\u003c/p>\u003cp>Blast or clean the edges that will be welded, then look for lamination lines, gouges and hardened cut surfaces. Ultrasonic testing along the edge strip can show laminations that would open under welding heat. Measure any grinding at old lug positions, because a smooth hollow still removes thickness.\u003c/p>\u003cp>Sort plates into three piles: accept, repair with an agreed method, and replace. Record new plates by heat number at the same time. Mixing them into the old stack without marks destroys the material history that made the tank worth buying.\u003c/p>"
+    },
+    {
+      "heading": "Water test, settlement and the new file",
+      "html": "\u003cp>A reconstructed tank should be planned with a full water test. The testing chapter of the standard states the level, hold period and any exemption that could apply. The test proves strength and foundation together. Check water quality, water temperature against plate toughness, disposal permit and venting before the hose is connected.\u003c/p>\u003cp>Read shell settlement at evenly spaced points before filling, at stages during filling, at full level and after emptying. Stop if readings diverge between neighbouring points, or if a weld weeps. A leak found at quarter height is a minor repair, and it is a very good reason not to jump to full.\u003c/p>\u003cul>\u003cli>Old and new nameplate data, with the reconstruction details the standard requires.\u003c/li>\u003cli>Plate map showing reused, replaced and rejected pieces.\u003c/li>\u003cli>Thickness survey, design calculation and toughness assessment.\u003c/li>\u003cli>Welding procedures, welder records and examination reports by weld number.\u003c/li>\u003cli>Repairs and repeat examinations.\u003c/li>\u003cli>Water test log and settlement table.\u003c/li>\u003cli>A new baseline thickness set, because the next inspection interval starts here.\u003c/li>\u003c/ul>\u003cp>The baseline is often forgotten. Shell readings taken at the old site still count as history, but the pad, coating, product and climate have changed. Do not carry the old corrosion rate forward without a reason written beside it.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a relocated tank treated as a new tank?",
+      "a": "Not quite. API 653 has its own reconstruction requirements and calls on API 650 for much of the new work. Used plates are judged on measured thickness and known properties, while new parts follow current construction rules."
+    },
+    {
+      "q": "Can the old floor be reused?",
+      "a": "It is possible in principle, but floors carry underside pitting, lap welds and cutting damage. Many projects fit a new one. If reuse is proposed, scan the plates, examine both faces and compare the cost with new steel."
+    },
+    {
+      "q": "Is a hydrostatic test always needed?",
+      "a": "Plan for one after reconstruction. If anyone proposes an exemption, ask for the clause in the governing edition and the engineer's written reasoning."
+    },
+    {
+      "q": "What if there are no material certificates?",
+      "a": "The standard has routes for unknown materials, normally using conservative stress values or samples and tests. Find out before purchase, since it can reduce the permitted fill height."
+    },
+    {
+      "q": "Who approves the reconstruction?",
+      "a": "The owner, a storage tank engineer and an authorized tank inspector each have a part, and the local authority may add a permit. Fix the names and hold points before dismantling."
+    },
+    {
+      "q": "Can ultrasonic testing replace radiography on shell welds?",
+      "a": "Current construction rules allow it under set conditions, including a qualified procedure and recorded data. Confirm that the contract edition and the owner accept it before the crew arrives."
+    }
+  ],
+  "related": [
+    "/above-ground",
+    "/tanks/soil-side-corrosion-on-tank-floors-and-detection"
+  ],
+  "references": [
+    {
+      "label": "API Standard 653, public 2003 copy incorporated by reference in US federal rules (check the current edition before use)",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf"
+    },
+    {
+      "label": "US EPA: what is a field-constructed container",
+      "url": "https://www.epa.gov/oil-spills-prevention-and-preparedness-regulations/what-field-constructed-container"
+    },
+    {
+      "label": "US EPA: SPCC guidance, chapter 7, inspection, evaluation and testing (PDF)",
+      "url": "https://www.epa.gov/sites/default/files/2014-04/documents/7_inspectionsevaluation_testing_2014.pdf"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Tank Relocation and Re-Erection NDT Rules",
-  description: "Tank Relocation and Re-Erection NDT Rules explained for API 653 inspectors — covering tank relocation, common pitfalls, and the data your audit packet needs.",
-  keywords: ["tank relocation","tank re-erection","API 653 reconstruction","tank move"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://tank-inspection-resource.vercel.app/tanks/tank-relocation-and-reerection-ndt-rules" },
-  openGraph: {
-    title: "Tank Relocation and Re-Erection NDT Rules",
-    description: "Tank Relocation and Re-Erection NDT Rules explained for API 653 inspectors — covering tank relocation, common pitfalls, and the data your audit packet needs.",
-    type: 'article',
-    url: "https://tank-inspection-resource.vercel.app/tanks/tank-relocation-and-reerection-ndt-rules",
-    siteName: "Tank Inspection Resource",
-    locale: 'en_US',
-    publishedTime: "2026-05-09T00:00:00.000Z",
-    modifiedTime: "2026-05-09T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://tank-inspection-resource.vercel.app/tanks/tank-relocation-and-reerection-ndt-rules", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Tank Relocation and Re-Erection NDT Rules",
-  "description": "Tank Relocation and Re-Erection NDT Rules explained for API 653 inspectors — covering tank relocation, common pitfalls, and the data your audit packet needs.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://tank-inspection-resource.vercel.app"
-  },
-  "datePublished": "2026-05-09T00:00:00.000Z",
-  "dateModified": "2026-05-09T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://tank-inspection-resource.vercel.app/tanks/tank-relocation-and-reerection-ndt-rules"
-  },
-  "keywords": "tank relocation, tank re-erection, API 653 reconstruction, tank move"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/tanks" className="hover:underline">tanks</a>
-        <span> / </span>
-        <span>Tank Relocation and Re-Erection NDT Rules</span>
-      </nav>
-      <h1>Tank Relocation and Re-Erection NDT Rules</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions API 653 inspectors, terminal operators, tank field engineers need to make when working on aboveground storage tank inspection. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of tank relocation that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any API 653 inspectors how often tank relocation drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most tank relocation programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Floor package</th><td>Can findings be located on the current floor map and traced to supporting evidence?</td></tr><tr><th>Shell and roof package</th><td>Which areas require separate preparation or specialist access confirmation?</td></tr><tr><th>Assessment and closeout</th><td>Who accepts the complete package and resolves outstanding limitations?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to tank relocation usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible tank relocation report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of tank relocation should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize tank relocation in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/digital-twin-roi-calculator" rel="noopener">the digital twin ROI calculator</a> to align their practice with what is already published in the wider community.</p><h3>How tank relocation fits into the bigger picture</h3>
-<p>It is easy to study tank relocation as an isolated subject — most courses do exactly that — but the engineering value only appears when you place tank relocation alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nadcap.com/" rel="noopener nofollow">the NADCAP audit programme overview</a> to align their practice with what is already published in the wider community. For most API 653 inspectors the question is not "what is tank relocation?" but "where does tank relocation sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in tank relocation, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on tank re-erection</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>tank move engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in tank relocation usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How tank re-erection fits into the bigger picture</h3>
-<p>It is easy to study tank re-erection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place tank re-erection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nadcap.com/" rel="noopener nofollow">the NADCAP audit programme overview</a> to align their practice with what is already published in the wider community. For most API 653 inspectors the question is not "what is tank re-erection?" but "where does tank re-erection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in tank re-erection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on Tank Inspection Resource</h2>
-<ul>
-<li><a href="/tanks/api-653-out-of-service-internal-inspection-checklist">API 653 Out-of-Service Internal Inspection Checklist</a></li>
-<li><a href="/tanks/tank-floor-mfl-vs-paut-which-fits-the-job">Tank Floor MFL vs PAUT: Which Method Fits the Job?</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

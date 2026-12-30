@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/mining-component-inspection-priorities",
@@ -16,13 +16,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/mining/conveyor-pulley-inspection-mt-ut-vt",
-    "title": "Conveyor Pulley Inspection: MT, UT, and VT in Sequence",
+    "href": "/mining",
+    "title": "Mining equipment inspection guides",
     "group": "Subject resources"
   },
   {
     "href": "/mining/crusher-and-mill-liner-bolt-inspection-strategies",
-    "title": "Crusher and Mill Liner Bolt Inspection Strategies",
+    "title": "Crusher and Mill Liner Bolt Inspection: Retighten, Test or Replace",
     "group": "Subject resources"
   },
   {
@@ -37,12 +37,7 @@ export const resources = [
   },
   {
     "href": "/mining/haul-truck-frame-crack-inspection-program",
-    "title": "Haul Truck Frame Crack Inspection Program: MT + UT Workflow",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/mining/haul-truck-tray-and-tub-crack-mapping",
-    "title": "Haul Truck Tray and Tub Crack Mapping Over Equipment Life",
+    "title": "Haul Truck Frame Crack Inspection: How to Build the Program",
     "group": "Subject resources"
   },
   {
@@ -56,21 +51,6 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/mining/mine-conveyor-belt-splice-inspection",
-    "title": "Mine Conveyor Belt Splice Inspection: Mechanical vs Vulcanized",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/mining/mine-thickener-and-tank-inspection-mining-tailings",
-    "title": "Mine Thickener and Tank Inspection: Mining Tailings Practice",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/mining",
-    "title": "Mining NDT Hub — In-Depth Articles",
-    "group": "Subject resources"
-  },
-  {
     "href": "/regions-and-project-planning",
     "title": "Regions and project planning",
     "group": "Subject resources"
@@ -81,13 +61,8 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/mining/tailings-dam-instrumentation-and-ndt-overlap",
-    "title": "Tailings Dam Instrumentation and Where NDT Fits In",
-    "group": "Subject resources"
-  },
-  {
     "href": "/mining/underground-mining-shaft-rope-inspection",
-    "title": "Underground Mining Shaft Rope Inspection: MFL and Beyond",
+    "title": "Mine Shaft Rope Inspection: Visual, Magnetic and Diameter Checks",
     "group": "Subject resources"
   },
   {

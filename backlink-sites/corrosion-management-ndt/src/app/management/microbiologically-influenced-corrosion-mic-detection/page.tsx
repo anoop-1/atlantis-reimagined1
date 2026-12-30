@@ -1,125 +1,118 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "corrosion-management-ndt",
+  "path": "/management/microbiologically-influenced-corrosion-mic-detection",
+  "title": "MIC Detection: Proving Microbes Caused the Corrosion",
+  "description": "How to detect microbiologically influenced corrosion: where pits form, why spot UT misses them, how to sample before air spoils it, and how to weigh evidence.",
+  "h1": "Microbiologically Influenced Corrosion: Finding the Pits and Proving the Cause",
+  "summary": "No inspection tool detects microbes. Ultrasonic scanning and in-line tools find pits. Showing that microbes drove them takes metallurgical, chemical and microbiological evidence that agree, taken from samples kept fresh. A positive bacteria count alone proves little, because microbes live almost everywhere there is water. Plan the sampling kit before the pipe is opened.",
+  "offer": "consulting",
+  "handoff": "Specialist help is worth arranging before a suspect section is cut, because samples cannot be recovered once the surface has dried. Ask for a written sampling plan, named laboratories and a report that states what the evidence does not show.",
+  "sections": [
+    {
+      "heading": "Two jobs that need different people",
+      "html": "\u003cp>Microbiologically influenced corrosion (MIC) is corrosion that microbes start, speed up or keep going. The microbes sit in a film or deposit on the metal and change the chemistry underneath. The metal is still lost by ordinary electrochemical corrosion. That is why MIC leaves no unique mark that a probe can recognise.\u003c/p>\u003cp>This guide is for the integrity engineer whose produced-water line has just shown isolated deep pits. Two jobs follow. The inspection job is to find every pit of that kind and measure it. The diagnosis job is to show why the pits grew. They have different tools, different timing and different ways to go wrong.\u003c/p>\u003cp>Do not let the second hold up the first. Thickness decides whether the line is safe this week. Cause decides what stops the next pit.\u003c/p>"
+    },
+    {
+      "heading": "Where to look for it",
+      "html": "\u003cp>Microbes need water, food and a place to settle. Flow that never lets solids drop out gives them little chance. Look where water is present and still.\u003c/p>\u003ctable>\u003ccaption>Likely sites and the reason\u003c/caption>\u003cthead>\u003ctr>\u003cth>Site\u003c/th>\u003cth>Why it suits microbes\u003c/th>\u003cth>What to scan\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Low points and dead legs in produced-water or crude lines\u003c/td>\u003ctd>Water and solids settle out\u003c/td>\u003ctd>Bottom quarter, full length of the low section\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Fire water and hydrotest-filled piping\u003c/td>\u003ctd>Long stagnant periods, untreated water left behind\u003c/td>\u003ctd>Bottom of pipe, plus weld lines\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Tank bottoms under a water layer\u003c/td>\u003ctd>Still water, sludge, fuel as food\u003c/td>\u003ctd>Floor plates near the sump and low areas\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cooling water exchangers\u003c/td>\u003ctd>Warmth, nutrients, deposits\u003c/td>\u003ctd>Under deposits and at low-flow tubes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Buried pipe under disbonded coating\u003c/td>\u003ctd>Moist soil held against steel\u003c/td>\u003ctd>Outside surface at coating damage, clay and wet ground\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Stainless steel left wet after testing\u003c/td>\u003ctd>Films form at weld heat tint\u003c/td>\u003ctd>Weld and the band beside it\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Temperature limits it. Very hot systems rule out most species, though some survive in surprisingly warm water. A line that runs hot can still be a host during a long shutdown. Ask how it was laid up, not only how it runs.\u003c/p>"
+    },
+    {
+      "heading": "Why spot thickness readings miss it",
+      "html": "\u003cp>MIC tends to give scattered pits with sound wall between them. A thickness survey with one reading every so often is built for general thinning. The sum below shows the mismatch. It assumes a round pit 10 mm across, a probe that senses a 10 mm circle, and a hit whenever the two overlap.\u003c/p>\u003ctable>\u003ccaption>Example: chance that a spot grid touches one 10 mm pit\u003c/caption>\u003cthead>\u003ctr>\u003cth>Grid spacing\u003c/th>\u003cth>Catch area ÷ grid square\u003c/th>\u003cth>Chance of touching the pit\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>50 mm\u003c/td>\u003ctd>314 ÷ 2,500 square mm\u003c/td>\u003ctd>About 13%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>25 mm\u003c/td>\u003ctd>314 ÷ 625 square mm\u003c/td>\u003ctd>About 50%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>10 mm\u003c/td>\u003ctd>Circles overlap fully\u003c/td>\u003ctd>Close to certain\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The catch area is a circle of 10 mm radius, or 314 square millimetres. A touch at the edge may still give a poor reading, so these chances are generous. The figures are illustrative.\u003c/p>\u003cp>The practical answer is full-coverage scanning where pits are expected. Automated or encoded ultrasonic corrosion mapping gives a picture and a depth. Magnetic flux leakage finds pits fast over pipe or tank floor, then ultrasonics sizes them. Guided waves flag larger loss but pass over isolated pits. In-line inspection covers long pipelines, with limits on the smallest pit it reports.\u003c/p>"
+    },
+    {
+      "heading": "Pit shape is a hint, never proof",
+      "html": "\u003cp>Many guides show cups inside cups, tunnels, or striped pits and label them MIC. Such shapes have been linked with it. They have also been produced without any microbes, by carbon dioxide attack, by under-deposit corrosion and by banding in the steel itself.\u003c/p>\u003cp>Record the shape, because it belongs to the evidence. Note the pit width and depth, whether pits overlap, whether the mouth is narrower than the body, and what fills them. Take the photograph with a scale and before cleaning. Then set the shape beside the chemistry and the biology.\u003c/p>"
+    },
+    {
+      "heading": "Three lines of evidence",
+      "html": "\u003cp>A failure analysis article by Eckert and Skovhus in Materials Performance (February 2019) sets the aim clearly: consistent, independent results from metallurgical, chemical and microbiological work, read together with the design and operating history. It also notes that no industry consensus procedure exists for investigating MIC failures.\u003c/p>\u003ctable>\u003ccaption>What each line can and cannot show\u003c/caption>\u003cthead>\u003ctr>\u003cth>Evidence\u003c/th>\u003cth>Typical work\u003c/th>\u003cth>Supports MIC when\u003c/th>\u003cth>Weak on its own because\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Metallurgical\u003c/td>\u003ctd>Pit map, depth, sections, microscope work\u003c/td>\u003ctd>Pits sit under deposits and film, with no better explanation\u003c/td>\u003ctd>Other mechanisms make the same shapes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Chemical\u003c/td>\u003ctd>Water, gas and deposit analysis\u003c/td>\u003ctd>Products fit the reactions that the microbes present can carry out\u003c/td>\u003ctd>The same products form without microbes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Microbiological\u003c/td>\u003ctd>Culture bottles, genetic counts, sequencing, activity tests\u003c/td>\u003ctd>The right groups are active and far more numerous at pits than beside them\u003c/td>\u003ctd>Presence is not activity; many cells may be dormant\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Operating history\u003c/td>\u003ctd>Water cuts, flow, biocide and pigging logs, lay-up\u003c/td>\u003ctd>Pits started after a change that favoured microbes\u003c/td>\u003ctd>Records have gaps\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The comparison with clean metal is the step most often skipped. Without a sample from an uncorroded area nearby, there is nothing to say that the numbers at the pit are high.\u003c/p>"
+    },
+    {
+      "heading": "Sampling: the first hour decides the result",
+      "html": "\u003cp>Air is the enemy. Some corrosion products change their mineral form when exposed. Films dry out and cells die. The article gives an example of pipe from a system with hydrogen sulphide in the gas that showed no sulphide after the pipe had lain outdoors. A laboratory can only report what arrives.\u003c/p>\u003ctable>\u003ccaption>Order of work when a suspect section is opened\u003c/caption>\u003cthead>\u003ctr>\u003cth>Step\u003c/th>\u003cth>Do\u003c/th>\u003cth>Avoid\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Before opening\u003c/td>\u003ctd>Book the laboratory; pack sterile tools, cold packs, containers and labels\u003c/td>\u003ctd>Asking what the laboratory needs after the cut\u003c/td>\u003c/tr>\u003ctr>\u003ctd>On opening\u003c/td>\u003ctd>Photograph wet; sample liquid, then deposit and film, then the pit surface\u003c/td>\u003ctd>Hosing down, wire brushing or solvent wipes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Same visit\u003c/td>\u003ctd>Take a matching set from an uncorroded area\u003c/td>\u003ctd>One sample from the worst pit only\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Before shipping\u003c/td>\u003ctd>Seal, label with position and time, keep cold\u003c/td>\u003ctd>Leaving the bag in a hot vehicle\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Shipping\u003c/td>\u003ctd>Aim for next-day delivery for biology\u003c/td>\u003ctd>Mixed boxes with no chain of custody\u003c/td>\u003c/tr>\u003ctr>\u003ctd>The metal\u003c/td>\u003ctd>Cap or wrap the cut section, keep it dry after sampling\u003c/td>\u003ctd>Flame cutting close to the pits\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Remote sites need another plan. Preserved samples for genetic work, field culture bottles filled on the spot or nitrogen-flushed containers may be options. Agree it with the laboratory. ASTM E1492 covers how evidence is received, documented and stored.\u003c/p>"
+    },
+    {
+      "heading": "Reading the laboratory report",
+      "html": "\u003cp>Different tests answer different questions. Results from two laboratories may not match, because methods differ.\u003c/p>\u003cul>\u003cli>\u003cstrong>Culture bottles\u003c/strong> show what can grow in that bottle. Many microbes will not, so a low count is not an all-clear.\u003c/li>\u003cli>\u003cstrong>Genetic counts\u003c/strong> show how many cells of a target group are there, alive or dead, depending on the method.\u003c/li>\u003cli>\u003cstrong>Sequencing\u003c/strong> lists who is present. It says nothing about whether they are active.\u003c/li>\u003cli>\u003cstrong>Activity tests\u003c/strong> show living material at the time of sampling and spoil quickly.\u003c/li>\u003c/ul>\u003cp>Water samples and wall samples also differ. Cells floating in the water are the ones that left. The film on the wall does the damage. A clean water count with heavy wall growth is common after a biocide dose. Ask which one the report describes.\u003c/p>"
+    },
+    {
+      "heading": "Worked example: weighing three cases",
+      "html": "\u003cp>These cases are invented to show the reasoning. Each has the same deepest pit: 4 mm in a 9 mm wall.\u003c/p>\u003ctable>\u003ccaption>Example: same pit, three conclusions\u003c/caption>\u003cthead>\u003ctr>\u003cth>Case\u003c/th>\u003cth>Metallurgical\u003c/th>\u003cth>Chemical\u003c/th>\u003cth>Microbiological\u003c/th>\u003cth>Fair conclusion\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>A\u003c/td>\u003ctd>Pits under sludge at low point only\u003c/td>\u003ctd>Iron sulphide in deposit; no hydrogen sulphide in the gas supply\u003c/td>\u003ctd>Sulphate reducers 1,000 times higher at the pit than on clean wall\u003c/td>\u003ctd>MIC likely; all three agree\u003c/td>\u003c/tr>\u003ctr>\u003ctd>B\u003c/td>\u003ctd>Pits along the whole line, top and bottom\u003c/td>\u003ctd>Iron carbonate; high carbon dioxide\u003c/td>\u003ctd>Low counts, same at pit and clean wall\u003c/td>\u003ctd>Carbon dioxide corrosion more likely\u003c/td>\u003c/tr>\u003ctr>\u003ctd>C\u003c/td>\u003ctd>Pits at low point\u003c/td>\u003ctd>Deposit dried for three weeks\u003c/td>\u003ctd>No wall sample; water count positive\u003c/td>\u003ctd>Not settled; do not write MIC\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Case C is the usual one. The honest report says \"MIC possible, evidence incomplete\" and lists what to collect next time. Calling it MIC would send the site to a biocide programme that may do nothing. Ruling it out would be just as weak.\u003c/p>"
+    },
+    {
+      "heading": "Acting on it, and checking that the action worked",
+      "html": "\u003cp>Wall loss first. Compare the lowest reading with the required thickness and pass anything close to it to the owner's engineer. Then deal with the cause.\u003c/p>\u003col>\u003cli>Remove the water and solids: drain points, pigging, dead-leg removal, better lay-up.\u003c/li>\u003cli>Clean before dosing. Biocide does not reach far under a thick deposit.\u003c/li>\u003cli>Dose with a product and contact time shown to work on wall films, not only on floating cells.\u003c/li>\u003cli>Watch the wall. Use coupons or removable spools at the low point, where the pits were.\u003c/li>\u003cli>Re-scan the same area on the same grid. Growth of the known pits is the only result that counts for integrity.\u003c/li>\u003c/ol>\u003cp>For a check on numbers: if the 4 mm pit was found after eight years, its average growth is 0.5 mm a year. A re-scan after one year would show 0.5 mm if nothing had changed. That is close to the scatter of many field readings on rough pits. Two years gives 1.0 mm and a clearer answer, provided the remaining wall allows the wait. If it does not, repair and monitor beside the repair.\u003c/p>\u003cp>Keep the plan narrow at first. Pick one low point, treat it, measure it and learn from it before rolling the same dose out across the field. If the pits keep growing after the wall has been cleaned and dosed, go back to the evidence table. The mechanism may have been misread, or the treatment may never have reached the metal.\u003c/p>\u003cp>Write the test of success before the treatment begins: which pits, which grid, which date, and how much change would count as growth. A target set afterwards tends to match whatever was measured.\u003c/p>\u003cp>Pits often grow fast and then pause, so an average can mislead both ways. The guide to \u003ca href=\"/management/corrosion-rate-vs-thickness-trends-what-the-data-says\">coupons and pH monitoring\u003c/a> covers what each tool can show between scans.\u003c/p>"
+    },
+    {
+      "heading": "What the final file should contain",
+      "html": "\u003cul>\u003cli>Location, clock position, elevation and flow state of every pit group.\u003c/li>\u003cli>Scan coverage, set-up and the area that was not reachable.\u003c/li>\u003cli>Pit depths with method, plus images before and after cleaning.\u003c/li>\u003cli>Sample list with position, time taken, storage and arrival time.\u003c/li>\u003cli>Results from pit and clean areas side by side.\u003c/li>\u003cli>Other mechanisms considered, and why each was kept or dropped.\u003c/li>\u003cli>A confidence statement in plain words, and the next step.\u003c/li>\u003c/ul>\u003cp>Such a file can be reopened when the next leak appears. A one-line entry reading \"MIC\" cannot. See also MIC as a damage type, \u003ca href=\"/types\">pitting\u003c/a> and the \u003ca href=\"/industry\">pipeline corrosion page\u003c/a>.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can ultrasonic testing detect MIC?",
+      "a": "It can detect and size the pits. It cannot tell what caused them. The cause needs metallurgical, chemical and microbiological evidence together with the operating history."
+    },
+    {
+      "q": "Does a positive bacteria test mean MIC?",
+      "a": "No. Microbes are found in most water systems, corroded or not. The result carries weight when the relevant groups are active and clearly more numerous at the pits than on nearby sound metal."
+    },
+    {
+      "q": "Are sulphate-reducing bacteria the only cause?",
+      "a": "No. They are the best known. Acid producers, methane producers, iron oxidisers and others are linked with corrosion too, and mixed films are normal. A test for one group can miss the rest."
+    },
+    {
+      "q": "How soon must samples reach the laboratory?",
+      "a": "As soon as possible. Microbiology samples are typically kept cold and delivered within about a day. Where that cannot be done, agree a preservation method with the laboratory before the work starts."
+    },
+    {
+      "q": "Can MIC attack stainless steel?",
+      "a": "Yes. Pits near welds in stainless piping left wet after a pressure test are a well-known pattern. Good water quality, prompt draining and drying reduce the risk."
+    },
+    {
+      "q": "Is biocide enough to stop it?",
+      "a": "Seldom by itself. Deposits shield the film. Cleaning, water removal and flow come first, and the wall must be measured again to show that growth has slowed."
+    }
+  ],
+  "related": [
+    "/types",
+    "/industry",
+    "/management/corrosion-rate-vs-thickness-trends-what-the-data-says"
+  ],
+  "references": [
+    {
+      "label": "Eckert and Skovhus: MIC failure analysis, Materials Performance, February 2019 (hosted by Western University)",
+      "url": "https://www.uwo.ca/sci/correct/csi_cat/csi_2026calgary/e_2019_final_mp-feb-2019-mic-fa-eckert-and-skovhus.pdf"
+    },
+    {
+      "label": "PHMSA: Internal corrosion fact sheet",
+      "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/FSInternalCorrosion/"
+    },
+    {
+      "label": "PHMSA meeting archive: Little, MIC and internal corrosion",
+      "url": "https://primis-meetings.phmsa.dot.gov/archive/Little_-_MIC_and_Internal_Corrosion.pdf"
+    },
+    {
+      "label": "NACE TM0212: detection, testing and evaluation of MIC on internal pipeline surfaces (preview)",
+      "url": "https://webstore.ansi.org/preview-pages/NACE/preview_NACE+TM0212-2018.pdf"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "Microbiologically Influenced Corrosion (MIC): Detection That Actually Works",
-  description: "A field-oriented walkthrough of MIC corrosion for corrosion engineers, with decision matrices, code references, and the documentation auditors actually want.",
-  keywords: ["MIC corrosion","microbiological corrosion","biofilm corrosion","SRB MIC"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://corrosion-management-ndt.vercel.app/management/microbiologically-influenced-corrosion-mic-detection" },
-  openGraph: {
-    title: "Microbiologically Influenced Corrosion (MIC): Detection That Actually Works",
-    description: "A field-oriented walkthrough of MIC corrosion for corrosion engineers, with decision matrices, code references, and the documentation auditors actually want.",
-    type: 'article',
-    url: "https://corrosion-management-ndt.vercel.app/management/microbiologically-influenced-corrosion-mic-detection",
-    siteName: "Corrosion Management NDT",
-    locale: 'en_US',
-    publishedTime: "2025-09-19T00:00:00.000Z",
-    modifiedTime: "2025-09-19T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://corrosion-management-ndt.vercel.app/management/microbiologically-influenced-corrosion-mic-detection", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Microbiologically Influenced Corrosion (MIC): Detection That Actually Works",
-  "description": "A field-oriented walkthrough of MIC corrosion for corrosion engineers, with decision matrices, code references, and the documentation auditors actually want.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://corrosion-management-ndt.vercel.app"
-  },
-  "datePublished": "2025-09-19T00:00:00.000Z",
-  "dateModified": "2025-09-19T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://corrosion-management-ndt.vercel.app/management/microbiologically-influenced-corrosion-mic-detection"
-  },
-  "keywords": "MIC corrosion, microbiological corrosion, biofilm corrosion, SRB MIC"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/management" className="hover:underline">management</a>
-        <span> / </span>
-        <span>Microbiologically Influenced Corrosion (MIC): Detection That Actually Works</span>
-      </nav>
-      <h1>Microbiologically Influenced Corrosion (MIC): Detection That Actually Works</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions corrosion engineers, AMPP-certified inspectors, materials managers need to make when working on corrosion management & monitoring. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of mic corrosion that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any corrosion engineers how often mic corrosion drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most mic corrosion programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Location continuity</th><td>Are the two values associated with the same intended measurement location?</td></tr><tr><th>Measurement context</th><td>Which differences could affect the meaning of the comparison?</td></tr><tr><th>Engineering use</th><td>Which values are accepted for assessment, and which require further examination?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to mic corrosion usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible mic corrosion report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of mic corrosion should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize mic corrosion in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-training-al-zour" rel="noopener">Atlantis NDT training coverage for ndt training al zour</a> to align their practice with what is already published in the wider community.</p><h3>How MIC corrosion fits into the bigger picture</h3>
-<p>It is easy to study MIC corrosion as an isolated subject — most courses do exactly that — but the engineering value only appears when you place MIC corrosion alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.imca-int.com/" rel="noopener nofollow">the IMCA technical resources for offshore work</a> to align their practice with what is already published in the wider community. For most corrosion engineers the question is not "what is MIC corrosion?" but "where does MIC corrosion sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in MIC corrosion, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on microbiological corrosion</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>SRB MIC engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in MIC corrosion usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How microbiological corrosion fits into the bigger picture</h3>
-<p>It is easy to study microbiological corrosion as an isolated subject — most courses do exactly that — but the engineering value only appears when you place microbiological corrosion alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.imca-int.com/" rel="noopener nofollow">the IMCA technical resources for offshore work</a> to align their practice with what is already published in the wider community. For most corrosion engineers the question is not "what is microbiological corrosion?" but "where does microbiological corrosion sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in microbiological corrosion, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on Corrosion Management NDT</h2>
-<ul>
-<li><a href="/management/cui-inspection-strategy-when-to-strip-insulation">CUI Inspection Strategy: When to Strip Insulation vs Use Pulsed Eddy Current</a></li>
-<li><a href="/management/ph-monitoring-vs-corrosion-coupons-which-data-trust">pH Monitoring vs Corrosion Coupons: Which Data Should You Trust?</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

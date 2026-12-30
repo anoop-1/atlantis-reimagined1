@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/compliance/crew-rotation-fatigue-and-fitness-for-duty-ndt",
+      "destination": "/compliance",
+      "permanent": true
+    },
+    {
+      "source": "/compliance/incident-reporting-near-miss-culture-for-ndt-teams",
+      "destination": "/compliance/incident-investigation-after-ndt-source-loss",
+      "permanent": true
+    },
+    {
+      "source": "/compliance/industrial-radiography-safety-program-essentials",
+      "destination": "/compliance/incident-investigation-after-ndt-source-loss",
+      "permanent": true
+    },
+    {
+      "source": "/compliance/inspector-fatigue-and-pod-the-data-no-one-shares",
+      "destination": "/compliance",
+      "permanent": true
+    },
+    {
+      "source": "/compliance/iso-45001-and-ndt-safety-program-alignment",
+      "destination": "/compliance",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

@@ -112,8 +112,8 @@ export default function ArticlePage() {
 
 <h2>Related on Composite Testing Hub</h2>
 <ul>
-<li><a href="/techniques/cfrp-phased-array-vs-thermography-which-finds-disbonds">CFRP Phased Array vs Thermography: Which Finds Disbonds Faster?</a></li>
-<li><a href="/techniques/wind-blade-inspection-from-rope-access-to-drones">Wind Blade Inspection: From Rope Access to Drones</a></li>
+<li><a href="/techniques/sandwich-panel-honeycomb-core-defects-and-detection">CFRP Phased Array vs Thermography: Which Finds Disbonds Faster?</a></li>
+<li><a href="/techniques/wind-blade-trailing-edge-bond-line-inspection">Wind Blade Inspection: From Rope Access to Drones</a></li>
 </ul>
 ` }} />
     </article>

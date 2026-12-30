@@ -135,8 +135,8 @@ export default function ArticlePage() {
 
 <h2>Related on Oil & Gas Inspection Guide</h2>
 <ul>
-<li><a href="/sectors/upstream-midstream-downstream-inspection-budget-allocation">Upstream vs Midstream vs Downstream: Where Inspection Budget Actually Goes</a></li>
-<li><a href="/sectors/crude-oil-storage-tank-inspection-api-653-walkthrough">Crude Oil Storage Tank Inspection: API 653 Walkthrough</a></li>
+<li><a href="/sectors">Upstream vs Midstream vs Downstream: Where Inspection Budget Actually Goes</a></li>
+<li><a href="/sectors/lease-tank-battery-inspection-program">Crude Oil Storage Tank Inspection: API 653 Walkthrough</a></li>
 </ul>
 ` }} />
     </article>

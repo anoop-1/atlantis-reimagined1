@@ -23,7 +23,7 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared</div>
           <div className="mt-2 text-sm text-gray-600">Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared</div>
         </a>
-        <a href="/case-studies/crack-management-program-pipeline-asme-b31-8s" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
+        <a href="/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-orange-600">2025-04-08</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Pipeline Crack Management Program: Aligning with ASME B31.8S</div>
           <div className="mt-2 text-sm text-gray-600">Pipeline Crack Management Program: Aligning with ASME B31.8S</div>
@@ -43,22 +43,22 @@ export default function FeaturedArticles() {
           <div className="mt-1 text-base font-semibold text-gray-900">ILI Data Validation Workflow: Building an Anomaly Truth Table</div>
           <div className="mt-2 text-sm text-gray-600">ILI Data Validation Workflow: Building an Anomaly Truth Table</div>
         </a>
-        <a href="/case-studies/pipeline-girth-weld-quality-management-eca-strain" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
+        <a href="/case-studies/pipeline-rehabilitation-options-composite-vs-steel-sleeve" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-orange-600">2025-08-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Pipeline Girth Weld Quality Management: ECA, Strain, and Construction Reality</div>
           <div className="mt-2 text-sm text-gray-600">Pipeline Girth Weld Quality Management: ECA, Strain, and Construction Reality</div>
         </a>
-        <a href="/case-studies/class-location-changes-mop-and-the-inspector-implications" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
+        <a href="/case-studies" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-orange-600">2025-11-26</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Class Location Changes, MOP, and the Inspector Implications</div>
           <div className="mt-2 text-sm text-gray-600">Class Location Changes, MOP, and the Inspector Implications</div>
         </a>
-        <a href="/case-studies/pipeline-leak-detection-program-design-cpm-vs-extended" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
+        <a href="/case-studies" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-orange-600">2026-02-18</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Pipeline Leak Detection Program Design: CPM vs Extended Sensor Approaches</div>
           <div className="mt-2 text-sm text-gray-600">Pipeline Leak Detection Program Design: CPM vs Extended Sensor Approaches</div>
         </a>
-        <a href="/case-studies/integrity-verification-process-post-spike-hydrotest" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
+        <a href="/case-studies/ili-data-validation-workflow-anomaly-truth-table" className="block p-4 bg-white border border-gray-200 rounded hover:border-orange-500 hover:shadow transition">
           <div className="text-xs uppercase tracking-wide text-orange-600">2026-05-04</div>
           <div className="mt-1 text-base font-semibold text-gray-900">Integrity Verification Process: Post-Spike Hydrotest Strategy</div>
           <div className="mt-2 text-sm text-gray-600">Integrity Verification Process: Post-Spike Hydrotest Strategy</div>

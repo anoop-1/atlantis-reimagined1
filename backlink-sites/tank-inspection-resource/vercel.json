@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/tanks/api-650-construction-ndt-acceptance-walkthrough",
+      "destination": "/tanks/tank-relocation-and-reerection-ndt-rules",
+      "permanent": true
+    },
+    {
+      "source": "/tanks/api-653-out-of-service-internal-inspection-checklist",
+      "destination": "/tanks/soil-side-corrosion-on-tank-floors-and-detection",
+      "permanent": true
+    },
+    {
+      "source": "/tanks/asphalt-and-fuel-oil-tank-inspection-considerations",
+      "destination": "/tanks",
+      "permanent": true
+    },
+    {
+      "source": "/tanks/tank-roof-pontoon-leak-detection-vacuum-box",
+      "destination": "/tanks/floating-roof-seal-inspection-and-leak-detection",
+      "permanent": true
+    },
+    {
+      "source": "/tanks/tank-shell-thickness-program-with-out-of-service-inspection",
+      "destination": "/above-ground",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

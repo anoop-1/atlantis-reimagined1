@@ -115,8 +115,8 @@ export default function ArticlePage() {
 
 <h2>Related on Asset Integrity Hub</h2>
 <ul>
-<li><a href="/blog/risk-based-inspection-vs-time-based-which-cuts-cost-more">Risk-Based Inspection vs Time-Based Inspection: Which Cuts Cost More?</a></li>
-<li><a href="/blog/building-an-asset-integrity-management-system-12-month-roadmap">Building an Asset Integrity Management System: A 12-Month Roadmap</a></li>
+<li><a href="/blog/damage-mechanism-review-dmr-step-by-step">Risk-Based Inspection vs Time-Based Inspection: Which Cuts Cost More?</a></li>
+<li><a href="/blog/measuring-asset-integrity-kpis-that-actually-matter">Building an Asset Integrity Management System: A 12-Month Roadmap</a></li>
 </ul>
 ` }} />
     </article>

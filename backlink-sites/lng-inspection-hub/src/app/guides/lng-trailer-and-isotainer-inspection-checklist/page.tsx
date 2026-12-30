@@ -1,138 +1,122 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "lng-inspection-hub",
+  "path": "/guides/lng-trailer-and-isotainer-inspection-checklist",
+  "title": "LNG Trailer and ISO Tank Inspection Checklist, MC 338 and UN",
+  "description": "LNG trailer and ISO tank checklist: which US test dates apply to MC 338 and UN portable tanks, a gate check, vacuum loss signs and worked holding time sums.",
+  "h1": "LNG trailer and ISO tank container inspection checklist",
+  "summary": "Identify the tank type from its plate before checking any date. In the US, an MC 338 LNG trailer needs an external visual inspection every year and a pressure test every five years. A UN portable tank follows a 2.5-year and five-year cycle. At the gate, look for frost, valve leaks, pressure rise and a working remote shutoff.",
+  "offer": "erp",
+  "handoff": "Get a registered inspector or approval agency involved when a test date has passed, the outer jacket is dented, or vacuum loss is suspected. For fleets, a shared register of plates, due dates and holding time results prevents most missed tests.",
+  "faq": [
+    {
+      "q": "How often does an MC 338 LNG trailer need inspection?",
+      "a": "In the US, the external visual inspection is yearly and the pressure test is every five years. Damage, leakage or a long period out of service can bring an inspection forward. Check the current text of 49 CFR 180.407."
+    },
+    {
+      "q": "Does an MC 338 need an annual leakage test?",
+      "a": "The compliance table in 180.407 excludes MC 338 from the general leakage row, and the Oregon roadside guide marks it as not applicable. A site or carrier may still require its own leak check."
+    },
+    {
+      "q": "What test dates apply to an LNG ISO tank?",
+      "a": "A UN portable tank has an intermediate inspection at about 2.5 years and a fuller one at five years. Tanks for refrigerated liquefied gases have special provisions, so read the approval certificate as well as 49 CFR 180.605."
+    },
+    {
+      "q": "Does frost on the jacket always mean vacuum loss?",
+      "a": "No. A small, stable patch at a pipe exit or support can be normal for that unit. Growth, a new location, or frost with a faster pressure rise points to a real insulation problem."
+    },
+    {
+      "q": "Can ultrasonic testing measure the inner tank from outside?",
+      "a": "No. Sound does not cross the vacuum space, so readings on the jacket describe the jacket only. Inner tank condition is judged from pressure tests, leak tests and holding time."
+    },
+    {
+      "q": "Can a tank with an expired test date be loaded?",
+      "a": "Under US rules, a specification cargo tank with an overdue test may not be filled and offered until the test is passed. Send it empty to a registered facility and record the reason for refusal."
+    }
+  ],
+  "related": [
+    "/guides",
+    "/guides/lng-loading-arm-inspection-program",
+    "/safety"
+  ],
+  "references": [
+    {
+      "label": "49 CFR 180.407, test and inspection of cargo tanks",
+      "url": "https://www.law.cornell.edu/cfr/text/49/180.407"
+    },
+    {
+      "label": "49 CFR 180.605, periodic testing of portable tanks",
+      "url": "https://www.law.cornell.edu/cfr/text/49/180.605"
+    },
+    {
+      "label": "Oregon DOT: MC 338 roadside inspection procedure",
+      "url": "https://www.oregon.gov/odot/MCT/Roadside_Inspector_Documents/Inspection-Procedure_MC338.pdf"
+    },
+    {
+      "label": "49 CFR 173.318, cryogenic liquids in cargo tanks",
+      "url": "https://www.law.cornell.edu/cfr/text/49/173.318"
+    },
+    {
+      "label": "49 CFR 193.2621, testing transfer hoses",
+      "url": "https://www.law.cornell.edu/cfr/text/49/193.2621"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Read the plate first",
+      "html": "\u003cp>This checklist is for the person at an LNG loading bay, or the fleet manager behind them, who must say yes or no to a tank that has just arrived. Two units can look alike from the ground and still sit under different rules. The plate settles it.\u003c/p>\n\u003ctable>\u003ccaption>Two tank types, two rule sets in the United States\u003c/caption>\u003cthead>\u003ctr>\u003cth>Question\u003c/th>\u003cth>MC 338 cargo tank trailer\u003c/th>\u003cth>UN portable tank in an ISO frame\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\n\u003ctr>\u003ctd>Main retest rule\u003c/td>\u003ctd>49 CFR 180.407\u003c/td>\u003ctd>49 CFR 180.605\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Yearly inspection\u003c/td>\u003ctd>External visual, every 12 months\u003c/td>\u003ctd>No yearly item in the periodic cycle; checks before each filling still apply\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Intermediate inspection\u003c/td>\u003ctd>None listed\u003c/td>\u003ctd>Every 2.5 years\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Pressure test\u003c/td>\u003ctd>Every 5 years\u003c/td>\u003ctd>Part of the 5-year inspection, with special provisions for refrigerated gas tanks\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Who signs\u003c/td>\u003ctd>A registered inspector or tester\u003c/td>\u003ctd>An approval agency witness, as the rule requires\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Extra frame check\u003c/td>\u003ctd>King pin, landing gear, suspension, rear protection\u003c/td>\u003ctd>Corner castings, frame welds, container safety plate\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>\n\u003cp>The 12-month and 5-year entries for MC 338 match a roadside inspection guide issued by the Oregon Department of Transportation, which shows leakage and internal visual tests as not applicable to this tank type. An older fleet checklist that asks for an annual “K” leakage test on every cargo tank has probably been copied from another specification.\u003c/p>\n\u003cp>Outside the US, road tankers and tank containers fall under ADR, the IMDG Code or national rules. Use the approval plate and certificate to find the right one.\u003c/p>"
+    },
+    {
+      "heading": "How the tank is built, and why it hides damage",
+      "html": "\u003cp>An LNG road tank is a vessel inside a vessel. The inner tank, usually stainless steel, holds the liquid. Around it is insulation in a high vacuum, closed by an outer jacket. Low-conductivity supports hold the inner tank in place, and all pipes cross the vacuum space before leaving through a cabinet at the rear or side.\u003c/p>\n\u003cp>This layout protects the inner tank and also hides it. An inspector sees the jacket, the piping and the instruments, but not the inner shell. Damage has to be read from its effects: heat getting in, pressure rising too fast, frost where the jacket should be at air temperature.\u003c/p>\n\u003cp>The main ways these units go wrong are:\u003c/p>\n\u003cul>\n\u003cli>\u003cstrong>Vacuum loss\u003c/strong>, through a weld leak, a damaged pump-out port or slow gas release from the insulation.\u003c/li>\n\u003cli>\u003cstrong>Support damage\u003c/strong>, after a hard coupling, rail shunt or rollover, often with an unmarked jacket.\u003c/li>\n\u003cli>\u003cstrong>Piping fatigue\u003c/strong>, where pipes leave the jacket and shake on every journey.\u003c/li>\n\u003cli>\u003cstrong>Valve and seal wear\u003c/strong>, from cold cycling several times a week.\u003c/li>\n\u003cli>\u003cstrong>Frame and running gear wear\u003c/strong>, the same as on any heavy trailer, made worse by the high centre of gravity.\u003c/li>\n\u003c/ul>"
+    },
+    {
+      "heading": "Gate check: ten points before loading",
+      "html": "\u003cp>The list takes a trained person a few minutes. A “no” at points 1 to 6 stops loading until a responsible person has cleared it.\u003c/p>\n\u003ctable>\u003ccaption>Arrival checklist\u003c/caption>\u003cthead>\u003ctr>\u003cth>No.\u003c/th>\u003cth>Check\u003c/th>\u003cth>Stop if\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\n\u003ctr>\u003ctd>1\u003c/td>\u003ctd>Specification plate legible and tank type accepted at this bay\u003c/td>\u003ctd>Plate missing, painted over or not matching the papers\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>2\u003c/td>\u003ctd>Test markings show month, year and test type, still in date\u003c/td>\u003ctd>Any required test has expired\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>3\u003c/td>\u003ctd>Frost or sweating on the outer jacket\u003c/td>\u003ctd>A patch is present away from the piping exit\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>4\u003c/td>\u003ctd>Tank pressure compared with the driver’s last log entry\u003c/td>\u003ctd>Rise is faster than the unit’s normal pattern\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>5\u003c/td>\u003ctd>Relief valve outlets clear, caps fitted, no ice plug\u003c/td>\u003ctd>Outlet blocked, or valve weeping\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>6\u003c/td>\u003ctd>Remote shutoff controls reachable and working\u003c/td>\u003ctd>Internal or external stop valve does not close\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>7\u003c/td>\u003ctd>Previous cargo and tank temperature\u003c/td>\u003ctd>Cargo is unknown, or tank is warm when a cold one was booked\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>8\u003c/td>\u003ctd>Coupling face, gasket and cap\u003c/td>\u003ctd>Scored face or wrong gasket\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>9\u003c/td>\u003ctd>Fresh dents, scrapes, rear bumper and cabinet door\u003c/td>\u003ctd>Damage is not in the inspection file\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>10\u003c/td>\u003ctd>Earth bond, wheel chocks, placards\u003c/td>\u003ctd>Bond reading fails or placards are wrong\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>\n\u003cp>Point 6 depends on size. The Oregon guide notes one remote control for MC 338 tanks up to 3,500 gallons and two for larger ones. Try each control rather than accepting the driver’s word, because a cable that is never pulled tends to seize.\u003c/p>\n\u003cp>US rule text at 180.407 also says that a tank with an overdue test may not be filled and offered for transport until it has passed. A tank filled before the due date is a separate question for the carrier’s compliance officer, not the loading operator.\u003c/p>"
+    },
+    {
+      "heading": "Holding time: the number that shows insulation health",
+      "html": "\u003cp>Holding time is how long the tank can keep its liquid before heat raises the pressure to the relief valve setting. Each MC 338 for flammable cryogenic liquid has a rated value and a marked one-way travel time under 49 CFR 173.318. Real holding time falls as vacuum decays, so the trend matters more than one reading.\u003c/p>\n\u003ch3>Example: a rough estimate from two pressure readings\u003c/h3>\n\u003cp>All figures here are illustrative. A trailer stands full at 10 psig and reads 22 psig after 24 hours. The rise is 12 ÷ 24 = 0.5 psi per hour. The relief valve is set at 70 psig, so 60 psi was available at the start. At a constant rate, that gives 60 ÷ 0.5 = 120 hours.\u003c/p>\n\u003ctable>\u003ccaption>The same trailer over three years, at similar fill and weather\u003c/caption>\u003cthead>\u003ctr>\u003cth>Check\u003c/th>\u003cth>Rise in 24 h\u003c/th>\u003cth>Rate\u003c/th>\u003cth>Rough time from 10 to 70 psig\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\n\u003ctr>\u003ctd>Year 1\u003c/td>\u003ctd>7.2 psi\u003c/td>\u003ctd>0.30 psi/h\u003c/td>\u003ctd>200 h\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Year 2\u003c/td>\u003ctd>8.4 psi\u003c/td>\u003ctd>0.35 psi/h\u003c/td>\u003ctd>171 h\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Year 3\u003c/td>\u003ctd>12.0 psi\u003c/td>\u003ctd>0.50 psi/h\u003c/td>\u003ctd>120 h\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>\n\u003cp>The step from year 2 to year 3 is the warning. The straight-line sum is only a screening tool: pressure does not rise evenly, still liquid forms warm layers on top, and a part-full tank behaves differently. It does not replace the regulatory method. Section 173.318 asks for the actual holding time to be worked out after each shipment of flammable cryogenic liquid. If the adjusted figure falls below 90 per cent of the marked rating, the tank may not be refilled with such a liquid until it is restored or re-marked. Use it to pick which trailers go to the workshop for a vacuum reading.\u003c/p>\n\u003cp>Never compare a parked reading with one taken after driving. Movement mixes the liquid and can drop the pressure quickly, which makes a poor tank look healthy.\u003c/p>"
+    },
+    {
+      "heading": "Vacuum loss and jacket damage",
+      "html": "\u003cp>Frost on the jacket is the plainest sign. Its shape helps. A small spot at a support or pipe exit may be a normal cold bridge, and older photographs will show it. A growing patch on open shell suggests lost vacuum or shifted insulation. Frost over the whole jacket with rapid pressure rise is an emergency: move people away, call the carrier and follow the site plan.\u003c/p>\n\u003cp>Do not remove the vacuum port cover to “have a look”. Opening it ruins the vacuum, and the relief plate on the jacket is a safety device. A vacuum gauge reading should be taken by a workshop with the right fitting, and recorded with the tank’s temperature. Cold and warm readings on one unit can differ by a wide margin.\u003c/p>\n\u003cp>For a dent, record length, depth and distance from the nearest ring or support. Then ask what lies behind it. A shallow dent on open shell may be cosmetic. The same dent over a support pad may have loaded the inner tank. Ultrasonic testing from outside reads only the jacket thickness, since the vacuum stops sound from reaching the inner shell. If inner damage is suspected, a pressure test and helium leak test by a qualified repair shop give better evidence.\u003c/p>"
+    },
+    {
+      "heading": "The five-year test on an MC 338",
+      "html": "\u003cp>At the five-year point, 180.407 sets the test pressure at 1.25 times the maximum allowable working pressure, or the re-rated pressure if that applies. For a tank marked 70 psig, that is 70 × 1.25 = 87.5 psig. The rule gives a minimum hold of ten minutes for a water test and five minutes for a gas test, with soap solution on the joints.\u003c/p>\n\u003cp>Water in an LNG tank is a serious nuisance, since any left behind will freeze in valves. A gas test avoids that but stores far more energy, so it needs an exclusion zone, a controlled pressure rise in steps and nobody close to the tank during the climb. The decision belongs to the test facility’s written procedure.\u003c/p>\n\u003cp>Before the visit, agree on the following:\u003c/p>\n\u003cul>\n\u003cli>who empties, purges and warms the tank, and what gas reading proves it safe;\u003c/li>\n\u003cli>removal of pressure relief valves for separate testing, with as-found results asked for;\u003c/li>\n\u003cli>which gaskets and valve seats will be renewed while the unit is down;\u003c/li>\n\u003cli>how cleanliness and dryness are proved if the tank is opened;\u003c/li>\n\u003cli>a vacuum reading before and after the test.\u003c/li>\n\u003c/ul>\n\u003cp>Test dates also come early after certain events. Damage, leakage, or a year or more out of hazardous materials service all call for inspection or test before the tank goes back to work. For the year out of service, the rule names a pressure test.\u003c/p>"
+    },
+    {
+      "heading": "The 2.5-year and five-year cycle for ISO tanks",
+      "html": "\u003cp>Under 49 CFR 180.605, a UN portable tank gets an intermediate inspection about every 2.5 years. It includes inside and outside examination, a leakproofness test and a check that the service equipment works. For some tanks holding a refrigerated gas, the inside examination can be waived, because the insulated design does not allow it. The five-year inspection adds the pressure test and relief device tests, again with set exceptions for refrigerated gases.\u003c/p>\n\u003cp>For illustration, take a tank with an initial inspection in March 2024. The 2.5-year date falls in September 2026 and the five-year date in March 2029. The next intermediate is due in September 2031. Put all three in the register on day one. Fleets that enter only the next date lose the pattern when a unit is sold or leased.\u003c/p>\n\u003cp>An exceptional inspection is needed after damage, corrosion or a leak, whatever the calendar says. The ISO frame brings its own duties. Look at the bottom corner castings, the welds where saddles meet the frame, and cracks in the walkway brackets. A magnetic particle or dye penetrant check on the saddle ends is worthwhile when paint is cracked along the weld toe.\u003c/p>\n\u003cp>A container lifted by a crane with one twistlock still engaged may show little at the frame, yet strain the tank supports. Ask for the handling report and treat it as damage until checked.\u003c/p>"
+    },
+    {
+      "heading": "Piping cabinet: where most leaks are found",
+      "html": "\u003cp>Open the cabinet with a gas detector running and stand to one side. Look first for frost with the valves shut, since a closed valve with a frosted downstream pipe is passing. Then work from the tank outward.\u003c/p>\n\u003ctable>\u003ccaption>Reading the cabinet\u003c/caption>\u003cthead>\u003ctr>\u003cth>Item\u003c/th>\u003cth>Look for\u003c/th>\u003cth>Better evidence than a glance\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\n\u003ctr>\u003ctd>First weld outside the jacket\u003c/td>\u003ctd>Rust-coloured line, fine crack, flaking frost\u003c/td>\u003ctd>Dye penetrant when warm and dry\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Extended valve stems\u003c/td>\u003ctd>Ice up to the packing, bent stem\u003c/td>\u003ctd>Gas reading at the gland during cooldown\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Pressure gauge and level gauge\u003c/td>\u003ctd>Needle stuck, equalising valve left open\u003c/td>\u003ctd>Comparison with a calibrated gauge\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Pressure-building coil\u003c/td>\u003ctd>Dents, broken brackets\u003c/td>\u003ctd>Operation test under supervision\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Relief valve manifold\u003c/td>\u003ctd>Diverter between positions, missing seal\u003c/td>\u003ctd>Tag matched to the test certificate\u003c/td>\u003c/tr>\n\u003ctr>\u003ctd>Pump and seal\u003c/td>\u003ctd>Oil, ice ring, noise\u003c/td>\u003ctd>Seal gas reading and vibration trend\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>\n\u003cp>Pipe brackets deserve more notice than they get. A loose bracket lets the pipe shake, and the crack appears at the next fixed point, not at the bracket. Tighten or replace it, then test that next weld.\u003c/p>"
+    },
+    {
+      "heading": "Hoses, arms and the site’s own equipment",
+      "html": "\u003cp>A trailer check is only half of the loading system. For LNG plants under 49 CFR Part 193, rule 193.2621 asks for transfer hoses to be tested once each calendar year, at intervals of no more than 15 months, to the maximum pump pressure or relief valve setting. They also need a visual check before each use.\u003c/p>\n\u003cp>Look for crushed corrugations, broken outer braid, twist, and corrosion at the end fitting. Store hoses capped and supported. Give each one a number and a use count, so that a failure can be traced to age, handling or one bay. Related ship-side equipment is covered in the \u003ca href=\"/guides/lng-loading-arm-inspection-program\">LNG loading arm guide\u003c/a>, and smaller plants can fit both into the \u003ca href=\"/guides\">small-scale LNG integrity program\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Decide, record and release",
+      "html": "\u003cp>Use three outcomes and avoid a fourth called “monitor”. \u003cstrong>Accept\u003c/strong>: all points clear, dates valid. \u003cstrong>Accept with a repair note\u003c/strong>: a defect that does not affect containment, control or road safety, with a named person and a date. \u003cstrong>Reject\u003c/strong>: anything that touches containment, relief, shutoff, test dates or unexplained frost.\u003c/p>\n\u003cp>A useful gate record holds the tank number, plate type, the last test month for each required test, arrival pressure and time, photographs of any frost or damage, the outcome and a name. Arrival pressure with a time stamp is the entry most often missed. It is also the one that builds the insulation trend described above.\u003c/p>\n\u003cp>Give rejected tanks a safe parking place and a written reason. A driver sent away with a rising pressure and no plan is a greater hazard than the original finding. If the tank must be vented or emptied, that is a planned task under site control, with the carrier’s agreement.\u003c/p>"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "LNG Trailer and ISO-Tainer Inspection Checklist",
-  description: "Practical guide for LNG terminal engineers: how to apply LNG trailer in real inspection work, what auditors expect, and where most programs fall short.",
-  keywords: ["LNG trailer","LNG ISO container","cryogenic tanker","LNG transport"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://lng-inspection-hub.vercel.app/guides/lng-trailer-and-isotainer-inspection-checklist" },
-  openGraph: {
-    title: "LNG Trailer and ISO-Tainer Inspection Checklist",
-    description: "Practical guide for LNG terminal engineers: how to apply LNG trailer in real inspection work, what auditors expect, and where most programs fall short.",
-    type: 'article',
-    url: "https://lng-inspection-hub.vercel.app/guides/lng-trailer-and-isotainer-inspection-checklist",
-    siteName: "LNG Inspection Hub",
-    locale: 'en_US',
-    publishedTime: "2025-12-13T00:00:00.000Z",
-    modifiedTime: "2025-12-13T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://lng-inspection-hub.vercel.app/guides/lng-trailer-and-isotainer-inspection-checklist", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "LNG Trailer and ISO-Tainer Inspection Checklist",
-  "description": "Practical guide for LNG terminal engineers: how to apply LNG trailer in real inspection work, what auditors expect, and where most programs fall short.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://lng-inspection-hub.vercel.app"
-  },
-  "datePublished": "2025-12-13T00:00:00.000Z",
-  "dateModified": "2025-12-13T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://lng-inspection-hub.vercel.app/guides/lng-trailer-and-isotainer-inspection-checklist"
-  },
-  "keywords": "LNG trailer, LNG ISO container, cryogenic tanker, LNG transport"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/guides" className="hover:underline">guides</a>
-        <span> / </span>
-        <span>LNG Trailer and ISO-Tainer Inspection Checklist</span>
-      </nav>
-      <h1>LNG Trailer and ISO-Tainer Inspection Checklist</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions LNG terminal engineers, cryogenic tank inspectors, midstream LNG QA need to make when working on LNG inspection and cryogenic NDT. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of lng trailer that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any LNG terminal engineers how often lng trailer drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most lng trailer programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Asset boundary</th><td>Which components are included and where does this work package stop?</td></tr><tr><th>Lifecycle question</th><td>What has changed since the previous examination or original construction?</td></tr><tr><th>Review and handover</th><td>Who determines whether the evidence supports the intended operating or maintenance decision?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to lng trailer usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible lng trailer report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of lng trailer should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize lng trailer in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/digital-twin-roi-calculator" rel="noopener">the digital twin ROI calculator with worked examples</a> to align their practice with what is already published in the wider community.</p><h3>How LNG trailer fits into the bigger picture</h3>
-<p>It is easy to study LNG trailer as an isolated subject — most courses do exactly that — but the engineering value only appears when you place LNG trailer alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.api.org/products-and-services/individual-certification-programs" rel="noopener nofollow">the API individual certification program overview</a> to align their practice with what is already published in the wider community. For most LNG terminal engineers the question is not "what is LNG trailer?" but "where does LNG trailer sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in LNG trailer, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on LNG ISO container</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>LNG transport engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in LNG trailer usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How LNG ISO container fits into the bigger picture</h3>
-<p>It is easy to study LNG ISO container as an isolated subject — most courses do exactly that — but the engineering value only appears when you place LNG ISO container alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.api.org/products-and-services/individual-certification-programs" rel="noopener nofollow">the API individual certification program overview</a> to align their practice with what is already published in the wider community. For most LNG terminal engineers the question is not "what is LNG ISO container?" but "where does LNG ISO container sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in LNG ISO container, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on cryogenic tanker</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>LNG trailer engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-
-<h2>Related on LNG Inspection Hub</h2>
-<ul>
-<li><a href="/guides/cryogenic-tank-inspection-9-percent-nickel-steel">Cryogenic Tank Inspection: 9% Nickel Steel and Its Inspection Quirks</a></li>
-<li><a href="/guides/lng-loading-arm-inspection-program">LNG Loading Arm Inspection Program: From Pin to Swivel</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

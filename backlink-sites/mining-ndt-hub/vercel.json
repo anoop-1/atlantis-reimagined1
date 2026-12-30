@@ -1,3 +1,36 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/mining/conveyor-pulley-inspection-mt-ut-vt",
+      "destination": "/mining",
+      "permanent": true
+    },
+    {
+      "source": "/mining/haul-truck-tray-and-tub-crack-mapping",
+      "destination": "/mining/haul-truck-frame-crack-inspection-program",
+      "permanent": true
+    },
+    {
+      "source": "/mining/mine-conveyor-belt-splice-inspection",
+      "destination": "/mining",
+      "permanent": true
+    },
+    {
+      "source": "/mining/mine-thickener-and-tank-inspection-mining-tailings",
+      "destination": "/mining",
+      "permanent": true
+    },
+    {
+      "source": "/mining/tailings-dam-instrumentation-and-ndt-overlap",
+      "destination": "/mining",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

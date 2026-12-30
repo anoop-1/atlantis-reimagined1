@@ -1,4 +1,4 @@
-// Generated from all existing page routes; no historic URL is removed.
+// Generated from the page routes that exist on this site.
 export const resources = [
   {
     "href": "/guides/pipeline-inspection-scope-boundaries",
@@ -21,23 +21,23 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/case-studies/class-location-changes-mop-and-the-inspector-implications",
-    "title": "Class Location Changes, MOP, and the Inspector Implications",
+    "href": "/case-studies",
+    "title": "Pipeline integrity guides",
     "group": "Subject resources"
   },
   {
     "href": "/case-studies/direct-assessment-eca-dca-ica-which-when",
-    "title": "Direct Assessment for Buried Pipelines: ECA, DCA, and ICA Compared",
+    "title": "Direct assessment for pipelines: ECDA, ICDA and SCCDA, and when each applies",
     "group": "Subject resources"
   },
   {
     "href": "/case-studies/ili-data-validation-workflow-anomaly-truth-table",
-    "title": "ILI Data Validation Workflow: Building an Anomaly Truth Table",
+    "title": "Validating in-line inspection data with a truth table and dig results",
     "group": "Subject resources"
   },
   {
     "href": "/case-studies/in-line-inspection-tool-selection-mfl-vs-ut-vs-emat",
-    "title": "In-Line Inspection Tool Selection: MFL vs UT vs EMAT",
+    "title": "MFL, UT or EMAT: choosing an in-line inspection tool by threat",
     "group": "Subject resources"
   },
   {
@@ -51,38 +51,13 @@ export const resources = [
     "group": "Subject resources"
   },
   {
-    "href": "/case-studies/integrity-verification-process-post-spike-hydrotest",
-    "title": "Integrity Verification Process: Post-Spike Hydrotest Strategy",
-    "group": "Subject resources"
-  },
-  {
     "href": "/case-studies/pipeline-coating-disbondment-detection-tools",
-    "title": "Pipeline Coating Disbondment: Detection Tools and Field Workflow",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/case-studies/crack-management-program-pipeline-asme-b31-8s",
-    "title": "Pipeline Crack Management Program: Aligning with ASME B31.8S",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/case-studies/pipeline-girth-weld-quality-management-eca-strain",
-    "title": "Pipeline Girth Weld Quality Management: ECA, Strain, and Construction Reality",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/case-studies/pipeline-leak-detection-program-design-cpm-vs-extended",
-    "title": "Pipeline Leak Detection Program Design: CPM vs Extended Sensor Approaches",
-    "group": "Subject resources"
-  },
-  {
-    "href": "/case-studies",
-    "title": "Pipeline NDT Case Studies",
+    "title": "How to detect disbonded pipeline coating, and why surveys can miss it",
     "group": "Subject resources"
   },
   {
     "href": "/case-studies/pipeline-rehabilitation-options-composite-vs-steel-sleeve",
-    "title": "Pipeline Rehabilitation Options: Composite Sleeves vs Steel Sleeves",
+    "title": "Composite wrap, steel sleeve or cut-out: choosing a pipeline repair",
     "group": "Subject resources"
   },
   {

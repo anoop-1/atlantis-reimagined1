@@ -1,0 +1,113 @@
+{
+ "site": "rail-ndt-resource",
+ "path": "/rail/rail-flaw-detection-vehicle-types-and-tradeoffs",
+ "title": "Rail Flaw Detection Vehicles: Types and Trade-Offs",
+ "description": "Compare rail flaw detection vehicles by verification model, sensor reach, speed and invalid test length, with crew-capacity and test-interval examples.",
+ "h1": "Rail flaw detection vehicles: types and trade-offs",
+ "summary": "Choose a rail flaw detection vehicle by its verification process first. Stop-and-verify gives an immediate answer, chase cars keep the lead unit moving, and continuous testing covers long routes but needs central analysis and timely hand checks. Compare sensor coverage, valid tested length and proven detection at working speed, not top speed.",
+ "offer": "reporting",
+ "handoff": "Seek help when alarms, invalid lengths and hand checks sit in separate files and deadlines are hard to follow. Bring sample exports, the location system, priority rules and the report fields you need.",
+ "related": [
+  "/rail/thermite-weld-inspection-on-continuous-welded-rail",
+  "/rail/rail-corrosion-fatigue-detection-rcf-cracking",
+  "/rail/frog-and-switch-component-inspection-on-mainline-rail",
+  "/track-assessment"
+ ],
+ "references": [
+  {
+   "label": "49 CFR 213.237, Inspection of rail",
+   "url": "https://www.law.cornell.edu/cfr/text/49/213.237"
+  },
+  {
+   "label": "49 CFR 213.240, Continuous rail testing",
+   "url": "https://www.law.cornell.edu/cfr/text/49/213.240"
+  },
+  {
+   "label": "49 CFR 213.113, Defective rails",
+   "url": "https://www.law.cornell.edu/cfr/text/49/213.113"
+  },
+  {
+   "label": "FRA: Rail Integrity final rule text (2020)",
+   "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2020-08/Rail%20Integrity%20Final%20Rule.pdf"
+  },
+  {
+   "label": "FRA: Railroad rail flaw detection system trial",
+   "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/15240/Railroad_Rail_Flaw_Detection_System.pdf"
+  },
+  {
+   "label": "FRA Track Inspector Rail Defect Reference Manual (2015)",
+   "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/15669/Final%20FRA%20Rail%20Manual%20July%2029%202015_031716.pdf"
+  }
+ ],
+ "queries": [
+  "rail flaw detection vehicle",
+  "continuous rail testing vs stop and verify",
+  "ultrasonic rail testing car",
+  "hi-rail flaw detector"
+ ],
+ "sections": [
+  {
+   "heading": "Choose the verification process, then the vehicle",
+   "html": "<p>The main choice is not hi-rail truck or test train. It is how a suspect signal gets checked by hand, by whom, and how soon. A fast car produces little value if the walking crew cannot reach its list in time.</p><p>Pick stop-and-verify for short routes, branches and places where one crew must finish the job. Consider a chase vehicle when the test unit should keep moving but quick checks are still possible. Continuous testing suits long, busy routes with a strong analysis desk, exact positioning and enough verification crews spread along the line. A walking stick or trolley is the right tool for yards, turnouts, short gaps and re-tests.</p>"
+  },
+  {
+   "heading": "Four operating models compared",
+   "html": "<table><caption>How each model spends track time</caption><thead><tr><th>Model</th><th>How it runs</th><th>Strong point</th><th>Weak point</th></tr></thead><tbody><tr><td>Portable</td><td>Operator walks with a stick or pushes a trolley</td><td>Full attention at difficult places</td><td>Low daily length; operator fatigue</td></tr><tr><td>Stop-and-verify</td><td>Vehicle stops at a suspect signal and operator tests by hand</td><td>Answer known before leaving</td><td>Stops break up traffic windows</td></tr><tr><td>Chase car</td><td>Lead unit tests; second unit follows to verify</td><td>Lead unit stays productive</td><td>Needs two crews and clear hand-over</td></tr><tr><td>Continuous</td><td>Non-stop test, central review, field check later</td><td>Long distance and more frequent passes</td><td>Late alarms, position error and many field visits</td></tr></tbody></table><p>The Federal Railroad Administration (FRA) uses these groupings in its 2020 rail integrity rule text. It says stop-and-verify testing normally does not go above 20 mph. The rule made continuous testing available as an option, with the expected benefits of fewer interruptions and more frequent tests. It did not make a car compulsory for every railway.</p><p>Vehicle form is a second layer. A hi-rail truck reaches a site by road and leaves the track at a crossing. A self-propelled test train or railbound car offers space, speed and stable wheels but needs a train path. A towed trailer can use different power units, although coupling and braking rules limit where it goes.</p><p>Match the form to access points. A road-rail truck that has to drive 40 km between crossings may lose half its window before the first reading. A test train avoids that journey, yet it may wait behind late traffic and cannot easily turn back for a missed length. Draw the shift on a track diagram, with set-on point, passing places, refuelling, couplant supply and the place where verification crews will wait. The better vehicle is often the one that yields more valid track per booked hour, including the time spent setting up and leaving the line.</p>"
+  },
+  {
+   "heading": "What the sensors under the car can reach",
+   "html": "<p>Most ultrasonic cars use liquid-filled roller search units or sliding probe holders on the running surface. Several beams look straight down, across the head and forwards or backwards at an angle. The FRA rail manual gives a frequency range of 2.25 to 5.0 MHz and says heavy haul cars need at least 24 channels, or 12 for each rail. It also states that the base away from the web is outside the normal ultrasonic view.</p><table><caption>Coverage by sensor family</caption><thead><tr><th>Sensor</th><th>Good target</th><th>Poor target</th></tr></thead><tbody><tr><td>0° ultrasound</td><td>Horizontal split head, web separation, loss of base echo</td><td>Tight transverse crack</td></tr><tr><td>37° to 45° ultrasound</td><td>Bolt hole cracks, web and centre base</td><td>Outer base flange</td></tr><tr><td>70° ultrasound</td><td>Transverse defect in the head</td><td>Flaw shadowed by a shell</td></tr><tr><td>Side-looking ultrasound</td><td>Vertical split head</td><td>Broken or worn head shape</td></tr><tr><td>Induction</td><td>Transverse head defects, including some below poor surfaces</td><td>Lower web and base</td></tr><tr><td>Eddy current</td><td>Shallow surface fatigue</td><td>Deep internal defects</td></tr><tr><td>Electromagnetic acoustic transducer</td><td>Test without liquid coupling</td><td>Weak signal; close gap to rail needed</td></tr></tbody></table><p>Induction cars pass a heavy current between contacts and sense the field above the head. The manual describes about 1,200 to 3,600 A and contacts around 120 cm apart. The method does not need sound to enter the rail, so it can help where ultrasound suffers from a rough surface. Its sensor still needs a controlled gap, and it mainly covers the head and upper web.</p>"
+  },
+  {
+   "heading": "Speed, pulse spacing and missed detail",
+   "html": "<p>At a fixed pulse rate, a faster car takes readings further apart. The nominal distance is speed in metres per second divided by pulses per second on that beam. One echo is weak evidence; an alarm rule usually looks for a pattern across several positions and channels.</p><table><caption>Example: distance between shots at 4,000 pulses per second on one beam</caption><thead><tr><th>Speed</th><th>Metres per second</th><th>Spacing</th><th>Shots while passing over 20 mm</th></tr></thead><tbody><tr><td>25 km/h</td><td>6.94</td><td>1.7 mm</td><td>about 11</td></tr><tr><td>50 km/h</td><td>13.89</td><td>3.5 mm</td><td>about 5</td></tr><tr><td>100 km/h</td><td>27.78</td><td>6.9 mm</td><td>about 2 to 3</td></tr></tbody></table><p>This sum is kind to the car. It ignores probe tilt, couplant loss, vibration, sharing pulse time between beams and small flaw reflectors. Ask for detection results at the speed offered for your contract, on worn rail similar to yours. A record speed on a clean test track is not useful evidence.</p><p>An FRA-funded trailer trial shows the gap between design and field performance. The couplant-free system was planned for at least 30 mph but reached 10.8 mph because of processing limits. Badly worn rail also caused missed defects. The work was a development project, not a verdict on present equipment, but it shows why acceptance trials matter.</p>"
+  },
+  {
+   "heading": "Surface condition decides how much was tested",
+   "html": "<p>The car may drive the whole route and still fail to test all of it. Shells, spalls, corrugation, burns, thick grease, sand and debris reduce contact or block the beam. Low spots at joints and welds can lift a roller. Cold weather can thicken or freeze couplant.</p><p>Under 49 CFR 213.237, a valid search is a continuous inspection with equipment performing as intended and results read by a qualified operator. When valid testing cannot be completed before the interval ends, the track owner has three routes: get a valid search done, slow traffic to a maximum of 25 mph until that can happen, or replace the rail. The rule also expects equipment to find defects within the joint bar area.</p><ul><li>Set the loss-of-signal length that turns a noisy patch into a “not tested” entry.</li><li>Send surface damage locations to the grinding planner the same day.</li><li>Re-run a missed length only after changing something: cleaning, slower speed, other probes or a hand unit.</li><li>Report valid tested kilometres, not wheels-on-rail kilometres.</li></ul><p>Surface fatigue has a method choice of its own, described in <a href=\"/rail/rail-corrosion-fatigue-detection-rcf-cracking\">rolling contact fatigue detection</a>.</p>"
+  },
+  {
+   "heading": "The clock after a suspect signal",
+   "html": "<p>In the United States, the timing rule can decide the fleet. For ordinary testing, 49 CFR 213.113 calls for verification within four hours of finding a suspect condition, unless the most serious groups require immediate action. For continuous testing run under 213.240, field verification is due within 84 hours, or within 36 hours for suspected defects that would require remedial action A, A2 or B.</p><p>A signal that appears to show a full rail break needs protection at once. If the field check is late, the most restrictive applicable action applies until the location has been verified. A switch from continuous to stop-and-verify work has to be recorded with time and milepost.</p><table><caption>Example: can two hand crews cover the list?</caption><thead><tr><th>Quantity</th><th>Working</th><th>Result</th></tr></thead><tbody><tr><td>Suspect locations from one night</td><td>Planning value</td><td>42</td></tr><tr><td>Checks per crew shift</td><td>8 h / 40 min each, including travel</td><td>12</td></tr><tr><td>Crew shifts available before 36 h</td><td>2 crews × 2 shifts</td><td>4</td></tr><tr><td>Checks possible in 36 h</td><td>4 × 12</td><td>48</td></tr><tr><td>Capacity left</td><td>48 - 42</td><td>6 checks</td></tr></tbody></table><p>The margin of six disappears with one blocked road or a long walk. Do the sum using real access times. If the answer is negative, shorten the test run, add crews or use another model. Do not raise the alarm threshold just to shrink the list.</p>"
+  },
+  {
+   "heading": "How often the car must return",
+   "html": "<p>For United States Class 4 and 5 track, and Class 3 track with regular passenger or hazardous material traffic, 213.237 caps the interval at 370 days or 30 million gross tons (MGT), whichever is shorter. Other Class 3 track has a different rule. The same section sets service failure targets and tighter intervals after repeated misses.</p><table><caption>Example: which limit arrives first?</caption><thead><tr><th>Annual traffic</th><th>Days to reach 30 MGT</th><th>Governing maximum</th></tr></thead><tbody><tr><td>18 MGT</td><td>30 / 18 × 365 = 608</td><td>370 days</td></tr><tr><td>30 MGT</td><td>30 / 30 × 365 = 365</td><td>365 days</td></tr><tr><td>45 MGT</td><td>30 / 45 × 365 = 243</td><td>243 days</td></tr></tbody></table><p>A legal maximum is not a target date. Weather, broken equipment and invalid lengths use up the slack. Book the return visit early enough to repeat failed sections. Outside the United States, use the infrastructure manager’s own class and interval table.</p>"
+  },
+  {
+   "heading": "Questions for a test supplier or fleet purchase",
+   "html": "<ul><li>Which defects, sizes and rail zones were in the blind trial, and at what speed?</li><li>How are missed detections and false alarms counted? Is the denominator given?</li><li>What happens to files when the software or gate setting changes?</li><li>How accurate is position in tunnels, stations and parallel tracks?</li><li>Can the system follow worn heads, guard rails, switches and changes in rail section?</li><li>Who may dismiss an alarm, and is the reason saved?</li><li>How are spare rollers, fluids and calibration rails carried on shift?</li><li>Can raw data be exported in a form that another analyst can open?</li></ul><p>Write acceptance around a route trial. Place known defects in a test track, run them in both directions and at each planned speed, and then test a live section followed by independent hand checks. Include missed lengths in the score. A supplier who tests 90% of a route well and marks the other 10% clearly may serve you better than one who reports 100% with no invalid data.</p>"
+  },
+  {
+   "heading": "Data hand-over that prevents a second search",
+   "html": "<p>Every alarm should carry enough information for another person to stand over the same spot. Give rail side, travel direction, coordinates, milepost, nearest fixed object, beam channels, image, suspected type, priority and verification deadline. Add the last test at that place if it exists.</p><p>After the hand check, return the result to the test desk. “Not found” needs a reason: wrong position, surface echo, sound weld, equipment fault or no access. This feedback improves alarm rules and shows whether position error, not detection, is the main problem.</p><p>Before each run, check known reflectors, couplant, encoder, camera clock and rail identification. Afterwards, repeat the reference check and review a sample of quiet data as well as alarms. A stuck channel often looks peaceful.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the main advantage of continuous rail testing?",
+   "a": "The test unit does not stop for each suspect signal, so it covers more track in one window. The checks move to a central desk and later field crews, which need firm deadlines."
+  },
+  {
+   "q": "Can a flaw detection vehicle inspect the full rail base?",
+   "a": "No, not from the running surface with common probes. The strip under the web is visible, but the outer flanges are not. Those areas need other access or another inspection method."
+  },
+  {
+   "q": "Is a faster test vehicle always better?",
+   "a": "Only if it still finds the target defects and the verification crews can keep up. Faster travel spreads readings and makes contact harder. It also creates alarms more quickly."
+  },
+  {
+   "q": "Does ultrasound or induction give better results?",
+   "a": "They respond to different features. Ultrasound covers more depth and beam directions, while induction can assist in the head where the surface harms sound entry. Some vehicles have used both."
+  },
+  {
+   "q": "What does a non-test length mean?",
+   "a": "The equipment did not get a valid result there. It is not evidence of sound rail. The length needs another test or the restriction required by the applicable rule."
+  },
+  {
+   "q": "When is a walking stick the better choice?",
+   "a": "Use it for short sites, switches, re-tests and verification. It also suits track with poor vehicle access. For long main lines, walking speed and operator fatigue become limits."
+  }
+ ],
+ "reviewed": "2026-12-25"
+}

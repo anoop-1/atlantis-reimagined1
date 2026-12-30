@@ -1,26 +1,46 @@
-export const metadata = { title: "Advanced Nuclear NDT Techniques", alternates: { canonical: "https://nuclear-ndt-resource.vercel.app/techniques" } };
+// Generated from scripts/satellite-upgrade/hubs.json.
+import type { Metadata } from 'next';
+import GuideHub from '../_guide-hub';
 
-export default function Techniques() {
-  return (
-    <div>
-      <h1 className="text-4xl font-bold text-yellow-800 mb-8">Advanced Nuclear NDT Techniques</h1>
-      <article className="prose prose-lg max-w-none">
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Phased array ultrasonic testing (PAUT) has revolutionized nuclear vessel and piping examination. Electronic beam steering enables examination from single coupling locations, achieving complete weld coverage without repositioning equipment. Full matrix capture (FMC) combined with total focusing method (TFM) processing creates near-imaging-quality results, enabling confident detection and characterization of minute flaws. Probabilistic analysis establishes that advanced PAUT achieves dramatically higher probability of detection (POD) for critical flaws compared to conventional ultrasonics.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Time-of-flight diffraction (TOFD) provides three-dimensional flaw imaging with exceptional depth accuracy. TOFD supplements phased array results by providing independent confirmation of flaw characteristics, supporting defensible flaw evaluation decisions. In critical applications, dual-technique examination (PAUT plus TOFD) provides redundant detection and characterization, ensuring high-confidence assessment of safety-significant components. <a href="https://atlantisndt.com/training" rel="noopener" className="text-yellow-600 hover:text-yellow-800 font-semibold">NDT training programs</a> maintain inspector expertise in these demanding techniques.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Automated ultrasonic scanning systems deployed in nuclear facilities achieve consistent coupling, fixed scanning parameters, and repeatable measurement points. Robotic systems traveling on magnetic wheels maintain precision positioning while collecting data from reactor vessel external surfaces. This automation reduces variability introduced by manual positioning and enables baseline measurements for future trending. <a href="https://atlantisndt.com/digital-twin-reporting" rel="noopener" className="text-yellow-600 hover:text-yellow-800 font-semibold">Digital twin solutions</a> integrate automated inspection data with historical measurements to establish degradation trends.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Eddy current array techniques enable rapid inspection of steam generator tubes and other configurations where conventional single-channel equipment would prove prohibitively time-consuming. Array systems simultaneously examine multiple tube rows, dramatically improving inspection efficiency while maintaining sensitivity to corrosion-related degradation. <a href="https://atlantisndt.com/consulting" rel="noopener" className="text-yellow-600 hover:text-yellow-800 font-semibold">NDT consulting services</a> optimize inspection strategies for extended operations and aging reactor plants.
-        </p>
-        <p className="text-gray-700 leading-relaxed">
-          Advanced signal processing, machine learning pattern recognition, and automated reporting systems continue improving NDT execution quality and efficiency. These technologies represent the future of nuclear facility inspection, enabling confident assessment of safety-significant components throughout reactor design life and beyond.
-        </p>
-      </article>
-    </div>
-  );
+const hub = {
+  "path": "/techniques",
+  "h1": "Nuclear in-service inspection guides",
+  "intro": "Nuclear inspection rests on qualified procedures, defined examination categories and traceable records. The guides explain the framework for engineers new to the subject. The licensee's programme governs actual work.",
+  "items": [
+    {
+      "href": "/techniques/asme-section-xi-isi-program-essentials",
+      "title": "ASME Section XI ISI Program Essentials for Class 1 Components",
+      "description": "A field-oriented walkthrough of ASME Section XI for nuclear ISI engineers, with decision matrices, code references, and the documentation auditors actually..."
+    },
+    {
+      "href": "/techniques/asme-section-xi-iwe-iwl-containment-inspection",
+      "title": "ASME Section XI IWE/IWL Containment Inspection: A Field Walkthrough",
+      "description": "Practical guide for nuclear ISI engineers: how to apply IWE IWL in real inspection work, what auditors expect, and where most programs fall short."
+    },
+    {
+      "href": "/techniques/phased-array-qualification-for-nuclear-applications",
+      "title": "Phased Array Qualification for Nuclear Applications: Building a Demonstration Block",
+      "description": "Phased Array Qualification for Nuclear Applications explained for nuclear ISI engineers — covering PAUT nuclear, common pitfalls, and the data your audit p..."
+    },
+    {
+      "href": "/techniques/reactor-vessel-head-penetration-inspection-pdi-qualification",
+      "title": "Reactor Vessel Head Penetration Inspection: PDI Qualification Explained",
+      "description": "Working notes for nuclear ISI engineers on RPV head penetration: how to choose the technique, document the decision, and survive the next audit."
+    },
+    {
+      "href": "/techniques/steam-generator-tube-inspection-eddy-current-strategies",
+      "title": "Steam Generator Tube Inspection: Eddy Current Strategies for PWR Plants",
+      "description": "A field-oriented walkthrough of steam generator tubes for nuclear ISI engineers, with decision matrices, code references, and the documentation auditors ac..."
+    }
+  ]
+};
+
+export const metadata: Metadata = {
+  title: { absolute: hub.h1 + ' | ' + "Nuclear NDT Programme Resources" },
+  description: "Nuclear inspection rests on qualified procedures, defined examination categories and traceable records. The guides explain the framework for engineers new to.",
+  alternates: { canonical: "https://nuclear-ndt-resource.vercel.app/techniques" },
+};
+
+export default function Page() {
+  return <GuideHub hub={hub} />;
 }

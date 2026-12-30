@@ -1,5 +1,93 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
+  "redirects": [
+    {
+      "source": "/applications/dams",
+      "destination": "/applications",
+      "permanent": true
+    },
+    {
+      "source": "/applications/high-rise",
+      "destination": "/applications",
+      "permanent": true
+    },
+    {
+      "source": "/applications/tunnels",
+      "destination": "/applications",
+      "permanent": true
+    },
+    {
+      "source": "/career",
+      "destination": "/standards",
+      "permanent": true
+    },
+    {
+      "source": "/methods/gpr",
+      "destination": "/methods",
+      "permanent": true
+    },
+    {
+      "source": "/methods/impact-echo",
+      "destination": "/methods",
+      "permanent": true
+    },
+    {
+      "source": "/methods/upv",
+      "destination": "/methods",
+      "permanent": true
+    },
+    {
+      "source": "/practice/concrete-cover-meter-vs-gpr-accuracy-realities",
+      "destination": "/practice/gpr-vs-rebar-locator-when-which",
+      "permanent": true
+    },
+    {
+      "source": "/practice/concrete-strength-with-rebound-hammer-vs-ut-velocity",
+      "destination": "/practice/post-fire-concrete-inspection-strategy",
+      "permanent": true
+    },
+    {
+      "source": "/practice/masonry-and-stone-structure-ndt-techniques",
+      "destination": "/practice",
+      "permanent": true
+    },
+    {
+      "source": "/practice/steel-structure-weld-inspection-aws-d1-5",
+      "destination": "/practice/high-strength-bolt-inspection-on-structural-connections",
+      "permanent": true
+    },
+    {
+      "source": "/practice/tunnel-lining-inspection-impact-echo-and-radar",
+      "destination": "/practice/post-tensioned-cable-inspection-impact-echo-and-ut",
+      "permanent": true
+    },
+    {
+      "source": "/structural/bridges",
+      "destination": "/structural",
+      "permanent": true
+    },
+    {
+      "source": "/structural/concrete",
+      "destination": "/structural",
+      "permanent": true
+    },
+    {
+      "source": "/structural/rebar",
+      "destination": "/structural",
+      "permanent": true
+    },
+    {
+      "source": "/structural/steel-structures",
+      "destination": "/structural",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  }
 }

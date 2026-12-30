@@ -1,125 +1,117 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "pressure-vessel-ndt",
+  "path": "/operation/on-stream-inspection-with-pulsed-eddy-current",
+  "title": "Pulsed Eddy Current on Pressure Vessels: Uses and Limits",
+  "description": "How pulsed eddy current screens insulated vessels in service: averaging area, lift-off, grid set-up, what it misses, what to report and when to use UT.",
+  "h1": "On-stream vessel inspection with pulsed eddy current",
+  "summary": "Pulsed eddy current (PEC) can screen an insulated carbon steel vessel for broad wall loss while it is running, without removing insulation or jacket. Each reading is an average over an area that grows with insulation thickness. It finds wide thinning and underestimates or misses small deep pits. Use it to choose where to strip insulation and take ultrasonic readings, not to declare a minimum wall.",
+  "offer": "inspection",
+  "handoff": "A specialist PEC operator is needed for thick insulation, steel jacketing or crowded nozzle areas. Ask for a trial on a known thickness before the full survey.",
+  "sections": [
+    {
+      "heading": "The job PEC does well",
+      "html": "\u003cp>Think of an integrity engineer with a large insulated drum, no shutdown for three years and a worry about corrosion under insulation (CUI). Stripping the whole vessel needs scaffolding, weather protection and new cladding. Cutting twenty windows by guesswork may miss the wet area. PEC sits between those choices. It ranks areas, so the windows go where the data points.\u003c/p>\u003cp>It is equally helpful on hot surfaces where ultrasonic couplant is awkward, and on rough or scabbed steel where a normal probe cannot make contact. The probe never has to touch the wall.\u003c/p>\u003cul>\u003cli>\u003cstrong>Good fit:\u003c/strong> carbon or low-alloy steel, wide areas, insulation of even thickness, suspected general or broad local loss.\u003c/li>\u003cli>\u003cstrong>Poor fit:\u003c/strong> stainless steel or nickel alloy walls, isolated pitting, cracks, areas crowded with nozzles and clips, or a request for an exact minimum thickness.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "How the signal becomes a thickness",
+      "html": "\u003cp>A coil carries a steady current that magnetises the steel below. When the current is cut, the sudden change drives eddy currents at the near surface of the wall. These currents spread inward and die away. As long as they are still travelling through steel, they decay in a steady pattern. Once they reach the far side, the decay becomes much quicker.\u003c/p>\u003cp>The instrument looks for the time of that change. A thicker wall gives a later change, a thinner wall an earlier one. Timing depends on wall thickness and also on the steel’s magnetic permeability and conductivity, which vary from plate to plate and with temperature.\u003c/p>\u003cp>Because the properties are seldom known, the usual output is relative. A sound area is chosen as 100 per cent and every other reading is stated against it. If the reference area is itself corroded, the whole map looks better than it should. Take an ultrasonic reading at the reference spot whenever it can be reached.\u003c/p>"
+    },
+    {
+      "heading": "The averaging area governs everything",
+      "html": "\u003cp>The magnetic field spreads as a cone beneath the probe. One reading represents a patch of wall, often called the footprint or averaging area. Eddyfi, a maker of the equipment, explains that this patch grows as the distance between probe and steel increases. That distance is the lift-off, and on an insulated vessel it is mostly insulation.\u003c/p>\u003cp>Damage larger than the patch is sized with fair accuracy. Damage smaller than it is blended with the sound metal around it. The arithmetic below shows the effect using a simple area average. Real field weighting is not uniform, so treat the figures as a guide to scale only.\u003c/p>\u003ctable>\u003ccaption>Example: 12 mm wall with a 6 mm deep loss (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Share of the footprint that is corroded\u003c/th>\u003cth>Average wall in the footprint\u003c/th>\u003cth>Loss the reading suggests\u003c/th>\u003cth>True loss at the deepest point\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>100%\u003c/td>\u003ctd>6.0 mm\u003c/td>\u003ctd>50%\u003c/td>\u003ctd>50%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>50%\u003c/td>\u003ctd>9.0 mm\u003c/td>\u003ctd>25%\u003c/td>\u003ctd>50%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>25%\u003c/td>\u003ctd>10.5 mm\u003c/td>\u003ctd>12.5%\u003c/td>\u003ctd>50%\u003c/td>\u003c/tr>\u003ctr>\u003ctd>5%\u003c/td>\u003ctd>11.7 mm\u003c/td>\u003ctd>2.5%\u003c/td>\u003ctd>50%\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The last row is a pit halfway through the wall that gives a reading most people would ignore. The software can apply a correction for undersizing when the damage appears as a clear local dip in closely spaced data. It cannot restore a pit that hardly shows in the first place.\u003c/p>"
+    },
+    {
+      "heading": "What changes the reading apart from corrosion",
+      "html": "\u003cp>Many shapes on a PEC map have nothing to do with metal loss. Mark them on the drawing before the survey so that nobody chases them later.\u003c/p>\u003ctable>\u003ccaption>False patterns and how to separate them\u003c/caption>\u003cthead>\u003ctr>\u003cth>Source\u003c/th>\u003cth>Effect on the map\u003c/th>\u003cth>How to check\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Nozzle, flange or manway close by\u003c/td>\u003ctd>Thicker or unstable readings in a ring\u003c/td>\u003ctd>Stay clear by about a footprint width; use another method there\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Insulation support ring or stiffener\u003c/td>\u003ctd>Straight band of apparent extra thickness\u003c/td>\u003ctd>Compare with the fabrication drawing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Plate change at a seam\u003c/td>\u003ctd>Step along the weld line\u003c/td>\u003ctd>Measure each plate against its own reference\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Galvanised or steel jacket\u003c/td>\u003ctd>Weaker or distorted signal\u003c/td>\u003ctd>Trial with the same jacket; ask for a suitable probe\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Uneven or crushed insulation\u003c/td>\u003ctd>Footprint changes from point to point\u003c/td>\u003ctd>Record lift-off at each location\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Wire mesh in the insulation\u003c/td>\u003ctd>Extra noise, sometimes a constant offset\u003c/td>\u003ctd>Check the insulation specification\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Probe movement or plant vibration\u003c/td>\u003ctd>Scattered repeat readings\u003c/td>\u003ctd>Hold still, repeat, reject poor signals\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Corrosion product under the jacket\u003c/td>\u003ctd>Lifts the jacket and adds distance\u003c/td>\u003ctd>Open a window at the bulge\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Thick rust can look like sound metal to the eye, but it is not read as full steel wall by PEC. It still adds lift-off, and scale that is magnetic can distort the signal. Confirm heavy scabbing with the insulation off.\u003c/p>"
+    },
+    {
+      "heading": "Laying out the survey",
+      "html": "\u003cp>Grid spacing should follow from the footprint, not from a round number. A practical rule is to space readings no wider than half the footprint in areas of concern, so that damage appears in more than one reading. Ask the operator what footprint applies to this probe at this lift-off, and have the answer written in the procedure.\u003c/p>\u003cp>Here is an example. A drum is 2.4 m in diameter and 6 m long, with 75 mm of insulation. The operator states a footprint of about 150 mm. A 75 mm grid over the entire shell would need roughly 100 positions round the circumference, since π × 2,400 ÷ 75 is 100.5, and 80 along the length. That is 8,000 readings, which is hard to justify.\u003c/p>\u003col>\u003cli>Pick zones where water can enter and collect: under nozzles, at support rings, along the bottom, near damaged cladding.\u003c/li>\u003cli>Survey those zones on the tight 75 mm grid.\u003c/li>\u003cli>Survey the remaining shell on a 300 mm grid, accepting in writing that only broad loss will be found there.\u003c/li>\u003cli>Mark the datum, rows and columns on the jacket and on the drawing.\u003c/li>\u003cli>Repeat at least one row at the start, middle and end of each shift to show drift.\u003c/li>\u003cli>Extend the tight grid around any low group until readings return to the surrounding level.\u003c/li>\u003c/ol>\u003cp>With a 300 mm grid, the shell needs about 25 by 20 positions, or 500 readings. Adding four zones of 1 m by 1 m on the tight grid gives about 4 × 14 × 14 = 784 more. The total is close to 1,300 instead of 8,000, and the effort is where the risk is.\u003c/p>"
+    },
+    {
+      "heading": "Proving it before relying on it",
+      "html": "\u003cp>ISO 20669 covers pulsed eddy current testing of ferromagnetic metallic components. Its published scope is in-service carbon and low-alloy steel, 3 mm to 65 mm thick, under coatings or insulation up to 200 mm. It excludes cracks and local pitting, and it sets no acceptance criteria. Name the edition in the scope and ask how the operator’s procedure meets it. A certificate for conventional eddy current testing of tubes does not by itself show experience with this technique.\u003c/p>\u003cp>Operators should be qualified for this method under the employer’s or a recognised certification scheme, with practice on insulated steel. Review a sample report from an earlier insulated vessel and look for the footprint statement, the rejected signals and the ultrasonic comparison.\u003c/p>\u003cp>A short site trial settles most doubts. Use a plate of similar steel with machined areas of known depth, placed under the same insulation and jacket. Then open one window on the vessel at a sound area and one at the lowest PEC reading, and compare both with ultrasonic values.\u003c/p>\u003cul>\u003cli>Write down the smallest damage that was reliably seen, giving diameter and depth together.\u003c/li>\u003cli>Write down the spread of ten repeat readings on one spot.\u003c/li>\u003cli>Agree what drop from the reference triggers insulation removal. The number should be larger than the spread and smaller than the loss that worries the inspector.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "From PEC result to action",
+      "html": "\u003cp>Treat the map as a sorting tool. A useful scheme has three groups, set for the vessel in question.\u003c/p>\u003ctable>\u003ccaption>Example: response bands for one vessel (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Reading against reference\u003c/th>\u003cth>Meaning\u003c/th>\u003cth>Next step\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>95% or more\u003c/td>\u003ctd>No broad loss seen\u003c/td>\u003ctd>Keep the record; rely on visual CUI checks for small damage\u003c/td>\u003c/tr>\u003ctr>\u003ctd>85% to 95%\u003c/td>\u003ctd>Possible loss, plate variation or geometry\u003c/td>\u003ctd>Repeat on a tighter grid; compare with the drawing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Below 85%\u003c/td>\u003ctd>Probable broad loss, or deeper loss over part of the footprint\u003c/td>\u003ctd>Remove insulation, clean, examine by eye and with ultrasonic readings\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Never enter a PEC average as the present minimum thickness in a remaining life calculation. The average is higher than the thinnest spot whenever loss is uneven. Use the ultrasonic or pit gauge value from the opened window.\u003c/p>\u003cp>PEC also cannot tell which side is corroded. A low area may be CUI outside or process corrosion inside. Once insulation is off, the outer surface gives the answer. If it is sound, the loss is internal and the internal inspection plan needs another look.\u003c/p>"
+    },
+    {
+      "heading": "Repeat surveys on a hot vessel",
+      "html": "\u003cp>PEC can be repeated at the same position to follow change over time, for example on a line of points above a hot bottom head. Comparing a spot with its own earlier reading removes most of the uncertainty about steel properties, provided position, lift-off and temperature are the same.\u003c/p>\u003cp>Permanent markers or a fixed frame are therefore worth fitting. A small trend is more believable when several neighbouring points move together. If only one point drops, check the probe position first. Send a sudden step at every point back to the operator, because a changed probe or setting is likelier than corrosion everywhere at once. Trends show change in average wall, so a deepening pit can still go unseen beneath a flat line.\u003c/p>"
+    },
+    {
+      "heading": "Whether it can stand in for an internal inspection",
+      "html": "\u003cp>Not on its own. An on-stream inspection has to give the inspector the information that an internal would have given for the damage expected. PEC contributes evidence on broad thinning. It adds nothing about cracks, linings, trays or scattered pits.\u003c/p>\u003cp>Combine it with ultrasonic readings at fixed points, an external visual inspection and any weld examination that the service calls for. The conditions that must be met are set out in the article on the \u003ca href=\"/operation/api-510-internal-vs-external-inspection-decision\">API 510 inspection decision\u003c/a>. For long, plain shells, long-range ultrasonic screening is another option, with different blind areas.\u003c/p>"
+    },
+    {
+      "heading": "What the report must contain",
+      "html": "\u003cul>\u003cli>Vessel, date, metal temperature, insulation type and thickness, jacket metal and thickness.\u003c/li>\u003cli>Instrument, probe, stated footprint at the working lift-off, and procedure number with revision.\u003c/li>\u003cli>Reference location and how its true thickness was obtained.\u003c/li>\u003cli>Grid drawing with datum, spacing, skipped positions and the reason for each.\u003c/li>\u003cli>Results as a percentage and, where a measured reference exists, as average wall.\u003c/li>\u003cli>Repeatability check and rejected signals.\u003c/li>\u003cli>Verification windows with the ultrasonic value next to the PEC value.\u003c/li>\u003cli>A plain statement of the smallest damage the survey could be expected to show.\u003c/li>\u003c/ul>\u003cp>The final item is the one most often missing, and it is the one the inspector needs. “No significant loss found” has meaning only beside the size of loss that would have been found.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can pulsed eddy current measure through insulation and cladding?",
+      "a": "Yes, on ferromagnetic steel, within the lift-off range of the probe. Thicker insulation widens the averaging area, and steel or galvanised jackets make the measurement harder than aluminium or stainless ones."
+    },
+    {
+      "q": "Does PEC give the minimum wall thickness?",
+      "a": "No. It gives an average over its footprint, usually as a percentage of a reference area. Minimum thickness needs ultrasonic readings or a pit gauge on the exposed surface."
+    },
+    {
+      "q": "Does PEC work on stainless steel vessels?",
+      "a": "The common technique is made for ferromagnetic steel, so austenitic stainless vessels need another method. A thin stainless jacket over a carbon steel vessel is a different matter and can often be tested through."
+    },
+    {
+      "q": "Will PEC find pitting under insulation?",
+      "a": "Only when the pits are clustered or wide enough to lower the average. A single small deep pit can be hidden completely."
+    },
+    {
+      "q": "Can PEC detect cracks?",
+      "a": "Not in this use. It responds to average metal thickness beneath the probe. Cracks need surface methods or angle-beam ultrasonics."
+    },
+    {
+      "q": "Does the vessel have to be shut down?",
+      "a": "No. The probe works from outside the jacket. Surface temperature, vibration, access and the site’s rules for electrical equipment still have to be checked."
+    }
+  ],
+  "related": [
+    "/operation/api-510-internal-vs-external-inspection-decision",
+    "/operation/corrosion-monitoring-locations-cml-selection-guide"
+  ],
+  "references": [
+    {
+      "label": "ISO 20669:2017, Pulsed eddy current testing of ferromagnetic metallic components",
+      "url": "https://www.iso.org/standard/68784.html"
+    },
+    {
+      "label": "Eddyfi Technologies, Mitigating defect undersizing in pulsed eddy current inspection",
+      "url": "https://blog.eddyfi.com/en/mitigating-defect-undersizing-in-pulsed-eddy-current-inspection"
+    },
+    {
+      "label": "Morozov, Dobie and Gachagan (2017), Assessment of corrosion under insulation and engineered temporary wraps using pulsed eddy-current techniques",
+      "url": "https://strathprints.strath.ac.uk/id/eprint/65173"
+    },
+    {
+      "label": "API 510, Pressure Vessel Inspection Code, 9th edition 2006 (public copy)",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+    }
+  ],
+  "modified": "2026-12-25"
+};
 
 export const metadata: Metadata = {
-  title: "On-Stream Vessel Inspection With Pulsed Eddy Current: Where It Actually Works",
-  description: "On-Stream Vessel Inspection With Pulsed Eddy Current explained for API 510 inspectors — covering pulsed eddy current, common pitfalls, and the data your au...",
-  keywords: ["pulsed eddy current","PEC vessel","on-stream inspection PEC","CUI PEC"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://pressure-vessel-ndt.vercel.app/operation/on-stream-inspection-with-pulsed-eddy-current" },
-  openGraph: {
-    title: "On-Stream Vessel Inspection With Pulsed Eddy Current: Where It Actually Works",
-    description: "On-Stream Vessel Inspection With Pulsed Eddy Current explained for API 510 inspectors — covering pulsed eddy current, common pitfalls, and the data your au...",
-    type: 'article',
-    url: "https://pressure-vessel-ndt.vercel.app/operation/on-stream-inspection-with-pulsed-eddy-current",
-    siteName: "Pressure Vessel NDT",
-    locale: 'en_US',
-    publishedTime: "2025-08-23T00:00:00.000Z",
-    modifiedTime: "2025-08-23T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://pressure-vessel-ndt.vercel.app/operation/on-stream-inspection-with-pulsed-eddy-current", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "On-Stream Vessel Inspection With Pulsed Eddy Current: Where It Actually Works",
-  "description": "On-Stream Vessel Inspection With Pulsed Eddy Current explained for API 510 inspectors — covering pulsed eddy current, common pitfalls, and the data your au...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://pressure-vessel-ndt.vercel.app"
-  },
-  "datePublished": "2025-08-23T00:00:00.000Z",
-  "dateModified": "2025-08-23T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://pressure-vessel-ndt.vercel.app/operation/on-stream-inspection-with-pulsed-eddy-current"
-  },
-  "keywords": "pulsed eddy current, PEC vessel, on-stream inspection PEC, CUI PEC"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/operation" className="hover:underline">operation</a>
-        <span> / </span>
-        <span>On-Stream Vessel Inspection With Pulsed Eddy Current: Where It Actually Works</span>
-      </nav>
-      <h1>On-Stream Vessel Inspection With Pulsed Eddy Current: Where It Actually Works</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions API 510 inspectors, fixed-equipment engineers, OEM QA leads need to make when working on pressure vessel inspection. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of pulsed eddy current that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any API 510 inspectors how often pulsed eddy current drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most pulsed eddy current programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Thickness work</th><td>Who confirms that the new measurements can be compared with earlier records?</td></tr><tr><th>Weld examination</th><td>What evidence will show the actual coverage and any limitation?</td></tr><tr><th>Repair support</th><td>Who accepts the repair package and determines subsequent operating decisions?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to pulsed eddy current usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible pulsed eddy current report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of pulsed eddy current should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize pulsed eddy current in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/consulting/ndt-consulting-level-iii" rel="noopener">Atlantis NDT's ndt consulting fort saskatchewan resource</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/digital-twin-roadmap-oil-gas-companies-asset-integrity" rel="noopener">the digital twin roadmap for oil & gas asset integrity</a> to align their practice with what is already published in the wider community.</p><h3>How pulsed eddy current fits into the bigger picture</h3>
-<p>It is easy to study pulsed eddy current as an isolated subject — most courses do exactly that — but the engineering value only appears when you place pulsed eddy current alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nrc.gov/reactors/operating/ops-experience.html" rel="noopener nofollow">NRC operating experience reports</a> to align their practice with what is already published in the wider community. For most API 510 inspectors the question is not "what is pulsed eddy current?" but "where does pulsed eddy current sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in pulsed eddy current, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on PEC vessel</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>CUI PEC engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in pulsed eddy current usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How PEC vessel fits into the bigger picture</h3>
-<p>It is easy to study PEC vessel as an isolated subject — most courses do exactly that — but the engineering value only appears when you place PEC vessel alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nrc.gov/reactors/operating/ops-experience.html" rel="noopener nofollow">NRC operating experience reports</a> to align their practice with what is already published in the wider community. For most API 510 inspectors the question is not "what is PEC vessel?" but "where does PEC vessel sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in PEC vessel, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on Pressure Vessel NDT</h2>
-<ul>
-<li><a href="/operation/api-510-internal-vs-external-inspection-decision">API 510 Internal vs External Inspection: Choosing the Right Approach</a></li>
-<li><a href="/operation/asme-section-viii-fabrication-ndt-requirements-walkthrough">ASME Section VIII Fabrication NDT Requirements: A Walkthrough</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

@@ -23,19 +23,19 @@ export const site = {
       "label": "Corrosion Types"
     },
     {
-      "href": "/types/pitting",
+      "href": "/types",
       "label": "Pitting Corrosion Detection"
     },
     {
-      "href": "/types/cui",
+      "href": "/management/cui-inspection-strategy-when-to-strip-insulation",
       "label": "Corrosion Under Insulation (CUI)"
     },
     {
-      "href": "/types/scc",
+      "href": "/management/msl-stress-corrosion-cracking-austenitic-stainless",
       "label": "Stress Corrosion Cracking (SCC)"
     },
     {
-      "href": "/types/erosion",
+      "href": "/management/erosion-corrosion-vs-flow-accelerated-corrosion",
       "label": "Erosion-Corrosion"
     }
   ],

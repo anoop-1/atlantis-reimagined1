@@ -117,7 +117,7 @@ export default function ArticlePage() {
 <h2>Related on NDT Training Academy</h2>
 <ul>
 <li><a href="/curriculum/designing-a-level-ii-ut-course-syllabus">Designing a Level II UT Course Syllabus That Actually Prepares Students</a></li>
-<li><a href="/curriculum/practical-vs-theory-hours-snt-tc-1a-vs-cp-189">Practical vs Theory Hours: SNT-TC-1A vs CP-189</a></li>
+<li><a href="/curriculum/scheduling-and-tracking-on-the-job-training-hours">Practical vs Theory Hours: SNT-TC-1A vs CP-189</a></li>
 </ul>
 ` }} />
     </article>

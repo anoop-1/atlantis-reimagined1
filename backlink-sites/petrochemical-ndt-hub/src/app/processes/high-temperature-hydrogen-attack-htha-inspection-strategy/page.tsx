@@ -127,7 +127,7 @@ export default function ArticlePage() {
 
 <h2>Related on Petrochemical NDT Hub</h2>
 <ul>
-<li><a href="/processes/fcc-unit-inspection-priority-equipment-and-damage-mechanisms">FCC Unit Inspection: Priority Equipment and Damage Mechanisms</a></li>
+<li><a href="/processes/coker-drum-inspection-program-bulge-and-crack">FCC Unit Inspection: Priority Equipment and Damage Mechanisms</a></li>
 <li><a href="/processes/amine-unit-corrosion-monitoring-and-ut-strategies">Amine Unit Corrosion Monitoring: UT Strategies and CML Selection</a></li>
 </ul>
 ` }} />
