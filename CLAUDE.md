@@ -5179,3 +5179,32 @@ ERP 79 (US states, Canada, Europe, China/Mexico/Chile/Peru, 24 guides, 12 app x 
 
 ### 110.5 Checkpoints
 Weekly per product (GA4 key events). 2027-01-08: indexing of the 223 URLs. 2027-01-25: impressions and enquiries by product vs 110.1.
+
+---
+
+## 111. All weak pages: rounds 1–7 (637 rebuilt pages live), client strip, source-check procedure — 2026-12-25 to 2026-12-30
+
+Owner, 2026-12-25: "upgrading all weak pages not just 9-10 or 20, all of them"; "need to improve CTR, Ranking and position in all those products & services"; "we're need highest quality content"; paused 08:23 UTC, resumed 2026-12-30 ("continue").
+
+### 111.1 What shipped
+- Master list `scripts/weak-product-refine/all-weak-pages.json` (3,858 pages). Rounds 1–4 live 2026-12-25 (372 pages, main 7ba2168c73); rounds 5–6 + client strip live 2026-12-30 (184 pages, main 0403e33221); round 7 live 2026-12-30 (76 pages, main 4c59b9e9e1). Every release: 8,451 sitemap URLs, 0 failures, preflight 17/17, pricing, claims and RBI/FFS gates PASS on dist, headless check at 1366/390, live check of every changed URL, IndexNow, sitemap resubmitted.
+- Enquiry form on ~460 more pages (`lead-variant-2026-11.mjs`: software comparisons, API inspection guides, inspection articles, API 1104).
+- **Client strip (owner 2026-12-25; replaces the 2026-10-12 "no client names" rule):** `src/data/client-logos.json` is the only list of clients that may be named (AST SpaceMobile, QatarEnergy, QatarEnergy LNG, TÜV Rheinland, Metro Steel USA with logos; Hytech-Pommec, Wayne Brothers, Zenha Group as text until logo files arrive). `SectorsServed.tsx` moving strip on `/` and `/consulting` (crawler copy in `money-pages-2026-10.mjs`). `ClientReviews.tsx` renders nothing while `client-reviews.json` is empty; an entry needs quote, person, company, source and permission. Never write or paraphrase a review; no rating markup. Training clients are not described as inspection clients. Jamestribe and Marbro are not on the site: full names not confirmed.
+- **Digital twin (owner 2026-12-25):** it calculates corrosion rate and a remaining life assessment from the inputs the user enters; copy says the result depends on those inputs and the owner's inspector or engineer reviews it and sets the interval. Never RBI, FFS or interval-setting; never transferred to the ERP. Import: CSV only (no Excel, REST or PDF claims for the twin).
+
+### 111.2 Procedure (scripts/weak-product-refine/: BRIEF.md, REVIEW.md, SOURCECHECK.md, CTR.md)
+- Writers (6 pages each, no web) → separate reviewers with a web budget (12 searches, 4 fetches each) → cross-check → build → gates → browser check → publish. A record is built only when `reviewed` is set.
+- Round 5's first review had no web access; its `reviewed` flags were cleared and every page re-checked. **A review without opened or search-confirmed sources is not a review.** Reviewers delete unconfirmed local facts (plants, owners, capacities, regulator names, rule numbers, dates) and replace `sources` with URLs they opened or a search returned.
+- Web budgets are shared: about 1,000 searches a turn across all agents, about 100 fetches an hour. Up to 15 reviewers at once worked. The weekly usage limit stopped one batch of writers on 2026-12-30; restart them after the reset, they finish existing drafts.
+- Before a build: remove any `editorial-page-upgrades.json` entry whose page now has a reviewed record (build error "is also generated").
+- RBI/FFS gate: write "Atlantis does not perform fitness-for-service or remaining-life assessments; the operator's engineer does" (negation first). "…is done by the operator's engineer, not by Atlantis" and "The latest we could confirm is … API 579-1/ASME FFS-1" both fail.
+- Held: `/ndt-erp-integration-matrix` (interactive page), `/digital-twin-myanmar` (sanctions), `/ndt-consulting-north-carolina` (state skipped), `/digital-twin-readiness-quiz` (interactive). Five round-7 pages wait for a second confirmed source.
+
+### 111.3 Baseline (GSC 28 days to 2026-12-22, clicks / CTR / position)
+training 2,010 / 1.46% / 15.1 · inspection 1,043 / 0.67% / 19.3 · practical 268 / 3.30% / 16.5 · consulting 245 / 0.87% / 16.9 · RBI 69 / 0.59% / 19.5 · 3D 72 / 0.63% / 20.5 · ERP 65 / 0.34% / 21.1 · digital twin 39 / 0.47% / 16.8 · reporting 15 / 0.36% / 18.3 · report validation 13 / 0.37% / 14.8. Enquiries 24 Nov–21 Dec: training 44, Practical NDT 30, inspection 26, Level III 10, digital twin 7, ERP 3.
+
+### 111.4 Open (owner)
+Full names of Jamestribe and Marbro; logo files for Hytech-Pommec, Wayne Brothers, Zenha Group; real reviews from 5–6 clients; whether the ERP has an offline field app (`erp-decision.json` and `erp-apps/ndt-reports.json` say so, page copy avoids it); whether the ERP calculates corrosion rate; `/digital-twin-reporting` still says Excel uploads and REST integrations; `/zertify-alternatives` says AgileNDT can run on the customer's servers (unconfirmed).
+
+### 111.5 Checkpoint
+2027-01-13 and 2027-01-27: clicks, CTR and position per product vs 111.3; weekly enquiries per product.
