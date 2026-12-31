@@ -50,6 +50,7 @@ import { CTR_WAVE12_OVERRIDES, assertWave12 } from './ctr-wave12-overrides.mjs';
 import { CTR_WAVE13_OVERRIDES, assertWave13 } from './ctr-wave13-overrides.mjs';
 import { CTR_WAVE18_OVERRIDES, assertWave18 } from './ctr-wave18-overrides.mjs'; // 2026-11-07 primary-product CTR from 90-day GSC queries (CLAUDE.md §70)
 import { CTR_WAVE19_OVERRIDES, assertWave19 } from './ctr-wave19-overrides.mjs'; // 2026-11-17 US inspection hubs + long training/code titles, from the first API pull (CLAUDE.md §78)
+import { CTR_WAVE21_OVERRIDES, assertWave21 } from './ctr-wave21-overrides.mjs'; // 2026-12-31 low-CTR page-one pages
 import { CTR_WAVE20_OVERRIDES, assertWave20 } from './ctr-wave20-overrides.mjs'; // 2026-11-30 US short-query CTR gaps + national UT/MT/API service owners (CLAUDE.md §91)
 import { CTR_WAVE17_OVERRIDES, assertWave17 } from './ctr-wave17-overrides.mjs'; // 2026-10-26 North American competitor keywords (CLAUDE.md §64)
 import { CTR_WAVE16_OVERRIDES, assertWave16 } from './ctr-wave16-overrides.mjs'; // 2026-10-18 competitor-teardown snippets (five workstream files)
@@ -13157,6 +13158,7 @@ routes.push(apiGuideHubRoute());
   console.log(`🎯 CTR wave 17 (NA competitor keywords, 2026-10-26): ${assertWave17()} overrides`);
   console.log(`🎯 CTR wave 18 (primary products, 2026-11-07): ${assertWave18()} overrides`);
   console.log(`🎯 CTR wave 19 (US inspection hubs + long titles, 2026-11-17): ${assertWave19()} overrides`);
+  console.log(`🎯 CTR wave 21 (low-CTR page-one, 2026-12-31): ${assertWave21()} overrides`);
   console.log(`🎯 CTR wave 20 (US short-query CTR, 2026-11-30): ${assertWave20()} overrides`);
   console.log(`🎯 CTR wave 16 (competitor teardown, 2026-10-18): ${assertWave16()} overrides`);
   assertWave15(); // 2026-10-17 ERP/software: geometry, no numerals, React copies in sync
@@ -14242,6 +14244,7 @@ assertNas410CityClean(BUILT_PATHS); // 2026-11-23 §85: explanation only, page l
 assertWave17(BUILT_PATHS); // 2026-10-26: every wave 17 path is a built page
 assertWave18(BUILT_PATHS); // 2026-11-07: every wave 18 path is a built page
 assertWave19(BUILT_PATHS); // 2026-11-17: every wave 19 path is a built page
+assertWave21(BUILT_PATHS);
 assertWave20(BUILT_PATHS); // 2026-11-30: every wave 20 path is a built page
 assertNaKeywordDepthClean(BUILT_PATHS); // 2026-10-26 §64: competitor-keyword sections pass the content rules, link only to built pages
 assertIntentRoutesClean(BUILT_PATHS); // 2026-10-24: every routing destination is built
@@ -14274,6 +14277,7 @@ assertTrafficClean(BUILT_PATHS); // 2026-10-18 traffic: FAQ-rebuild paths are bu
 const AUTHORED_GEOMETRY_WAVES = [
   CTR_WAVE7_OVERRIDES, CTR_WAVE8_OVERRIDES, CTR_WAVE9_OVERRIDES, CTR_WAVE10_OVERRIDES,
   CTR_WAVE11_OVERRIDES, CTR_WAVE12_OVERRIDES, CTR_WAVE13_OVERRIDES,
+  CTR_WAVE21_OVERRIDES,
   CTR_WAVE20_OVERRIDES,
   CTR_WAVE19_OVERRIDES,
   CTR_WAVE18_OVERRIDES,
@@ -14349,7 +14353,7 @@ routes.forEach(route => {
     // Wave 15 (2026-10-17, ERP/software paths only) outranks wave 14 (2026-10-17, non-software ranking release); see ctr-wave15/14-overrides.mjs.
     // Wave 17 (2026-10-26, NA competitor keywords) is the newest layer; see ctr-wave17-overrides.mjs.
     // Wave 18 (2026-11-07, primary products from 90-day GSC queries) is the newest layer; see ctr-wave18-overrides.mjs.
-    const w11 = CTR_WAVE20_OVERRIDES[route.path] || CTR_WAVE19_OVERRIDES[route.path] || CTR_WAVE18_OVERRIDES[route.path] || CTR_WAVE17_OVERRIDES[route.path] || CTR_WAVE16_OVERRIDES[route.path] || CTR_WAVE15_OVERRIDES[route.path] || CTR_WAVE14_OVERRIDES[route.path] || CTR_WAVE13_OVERRIDES[route.path] || CTR_WAVE12_OVERRIDES[route.path] || CTR_WAVE11_OVERRIDES[route.path];
+    const w11 = CTR_WAVE21_OVERRIDES[route.path] || CTR_WAVE20_OVERRIDES[route.path] || CTR_WAVE19_OVERRIDES[route.path] || CTR_WAVE18_OVERRIDES[route.path] || CTR_WAVE17_OVERRIDES[route.path] || CTR_WAVE16_OVERRIDES[route.path] || CTR_WAVE15_OVERRIDES[route.path] || CTR_WAVE14_OVERRIDES[route.path] || CTR_WAVE13_OVERRIDES[route.path] || CTR_WAVE12_OVERRIDES[route.path] || CTR_WAVE11_OVERRIDES[route.path];
     const w10 = w11 || CTR_WAVE10_OVERRIDES[route.path];
     if (w10) wave10Applied++;
     const w9 = w10 || CTR_WAVE9_OVERRIDES[route.path];

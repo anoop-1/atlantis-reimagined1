@@ -1,8 +1,8 @@
 {
   "path": "/blog/asme-b31-1-power-piping-code-explained",
   "kind": "guide",
-  "title": "ASME B31.1 Power Piping Code Explained",
-  "description": "ASME B31.1 explained: what power piping it covers, boiler external piping vs non-BEP, design, welding, examination by weld type, and the pressure test.",
+  "title": "ASME B31.1 Power Piping Code: Scope, Welds and Testing",
+  "description": "ASME B31.1 power piping code: what it covers, boiler external vs non-BEP piping, wall thickness, welding and heat treatment, weld exams and pressure test.",
   "h1": "ASME B31.1 Power Piping Code Explained: Scope, Design, Welding, Examination and Testing",
   "sources": [
     "https://www.asme.org/codes-standards/find-codes-standards/b31-1-power-piping",

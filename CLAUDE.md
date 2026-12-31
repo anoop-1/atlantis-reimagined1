@@ -4672,6 +4672,10 @@ Owner, 2026-12-07: "we need a perfect balance of CTR & position, position always
 
 ---
 
+**From 2026-12-31 the Monday run follows §112** (keyword discovery, retitles and publishing).
+
+---
+
 ## 94. CTR plan in practice: 12 weak product/service pages, 8 duplicate merges, clean-CTR report — 2026-12-07
 
 Owner, 2026-12-07 (after §93): "go on ahead and try to fullfill the plan, based on assumptions and improve the words and upgrade the site for good." Assumptions stated to the owner before building: the daily page-upgrade, report-validation and API/CWI runs were switched off on 3 Dec (last runs hit the usage limit) and stay off, this session does that work; the Monday city run stays as it is; RBI/RV runs are not redirected (workstream 5 moot); merges only where the merge rule is clear.
@@ -5208,3 +5212,20 @@ Full names of Jamestribe and Marbro; logo files for Hytech-Pommec, Wayne Brother
 
 ### 111.5 Checkpoint
 2027-01-13 and 2027-01-27: clicks, CTR and position per product vs 111.3; weekly enquiries per product.
+
+---
+
+## 112. Weekly keyword discovery, CTR retitles (wave 21) and the new Monday procedure — 2026-12-31
+
+Owner, 2026-12-31: every Monday analyse all new Search Console queries, add new keywords, add strategic technical content across North America for all products and services with growth every week; research beyond Search Console with competitor analysis; CTR too low, wants above 8%. Sonnet 5.6 only for threads and subagents.
+
+Measured 1-28 Dec: site CTR 1.09% (6,465 clicks, 590,949 impressions). Pages at position 3-5 get 2.15%, templates and tools 3.83%, the homepage (brand) 8.4%. 8% site-wide is not reachable; 1.5-2% over 8-12 weeks is the realistic aim.
+
+**Monday run (every week):**
+1. `money-keywords/report.py`, `seo-trends-pull.py`, then `money-keywords/discover.py --add 40` (writes `reports/keyword-discovery/`, adds keywords to `keywords.json`).
+2. Competitor research (web search only) on the biggest new query groups.
+3. Send the week's clusters to the thread "Build North America SEO authority" (`/mnt/project-files/seo-drafts/keywords/`), which writes the pages. One writer per page; never both threads.
+4. Retitle up to 60 page-one pages with 600+ impressions and under 1.5% CTR (record title/description where a page-upgrade record exists, else `src/data/ctr-wave21/`). Verify the built `<title>`, run all gates, publish only if all pass.
+5. Report CTR site-wide and by page type, keywords added, pages retitled, pages shipped, money-keyword movement.
+
+**Shipped 2026-12-31:** 120 keywords (185 tracked); 63 titles and descriptions (43 records, 20 wave 21). Competitor notes: `/mnt/project-files/seo-drafts/keywords/competitors-*.md`.
