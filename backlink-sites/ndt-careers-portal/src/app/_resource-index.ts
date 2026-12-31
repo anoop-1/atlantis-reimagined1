@@ -42,12 +42,12 @@ export const resources = [
   },
   {
     "href": "/paths/interviewing-for-an-ndt-supervisor-role",
-    "title": "Interviewing for an NDT Supervisor Role: What the Hiring Manager Looks For",
+    "title": "Preparing for an NDT supervisor interview",
     "group": "Subject resources"
   },
   {
     "href": "/paths/ndt-resume-templates-that-actually-pass-screening",
-    "title": "Mid-Career Pivot from Field NDT to NDT Software",
+    "title": "An NDT resume layout that a screener can check quickly",
     "group": "Subject resources"
   },
   {
@@ -92,7 +92,7 @@ export const resources = [
   },
   {
     "href": "/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle",
-    "title": "Offshore vs Onshore NDT Careers: Financial and Lifestyle Trade-Offs",
+    "title": "Offshore or onshore NDT work: how to compare them",
     "group": "Subject resources"
   },
   {
@@ -107,12 +107,12 @@ export const resources = [
   },
   {
     "href": "/paths/transitioning-from-welder-to-ndt-inspector",
-    "title": "Transitioning From Welder to NDT Inspector: A Practical Roadmap",
+    "title": "Moving from welding into NDT inspection",
     "group": "Subject resources"
   },
   {
     "href": "/paths/visa-and-relocation-for-international-ndt-work",
-    "title": "Visa and Relocation Pathways for International NDT Work",
+    "title": "Visas and relocation for NDT work in another country",
     "group": "Subject resources"
   },
   {

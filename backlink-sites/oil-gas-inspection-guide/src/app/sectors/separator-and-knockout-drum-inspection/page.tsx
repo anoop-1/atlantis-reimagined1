@@ -1,128 +1,114 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "oil-gas-inspection-guide",
+  "path": "/sectors/separator-and-knockout-drum-inspection",
+  "title": "Oilfield Separator and Knockout Drum Inspection Plan",
+  "description": "Plan a separator or knockout drum inspection: damage zones by phase, on-stream thickness points, internal checks, a worked wall calculation and report contents.",
+  "h1": "Inspecting separators and knockout drums: an outage plan",
+  "summary": "Plan the inspection by liquid level, not by vessel length. In a production separator the water leg, the inlet impact area, the liquid interfaces and the small bottom nozzles hold most of the damage. Measure them on stream first, then open the vessel to check weirs, lining, fire tubes and welds that outside readings cannot reach.",
+  "offer": "inspection",
+  "handoff": "Get outside help when wet sour service calls for crack testing, when on-stream readings show local loss, or when the data plate is missing. Supply the data report, internals drawing, coating history, water chemistry and past readings. Blisters, cracks and areas under the minimum wall go to the owner’s engineer.",
+  "sections": [
+    {
+      "heading": "Start with the liquid levels, not the shell drawing",
+      "html": "\u003cp>An integrity engineer preparing a separator outage usually has a vessel drawing with evenly spaced thickness points on it. That pattern suits a vessel full of one fluid. A three-phase separator is really three environments stacked in one shell, so the points should follow the phases.\u003c/p>\u003ctable>\u003ccaption>Damage zones in a horizontal three-phase separator\u003c/caption>\u003cthead>\u003ctr>\u003cth>Zone\u003c/th>\u003cth>Typical attack\u003c/th>\u003cth>First technique\u003c/th>\u003cth>Second look when opened\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Gas space, top\u003c/td>\u003ctd>Condensing water with CO2 or H2S\u003c/td>\u003ctd>Spot ultrasonics along the top line\u003c/td>\u003ctd>Visual of shell and mist pad supports\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Inlet and impact plate\u003c/td>\u003ctd>Sand cutting, dent or lost plate\u003c/td>\u003ctd>Close-pitch scan opposite the inlet\u003c/td>\u003ctd>Visual, plate thickness\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Oil and water interface\u003c/td>\u003ctd>Banded pitting, lining edge failure\u003c/td>\u003ctd>Vertical strip scans\u003c/td>\u003ctd>Pit depth, holiday test\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Water leg, bottom\u003c/td>\u003ctd>Pits under sand and scale, bacteria\u003c/td>\u003ctd>Area scan between supports\u003c/td>\u003ctd>Clean, visual, pit gauge\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Weir and downstream bucket\u003c/td>\u003ctd>Hole in weir, crevice loss at the weld\u003c/td>\u003ctd>None that is dependable from outside\u003c/td>\u003ctd>Visual and surface crack testing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Bottom nozzles and drains\u003c/td>\u003ctd>Erosion, dead-leg corrosion\u003c/td>\u003ctd>Ultrasonics at four sides\u003c/td>\u003ctd>Boroscope or light down the bore\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Ask operations for normal level settings and for last year’s actual levels. If the interface controller was moved, the worst band has moved with it.\u003c/p>"
+    },
+    {
+      "heading": "Separator, treater, scrubber or knockout drum?",
+      "html": "\u003cp>Names vary between companies, so go by duty.\u003c/p>\u003cul>\u003cli>\u003cstrong>Two-phase separator:\u003c/strong> splits gas from liquid. Damage is mostly at the inlet and along the bottom.\u003c/li>\u003cli>\u003cstrong>Three-phase separator:\u003c/strong> also splits water from oil over a weir. The water section governs its life.\u003c/li>\u003cli>\u003cstrong>Heater treater:\u003c/strong> adds a fire tube to break emulsion. The fire tube runs in brine, scales up, overheats and can sag or crack.\u003c/li>\u003cli>\u003cstrong>Gas scrubber or suction drum:\u003c/strong> protects a compressor from liquid. It stays mostly dry, so attack collects at the drain and at the mist eliminator.\u003c/li>\u003cli>\u003cstrong>Flare knockout drum:\u003c/strong> catches liquid before the flare tip. It runs near atmospheric pressure, is often forgotten, and may hold sour water for months.\u003c/li>\u003c/ul>\u003cp>The last one causes trouble because low operating pressure is taken to mean low risk. Its job is to stay available for the largest relief event the site can produce. A plugged drain, a failed level alarm or a sagging inlet line with a pocket of liquid can matter more than its wall.\u003c/p>"
+    },
+    {
+      "heading": "What eats the wall: four mechanisms to rule in or out",
+      "html": "\u003cp>\u003cstrong>Carbon dioxide corrosion.\u003c/strong> CO2 dissolves in water and makes a weak acid. It attacks bare steel wherever water wets it, and faster where flow strips the scale.\u003c/p>\u003cp>\u003cstrong>Deposits and bacteria.\u003c/strong> Sand banks shelter the steel from inhibitor. Pits below them are round, deep and close together, with sound metal nearby.\u003c/p>\u003cp>\u003cstrong>Erosion.\u003c/strong> Sand carried with gas thins the plate facing the inlet, the outlet elbows and dump valves. New wells and wells after fracturing deserve early checks.\u003c/p>\u003cp>\u003cstrong>Wet H2S damage.\u003c/strong> Hydrogen enters steel in sour water. It may form blisters or stepwise cracks inside the plate, or cracks at hard welds. Thickness may be unchanged while cracks grow.\u003c/p>\u003cp>Oxygen is a fifth cause where vapour recovery or a truck unloading line lets air in. Rusty red scale in a vessel that should hold black iron sulphide is a clue. Black deposits carry their own danger: dry iron sulphide can heat and ignite when air reaches it, so keep it wet during entry and disposal.\u003c/p>"
+    },
+    {
+      "heading": "On-stream survey before anyone orders a manway gasket",
+      "html": "\u003cp>Most separators are insulated or painted, warm and easy to reach, so a good external survey is possible weeks ahead of the shutdown. It tells you whether the outage needs a welder.\u003c/p>\u003col>\u003cli>Fix the reference: distances from the inlet head seam, clock position looking from the inlet end.\u003c/li>\u003cli>Lay a grid on the bottom third of the water section, between the saddles. A square of 2 in or less finds banded loss; wide spots do not.\u003c/li>\u003cli>Run vertical strips across the interface band on both sides.\u003c/li>\u003cli>Read both heads, giving extra attention to the knuckle, which may have been thinned in forming when new.\u003c/li>\u003cli>Read each nozzle neck at four sides, drains first.\u003c/li>\u003cli>Look under insulation at supports and nozzles for outside corrosion, above all on vessels that cycle through dew point.\u003c/li>\u003c/ol>\u003cp>Surface temperature matters. Sound travels more slowly in hot steel, so a gauge set on a cold block reads thick. Calibrate at a similar temperature or apply a written correction, and use a couplant rated for the heat.\u003c/p>\u003cp>Bottom solids do not usually stop an outside reading, since the back wall is still a steel boundary. A disbonded lining does not show either. Outside ultrasonics reports metal, not coating condition.\u003c/p>"
+    },
+    {
+      "heading": "Worked example: is the bottom pit acceptable today?",
+      "html": "\u003cp>The figures are illustrative and the allowable stress is assumed. The usual thin-shell formula for hoop stress in ASME Section VIII Division 1 is t = PR ÷ (SE − 0.6P).\u003c/p>\u003cul>\u003cli>Design pressure P: 1,440 psi. Inside radius R: 24 in.\u003c/li>\u003cli>Allowable stress S: 20,000 psi. Joint efficiency E: 1.0.\u003c/li>\u003cli>Required wall: 1,440 × 24 ÷ (20,000 − 864) = 34,560 ÷ 19,136 = 1.806 in.\u003c/li>\u003c/ul>\u003ctable>\u003ccaption>Remaining life at two places after nine years, original wall 2.125 in\u003c/caption>\u003cthead>\u003ctr>\u003cth>Place\u003c/th>\u003cth>Measured (in)\u003c/th>\u003cth>Lost (in)\u003c/th>\u003cth>Rate (in/yr)\u003c/th>\u003cth>Metal left above 1.806 in\u003c/th>\u003cth>Years left\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>General shell\u003c/td>\u003ctd>2.010\u003c/td>\u003ctd>0.115\u003c/td>\u003ctd>0.0128\u003c/td>\u003ctd>0.204\u003c/td>\u003ctd>15.9\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Pit in water leg\u003c/td>\u003ctd>1.860\u003c/td>\u003ctd>0.265\u003c/td>\u003ctd>0.0294\u003c/td>\u003ctd>0.054\u003c/td>\u003ctd>1.8\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Averaging the two would hide the answer. The shell looks good for well over a decade, while the pit reaches the limit in under two years. Corroded radius, static liquid head and external loads are left out here, and a real calculation has to include them.\u003c/p>\u003cp>A single small pit is not judged like a thin plate. API 510 has rules for averaging local loss and for scattered pits, and API 579-1 goes further. Applying them is a job for the authorised inspector and the owner’s engineer, who need pit size, depth and spacing. Give them a sketch, not just the lowest number.\u003c/p>"
+    },
+    {
+      "heading": "Opening the vessel: order of work inside",
+      "html": "\u003cp>Cleaning decides how much you will learn. A wash that leaves scale in place gives an inspection of scale. Ask for the bottom of the water section, the weir base and the inlet zone to be taken to bare metal or sound lining.\u003c/p>\u003col>\u003cli>Before entry, compare the level bridle and nozzle positions with the drawing.\u003c/li>\u003cli>Enter only under the site confined space permit, with isolation proven and gas tests running.\u003c/li>\u003cli>Take wide photos before touching anything. Deposits show where flow was dead.\u003c/li>\u003cli>Check the inlet device and its welds. A plate lying on the floor explains many separation complaints.\u003c/li>\u003cli>Inspect the weir, its seal weld and both corners.\u003c/li>\u003cli>Remove or look behind mist pads and vane packs. Check bolting and support rings.\u003c/li>\u003cli>Test the lining for breaks. Mark, count and size them.\u003c/li>\u003cli>Look at the gas and liquid outlets and vortex breakers.\u003c/li>\u003c/ol>\u003cp>Sacrificial anodes, where fitted, should be measured or weighed. An untouched anode is not good news. It may mean the electrical connection has failed and the shell has been doing the work.\u003c/p>"
+    },
+    {
+      "heading": "Crack testing in wet sour service",
+      "html": "\u003cp>Visual inspection will not find tight cracks. If water with H2S is present, plan surface crack testing of selected internal welds. Wet fluorescent magnetic particle testing is the normal choice on carbon steel. It needs a clean, near-white surface, and any lining over the weld has to come off first.\u003c/p>\u003cp>Pick welds with a reason: inlet nozzle, manway, weir attachment, repair welds, and any seam not heat treated after welding. Then add shear-wave or phased array ultrasonics where depth is needed, or where cracks inside the plate are suspected. Straight-beam scanning shows blisters and flat laminations as an early echo at part depth. A plate that suddenly \"measures\" half its thickness may be laminated rather than corroded.\u003c/p>\u003cp>Grinding to see whether a crack disappears changes the evidence. Record its length and position, then grind only with approval and with a depth limit agreed. Weld repair in sour service usually brings hardness limits and heat treatment questions, so a repair plan has to come before the welder.\u003c/p>"
+    },
+    {
+      "heading": "Pressure relief, gauges and attached pipe",
+      "html": "\u003cp>The shell is one part of the envelope. A sound vessel with a relief valve plugged by paraffin is not safe. Include these on the same outage list:\u003c/p>\u003cul>\u003cli>Relief valve: tag, set pressure, capacity basis, last shop test, clear inlet and outlet, isolation valve locked open.\u003c/li>\u003cli>Level bridle and sight glass: corrosion at the lower leg, glass scoring, working ball checks.\u003c/li>\u003cli>Dump valve bodies and the first fittings after them, where pressure drop and sand meet.\u003c/li>\u003cli>Sand jet header and drains, which see abrasive flow for minutes a week and are easily overlooked.\u003c/li>\u003cli>Saddles, slide plates and earth connections.\u003c/li>\u003c/ul>\u003cp>For a skid-mounted unit that has moved between sites, look for lifting damage and cracks where the pipe was forced to fit. The \u003ca href=\"/sectors/wellhead-inspection-and-pressure-testing\">wellhead and choke check\u003c/a> gives early notice of sand, and the \u003ca href=\"/sectors/lease-tank-battery-inspection-program\">tank battery program\u003c/a> takes over at the liquid outlet.\u003c/p>"
+    },
+    {
+      "heading": "Which code sets the interval",
+      "html": "\u003cp>Most separators above the usual pressure limit carry an ASME stamp. In-service inspection then normally follows API 510 or the state scheme in force. API 510 lets exploration and production vessels follow alternative rules in a separate section, provided the owner sets up that route properly. In the 2006 public copy, those vessels still have to meet almost all other sections of the code.\u003c/p>\u003cp>So the choice is the owner’s, and it has to be written down. Either use the normal vessel rules, or use the production-vessel rules with the risk classes that they call for. Mixing the longer interval from one with the lighter record-keeping of the other is not defensible. Read the numbers in the current edition; they are not repeated here because they were not confirmed against it. The \u003ca href=\"/api-codes\">code section\u003c/a> outlines how these documents fit together.\u003c/p>\u003cp>Flare drums built for low pressure may fall outside the vessel code altogether. That does not take them out of the program. Give them an owner interval and say why.\u003c/p>"
+    },
+    {
+      "heading": "What the report should let the next engineer do",
+      "html": "\u003cp>Someone planning the outage after this one should be able to find the same pit. That takes a rolled-out shell map with the inlet end marked, actual level lines, the grid with its spacing, minimum and average by area, and photos keyed to the map.\u003c/p>\u003ctable>\u003ccaption>Decision log: example entries\u003c/caption>\u003cthead>\u003ctr>\u003cth>Finding\u003c/th>\u003cth>Decision owner\u003c/th>\u003cth>Outcome to record\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Pit 0.265 in deep, water leg\u003c/td>\u003ctd>Owner’s engineer\u003c/td>\u003ctd>Repair by a set date, or evaluation with limits\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Lining broken at weir base\u003c/td>\u003ctd>Inspector and coating lead\u003c/td>\u003ctd>Area patched, cure and holiday result\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Mist pad clip missing\u003c/td>\u003ctd>Operations\u003c/td>\u003ctd>Replaced, cause noted, search made downstream\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Relief valve test overdue\u003c/td>\u003ctd>Operations\u003c/td>\u003ctd>Valve swapped before restart\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Say what was not seen. Common entries are shell under saddles, plate behind the mist pad, and welds that stayed lined. A report that lists those openly is worth more than one that claims a complete examination. Software can store the readings and draw the trend, but the rate it shows rests on the start wall and dates that a person typed in.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a separator be inspected without shutting it down?",
+      "a": "Partly. Outside ultrasonic scans can measure shell, head and nozzle wall in service. They cannot show the condition of weirs, lining, mist pads or fire tubes, and tight internal cracks may be missed. Many owners use the on-stream survey to decide when opening is needed."
+    },
+    {
+      "q": "Where does a three-phase separator usually corrode first?",
+      "a": "In the water section: along the bottom under sand, at the oil and water interface, and in the drain and water outlet nozzles. The inlet impact area comes next if the wells make sand."
+    },
+    {
+      "q": "How often should a production separator be inspected?",
+      "a": "The interval depends on the code route the owner has adopted, measured corrosion rate, remaining life and risk. Read the current API 510 rules, including its section for exploration and production vessels, and any state requirement."
+    },
+    {
+      "q": "Does a flare knockout drum need internal inspection?",
+      "a": "Yes, if liquid can stand in it or its duty is important. Check for sour water corrosion, deposits, blocked drains and working level alarms. It may not carry a code stamp, so the owner should set and justify the interval."
+    },
+    {
+      "q": "What should be sent before a quote for separator inspection?",
+      "a": "Send the data plate details, general arrangement drawing, operating pressure and temperature, H2S and CO2 levels, past thickness readings, coating history and access photos. State whether the vessel will be cleaned to bare metal."
+    },
+    {
+      "q": "Is a hydrotest a substitute for inspection?",
+      "a": "No. It shows that the vessel held a pressure once. It does not map thinning or find cracks that did not leak, and it adds water weight that the supports and foundation must carry."
+    }
+  ],
+  "related": [
+    "/sectors/gas-processing-plant-inspection-priority-units",
+    "/sectors/lease-tank-battery-inspection-program",
+    "/api-codes"
+  ],
+  "references": [
+    {
+      "label": "API 510, 2006 public copy (older edition)",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+    },
+    {
+      "label": "Journal of Failure Analysis and Prevention, corrosion damage in a finger-type slug catcher",
+      "url": "https://link.springer.com/article/10.1007/s11668-013-9757-3"
+    },
+    {
+      "label": "SPE Journal of Petroleum Technology, separator design series part 1",
+      "url": "https://jpt.spe.org/are-the-separators-really-at-fault-part-1-design"
+    }
+  ],
+  "modified": "2026-12-31"
+};
 
 export const metadata: Metadata = {
-  title: "Separator and Knock-Out Drum Inspection: Damage Mechanisms to Hunt For",
-  description: "Separator and Knock-Out Drum Inspection explained for upstream/midstream/downstream inspection leads — covering separator inspection, common pitfalls, and ...",
-  keywords: ["separator inspection","knockout drum","three phase separator","KO drum NDT"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://oil-gas-inspection-guide.vercel.app/sectors/separator-and-knockout-drum-inspection" },
-  openGraph: {
-    title: "Separator and Knock-Out Drum Inspection: Damage Mechanisms to Hunt For",
-    description: "Separator and Knock-Out Drum Inspection explained for upstream/midstream/downstream inspection leads — covering separator inspection, common pitfalls, and ...",
-    type: 'article',
-    url: "https://oil-gas-inspection-guide.vercel.app/sectors/separator-and-knockout-drum-inspection",
-    siteName: "Oil & Gas Inspection Guide",
-    locale: 'en_US',
-    publishedTime: "2025-12-04T00:00:00.000Z",
-    modifiedTime: "2025-12-04T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://oil-gas-inspection-guide.vercel.app/sectors/separator-and-knockout-drum-inspection", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Separator and Knock-Out Drum Inspection: Damage Mechanisms to Hunt For",
-  "description": "Separator and Knock-Out Drum Inspection explained for upstream/midstream/downstream inspection leads — covering separator inspection, common pitfalls, and ...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://oil-gas-inspection-guide.vercel.app"
-  },
-  "datePublished": "2025-12-04T00:00:00.000Z",
-  "dateModified": "2025-12-04T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://oil-gas-inspection-guide.vercel.app/sectors/separator-and-knockout-drum-inspection"
-  },
-  "keywords": "separator inspection, knockout drum, three phase separator, KO drum NDT"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/sectors" className="hover:underline">sectors</a>
-        <span> / </span>
-        <span>Separator and Knock-Out Drum Inspection: Damage Mechanisms to Hunt For</span>
-      </nav>
-      <h1>Separator and Knock-Out Drum Inspection: Damage Mechanisms to Hunt For</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions upstream/midstream/downstream inspection leads need to make when working on oil & gas inspection. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of separator inspection that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any upstream/midstream/downstream inspection leads how often separator inspection drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most separator inspection programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Asset and objective</th><td>Which owner decision will this examination support?</td></tr><tr><th>Preparation and timing</th><td>Which dependencies must be confirmed before the provider can deliver the planned coverage?</td></tr><tr><th>Reporting and escalation</th><td>Who can authorize a scope change and who reviews the resulting evidence?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to separator inspection usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible separator inspection report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of separator inspection should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize separator inspection in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/consulting/ndt-consulting-sohar" rel="noopener">Atlantis NDT consulting in sohar</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/erp/field-service-ndt-inspection-companies-abu-dhabi" rel="noopener">the field service ndt inspection companies abu dhabi resource on Atlantis NDT</a> to align their practice with what is already published in the wider community.</p><h3>How separator inspection fits into the bigger picture</h3>
-<p>It is easy to study separator inspection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place separator inspection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/ndt-pipeline-integrity-inspection-guide" rel="noopener">the pipeline integrity primer used as a reference</a> to align their practice with what is already published in the wider community. For most upstream/midstream/downstream inspection leads the question is not "what is separator inspection?" but "where does separator inspection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in separator inspection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on knockout drum</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>KO drum NDT engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in separator inspection usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How knockout drum fits into the bigger picture</h3>
-<p>It is easy to study knockout drum as an isolated subject — most courses do exactly that — but the engineering value only appears when you place knockout drum alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/ndt-pipeline-integrity-inspection-guide" rel="noopener">the pipeline integrity primer used as a reference</a> to align their practice with what is already published in the wider community. For most upstream/midstream/downstream inspection leads the question is not "what is knockout drum?" but "where does knockout drum sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in knockout drum, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on three phase separator</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on Oil & Gas Inspection Guide</h2>
-<ul>
-<li><a href="/sectors">Upstream vs Midstream vs Downstream: Where Inspection Budget Actually Goes</a></li>
-<li><a href="/sectors/lease-tank-battery-inspection-program">Crude Oil Storage Tank Inspection: API 653 Walkthrough</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

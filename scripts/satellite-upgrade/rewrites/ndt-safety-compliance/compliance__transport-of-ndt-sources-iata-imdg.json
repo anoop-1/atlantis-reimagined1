@@ -1,0 +1,120 @@
+{
+ "site": "ndt-safety-compliance",
+ "path": "/compliance/transport-of-ndt-sources-iata-imdg",
+ "title": "Transporting NDT Sources by Road, Air and Sea",
+ "description": "A shipping coordinator's checks before an industrial radiography source moves: which dangerous goods rules apply, labels, transport index and papers.",
+ "h1": "Shipping an NDT source: which rulebook, what label, which papers",
+ "summary": "A coordinator should fix the radionuclide, the activity on the shipping date and the package certificate first, then pick the rules by mode: national road rules, ICAO Technical Instructions and IATA regulations for air, and the IMDG Code for sea. A trained and authorised shipper signs; carriers may refuse what is incomplete.",
+ "offer": "consulting",
+ "handoff": "Use a dangerous goods safety adviser or radiation protection adviser for first shipments to a new country, expired or unfamiliar package certificates, exclusive use loads, or a consignment a carrier has rejected.",
+ "sections": [
+  {
+   "heading": "Decide the rules before booking",
+   "html": "<p>An industrial radiography source is Class 7 radioactive material. Its movement is governed by transport law and by the radiation licence of both sender and receiver; a booking is not permission. The IAEA Regulations for the Safe Transport of Radioactive Material (SSR-6) are the model that the modal rules draw on, but the text you must comply with is the one in force for your mode and country.</p><table><caption>Which text governs, by leg</caption><thead><tr><th>Leg</th><th>Governing text</th><th>First thing to confirm</th></tr></thead><tbody><tr><td>Road in the US</td><td>49 CFR hazardous materials rules</td><td>Shipper registration, training and licence</td></tr><tr><td>Road elsewhere</td><td>National dangerous goods law, often ADR based</td><td>Driver and vehicle requirements</td></tr><tr><td>Air</td><td>ICAO Technical Instructions, applied through IATA Dangerous Goods Regulations</td><td>Operator acceptance and any state variations</td></tr><tr><td>Sea</td><td>IMDG Code</td><td>Current amendment and carrier booking rules</td></tr><tr><td>Border crossing</td><td>Import and export licences</td><td>Receiver is authorised to hold the source</td></tr></tbody></table><p>According to the IMO, amendment 42-24 of the IMDG Code became mandatory on 1 January 2026. Editions change, and a supplement to the 2024 edition has been issued, so check what you are holding before quoting it. For air, use the current IATA Dangerous Goods Regulations edition and check operator variations.</p><p>Start with a written movement plan that names the origin, destination, modes, carriers, licences and dates, and have the radiation safety officer approve it. The plan exposes gaps early, such as a receiver whose licence does not list the nuclide or a site with no locked store for the night of arrival.</p><p>Do not treat a previous successful shipment as proof. Regulations are amended, operator acceptance changes and package certificates expire. Check each of these again for every movement and note the date of the check in the movement file.</p>"
+  },
+  {
+   "heading": "Facts to fix on the source",
+   "html": "<ul><li>Radionuclide and special form status, with the certificate where claimed.</li><li>Activity corrected to the shipping date by decay, with the reference activity and date shown.</li><li>Serial numbers of source and exposure device or container.</li><li>Package type and design approval certificate, within its validity date.</li><li>Measured dose rates at the surface and at 1 metre, with the instrument and its calibration date.</li><li>Consignee licence, address and a contact who will actually receive it.</li></ul><p>Decay changes the paperwork. A certificate printed months ago gives an older, higher activity than today's. Record the calculation so the receiver can follow it.</p>"
+  },
+  {
+   "heading": "Transport index and label category",
+   "html": "<p>The transport index (TI) is the highest dose rate at 1 metre from the package surface in millisieverts per hour multiplied by 100, rounded up to the next tenth. In the US, 49 CFR 172.403 sets the category from both TI and surface dose rate, and the higher of the two decides.</p><table><caption>US label category criteria in 49 CFR 172.403</caption><thead><tr><th>Label</th><th>Transport index</th><th>Maximum surface dose rate</th></tr></thead><tbody><tr><td>WHITE-I</td><td>0</td><td>0.005 mSv/h</td></tr><tr><td>YELLOW-II</td><td>above 0 up to 1</td><td>above 0.005 up to 0.5 mSv/h</td></tr><tr><td>YELLOW-III</td><td>above 1 up to 10</td><td>above 0.5 up to 2 mSv/h</td></tr><tr><td>YELLOW-III, exclusive use</td><td>above 10</td><td>above 2 up to 10 mSv/h</td></tr></tbody></table><p>Example with illustrative readings: the surface maximum is 0.6 mSv/h and the reading at 1 metre is 0.006 mSv/h. The TI is 0.006 multiplied by 100, which is 0.6, and TI alone would suggest YELLOW-II. The surface value of 0.6 is above 0.5, so the package is YELLOW-III. Labels go on two opposite sides and show the radionuclide, the activity in SI units and the TI.</p>"
+  },
+  {
+   "heading": "Limits on the road, US figures",
+   "html": "<p>Under 49 CFR 173.441, a package offered for non-exclusive use must not exceed 2 mSv/h at any surface point or a TI of 10. Higher levels, up to 10 mSv/h, are allowed only for exclusive use with conditions such as a closed vehicle, secured contents and no loading or unloading in transit, and then the vehicle has its own limits: 2 mSv/h at its outer surfaces, 0.1 mSv/h at 2 metres and 0.02 mSv/h in an occupied space, with an exception for carriers running a radiation protection programme with dosimetry. Packages over the basic limits may not go by aircraft.</p><p>Part 177.842 limits the total TI in one vehicle or storage group to 50 outside exclusive use, requires blocking and bracing, and sets separation distances from people and occupied space that grow with TI: 0.3 metre for a total of 0.1 to 1.0, and 2.1 metres for 40.1 to 50. Read the table itself for the steps between.</p>"
+  },
+  {
+   "heading": "Documents, training and the emergency number",
+   "html": "<p>US guidance from PHMSA sets out that hazmat employees are trained within 90 days of starting, working under supervision until then, and retrained at least every three years. The shipping paper lists the UN number, proper shipping name, hazard class and packing group in that order, with quantity and packages, plus the shipper's certification. The shipper keeps a copy for two years. The emergency response telephone number must be answered whenever the material is in transport; an answering machine does not count.</p><p>Take the UN number and proper shipping name from the Dangerous Goods List for the mode, matched to the actual package and material, not from the last shipment's paperwork. Air and sea add their own declarations, marking rules and training requirements. The person who certifies the declaration must hold current training for that mode.</p>"
+  },
+  {
+   "heading": "A multimodal example and where it fails",
+   "html": "<p>Example: a device goes by road to an airport, by air to a second country, then by road to site. Plan the whole chain before the first leg.</p><table><caption>Handover checks on a multimodal move</caption><thead><tr><th>Handover</th><th>Ask</th><th>Typical hold-up</th></tr></thead><tbody><tr><td>Yard to road carrier</td><td>Surveyed, locked, braced, papers in cab?</td><td>Old activity on the paper</td></tr><tr><td>Road to air</td><td>Operator has accepted in advance?</td><td>Operator or state variation not met</td></tr><tr><td>Air to customs</td><td>Import permit issued and matching serials?</td><td>Permit names a different device</td></tr><tr><td>Customs to site</td><td>Receiver's licence and secure store ready?</td><td>Arrival outside staffed hours</td></tr></tbody></table><p>Arrange what happens if the flight is offloaded: who is told, where the package waits and who is allowed to hold it. An unaccounted package is a possible loss of control; the <a href=\"/compliance/incident-investigation-after-ndt-source-loss\">source loss response article</a> covers what follows.</p>"
+  },
+  {
+   "heading": "Surveying and packing before dispatch",
+   "html": "<p>Do the survey where background is low and the package is as it will travel. Use a calibrated instrument suited to the radiation emitted, measure all faces and record the highest surface value and the highest value at 1 metre. Compare them with what this container usually gives. A reading that is much higher than normal may mean the source is not fully shielded or locked, and the package goes nowhere until a competent person has found out why.</p><table><caption>Pre-dispatch checks and the failure they catch</caption><thead><tr><th>Check</th><th>Failure it catches</th></tr></thead><tbody><tr><td>Lock engaged, key removed, caps fitted</td><td>Source able to move in transit</td></tr><tr><td>Source identity matched to the container tag</td><td>Wrong device loaded</td></tr><tr><td>Old labels removed or covered</td><td>Carrier reads last month's TI</td></tr><tr><td>Package certificate conditions met</td><td>Container used outside its approval</td></tr><tr><td>Tie down and position in vehicle</td><td>Package shifting, or sitting next to the driver</td></tr><tr><td>Security arrangements for stops</td><td>Unattended vehicle, theft</td></tr></tbody></table><p>Security rules for higher activity sources are separate from dangerous goods rules and can require tracking, constant attendance or advance notification. Ask the radiation safety officer which apply before planning an overnight stop.</p>"
+  },
+  {
+   "heading": "Carrier acceptance and the reasons for refusal",
+   "html": "<p>Many operators restrict or decline radioactive cargo, and some airports and ports handle it only at set times. Send the draft declaration, certificate and licence copies ahead of the booking and ask for written acceptance. Rejections are usually clerical: a name that does not match the certificate, activity in the wrong units or without a date, a missing emergency number, or labels that disagree with the paperwork.</p><p>Treat a rejection as information. Correct the cause, then check whether the same error sits in the company's template, because the return leg is often prepared by copying the outbound papers.</p>"
+  },
+  {
+   "heading": "Who does what on the day",
+   "html": "<p>Write the roles down for each movement. The shipper's trained person classifies, packs, marks, labels and certifies. The driver checks papers, placards where required, load securing and the emergency instructions before leaving. The radiation safety officer confirms licences and survey results. The receiver confirms the store is ready and names who signs. A project manager may chase the date but should not alter a declaration.</p><p>Keep a single movement file holding the certificate, survey record, declaration, permits, acceptance message and receipt confirmation. An auditor, and an investigator if something goes wrong, can then follow the package from door to door without reconstructing it from emails.</p>"
+  },
+  {
+   "heading": "A worked decay and timing check",
+   "html": "<p>Coordinators do not need to be physicists to catch a stale activity figure. Activity halves over each half-life, so the remaining fraction is one half raised to the number of half-lives elapsed. Example with a made-up nuclide of 80 day half-life and a certificate activity of 2.0 TBq: after 40 days, half a half-life has passed, the fraction is about 0.71 and the activity about 1.41 TBq; after 80 days it is 1.0 TBq; after 160 days it is 0.5 TBq. For a real shipment use the published half-life of the actual radionuclide and have the radiation safety officer confirm the figure.</p><table><caption>Lead time plan for an international move (durations are placeholders to replace with confirmed ones)</caption><thead><tr><th>Task</th><th>Start</th><th>Risk if late</th></tr></thead><tbody><tr><td>Receiver licence and import permit</td><td>First</td><td>Package held or returned</td></tr><tr><td>Package certificate validity check</td><td>With the quotation</td><td>Container cannot be used</td></tr><tr><td>Carrier written acceptance</td><td>Before fixing site dates</td><td>No space or refusal</td></tr><tr><td>Survey, labels and declaration</td><td>Close to dispatch</td><td>Figures out of date</td></tr><tr><td>Return booking and papers</td><td>Before the outbound leg</td><td>Source stranded at site</td></tr></tbody></table><p>Public holidays, weekend closures at cargo terminals and customs hours catch more shipments than physics does. Tell the site the earliest realistic arrival, not the hoped for one, and agree who waits if the truck is late.</p>"
+  },
+  {
+   "heading": "Receipt and the return leg",
+   "html": "<p>On arrival, survey the package, compare the serial numbers with the documents, look for damage and record the time and person. Report damage or a surprising reading before opening anything. The return is a new shipment: recalculate activity, survey again, prepare new papers and confirm the sender at that end is permitted to ship. An empty or depleted shielding container can still be regulated, so classify it by measurement and by the rules, not by assumption. See <a href=\"/regions-and-project-planning\">regional project planning</a> for lead times to build into the schedule.</p><p>Finally, after the move is complete, note what delayed it and which document was queried. Feed that back into the next quotation and the company template, so that the same question is answered before a carrier or customs officer has to ask it again.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a technician carry a source in checked baggage?",
+   "a": "No. It travels as declared dangerous goods cargo under the operator's acceptance, prepared by a trained shipper. Ask the carrier and the radiation protection adviser before any booking."
+  },
+  {
+   "q": "Is road approval enough for the whole journey?",
+   "a": "No. Each mode and country has its own rules, training and permits. A package compliant for a truck can still be rejected by an airline or a shipping line."
+  },
+  {
+   "q": "Does the transport index measure contamination?",
+   "a": "No. It describes the external radiation level at 1 metre. Surface contamination has separate limits and checks."
+  },
+  {
+   "q": "Which IMDG edition applies now?",
+   "a": "IMO reports amendment 42-24 mandatory from 1 January 2026. Confirm the current position on the IMO page and with your carrier, because amendments are issued on a two year cycle."
+  },
+  {
+   "q": "Who signs the dangerous goods declaration?",
+   "a": "A person employed or contracted by the shipper who holds current training for that mode and can verify the contents and package. The carrier does not take over that responsibility."
+  },
+  {
+   "q": "How long are US shipping papers kept by the shipper?",
+   "a": "PHMSA guidance states two years. Licence conditions or company rules may require longer."
+  }
+ ],
+ "related": [
+  "/compliance/incident-investigation-after-ndt-source-loss",
+  "/regions-and-project-planning",
+  "/regulations",
+  "/compliance"
+ ],
+ "references": [
+  {
+   "label": "IMO: International Maritime Dangerous Goods Code",
+   "url": "https://www.imo.org/en/publications/pages/imdg%20code.aspx"
+  },
+  {
+   "label": "IATA: Dangerous Goods Regulations (DGR)",
+   "url": "https://www.iata.org/en/publications/dgr/"
+  },
+  {
+   "label": "49 CFR 173.441 radiation level limitations",
+   "url": "https://www.law.cornell.edu/cfr/text/49/173.441"
+  },
+  {
+   "label": "49 CFR 172.403 radioactive labels",
+   "url": "https://www.law.cornell.edu/cfr/text/49/172.403"
+  },
+  {
+   "label": "eCFR 49 CFR 177.842 Class 7 carriage by highway",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-177/subpart-B/section-177.842"
+  },
+  {
+   "label": "PHMSA hazardous materials transportation requirements",
+   "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2023-11/Hazmat-Transport-Requirements-0184-0220E.pdf"
+  }
+ ],
+ "queries": [
+  "transport of radiography sources IATA IMDG",
+  "transport index radiography source",
+  "shipping NDT radioactive source"
+ ],
+ "reviewed": "2026-12-31"
+}

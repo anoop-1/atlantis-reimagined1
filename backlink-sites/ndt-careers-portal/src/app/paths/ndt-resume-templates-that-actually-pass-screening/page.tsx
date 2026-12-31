@@ -1,125 +1,99 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-careers-portal",
+  "path": "/paths/ndt-resume-templates-that-actually-pass-screening",
+  "title": "NDT Resume Template That Survives First Screening",
+  "description": "An NDT resume layout with a certification table, method hours, equipment and codes, plus before and after bullet points that a recruiter can check.",
+  "h1": "An NDT resume layout that a screener can check quickly",
+  "summary": "An NDT resume gets through screening when a reader can confirm your methods, levels, scheme, expiry dates and recent hands-on work within the first half page. Put a certification table near the top, write experience as verifiable tasks, match the wording of the advert truthfully, and leave out decoration that confuses application software.",
+  "offer": "training",
+  "handoff": "If the advert asks for a level or scheme you do not hold, no layout will fix it. Close the gap with training and supervised experience, then apply again.",
+  "sections": [
+    {
+      "heading": "What the screener is looking for",
+      "html": "\u003cp>The first reader is often a coordinator or recruiter filling a crew, sometimes software that searches for terms before a person sees the file. Either way the questions are narrow. Which methods? What level? Under which scheme? Is it current? Has this person used the technique on the kind of asset in the job? Can they start, and can they legally work where the job is?\u003c/p>\u003cp>A resume that opens with a paragraph about being hardworking and detail-minded answers none of these. A resume that opens with a certification table answers most of them at a glance.\u003c/p>\u003ctable>\u003ccaption>First half page, in order\u003c/caption>\u003cthead>\u003ctr>\u003cth>Block\u003c/th>\u003cth>Contents\u003c/th>\u003cth>Length\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Header\u003c/td>\u003ctd>Name, phone, email, town and country, work authorisation\u003c/td>\u003ctd>3 lines\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Headline\u003c/td>\u003ctd>Level, methods and main asset type\u003c/td>\u003ctd>1 line\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Certification table\u003c/td>\u003ctd>Method, level, scheme, certifier, expiry\u003c/td>\u003ctd>One row per method\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Site credentials\u003c/td>\u003ctd>Safety, access and offshore cards with expiry\u003c/td>\u003ctd>2 to 4 lines\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Availability\u003c/td>\u003ctd>Notice period, rotation, willingness to travel\u003c/td>\u003ctd>1 line\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Think about what happens after the first read. A coordinator may copy your levels and expiry dates into a crew matrix for a client. If those facts are spread across paragraphs, they may be copied wrongly or skipped. A table lets someone tired, on a phone, lift the right values the first time.\u003c/p>"
+    },
+    {
+      "heading": "The certification table, filled in properly",
+      "html": "\u003cp>Never write only \"UT Level 2\". Under an employer-based programme to SNT-TC-1A, your certification belongs to the employer that issued it. ASNT describes the employer as the certifying party under its own written practice. A new employer will normally review your records and certify you again, so say plainly who certified you and when. Certifications from a central body, such as ASNT's own programmes or an ISO 9712 scheme, should be named as such.\u003c/p>\u003ctable>\u003ccaption>Example certification table\u003c/caption>\u003cthead>\u003ctr>\u003cth>Method\u003c/th>\u003cth>Level\u003c/th>\u003cth>Basis\u003c/th>\u003cth>Certified by\u003c/th>\u003cth>Valid to\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Ultrasonic (UT), contact and thickness\u003c/td>\u003ctd>II\u003c/td>\u003ctd>SNT-TC-1A written practice\u003c/td>\u003ctd>Current employer\u003c/td>\u003ctd>Month and year\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Magnetic particle (MT)\u003c/td>\u003ctd>II\u003c/td>\u003ctd>SNT-TC-1A written practice\u003c/td>\u003ctd>Current employer\u003c/td>\u003ctd>Month and year\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Penetrant (PT)\u003c/td>\u003ctd>II\u003c/td>\u003ctd>ISO 9712\u003c/td>\u003ctd>Named certification body\u003c/td>\u003ctd>Month and year\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Phased array (PAUT)\u003c/td>\u003ctd>Trainee\u003c/td>\u003ctd>Course completed, hours being logged\u003c/td>\u003ctd>Not certified\u003c/td>\u003ctd>Not applicable\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The last row matters. Listing a course as if it were a certification is the fastest way to lose trust when documents are requested. If an expired certificate is worth mentioning for experience, mark it expired.\u003c/p>\u003cp>If your only proof is a certificate held by a former employer, ask that employer for copies of your training, experience and examination records while the relationship is still good. Aerospace applicants working to NAS 410 should name that standard. Offer records on request instead of attaching them to the resume.\u003c/p>"
+    },
+    {
+      "heading": "Writing experience as evidence",
+      "html": "\u003cp>Each bullet should name a method, a technique or instrument, an asset, the standard or procedure, and your part in the work. Numbers help only when they are yours and you can explain them in an interview.\u003c/p>\u003ctable>\u003ccaption>Before and after\u003c/caption>\u003cthead>\u003ctr>\u003cth>Weak bullet\u003c/th>\u003cth>Stronger bullet\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Did UT inspections on pipes\u003c/td>\u003ctd>Performed UT thickness surveys on process piping at marked condition monitoring locations, recording readings to the client's procedure\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Responsible for weld quality\u003c/td>\u003ctd>Carried out MT and visual examination of structural fillet and butt welds to the project acceptance criteria and reported rejects for repair\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Experienced with PAUT\u003c/td>\u003ctd>Assisted a Level II with PAUT scanning of girth welds: scanner setup, coupling checks and data file naming; did not interpret\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Wrote reports\u003c/td>\u003ctd>Completed daily inspection reports with joint numbers, indication location and size, and calibration record references\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Trained juniors\u003c/td>\u003ctd>Supervised two trainees on PT under the written practice and countersigned their hours\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The third example is deliberately modest. An interviewer who knows PAUT will ask what you did with the data. A bullet that states the limit of your role survives that question.\u003c/p>\u003ch3>Order within a job\u003c/h3>\u003cp>Lead with the work closest to the advert. If the vacancy is for tank inspection, the tank job comes first inside that employer's entry even if it was short. Keep jobs themselves in date order so gaps can be followed.\u003c/p>\u003ch3>Equipment and software lines\u003c/h3>\u003cp>Write the instrument type and what you did with it: \"Conventional UT flaw detector: calibration on reference blocks, angle beam scanning\" tells more than a list of brand names. If you have only used stored setups that someone else built, say \"operated with prepared setups\". For phased array or time of flight diffraction, separate data collection from analysis, because employers hire for those differently.\u003c/p>\u003ch3>Dates and gaps\u003c/h3>\u003cp>Give month and year for every job. Contracting produces gaps, and unexplained ones invite questions. A single line such as \"Study and family leave\" or \"Short contracts, full list on request\" closes the question without a story.\u003c/p>"
+    },
+    {
+      "heading": "Three starting positions, three different headlines",
+      "html": "\u003cp>The same template bends to fit where you are. What changes is the order of evidence, not the honesty of it.\u003c/p>\u003ctable>\u003ccaption>Which block leads\u003c/caption>\u003cthead>\u003ctr>\u003cth>You are\u003c/th>\u003cth>Lead with\u003c/th>\u003cth>Keep short\u003c/th>\u003cth>Headline example\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>A trainee\u003c/td>\u003ctd>Course hours, supervised method hours, vision test date\u003c/td>\u003ctd>Unrelated early jobs\u003c/td>\u003ctd>NDT trainee, MT and PT course complete, logging hours on fabrication\u003c/td>\u003c/tr>\u003ctr>\u003ctd>A Level II changing sector\u003c/td>\u003ctd>Certifications, then the closest asset experience\u003c/td>\u003ctd>Older work in the old sector\u003c/td>\u003ctd>Level II UT technician moving from fabrication to storage tank work\u003c/td>\u003c/tr>\u003ctr>\u003ctd>A senior or Level III\u003c/td>\u003ctd>Procedure, review and training duties, with methods\u003c/td>\u003ctd>Routine shift tasks\u003c/td>\u003ctd>Level III in named methods: procedures, examinations and audit support\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003ch3>A trainee entry done well\u003c/h3>\u003cp>\"Trainee technician, fabrication workshop. Prepared surfaces and applied magnetic particle and penetrant materials under a certified Level II; recorded lighting and test piece checks; entries in a signed hours log.\" Nothing there claims an accept or reject decision, and every item can be checked.\u003c/p>\u003ch3>A career changer from another trade\u003c/h3>\u003cp>Welders, machinists, pipefitters and aircraft mechanics can list one short block of transferable tasks: drawing interpretation, gauge use, permit systems, work at height, shift handovers. Keep it to four lines and place it under the certification table, so the screener does not mistake trade experience for inspection experience. Say which method you are training in and when you expect to sit examinations, using a date you can defend.\u003c/p>"
+    },
+    {
+      "heading": "A plain template you can copy",
+      "html": "\u003cp>Use a single column, a standard font, real headings and text you can select. Text boxes, side panels, icons and rating bars often come through application software as a jumble or vanish.\u003c/p>\u003col>\u003cli>\u003cstrong>Name and contact.\u003c/strong> One phone number with country code, one email address.\u003c/li>\u003cli>\u003cstrong>Headline.\u003c/strong> For example: Level II UT and MT technician, refinery piping and storage tanks.\u003c/li>\u003cli>\u003cstrong>Certifications.\u003c/strong> The table above.\u003c/li>\u003cli>\u003cstrong>Method experience hours.\u003c/strong> Totals per method, with the date you last added them up.\u003c/li>\u003cli>\u003cstrong>Work history.\u003c/strong> Employer or contractor, client sector, dates, three to six bullets.\u003c/li>\u003cli>\u003cstrong>Equipment and software.\u003c/strong> Only instruments you have set up yourself.\u003c/li>\u003cli>\u003cstrong>Codes and procedures.\u003c/strong> Those you have actually worked to, with no edition claimed unless you know it.\u003c/li>\u003cli>\u003cstrong>Education and training.\u003c/strong> Course title, provider, hours, date.\u003c/li>\u003c/ol>\u003ctable>\u003ccaption>Method hours summary\u003c/caption>\u003cthead>\u003ctr>\u003cth>Method\u003c/th>\u003cth>Hours logged\u003c/th>\u003cth>Most recent use\u003c/th>\u003cth>Signed log available\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>UT\u003c/td>\u003ctd>Your total\u003c/td>\u003ctd>Month and year\u003c/td>\u003ctd>Yes or no\u003c/td>\u003c/tr>\u003ctr>\u003ctd>MT\u003c/td>\u003ctd>Your total\u003c/td>\u003ctd>Month and year\u003c/td>\u003ctd>Yes or no\u003c/td>\u003c/tr>\u003ctr>\u003ctd>VT\u003c/td>\u003ctd>Your total\u003c/td>\u003ctd>Month and year\u003c/td>\u003ctd>Yes or no\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Two pages is enough for most technicians. A long contracting history can run to three, with older short jobs grouped in a single line each.\u003c/p>\u003cp>Save as PDF unless the application asks for another format, and name the file with your name, level and main method so it can be found again in a crowded folder.\u003c/p>"
+    },
+    {
+      "heading": "Matching the advert without stuffing keywords",
+      "html": "\u003cp>Read the advert and underline the nouns: method names, code numbers, asset types, safety cards, shift pattern. Where you truly have the thing, use the same words. If the advert says \"phased array\" and you wrote only \"PAUT\", write both once. If it says \"above-ground storage tanks\" and you wrote \"tankage\", change it.\u003c/p>\u003ctable>\u003ccaption>Tailoring check\u003c/caption>\u003cthead>\u003ctr>\u003cth>Advert asks for\u003c/th>\u003cth>Your resume should show\u003c/th>\u003cth>If you lack it\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>A named certification scheme\u003c/td>\u003ctd>The scheme beside each method\u003c/td>\u003ctd>Say what you hold; ask whether it is accepted\u003c/td>\u003c/tr>\u003ctr>\u003ctd>A method at Level II\u003c/td>\u003ctd>Level, basis and expiry\u003c/td>\u003ctd>Do not apply as Level II; offer trainee or Level I\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Offshore experience\u003c/td>\u003ctd>Installation type and safety training dates\u003c/td>\u003ctd>State onshore experience and your training plan\u003c/td>\u003c/tr>\u003ctr>\u003ctd>A particular code\u003c/td>\u003ctd>The job where you used it\u003c/td>\u003ctd>Leave it out\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Report writing in English\u003c/td>\u003ctd>A sample on request, with client data removed\u003c/td>\u003ctd>Practise with mock reports\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Do not copy the advert's text into white or tiny lettering. It is easy to spot and ends the application.\u003c/p>\u003cp>Put keywords where they carry meaning. A method name belongs in the headline, the certification table and the bullet where it was used, which already gives software several matches in natural sentences. A long skills cloud at the bottom adds little and reads as padding.\u003c/p>"
+    },
+    {
+      "heading": "Work authorisation, confidentiality and attachments",
+      "html": "\u003cp>For jobs abroad, state your nationality or current work authorisation in one line. It saves both sides a wasted call. The page on \u003ca href=\"/paths/visa-and-relocation-for-international-ndt-work\">visas and relocation\u003c/a> explains why employers ask early.\u003c/p>\u003cp>Protect client information. Name the sector and asset type when a client or site is confidential. Never attach real inspection reports, drawings or photographs from a job without written permission. Keep passport numbers, dates of birth and certificate scans out of the resume; send copies only after you have checked that the employer and the request are genuine.\u003c/p>\u003cp>Keep a separate folder with certificates, signed hours logs, training records, vision test results and referee contacts. When a recruiter asks for documents, answering the same day with a tidy set says more about your record keeping than any adjective.\u003c/p>"
+    },
+    {
+      "heading": "A ten-minute review before sending",
+      "html": "\u003cul>\u003cli>Cover everything below the first half page. Can a reader still tell your methods, levels and availability?\u003c/li>\u003cli>Check every expiry date against the certificate itself.\u003c/li>\u003cli>Read each bullet and ask what question it invites. Delete those you cannot answer.\u003c/li>\u003cli>Copy the whole file into a plain text editor. If the order scrambles, simplify the layout.\u003c/li>\u003cli>Ask a certified colleague to challenge one claim per job.\u003c/li>\u003c/ul>\u003cp>A resume only earns the conversation. Prepare for the follow-up questions, and if the role includes supervision, read about \u003ca href=\"/paths/interviewing-for-an-ndt-supervisor-role\">supervisor interviews\u003c/a>. For the wider picture of roles and levels, see \u003ca href=\"/careers/ndt-inspector\">what an NDT inspector does\u003c/a>.\u003c/p>\u003cp>Check the email that carries it too. A clear subject line with the role title, level and method, plus two sentences in the body, helps the recipient file it and find it again. If you apply through a portal, read the fields it fills from your file and correct them by hand; automatic import often confuses dates and job titles.\u003c/p>\u003cp>Finally, send the file to yourself and open it on a phone. If the certification table breaks apart or the columns are unreadable, reduce it to the four facts that matter most: method, level, basis and expiry. Keep a dated copy of each version you send, so that when someone rings weeks later you are looking at the same page they are and can answer without contradicting it.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should I include a photo on an NDT resume?",
+      "a": "Leave it off unless the advert or local custom clearly asks for one. It takes space and can distract from the certification details."
+    },
+    {
+      "q": "How do I show hours I cannot prove?",
+      "a": "Do not state them as logged hours. Describe the work you did, then ask former supervisors whether they can confirm records under the previous employer's system."
+    },
+    {
+      "q": "Can I list a method I trained in but never used?",
+      "a": "Yes, under training, with the provider, hours and date. Keep it out of the certification table so nobody reads it as a qualification."
+    },
+    {
+      "q": "Do I need a cover note?",
+      "a": "A short one helps: three lines naming the role, the matching certifications and your earliest start date. It should not repeat the resume."
+    },
+    {
+      "q": "How often should the resume be updated?",
+      "a": "After every job, new certificate or expiry change. Updating hour totals monthly takes a few minutes and avoids guesswork later."
+    }
+  ],
+  "related": [
+    "/paths/interviewing-for-an-ndt-supervisor-role",
+    "/paths/visa-and-relocation-for-international-ndt-work",
+    "/careers/ndt-inspector",
+    "/guides/reconcile-incomplete-experience-logbook-before-review"
+  ],
+  "references": [
+    {
+      "label": "ASNT: employer-based certification programs",
+      "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+    },
+    {
+      "label": "ASNT Source: excerpt of SNT-TC-1A training and experience table",
+      "url": "https://source.asnt.org/22d6m27/59"
+    }
+  ],
+  "modified": "2026-12-31"
+};
 
 export const metadata: Metadata = {
-  title: "NDT Resume Templates That Actually Pass Recruiter Screening",
-  description: "NDT Resume Templates That Actually Pass Recruiter Screening explained for NDT job seekers — covering NDT resume, common pitfalls, and the data your audit p...",
-  keywords: ["NDT resume","inspector CV","NDT job application","NDT cover letter"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-careers-portal.vercel.app/paths/ndt-resume-templates-that-actually-pass-screening" },
-  openGraph: {
-    title: "NDT Resume Templates That Actually Pass Recruiter Screening",
-    description: "NDT Resume Templates That Actually Pass Recruiter Screening explained for NDT job seekers — covering NDT resume, common pitfalls, and the data your audit p...",
-    type: 'article',
-    url: "https://ndt-careers-portal.vercel.app/paths/ndt-resume-templates-that-actually-pass-screening",
-    siteName: "NDT Careers Portal",
-    locale: 'en_US',
-    publishedTime: "2025-05-12T00:00:00.000Z",
-    modifiedTime: "2025-05-12T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-careers-portal.vercel.app/paths/ndt-resume-templates-that-actually-pass-screening", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "NDT Resume Templates That Actually Pass Recruiter Screening",
-  "description": "NDT Resume Templates That Actually Pass Recruiter Screening explained for NDT job seekers — covering NDT resume, common pitfalls, and the data your audit p...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-careers-portal.vercel.app"
-  },
-  "datePublished": "2025-05-12T00:00:00.000Z",
-  "dateModified": "2025-05-12T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-careers-portal.vercel.app/paths/ndt-resume-templates-that-actually-pass-screening"
-  },
-  "keywords": "NDT resume, inspector CV, NDT job application, NDT cover letter"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/paths" className="hover:underline">paths</a>
-        <span> / </span>
-        <span>NDT Resume Templates That Actually Pass Recruiter Screening</span>
-      </nav>
-      <h1>NDT Resume Templates That Actually Pass Recruiter Screening</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT job seekers, career changers, hiring managers need to make when working on NDT careers and hiring. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of ndt resume that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT job seekers how often ndt resume drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most ndt resume programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>First role</th><td>Which tasks would a trainee actually observe or perform under supervision?</td></tr><tr><th>Adding a method</th><td>Who will review the activity log and confirm which experience is relevant?</td></tr><tr><th>Preparing for Level III</th><td>What evidence and employer responsibilities remain outside the preparation course?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to ndt resume usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible ndt resume report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of ndt resume should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize ndt resume in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/consulting/ndt-consulting-level-iii" rel="noopener">the ndt consulting deer park page on Atlantis NDT</a> to align their practice with what is already published in the wider community.</p><h3>How NDT resume fits into the bigger picture</h3>
-<p>It is easy to study NDT resume as an isolated subject — most courses do exactly that — but the engineering value only appears when you place NDT resume alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.api.org/products-and-services/individual-certification-programs" rel="noopener nofollow">the API ICP individual certification program</a> to align their practice with what is already published in the wider community. For most NDT job seekers the question is not "what is NDT resume?" but "where does NDT resume sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in NDT resume, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on inspector CV</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>NDT cover letter engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in NDT resume usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How inspector CV fits into the bigger picture</h3>
-<p>It is easy to study inspector CV as an isolated subject — most courses do exactly that — but the engineering value only appears when you place inspector CV alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.api.org/products-and-services/individual-certification-programs" rel="noopener nofollow">the API ICP individual certification program</a> to align their practice with what is already published in the wider community. For most NDT job seekers the question is not "what is inspector CV?" but "where does inspector CV sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in inspector CV, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on NDT Careers Portal</h2>
-<ul>
-<li><a href="/salary/by-method">NDT Salary by Method and Region: A 2026 Snapshot</a></li>
-<li><a href="/paths/transitioning-from-welder-to-ndt-inspector">Transitioning From Welder to NDT Inspector: A Practical Roadmap</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

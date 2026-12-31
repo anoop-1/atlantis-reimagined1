@@ -1,128 +1,122 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "oil-gas-inspection-guide",
+  "path": "/sectors/lease-tank-battery-inspection-program",
+  "title": "Tank Battery Inspection Program for Lease Operators",
+  "description": "How to build a lease tank battery inspection program: route checks, thickness surveys, floors, berm capacity math, SPCC duties and what each record must show.",
+  "h1": "Building an inspection program for a lease tank battery",
+  "summary": "A workable tank battery program has four layers: a route check on every visit, a documented visual round of tanks, supports, berms and piping, a thickness survey of shells and roofs, and a planned internal look at the floors. Each layer catches damage the others miss. Set the intervals from corrosion rate, water service and what a leak would reach.",
+  "offer": "inspection",
+  "handoff": "Bring in a qualified inspection crew when shell or roof readings are needed, when a floor has to be scanned after cleaning, or when a tank shows bulging, tilting or a leak below the liquid line. Send the tank list, strapping tables, water history and last survey so the scope can be fixed before anyone travels.",
+  "sections": [
+    {
+      "heading": "The four layers, and who does each one",
+      "html": "\u003cp>This page is for the production foreman who owns a string of small batteries and has been asked to show a program, not a pile of gauge sheets. The answer is a short table. Fill it in for each battery, put a name against each row, and the program exists.\u003c/p>\u003ctable>\u003ccaption>Program layers for an onshore tank battery\u003c/caption>\u003cthead>\u003ctr>\u003cth>Layer\u003c/th>\u003cth>Who can do it\u003c/th>\u003cth>What it finds\u003c/th>\u003cth>What it cannot find\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Route check\u003c/td>\u003ctd>Pumper, every visit\u003c/td>\u003ctd>Wet spots, open or leaking hatches, smells, level alarms in fault, damaged stairs\u003c/td>\u003ctd>Thinning, floor pits, slow seepage under a tank\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Documented visual round\u003c/td>\u003ctd>Trained operator or inspector\u003c/td>\u003ctd>Coating failure, seam weeps, settlement, blocked vents, low berms, bad pipe supports\u003c/td>\u003ctd>Internal corrosion that has not broken through\u003c/td>\u003c/tr>\u003ctr>\u003ctd>External thickness survey\u003c/td>\u003ctd>Certified ultrasonic technician\u003c/td>\u003ctd>General and banded loss on shells, roof thinning, nozzle and pipe loss\u003c/td>\u003ctd>Isolated pits between readings, underside of the floor\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Internal inspection\u003c/td>\u003ctd>Inspector, after cleaning and gas freeing\u003c/td>\u003ctd>Floor pits, lining damage, corner weld loss, roof underside corrosion\u003c/td>\u003ctd>Future damage; it is a snapshot\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Only the last two layers need outside skills. The first two fail for a simpler reason: nobody writes down the visits on which nothing was wrong. A clean record is still a record, and it is what proves a leak is new.\u003c/p>"
+    },
+    {
+      "heading": "What the battery is made of and where each part fails",
+      "html": "\u003cp>A typical onshore battery holds one or more oil tanks, a water tank, a heater treater or gun barrel, a vapour line to a flare or recovery unit, transfer piping and a load line. Welded steel is common. Older sites may have bolted steel tanks, and water tanks are often fibreglass.\u003c/p>\u003cp>Steel oil tanks rarely wear out evenly. Three bands matter most:\u003c/p>\u003cul>\u003cli>\u003cstrong>The bottom few inches and the floor.\u003c/strong> Produced water settles under the oil. It carries salt and often bacteria, and sits still. Pits form here from the inside.\u003c/li>\u003cli>\u003cstrong>The vapour space.\u003c/strong> Moist gas condenses on the underside of the roof and the top of the shell. If hydrogen sulphide (H2S) or air gets in, the roof can thin fast while the shell looks sound.\u003c/li>\u003cli>\u003cstrong>The outside bottom edge.\u003c/strong> Gravel, spilled product and rainwater hold moisture against the chime, the joint between shell and floor. Soil heaped above that joint hides it.\u003c/li>\u003c/ul>\u003cp>Bolted tanks leak at gaskets and bolt holes before the plate itself is thin. Fibreglass does not rust, but it cracks at nozzles that carry unsupported pipe, and sunlight degrades the resin surface. Look for star-shaped crazing, white stress marks and damp patches. A steel thickness gauge procedure does not transfer to it.\u003c/p>\u003cp>Heater treaters are fired pressure vessels, not tanks. Their fire tubes need a separate plan. The page on \u003ca href=\"/sectors/separator-and-knockout-drum-inspection\">separators and knockout drums\u003c/a> covers the pressure vessel side.\u003c/p>"
+    },
+    {
+      "heading": "Federal spill rules that shape the round",
+      "html": "\u003cp>In the United States, onshore production sites above the storage threshold fall under the Spill Prevention, Control and Countermeasure rule, known as SPCC. The production section is 40 CFR 112.9. It asks for specific things that belong on the round sheet:\u003c/p>\u003cul>\u003cli>Containment for tank battery and treating installations that holds the whole of the largest single container, plus freeboard for rain.\u003c/li>\u003cli>Visual inspection of each container on a regular schedule, with foundations and supports named in the text.\u003c/li>\u003cli>At least one overfill measure: enough spare capacity, equalising lines between tanks, vacuum protection, or high-level sensors that alarm.\u003c/li>\u003cli>Regular inspection of aboveground valves and piping, and a written maintenance program for flowlines and gathering lines inside the facility.\u003c/li>\u003cli>Frequent checks of saltwater disposal equipment, above all after a sudden change in temperature.\u003c/li>\u003c/ul>\u003cp>Some process vessels and produced water containers may use an alternative to full-size containment, with extra inspection duties. That alternative ends if a discharge passes 1,000 US gallons once, or 42 US gallons in each of two discharges within twelve months. The site then has six months to install containment.\u003c/p>\u003cp>State oil and gas agencies add their own tank, flowline and air rules, and these differ widely. Put the state requirement next to the federal one on the same sheet, and use whichever is tighter.\u003c/p>"
+    },
+    {
+      "heading": "Worked example: does the berm still hold the largest tank?",
+      "html": "\u003cp>This is the calculation most batteries never repeat after construction. Example figures only, for illustration.\u003c/p>\u003cp>Four tanks, each 12 ft in diameter and 400 bbl, stand in a berm 60 ft by 40 ft inside. The design height was 2.5 ft.\u003c/p>\u003col>\u003cli>Floor area inside the berm: 60 × 40 = 2,400 sq ft.\u003c/li>\u003cli>Area taken by the three tanks that have not failed: 3 × 113.1 = 339 sq ft. Net area is 2,061 sq ft.\u003c/li>\u003cli>One 400 bbl tank holds 400 × 5.615 = 2,246 cu ft.\u003c/li>\u003cli>Depth of liquid if that tank empties: 2,246 ÷ 2,061 = 1.09 ft.\u003c/li>\u003cli>Freeboard at the design height: 2.5 − 1.09 = 1.41 ft, or about 17 in.\u003c/li>\u003c/ol>\u003cp>Now suppose truck traffic has worn one corner to 1.5 ft. Freeboard falls to 0.41 ft, about 5 in. The berm is only as high as its lowest point, so the round must measure that point rather than tick a box marked \"berm OK\". Compare the remaining depth with the design storm used in the site SPCC plan.\u003c/p>\u003cp>Pipe penetrations, animal burrows, and a drain valve left open defeat the sum completely. Check all three. The rule also expects rainwater to be inspected for oil before it is drained off.\u003c/p>"
+    },
+    {
+      "heading": "Taking thickness readings that can be trended",
+      "html": "\u003cp>A straight-beam ultrasonic gauge measures wall from the outside while the tank stays in service. It works well on sound shell plate. The value comes from repeating the same points, so mark them and draw them.\u003c/p>\u003cp>For a small shop-welded tank, a sensible starting layout is:\u003c/p>\u003cul>\u003cli>Four vertical lines around the shell, one of them beside the inlet and one on the side facing prevailing weather.\u003c/li>\u003cli>Readings close together over the bottom foot, at the usual oil and water contact, at mid-height, and just below the roof.\u003c/li>\u003cli>A pattern on the roof near the vent, the thief hatch and any low spot that ponds water, taken from a safe platform and never by walking on an untested deck.\u003c/li>\u003cli>Each nozzle neck at four clock positions, plus the first elbow outside each water line.\u003c/li>\u003c/ul>\u003cp>Thin plate brings its own errors. Tank shells are often around 3/16 in, and some single-element probes cannot separate echoes that close together. A dual-element probe or an echo-to-echo mode with a thin step block avoids doubled readings. If the gauge suddenly shows about twice the expected wall, suspect a doubled echo before celebrating.\u003c/p>\u003cp>Spot readings miss pits. When one line shows a low value, scan the area around it by sliding the probe, then record the minimum and its position. The \u003ca href=\"/technology\">technology section\u003c/a> compares spot gauging with area scanning.\u003c/p>"
+    },
+    {
+      "heading": "From two readings to a next inspection date",
+      "html": "\u003cp>The figures below are an example, invented to show the method.\u003c/p>\u003ctable>\u003ccaption>Shell readings on one oil tank, start wall 0.188 in, age 11 years\u003c/caption>\u003cthead>\u003ctr>\u003cth>Location\u003c/th>\u003cth>Reading (in)\u003c/th>\u003cth>Loss (in)\u003c/th>\u003cth>Rate (in/yr)\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Mid-height, north\u003c/td>\u003ctd>0.171\u003c/td>\u003ctd>0.017\u003c/td>\u003ctd>0.0015\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Below roof, south\u003c/td>\u003ctd>0.168\u003c/td>\u003ctd>0.020\u003c/td>\u003ctd>0.0018\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Water contact, inlet side\u003c/td>\u003ctd>0.142\u003c/td>\u003ctd>0.046\u003c/td>\u003ctd>0.0042\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Say the tank engineer has set a retirement wall of 0.100 in for this tank. The water contact point has 0.042 in left, which is 10 years at 0.0042 in per year. Many owners then inspect at no more than half the remaining life, giving five years.\u003c/p>\u003cp>Three cautions apply. The start wall is assumed, so mill tolerance sits inside the rate. The rate is an average since new, and it hides a recent jump after a water cut increase or a chemical change. And 0.100 in is not a rule from any code quoted here: someone competent has to calculate the limit for the tank diameter, liquid height and joint type.\u003c/p>"
+    },
+    {
+      "heading": "Floors, linings and the internal inspection",
+      "html": "\u003cp>External gauging tells you nothing about the floor plate. For that the tank must be emptied, cleaned, isolated and freed of gas, then entered under a permit. Plan the entry around another job, such as a sludge cleanout or a lining repair.\u003c/p>\u003cp>Inside, look first and measure second. Probe pits with a depth gauge. Tap or test the lining where it has blistered, and use a holiday detector on coatings that are due to go back into service. A magnetic flux leakage floor scanner can cover open plate quickly, with ultrasonics proving up each indication, but small tanks leave little clear floor and the scanner cannot reach the plate next to the shell. That strip needs hand scanning. Vacuum-box testing of floor and corner welds shows through-leaks only.\u003c/p>\u003cp>If a tank cannot be opened this year, reduce the risk by other means: drain water more often, treat for bacteria, and watch the ground at the chime and any tell-tale pipes under a raised base.\u003c/p>"
+    },
+    {
+      "heading": "Which tank standard fits which tank",
+      "html": "\u003cp>Two documents get mixed up. API 12R1 was written for setting, maintaining, inspecting, operating and repairing tanks in production service, which describes most lease batteries. API 653 deals with larger welded tanks, normally built to API 650, with formal methods for shell, floor and settlement evaluation. A crude terminal with field-erected tanks belongs under the second. A battery with 400 bbl shop tanks usually belongs under the first.\u003c/p>\u003cp>Do not borrow an interval from one to satisfy the other. Get the current edition and copy its intervals and personnel requirements into the program with the clause number. This page leaves those numbers out because the current text could not be confirmed from a public source. The Steel Tank Institute standard SP001 is another choice for shop-built tanks, and the SPCC plan should name whichever one the certifying engineer accepted.\u003c/p>\u003cp>A larger welded tank also needs settlement survey points, roof and seal checks and a defined out-of-service interval. More on code selection is in the \u003ca href=\"/api-codes\">API codes section\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Hatch gauging is the most dangerous minute of the round",
+      "html": "\u003cp>OSHA and NIOSH warn that opening a thief hatch can release hydrocarbon vapour in amounts that cause collapse and death, along with low oxygen and fire risk. Their review covered nine worker deaths from 2010 to 2014, and all of those workers were alone.\u003c/p>\u003cul>\u003cli>Gauge and sample without opening the hatch where equipment allows.\u003c/li>\u003cli>Do not gauge or sample alone. The second person stays outside the vapour area.\u003c/li>\u003cli>Wear a calibrated multi-gas and oxygen monitor, and stand upwind.\u003c/li>\u003cli>Remember that filter respirators do not protect against light hydrocarbon vapour or lack of oxygen.\u003c/li>\u003c/ul>\u003cp>An inspector who only needs roof thickness has no reason to open the hatch. Write that into the job plan.\u003c/p>"
+    },
+    {
+      "heading": "What goes in the file, and what happens to a finding",
+      "html": "\u003ctable>\u003ccaption>Finding, first response and close-out evidence\u003c/caption>\u003cthead>\u003ctr>\u003cth>Finding\u003c/th>\u003cth>First response\u003c/th>\u003cth>Evidence that closes it\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Weep at a seam or nozzle\u003c/td>\u003ctd>Lower the level below it, contain, repair under permit\u003c/td>\u003ctd>Repair record, leak test result, new readings nearby\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Wall below the set limit\u003c/td>\u003ctd>Restrict level or remove from service; engineer reviews\u003c/td>\u003ctd>Calculation, area scan map, decision signed and dated\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Low corner of berm\u003c/td>\u003ctd>Rebuild to design height\u003c/td>\u003ctd>Measured height at the low point, photo with scale\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Vent blocked or hatch not sealing\u003c/td>\u003ctd>Clear or replace; check for roof buckling\u003c/td>\u003ctd>Device tag, set point, date tested\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Tilt or settlement\u003c/td>\u003ctd>Stop filling, survey levels, check attached pipe\u003c/td>\u003ctd>Level survey and engineer comment\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Each tank needs an identity number that never changes, even when the tank is moved to another lease. Moved tanks are the main reason thickness histories turn into nonsense. Keep the drawing of reading points, the gauge serial number, the calibration block used, the technician certification and the photos with that number.\u003c/p>\u003cp>A visual round can say a tank looked sound on a given day. A shell survey can say the measured points were above a limit. Neither can say the floor is good. If the record admits that gap, the next person knows what to open first. The \u003ca href=\"/guides/oil-gas-inspection-work-package\">work package guide\u003c/a> shows how to scope that entry.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How often should a lease tank battery be inspected?",
+      "a": "Pumpers should check it on each visit. A documented visual round needs a fixed schedule written in the SPCC plan. Thickness and internal intervals should come from the tank standard the site has adopted, measured corrosion rate and the consequence of a leak."
+    },
+    {
+      "q": "Does API 653 apply to 400 barrel production tanks?",
+      "a": "Usually not. API 653 is aimed at larger welded tanks built to API 650 or its predecessor. API 12R1 was written for tanks in production service. Check the scope of the current edition and what your SPCC plan and state agency require."
+    },
+    {
+      "q": "Can a tank floor be inspected without emptying the tank?",
+      "a": "Not with ordinary thickness gauging from outside. Some screening methods work from the tank edge or listen for active leaks, but they do not give pit depths. A reliable floor result means cleaning the tank, entering it and scanning the plate."
+    },
+    {
+      "q": "What size must the berm be?",
+      "a": "For production tank batteries, 40 CFR 112.9 asks for the entire capacity of the largest single container plus freeboard for precipitation. Work it out from measured dimensions, take off the space filled by other tanks, and use the lowest point of the berm."
+    },
+    {
+      "q": "Why is the tank roof often thinner than the shell?",
+      "a": "Wet vapour condenses on the cool steel under the roof. With hydrogen sulphide, carbon dioxide or oxygen present, that film is corrosive, and the roof plate is often thin to begin with. Never step on a roof whose thickness is unknown."
+    },
+    {
+      "q": "Do fibreglass water tanks need inspection?",
+      "a": "Yes. They do not rust, but they crack at nozzles, craze on the surface and fail from impact or poor bedding. Inspect visually for damp patches, white stress marks and pipe loads on fittings. Follow the maker for any further testing."
+    }
+  ],
+  "related": [
+    "/sectors/separator-and-knockout-drum-inspection",
+    "/sectors/lact-skid-and-meter-prover-inspection",
+    "/upstream"
+  ],
+  "references": [
+    {
+      "label": "40 CFR 112.9, SPCC requirements for onshore oil production facilities",
+      "url": "https://www.law.cornell.edu/cfr/text/40/112.9"
+    },
+    {
+      "label": "EPA SPCC guidance for regional inspectors, chapter 7: inspection, evaluation and testing",
+      "url": "https://www.epa.gov/sites/default/files/2014-04/documents/7_inspectionsevaluation_testing_2014.pdf"
+    },
+    {
+      "label": "API 12R1 title and scope, tanks in production service",
+      "url": "https://knowledge.bsigroup.com/products/recommended-practice-for-setting-maintenance-inspection-operation-and-repair-of-tanks-in-production-service-1"
+    },
+    {
+      "label": "OSHA and NIOSH hazard alert on manual tank gauging and sampling",
+      "url": "https://osha.gov/Publications/OSHA3843.pdf"
+    },
+    {
+      "label": "API 653, 2003 public copy (older edition)",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf"
+    }
+  ],
+  "modified": "2026-12-31"
+};
 
 export const metadata: Metadata = {
-  title: "Lease Tank Battery Inspection Program for Upstream Operators",
-  description: "Practical guide for upstream/midstream/downstream inspection leads: how to apply lease tank battery in real inspection work, what auditors expect, and wher...",
-  keywords: ["lease tank battery","upstream tank inspection","production tank","wellsite tank"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://oil-gas-inspection-guide.vercel.app/sectors/lease-tank-battery-inspection-program" },
-  openGraph: {
-    title: "Lease Tank Battery Inspection Program for Upstream Operators",
-    description: "Practical guide for upstream/midstream/downstream inspection leads: how to apply lease tank battery in real inspection work, what auditors expect, and wher...",
-    type: 'article',
-    url: "https://oil-gas-inspection-guide.vercel.app/sectors/lease-tank-battery-inspection-program",
-    siteName: "Oil & Gas Inspection Guide",
-    locale: 'en_US',
-    publishedTime: "2026-05-12T00:00:00.000Z",
-    modifiedTime: "2026-05-12T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://oil-gas-inspection-guide.vercel.app/sectors/lease-tank-battery-inspection-program", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Lease Tank Battery Inspection Program for Upstream Operators",
-  "description": "Practical guide for upstream/midstream/downstream inspection leads: how to apply lease tank battery in real inspection work, what auditors expect, and wher...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://oil-gas-inspection-guide.vercel.app"
-  },
-  "datePublished": "2026-05-12T00:00:00.000Z",
-  "dateModified": "2026-05-12T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://oil-gas-inspection-guide.vercel.app/sectors/lease-tank-battery-inspection-program"
-  },
-  "keywords": "lease tank battery, upstream tank inspection, production tank, wellsite tank"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/sectors" className="hover:underline">sectors</a>
-        <span> / </span>
-        <span>Lease Tank Battery Inspection Program for Upstream Operators</span>
-      </nav>
-      <h1>Lease Tank Battery Inspection Program for Upstream Operators</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions upstream/midstream/downstream inspection leads need to make when working on oil & gas inspection. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of lease tank battery that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any upstream/midstream/downstream inspection leads how often lease tank battery drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most lease tank battery programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Asset and objective</th><td>Which owner decision will this examination support?</td></tr><tr><th>Preparation and timing</th><td>Which dependencies must be confirmed before the provider can deliver the planned coverage?</td></tr><tr><th>Reporting and escalation</th><td>Who can authorize a scope change and who reviews the resulting evidence?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to lease tank battery usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible lease tank battery report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of lease tank battery should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize lease tank battery in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/helpdesk-for-ndt-inspection-companies" rel="noopener">Atlantis NDT's helpdesk for ndt inspection companies ERP write-up</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/erp/cmms-ndt-inspection-companies-houston" rel="noopener">the cmms ndt inspection companies houston resource on Atlantis NDT</a> to align their practice with what is already published in the wider community.</p><h3>How lease tank battery fits into the bigger picture</h3>
-<p>It is easy to study lease tank battery as an isolated subject — most courses do exactly that — but the engineering value only appears when you place lease tank battery alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/digital-twins-ndt-reporting-oil-gas-asset-integrity" rel="noopener">integrity KPI dashboards built on NDT reporting data</a> to align their practice with what is already published in the wider community. For most upstream/midstream/downstream inspection leads the question is not "what is lease tank battery?" but "where does lease tank battery sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in lease tank battery, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on upstream tank inspection</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>wellsite tank engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in lease tank battery usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How upstream tank inspection fits into the bigger picture</h3>
-<p>It is easy to study upstream tank inspection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place upstream tank inspection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/digital-twins-ndt-reporting-oil-gas-asset-integrity" rel="noopener">integrity KPI dashboards built on NDT reporting data</a> to align their practice with what is already published in the wider community. For most upstream/midstream/downstream inspection leads the question is not "what is upstream tank inspection?" but "where does upstream tank inspection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in upstream tank inspection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on production tank</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on Oil & Gas Inspection Guide</h2>
-<ul>
-<li><a href="/sectors">Upstream vs Midstream vs Downstream: Where Inspection Budget Actually Goes</a></li>
-<li><a href="/sectors/lease-tank-battery-inspection-program">Crude Oil Storage Tank Inspection: API 653 Walkthrough</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

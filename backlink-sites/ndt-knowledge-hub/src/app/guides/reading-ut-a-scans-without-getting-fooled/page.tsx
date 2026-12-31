@@ -1,141 +1,118 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-knowledge-hub",
+  "path": "/guides/reading-ut-a-scans-without-getting-fooled",
+  "title": "Reading UT A-Scans: How to Tell Geometry From a Flaw",
+  "description": "Work through a weld A-scan step by step: plot the echo, test it against root, cap and mode-converted signals, and record why you called it geometry or a flaw.",
+  "h1": "Reading UT A-Scans Without Getting Fooled by Geometry",
+  "summary": "Plot every echo before you name it. Use the sound path, the measured beam angle and the real wall thickness to find where the reflector would sit. Then test that position: scan from the other side, move and rotate the probe, and damp the suspected surface with a finger. Call it geometry only when the position and the behaviour both fit a feature you can show exists.",
+  "offer": "training",
+  "handoff": "Outside help is worth having when two examiners plot the same echo and disagree, or when a new examiner needs supervised practice on welds with known geometry and known flaws before working alone.",
+  "related": [
+    "/methods/ultrasonic-testing",
+    "/guides/surface-or-volumetric-ndt-question-map",
+    "/guides/practical-rt-film-interpretation-from-density-to-defect"
+  ],
+  "sections": [
+    {
+      "heading": "Plot first, name second",
+      "html": "\u003cp>This guide is for the examiner holding a shear wave probe on a butt weld, with an echo on the screen and a decision to make. The A-scan (the plot of echo height against time) gives you two facts: how long the sound took and how much came back. It does not give you a name for the reflector.\u003c/p>\u003cp>The common mistake is to work backwards. The examiner sees a tall echo near the expected root position, thinks \"root\", and moves on. The training manual the US Nuclear Regulatory Commission uses for its own inspectors makes the point plainly: part geometry causes most of the nonrelevant indications met in ultrasonic work, and root and crown signals are often misread.\u003c/p>\u003cp>A safer habit has four steps, always in this order.\u003c/p>\u003col>\u003cli>Peak the echo. Move the probe until the signal is as high as it will go, then stop.\u003c/li>\u003cli>Read the sound path and measure the distance from the probe exit point to a fixed datum, normally the weld centreline marked on the plate.\u003c/li>\u003cli>Calculate depth and surface distance, and draw them on a full-size weld sketch.\u003c/li>\u003cli>Only now ask what lives at that spot.\u003c/li>\u003c/ol>"
+    },
+    {
+      "heading": "What you need on paper before the probe goes down",
+      "html": "\u003cp>A plot is only as good as the numbers under it. Three of them are often assumed instead of measured, and each assumption can turn a flaw into a root bead on paper.\u003c/p>\u003cul>\u003cli>\u003cstrong>Thickness.\u003c/strong> Take straight-beam readings on both sides of the weld, in the scan area. Nominal wall is a purchasing figure. Note any counterbore, taper or mismatch.\u003c/li>\u003cli>\u003cstrong>Beam angle.\u003c/strong> Check the refracted angle on the reference block with the wedge you will use. Wedges wear, and wear changes the angle.\u003c/li>\u003cli>\u003cstrong>Exit point.\u003c/strong> Mark the true index point on the wedge, not the one engraved by the maker.\u003c/li>\u003cli>\u003cstrong>Weld shape.\u003c/strong> Get the bevel angle, root gap and land from the weld procedure sheet, and measure the cap width.\u003c/li>\u003cli>\u003cstrong>Centreline.\u003c/strong> If the cap has been ground flush, find out how the centreline was marked. A line guessed after grinding is not a datum.\u003c/li>\u003c/ul>\u003cp>While the straight beam is out, scan the whole strip of plate the angle beam will pass through. A lamination there can turn the shear beam back up early. The echo that results will plot in a place that makes no sense, and the weld beyond it will not have been examined.\u003c/p>"
+    },
+    {
+      "heading": "Worked example: one echo, two addresses",
+      "html": "\u003cp>The figures below are an illustrative example, not readings from a job. The plate is 1.00 in. thick. The probe has a measured angle of 60 degrees. Sine of 60 degrees is 0.866 and cosine is 0.500.\u003c/p>\u003cp>For a sound path S, the surface distance is S times the sine. The depth travelled is S times the cosine. If that depth is greater than the wall, the beam has bounced, and the true depth is twice the wall minus the figure you got.\u003c/p>\u003ctable>\u003ccaption>Example plot, 60 degree shear wave, 1.00 in. plate\u003c/caption>\u003cthead>\u003ctr>\u003cth>Reading\u003c/th>\u003cth>Sound path\u003c/th>\u003cth>Surface distance\u003c/th>\u003cth>Depth travelled\u003c/th>\u003cth>Plotted depth\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>End of first leg\u003c/td>\u003ctd>2.00 in.\u003c/td>\u003ctd>1.73 in.\u003c/td>\u003ctd>1.00 in.\u003c/td>\u003ctd>1.00 in. (far surface)\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Echo A\u003c/td>\u003ctd>2.15 in.\u003c/td>\u003ctd>1.86 in.\u003c/td>\u003ctd>1.075 in.\u003c/td>\u003ctd>0.925 in. on the second leg\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Echo B\u003c/td>\u003ctd>3.10 in.\u003c/td>\u003ctd>2.68 in.\u003c/td>\u003ctd>1.55 in.\u003c/td>\u003ctd>0.45 in. on the second leg\u003c/td>\u003c/tr>\u003ctr>\u003ctd>End of second leg\u003c/td>\u003ctd>4.00 in.\u003c/td>\u003ctd>3.46 in.\u003c/td>\u003ctd>2.00 in.\u003c/td>\u003ctd>0.00 in. (near surface)\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Echo A is the interesting one. The exit point is 1.80 in. from the centreline, so the reflector plots about 0.06 in. past centre. Folded back into the plate, it sits 0.075 in. above the far surface. Left unfolded, it sits 0.075 in. \u003cem>below\u003c/em> the far surface. That is exactly where the bottom of a root bead would be if the penetration were 0.075 in. proud.\u003c/p>\u003cp>Both addresses are honest answers to the same arithmetic. The screen cannot choose between them. Something else has to: a look at the root if the inside is open, a scan from the other side, or damping.\u003c/p>\u003cp>Echo B is different. It was peaked with the probe set further back, with the exit point 2.60 in. from the centreline, so it plots 0.08 in. past centre. No part of the weld outline is 0.45 in. below the cap surface near the middle of the joint. No simple geometry lives there, so it stays a suspected flaw until something proves otherwise.\u003c/p>"
+    },
+    {
+      "heading": "How far a small input error moves the reflector",
+      "html": "\u003cp>Take Echo B again and change one input at a time. The echo on the screen has not moved. Only the paperwork has.\u003c/p>\u003ctable>\u003ccaption>Echo B replotted with one wrong input (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>What was wrong\u003c/th>\u003cth>Surface distance\u003c/th>\u003cth>Plotted depth\u003c/th>\u003cth>Shift in depth\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Nothing: 60 degrees, 1.00 in.\u003c/td>\u003ctd>2.68 in.\u003c/td>\u003ctd>0.45 in.\u003c/td>\u003ctd>None\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Real angle is 62 degrees\u003c/td>\u003ctd>2.74 in.\u003c/td>\u003ctd>0.54 in.\u003c/td>\u003ctd>0.09 in. deeper\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Real wall is 0.95 in.\u003c/td>\u003ctd>2.68 in.\u003c/td>\u003ctd>0.35 in.\u003c/td>\u003ctd>0.10 in. shallower\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Exit point marked 0.10 in. off\u003c/td>\u003ctd>2.68 in. from a false start\u003c/td>\u003ctd>0.45 in.\u003c/td>\u003ctd>Depth holds; position across the weld moves 0.10 in.\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>A tenth of an inch is enough to walk a lack of fusion off the bevel and into the middle of the weld. If the plot lands somewhere odd, check these inputs before you invent an unusual flaw.\u003c/p>\u003cp>The same table explains many disputes between two examiners. Before arguing about the echo, compare measured thickness, measured angle and datum. The disagreement is often there.\u003c/p>"
+    },
+    {
+      "heading": "Root, cap and the echo that changed its speed",
+      "html": "\u003cp>Three families of geometric signal account for most of the confusion on a single-sided butt weld.\u003c/p>\u003ch3>Root bead\u003c/h3>\u003cp>A root that stands proud returns sound from its far shoulder. The echo appears just beyond the end of the first leg. It tends to run along the whole weld and drift slightly as the bead varies. A root crack may sit very close in time to the bead echo. Evident's flaw detection tutorial notes that the order of the two changes with the side you scan from: the crack comes before the bead from one side and after it from the other.\u003c/p>\u003ch3>Weld cap\u003c/h3>\u003cp>Cap echoes arrive near the end of the second leg. A toe crack shows the same swap of order when you change sides. Couplant pooled at the toe can add a soft, wandering signal, so wipe the cap dry before you judge anything there.\u003c/p>\u003ch3>Mode conversion\u003c/h3>\u003cp>When a shear wave meets a steel surface at less than about 33 degrees from the perpendicular, as it can on the curved face of a root bead, part of it can turn into a longitudinal wave, which travels nearly twice as fast in steel. The instrument does not know. It still draws the echo as if all the travel were shear.\u003c/p>\u003cp>Here is an illustrative case on the same 1.00 in. plate, using typical steel velocities of 0.232 in. per microsecond (longitudinal) and 0.128 (shear). Shear travels 2.00 in. to a root bead. Some of it converts, goes straight up 1.00 in. to the cap, and returns by the same route. The longitudinal inch takes the time shear needs for about 0.55 in. The screen shows a sound path of about 2.55 in. That plots 0.72 in. deep, in sound weld metal, where nothing exists.\u003c/p>\u003cp>The clue is company. A converted echo appears together with the root echo, at a steady gap behind it. It also responds when you press on the \u003cem>cap\u003c/em>, although the plot says the reflector is buried.\u003c/p>"
+    },
+    {
+      "heading": "Tests that separate the two, and what each one proves",
+      "html": "\u003cp>No single test settles every case. Use two that do not share a weakness.\u003c/p>\u003ctable>\u003ccaption>Discrimination tests at the probe\u003c/caption>\u003cthead>\u003ctr>\u003cth>Test\u003c/th>\u003cth>What geometry tends to do\u003c/th>\u003cth>What a flaw tends to do\u003c/th>\u003cth>Where the test misleads\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Scan from the opposite side\u003c/td>\u003ctd>The mirrored feature appears at the mirrored distance\u003c/td>\u003ctd>The plot lands on the same physical spot\u003c/td>\u003ctd>A tilted planar flaw may answer strongly from one side and weakly from the other\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Finger damping with a little couplant\u003c/td>\u003ctd>The echo dips when the reflecting surface is touched\u003c/td>\u003ctd>A buried flaw does not respond\u003c/td>\u003ctd>A surface crack ends at the surface too, so a small change is not proof of geometry\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Travel along the weld\u003c/td>\u003ctd>A fairly constant echo that follows the bead\u003c/td>\u003ctd>A start, a stop and changes in height\u003c/td>\u003ctd>Long lack of root fusion can be steady as well\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Rotate or orbit the probe\u003c/td>\u003ctd>The echo falls off quickly\u003c/td>\u003ctd>A volumetric flaw such as porosity holds a signal over more angles\u003c/td>\u003ctd>Planar flaws also fall off quickly\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Change the beam angle\u003c/td>\u003ctd>The plot stays on the drawn outline\u003c/td>\u003ctd>The plot stays on the same buried point\u003c/td>\u003ctd>A wrong wall thickness shifts both\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Damping deserves care. Watch the echo, not the finger, and have somebody else press if the inside surface is out of your reach. Record what you touched. \"Damped at root\" has meaning only if a hand was at the root.\u003c/p>\u003cp>Some signals never came from the metal. Electrical noise does not move in step with the probe. Lift the probe and look: an echo that stays is not in the weld. A loose cable or a neighbouring welding set is a more likely source.\u003c/p>"
+    },
+    {
+      "heading": "Echo shape: a hint, not a verdict",
+      "html": "\u003cp>Experienced examiners read shape, and there is something in it. A crack or lack of fusion hit square on usually gives a sharp, single peak. Porosity and slag clusters tend to give a broader, ragged group that changes as the probe turns, and are usually weaker for their size.\u003c/p>\u003cp>These are tendencies. Shape also depends on the probe bandwidth, the filter setting, the surface and the angle of attack. A rough crack can look ragged. A single flat slag line can look crisp.\u003c/p>\u003cp>Height misleads even more. A small reflector facing the beam can beat a large one tilted away. That is why amplitude alone cannot tell you size or type. If the job needs through-wall height, use a sizing technique that the procedure has demonstrated. The 6 dB and 20 dB drop methods mark the ends of a reflector by moving the probe until the echo falls by the stated amount. They suit reflectors longer than the beam is wide. For a smaller reflector they mostly measure the beam.\u003c/p>"
+    },
+    {
+      "heading": "Writing down a geometry call so it can be checked",
+      "html": "\u003cp>A geometry call removes an indication from the list of things to repair. It needs as much evidence as a rejection, and it often gets less. Whether a geometric signal must be recorded at all, and at what level, comes from the procedure and the referencing code. When it is recorded, these entries let another person follow the reasoning.\u003c/p>\u003ctable>\u003ccaption>Example of a geometry record (invented entries)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Entry\u003c/th>\u003cth>Example wording\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Position\u003c/td>\u003ctd>12.0 to 15.5 in. from datum 0, scanned from side A, exit point 1.80 in. from centreline\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Signal\u003c/td>\u003ctd>Path 2.15 in., peak 6 dB below reference level\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Plot\u003c/td>\u003ctd>0.06 in. past centreline, 0.075 in. beyond far surface when unfolded\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Evidence 1\u003c/td>\u003ctd>Side B gives the mirrored position at the same station\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Evidence 2\u003c/td>\u003ctd>Echo fell when the root was touched from inside at 13 in.\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Evidence 3\u003c/td>\u003ctd>Root bead measured 0.07 to 0.08 in. proud at the same station\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Conclusion\u003c/td>\u003ctd>Root geometry. No other echo seen between root and cap over this length\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The last line matters. A strong root echo can hide a weaker one close behind it. Saying that you looked, and that nothing else was there, is part of the result.\u003c/p>"
+    },
+    {
+      "heading": "When you still cannot tell",
+      "html": "\u003cp>Sometimes the plot and the tests disagree. Do not average them into a guess. Work through these steps and keep the indication open meanwhile.\u003c/p>\u003col>\u003cli>Repeat the calibration check on the block, then repeat the thickness reading.\u003c/li>\u003cli>Try a second angle. A 45 degree and a 70 degree beam will meet the same root at different incidences.\u003c/li>\u003cli>Ask for the inside to be viewed, or for the cap to be dressed so the probe can travel across it.\u003c/li>\u003cli>Bring in a second examiner and let that person plot the echo before hearing your opinion.\u003c/li>\u003cli>Take it to the Level III named for the job, with the sketch and both plots.\u003c/li>\u003cli>Use another method if the procedure and the owner allow it. The \u003ca href=\"/guides/surface-or-volumetric-ndt-question-map\">surface or volumetric question map\u003c/a> helps pick one that asks a different question.\u003c/li>\u003c/ol>\u003cp>Report what is known: position, length, response and the reason it is unresolved. If the reflector is a real flaw, the referencing code or the owner's engineer decides whether it stays. The examiner's job ends with a location, a characterization and a statement of how sure the evidence allows anyone to be.\u003c/p>"
+    },
+    {
+      "heading": "Practice that builds the habit",
+      "html": "\u003cp>Plotting gets fast only with repetition. A useful exercise needs a sound weld with a known root profile and a second sample with a known flaw near the root.\u003c/p>\u003cul>\u003cli>Scan both samples from both sides and draw every echo above the noise, flaw or not.\u003c/li>\u003cli>Ask a colleague to change the wall figure in your notes by 5 percent without telling you. See how long it takes to notice.\u003c/li>\u003cli>Cover the screen's depth readout and work from path and trigonometry until the numbers agree with it.\u003c/li>\u003cli>Keep the sketches. After ten welds, look at which echo you misnamed most often.\u003c/li>\u003c/ul>\u003cp>For the basics behind all this, read the \u003ca href=\"/methods/ultrasonic-testing\">ultrasonic testing overview\u003c/a>. The limits of every method, UT included, are set out as questions in the \u003ca href=\"/guides/method-limitations-stakeholder-question-record\">method limitations record\u003c/a>.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does the root echo appear slightly past the end of the first leg?",
+      "a": "Because the bead hangs below the inside surface, so the sound travels a little further to reach it. The same distance can also describe a reflector just above the inside surface on the second leg. That is why a second test is needed."
+    },
+    {
+      "q": "Does finger damping prove an echo is geometry?",
+      "a": "It proves the sound is reaching the surface you touched. A root crack also breaks that surface, so damping supports a geometry call but should be paired with the plot and a scan from the other side."
+    },
+    {
+      "q": "How can I recognise a mode-converted echo?",
+      "a": "It normally travels with another geometric echo and keeps the same gap behind it. It plots in a place with no weld feature, and it often reacts when a different surface is damped, such as the cap."
+    },
+    {
+      "q": "Can I use nominal thickness for the plot?",
+      "a": "Only if a measurement shows the wall is nominal. On the second leg an error in thickness counts twice, so a wall 0.05 in. thinner than assumed moves the plotted depth by 0.10 in."
+    },
+    {
+      "q": "Is a tall echo always a serious flaw?",
+      "a": "No. Height depends on orientation, distance, surface and shape as well as size. A square-on corner of sound metal can give one of the tallest echoes on the screen."
+    },
+    {
+      "q": "Do digital screens with a weld overlay solve this?",
+      "a": "They draw the plot for you and save time. The overlay still uses the thickness, angle, exit point and weld shape you typed in, so a wrong entry gives a neat picture of the wrong place."
+    }
+  ],
+  "references": [
+    {
+      "label": "US NRC: NDE Technology and Codes Student Manual, ultrasonic examination chapter",
+      "url": "https://www.nrc.gov/docs/ML1214/ML12146A184.pdf"
+    },
+    {
+      "label": "US NRC: NDE Technology and Codes Student Manual, classification and interpretation of indications",
+      "url": "https://www.nrc.gov/docs/ML1214/ML12146A174.pdf"
+    },
+    {
+      "label": "Evident: Flaw detection tutorial, basic waveform interpretation",
+      "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/basic-waveform-interpretation"
+    },
+    {
+      "label": "NASA: Ultrasonics training handbook, volume I, basic principles",
+      "url": "https://ntrs.nasa.gov/api/citations/19680019309/downloads/19680019309.pdf"
+    }
+  ],
+  "modified": "2026-12-31"
+};
 
 export const metadata: Metadata = {
-  title: "Reading UT A-Scans Without Getting Fooled by Geometry",
-  description: "Working notes for NDT technicians on UT A-scan: how to choose the technique, document the decision, and survive the next audit.",
-  keywords: ["UT A-scan","A-scan interpretation","UT reflector","geometry echo"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-knowledge-hub.vercel.app/guides/reading-ut-a-scans-without-getting-fooled" },
-  openGraph: {
-    title: "Reading UT A-Scans Without Getting Fooled by Geometry",
-    description: "Working notes for NDT technicians on UT A-scan: how to choose the technique, document the decision, and survive the next audit.",
-    type: 'article',
-    url: "https://ndt-knowledge-hub.vercel.app/guides/reading-ut-a-scans-without-getting-fooled",
-    siteName: "NDT Knowledge Hub",
-    locale: 'en_US',
-    publishedTime: "2025-12-02T00:00:00.000Z",
-    modifiedTime: "2025-12-02T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-knowledge-hub.vercel.app/guides/reading-ut-a-scans-without-getting-fooled", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Reading UT A-Scans Without Getting Fooled by Geometry",
-  "description": "Working notes for NDT technicians on UT A-scan: how to choose the technique, document the decision, and survive the next audit.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-knowledge-hub.vercel.app"
-  },
-  "datePublished": "2025-12-02T00:00:00.000Z",
-  "dateModified": "2025-12-02T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-knowledge-hub.vercel.app/guides/reading-ut-a-scans-without-getting-fooled"
-  },
-  "keywords": "UT A-scan, A-scan interpretation, UT reflector, geometry echo"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/guides" className="hover:underline">guides</a>
-        <span> / </span>
-        <span>Reading UT A-Scans Without Getting Fooled by Geometry</span>
-      </nav>
-      <h1>Reading UT A-Scans Without Getting Fooled by Geometry</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT technicians, Level II/III candidates, inspection engineers need to make when working on NDT education. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of ut a-scan that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT technicians how often ut a-scan drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most ut a-scan programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Condition of interest</th><td>Is the question about a visible feature, surface-breaking condition, internal indication or thickness?</td></tr><tr><th>Material and geometry</th><td>Which material facts are confirmed and which are assumptions?</td></tr><tr><th>Required decision</th><td>What will the responsible reviewer need in order to interpret the report?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to ut a-scan usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible ut a-scan report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of ut a-scan should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize ut a-scan in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/cmms-for-india" rel="noopener">Atlantis NDT's cmms for india ERP write-up</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-erp-fort-saskatchewan" rel="noopener">the fort saskatchewan NDT ERP page</a> to align their practice with what is already published in the wider community.</p><h3>How UT A-scan fits into the bigger picture</h3>
-<p>It is easy to study UT A-scan as an isolated subject — most courses do exactly that — but the engineering value only appears when you place UT A-scan alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/phased-array-ultrasonic-testing-complete-technical-guide" rel="noopener">the complete PAUT technical guide</a> to align their practice with what is already published in the wider community. For most NDT technicians the question is not "what is UT A-scan?" but "where does UT A-scan sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in UT A-scan, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on A-scan interpretation</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>geometry echo engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in UT A-scan usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How A-scan interpretation fits into the bigger picture</h3>
-<p>It is easy to study A-scan interpretation as an isolated subject — most courses do exactly that — but the engineering value only appears when you place A-scan interpretation alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/phased-array-ultrasonic-testing-complete-technical-guide" rel="noopener">the complete PAUT technical guide</a> to align their practice with what is already published in the wider community. For most NDT technicians the question is not "what is A-scan interpretation?" but "where does A-scan interpretation sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in A-scan interpretation, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on UT reflector</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>UT A-scan engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in A-scan interpretation usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-
-<h2>Related on NDT Knowledge Hub</h2>
-<ul>
-<li><a href="/guides/ndt-method-selection-decision-framework-2026">NDT Method Selection: A Decision Framework for Inspection Engineers</a></li>
-<li><a href="/certifications/asnt-level-iii">How to Pass the ASNT Level III Basic Exam: 90-Day Study Plan</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

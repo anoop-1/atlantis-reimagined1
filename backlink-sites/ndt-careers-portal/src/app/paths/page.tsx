@@ -8,29 +8,29 @@ const hub = {
   "intro": "Moving from welding into inspection, preparing a resume, interviewing for supervisor roles, choosing offshore or onshore work and planning a move abroad. The guides stick to what a candidate can check and prepare.",
   "items": [
     {
-      "href": "/paths/interviewing-for-an-ndt-supervisor-role",
-      "title": "Interviewing for an NDT Supervisor Role: What the Hiring Manager Looks For",
-      "description": "A field-oriented walkthrough of NDT supervisor interview for NDT job seekers, with decision matrices, code references, and the documentation auditors actua..."
-    },
-    {
       "href": "/paths/ndt-resume-templates-that-actually-pass-screening",
-      "title": "NDT Resume Templates That Actually Pass Recruiter Screening",
-      "description": "NDT Resume Templates That Actually Pass Recruiter Screening explained for NDT job seekers — covering NDT resume, common pitfalls, and the data your audit p..."
-    },
-    {
-      "href": "/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle",
-      "title": "Offshore vs Onshore NDT Careers: Financial and Lifestyle Trade-Offs",
-      "description": "Offshore vs Onshore NDT Careers explained for NDT job seekers — covering offshore NDT job, common pitfalls, and the data your audit packet needs."
+      "title": "An NDT resume layout that a screener can check quickly",
+      "description": "An NDT resume layout with a certification table, method hours, equipment and codes, plus before and after bullet points that a recruiter can check."
     },
     {
       "href": "/paths/transitioning-from-welder-to-ndt-inspector",
-      "title": "Transitioning From Welder to NDT Inspector: A Practical Roadmap",
-      "description": "Transitioning From Welder to NDT Inspector explained for NDT job seekers — covering welder to inspector, common pitfalls, and the data your audit packet ne..."
+      "title": "Moving from welding into NDT inspection",
+      "description": "How a working welder moves into NDT inspection: which skills carry over, which methods to start with, how hours and certification work, and where CWI fits."
+    },
+    {
+      "href": "/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle",
+      "title": "Offshore or onshore NDT work: how to compare them",
+      "description": "Compare offshore and onshore NDT work on real terms: how to work out annual pay from rates and rotations, entry requirements, time at home and career effects."
+    },
+    {
+      "href": "/paths/interviewing-for-an-ndt-supervisor-role",
+      "title": "Preparing for an NDT supervisor interview",
+      "description": "Prepare for an NDT supervisor interview: scenario questions on rejected calls, expired certifications, schedule pressure and records, with how to answer each."
     },
     {
       "href": "/paths/visa-and-relocation-for-international-ndt-work",
-      "title": "Visa and Relocation Pathways for International NDT Work",
-      "description": "A field-oriented walkthrough of NDT visa for NDT job seekers, with decision matrices, code references, and the documentation auditors actually want."
+      "title": "Visas and relocation for NDT work in another country",
+      "description": "How NDT technicians check work visas and certification acceptance for the UK, Canada, the US, UAE and Australia, plus document preparation and scam warnings."
     }
   ]
 };

@@ -47,12 +47,12 @@ export const resources = [
   },
   {
     "href": "/guides/ndt-method-selection-decision-framework-2026",
-    "title": "NDT Method Selection: A Decision Framework for Inspection Engineers (2026)",
+    "title": "NDT Method Selection Decision Framework for Inspection Engineers",
     "group": "Practical guides"
   },
   {
     "href": "/guides/reading-ndt-procedures-asme-section-v-walkthrough",
-    "title": "NDT Procedure Writing: From Blank Page to Approved Document",
+    "title": "Reading an NDT Procedure: An ASME Section V Walkthrough",
     "group": "Practical guides"
   },
   {

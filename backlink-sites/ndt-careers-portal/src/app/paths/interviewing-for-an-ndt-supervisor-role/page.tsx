@@ -1,136 +1,103 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-careers-portal",
+  "path": "/paths/interviewing-for-an-ndt-supervisor-role",
+  "title": "NDT Supervisor Interview: Questions and Good Answers",
+  "description": "Prepare for an NDT supervisor interview: scenario questions on rejected calls, expired certifications, schedule pressure and records, with how to answer each.",
+  "h1": "Preparing for an NDT supervisor interview",
+  "summary": "A supervisor interview tests judgment about people, records and pressure more than your own scanning skill. Expect scenarios about disputed calls, expired certifications, rushed schedules and weak reports. Answer each with what you would check first, who has authority, what you would record and when you would stop the work. Bring real examples with confidential details removed.",
+  "offer": "training",
+  "handoff": "If the new role needs a level or method you do not yet hold, plan that training before the interview and say so openly, with dates.",
+  "sections": [
+    {
+      "heading": "What the panel is trying to find out",
+      "html": "\u003cp>They already assume you can inspect. The open question is whether work done by others will be correct and defensible when you are responsible for it. A supervisor's mistakes are rarely a missed indication on one joint. They are a technician working outside certification, an uncalibrated instrument used for a week, a report changed without a trace, or a crew too afraid to say a scan was poor.\u003c/p>\u003ctable>\u003ccaption>Skill areas and the evidence that shows them\u003c/caption>\u003cthead>\u003ctr>\u003cth>Area\u003c/th>\u003cth>Evidence to bring\u003c/th>\u003cth>Weak sign\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Certification control\u003c/td>\u003ctd>How you tracked levels, expiry and vision tests\u003c/td>\u003ctd>\"HR handles that\"\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Procedure control\u003c/td>\u003ctd>A time you stopped work over a wrong revision\u003c/td>\u003ctd>\"Everyone knows the method\"\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Report review\u003c/td>\u003ctd>What you check before signing\u003c/td>\u003ctd>\"I trust my technicians\"\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Scheduling\u003c/td>\u003ctd>How you replanned when access slipped\u003c/td>\u003ctd>\"The crew simply stays longer\"\u003c/td>\u003c/tr>\u003ctr>\u003ctd>People\u003c/td>\u003ctd>A difficult feedback conversation and its result\u003c/td>\u003ctd>Only stories about your own technical saves\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Find out who on the panel is a Level III, who runs operations and who is from the client side. The same scenario sounds different to each, and a good answer satisfies all three.\u003c/p>"
+    },
+    {
+      "heading": "Know where your authority ends",
+      "html": "\u003cp>Many answers go wrong because the candidate takes decisions that belong to someone else. Under an employer-based programme, the written practice sets who may examine, certify and approve. A Level III or the employer's designated authority typically approves procedures and administers certification; a supervisor runs the work within those rules. Titles differ between companies, so ask what this one means by supervisor.\u003c/p>\u003ctable>\u003ccaption>Who usually decides what\u003c/caption>\u003cthead>\u003ctr>\u003cth>Decision\u003c/th>\u003cth>Typically belongs to\u003c/th>\u003cth>Supervisor's part\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Acceptance call on a weld\u003c/td>\u003ctd>Certified Level II or III in that method\u003c/td>\u003ctd>Arrange review, protect the record\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Change to an NDT procedure\u003c/td>\u003ctd>Level III or designated approver\u003c/td>\u003ctd>Raise the problem with evidence\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Certifying a technician\u003c/td>\u003ctd>The employer under its written practice\u003c/td>\u003ctd>Supply accurate training and hours records\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Repair method\u003c/td>\u003ctd>Client, engineer or welding authority\u003c/td>\u003ctd>Report location and size clearly\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Stopping unsafe work\u003c/td>\u003ctd>Anyone on site\u003c/td>\u003ctd>Stop it and escalate immediately\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>A useful phrase in interviews is: \"I would not decide that alone, and this is who I would take it to.\" It shows control, provided you also say what you would do in the meantime.\u003c/p>\u003cp>Practise saying it with a concrete case. For a procedure problem you might answer: \"The technique sheet does not cover this thickness. I would hold those joints, keep the crew on joints it does cover, send the Level III the drawing and the gap, and tell the planner which items are now waiting.\" The panel hears containment, escalation and communication in one breath.\u003c/p>\u003cp>Also be ready for the reverse question: when did you go beyond your authority, or nearly? A calm example where you caught yourself and handed the decision to the right person is better than claiming it never happened.\u003c/p>"
+    },
+    {
+      "heading": "Scenario 1: a technician and a client disagree on an indication",
+      "html": "\u003cp>The question might be: your Level II rejects a weld, and the client's representative says it is geometry and must be accepted so the line can be tested tonight.\u003c/p>\u003cp>A sound answer runs in order. Hold the joint as not accepted. Check the procedure, calibration and coverage records. Have a second qualified person examine it without being told the first result, if one is available. Where the method allows, add evidence, such as a different beam angle or a look at the fit-up. Record both opinions. If disagreement remains, escalate to the Level III and tell the client the time this will take.\u003c/p>\u003ctable>\u003ccaption>Answer quality for scenario 1\u003c/caption>\u003cthead>\u003ctr>\u003cth>Answer\u003c/th>\u003cth>How it sounds to a panel\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>\"I back my technician, end of story\"\u003c/td>\u003ctd>Loyal, but no verification\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\"The client pays, so I ask him to reconsider\"\u003c/td>\u003ctd>Disqualifying\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\"I verify independently, record both views and escalate\"\u003c/td>\u003ctd>Controlled and fair\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\"I rescan it myself and overrule\"\u003c/td>\u003ctd>Risky unless you hold that certification and the procedure allows it\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Add what you would do afterwards: if geometry was the cause, record it so the next shift does not repeat the argument.\u003c/p>"
+    },
+    {
+      "heading": "Scenario 2: an expired certification found after the fact",
+      "html": "\u003cp>You discover on Friday that a technician's vision examination lapsed three weeks ago and they have signed reports since. This is the question that separates supervisors from senior technicians.\u003c/p>\u003col>\u003cli>Stop that person from performing certified examinations until the requirement is restored.\u003c/li>\u003cli>List every report, joint and component they signed during the gap.\u003c/li>\u003cli>Inform the Level III or quality manager the same day. Do not wait for Monday.\u003c/li>\u003cli>Let the responsible authority decide what must be re-examined and what the client is told.\u003c/li>\u003cli>Fix the cause: a single tracking sheet with warning dates, checked at job allocation.\u003c/li>\u003c/ol>\u003cp>Never offer to backdate a form, and say so if the interviewer pushes. A vision test taken now proves today's eyesight, not last month's. The same logic applies to calibration checks that were not recorded.\u003c/p>\u003cp>Expect a follow-up: what if the technician argues that their eyes have not changed? Reply that the requirement is about having a current record, not about your opinion of their sight. Treat them fairly, since the lapse may be a system failure that sits with the company. Explain what happens to their shifts while the test is arranged, and book it quickly.\u003c/p>\u003cp>A second follow-up is who tells the client. Unless your role says otherwise, that goes through the quality manager or whoever owns the client relationship, with your facts attached. Guessing at consequences in a corridor conversation creates a second problem.\u003c/p>"
+    },
+    {
+      "heading": "Scenario 3: the schedule and the hours do not fit",
+      "html": "\u003cp>A shutdown gives you two technicians and a list that needs about three. Panels want arithmetic, not optimism. Here is an illustration with made-up figures. There are 60 joints, each needing preparation checks, scanning and reporting that average 45 minutes, so 45 hours of work. Two technicians with 9 productive hours each per day provide 18 hours. The list needs 2.5 days if nothing goes wrong.\u003c/p>\u003cp>If the window is 2 days, or 36 hours, the gap is 9 hours. A good answer names the options to the person who owns the schedule: a third qualified technician, a longer window, scaffold and surface preparation done in advance by others, or a priority order agreed by the engineer. It does not include skipping calibration checks or reducing coverage without written approval. Fatigue limits and site working hour rules apply too, so longer shifts are not a free option.\u003c/p>\u003cp>Ask how the company currently plans manpower. It shows you expect to take part in planning, not only receive it.\u003c/p>\u003ch3>How to present the calculation aloud\u003c/h3>\u003cp>State your assumptions first, then the total, then the gap, then the options. Say which assumption is weakest. Preparation time is usually the one: a coating that was not removed or a scaffold that is late can eat more hours than scanning. Offer a checkpoint, for instance comparing actual joints against plan at the end of the first shift, so the schedule owner hears bad news while there is still time to act. A panel rarely cares whether your average was exactly right; it cares that you know a plan can be checked.\u003c/p>"
+    },
+    {
+      "heading": "Scenario 4: reports, records and improvement",
+      "html": "\u003cp>You may be handed a sample report and asked what is wrong. Read it as someone who will have to defend it a year later.\u003c/p>\u003cul>\u003cli>Is the component, joint and drawing revision identified?\u003c/li>\u003cli>Are the procedure and acceptance standard named with revision?\u003c/li>\u003cli>Are instrument, probe or yoke and calibration block identified by serial number?\u003c/li>\u003cli>Can the indication be found again from the datum and dimensions?\u003c/li>\u003cli>Are limitations stated, such as areas not scanned because of access?\u003c/li>\u003cli>Are the examiner's name, level and date present, and the reviewer separate?\u003c/li>\u003c/ul>\u003cp>Then describe how you would fix a repeated problem. A supervisor improves the template and coaches the technician instead of rewriting reports privately. Corrections should be visible, dated and attributable.\u003c/p>\u003cp>Expect a people question too: a technician keeps producing thin reports. Describe a private conversation with two specific examples, the standard you expect, a date to look again and how you would tell whether the cause was skill, time pressure or a bad form.\u003c/p>\u003ch3>A short worked review\u003c/h3>\u003cp>Suppose the sample says: \"Weld 7, UT, acceptable.\" Point out that it names no drawing or revision, no procedure, no probe angle or block, no coverage and no examiner level. Then say what you would do: return it to the examiner, ask for the missing items from records made at the time, and if those records do not exist, arrange re-examination instead of filling the blanks from memory. Finish with the system fix, which is a report form that cannot be submitted with those fields empty.\u003c/p>"
+    },
+    {
+      "heading": "Scenario 5: the first month with an inherited crew",
+      "html": "\u003cp>Panels often finish by asking what you would do in your first thirty days. Resist announcing changes. A new supervisor who rewrites templates in week one learns why the old ones existed only after something goes wrong. Describe how you would find out the real state of the work, then what you would act on immediately and what can wait.\u003c/p>\u003ctable>\u003ccaption>A thirty-day outline you could describe\u003c/caption>\u003cthead>\u003ctr>\u003cth>Period\u003c/th>\u003cth>Look at\u003c/th>\u003cth>Act at once if\u003c/th>\u003cth>Can wait\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Days 1 to 5\u003c/td>\u003ctd>Certification file, vision test dates, stop-work route\u003c/td>\u003ctd>Someone is working outside certification\u003c/td>\u003ctd>Report layout\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Days 6 to 12\u003c/td>\u003ctd>Instrument, probe and block register with calibration status\u003c/td>\u003ctd>An instrument in use is overdue\u003c/td>\u003ctd>Buying new equipment\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Days 13 to 20\u003c/td>\u003ctd>A sample of recent reports from each technician\u003c/td>\u003ctd>A report cannot be traced to a component\u003c/td>\u003ctd>House style\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Days 21 to 30\u003c/td>\u003ctd>One-to-one conversations and job allocation\u003c/td>\u003ctd>A trainee has no named supervisor\u003c/td>\u003ctd>Rota redesign\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Say that you would share what you found with your manager and the Level III, including the uncomfortable items, with a proposed order and dates. That shows you understand a supervisor inherits liabilities as well as people.\u003c/p>\u003cp>Add one sentence on the crew itself. Former peers or longer-serving technicians may doubt a newcomer. Ask each what slows their work down, fix one small thing you can fix, and say honestly which requests you cannot grant and why. Trust tends to follow a few kept promises more than a speech.\u003c/p>"
+    },
+    {
+      "heading": "Questions to ask them, and a preparation plan",
+      "html": "\u003cul>\u003cli>Which certification scheme and written practice apply, and who is the Level III?\u003c/li>\u003cli>How many technicians would report to this role, and across how many sites?\u003c/li>\u003cli>Who reviews reports today, and how long does review take?\u003c/li>\u003cli>May the supervisor stop work, and has anyone done so?\u003c/li>\u003cli>How much of the week is expected to be hands-on inspection?\u003c/li>\u003c/ul>\u003ctable>\u003ccaption>One week of preparation\u003c/caption>\u003cthead>\u003ctr>\u003cth>Day\u003c/th>\u003cth>Task\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>1\u003c/td>\u003ctd>Reread the advert and list the methods, codes and sectors named\u003c/td>\u003c/tr>\u003ctr>\u003ctd>2\u003c/td>\u003ctd>Write four short stories: a dispute, a mistake of yours, a schedule change, coaching\u003c/td>\u003c/tr>\u003ctr>\u003ctd>3\u003c/td>\u003ctd>Review how certification, vision tests and calibration are tracked where you work\u003c/td>\u003c/tr>\u003ctr>\u003ctd>4\u003c/td>\u003ctd>Practise the four scenarios aloud with a colleague who interrupts\u003c/td>\u003c/tr>\u003ctr>\u003ctd>5\u003c/td>\u003ctd>Prepare your questions and check your own certificate dates\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Include one mistake of your own. State what happened, what you did and what now prevents a repeat. Remove client and colleague names. If your resume needs tightening first, see the \u003ca href=\"/paths/ndt-resume-templates-that-actually-pass-screening\">resume layout guide\u003c/a>. For the role beyond supervision, the page on \u003ca href=\"/careers/level-iii-consultant\">Level III consulting work\u003c/a> shows what changes again.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need Level III to be an NDT supervisor?",
+      "a": "It depends on the company. Many supervisors are experienced Level II technicians, while some employers or contracts require a Level III. Ask how the role is defined."
+    },
+    {
+      "q": "Should I bring documents to the interview?",
+      "a": "Bring your certificates and a blank or fully anonymised report format you designed. Do not bring client reports or procedures belonging to a current employer."
+    },
+    {
+      "q": "How do I answer if I have never supervised?",
+      "a": "Use real moments where you led: mentoring a trainee, planning a shift, running a handover or stopping a job. Say clearly that the formal title would be new."
+    },
+    {
+      "q": "What is the worst answer to a pressure question?",
+      "a": "Any answer that trades record accuracy for schedule, such as signing first and checking later, or changing a finding because someone senior insisted."
+    },
+    {
+      "q": "How technical will the interview be?",
+      "a": "Expect at least one method question in your certified area and one code or procedure question. Answer what you know and say how you would confirm the rest."
+    }
+  ],
+  "related": [
+    "/paths/ndt-resume-templates-that-actually-pass-screening",
+    "/careers/level-iii-consultant",
+    "/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle",
+    "/guides/ndt-career-training-route-map"
+  ],
+  "references": [
+    {
+      "label": "ASNT: employer-based certification programs",
+      "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+    },
+    {
+      "label": "ASNT Source: excerpt of SNT-TC-1A training and experience table",
+      "url": "https://source.asnt.org/22d6m27/59"
+    },
+    {
+      "label": "HSE: fatigue and human factors",
+      "url": "https://www.hse.gov.uk/humanfactors/topics/fatigue.htm"
+    }
+  ],
+  "modified": "2026-12-31"
+};
 
 export const metadata: Metadata = {
-  title: "Interviewing for an NDT Supervisor Role: What the Hiring Manager Looks For",
-  description: "A field-oriented walkthrough of NDT supervisor interview for NDT job seekers, with decision matrices, code references, and the documentation auditors actua...",
-  keywords: ["NDT supervisor interview","inspection supervisor","NDT manager interview","inspection lead role"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-careers-portal.vercel.app/paths/interviewing-for-an-ndt-supervisor-role" },
-  openGraph: {
-    title: "Interviewing for an NDT Supervisor Role: What the Hiring Manager Looks For",
-    description: "A field-oriented walkthrough of NDT supervisor interview for NDT job seekers, with decision matrices, code references, and the documentation auditors actua...",
-    type: 'article',
-    url: "https://ndt-careers-portal.vercel.app/paths/interviewing-for-an-ndt-supervisor-role",
-    siteName: "NDT Careers Portal",
-    locale: 'en_US',
-    publishedTime: "2025-09-06T00:00:00.000Z",
-    modifiedTime: "2025-09-06T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-careers-portal.vercel.app/paths/interviewing-for-an-ndt-supervisor-role", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Interviewing for an NDT Supervisor Role: What the Hiring Manager Looks For",
-  "description": "A field-oriented walkthrough of NDT supervisor interview for NDT job seekers, with decision matrices, code references, and the documentation auditors actua...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-careers-portal.vercel.app"
-  },
-  "datePublished": "2025-09-06T00:00:00.000Z",
-  "dateModified": "2025-09-06T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-careers-portal.vercel.app/paths/interviewing-for-an-ndt-supervisor-role"
-  },
-  "keywords": "NDT supervisor interview, inspection supervisor, NDT manager interview, inspection lead role"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/paths" className="hover:underline">paths</a>
-        <span> / </span>
-        <span>Interviewing for an NDT Supervisor Role: What the Hiring Manager Looks For</span>
-      </nav>
-      <h1>Interviewing for an NDT Supervisor Role: What the Hiring Manager Looks For</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT job seekers, career changers, hiring managers need to make when working on NDT careers and hiring. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of ndt supervisor interview that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT job seekers how often ndt supervisor interview drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most ndt supervisor interview programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>First role</th><td>Which tasks would a trainee actually observe or perform under supervision?</td></tr><tr><th>Adding a method</th><td>Who will review the activity log and confirm which experience is relevant?</td></tr><tr><th>Preparing for Level III</th><td>What evidence and employer responsibilities remain outside the preparation course?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to ndt supervisor interview usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible ndt supervisor interview report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of ndt supervisor interview should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize ndt supervisor interview in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-erp-solution" rel="noopener">the NDT ERP solution overview</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/erp/apps/ndt-reports" rel="noopener">the NDT reporting software product page</a> to align their practice with what is already published in the wider community.</p><h3>How NDT supervisor interview fits into the bigger picture</h3>
-<p>It is easy to study NDT supervisor interview as an isolated subject — most courses do exactly that — but the engineering value only appears when you place NDT supervisor interview alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.imca-int.com/" rel="noopener nofollow">the IMCA technical resources for offshore work</a> to align their practice with what is already published in the wider community. For most NDT job seekers the question is not "what is NDT supervisor interview?" but "where does NDT supervisor interview sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in NDT supervisor interview, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on inspection supervisor</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>inspection lead role engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in NDT supervisor interview usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How inspection supervisor fits into the bigger picture</h3>
-<p>It is easy to study inspection supervisor as an isolated subject — most courses do exactly that — but the engineering value only appears when you place inspection supervisor alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.imca-int.com/" rel="noopener nofollow">the IMCA technical resources for offshore work</a> to align their practice with what is already published in the wider community. For most NDT job seekers the question is not "what is inspection supervisor?" but "where does inspection supervisor sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in inspection supervisor, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on NDT manager interview</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-
-<h2>Related on NDT Careers Portal</h2>
-<ul>
-<li><a href="/salary/by-method">NDT Salary by Method and Region: A 2026 Snapshot</a></li>
-<li><a href="/paths/transitioning-from-welder-to-ndt-inspector">Transitioning From Welder to NDT Inspector: A Practical Roadmap</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }
