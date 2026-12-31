@@ -8,29 +8,29 @@ const hub = {
   "intro": "Wellheads, separators, tank batteries, metering skids and gas plants, each with the damage to expect, the points to measure and the record that supports the next decision.",
   "items": [
     {
-      "href": "/sectors/gas-processing-plant-inspection-priority-units",
-      "title": "Gas Processing Plant Inspection: Priority Units and Risk-Ranked NDT",
-      "description": "A field-oriented walkthrough of gas processing inspection for upstream/midstream/downstream inspection leads, with decision matrices, code references, and ..."
-    },
-    {
-      "href": "/sectors/lact-skid-and-meter-prover-inspection",
-      "title": "LACT Skid and Meter Prover Inspection: What QA Should Look For",
-      "description": "LACT Skid and Meter Prover Inspection explained for upstream/midstream/downstream inspection leads — covering LACT skid, common pitfalls, and the data your..."
-    },
-    {
       "href": "/sectors/lease-tank-battery-inspection-program",
-      "title": "Lease Tank Battery Inspection Program for Upstream Operators",
-      "description": "Practical guide for upstream/midstream/downstream inspection leads: how to apply lease tank battery in real inspection work, what auditors expect, and wher..."
+      "title": "Building an inspection program for a lease tank battery",
+      "description": "How to build a lease tank battery inspection program: route checks, thickness surveys, floors, berm capacity math, SPCC duties and what each record must show."
+    },
+    {
+      "href": "/sectors/gas-processing-plant-inspection-priority-units",
+      "title": "Gas processing plant inspection: choosing the first units",
+      "description": "Rank gas plant units for inspection: inlet, amine, dehydration, cryogenic and flare systems, with damage types, a worked priority score and first-year plan."
     },
     {
       "href": "/sectors/separator-and-knockout-drum-inspection",
-      "title": "Separator and Knock-Out Drum Inspection: Damage Mechanisms to Hunt For",
-      "description": "Separator and Knock-Out Drum Inspection explained for upstream/midstream/downstream inspection leads — covering separator inspection, common pitfalls, and ..."
+      "title": "Inspecting separators and knockout drums: an outage plan",
+      "description": "Plan a separator or knockout drum inspection: damage zones by phase, on-stream thickness points, internal checks, a worked wall calculation and report contents."
+    },
+    {
+      "href": "/sectors/lact-skid-and-meter-prover-inspection",
+      "title": "LACT skid and meter prover inspection for measurement teams",
+      "description": "Inspect a LACT skid and meter prover for leaks, wall loss and measurement faults: component checks, a worked meter factor, proving limits and record contents."
     },
     {
       "href": "/sectors/wellhead-inspection-and-pressure-testing",
-      "title": "Wellhead Inspection and Pressure Testing: Field Practice",
-      "description": "Wellhead Inspection and Pressure Testing explained for upstream/midstream/downstream inspection leads — covering wellhead inspection, common pitfalls, and ..."
+      "title": "Wellhead inspection and pressure testing on producing wells",
+      "description": "What to check on a surface wellhead and tree, how valve leak tests and annulus checks work, how to calculate a leak rate, and what the test record needs."
     }
   ]
 };

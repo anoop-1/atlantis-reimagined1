@@ -1,128 +1,119 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-careers-portal",
+  "path": "/paths/visa-and-relocation-for-international-ndt-work",
+  "title": "NDT Work Abroad: Visas, Recognition and Relocation",
+  "description": "How NDT technicians check work visas and certification acceptance for the UK, Canada, the US, UAE and Australia, plus document preparation and scam warnings.",
+  "h1": "Visas and relocation for NDT work in another country",
+  "summary": "Working abroad needs two separate permissions: the legal right to work, which a government grants, and acceptance of your NDT certification, which an employer, client or regulator decides. Check both from official sources before spending money. Most work routes start with a specific employer, so secure a written offer and verify who is making it.",
+  "offer": "training",
+  "handoff": "For a visa decision on your own facts, use a government-authorised immigration adviser or lawyer. For certification gaps, ask the hiring employer exactly which scheme and level it accepts.",
+  "sections": [
+    {
+      "heading": "Two gates, checked in this order",
+      "html": "\u003cp>Gate one is immigration: may you work in that country at all? Gate two is technical: will your certificates be accepted for the job? Passing one says nothing about the other. A respected certificate gives no right to work, and a work visa does not make your certification valid for a client.\u003c/p>\u003ctable>\u003ccaption>Two gates compared\u003c/caption>\u003cthead>\u003ctr>\u003cth>Question\u003c/th>\u003cth>Immigration\u003c/th>\u003cth>Certification acceptance\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Who decides\u003c/td>\u003ctd>Government\u003c/td>\u003ctd>Employer, client, and sometimes a regulator\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Where to check\u003c/td>\u003ctd>Official immigration website\u003c/td>\u003ctd>Job advert, contract specification, employer's written practice\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Evidence\u003c/td>\u003ctd>Passport, offer, qualifications, police or medical checks as required\u003c/td>\u003ctd>Certificates, training records, signed hours, vision test\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Common surprise\u003c/td>\u003ctd>The job title is not on an eligible list\u003c/td>\u003ctd>The previous employer's certification does not transfer\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Visa rules change often. The notes below were written to show where to look, not to replace the current page. Read the official source on the day you apply.\u003c/p>\u003cp>Do the two checks before resigning, selling a car or giving notice on a home. A written offer with conditions still attached, such as visa approval or a practical test, is not yet a job you can plan a move around.\u003c/p>\u003cp>Order matters because the costs differ. Checking both gates costs a few evenings of reading and two emails. Translations, medicals, courses and flights cost real money and may expire. Spend in that order.\u003c/p>"
+    },
+    {
+      "heading": "Destination notes from official pages",
+      "html": "\u003ch3>United Kingdom\u003c/h3>\u003cp>The GOV.UK Skilled Worker guidance says the job must be in an eligible occupation, identified by a four-digit occupation code, and the employer must be an approved sponsor that gives you a certificate of sponsorship. Salary rules apply, and medium-skilled jobs generally qualify only if they are also on a further list, such as the temporary shortage list. Which code an NDT role falls under is the sponsor's assessment, so ask which code it intends to use and check it yourself.\u003c/p>\u003ch3>United Arab Emirates\u003c/h3>\u003cp>The official u.ae portal describes a process led by the employer: it applies to the Ministry of Human Resources and Emiratisation for initial work permit approval, attaching a job offer signed by the worker. Read the offer before signing, because it is part of the application.\u003c/p>\u003ch3>Canada\u003c/h3>\u003cp>Job Bank lists the occupation as non-destructive testers and inspectors, NOC 22230. It states that employers usually require NDT certification from Natural Resources Canada, and lists regulated entries for some provinces, including Manitoba, Québec and Saskatchewan, under differing job titles. Work permission is a separate immigration matter; check the federal immigration department's pages for the route that fits you.\u003c/p>\u003ch3>United States\u003c/h3>\u003cp>For Canadian and Mexican citizens, the TN category under the USMCA covers listed professions only. The State Department's Foreign Affairs Manual says applicants are assessed on the actual duties, not the job title, against that list and its education or experience requirements. One listed entry, Scientific Technician or Technologist, has its own conditions, so do not assume an NDT technician fits. Nationals of other countries should check current employment visa categories with official sources.\u003c/p>\u003ch3>Australia\u003c/h3>\u003cp>Non-destructive testing technician appears as an occupation in Australia's national occupation classification, as published by Jobs and Skills Australia. Whether it is on the current list for a particular employer-sponsored or skilled visa must be checked on the Department of Home Affairs skilled occupation list, along with any skills assessment it requires.\u003c/p>"
+    },
+    {
+      "heading": "Making your certification travel",
+      "html": "\u003cp>An SNT-TC-1A based certification is issued by your employer under its written practice. ASNT explains that the employer is the certifying party. A foreign employer running the same system will usually review your records and examine you under its own written practice. An employer or client that requires ISO 9712, a national scheme or an aerospace standard such as NAS 410 will want that specific route, and prior hours may or may not count toward it.\u003c/p>\u003ctable>\u003ccaption>What to ask the hiring employer\u003c/caption>\u003cthead>\u003ctr>\u003cth>Ask\u003c/th>\u003cth>Why\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Which scheme and level must I hold on day one?\u003c/td>\u003ctd>Decides whether you can be hired at your current level\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Will you certify me under your written practice, and which records do you need?\u003c/td>\u003ctd>Sets what to collect before leaving\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Does the client require a named certification or an approval test?\u003c/td>\u003ctd>Some sites add their own qualification test\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Who pays for extra training or examinations?\u003c/td>\u003ctd>Avoids deductions you did not expect\u003c/td>\u003c/tr>\u003ctr>\u003ctd>What happens if I fail an entry test?\u003c/td>\u003ctd>Your visa may depend on the job continuing\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The last question is the one people skip. Get the answer in writing before travelling.\u003c/p>\u003ch3>After the offer: reading the contract\u003c/h3>\u003cp>Check that the job title and duties in the contract match what the visa application states, because a mismatch can cause trouble at the border or at renewal. Look for the probation period, working hours, overtime, leave, notice from both sides and who holds responsibility for repatriation. If the contract is in two languages, find out which one prevails and have it translated independently.\u003c/p>"
+    },
+    {
+      "heading": "Reading a job advert for hidden conditions",
+      "html": "\u003cp>Many applications fail on a line the candidate skimmed. Before spending on documents, sort each condition in the advert into one of three groups: you meet it, you can meet it before the start date, or you cannot.\u003c/p>\u003ctable>\u003ccaption>Advert phrases and what to clarify\u003c/caption>\u003cthead>\u003ctr>\u003cth>Phrase\u003c/th>\u003cth>What it may mean\u003c/th>\u003cth>Ask\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>\"Own right to work required\"\u003c/td>\u003ctd>No sponsorship offered\u003c/td>\u003ctd>Is sponsorship possible for any candidate?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\"Certification to ISO 9712\"\u003c/td>\u003ctd>Employer certificates alone will not do\u003c/td>\u003ctd>Is a transition period allowed?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\"Client approval required\"\u003c/td>\u003ctd>A practical test on site before you may inspect\u003c/td>\u003ctd>Who pays travel if the test is failed?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\"GCC or local experience preferred\"\u003c/td>\u003ctd>May be a preference or a client rule\u003c/td>\u003ctd>Is it mandatory for this contract?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\"Residence visa provided\"\u003c/td>\u003ctd>Tied to the employer\u003c/td>\u003ctd>What happens to it if employment ends?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>\"Single status\"\u003c/td>\u003ctd>No support for dependants\u003c/td>\u003ctd>Can family visit or join later?\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003ch3>An example of sorting\u003c/h3>\u003cp>A technician holding employer-issued Level II in UT and MT sees an advert asking for ISO 9712 Level 2 in UT, a current medical and two years on tank work. Tank experience is met. The medical can be obtained. The scheme is the problem: it needs an examination by a certification body, with its own training and experience evidence. The honest move is to ask whether the employer accepts a dated plan, and if not, to sit the examination first and apply to the next round.\u003c/p>"
+    },
+    {
+      "heading": "Documents to assemble before you apply",
+      "html": "\u003cul>\u003cli>Passport with enough validity for the permit period.\u003c/li>\u003cli>All NDT certificates, with the certifying employer or body identified.\u003c/li>\u003cli>Training records showing provider, hours, dates and method.\u003c/li>\u003cli>Signed experience logs and employer reference letters stating dates and duties.\u003c/li>\u003cli>Recent vision examination record.\u003c/li>\u003cli>Education certificates, with certified translations or legalisation where the destination asks.\u003c/li>\u003cli>Police clearance and medical results, but only when the process calls for them, since many expire.\u003c/li>\u003c/ul>\u003cp>Ask former employers for reference letters now. A letter that lists duties in concrete terms is useful to an immigration officer who judges by duties and to a Level III who judges by method experience. Keep originals with you, not in checked luggage, and keep scanned copies somewhere you can reach from abroad.\u003c/p>\u003ch3>A sample timeline\u003c/h3>\u003cp>The durations below are a planning illustration, not official processing times. Replace each with the figure published for your destination.\u003c/p>\u003ctable>\u003ccaption>Planning a move backwards from a start date\u003c/caption>\u003cthead>\u003ctr>\u003cth>Weeks before start\u003c/th>\u003cth>Task\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>20\u003c/td>\u003ctd>Confirm visa route and certification requirement\u003c/td>\u003c/tr>\u003ctr>\u003ctd>16\u003c/td>\u003ctd>Request reference letters, training records and translations\u003c/td>\u003c/tr>\u003ctr>\u003ctd>12\u003c/td>\u003ctd>Written offer checked; sponsorship or permit application begins\u003c/td>\u003c/tr>\u003ctr>\u003ctd>8\u003c/td>\u003ctd>Medical and police checks as required\u003c/td>\u003c/tr>\u003ctr>\u003ctd>4\u003c/td>\u003ctd>Travel, temporary housing and bank arrangements\u003c/td>\u003c/tr>\u003ctr>\u003ctd>1\u003c/td>\u003ctd>Copies of contract and permit approval packed with certificates\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Technique and language also travel unevenly. Procedures, codes and report formats differ between clients, and reports may have to be written in English or in the local language. Ask for the report language and the main codes, then spend a few weeks on them before arrival. Carry a list of your methods with approximate hours and the asset types behind them; it helps a new Level III plan your examinations.\u003c/p>"
+    },
+    {
+      "heading": "Recognising job and visa scams",
+      "html": "\u003cp>Inspection jobs abroad attract fake offers because applicants expect paperwork and fees. A British Embassy notice on GOV.UK warns that genuine UK companies would not usually offer a job by email and ask for money, and names requests to deposit money into a third party's account for a UK visa as a likely scam.\u003c/p>\u003ctable>\u003ccaption>Warning signs and a check for each\u003c/caption>\u003cthead>\u003ctr>\u003cth>Sign\u003c/th>\u003cth>Check\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Offer without any interview or technical questions\u003c/td>\u003ctd>Call the company on a number from its own website\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Free email address or a lookalike domain\u003c/td>\u003ctd>Compare with the official domain character by character\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Payment requested for a visa, slot or release\u003c/td>\u003ctd>Do not pay; read the official fee and who is allowed to charge it\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Pressure to reply within hours\u003c/td>\u003ctd>Slow down and verify\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Contract differs after arrival\u003c/td>\u003ctd>Keep your signed copy and know the labour authority to contact\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Never hand your passport to an agent without knowing why it is needed and when it returns. For a UK sponsor, you can look the company up on the government's register of licensed sponsors.\u003c/p>"
+    },
+    {
+      "heading": "The money and life side of relocating",
+      "html": "\u003cp>Compare the package, not the headline pay. Note currency, pay date, housing, transport, medical cover, flights home, leave, notice, end-of-service terms and any clause making you repay recruitment or training costs. Ask how tax residency will work in both countries, and get advice where the amounts matter.\u003c/p>\u003cp>Family members are a separate question. Whether they may join, work or study depends on the visa category and sometimes on income. Check before promising anything at home. Budget for a deposit on housing, a delay before the first pay and a flight home at short notice.\u003c/p>\u003cp>Regional notes are collected under the \u003ca href=\"/job-markets/middle-east\">Middle East\u003c/a> and \u003ca href=\"/job-markets/asia-pacific\">Asia-Pacific\u003c/a> job market pages. Before applying, shape your documents using the \u003ca href=\"/paths/ndt-resume-templates-that-actually-pass-screening\">resume layout\u003c/a>, which puts work authorisation where a recruiter will see it.\u003c/p>"
+    },
+    {
+      "heading": "Deciding whether to go",
+      "html": "\u003cp>Write down what the move is for: a method you cannot get at home, savings, a permanent settlement route or experience on a particular asset. Then test the offer against that aim. A temporary permit tied to one employer may serve savings well and settlement poorly. An honest answer may be to stay another year, finish Level II with signed records, and apply with a stronger file.\u003c/p>\u003ctable>\u003ccaption>Aim against what to verify\u003c/caption>\u003cthead>\u003ctr>\u003cth>Your aim\u003c/th>\u003cth>Verify first\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Savings\u003c/td>\u003ctd>Deductions, housing cost and pay continuity\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Long-term residence\u003c/td>\u003ctd>Whether the visa category leads anywhere and on what conditions\u003c/td>\u003c/tr>\u003ctr>\u003ctd>New method experience\u003c/td>\u003ctd>Who supervises and signs your hours\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Family moving together\u003c/td>\u003ctd>Dependant rules and schooling\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Plan the first month in practical terms: where you sleep on arrival, how you travel to site before any local licence is issued, which documents the bank and landlord want, and how you reach emergency medical care. Keep enough money to get home without the employer's help. That reserve lets you refuse unsafe or dishonest work, including any request to sign for an inspection you did not perform.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is there one NDT certificate accepted everywhere?",
+      "a": "No. ISO 9712 and ASNT programmes are widely recognised, but employers, clients and national rules still decide what they accept for a given job."
+    },
+    {
+      "q": "Can I travel on a visit visa and look for work?",
+      "a": "Visit permission generally does not allow work. Check the destination's official rules before doing any paid or unpaid inspection task."
+    },
+    {
+      "q": "Who should pay recruitment and visa fees?",
+      "a": "It varies by country and route, and some charges to workers are restricted. Look up the official rule and treat unexplained payment requests as a warning."
+    },
+    {
+      "q": "Will my experience hours count abroad?",
+      "a": "Often as supporting evidence, if they are signed, dated and broken down by method. The new certifying employer or body decides how much it accepts."
+    },
+    {
+      "q": "How early should I start?",
+      "a": "Start the certification and document checks several months before you want to travel, then use official processing times for the visa itself."
+    }
+  ],
+  "related": [
+    "/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle",
+    "/paths/ndt-resume-templates-that-actually-pass-screening",
+    "/job-markets/middle-east",
+    "/job-markets/asia-pacific"
+  ],
+  "references": [
+    {
+      "label": "GOV.UK: Skilled Worker visa, your job",
+      "url": "https://www.gov.uk/skilled-worker-visa/your-job"
+    },
+    {
+      "label": "u.ae: employment of expatriates in the private sector",
+      "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/expatriates-employment-in-private-sector"
+    },
+    {
+      "label": "Job Bank Canada: non-destructive testers and inspectors requirements",
+      "url": "https://pe.jobbank.gc.ca/marketreport/requirements/3538/ca"
+    },
+    {
+      "label": "US Foreign Affairs Manual: TN professionals",
+      "url": "https://fam.state.gov/fam/09FAM/09FAM040217.html"
+    },
+    {
+      "label": "Australian Department of Home Affairs: skilled occupation list",
+      "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+    },
+    {
+      "label": "Jobs and Skills Australia: non-destructive testing technician profile",
+      "url": "https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-osca/313936-non-destructive-testing-technician"
+    },
+    {
+      "label": "GOV.UK: British Embassy warning on job scams",
+      "url": "https://www.gov.uk/government/news/job-scams"
+    }
+  ],
+  "modified": "2026-12-31"
+};
 
 export const metadata: Metadata = {
-  title: "Visa and Relocation Pathways for International NDT Work",
-  description: "A field-oriented walkthrough of NDT visa for NDT job seekers, with decision matrices, code references, and the documentation auditors actually want.",
-  keywords: ["NDT visa","inspector relocation","NDT abroad","NDT expatriate"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-careers-portal.vercel.app/paths/visa-and-relocation-for-international-ndt-work" },
-  openGraph: {
-    title: "Visa and Relocation Pathways for International NDT Work",
-    description: "A field-oriented walkthrough of NDT visa for NDT job seekers, with decision matrices, code references, and the documentation auditors actually want.",
-    type: 'article',
-    url: "https://ndt-careers-portal.vercel.app/paths/visa-and-relocation-for-international-ndt-work",
-    siteName: "NDT Careers Portal",
-    locale: 'en_US',
-    publishedTime: "2026-05-05T00:00:00.000Z",
-    modifiedTime: "2026-05-05T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-careers-portal.vercel.app/paths/visa-and-relocation-for-international-ndt-work", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Visa and Relocation Pathways for International NDT Work",
-  "description": "A field-oriented walkthrough of NDT visa for NDT job seekers, with decision matrices, code references, and the documentation auditors actually want.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-careers-portal.vercel.app"
-  },
-  "datePublished": "2026-05-05T00:00:00.000Z",
-  "dateModified": "2026-05-05T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-careers-portal.vercel.app/paths/visa-and-relocation-for-international-ndt-work"
-  },
-  "keywords": "NDT visa, inspector relocation, NDT abroad, NDT expatriate"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/paths" className="hover:underline">paths</a>
-        <span> / </span>
-        <span>Visa and Relocation Pathways for International NDT Work</span>
-      </nav>
-      <h1>Visa and Relocation Pathways for International NDT Work</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT job seekers, career changers, hiring managers need to make when working on NDT careers and hiring. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of ndt visa that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT job seekers how often ndt visa drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most ndt visa programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>First role</th><td>Which tasks would a trainee actually observe or perform under supervision?</td></tr><tr><th>Adding a method</th><td>Who will review the activity log and confirm which experience is relevant?</td></tr><tr><th>Preparing for Level III</th><td>What evidence and employer responsibilities remain outside the preparation course?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to ndt visa usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible ndt visa report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of ndt visa should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize ndt visa in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-training-india" rel="noopener">the ndt training india training programme</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/ultimate-guide-ndt-digital-twins-asset-integrity-2025" rel="noopener">the ultimate guide to NDT digital twins</a> to align their practice with what is already published in the wider community.</p><h3>How NDT visa fits into the bigger picture</h3>
-<p>It is easy to study NDT visa as an isolated subject — most courses do exactly that — but the engineering value only appears when you place NDT visa alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/ndt-level-iii-certification-requirements-guide" rel="noopener">Level III certification requirements</a> to align their practice with what is already published in the wider community. For most NDT job seekers the question is not "what is NDT visa?" but "where does NDT visa sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in NDT visa, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on inspector relocation</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>NDT expatriate engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in NDT visa usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How inspector relocation fits into the bigger picture</h3>
-<p>It is easy to study inspector relocation as an isolated subject — most courses do exactly that — but the engineering value only appears when you place inspector relocation alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/ndt-level-iii-certification-requirements-guide" rel="noopener">Level III certification requirements</a> to align their practice with what is already published in the wider community. For most NDT job seekers the question is not "what is inspector relocation?" but "where does inspector relocation sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in inspector relocation, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on NDT abroad</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on NDT Careers Portal</h2>
-<ul>
-<li><a href="/salary/by-method">NDT Salary by Method and Region: A 2026 Snapshot</a></li>
-<li><a href="/paths/transitioning-from-welder-to-ndt-inspector">Transitioning From Welder to NDT Inspector: A Practical Roadmap</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

@@ -32,7 +32,7 @@ export const resources = [
   },
   {
     "href": "/sectors/lease-tank-battery-inspection-program",
-    "title": "Crude Oil Storage Tank Inspection: API 653 Walkthrough",
+    "title": "Building an inspection program for a lease tank battery",
     "group": "Subject resources"
   },
   {
@@ -42,7 +42,7 @@ export const resources = [
   },
   {
     "href": "/sectors/gas-processing-plant-inspection-priority-units",
-    "title": "Gas Processing Plant Inspection: Priority Units and Risk-Ranked NDT",
+    "title": "Gas processing plant inspection: choosing the first units",
     "group": "Subject resources"
   },
   {
@@ -52,7 +52,7 @@ export const resources = [
   },
   {
     "href": "/sectors/lact-skid-and-meter-prover-inspection",
-    "title": "LACT Skid and Meter Prover Inspection: What QA Should Look For",
+    "title": "LACT skid and meter prover inspection for measurement teams",
     "group": "Subject resources"
   },
   {
@@ -67,12 +67,12 @@ export const resources = [
   },
   {
     "href": "/sectors/separator-and-knockout-drum-inspection",
-    "title": "Separator and Knock-Out Drum Inspection: Damage Mechanisms to Hunt For",
+    "title": "Inspecting separators and knockout drums: an outage plan",
     "group": "Subject resources"
   },
   {
     "href": "/sectors/wellhead-inspection-and-pressure-testing",
-    "title": "Subsurface Safety Valve (SSSV) Inspection Essentials",
+    "title": "Wellhead inspection and pressure testing on producing wells",
     "group": "Subject resources"
   },
   {

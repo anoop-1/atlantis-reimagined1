@@ -1,116 +1,99 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-careers-portal",
+  "path": "/paths/transitioning-from-welder-to-ndt-inspector",
+  "title": "Welder to NDT Inspector: A Realistic Transition Plan",
+  "description": "How a working welder moves into NDT inspection: which skills carry over, which methods to start with, how hours and certification work, and where CWI fits.",
+  "h1": "Moving from welding into NDT inspection",
+  "summary": "You can move from welding into NDT inspection without starting from zero, but your welding tickets do not certify you to inspect anything. Plan on method training, supervised inspection hours, examinations and an employer certification. Start with visual and surface methods, keep a signed hours log, and decide early whether a weld inspector credential is also worth having.",
+  "offer": "training",
+  "handoff": "If your employer has no written practice or no Level III to sign off your hours, you need outside training and examination support before the certification can exist. Check that before you pay for any course.",
+  "sections": [
+    {
+      "heading": "The short answer: what carries over and what does not",
+      "html": "\u003cp>A welder who has spent years on pipe, plate or vessels already knows things that a new trainee needs months to learn: how a root pass fails to fuse, what an arc strike looks like, why a crater cracks, and how access and position affect the finished bead. That knowledge makes you quicker at recognising what you are looking at. It does not make you qualified to accept or reject it.\u003c/p>\u003cp>Inspection is a different job with a different product. A welder delivers a joint. An inspector delivers a decision and a record that someone else can check later. The record has to say what was examined, with which procedure and equipment, against which acceptance standard, and what was found. Many capable welders find that part harder than the technical part.\u003c/p>\u003ctable>\u003ccaption>What a welder brings to inspection work\u003c/caption>\u003cthead>\u003ctr>\u003cth>Skill you already have\u003c/th>\u003cth>How far it carries over\u003c/th>\u003cth>What you still have to learn\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Reading welding symbols and drawings\u003c/td>\u003ctd>Strongly\u003c/td>\u003ctd>Mapping indications back to a joint number and a datum\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Recognising undercut, porosity, overlap\u003c/td>\u003ctd>Strongly for surface conditions\u003c/td>\u003ctd>Measuring them with gauges and judging against code limits\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Feel for where defects form\u003c/td>\u003ctd>Useful\u003c/td>\u003ctd>Which method can actually detect each one\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Following a welding procedure specification\u003c/td>\u003ctd>Useful\u003c/td>\u003ctd>Following and questioning an NDT procedure\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Surface preparation and grinding\u003c/td>\u003ctd>Strongly\u003c/td>\u003ctd>Why preparation can hide or create indications\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Writing reports\u003c/td>\u003ctd>Usually weak\u003c/td>\u003ctd>Clear, traceable, factual records\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>A quick self-test shows the gap. Think of the last weld you were sure was good. Could you prove to a stranger which areas were examined, under what light, with which gauge, against which limit, and by whom? If the honest answer is that you just knew, the training is aimed exactly at that.\u003c/p>"
+    },
+    {
+      "heading": "Choosing between the two inspection routes",
+      "html": "\u003cp>People say welding inspector and mean two different things. One is a welding inspector, who follows the whole job: materials, procedures, welder qualifications, fit-up, visual examination and paperwork. In the United States the best known credential for this is the AWS Certified Welding Inspector (CWI). The other is an NDT technician, certified method by method in techniques such as ultrasonic testing (UT), magnetic particle testing (MT), liquid penetrant testing (PT) and visual testing (VT).\u003c/p>\u003cp>The American Welding Society describes the CWI as requiring a vision test and a mix of education and welding-related work experience, followed by a three-part examination. Its published experience requirement varies with education: it lists five years of welding-based work experience with a high school education and four with trade or vocational courses, with other figures for higher and lower levels. The three parts cover fundamentals, a practical hands-on test and an open-book code examination, and AWS states a minimum pass mark for each part. Read the current page before you count your own years, because what counts as qualifying experience is defined by AWS, not by your job title.\u003c/p>\u003ctable>\u003ccaption>Welding inspector credential and NDT method certification compared\u003c/caption>\u003cthead>\u003ctr>\u003cth>Question\u003c/th>\u003cth>AWS CWI\u003c/th>\u003cth>Employer NDT certification to SNT-TC-1A\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Who issues it\u003c/td>\u003ctd>AWS\u003c/td>\u003ctd>Your employer, under its own written practice\u003c/td>\u003c/tr>\u003ctr>\u003ctd>What it covers\u003c/td>\u003ctd>Welding inspection across a project\u003c/td>\u003ctd>One method at one level\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Moves with you to a new employer\u003c/td>\u003ctd>Yes, while it stays valid\u003c/td>\u003ctd>Not automatically; the new employer certifies you again\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Entry depends on\u003c/td>\u003ctd>Education, welding-based experience, vision\u003c/td>\u003ctd>Training hours, experience hours, examinations, vision\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Best first step if you\u003c/td>\u003ctd>Want to oversee fabrication quality\u003c/td>\u003ctd>Want to run a method and grow toward Level II and III\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Neither is the better one in general. A fabrication shop may value the CWI most. An inspection contractor working in refineries usually needs method certificates first. Plenty of people end up holding both, in that order or the reverse.\u003c/p>"
+    },
+    {
+      "heading": "Which method to start with",
+      "html": "\u003cp>Start where your welding eye is worth most and where your employer has real work. Hours only accumulate if there are parts to examine.\u003c/p>\u003col>\u003cli>\u003cstrong>Visual testing.\u003c/strong> It uses what you already see. It teaches gauge use, lighting, access and acceptance criteria, which every later method assumes you know.\u003c/li>\u003cli>\u003cstrong>Magnetic particle and penetrant testing.\u003c/strong> Surface methods, quick to learn the handling of, common on fabrication and maintenance work, and often paired with VT on the same shift.\u003c/li>\u003cli>\u003cstrong>Ultrasonic testing.\u003c/strong> The method most welders eventually want. It asks for more study: sound velocity, beam angles, skip distance and screen interpretation. Trigonometry at a basic level is enough, but you need to be comfortable with it.\u003c/li>\u003cli>\u003cstrong>Radiography.\u003c/strong> Film interpretation suits welders, but working with sources or X-ray equipment brings radiation licensing rules that are separate from NDT certification. Find out what your jurisdiction requires before choosing it.\u003c/li>\u003c/ol>\u003cp>Ask which method the next six months of work will actually give you. A UT course taken when the shop only does penetrant work leaves you with a certificate of attendance and no way to build hours.\u003c/p>\u003cp>Check the work mix before deciding. A pipe shop may offer root and cap visual, penetrant on stainless and occasional UT by a contractor. A structural yard may offer magnetic particle on fillets every day. Your cheapest route to hours is the method already being performed within reach of your current bench.\u003c/p>"
+    },
+    {
+      "heading": "Training hours, experience hours and the employer's role",
+      "html": "\u003cp>In the employer-based system used widely in the United States and elsewhere, ASNT publishes SNT-TC-1A as a recommended practice. Each employer writes its own written practice based on it, setting the training, experience and examinations for each method and level. Once the employer adopts a recommendation, it becomes a requirement inside that company. ASNT does not certify you under this route.\u003c/p>\u003cp>As one published example, an ASNT excerpt of the 2024 edition table lists, for visual testing, 8 hours of training and 70 hours of VT experience for Level I, and 16 further hours of training with 140 hours of VT experience for Level II. The same excerpt gives total NDT time of 130 and 270 hours respectively. Other methods have their own figures, often larger. Your employer's written practice governs, so ask to read it.\u003c/p>\u003ch3>A worked example: planning VT while still welding\u003c/h3>\u003cp>Suppose a fabricator lets you inspect for two half shifts a week, roughly 8 hours of VT under supervision, while you weld the rest of the time. At that pace the 70 hours in the example takes about nine working weeks. The further 140 hours for Level II takes about eighteen more weeks. That is around seven months before holidays, slack periods and examinations. If the supervised time drops to 4 hours a week, the same path takes more than a year.\u003c/p>\u003ctable>\u003ccaption>Hours log fields worth recording from the first day\u003c/caption>\u003cthead>\u003ctr>\u003cth>Field\u003c/th>\u003cth>Why a reviewer will ask\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Date and hours in the method\u003c/td>\u003ctd>Proves the total and that it was not copied in later\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Component and joint number\u003c/td>\u003ctd>Shows the work was real and traceable\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Procedure used\u003c/td>\u003ctd>Links experience to the method as practised\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Supervising certified person\u003c/td>\u003ctd>A trainee's hours need a qualified supervisor\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Supervisor signature, frequently\u003c/td>\u003ctd>Signing a year of entries at once invites doubt\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The guide on \u003ca href=\"/guides/reconcile-incomplete-experience-logbook-before-review\">reconciling an incomplete experience logbook\u003c/a> covers what to do if your entries already have gaps.\u003c/p>"
+    },
+    {
+      "heading": "Vision, maths and paperwork: the parts welders underestimate",
+      "html": "\u003cp>Certification under a written practice includes a vision examination, usually near vision and the ability to tell apart the shades or colours that matter for the method. Get your eyes tested early. Corrective lenses are normally acceptable if you wear them on the job, but confirm that in the written practice.\u003c/p>\u003cp>The mathematics is modest. For UT you will work with velocity, wavelength, angles and distances along a sound path. For radiography it is exposure relationships and distance. Ten short practice sessions on a calculator before a course will help more than reading the whole textbook once.\u003c/p>\u003cp>Report writing is where good hands get held back. Practise writing one finding as a fact that a stranger could act on. \"Bad weld near the elbow\" is useless. \"Linear indication, 18 mm long, at the toe of weld W-14, 120 mm clockwise from the datum, exceeds the acceptance limit in the referenced procedure\" can be verified and repaired.\u003c/p>\u003cp>There is also a social change. You may be rejecting work done by people you welded beside last month. Agree with yourself in advance that the acceptance criteria decide, and that you will explain the finding without judging the welder.\u003c/p>\u003cp>Practise on parts you understand. Take an offcut with a known fault, record it blind, then section or grind and see how close your measurements came. Do this with permission and treat it as study, not as logged experience unless the written practice and your supervisor count it.\u003c/p>"
+    },
+    {
+      "heading": "Money, time and a sensible sequence",
+      "html": "\u003cp>Expect a period where your seniority as a welder does not transfer. Trainee inspection rates can be lower than experienced welding rates, especially if you lose overtime. Work out your own numbers from your current payslips and from job adverts in your area, not from a general claim about inspectors.\u003c/p>\u003col>\u003cli>Tell your employer you want inspection hours and ask whether a written practice and a Level III exist.\u003c/li>\u003cli>Read the written practice and note the hours, examinations and vision requirements for your first method.\u003c/li>\u003cli>Take the classroom training for that method only.\u003c/li>\u003cli>Log supervised hours weekly and have them signed.\u003c/li>\u003cli>Sit the general, specific and practical examinations when the hours are complete.\u003c/li>\u003cli>Add a second surface method, then decide between UT depth and a welding inspector credential.\u003c/li>\u003c/ol>\u003cp>Keep your welder qualifications current while you do this if you can. They are a fallback, and site managers tend to trust an inspector who can still explain how a repair should be welded. For a fuller view of the stages ahead, see the \u003ca href=\"/guides/ndt-career-training-route-map\">training route map\u003c/a> and the \u003ca href=\"/careers/ndt-inspector\">NDT inspector role page\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Honest limits of this plan",
+      "html": "\u003cp>Employers differ. Some client specifications require a particular certification scheme such as ISO 9712, which is issued by a certification body and not by your employer. Aerospace work may call for NAS 410, with its own training and experience rules. Before you invest, read two or three job adverts for the role you want and note which scheme each one names. A plan built for the wrong scheme can cost you a year.\u003c/p>\u003cp>Nothing here promises a position. It is a way to avoid the common waste: courses without hours, hours without signatures, and certificates that the target employer does not accept.\u003c/p>\u003cp>Plan the money in advance. Add up course fees, examination costs, any travel and the overtime you may give up, then compare that total with your savings. If an employer offers to pay, read the repayment clause. A fair one reduces over time and says what happens if you are laid off.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does my welder certification count toward NDT certification?",
+      "a": "No. A welder qualification shows you can make a sound joint under a procedure. NDT certification needs its own training, experience in the method, examinations and a vision test. Your welding background helps you learn faster."
+    },
+    {
+      "q": "Can I log NDT hours while employed as a welder?",
+      "a": "Possibly, if the employer's written practice allows part-time trainee work and a certified person supervises it. Record only the hours actually spent on the method, not the whole shift."
+    },
+    {
+      "q": "Should I get the CWI before UT?",
+      "a": "It depends on the work you want. Fabrication oversight favours the CWI. Field inspection contracting usually favours method certificates. Check the adverts for your target role."
+    },
+    {
+      "q": "Is age a barrier to changing over?",
+      "a": "Vision requirements, study time and a possible drop in trainee pay matter more than age. Test your eyes and plan your budget before committing."
+    },
+    {
+      "q": "Will a certificate from a training school make me Level II?",
+      "a": "Under an SNT-TC-1A based programme, no. A school can deliver training hours, while certification is granted by the employer after experience and examinations are complete."
+    }
+  ],
+  "related": [
+    "/paths/ndt-resume-templates-that-actually-pass-screening",
+    "/guides/ndt-career-training-route-map",
+    "/guides/reconcile-incomplete-experience-logbook-before-review",
+    "/careers/ndt-inspector"
+  ],
+  "references": [
+    {
+      "label": "AWS: Certified Welding Inspector programme",
+      "url": "https://www.aws.org/certification-and-education/professional-certification/certified-welding-inspector/"
+    },
+    {
+      "label": "ASNT Source: excerpt of SNT-TC-1A training and experience table",
+      "url": "https://source.asnt.org/22d6m27/59"
+    },
+    {
+      "label": "ASNT: employer-based certification programs",
+      "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+    }
+  ],
+  "modified": "2026-12-31"
+};
 
 export const metadata: Metadata = {
-  title: "Transitioning From Welder to NDT Inspector: A Practical Roadmap",
-  description: "Transitioning From Welder to NDT Inspector explained for NDT job seekers — covering welder to inspector, common pitfalls, and the data your audit packet ne...",
-  keywords: ["welder to inspector","NDT career change","CWI to NDT","becoming NDT inspector"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-careers-portal.vercel.app/paths/transitioning-from-welder-to-ndt-inspector" },
-  openGraph: {
-    title: "Transitioning From Welder to NDT Inspector: A Practical Roadmap",
-    description: "Transitioning From Welder to NDT Inspector explained for NDT job seekers — covering welder to inspector, common pitfalls, and the data your audit packet ne...",
-    type: 'article',
-    url: "https://ndt-careers-portal.vercel.app/paths/transitioning-from-welder-to-ndt-inspector",
-    siteName: "NDT Careers Portal",
-    locale: 'en_US',
-    publishedTime: "2025-01-08T00:00:00.000Z",
-    modifiedTime: "2025-01-08T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-careers-portal.vercel.app/paths/transitioning-from-welder-to-ndt-inspector", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Transitioning From Welder to NDT Inspector: A Practical Roadmap",
-  "description": "Transitioning From Welder to NDT Inspector explained for NDT job seekers — covering welder to inspector, common pitfalls, and the data your audit packet ne...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-careers-portal.vercel.app"
-  },
-  "datePublished": "2025-01-08T00:00:00.000Z",
-  "dateModified": "2025-01-08T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-careers-portal.vercel.app/paths/transitioning-from-welder-to-ndt-inspector"
-  },
-  "keywords": "welder to inspector, NDT career change, CWI to NDT, becoming NDT inspector"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/paths" className="hover:underline">paths</a>
-        <span> / </span>
-        <span>Transitioning From Welder to NDT Inspector: A Practical Roadmap</span>
-      </nav>
-      <h1>Transitioning From Welder to NDT Inspector: A Practical Roadmap</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT job seekers, career changers, hiring managers need to make when working on NDT careers and hiring. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of welder to inspector that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT job seekers how often welder to inspector drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most welder to inspector programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>First role</th><td>Which tasks would a trainee actually observe or perform under supervision?</td></tr><tr><th>Adding a method</th><td>Who will review the activity log and confirm which experience is relevant?</td></tr><tr><th>Preparing for Level III</th><td>What evidence and employer responsibilities remain outside the preparation course?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to welder to inspector usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible welder to inspector report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of welder to inspector should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize welder to inspector in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How welder to inspector fits into the bigger picture</h3>
-<p>It is easy to study welder to inspector as an isolated subject — most courses do exactly that — but the engineering value only appears when you place welder to inspector alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nrc.gov/reactors/operating/ops-experience.html" rel="noopener nofollow">the NRC operating experience archive</a> to align their practice with what is already published in the wider community. For most NDT job seekers the question is not "what is welder to inspector?" but "where does welder to inspector sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in welder to inspector, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on NDT career change</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-
-<h2>Related on NDT Careers Portal</h2>
-<ul>
-<li><a href="/salary/by-method">NDT Salary by Method and Region: A 2026 Snapshot</a></li>
-<li><a href="/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle">Remote NDT Jobs: Are They Real?</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

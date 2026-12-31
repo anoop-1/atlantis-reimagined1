@@ -8,29 +8,29 @@ const hub = {
   "intro": "NDT crews meet hazards their method training may not cover: confined spaces, stored energy, fumes, sources and transport. The guides explain what to settle before work starts. Local law and the site permit system decide the rules.",
   "items": [
     {
+      "href": "/compliance/incident-investigation-after-ndt-source-loss",
+      "title": "After a lost or uncontrolled NDT source: secure, report, then investigate",
+      "description": "What a radiation safety officer secures, reports and investigates when an industrial radiography source is lost, stuck or disconnected."
+    },
+    {
       "href": "/compliance/confined-space-entry-for-ndt-permits-and-rescue",
-      "title": "Confined Space Entry for NDT: Permits, Rescue, and Reality",
-      "description": "Confined Space Entry for NDT explained for NDT safety officers — covering confined space NDT, common pitfalls, and the data your audit packet needs."
+      "title": "Confined space entry for NDT: what to settle before the first technician goes in",
+      "description": "How an NDT crew lead checks the permit, gas tests, attendant cover and rescue plan before UT, MT, PT or visual work inside a tank or vessel."
     },
     {
       "href": "/compliance/fume-control-during-magnetic-particle-and-penetrant",
-      "title": "Fume Control During Magnetic Particle and Penetrant Operations",
-      "description": "Practical guide for NDT safety officers: how to apply MT fume control in real inspection work, what auditors expect, and where most programs fall short."
-    },
-    {
-      "href": "/compliance/incident-investigation-after-ndt-source-loss",
-      "title": "Incident Investigation After an NDT Source Loss: A Field Manager Guide",
-      "description": "Working notes for NDT safety officers on source loss: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Controlling vapour and mist during penetrant and magnetic particle testing",
+      "description": "How a shop supervisor or field lead controls solvent vapour, aerosol mist and oil carrier exposure during penetrant and magnetic particle testing."
     },
     {
       "href": "/compliance/lockout-tagout-for-ut-and-mt-on-rotating-equipment",
-      "title": "Lockout-Tagout for UT and MT on Rotating Equipment",
-      "description": "Lockout-Tagout for UT and MT on Rotating Equipment explained for NDT safety officers — covering lockout tagout, common pitfalls, and the data your audit pa..."
+      "title": "Lockout and tagout before UT or MT on a shaft, rotor or fan",
+      "description": "Isolation steps a technician confirms before ultrasonic or magnetic particle testing on shafts, rotors, fans and pumps, with test-and-position control."
     },
     {
       "href": "/compliance/transport-of-ndt-sources-iata-imdg",
-      "title": "Transport of NDT Radioactive Sources: IATA and IMDG Practical Notes",
-      "description": "Transport of NDT Radioactive Sources explained for NDT safety officers — covering source transport, common pitfalls, and the data your audit packet needs."
+      "title": "Shipping an NDT source: which rulebook, what label, which papers",
+      "description": "A shipping coordinator's checks before an industrial radiography source moves: which dangerous goods rules apply, labels, transport index and papers."
     }
   ]
 };
