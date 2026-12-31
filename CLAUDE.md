@@ -5229,3 +5229,14 @@ Measured 1-28 Dec: site CTR 1.09% (6,465 clicks, 590,949 impressions). Pages at 
 5. Report CTR site-wide and by page type, keywords added, pages retitled, pages shipped, money-keyword movement.
 
 **Shipped 2026-12-31:** 120 keywords (185 tracked); 63 titles and descriptions (43 records, 20 wave 21). Competitor notes: `/mnt/project-files/seo-drafts/keywords/competitors-*.md`.
+
+---
+
+## 113. Rounds 8-10, keyword wave and 116 new pages — 2026-12-31 (all live)
+
+- Rounds 8, 9 and 10 of the weak-page rebuild are live (about 1,020 pages in total). Keyword wave: about 60 ranking-but-low pages had their Search Console queries written in (keyword clusters from the keyword thread, `/mnt/project-files/seo-drafts/keywords/`). 116 new pages: 62 technical inspection and code guides, 18 consulting, 18 ERP guides, 10 reporting articles, 8 simulator articles.
+- Owner, 2026-12-31: every weekly run adds new keywords, not only reports the tracked ones; technical content across industries (maritime, oil and gas, refineries, energy and utilities, civil, defense, nuclear) with no radiography service; active threads use claude-sonnet-5-6.
+- New `/blog/*` pages are page-upgrade records with `"create": true` and breadcrumb `[["Blog","/blog"]]` (not "newBlog").
+- Glossary pages that canonicalise to a blog (stress corrosion cracking, RBI) get no record: a record would make them compete.
+- Pages owned by `editorial-page-upgrades.json` (replace entries) cannot take records; keyword edits for them go in that file: ISO 9712 guide, SNT-TC-1A post, ISO 9712 vs ASNT, pipeline corrosion, Washington DC vessels, digital twin turnaround.
+- Open owner items: offline field app claim in erp-apps vs page rule; Practical NDT "works offline" line in `practical-ndt-simulators-2026-10.mjs`; code tables confirmed from secondary sources should be checked against licensed copies (B31.1 branch welds, D1.1 limits, Article 6/7 values).
