@@ -1,0 +1,82 @@
+{
+  "/standards/asme-section-viii-div-1": {
+    "title": "ASME Section VIII Div 1: Joint Efficiency, UW-11 and NDE",
+    "description": "ASME Section VIII Div 1: joint categories, when UW-11 makes radiography mandatory, how joint efficiency is set, acceptance criteria and audit findings."
+  },
+  "/blog/wps-pqr-wpq-explained-asme-ix-aws-d1-1-api-1104": {
+    "title": "Procedure Qualification Record (PQR) vs WPS and WPQ",
+    "description": "Procedure qualification record, WPS and WPQ explained: who signs each, the tests a PQR needs, and how ASME IX, AWS D1.1 and API 1104 differ."
+  },
+  "/blog/iso-9712-certification-process-step-by-step-guide": {
+    "title": "ISO 9712 Certification: Levels, Steps, Exams and Renewal",
+    "description": "ISO 9712 certification explained: Levels 1 to 3, the steps to certify, exams and renewal, getting certified in the US and how it differs from SNT-TC-1A."
+  },
+  "/blog/asme-section-v-ndt-requirements-guide": {
+    "title": "ASME Section V Guide: Which Article Covers Each NDT Method",
+    "description": "ASME Section V requirements by article: general rules, RT, UT, PAUT and TOFD, PT, MT, ET, VT and leak testing, appendices and common audit findings."
+  },
+  "/blog/nas-410-aerospace-ndt-certification-explained": {
+    "title": "NAS 410 Certification Explained: Levels, Exams and Rev 6",
+    "description": "NAS 410 certification explained: latest revision, levels, the Responsible Level 3, exams, hours, vision, recertification, EN 4179 and Nadcap AC7114."
+  },
+  "/blog/asme-section-v-article-5-ultrasonic-thickness-measurement-requirements": {
+    "title": "ASME Section 5 Article 5: Ultrasonic Thickness Measurement",
+    "description": "ASME Section 5 Article 5 for thickness work: equipment, calibration blocks, CML grid design, surface condition, t-min, remaining life and personnel."
+  },
+  "/glossary/yoke": {
+    "title": "Magnetic Yoke in NDT: What a Yoke Is and How It Is Used",
+    "description": "Magnetic yoke: a handheld electromagnet used in magnetic particle testing. What it is, correct use, governing standards and the usual mistake."
+  },
+  "/inspection/piping-circuit-inspection-cml": {
+    "title": "CML Inspection in Piping: Circuits, Placement and API 570",
+    "description": "CML inspection in piping: what a condition monitoring location is, circuits by damage mechanism, point selection, corrosion rates and records."
+  },
+  "/glossary/pcn": {
+    "title": "PCN Full Form in NDT: Meaning and Certification Scheme",
+    "description": "PCN full form in NDT: Personnel Certification in Non-Destructive Testing, the BINDT scheme to ISO 9712. What it is, how it applies and common misuse."
+  },
+  "/standards/api-583": {
+    "title": "API 583: Corrosion Under Insulation (CUI) Practice",
+    "description": "API 583 (RP 583) on corrosion under insulation: susceptible temperature bands, coatings and design, fireproofing corrosion and inspection selection."
+  },
+  "/blog/api-570-inspector-salary-2026-by-region-experience": {
+    "title": "API 570 Inspector Salary 2026: Pay Drivers by Region",
+    "description": "API 570 inspector salary in 2026: what moves pay by region and experience, what federal data says, why salary sites disagree and API 510 vs 570 pay."
+  },
+  "/blog/api-510-body-of-knowledge-2026-changes-explained": {
+    "title": "API 510 Body of Knowledge 2026: What Changed and Editions",
+    "description": "API 510 body of knowledge 2026: what changed, BOK vs effectivity sheet, publications for September 2026, January and May, and the exam format."
+  },
+  "/blog/pressure-vessel-inspection-api-510-interval-calculation-explained": {
+    "title": "API 510 Inspection Interval Calculation: RL/2 Explained",
+    "description": "API 510 inspection interval calculation: remaining life, half-life rule, external intervals, LTCR vs STCR, RBI and a worked amine contactor example."
+  },
+  "/standards/api-584": {
+    "title": "API 584: Integrity Operating Windows (IOW) Explained",
+    "description": "API 584 integrity operating windows: critical, standard and informational limits, upper and lower bounds, monitoring, exceedance response and RBI."
+  },
+  "/ndt-level-2-salary": {
+    "title": "NDT Level 2 Salary 2026: US Pay Data by Source",
+    "description": "NDT Level 2 salary in the US for 2026: what each published source reports, why the figures disagree, what moves the number and how to move up."
+  },
+  "/standards/api-651": {
+    "title": "API 651: Cathodic Protection of Aboveground Tank Bottoms",
+    "description": "API 651 (RP 651) cathodic protection for tank bottoms: when required, protection criteria, galvanic vs impressed current, surveys and records."
+  },
+  "/standards/api-1104-vs-aws-d1-1": {
+    "title": "API 1104 vs AWS D1.1: Are They the Same? Differences",
+    "description": "API 1104 covers pipeline welding; AWS D1.1 covers structural steel. Compare qualification, inspection, acceptance and repairs, and see which applies."
+  },
+  "/standards/api-1163": {
+    "title": "API 1163: In-Line Inspection System Qualification",
+    "description": "API 1163 explained: the ILI performance specification, system qualification vs run validation, verification levels, dig counts and reporting."
+  },
+  "/standards/api-577": {
+    "title": "API 577: Welding Inspection and Metallurgy Guide",
+    "description": "API 577 (RP 577) covers welding inspection and metallurgy: WPS and PQR review, essential variables, preheat and PWHT, PMI, hardness and NDE choice."
+  },
+  "/blog/how-paut-training-differs-from-conventional-ut-training": {
+    "title": "PAUT vs UT: Differences and How Phased Array Training Works",
+    "description": "PAUT vs UT explained: what conventional UT training covers, how phased array differs, the code framework, where TOFD fits and what employers require."
+  }
+}

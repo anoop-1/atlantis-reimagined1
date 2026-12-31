@@ -347,6 +347,846 @@
       "kw": "asset integrity digital twin",
       "target": "/digital-twins",
       "group": "Software and digital"
+    },
+    {
+      "kw": "asme b31.8",
+      "target": "/blog/asme-b31-8-gas-pipeline-code-2026-decoded",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "zertify app",
+      "target": "/zertify-alternatives",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api exam schedule",
+      "target": "/blog/api-510-570-653-exam-schedule-2026",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 653 tank inspection",
+      "target": "/blog/api-653-tank-inspection-guide",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "fitness for service consulting",
+      "target": "/blog/fitness-for-service-api-579-consulting-when-you-need-an-outside-level-iii",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "predix digital twin",
+      "target": "/compare/atlantis-dt-vs-ge-predix",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ut simulator",
+      "target": "/tools/ultrasonic-a-scan-simulator",
+      "group": "Practical NDT simulator",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "weld visual inspection report",
+      "target": "/ndt-report-templates/vt-visual-inspection-report",
+      "group": "Reporting software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asme b31.1",
+      "target": "/blog/asme-b31-1-power-piping-code-explained",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asset integrity management software",
+      "target": "/asset-integrity-management-software",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "cswip full form",
+      "target": "/glossary/cswip",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "mfl corrosion inspection pipeline",
+      "target": "/services/mfl-pipeline-inspection",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "pipeline audit preparation services",
+      "target": "/blog/pipeline-audit-preparation-what-operators-check",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "laser scanning vs photogrammetry for building a digital twin",
+      "target": "/blog/3d-laser-scanning-vs-digital-twin-what-s-the-actual-difference",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ultrasonic simulator",
+      "target": "/tools/ultrasonic-a-scan-simulator",
+      "group": "Practical NDT simulator",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "welding inspection report",
+      "target": "/report-validation/visual-weld-inspection-report-review",
+      "group": "Reporting software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "lamb waves",
+      "target": "/glossary/lamb-wave",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "integrity management software",
+      "target": "/asset-integrity-management-software",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt technician salary",
+      "target": "/blog/ndt-salary-guide-2026-global",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "pipeline corrosion detection mfl",
+      "target": "/services/mfl-pipeline-inspection",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "new page"
+    },
+    {
+      "kw": "top ndt level 3 consulting firms aerospace industry",
+      "target": "/blog/third-party-asnt-level-iii-consulting-for-aerospace-programs",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "why do digital twin projects fail",
+      "target": "/why-digital-twin-projects-fail",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt visual inspection report",
+      "target": "/ndt-report-templates/vt-visual-inspection-report",
+      "group": "Reporting software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asme b31.4",
+      "target": "/standards/asme-b31-4",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "iso 17025 software",
+      "target": "/blog/calibration-management-software-iso-17025-guide-2026",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt level 3 salary",
+      "target": "/ndt-level-3-salary",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "corrosion rate formula",
+      "target": "/api-inspection/corrosion-rate-calculation-long-term-short-term",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt audit oversight",
+      "target": "/blog/consulting-for-ndt-companies-facing-a-failed-audit-remediation-roadmap",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "digital twins for turnarounds",
+      "target": "/blog/digital-twins-reduce-refinery-turnaround-time",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "blade inspection report",
+      "target": "/blog/wind-turbine-blade-inspection-and-monitoring",
+      "group": "Reporting software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asme b31.3",
+      "target": "/blog/asme-b31-3-process-piping-code-explained",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asset integrity software",
+      "target": "/asset-integrity-management-software",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "aws cwi certification",
+      "target": "/blog/cwi-certification-requirements-cost-career-impact",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 570 piping system inspection requirements",
+      "target": "/blog/api-570-piping-inspection-code-requirements",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "non destructive testing level 3 consulting services",
+      "target": "/consulting",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "new page"
+    },
+    {
+      "kw": "roi of digital twin roi",
+      "target": "/blog/digital-twin-roi-for-refinery-turnarounds-a-real-cost-benefit-framework",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "welding visual inspection report pdf",
+      "target": "/ndt-report-templates/vt-visual-inspection-report",
+      "group": "Reporting software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asme section v",
+      "target": "/standards/asme-section-v-article-1",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "non destructive testing software",
+      "target": "/best-ndt-reporting-software-2026",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "new page"
+    },
+    {
+      "kw": "api 570 exam schedule 2027",
+      "target": "/blog/api-510-570-653-exam-schedule-2026",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "heat exchanger inspection",
+      "target": "/blog/heat-exchanger-tube-inspection-methods-procedures",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt level 3 consulting",
+      "target": "/consulting/interim-ndt-level-3",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "digital twin refinery",
+      "target": "/blog/digital-twins-reduce-refinery-turnaround-time",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "welding inspection report format",
+      "target": "/ndt-report-templates/vt-visual-inspection-report",
+      "group": "Reporting software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "astm e165",
+      "target": "/glossary/astm-e165",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "inspection data management system",
+      "target": "/inspection-data-management-system",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt level 2",
+      "target": "/blog/ndt-level-2-to-level-3-pathway",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "corrosion under insulation pipeline inspection",
+      "target": "/inspection/corrosion-under-insulation-inspection",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt consultants",
+      "target": "/ndt-consulting-denmark",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "new page"
+    },
+    {
+      "kw": "best practices digital twin roi",
+      "target": "/blog/digital-twin-roi-for-refinery-turnarounds-a-real-cost-benefit-framework",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "pipeline inspection reporting app",
+      "target": "/erp/apps/ndt-reports/usa",
+      "group": "Reporting software",
+      "added": "2026-12-31",
+      "action": "new page"
+    },
+    {
+      "kw": "asme b31.9",
+      "target": "/blog/asme-b31-9-building-services-piping-code-2026-decoded",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt software solutions",
+      "target": "/best-ndt-reporting-software-2026",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 510 exam schedule",
+      "target": "/blog/api-510-570-653-exam-schedule-2026",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "corrosion mapping",
+      "target": "/blog/corrosion-mapping-with-multiple-ndt-methods",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "nupic audited 10cfr50 appendix b qa program",
+      "target": "/compliance/10-cfr-50-appendix-b",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "tank inspection digital twin",
+      "target": "/blog/digital-twin-for-tank-inspection-api-653-integration-guide",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "visual inspection report",
+      "target": "/ndt-report-templates/vt-visual-inspection-report",
+      "group": "Reporting software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 570",
+      "target": "/standards/api-570",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "petrochemical inspection software",
+      "target": "/erp/software-for-refinery-petrochemical-inspection-us",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 653 certification",
+      "target": "/api-653-certification",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ut corrosion inspection pipeline",
+      "target": "/blog/mfl-pipeline-inspection-cost-vendors-when-to-use-vs-ut",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "iso 17025 consulting services",
+      "target": "/blog/consulting-services-for-ndt-companies-pursuing-iso-iec-17025-accreditation",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "fpso digital twin",
+      "target": "/digital-twins/fpso",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 1104",
+      "target": "/glossary/api-1104",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asset integrity and process safety software",
+      "target": "/asset-integrity-management-software",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "iso 9712",
+      "target": "/blog/iso-9712-certification-process-step-by-step-guide",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "crack inspection technology",
+      "target": "/blog/crack-inspection-technology-2026-methods-code-map-decision-matrix",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "lidar scanning consultant calgary",
+      "target": "/3d-scanning-calgary",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "digital twin refinery network",
+      "target": "/blog/digital-twins-reduce-refinery-turnaround-time",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "mt vs pt",
+      "target": "/blog/mt-vs-pt-comparison",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt inspection management software",
+      "target": "/blog/what-is-ndt-erp-inspection-management-software",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "cwi certification",
+      "target": "/blog/cwi-certification-requirements-cost-career-impact",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 510 pressure vessel inspection provider us",
+      "target": "/api-510-pressure-vessel-inspection-california",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt procedure development and review",
+      "target": "/consulting/ndt-technical-procedure-development",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "3d digital twin platforms for industrial inspection",
+      "target": "/blog/digital-twin-platforms-compared-what-to-look-for-beyond-the-3d-model",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api schedule",
+      "target": "/blog/api-510-570-653-exam-schedule-2026",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "tank inspection software",
+      "target": "/erp/software-for-tank-inspection-companies-us",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "pcn level 2",
+      "target": "/blog/pcn-level-2-exam-guide",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "pipeline metal loss inspection services",
+      "target": "/services/mfl-pipeline-inspection",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt program audits",
+      "target": "/blog/audit-management-software-for-ndt-companies-preparing-for-client-and-regulator-audits",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "which digital twin vendors are complementary and which compete",
+      "target": "/digital-twin-vendor-comparison",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 653",
+      "target": "/api-653-certification",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "iso 17025 calibration software",
+      "target": "/blog/calibration-management-software-iso-17025-guide-2026",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asnt training near me",
+      "target": "/asnt-level-iii-training",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "b31 1 welding code",
+      "target": "/blog/asme-b31-1-power-piping-code-explained",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt level iii services",
+      "target": "/consulting/ndt-consulting-level-iii",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "digital twin vendor evaluation checklist for utility cios",
+      "target": "/blog/choosing-a-digital-twin-platform-the-rfp-checklist-enterprise-vendors-don-t-want-you-to-ask",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 581",
+      "target": "/glossary/api-581",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "refinery inspection software",
+      "target": "/erp/software-for-refinery-petrochemical-inspection-us",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 653 exam schedule 2027",
+      "target": "/blog/api-510-570-653-exam-schedule-2026",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "blade inspection",
+      "target": "/blog/wind-turbine-blade-inspection-and-monitoring",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "petrochemical gap consultant",
+      "target": "/blog/petrochemical-turnaround-consulting-scoping-a-multi-method-level-iii-engagement",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "new page"
+    },
+    {
+      "kw": "digital twin for refineries",
+      "target": "/blog/digital-twins-reduce-refinery-turnaround-time",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asme b31.5",
+      "target": "/blog/asme-b31-5-refrigeration-piping-code-2026-decoded",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "paut software",
+      "target": "/glossary/phased-array-ultrasonic-testing-paut",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "non destructive testing salary",
+      "target": "/blog/ndt-salary-guide-2026-global",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "storage tank inspection api 653 compliance",
+      "target": "/blog/storage-tank-inspection-api-653-a-practical-field-guide",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "nuclear coating consulting in virginia",
+      "target": "/consulting/ndt-consulting-richmond-virginia",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "pipeline digital twin",
+      "target": "/digital-twins/pipeline",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asme v",
+      "target": "/blog/asme-section-v-ndt-requirements-guide",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "erp for small business aberdeen",
+      "target": "/blog/erp-software-london-affordable-uk-2026",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "new page"
+    },
+    {
+      "kw": "ndt course",
+      "target": "/ndt-training-abu-dhabi",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "wind turbine blade inspection",
+      "target": "/blog/wind-turbine-blade-inspection-and-monitoring",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "nupic audit",
+      "target": "/compliance/nupic/audit-preparation",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "digital twin solutions hong kong",
+      "target": "/digital-twin-hong-kong",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asme viii div 1",
+      "target": "/standards/asme-section-viii-div-1",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "erp oil and gas malaysia",
+      "target": "/blog/best-erp-software-malaysia-construction-oil-gas-2026",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "aws cwi",
+      "target": "/aws-cwi-training",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 653 inspection",
+      "target": "/blog/api-653-tank-inspection-guide",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "nadcap ndt consulting",
+      "target": "/consulting/aerospace-ndt-consulting",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "3d scanners for digital twin",
+      "target": "/blog/3d-laser-scanning-vs-digital-twin-what-s-the-actual-difference",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "api 574",
+      "target": "/standards/api-574",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "most user-friendly oilfield asset integrity software",
+      "target": "/asset-integrity-management-software",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "ndt level 2 course in kolkata",
+      "target": "/ndt-training-kolkata",
+      "group": "Training and certification",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "mfl tank floor inspection equipment",
+      "target": "/inspection/ndt-inspection-services/advanced-ndt/mfl-tank-floor-inspection",
+      "group": "Inspection services",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "laboratory asset audit services for engineers",
+      "target": "/erp-modules/asset-management-for-calibration-laboratories",
+      "group": "Level III consulting",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "digital twin for offshore structures",
+      "target": "/blog/digital-twin-for-marine-and-offshore-asset-integrity",
+      "group": "Digital twin",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "asme section 5",
+      "target": "/standards/asme-section-v-article-5",
+      "group": "Technical content",
+      "added": "2026-12-31",
+      "action": "improve"
+    },
+    {
+      "kw": "crm for engineering firms",
+      "target": "/blog/cheapest-crm-for-engineering-services",
+      "group": "ERP and software",
+      "added": "2026-12-31",
+      "action": "improve"
     }
   ]
 }
