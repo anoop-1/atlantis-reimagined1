@@ -1,107 +1,108 @@
 {
-  "site": "ndt-knowledge-hub",
-  "path": "/guides/reading-ndt-procedures-asme-section-v-walkthrough",
-  "title": "How to Read (and Write) an ASME Section V NDT Procedure",
-  "description": "Read an ASME Section V procedure in the right order, sort essential from nonessential variables, then draft, prove and approve your own from a blank page.",
-  "h1": "Reading an NDT Procedure: An ASME Section V Walkthrough",
-  "summary": "Read the referencing code first, then the Section V article, then the procedure. The referencing code says what must be examined and what is acceptable. Section V says how to do the examination. The procedure turns both into settings for one job. Check the edition, the scope and the essential variables, then follow one weld through every step to see whether the document can really be used.",
-  "offer": "consulting",
-  "handoff": "Bring in an independent Level III when no one in the company holds that certification in the method, when a procedure must be demonstrated to an Inspector, or when an auditor has questioned a variable range.",
-  "related": [
-    "/guides/practical-vt-checklist-for-new-level-i-inspectors",
-    "/guides/ndt-method-selection-decision-framework-2026",
-    "/certifications/asnt-level-iii"
-  ],
-  "queries": [
-    "asme section v procedure",
-    "how to write an ndt procedure",
-    "essential variables ndt procedure",
-    "asme section v explained"
-  ],
-  "sections": [
-    {
-      "heading": "Three documents, three different jobs",
-      "html": "<p>A technician or quality engineer handed a procedure tends to open it at page one. That is the wrong place. A procedure under ASME Section V makes sense only beside two other documents.</p><table><caption>Which document answers which question</caption><thead><tr><th>Question</th><th>Where the answer lives</th><th>Common mistake</th></tr></thead><tbody><tr><td>Does this weld need examination, and how much of it?</td><td>The referencing code section or contract</td><td>Looking for the extent in Section V</td></tr><tr><td>What is acceptable?</td><td>The referencing code section or contract</td><td>Quoting a Section V recording level as an acceptance limit</td></tr><tr><td>How must the method be carried out?</td><td>The Section V article for that method</td><td>Treating the article as a ready-made work instruction</td></tr><tr><td>Which probe, film, yoke or light, at what setting?</td><td>The employer's written procedure</td><td>Copying the whole range from the code</td></tr><tr><td>Who may do it?</td><td>The employer's written practice and the code that calls for it</td><td>Assuming a certificate from elsewhere transfers</td></tr></tbody></table><p>ASME presents Section V as requirements and methods for nondestructive examination that apply when another code section calls for them. So the chain always starts elsewhere. A vessel built to Section VIII, for example, sends you to Section V for technique. It keeps the acceptance decision for itself.</p><p>Before you read a line of the procedure, write down the referencing document and its edition. If nobody can name it, the examination has no acceptance basis yet.</p>"
-    },
-    {
-      "heading": "Finding your way around Section V",
-      "html": "<p>The book has two parts that matter to most readers. Subsection A holds the method articles. Subsection B holds ASTM standards that ASME has adopted, renumbered with an SE or similar prefix. An article may point to one of them, and it then becomes part of the requirement in the way the article says.</p><table><caption>Articles a shop meets most often</caption><thead><tr><th>Article</th><th>Subject</th><th>Typical first question</th></tr></thead><tbody><tr><td>1</td><td>General requirements</td><td>Must the procedure be written, demonstrated or both?</td></tr><tr><td>2</td><td>Radiographic examination</td><td>Is the image quality shown on every film?</td></tr><tr><td>4</td><td>Ultrasonic examination of welds</td><td>Which calibration block fits this thickness?</td></tr><tr><td>5</td><td>Ultrasonic examination of materials</td><td>Straight beam, angle beam or both?</td></tr><tr><td>6</td><td>Liquid penetrant examination</td><td>Is the part inside the temperature range?</td></tr><tr><td>7</td><td>Magnetic particle examination</td><td>Is the field applied in two directions?</td></tr><tr><td>8</td><td>Eddy current examination</td><td>What reference standard was used?</td></tr><tr><td>9</td><td>Visual examination</td><td>Direct or remote?</td></tr><tr><td>10</td><td>Leak testing</td><td>Which technique, and at what pressure?</td></tr></tbody></table><p>Edition matters. The 2025 edition of Section V was issued in July 2025. A job may be tied to an older one by contract or by law. A procedure written to a newer edition does not automatically fit an older job, or the reverse. The insurer HSB, reviewing the 2025 changes, notes that the edition adopts the 2024 edition of SNT-TC-1A for personnel qualification. A company working to it would need to compare that with its own written practice.</p><p>Paragraph numbers follow the article. T-2xx belongs to Article 2, T-4xx to Article 4, T-9xx to Article 9. Once you see that pattern you can tell at a glance when a procedure for one method quotes a paragraph from another. It is a common trace of copy and paste.</p>"
-    },
-    {
-      "heading": "The reading order that finds problems early",
-      "html": "<p>Read the document in the order that lets you stop soonest.</p><ol><li><strong>Title block.</strong> Number, revision, date, approver, and the approver's level and method.</li><li><strong>Scope.</strong> Materials, thickness, product form and joint types. Is your item inside every limit?</li><li><strong>References.</strong> Editions named, and matching the job.</li><li><strong>Variables.</strong> The list or table that shows what may change and what may not.</li><li><strong>Acceptance.</strong> A named table or paragraph, or a clear statement of where to find it.</li><li><strong>Personnel.</strong> The level required to set up, to examine and to interpret.</li><li><strong>Method steps.</strong> Only now, in detail.</li><li><strong>Records.</strong> Does the form collect every variable the procedure controls?</li></ol><p>Most unusable procedures fail at step two or step eight. The scope says \"all thicknesses\" and the demonstration was on half-inch plate. Or the text controls the dwell time and the form has nowhere to write it.</p>"
-    },
-    {
-      "heading": "Essential and nonessential variables, in plain words",
-      "html": "<p>Each method article lists the items a procedure must address. Section V splits them into two kinds.</p><p>An <strong>essential variable</strong> is one that could change whether the method finds the flaw. When procedure qualification is required by the referencing code, changing an essential variable means showing again that the procedure works. A <strong>nonessential variable</strong> still has to be stated. It can be changed by revising the document, with no new demonstration.</p><p>The lists differ by method and edition, so use the table in the article for your job. The examples below show how to think about it. They are not a copy of any table.</p><table><caption>Changes on a Monday morning: what to ask</caption><thead><tr><th>Proposed change</th><th>Why it might matter</th><th>What to do before work starts</th></tr></thead><tbody><tr><td>Penetrant brand runs out; another is on the shelf</td><td>The chemistry and the family of materials change</td><td>Look up material type in the PT table; expect to treat it as essential</td></tr><tr><td>Part is at 38°F instead of 60°F</td><td>Penetrant flows and drains differently when cold</td><td>Check the standard temperature range in Article 6; outside it, the procedure needs proof at that temperature</td></tr><tr><td>A new yoke of the same type</td><td>Lifting power may differ</td><td>Verify the yoke as the article requires and record its identity</td></tr><tr><td>A 70 degree wedge in place of 60</td><td>The beam reaches different parts of the weld</td><td>Check the UT table; redo calibration and coverage in any case</td></tr><tr><td>Different form layout</td><td>The examination is unchanged</td><td>Revise the document; confirm no field was lost</td></tr><tr><td>Technician with a different certificate</td><td>The person is a variable too</td><td>Check personnel requirements in the procedure and the written practice</td></tr></tbody></table><p>When you cannot decide, ask one thing: could this change hide a flaw that yesterday's set-up would have shown? If yes, or if you are not sure, it goes to the Level III before the job, not into a note afterwards.</p>"
-    },
-    {
-      "heading": "Following one weld through the paper",
-      "html": "<p>The surest test of a procedure is to walk an imaginary job through it. Take a pencil and an invented item: a penetrant examination of a stainless nozzle weld, metal temperature 65°F, solvent-removable colour contrast penetrant.</p><table><caption>Example trace, penetrant procedure PT-03 (invented)</caption><thead><tr><th>Step</th><th>What the reader needs</th><th>Found in PT-03?</th><th>Result</th></tr></thead><tbody><tr><td>Item in scope</td><td>Austenitic stainless, welds</td><td>Yes, section 1</td><td>Pass</td></tr><tr><td>Temperature</td><td>65°F against the stated range</td><td>Yes, 40 to 125°F</td><td>Pass</td></tr><tr><td>Cleaning</td><td>Cleaner named, drying time given</td><td>Cleaner named, no drying time</td><td>Gap</td></tr><tr><td>Dwell</td><td>A minimum for this material and flaw</td><td>\"Per manufacturer\"</td><td>Gap: which data sheet and revision?</td></tr><tr><td>Excess removal</td><td>Wipe, never spray on the part</td><td>Yes</td><td>Pass</td></tr><tr><td>Developing time</td><td>Start and end of the reading window</td><td>Minimum only</td><td>Gap: when is it too late?</td></tr><tr><td>Light</td><td>Minimum level and how it is checked</td><td>Level only</td><td>Gap: no check described</td></tr><tr><td>Acceptance</td><td>Named paragraph for this item</td><td>\"ASME\"</td><td>Gap: names no section</td></tr><tr><td>Report</td><td>Fields for all of the above</td><td>No temperature field</td><td>Gap</td></tr></tbody></table><p>A quick read would have called this procedure complete. The trace finds three passes and six gaps. None of them is exotic. Each would leave a technician guessing, and two technicians would guess differently.</p><p>A mirror of the same method works for audits. Pick a finished report and trace it backwards. Every value on it should have a source in the procedure. Every limit in the procedure should leave a mark on the report.</p>"
-    },
-    {
-      "heading": "Starting from a blank page: gather before you type",
-      "html": "<p>Writing a procedure is easier when most of it is decided before the first sentence. Collect the following.</p><ul><li>The referencing code, contract clauses and edition</li><li>The relevant Section V article, open at its procedure requirements table</li><li>Drawings or a list of joint types, materials and thickness limits</li><li>The equipment you own, by make and model, and its calibration records</li><li>Consumable data sheets</li><li>The written practice, to name personnel levels correctly</li><li>Samples that could be used to prove the method, with known flaws</li></ul><p>Then set the scope as <em>narrow</em> as the work allows. A wide scope looks useful. It also has to be proved across its whole range. Two short procedures that fit the shop are better than one that claims every metal from foil to forging.</p>"
-    },
-    {
-      "heading": "Drafting: say what to do, with a number and a tool",
-      "html": "<p>The code is written so that many companies can comply. A procedure is written so that one person can act. Convert each \"shall\" into an instruction with a value, a tolerance, a tool and a record.</p><table><caption>From requirement to instruction (illustrative wording)</caption><thead><tr><th>Weak draft</th><th>Usable draft</th></tr></thead><tbody><tr><td>Lighting shall be adequate.</td><td>Measure light at the weld with meter type LM-2. Do not start below 100 footcandles. Record the reading in box 9.</td></tr><tr><td>Clean the surface.</td><td>Remove slag and spatter for 1 in. on each side of the weld. Wipe with cleaner C-1. Wait 5 minutes. Surface must be dry to a white cloth.</td></tr><tr><td>Scan with sufficient overlap.</td><td>With the 0.50 in. wide probe, move over no more than 0.40 in. between passes. This gives 20 percent overlap.</td></tr><tr><td>Calibrate as required.</td><td>Calibrate before the first weld, after any change of probe or cable, and at the end. If the end check fails, repeat every weld since the last good check.</td></tr></tbody></table><p>The third line can be checked: 0.50 minus 0.40 leaves 0.10 in., and 0.10 divided by 0.50 is 20 percent. Do that check on every number in the draft. The values shown are examples. Yours must come from the code, the maker's data or the demonstration.</p><p>Leave out theory. The person on the scaffold does not need two pages on sound waves. Put training material in the training file.</p>"
-    },
-    {
-      "heading": "Proving it, approving it, keeping it alive",
-      "html": "<p>A procedure is a claim. Demonstration is the evidence. Codes that use Section V generally expect the procedure to be shown to work to the satisfaction of the Inspector, meaning the inspector the code recognises. An experienced shop does this in private first.</p><ol><li>Choose samples at the edges of the scope: thickest and thinnest, worst surface, hardest access.</li><li>Have someone who did not write the procedure carry it out, using only the document.</li><li>Note every question that person asks. Each question is a missing sentence.</li><li>Record settings, sample identity, known flaws, flaws found, false calls, date and names.</li><li>Revise, and repeat the steps that changed.</li><li>Have the Level III in that method review and approve.</li><li>Demonstrate to the Inspector or customer where required, and file the signed record with the procedure.</li></ol><p>After approval, control the copies. One current revision is at the point of use. The older one is kept but marked. Each revision states what changed and whether a new demonstration was needed, with the reason.</p><p>Set triggers for review: a new code edition for new work, a new instrument, a repeated question from the field, or an audit finding. A date in the diary helps, but events catch more.</p>"
-    },
-    {
-      "heading": "If the document and the job disagree",
-      "html": "<p>Sooner or later the part will not fit the procedure. The wall is thicker, the metal is colder, the back is closed. Stop, and record the mismatch in one line. Then choose a legitimate route: another approved procedure, a revision with whatever proof it needs, or a written decision from the people who own the requirement.</p><p>Do not adjust quietly and report as normal. A result obtained outside the procedure is not a result under the procedure, even if the weld was perfect. If you discover the mismatch after the work, tell the Level III, list the affected items, and let the owner of the code requirement decide whether they are examined again.</p><p>No procedure decides whether equipment is safe to run. It produces a described finding against a stated criterion. For help choosing the method in the first place, see the <a href=\"/guides/ndt-method-selection-decision-framework-2026\">method selection framework</a>. For a short example of a written instruction in use, see the <a href=\"/guides/practical-vt-checklist-for-new-level-i-inspectors\">VT checklist</a>. Terms are defined in the <a href=\"/glossary\">glossary</a>.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "Does ASME Section V contain acceptance criteria?",
-      "a": "It is mainly about how to examine. Acceptance limits normally come from the referencing code section, the contract or the owner's specification. Some reference levels in Section V are for recording or evaluation and should not be read as limits."
-    },
-    {
-      "q": "What is an essential variable in an NDT procedure?",
-      "a": "An item that could affect whether the examination finds the flaw. When qualification is required, changing it means the procedure must be shown to work again. The table in the relevant article lists them."
-    },
-    {
-      "q": "Who should approve an NDT procedure?",
-      "a": "Normally a Level III certified in that method under the employer's written practice, plus anyone the contract names. Check the referencing code for further approval or demonstration."
-    },
-    {
-      "q": "Can I buy a generic procedure and use it?",
-      "a": "As a starting text, perhaps. It still has to match your code edition, equipment, materials and people, and it must be demonstrated by you if the code asks for that."
-    },
-    {
-      "q": "Is a procedure the same as a technique sheet?",
-      "a": "No. The procedure sets the rules and the allowed ranges. A technique sheet or work instruction gives the exact settings for one item within those ranges."
-    },
-    {
-      "q": "Do I have to rewrite everything when a new edition appears?",
-      "a": "Not automatically. Find which edition each job is tied to. For new work under the new edition, compare the article's requirements table line by line and revise what changed."
-    },
-    {
-      "q": "How long should a procedure be?",
-      "a": "Long enough that a qualified stranger could repeat the examination without asking you. If theory or history is making it longer, move that elsewhere."
-    }
-  ],
-  "references": [
-    {
-      "label": "ASME: BPVC Section V, Nondestructive Examination",
-      "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-section-v-nondestructive-examination"
-    },
-    {
-      "label": "HSB (Munich Re): Pressure Points, changes in the 2025 ASME code",
-      "url": "https://www.munichre.com/hsb/en/services/engineering/global-inspection/resource-center/pressure-points/25q402.en.html"
-    },
-    {
-      "label": "ANSI Webstore: ASME BPVC 2025 listing",
-      "url": "https://webstore.ansi.org/standards/asme/bpvc2025-2587154"
-    },
-    {
-      "label": "US NRC: NDE Technology and Codes Student Manual, visual examination chapter",
-      "url": "https://www.nrc.gov/docs/ML1214/ML12146A175.pdf"
-    }
-  ]
+ "site": "ndt-knowledge-hub",
+ "path": "/guides/reading-ndt-procedures-asme-section-v-walkthrough",
+ "title": "How to Read (and Write) an ASME Section V NDT Procedure",
+ "description": "Read an ASME Section V procedure in the right order, sort essential from nonessential variables, then draft, prove and approve your own from a blank page.",
+ "h1": "Reading an NDT Procedure: An ASME Section V Walkthrough",
+ "summary": "Read the referencing code first, then the Section V article, then the procedure. The referencing code says what must be examined and what is acceptable. Section V says how to do the examination. The procedure turns both into settings for one job. Check the edition, the scope and the essential variables, then follow one weld through every step to see whether the document can really be used.",
+ "offer": "consulting",
+ "handoff": "Bring in an independent Level III when no one in the company holds that certification in the method, when a procedure must be demonstrated to an Inspector, or when an auditor has questioned a variable range.",
+ "related": [
+  "/guides/practical-vt-checklist-for-new-level-i-inspectors",
+  "/guides/ndt-method-selection-decision-framework-2026",
+  "/certifications/asnt-level-iii"
+ ],
+ "queries": [
+  "asme section v procedure",
+  "how to write an ndt procedure",
+  "essential variables ndt procedure",
+  "asme section v explained"
+ ],
+ "sections": [
+  {
+   "heading": "Three documents, three different jobs",
+   "html": "<p>A technician or quality engineer handed a procedure tends to open it at page one. That is the wrong place. A procedure under ASME Section V makes sense only beside two other documents.</p><table><caption>Which document answers which question</caption><thead><tr><th>Question</th><th>Where the answer lives</th><th>Common mistake</th></tr></thead><tbody><tr><td>Does this weld need examination, and how much of it?</td><td>The referencing code section or contract</td><td>Looking for the extent in Section V</td></tr><tr><td>What is acceptable?</td><td>The referencing code section or contract</td><td>Quoting a Section V recording level as an acceptance limit</td></tr><tr><td>How must the method be carried out?</td><td>The Section V article for that method</td><td>Treating the article as a ready-made work instruction</td></tr><tr><td>Which probe, film, yoke or light, at what setting?</td><td>The employer's written procedure</td><td>Copying the whole range from the code</td></tr><tr><td>Who may do it?</td><td>The employer's written practice and the code that calls for it</td><td>Assuming a certificate from elsewhere transfers</td></tr></tbody></table><p>ASME presents Section V as requirements and methods for nondestructive examination that apply when another code section calls for them. So the chain always starts elsewhere. A vessel built to Section VIII, for example, sends you to Section V for technique. It keeps the acceptance decision for itself.</p><p>Before you read a line of the procedure, write down the referencing document and its edition. If nobody can name it, the examination has no acceptance basis yet.</p>"
+  },
+  {
+   "heading": "Finding your way around Section V",
+   "html": "<p>The book has two parts that matter to most readers. Subsection A holds the method articles. Subsection B holds ASTM standards that ASME has adopted, renumbered with an SE or similar prefix. An article may point to one of them, and it then becomes part of the requirement in the way the article says.</p><table><caption>Articles a shop meets most often</caption><thead><tr><th>Article</th><th>Subject</th><th>Typical first question</th></tr></thead><tbody><tr><td>1</td><td>General requirements</td><td>Must the procedure be written, demonstrated or both?</td></tr><tr><td>2</td><td>Radiographic examination</td><td>Is the image quality shown on every film?</td></tr><tr><td>4</td><td>Ultrasonic examination of welds</td><td>Which calibration block fits this thickness?</td></tr><tr><td>5</td><td>Ultrasonic examination of materials</td><td>Straight beam, angle beam or both?</td></tr><tr><td>6</td><td>Liquid penetrant examination</td><td>Is the part inside the temperature range?</td></tr><tr><td>7</td><td>Magnetic particle examination</td><td>Is the field applied in two directions?</td></tr><tr><td>8</td><td>Eddy current examination</td><td>What reference standard was used?</td></tr><tr><td>9</td><td>Visual examination</td><td>Direct or remote?</td></tr><tr><td>10</td><td>Leak testing</td><td>Which technique, and at what pressure?</td></tr></tbody></table><p>Edition matters. The 2025 edition of Section V was issued in July 2025. A job may be tied to an older one by contract or by law. A procedure written to a newer edition does not automatically fit an older job, or the reverse. The insurer HSB, reviewing the 2025 changes, notes that the edition adopts the 2024 edition of SNT-TC-1A for personnel qualification. A company working to it would need to compare that with its own written practice.</p><p>Paragraph numbers follow the article. T-2xx belongs to Article 2, T-4xx to Article 4, T-9xx to Article 9. Once you see that pattern you can tell at a glance when a procedure for one method quotes a paragraph from another. It is a common trace of copy and paste.</p>"
+  },
+  {
+   "heading": "The reading order that finds problems early",
+   "html": "<p>Read the document in the order that lets you stop soonest.</p><ol><li><strong>Title block.</strong> Number, revision, date, approver, and the approver's level and method.</li><li><strong>Scope.</strong> Materials, thickness, product form and joint types. Is your item inside every limit?</li><li><strong>References.</strong> Editions named, and matching the job.</li><li><strong>Variables.</strong> The list or table that shows what may change and what may not.</li><li><strong>Acceptance.</strong> A named table or paragraph, or a clear statement of where to find it.</li><li><strong>Personnel.</strong> The level required to set up, to examine and to interpret.</li><li><strong>Method steps.</strong> Only now, in detail.</li><li><strong>Records.</strong> Does the form collect every variable the procedure controls?</li></ol><p>Most unusable procedures fail at step two or step eight. The scope says \"all thicknesses\" and the demonstration was on half-inch plate. Or the text controls the dwell time and the form has nowhere to write it.</p>"
+  },
+  {
+   "heading": "Essential and nonessential variables, in plain words",
+   "html": "<p>Each method article lists the items a procedure must address. Section V splits them into two kinds.</p><p>An <strong>essential variable</strong> is one that could change whether the method finds the flaw. When procedure qualification is required by the referencing code, changing an essential variable means showing again that the procedure works. A <strong>nonessential variable</strong> still has to be stated. It can be changed by revising the document, with no new demonstration.</p><p>The lists differ by method and edition, so use the table in the article for your job. The examples below show how to think about it. They are not a copy of any table.</p><table><caption>Changes on a Monday morning: what to ask</caption><thead><tr><th>Proposed change</th><th>Why it might matter</th><th>What to do before work starts</th></tr></thead><tbody><tr><td>Penetrant brand runs out; another is on the shelf</td><td>The chemistry and the family of materials change</td><td>Look up material type in the PT table; expect to treat it as essential</td></tr><tr><td>Part is at 38°F instead of 60°F</td><td>Penetrant flows and drains differently when cold</td><td>Check the standard temperature range in Article 6; outside it, the procedure needs proof at that temperature</td></tr><tr><td>A new yoke of the same type</td><td>Lifting power may differ</td><td>Verify the yoke as the article requires and record its identity</td></tr><tr><td>A 70 degree wedge in place of 60</td><td>The beam reaches different parts of the weld</td><td>Check the UT table; redo calibration and coverage in any case</td></tr><tr><td>Different form layout</td><td>The examination is unchanged</td><td>Revise the document; confirm no field was lost</td></tr><tr><td>Technician with a different certificate</td><td>The person is a variable too</td><td>Check personnel requirements in the procedure and the written practice</td></tr></tbody></table><p>When you cannot decide, ask one thing: could this change hide a flaw that yesterday's set-up would have shown? If yes, or if you are not sure, it goes to the Level III before the job, not into a note afterwards.</p>"
+  },
+  {
+   "heading": "Following one weld through the paper",
+   "html": "<p>The surest test of a procedure is to walk an imaginary job through it. Take a pencil and an invented item: a penetrant examination of a stainless nozzle weld, metal temperature 65°F, solvent-removable colour contrast penetrant.</p><table><caption>Example trace, penetrant procedure PT-03 (invented)</caption><thead><tr><th>Step</th><th>What the reader needs</th><th>Found in PT-03?</th><th>Result</th></tr></thead><tbody><tr><td>Item in scope</td><td>Austenitic stainless, welds</td><td>Yes, section 1</td><td>Pass</td></tr><tr><td>Temperature</td><td>65°F against the stated range</td><td>Yes, 40 to 125°F</td><td>Pass</td></tr><tr><td>Cleaning</td><td>Cleaner named, drying time given</td><td>Cleaner named, no drying time</td><td>Gap</td></tr><tr><td>Dwell</td><td>A minimum for this material and flaw</td><td>\"Per manufacturer\"</td><td>Gap: which data sheet and revision?</td></tr><tr><td>Excess removal</td><td>Wipe, never spray on the part</td><td>Yes</td><td>Pass</td></tr><tr><td>Developing time</td><td>Start and end of the reading window</td><td>Minimum only</td><td>Gap: when is it too late?</td></tr><tr><td>Light</td><td>Minimum level and how it is checked</td><td>Level only</td><td>Gap: no check described</td></tr><tr><td>Acceptance</td><td>Named paragraph for this item</td><td>\"ASME\"</td><td>Gap: names no section</td></tr><tr><td>Report</td><td>Fields for all of the above</td><td>No temperature field</td><td>Gap</td></tr></tbody></table><p>A quick read would have called this procedure complete. The trace finds three passes and six gaps. None of them is exotic. Each would leave a technician guessing, and two technicians would guess differently.</p><p>A mirror of the same method works for audits. Pick a finished report and trace it backwards. Every value on it should have a source in the procedure. Every limit in the procedure should leave a mark on the report.</p>"
+  },
+  {
+   "heading": "Starting from a blank page: gather before you type",
+   "html": "<p>Writing a procedure is easier when most of it is decided before the first sentence. Collect the following.</p><ul><li>The referencing code, contract clauses and edition</li><li>The relevant Section V article, open at its procedure requirements table</li><li>Drawings or a list of joint types, materials and thickness limits</li><li>The equipment you own, by make and model, and its calibration records</li><li>Consumable data sheets</li><li>The written practice, to name personnel levels correctly</li><li>Samples that could be used to prove the method, with known flaws</li></ul><p>Then set the scope as <em>narrow</em> as the work allows. A wide scope looks useful. It also has to be proved across its whole range. Two short procedures that fit the shop are better than one that claims every metal from foil to forging.</p>"
+  },
+  {
+   "heading": "Drafting: say what to do, with a number and a tool",
+   "html": "<p>The code is written so that many companies can comply. A procedure is written so that one person can act. Convert each \"shall\" into an instruction with a value, a tolerance, a tool and a record.</p><table><caption>From requirement to instruction (illustrative wording)</caption><thead><tr><th>Weak draft</th><th>Usable draft</th></tr></thead><tbody><tr><td>Lighting shall be adequate.</td><td>Measure light at the weld with meter type LM-2. Do not start below 100 footcandles. Record the reading in box 9.</td></tr><tr><td>Clean the surface.</td><td>Remove slag and spatter for 1 in. on each side of the weld. Wipe with cleaner C-1. Wait 5 minutes. Surface must be dry to a white cloth.</td></tr><tr><td>Scan with sufficient overlap.</td><td>With the 0.50 in. wide probe, move over no more than 0.40 in. between passes. This gives 20 percent overlap.</td></tr><tr><td>Calibrate as required.</td><td>Calibrate before the first weld, after any change of probe or cable, and at the end. If the end check fails, repeat every weld since the last good check.</td></tr></tbody></table><p>The third line can be checked: 0.50 minus 0.40 leaves 0.10 in., and 0.10 divided by 0.50 is 20 percent. Do that check on every number in the draft. The values shown are examples. Yours must come from the code, the maker's data or the demonstration.</p><p>Leave out theory. The person on the scaffold does not need two pages on sound waves. Put training material in the training file.</p>"
+  },
+  {
+   "heading": "Proving it, approving it, keeping it alive",
+   "html": "<p>A procedure is a claim. Demonstration is the evidence. Codes that use Section V generally expect the procedure to be shown to work to the satisfaction of the Inspector, meaning the inspector the code recognises. An experienced shop does this in private first.</p><ol><li>Choose samples at the edges of the scope: thickest and thinnest, worst surface, hardest access.</li><li>Have someone who did not write the procedure carry it out, using only the document.</li><li>Note every question that person asks. Each question is a missing sentence.</li><li>Record settings, sample identity, known flaws, flaws found, false calls, date and names.</li><li>Revise, and repeat the steps that changed.</li><li>Have the Level III in that method review and approve.</li><li>Demonstrate to the Inspector or customer where required, and file the signed record with the procedure.</li></ol><p>After approval, control the copies. One current revision is at the point of use. The older one is kept but marked. Each revision states what changed and whether a new demonstration was needed, with the reason.</p><p>Set triggers for review: a new code edition for new work, a new instrument, a repeated question from the field, or an audit finding. A date in the diary helps, but events catch more.</p>"
+  },
+  {
+   "heading": "If the document and the job disagree",
+   "html": "<p>Sooner or later the part will not fit the procedure. The wall is thicker, the metal is colder, the back is closed. Stop, and record the mismatch in one line. Then choose a legitimate route: another approved procedure, a revision with whatever proof it needs, or a written decision from the people who own the requirement.</p><p>Do not adjust quietly and report as normal. A result obtained outside the procedure is not a result under the procedure, even if the weld was perfect. If you discover the mismatch after the work, tell the Level III, list the affected items, and let the owner of the code requirement decide whether they are examined again.</p><p>No procedure decides whether equipment is safe to run. It produces a described finding against a stated criterion. For help choosing the method in the first place, see the <a href=\"/guides/ndt-method-selection-decision-framework-2026\">method selection framework</a>. For a short example of a written instruction in use, see the <a href=\"/guides/practical-vt-checklist-for-new-level-i-inspectors\">VT checklist</a>. Terms are defined in the <a href=\"/glossary\">glossary</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does ASME Section V contain acceptance criteria?",
+   "a": "It is mainly about how to examine. Acceptance limits normally come from the referencing code section, the contract or the owner's specification. Some reference levels in Section V are for recording or evaluation and should not be read as limits."
+  },
+  {
+   "q": "What is an essential variable in an NDT procedure?",
+   "a": "An item that could affect whether the examination finds the flaw. When qualification is required, changing it means the procedure must be shown to work again. The table in the relevant article lists them."
+  },
+  {
+   "q": "Who should approve an NDT procedure?",
+   "a": "Normally a Level III certified in that method under the employer's written practice, plus anyone the contract names. Check the referencing code for further approval or demonstration."
+  },
+  {
+   "q": "Can I buy a generic procedure and use it?",
+   "a": "As a starting text, perhaps. It still has to match your code edition, equipment, materials and people, and it must be demonstrated by you if the code asks for that."
+  },
+  {
+   "q": "Is a procedure the same as a technique sheet?",
+   "a": "No. The procedure sets the rules and the allowed ranges. A technique sheet or work instruction gives the exact settings for one item within those ranges."
+  },
+  {
+   "q": "Do I have to rewrite everything when a new edition appears?",
+   "a": "Not automatically. Find which edition each job is tied to. For new work under the new edition, compare the article's requirements table line by line and revise what changed."
+  },
+  {
+   "q": "How long should a procedure be?",
+   "a": "Long enough that a qualified stranger could repeat the examination without asking you. If theory or history is making it longer, move that elsewhere."
+  }
+ ],
+ "references": [
+  {
+   "label": "ASME: BPVC Section V, Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-section-v-nondestructive-examination"
+  },
+  {
+   "label": "HSB (Munich Re): Pressure Points, changes in the 2025 ASME code",
+   "url": "https://www.munichre.com/hsb/en/services/engineering/global-inspection/resource-center/pressure-points/25q402.en.html"
+  },
+  {
+   "label": "ANSI Webstore: ASME BPVC 2025 listing",
+   "url": "https://webstore.ansi.org/standards/asme/bpvc2025-2587154"
+  },
+  {
+   "label": "US NRC: NDE Technology and Codes Student Manual, visual examination chapter",
+   "url": "https://www.nrc.gov/docs/ML1214/ML12146A175.pdf"
+  }
+ ],
+ "reviewed": "2026-12-31"
 }

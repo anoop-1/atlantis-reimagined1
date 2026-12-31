@@ -1,115 +1,116 @@
 {
-  "site": "oil-gas-inspection-guide",
-  "path": "/sectors/wellhead-inspection-and-pressure-testing",
-  "title": "Wellhead Inspection and Pressure Testing: Field Guide",
-  "description": "What to check on a surface wellhead and tree, how valve leak tests and annulus checks work, how to calculate a leak rate, and what the test record needs.",
-  "h1": "Wellhead inspection and pressure testing on producing wells",
-  "summary": "Inspecting a producing wellhead means answering three questions: is the pressure envelope sound, do the valves seal, and are the annuli behaving? Visual and thickness checks answer the first, valve leak tests the second, and annulus pressure trends the third. A pressure test alone proves only that the tested parts held on that day.",
-  "offer": "inspection",
-  "handoff": "Call for outside inspection when a tree or spool needs body thickness, hardness or crack testing, or when sour service history is unknown. Valve repair, lubricator work and any test above working pressure belong to the wellhead maker or a pressure control crew.",
-  "sections": [
-    {
-      "heading": "Three questions, three kinds of check",
-      "html": "<p>The person this page has in mind is a well integrity technician or production supervisor with a list of wells and one day on each pad. Doing everything on every well is not possible. Matching each check to the question it answers is.</p><table><caption>What each check proves</caption><thead><tr><th>Question</th><th>Check</th><th>A pass means</th><th>It does not mean</th></tr></thead><tbody><tr><td>Is the metal sound?</td><td>Visual, thickness, surface crack testing</td><td>No loss or cracking found where the test was applied</td><td>Hidden seal areas and ring grooves are sound</td></tr><tr><td>Do the barriers seal?</td><td>Leak test of each valve in the flow direction</td><td>Leakage under the set limit at that pressure</td><td>The valve will close under full flow</td></tr><tr><td>Is the well behind it healthy?</td><td>Annulus pressure readings and bleed-down</td><td>Pressure explained by temperature or known cause</td><td>Casing below ground is free of corrosion</td></tr></tbody></table><p>Write those limits on the form. Much confusion after a leak comes from someone reading \"tested OK\" as an answer to all three.</p>"
-    },
-    {
-      "heading": "How a surface wellhead goes together",
-      "html": "<p>Read it from the ground up. A casing head sits on the surface casing. One or more casing spools stack on top, each carrying a hanger for the next string. The tubing head holds the tubing hanger. Above that is the tree: lower master valve, upper master valve, a cross or tee, wing valves, a choke, and a swab valve under the tree cap. One of the valves, often the upper master, may be an actuated surface safety valve, or SSV.</p><p>Metal ring gaskets seal the flanges. Elastomer and metal seals inside the spools separate one annulus from the next. Test ports in the flanges let a crew apply pressure between two seals. Those internal seals cannot be seen, so the port and the annulus gauge are the only windows on them.</p><p>API Specification 6A covers the design and marking of this equipment. The nameplate should show the size, rated working pressure, temperature class, material class and product specification level. Rated pressures in the older public copy of the document step from 2,000 through 3,000, 5,000, 10,000 and 15,000 to 20,000 psi. The assembly is only as strong as its lowest-rated part, so a 3,000 psi companion flange on a 5,000 psi tree sets the limit.</p>"
-    },
-    {
-      "heading": "Damage: where to put your eyes and your probe",
-      "html": "<ul><li><strong>Casing at ground level.</strong> Water stands in cellars. Loss at the air and soil line is the classic hidden defect because the cellar is flooded or full of gravel on inspection day. Pump it out first.</li><li><strong>Choke body and the pipe just after it.</strong> Sand and high velocity cut metal here. The first elbow downstream suffers the same way.</li><li><strong>Lower side of the wing and flow cross.</strong> Wet gas with carbon dioxide grooves the bottom of horizontal bores.</li><li><strong>Ring grooves.</strong> Corrosion or a wash-out across the sealing face shows up only when the joint is parted.</li><li><strong>Bolting.</strong> Rusted studs, short thread engagement, mixed grades, and hard bolts wetted by leaking sour gas.</li><li><strong>Small fittings.</strong> Needle valves, gauge tappings and grease fittings leak more often than flanges do, and vibration cracks them at the thread.</li></ul><p>Wells on artificial lift add another cause. A pumping unit that is out of line moves the stuffing box sideways on every stroke and works the connection below it. Look for polished metal and a wandering rod before blaming the packing.</p>"
-    },
-    {
-      "heading": "Reading a nameplate for sour service",
-      "html": "<p>H2S can crack hard or highly stressed steel at pressures well under the rating. The material class on the plate tells you whether the wetted parts were chosen with that in mind.</p><table><caption>Material class letters in the 2004 public copy of API 6A</caption><thead><tr><th>Class</th><th>Service named</th><th>Body and bonnet material</th></tr></thead><tbody><tr><td>AA, BB, CC</td><td>General</td><td>AA carbon or low-alloy steel; BB the same with stainless pressure-controlling parts; CC stainless</td></tr><tr><td>DD, EE, FF</td><td>Sour</td><td>Same order of materials, with sour service limits applied</td></tr><tr><td>HH</td><td>Sour</td><td>Corrosion-resistant alloy on wetted surfaces</td></tr></tbody></table><p>For the sour classes the document points to NACE MR0175. The table comes from an older edition; API has issued newer ones with errata, so check the current text before buying or re-certifying. Two field lessons follow. A well that turned sour after waterflooding may still carry general-service equipment. And a repaired valve may have the right body plate but the wrong stem or bolts, so ask for the repair traveller as well.</p><p>Portable hardness testing can help to sort unknown parts. It is a screening tool on a prepared spot, sensitive to surface condition, and should not be used alone to accept a part for sour duty.</p>"
-    },
-    {
-      "heading": "Testing valves in service, step by step",
-      "html": "<p>A closed-in valve test uses the well as the pressure source. No pump is needed. The order below suits an ordinary flowing well with an SSV; the site procedure has priority.</p><ol><li>Agree the plan with the control room and confirm that nearby shutdown systems are not bypassed by accident.</li><li>Record flowing tubing pressure, temperature and all annulus pressures.</li><li>Close the SSV by its normal trip signal, not by hand. Time the closure.</li><li>Shut the wing valve, then bleed the space between them to a low, safe pressure through a proper vent or drain.</li><li>Close the bleed and watch the trapped space. Rising pressure is leakage through the upstream valve.</li><li>Log pressure and time until the trend is clear, then restore the well in reverse order.</li></ol><p>Test each valve alone. If the master and the SSV are both closed, a good master hides a bad SSV. A manual master valve should be kept for emergencies and tests, not used to start and stop the well, because wear on its seats removes the last easy barrier on surface.</p>"
-    },
-    {
-      "heading": "Worked example: turning pressure build-up into a leak rate",
-      "html": "<p>Leak limits are often stated as gas flow, but the gauge shows pressure. For a fixed volume at steady temperature, a rough conversion is: leak rate = pressure rise × volume ÷ (14.7 × minutes). Pressure is in psi, volume in cubic feet and the answer in standard cubic feet per minute, written scf/min. It ignores gas compressibility.</p><table><caption>Two illustrative tests</caption><thead><tr><th>Item</th><th>Trapped tree volume</th><th>Tubing above a downhole valve</th></tr></thead><tbody><tr><td>Volume</td><td>3.0 cu ft</td><td>5,000 ft of 2.441 in bore = 162.5 cu ft</td></tr><tr><td>Pressure rise</td><td>100 psi</td><td>60 psi</td></tr><tr><td>Time</td><td>10 min</td><td>30 min</td></tr><tr><td>Leak rate</td><td>100 × 3.0 ÷ 147 = 2.0 scf/min</td><td>60 × 162.5 ÷ 441 = 22.1 scf/min</td></tr></tbody></table><p>The smaller pressure rise is the larger leak. That is why a rule such as \"no more than so many psi in so many minutes\" means nothing until the volume is stated.</p><p>For comparison, US offshore rules in 30 CFR 250.880 set 15 scf/min of gas or 400 cc/min of liquid as the limit for a surface-controlled subsurface safety valve on a dry tree. The second example would fail. The same section treats a surface safety valve more strictly: any gas or liquid flow seen in the leakage test means repair or replacement.</p>"
-    },
-    {
-      "heading": "Offshore test frequencies as a yardstick",
-      "html": "<p>Onshore rules vary by state and country, and many are silent on frequency. The US outer continental shelf rule is public and exact, so it makes a useful benchmark. It does not bind an onshore lease.</p><table><caption>Selected intervals from 30 CFR 250.880</caption><thead><tr><th>Device</th><th>Interval</th><th>Upper limit between tests</th></tr></thead><tbody><tr><td>Surface safety valve</td><td>Each calendar month</td><td>6 weeks</td></tr><tr><td>Flowline check valve (FSV)</td><td>Each calendar month</td><td>6 weeks</td></tr><tr><td>Surface-controlled subsurface safety valve, dry tree</td><td>Twice a year, and at installation</td><td>6 months</td></tr><tr><td>Subsurface-controlled valve in a landing nipple</td><td>Pulled and inspected yearly</td><td>12 months</td></tr><tr><td>Pressure safety valve</td><td>Yearly</td><td>12 months</td></tr></tbody></table><p>A subsurface safety valve, or SSSV, is a separate barrier set down the tubing. It closes if surface control is lost. Because it sits thousands of feet away, the trapped volume is large and a slow leak needs a long hold to see. Wells that flow naturally, sit near homes or stand in flood areas deserve this testing whether or not a rule asks for it.</p>"
-    },
-    {
-      "heading": "Annulus pressure: heat, leak or gas migration?",
-      "html": "<p>A gauge reading on a casing annulus has three common explanations. Fluid warms and expands after start-up. A seal or tubing connection leaks. Or gas moves up behind the cement. A bleed-down sorts them.</p><ul><li>Pressure bleeds to zero in moments and stays there: most likely heat. Expect it to return after a restart and then level off.</li><li>Pressure bleeds off, then climbs back to the same level over hours or days: a leak or migration path is feeding it.</li><li>Pressure will not bleed to zero through a small needle valve: the feed is strong. Stop, close in and call the well engineer.</li></ul><p>Record what came out: gas, oil, brine or nothing. Do not bleed again and again to make the number look good. Each cycle can draw fresh corrosive gas or mud into the annulus. API publishes RP 90-2 for annular casing pressure on onshore wells, and federal offshore rules require its own management program. Neither replaces the pressure limit that the engineer sets for each string.</p>"
-    },
-    {
-      "heading": "Shop and installation pressure tests are a different job",
-      "html": "<p>New or repaired equipment gets a body test above its rated pressure at the maker or repair shop, and seat tests at rated pressure. The multiples and hold times belong to the edition ordered against, so take them from there. This page does not quote them, as the current text was not available to check.</p><p>At site, connections broken during installation or repair are tested to the pressure in the well program, not above the rating of the weakest part. Good practice includes these points:</p><ul><li>Use liquid wherever possible. Compressed gas stores far more energy, and a fitting that lets go becomes a projectile.</li><li>Get rid of trapped air. A springy, slowly rising chart usually means air is still in the system.</li><li>Let temperature settle. A small, liquid-full volume in sunlight can gain pressure while leaking.</li><li>Test between hanger seals through the port, but first find out whether the pressure can collapse the casing or hanger neck below it.</li><li>Keep people out of the line of fire, and never tighten a fitting under pressure.</li></ul>"
-    },
-    {
-      "heading": "Thickness and crack testing on trees",
-      "html": "<p>Tree bodies are thick forgings or castings with curved surfaces and changing sections. Spot readings are honest only at places where the inside and outside are near parallel. Ask the maker for the drawing, choose repeatable points on the outlet necks and flow cross, and avoid guessing a minimum wall from the outside shape.</p><p>Pipe after the choke is easier and usually more urgent. Scan the outer bend of the first elbows and the area just past each weld. For cracks, magnetic particle testing suits ferritic bodies, studs and welded attachments once paint and grease are removed. Penetrant testing suits stainless parts. Neither sees a crack in the bore.</p><p>Casing at the cellar needs cleaning, then readings all the way round. Pits deeper than the gauge can follow call for a pit gauge or a mechanical cast. A well engineer, not the inspector, decides whether the remaining wall still carries the string weight and pressure.</p>"
-    },
-    {
-      "heading": "A record another person can use",
-      "html": "<p>A complete test sheet holds the well name and number, valve position and serial number, direction of pressure, upstream and downstream pressure at the start, the volume tested, a time and pressure log, the gauge serial number and calibration date, the limit used and where that limit came from. Add the result and who accepted it.</p><p>For failed valves, state what was done the same day. Greasing a valve until it passes is a temporary measure; record the grease type and quantity, set a retest date and raise the repair. If a barrier is out of action, note which barriers remain and who agreed to continue production.</p><p>Link the wellhead sheet to the flowline and vessel records. A sudden drop in choke body thickness is an early warning for the <a href=\"/sectors/separator-and-knockout-drum-inspection\">separator downstream</a>. The <a href=\"/upstream\">upstream section</a> has the wider picture, and the <a href=\"/tools/oil-gas-inspection-work-package\">work package tool</a> can hold the scope.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "How often should wellhead valves be tested?",
-      "a": "Follow the regulator and company standard for the location. As a public benchmark, US offshore rules require surface safety valves to be tested each calendar month, with no more than six weeks between tests. Many onshore operators set intervals by well pressure, sour content and what lies nearby."
-    },
-    {
-      "q": "What is an acceptable leak rate for a wellhead valve?",
-      "a": "It depends on the valve and the rule. In 30 CFR 250.880, any observed flow fails a surface safety valve, while a surface-controlled subsurface valve is allowed up to 15 scf/min of gas or 400 cc/min of liquid. State the limit and its source on the form."
-    },
-    {
-      "q": "Is a wellhead pressure test the same as an inspection?",
-      "a": "No. A test shows that parts held pressure at that moment. It does not measure wall loss, find cracks that have not leaked or show whether material suits sour service. Use both, and record them separately."
-    },
-    {
-      "q": "Can wellhead wall thickness be measured from outside?",
-      "a": "At chosen places, yes. Outlet necks and pipe near the choke give useful readings. Complex forged shapes, seal pockets and ring grooves do not. Those need dimensional checks when the equipment is taken apart."
-    },
-    {
-      "q": "What does pressure on a casing annulus mean?",
-      "a": "It may be simple warming, a leaking seal or tubing joint, or gas moving behind cement. A controlled bleed-down with a recorded recovery period helps to tell them apart. A pressure that returns needs review by a well engineer."
-    },
-    {
-      "q": "Who should remove or repair a leaking tree valve?",
-      "a": "A wellhead service crew with the right barriers in place. The inspector finds and records the leak, confirms its location and stops there. Working on a live tree without two proven barriers is a well control matter."
-    }
-  ],
-  "related": [
-    "/sectors/separator-and-knockout-drum-inspection",
-    "/upstream",
-    "/guides/oil-gas-inspection-work-package"
-  ],
-  "references": [
-    {
-      "label": "30 CFR 250.880, production safety system testing",
-      "url": "https://www.ecfr.gov/current/title-30/chapter-II/subchapter-B/part-250/subpart-H/subject-group-ECFRd6f3599c4b4b0b8/section-250.880"
-    },
-    {
-      "label": "API Spec 6A, current edition notice",
-      "url": "https://www.api.org/products-and-services/standards/important-standards-announcements/spec-6a"
-    },
-    {
-      "label": "API Spec 6A, 2004 public copy (older edition)",
-      "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.6a.2004.pdf"
-    },
-    {
-      "label": "Annular casing pressure management for offshore wells, federal rule 2010",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2010-05-04/pdf/2010-10291.pdf"
-    },
-    {
-      "label": "API RP 90-2, annular casing pressure for onshore wells",
-      "url": "https://standards.globalspec.com/std/10006538/api-rp-90-2"
-    }
-  ],
-  "queries": [
-    "wellhead inspection",
-    "wellhead pressure testing procedure",
-    "christmas tree valve leak test",
-    "wellhead integrity inspection"
-  ]
+ "site": "oil-gas-inspection-guide",
+ "path": "/sectors/wellhead-inspection-and-pressure-testing",
+ "title": "Wellhead Inspection and Pressure Testing: Field Guide",
+ "description": "What to check on a surface wellhead and tree, how valve leak tests and annulus checks work, how to calculate a leak rate, and what the test record needs.",
+ "h1": "Wellhead inspection and pressure testing on producing wells",
+ "summary": "Inspecting a producing wellhead means answering three questions: is the pressure envelope sound, do the valves seal, and are the annuli behaving? Visual and thickness checks answer the first, valve leak tests the second, and annulus pressure trends the third. A pressure test alone proves only that the tested parts held on that day.",
+ "offer": "inspection",
+ "handoff": "Call for outside inspection when a tree or spool needs body thickness, hardness or crack testing, or when sour service history is unknown. Valve repair, lubricator work and any test above working pressure belong to the wellhead maker or a pressure control crew.",
+ "sections": [
+  {
+   "heading": "Three questions, three kinds of check",
+   "html": "<p>The person this page has in mind is a well integrity technician or production supervisor with a list of wells and one day on each pad. Doing everything on every well is not possible. Matching each check to the question it answers is.</p><table><caption>What each check proves</caption><thead><tr><th>Question</th><th>Check</th><th>A pass means</th><th>It does not mean</th></tr></thead><tbody><tr><td>Is the metal sound?</td><td>Visual, thickness, surface crack testing</td><td>No loss or cracking found where the test was applied</td><td>Hidden seal areas and ring grooves are sound</td></tr><tr><td>Do the barriers seal?</td><td>Leak test of each valve in the flow direction</td><td>Leakage under the set limit at that pressure</td><td>The valve will close under full flow</td></tr><tr><td>Is the well behind it healthy?</td><td>Annulus pressure readings and bleed-down</td><td>Pressure explained by temperature or known cause</td><td>Casing below ground is free of corrosion</td></tr></tbody></table><p>Write those limits on the form. Much confusion after a leak comes from someone reading \"tested OK\" as an answer to all three.</p>"
+  },
+  {
+   "heading": "How a surface wellhead goes together",
+   "html": "<p>Read it from the ground up. A casing head sits on the surface casing. One or more casing spools stack on top, each carrying a hanger for the next string. The tubing head holds the tubing hanger. Above that is the tree: lower master valve, upper master valve, a cross or tee, wing valves, a choke, and a swab valve under the tree cap. One of the valves, often the upper master, may be an actuated surface safety valve, or SSV.</p><p>Metal ring gaskets seal the flanges. Elastomer and metal seals inside the spools separate one annulus from the next. Test ports in the flanges let a crew apply pressure between two seals. Those internal seals cannot be seen, so the port and the annulus gauge are the only windows on them.</p><p>API Specification 6A covers the design and marking of this equipment. The nameplate should show the size, rated working pressure, temperature class, material class and product specification level. Rated pressures in the older public copy of the document step from 2,000 through 3,000, 5,000, 10,000 and 15,000 to 20,000 psi. The assembly is only as strong as its lowest-rated part, so a 3,000 psi companion flange on a 5,000 psi tree sets the limit.</p>"
+  },
+  {
+   "heading": "Damage: where to put your eyes and your probe",
+   "html": "<ul><li><strong>Casing at ground level.</strong> Water stands in cellars. Loss at the air and soil line is the classic hidden defect because the cellar is flooded or full of gravel on inspection day. Pump it out first.</li><li><strong>Choke body and the pipe just after it.</strong> Sand and high velocity cut metal here. The first elbow downstream suffers the same way.</li><li><strong>Lower side of the wing and flow cross.</strong> Wet gas with carbon dioxide grooves the bottom of horizontal bores.</li><li><strong>Ring grooves.</strong> Corrosion or a wash-out across the sealing face shows up only when the joint is parted.</li><li><strong>Bolting.</strong> Rusted studs, short thread engagement, mixed grades, and hard bolts wetted by leaking sour gas.</li><li><strong>Small fittings.</strong> Needle valves, gauge tappings and grease fittings leak more often than flanges do, and vibration cracks them at the thread.</li></ul><p>Wells on artificial lift add another cause. A pumping unit that is out of line moves the stuffing box sideways on every stroke and works the connection below it. Look for polished metal and a wandering rod before blaming the packing.</p>"
+  },
+  {
+   "heading": "Reading a nameplate for sour service",
+   "html": "<p>H2S can crack hard or highly stressed steel at pressures well under the rating. The material class on the plate tells you whether the wetted parts were chosen with that in mind.</p><table><caption>Material class letters in the 2004 public copy of API 6A</caption><thead><tr><th>Class</th><th>Service named</th><th>Body and bonnet material</th></tr></thead><tbody><tr><td>AA, BB, CC</td><td>General</td><td>AA carbon or low-alloy steel; BB the same with stainless pressure-controlling parts; CC stainless</td></tr><tr><td>DD, EE, FF</td><td>Sour</td><td>Same order of materials, with sour service limits applied</td></tr><tr><td>HH</td><td>Sour</td><td>Corrosion-resistant alloy on wetted surfaces</td></tr></tbody></table><p>For the sour classes the document points to NACE MR0175. The table comes from an older edition; API has issued newer ones with errata, so check the current text before buying or re-certifying. Two field lessons follow. A well that turned sour after waterflooding may still carry general-service equipment. And a repaired valve may have the right body plate but the wrong stem or bolts, so ask for the repair traveller as well.</p><p>Portable hardness testing can help to sort unknown parts. It is a screening tool on a prepared spot, sensitive to surface condition, and should not be used alone to accept a part for sour duty.</p>"
+  },
+  {
+   "heading": "Testing valves in service, step by step",
+   "html": "<p>A closed-in valve test uses the well as the pressure source. No pump is needed. The order below suits an ordinary flowing well with an SSV; the site procedure has priority.</p><ol><li>Agree the plan with the control room and confirm that nearby shutdown systems are not bypassed by accident.</li><li>Record flowing tubing pressure, temperature and all annulus pressures.</li><li>Close the SSV by its normal trip signal, not by hand. Time the closure.</li><li>Shut the wing valve, then bleed the space between them to a low, safe pressure through a proper vent or drain.</li><li>Close the bleed and watch the trapped space. Rising pressure is leakage through the upstream valve.</li><li>Log pressure and time until the trend is clear, then restore the well in reverse order.</li></ol><p>Test each valve alone. If the master and the SSV are both closed, a good master hides a bad SSV. A manual master valve should be kept for emergencies and tests, not used to start and stop the well, because wear on its seats removes the last easy barrier on surface.</p>"
+  },
+  {
+   "heading": "Worked example: turning pressure build-up into a leak rate",
+   "html": "<p>Leak limits are often stated as gas flow, but the gauge shows pressure. For a fixed volume at steady temperature, a rough conversion is: leak rate = pressure rise × volume ÷ (14.7 × minutes). Pressure is in psi, volume in cubic feet and the answer in standard cubic feet per minute, written scf/min. It ignores gas compressibility.</p><table><caption>Two illustrative tests</caption><thead><tr><th>Item</th><th>Trapped tree volume</th><th>Tubing above a downhole valve</th></tr></thead><tbody><tr><td>Volume</td><td>3.0 cu ft</td><td>5,000 ft of 2.441 in bore = 162.5 cu ft</td></tr><tr><td>Pressure rise</td><td>100 psi</td><td>60 psi</td></tr><tr><td>Time</td><td>10 min</td><td>30 min</td></tr><tr><td>Leak rate</td><td>100 × 3.0 ÷ 147 = 2.0 scf/min</td><td>60 × 162.5 ÷ 441 = 22.1 scf/min</td></tr></tbody></table><p>The smaller pressure rise is the larger leak. That is why a rule such as \"no more than so many psi in so many minutes\" means nothing until the volume is stated.</p><p>For comparison, US offshore rules in 30 CFR 250.880 set 15 scf/min of gas or 400 cc/min of liquid as the limit for a surface-controlled subsurface safety valve on a dry tree. The second example would fail. The same section treats a surface safety valve more strictly: any gas or liquid flow seen in the leakage test means repair or replacement.</p>"
+  },
+  {
+   "heading": "Offshore test frequencies as a yardstick",
+   "html": "<p>Onshore rules vary by state and country, and many are silent on frequency. The US outer continental shelf rule is public and exact, so it makes a useful benchmark. It does not bind an onshore lease.</p><table><caption>Selected intervals from 30 CFR 250.880</caption><thead><tr><th>Device</th><th>Interval</th><th>Upper limit between tests</th></tr></thead><tbody><tr><td>Surface safety valve</td><td>Each calendar month</td><td>6 weeks</td></tr><tr><td>Flowline check valve (FSV)</td><td>Each calendar month</td><td>6 weeks</td></tr><tr><td>Surface-controlled subsurface safety valve, dry tree</td><td>Twice a year, and at installation</td><td>6 months</td></tr><tr><td>Subsurface-controlled valve in a landing nipple</td><td>Pulled and inspected yearly</td><td>12 months</td></tr><tr><td>Pressure safety valve</td><td>Yearly</td><td>12 months</td></tr></tbody></table><p>A subsurface safety valve, or SSSV, is a separate barrier set down the tubing. It closes if surface control is lost. Because it sits thousands of feet away, the trapped volume is large and a slow leak needs a long hold to see. Wells that flow naturally, sit near homes or stand in flood areas deserve this testing whether or not a rule asks for it.</p>"
+  },
+  {
+   "heading": "Annulus pressure: heat, leak or gas migration?",
+   "html": "<p>A gauge reading on a casing annulus has three common explanations. Fluid warms and expands after start-up. A seal or tubing connection leaks. Or gas moves up behind the cement. A bleed-down sorts them.</p><ul><li>Pressure bleeds to zero in moments and stays there: most likely heat. Expect it to return after a restart and then level off.</li><li>Pressure bleeds off, then climbs back to the same level over hours or days: a leak or migration path is feeding it.</li><li>Pressure will not bleed to zero through a small needle valve: the feed is strong. Stop, close in and call the well engineer.</li></ul><p>Record what came out: gas, oil, brine or nothing. Do not bleed again and again to make the number look good. Each cycle can draw fresh corrosive gas or mud into the annulus. API publishes RP 90-2 for annular casing pressure on onshore wells, and federal offshore rules require its own management program. Neither replaces the pressure limit that the engineer sets for each string.</p>"
+  },
+  {
+   "heading": "Shop and installation pressure tests are a different job",
+   "html": "<p>New or repaired equipment gets a body test above its rated pressure at the maker or repair shop, and seat tests at rated pressure. The multiples and hold times belong to the edition ordered against, so take them from there. This page does not quote them, as the current text was not available to check.</p><p>At site, connections broken during installation or repair are tested to the pressure in the well program, not above the rating of the weakest part. Good practice includes these points:</p><ul><li>Use liquid wherever possible. Compressed gas stores far more energy, and a fitting that lets go becomes a projectile.</li><li>Get rid of trapped air. A springy, slowly rising chart usually means air is still in the system.</li><li>Let temperature settle. A small, liquid-full volume in sunlight can gain pressure while leaking.</li><li>Test between hanger seals through the port, but first find out whether the pressure can collapse the casing or hanger neck below it.</li><li>Keep people out of the line of fire, and never tighten a fitting under pressure.</li></ul>"
+  },
+  {
+   "heading": "Thickness and crack testing on trees",
+   "html": "<p>Tree bodies are thick forgings or castings with curved surfaces and changing sections. Spot readings are honest only at places where the inside and outside are near parallel. Ask the maker for the drawing, choose repeatable points on the outlet necks and flow cross, and avoid guessing a minimum wall from the outside shape.</p><p>Pipe after the choke is easier and usually more urgent. Scan the outer bend of the first elbows and the area just past each weld. For cracks, magnetic particle testing suits ferritic bodies, studs and welded attachments once paint and grease are removed. Penetrant testing suits stainless parts. Neither sees a crack in the bore.</p><p>Casing at the cellar needs cleaning, then readings all the way round. Pits deeper than the gauge can follow call for a pit gauge or a mechanical cast. A well engineer, not the inspector, decides whether the remaining wall still carries the string weight and pressure.</p>"
+  },
+  {
+   "heading": "A record another person can use",
+   "html": "<p>A complete test sheet holds the well name and number, valve position and serial number, direction of pressure, upstream and downstream pressure at the start, the volume tested, a time and pressure log, the gauge serial number and calibration date, the limit used and where that limit came from. Add the result and who accepted it.</p><p>For failed valves, state what was done the same day. Greasing a valve until it passes is a temporary measure; record the grease type and quantity, set a retest date and raise the repair. If a barrier is out of action, note which barriers remain and who agreed to continue production.</p><p>Link the wellhead sheet to the flowline and vessel records. A sudden drop in choke body thickness is an early warning for the <a href=\"/sectors/separator-and-knockout-drum-inspection\">separator downstream</a>. The <a href=\"/upstream\">upstream section</a> has the wider picture, and the <a href=\"/tools/oil-gas-inspection-work-package\">work package tool</a> can hold the scope.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How often should wellhead valves be tested?",
+   "a": "Follow the regulator and company standard for the location. As a public benchmark, US offshore rules require surface safety valves to be tested each calendar month, with no more than six weeks between tests. Many onshore operators set intervals by well pressure, sour content and what lies nearby."
+  },
+  {
+   "q": "What is an acceptable leak rate for a wellhead valve?",
+   "a": "It depends on the valve and the rule. In 30 CFR 250.880, any observed flow fails a surface safety valve, while a surface-controlled subsurface valve is allowed up to 15 scf/min of gas or 400 cc/min of liquid. State the limit and its source on the form."
+  },
+  {
+   "q": "Is a wellhead pressure test the same as an inspection?",
+   "a": "No. A test shows that parts held pressure at that moment. It does not measure wall loss, find cracks that have not leaked or show whether material suits sour service. Use both, and record them separately."
+  },
+  {
+   "q": "Can wellhead wall thickness be measured from outside?",
+   "a": "At chosen places, yes. Outlet necks and pipe near the choke give useful readings. Complex forged shapes, seal pockets and ring grooves do not. Those need dimensional checks when the equipment is taken apart."
+  },
+  {
+   "q": "What does pressure on a casing annulus mean?",
+   "a": "It may be simple warming, a leaking seal or tubing joint, or gas moving behind cement. A controlled bleed-down with a recorded recovery period helps to tell them apart. A pressure that returns needs review by a well engineer."
+  },
+  {
+   "q": "Who should remove or repair a leaking tree valve?",
+   "a": "A wellhead service crew with the right barriers in place. The inspector finds and records the leak, confirms its location and stops there. Working on a live tree without two proven barriers is a well control matter."
+  }
+ ],
+ "related": [
+  "/sectors/separator-and-knockout-drum-inspection",
+  "/upstream",
+  "/guides/oil-gas-inspection-work-package"
+ ],
+ "references": [
+  {
+   "label": "30 CFR 250.880, production safety system testing",
+   "url": "https://www.ecfr.gov/current/title-30/chapter-II/subchapter-B/part-250/subpart-H/subject-group-ECFRd6f3599c4b4b0b8/section-250.880"
+  },
+  {
+   "label": "API Spec 6A, current edition notice",
+   "url": "https://www.api.org/products-and-services/standards/important-standards-announcements/spec-6a"
+  },
+  {
+   "label": "API Spec 6A, 2004 public copy (older edition)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.6a.2004.pdf"
+  },
+  {
+   "label": "Annular casing pressure management for offshore wells, federal rule 2010",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-05-04/pdf/2010-10291.pdf"
+  },
+  {
+   "label": "API RP 90-2, annular casing pressure for onshore wells",
+   "url": "https://standards.globalspec.com/std/10006538/api-rp-90-2"
+  }
+ ],
+ "queries": [
+  "wellhead inspection",
+  "wellhead pressure testing procedure",
+  "christmas tree valve leak test",
+  "wellhead integrity inspection"
+ ],
+ "reviewed": "2026-12-31"
 }

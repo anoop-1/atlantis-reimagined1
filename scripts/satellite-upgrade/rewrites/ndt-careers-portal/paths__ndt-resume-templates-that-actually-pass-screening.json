@@ -1,0 +1,88 @@
+{
+ "site": "ndt-careers-portal",
+ "path": "/paths/ndt-resume-templates-that-actually-pass-screening",
+ "title": "NDT Resume Template That Survives First Screening",
+ "description": "An NDT resume layout with a certification table, method hours, equipment and codes, plus before and after bullet points that a recruiter can check.",
+ "h1": "An NDT resume layout that a screener can check quickly",
+ "summary": "An NDT resume gets through screening when a reader can confirm your methods, levels, scheme, expiry dates and recent hands-on work within the first half page. Put a certification table near the top, write experience as verifiable tasks, match the wording of the advert truthfully, and leave out decoration that confuses application software.",
+ "offer": "training",
+ "handoff": "If the advert asks for a level or scheme you do not hold, no layout will fix it. Close the gap with training and supervised experience, then apply again.",
+ "sections": [
+  {
+   "heading": "What the screener is looking for",
+   "html": "<p>The first reader is often a coordinator or recruiter filling a crew, sometimes software that searches for terms before a person sees the file. Either way the questions are narrow. Which methods? What level? Under which scheme? Is it current? Has this person used the technique on the kind of asset in the job? Can they start, and can they legally work where the job is?</p><p>A resume that opens with a paragraph about being hardworking and detail-minded answers none of these. A resume that opens with a certification table answers most of them at a glance.</p><table><caption>First half page, in order</caption><thead><tr><th>Block</th><th>Contents</th><th>Length</th></tr></thead><tbody><tr><td>Header</td><td>Name, phone, email, town and country, work authorisation</td><td>3 lines</td></tr><tr><td>Headline</td><td>Level, methods and main asset type</td><td>1 line</td></tr><tr><td>Certification table</td><td>Method, level, scheme, certifier, expiry</td><td>One row per method</td></tr><tr><td>Site credentials</td><td>Safety, access and offshore cards with expiry</td><td>2 to 4 lines</td></tr><tr><td>Availability</td><td>Notice period, rotation, willingness to travel</td><td>1 line</td></tr></tbody></table><p>Think about what happens after the first read. A coordinator may copy your levels and expiry dates into a crew matrix for a client. If those facts are spread across paragraphs, they may be copied wrongly or skipped. A table lets someone tired, on a phone, lift the right values the first time.</p>"
+  },
+  {
+   "heading": "The certification table, filled in properly",
+   "html": "<p>Never write only \"UT Level 2\". Under an employer-based programme to SNT-TC-1A, your certification belongs to the employer that issued it. ASNT describes the employer as the certifying party under its own written practice. A new employer will normally review your records and certify you again, so say plainly who certified you and when. Certifications from a central body, such as ASNT's own programmes or an ISO 9712 scheme, should be named as such.</p><table><caption>Example certification table</caption><thead><tr><th>Method</th><th>Level</th><th>Basis</th><th>Certified by</th><th>Valid to</th></tr></thead><tbody><tr><td>Ultrasonic (UT), contact and thickness</td><td>II</td><td>SNT-TC-1A written practice</td><td>Current employer</td><td>Month and year</td></tr><tr><td>Magnetic particle (MT)</td><td>II</td><td>SNT-TC-1A written practice</td><td>Current employer</td><td>Month and year</td></tr><tr><td>Penetrant (PT)</td><td>II</td><td>ISO 9712</td><td>Named certification body</td><td>Month and year</td></tr><tr><td>Phased array (PAUT)</td><td>Trainee</td><td>Course completed, hours being logged</td><td>Not certified</td><td>Not applicable</td></tr></tbody></table><p>The last row matters. Listing a course as if it were a certification is the fastest way to lose trust when documents are requested. If an expired certificate is worth mentioning for experience, mark it expired.</p><p>If your only proof is a certificate held by a former employer, ask that employer for copies of your training, experience and examination records while the relationship is still good. Aerospace applicants working to NAS 410 should name that standard. Offer records on request instead of attaching them to the resume.</p>"
+  },
+  {
+   "heading": "Writing experience as evidence",
+   "html": "<p>Each bullet should name a method, a technique or instrument, an asset, the standard or procedure, and your part in the work. Numbers help only when they are yours and you can explain them in an interview.</p><table><caption>Before and after</caption><thead><tr><th>Weak bullet</th><th>Stronger bullet</th></tr></thead><tbody><tr><td>Did UT inspections on pipes</td><td>Performed UT thickness surveys on process piping at marked condition monitoring locations, recording readings to the client's procedure</td></tr><tr><td>Responsible for weld quality</td><td>Carried out MT and visual examination of structural fillet and butt welds to the project acceptance criteria and reported rejects for repair</td></tr><tr><td>Experienced with PAUT</td><td>Assisted a Level II with PAUT scanning of girth welds: scanner setup, coupling checks and data file naming; did not interpret</td></tr><tr><td>Wrote reports</td><td>Completed daily inspection reports with joint numbers, indication location and size, and calibration record references</td></tr><tr><td>Trained juniors</td><td>Supervised two trainees on PT under the written practice and countersigned their hours</td></tr></tbody></table><p>The third example is deliberately modest. An interviewer who knows PAUT will ask what you did with the data. A bullet that states the limit of your role survives that question.</p><h3>Order within a job</h3><p>Lead with the work closest to the advert. If the vacancy is for tank inspection, the tank job comes first inside that employer's entry even if it was short. Keep jobs themselves in date order so gaps can be followed.</p><h3>Equipment and software lines</h3><p>Write the instrument type and what you did with it: \"Conventional UT flaw detector: calibration on reference blocks, angle beam scanning\" tells more than a list of brand names. If you have only used stored setups that someone else built, say \"operated with prepared setups\". For phased array or time of flight diffraction, separate data collection from analysis, because employers hire for those differently.</p><h3>Dates and gaps</h3><p>Give month and year for every job. Contracting produces gaps, and unexplained ones invite questions. A single line such as \"Study and family leave\" or \"Short contracts, full list on request\" closes the question without a story.</p>"
+  },
+  {
+   "heading": "Three starting positions, three different headlines",
+   "html": "<p>The same template bends to fit where you are. What changes is the order of evidence, not the honesty of it.</p><table><caption>Which block leads</caption><thead><tr><th>You are</th><th>Lead with</th><th>Keep short</th><th>Headline example</th></tr></thead><tbody><tr><td>A trainee</td><td>Course hours, supervised method hours, vision test date</td><td>Unrelated early jobs</td><td>NDT trainee, MT and PT course complete, logging hours on fabrication</td></tr><tr><td>A Level II changing sector</td><td>Certifications, then the closest asset experience</td><td>Older work in the old sector</td><td>Level II UT technician moving from fabrication to storage tank work</td></tr><tr><td>A senior or Level III</td><td>Procedure, review and training duties, with methods</td><td>Routine shift tasks</td><td>Level III in named methods: procedures, examinations and audit support</td></tr></tbody></table><h3>A trainee entry done well</h3><p>\"Trainee technician, fabrication workshop. Prepared surfaces and applied magnetic particle and penetrant materials under a certified Level II; recorded lighting and test piece checks; entries in a signed hours log.\" Nothing there claims an accept or reject decision, and every item can be checked.</p><h3>A career changer from another trade</h3><p>Welders, machinists, pipefitters and aircraft mechanics can list one short block of transferable tasks: drawing interpretation, gauge use, permit systems, work at height, shift handovers. Keep it to four lines and place it under the certification table, so the screener does not mistake trade experience for inspection experience. Say which method you are training in and when you expect to sit examinations, using a date you can defend.</p>"
+  },
+  {
+   "heading": "A plain template you can copy",
+   "html": "<p>Use a single column, a standard font, real headings and text you can select. Text boxes, side panels, icons and rating bars often come through application software as a jumble or vanish.</p><ol><li><strong>Name and contact.</strong> One phone number with country code, one email address.</li><li><strong>Headline.</strong> For example: Level II UT and MT technician, refinery piping and storage tanks.</li><li><strong>Certifications.</strong> The table above.</li><li><strong>Method experience hours.</strong> Totals per method, with the date you last added them up.</li><li><strong>Work history.</strong> Employer or contractor, client sector, dates, three to six bullets.</li><li><strong>Equipment and software.</strong> Only instruments you have set up yourself.</li><li><strong>Codes and procedures.</strong> Those you have actually worked to, with no edition claimed unless you know it.</li><li><strong>Education and training.</strong> Course title, provider, hours, date.</li></ol><table><caption>Method hours summary</caption><thead><tr><th>Method</th><th>Hours logged</th><th>Most recent use</th><th>Signed log available</th></tr></thead><tbody><tr><td>UT</td><td>Your total</td><td>Month and year</td><td>Yes or no</td></tr><tr><td>MT</td><td>Your total</td><td>Month and year</td><td>Yes or no</td></tr><tr><td>VT</td><td>Your total</td><td>Month and year</td><td>Yes or no</td></tr></tbody></table><p>Two pages is enough for most technicians. A long contracting history can run to three, with older short jobs grouped in a single line each.</p><p>Save as PDF unless the application asks for another format, and name the file with your name, level and main method so it can be found again in a crowded folder.</p>"
+  },
+  {
+   "heading": "Matching the advert without stuffing keywords",
+   "html": "<p>Read the advert and underline the nouns: method names, code numbers, asset types, safety cards, shift pattern. Where you truly have the thing, use the same words. If the advert says \"phased array\" and you wrote only \"PAUT\", write both once. If it says \"above-ground storage tanks\" and you wrote \"tankage\", change it.</p><table><caption>Tailoring check</caption><thead><tr><th>Advert asks for</th><th>Your resume should show</th><th>If you lack it</th></tr></thead><tbody><tr><td>A named certification scheme</td><td>The scheme beside each method</td><td>Say what you hold; ask whether it is accepted</td></tr><tr><td>A method at Level II</td><td>Level, basis and expiry</td><td>Do not apply as Level II; offer trainee or Level I</td></tr><tr><td>Offshore experience</td><td>Installation type and safety training dates</td><td>State onshore experience and your training plan</td></tr><tr><td>A particular code</td><td>The job where you used it</td><td>Leave it out</td></tr><tr><td>Report writing in English</td><td>A sample on request, with client data removed</td><td>Practise with mock reports</td></tr></tbody></table><p>Do not copy the advert's text into white or tiny lettering. It is easy to spot and ends the application.</p><p>Put keywords where they carry meaning. A method name belongs in the headline, the certification table and the bullet where it was used, which already gives software several matches in natural sentences. A long skills cloud at the bottom adds little and reads as padding.</p>"
+  },
+  {
+   "heading": "Work authorisation, confidentiality and attachments",
+   "html": "<p>For jobs abroad, state your nationality or current work authorisation in one line. It saves both sides a wasted call. The page on <a href=\"/paths/visa-and-relocation-for-international-ndt-work\">visas and relocation</a> explains why employers ask early.</p><p>Protect client information. Name the sector and asset type when a client or site is confidential. Never attach real inspection reports, drawings or photographs from a job without written permission. Keep passport numbers, dates of birth and certificate scans out of the resume; send copies only after you have checked that the employer and the request are genuine.</p><p>Keep a separate folder with certificates, signed hours logs, training records, vision test results and referee contacts. When a recruiter asks for documents, answering the same day with a tidy set says more about your record keeping than any adjective.</p>"
+  },
+  {
+   "heading": "A ten-minute review before sending",
+   "html": "<ul><li>Cover everything below the first half page. Can a reader still tell your methods, levels and availability?</li><li>Check every expiry date against the certificate itself.</li><li>Read each bullet and ask what question it invites. Delete those you cannot answer.</li><li>Copy the whole file into a plain text editor. If the order scrambles, simplify the layout.</li><li>Ask a certified colleague to challenge one claim per job.</li></ul><p>A resume only earns the conversation. Prepare for the follow-up questions, and if the role includes supervision, read about <a href=\"/paths/interviewing-for-an-ndt-supervisor-role\">supervisor interviews</a>. For the wider picture of roles and levels, see <a href=\"/careers/ndt-inspector\">what an NDT inspector does</a>.</p><p>Check the email that carries it too. A clear subject line with the role title, level and method, plus two sentences in the body, helps the recipient file it and find it again. If you apply through a portal, read the fields it fills from your file and correct them by hand; automatic import often confuses dates and job titles.</p><p>Finally, send the file to yourself and open it on a phone. If the certification table breaks apart or the columns are unreadable, reduce it to the four facts that matter most: method, level, basis and expiry. Keep a dated copy of each version you send, so that when someone rings weeks later you are looking at the same page they are and can answer without contradicting it.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Should I include a photo on an NDT resume?",
+   "a": "Leave it off unless the advert or local custom clearly asks for one. It takes space and can distract from the certification details."
+  },
+  {
+   "q": "How do I show hours I cannot prove?",
+   "a": "Do not state them as logged hours. Describe the work you did, then ask former supervisors whether they can confirm records under the previous employer's system."
+  },
+  {
+   "q": "Can I list a method I trained in but never used?",
+   "a": "Yes, under training, with the provider, hours and date. Keep it out of the certification table so nobody reads it as a qualification."
+  },
+  {
+   "q": "Do I need a cover note?",
+   "a": "A short one helps: three lines naming the role, the matching certifications and your earliest start date. It should not repeat the resume."
+  },
+  {
+   "q": "How often should the resume be updated?",
+   "a": "After every job, new certificate or expiry change. Updating hour totals monthly takes a few minutes and avoids guesswork later."
+  }
+ ],
+ "related": [
+  "/paths/interviewing-for-an-ndt-supervisor-role",
+  "/paths/visa-and-relocation-for-international-ndt-work",
+  "/careers/ndt-inspector",
+  "/guides/reconcile-incomplete-experience-logbook-before-review"
+ ],
+ "references": [
+  {
+   "label": "ASNT: employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  },
+  {
+   "label": "ASNT Source: excerpt of SNT-TC-1A training and experience table",
+   "url": "https://source.asnt.org/22d6m27/59"
+  }
+ ],
+ "queries": [
+  "ndt technician resume template",
+  "ndt inspector cv sample",
+  "how to write ndt experience on resume"
+ ],
+ "reviewed": "2026-12-31"
+}

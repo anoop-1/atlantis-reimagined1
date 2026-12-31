@@ -1,111 +1,112 @@
 {
-  "site": "oil-gas-inspection-guide",
-  "path": "/sectors/lact-skid-and-meter-prover-inspection",
-  "title": "LACT Skid and Meter Prover Inspection Checklist",
-  "description": "Inspect a LACT skid and meter prover for leaks, wall loss and measurement faults: component checks, a worked meter factor, proving limits and record contents.",
-  "h1": "LACT skid and meter prover inspection for measurement teams",
-  "summary": "A LACT skid has to pass two inspections at once: it must hold pressure, and it must measure fairly. Check piping, pump and valves for leaks and wall loss, then check the parts that bias the ticket, such as air removal, back pressure, sampling and valve seating. The proving record ties both together, so read it first.",
-  "offer": "erp",
-  "handoff": "Outside help is needed for wall thickness surveys, water-draw calibration of a displacement prover and repair of a prover barrel or lining. Records are easier to defend when meter, prover and instrument certificates sit in one register with due dates and job history.",
-  "sections": [
-    {
-      "heading": "Read the proving history before walking the skid",
-      "html": "<p>LACT stands for lease automatic custody transfer. The skid pumps crude from lease tanks into a pipeline, measures it, samples it and refuses it when it is too wet. The measurement supervisor who inspects one has an advantage over other inspectors: the equipment has been grading itself every month.</p><p>Put the last twelve meter factors on a line chart. The meter factor is the number that corrects what the meter indicated to what really passed.</p><ul><li>A slow drift in one direction points to wear in the meter.</li><li>A jump after a filter change or pump repair points to that job.</li><li>Scatter from one proving to the next, with no trend, suggests gas in the oil, a leaking valve or an unsteady rate.</li><li>A factor that never moves at all deserves a question too. Ask to see the raw run data.</li></ul><p>Take that chart to the skid. It tells you which of the checks below comes first.</p>"
-    },
-    {
-      "heading": "Component by component: leak check and ticket check",
-      "html": "<table><caption>One walk, two questions</caption><thead><tr><th>Part</th><th>Pressure and leak check</th><th>Effect on measured volume</th></tr></thead><tbody><tr><td>Charge pump</td><td>Seal leak, base bolts, vibration, casing wear</td><td>Air drawn through a worn seal is metered as oil</td></tr><tr><td>Strainer</td><td>Cover gasket, drain, body pitting</td><td>A blocked basket drops pressure and lets gas break out</td></tr><tr><td>Air eliminator</td><td>Vent leak, float housing corrosion</td><td>Stuck closed, it passes gas to the meter</td></tr><tr><td>Water-cut probe and divert valve</td><td>Stem leak, actuator</td><td>A leaking divert valve sends good or bad oil the wrong way</td></tr><tr><td>Sampler and probe</td><td>Fittings, container seal</td><td>A probe at the wrong depth gives a wrong water figure</td></tr><tr><td>Meter</td><td>Flange and case leaks</td><td>Wear or coating changes the factor</td></tr><tr><td>Prover connections and block valve</td><td>Double block and bleed holds</td><td>Any leak past the valve during a run spoils the proving</td></tr><tr><td>Back pressure valve</td><td>Diaphragm, spring, body</td><td>Too little pressure lets light ends flash in the meter</td></tr></tbody></table><p>Do the leak column with the skid running, then stopped and still pressurised. A pump seal can weep only when idle. A block valve can be proved only by opening its body bleed.</p>"
-    },
-    {
-      "heading": "US federal lease rules worth copying onto the form",
-      "html": "<p>Oil from federal and Indian leases is measured under 43 CFR part 3174. Private leases follow the sales contract, which often points to the same API measurement chapters. The LACT section asks for equipment that can be verified by eye:</p><ul><li>A custody meter of the positive displacement or Coriolis type.</li><li>A back pressure valve, or another way to keep the oil in a single phase through the meter.</li><li>A sample probe in the centre half of the stream, set horizontally, with flow direction marked on its body.</li><li>A temperature averaging device reading by volume, good to within half a degree Fahrenheit.</li><li>A pressure indicator after the meter and before the prover connections.</li><li>A totaliser that cannot be reset, and a meter output of 8,400 pulses or more per barrel.</li><li>A sample container emptied and cleaned each time the sample is taken out.</li></ul><p>Check the wording that applies on the date of your visit, because the rule has been revised before. Copy the paragraph number beside each line on the form. An auditor asks for that, and it stops arguments about whether an item is a rule or a habit.</p>"
-    },
-    {
-      "heading": "Where the piping on a small skid thins",
-      "html": "<p>LACT piping is short, with many tees, bypasses and branches that rarely flow. That makes it a dead-leg problem. Water drops out in lines such as the prover bypass, the closed divert run, sample loop drains and the strainer sump. Salt water then sits on the bottom.</p><p>Choose thickness points by asking where water would lie if the skid stopped tonight. Give each of those places a full ring of readings, with extra ones at the bottom. Then add:</p><ul><li>the elbow after the pump discharge, where turbulence is greatest;</li><li>reducers beside the back pressure valve and downstream of it;</li><li>threaded nipples, where the thread root is already thinner than the pipe;</li><li>pipe touching a support, where paint wears through and moisture stays.</li></ul><p>Vibration deserves its own look. Gauge branches and drain valves hanging on a pump discharge crack at the first thread or at the weld toe. A brace that ties the branch to its own parent pipe helps. A brace from the branch to the skid frame can make it worse, because the two move apart.</p>"
-    },
-    {
-      "heading": "Pump, compressor and yard piping beyond the skid edge",
-      "html": "<p>A pipeline station yard is the same task on a larger scale: suction and discharge headers, launcher and receiver traps, relief lines, buried crossings and long idle legs. The person inspecting the skid is often asked to \"look at the yard as well\". Set the boundary before agreeing.</p><p>Pipe that belongs to a regulated pipeline comes under pipeline safety rules, with the pipeline operator’s own procedures and qualified people. Lease piping does not automatically follow them. Find the ownership flange on the drawing and tag it. In the yard, the air-to-soil transition is the point most worth digging out by hand, since coating cracks there and moisture collects. Trap doors need their locking parts, seal and pressure warning device checked before each use rather than once a year.</p>"
-    },
-    {
-      "heading": "Displacement prover: what to look at and why",
-      "html": "<p>A pipe prover is a length of accurately known bore. A sphere or piston travels between two detector switches, and the pulses from the meter are counted while it does. Anything that changes the volume between the switches, or lets oil slip past, moves the factor for every meter that prover touches.</p><table><caption>Prover inspection points</caption><thead><tr><th>Item</th><th>What goes wrong</th><th>How it is found</th></tr></thead><tbody><tr><td>Barrel lining</td><td>Blisters, bare patches, loose edges</td><td>Visual through the end closure or by camera</td></tr><tr><td>Sphere</td><td>Wear, wrong inflation, cuts</td><td>Measured size against the maker’s figure; surface check</td></tr><tr><td>Four-way or interchange valve</td><td>Seal leak during the run</td><td>Bleed or differential pressure between the seals</td></tr><tr><td>Detector switches</td><td>Bent plunger, moved seat, worn tip</td><td>Insertion depth and repeat trips; seals intact</td></tr><tr><td>Barrel wall</td><td>Corrosion where lining has failed</td><td>Ultrasonics outside at low points and flanges</td></tr><tr><td>Trailer frame and pipe supports</td><td>Cracks from road travel</td><td>Visual, then magnetic particle testing on welds</td></tr></tbody></table><p>Replacing a detector switch, coating the barrel or cutting any pipe between the switches changes the certified volume. The old certificate no longer describes the prover, so plan recalibration before the work, not after. A sphere can be changed without that, provided it is the right size and seals.</p><p>Compact provers use a piston in a honed cylinder. There the seals and the optical switches take the place of the sphere and plungers. A static leak test of the piston seal, done to the maker’s procedure, comes before any argument about the meter.</p>"
-    },
-    {
-      "heading": "Worked example: one proving, read line by line",
-      "html": "<p>The figures are invented. The calculation leaves out the temperature and pressure corrections that a real report must contain.</p><ol><li>Five runs gave 84,012, 84,028, 84,019, 84,035 and 84,022 pulses.</li><li>Spread: 84,035 − 84,012 = 23 pulses. 23 ÷ 84,012 = 0.027 percent. The federal limit for five runs in a row is 0.05 percent, so the runs repeat well enough.</li><li>Average: 84,023.2 pulses. At 8,400 pulses per barrel, the meter indicated 10.0028 bbl.</li><li>The certified prover volume is taken as 10.0000 bbl. Meter factor = 10.0000 ÷ 10.0028 = 0.9997.</li><li>The last factor was 1.0026. The change is 0.0029.</li></ol><p>The factor itself is inside the permitted band of 0.9900 to 1.0100. The change is not: 43 CFR 3174.11 allows 0.0025 between two provings in a row. The meter comes out of service, is checked and repaired or adjusted, then proved again. The rule applies the average of the two factors, here 1.00115, to the oil measured between those provings.</p><p>On 30,000 bbl, the full change of 0.0029 equals 87 bbl. Using the average moves the ticket by about 43.5 bbl. That is the size of a fault nobody saw leaking.</p>"
-    },
-    {
-      "heading": "When proving falls due",
-      "html": "<p>On federal leases a meter is proved after installation, then every three months or each 75,000 bbl, whichever comes first, though not more often than monthly. It is also proved after repair and after certain changes. A little arithmetic shows which limit governs.</p><table><caption>Example: which trigger comes first</caption><thead><tr><th>Average rate</th><th>Days to reach 75,000 bbl</th><th>Governing trigger</th></tr></thead><tbody><tr><td>900 bbl/day</td><td>83</td><td>Volume, just ahead of three months</td></tr><tr><td>600 bbl/day</td><td>125</td><td>Three months</td></tr><tr><td>3,000 bbl/day</td><td>25</td><td>Monthly, because of the once-a-month ceiling</td></tr></tbody></table><p>Prove at the normal flow rate, pressure and temperature. A flattering result taken at half rate on a cool morning tells you little about the afternoon. Check that instruments are current as well: test thermometers and pressure transducers carry errors straight into the corrections. A master meter used as a prover must itself be calibrated at least every twelve months under the federal rule.</p><p>Displacement provers are recalibrated by the water-draw method at intervals set in the API measurement standards. The exact period was not confirmed for this page, so read it from the current chapter or the certificate.</p>"
-    },
-    {
-      "heading": "A safe order for the inspection day",
-      "html": "<ol><li>Tell the pipeline control room and the lease operator. A stopped LACT can fill the lease tanks overnight.</li><li>Close and sign the running ticket if the meter will be opened.</li><li>Do the running checks: vibration, seal leaks, back pressure, divert test with the agreed method.</li><li>Watch one proving from start to finish without helping.</li><li>Stop, isolate electrically and from both process ends, drain and prove zero pressure.</li><li>Take thickness readings, open the strainer, inspect the meter if the trend called for it.</li><li>Restore, purge air slowly, leak check, then prove again if the meter was disturbed.</li></ol><p>Prover doors have injured people when opened under pressure. Use two separate signs of zero pressure, such as an open vent and a gauge known to work. Stand to the side of the closure.</p>"
-    },
-    {
-      "heading": "Faults that look like something else",
-      "html": "<p><strong>\"The meter is worn.\"</strong> Check the block valve bleed first. A small leak around the meter during proving gives the same shift.</p><p><strong>\"The prover is wrong.\"</strong> Try the same prover on a second meter. If that factor repeats its history, the prover is probably fine.</p><p><strong>\"The oil is wetter.\"</strong> Look at the sample probe and the mixer before blaming the wells. Samplers set to grab by time instead of volume will favour slow periods.</p><p><strong>\"The tanks do not agree with the ticket.\"</strong> Compare temperatures and tank strapping before opening the meter. Tank bottoms and wall build-up change the table. The <a href=\"/sectors/lease-tank-battery-inspection-program\">tank battery page</a> covers those checks.</p><p>Change one thing at a time and prove after each. Three repairs in a single visit leave nobody knowing which one worked.</p>"
-    },
-    {
-      "heading": "Records that survive an audit",
-      "html": "<p>Keep two linked files. The measurement file holds tickets, proving reports with every run, factor charts, sampler tests, and certificates for meter, prover, thermometers and pressure devices. The integrity file holds the piping sketch, thickness history, relief valve tests, repairs and photos. Both use the same skid number and meter serial number.</p><p>A register should show the next due date for each certificate and warn before it passes. It should also stop an old prover certificate being attached after the barrel was recoated. No software can judge whether a proving was fair; it stores the readings that people entered. For contractor jobs, the <a href=\"/guides/contractor-evidence-handover-turnaround-closeout\">evidence handover guide</a> lists what to collect before the crew leaves.</p>"
-    }
-  ],
-  "faq": [
-    {
-      "q": "What does a LACT unit inspection include?",
-      "a": "It covers leaks, wall loss, pump and valve condition, relief protection and supports, plus the parts that affect volume: air eliminator, sampler, water-cut probe, divert valve, meter, back pressure valve and proving connections. The proving history should be reviewed at the same visit."
-    },
-    {
-      "q": "How often must a LACT meter be proved?",
-      "a": "On US federal and Indian leases, after installation and then every three months or 75,000 barrels, whichever comes first, but no more often than monthly. Repairs also trigger proving. Private sales follow the contract."
-    },
-    {
-      "q": "What meter factor change is too much?",
-      "a": "Under 43 CFR 3174.11 a difference of more than 0.0025 between two provings in a row means the meter is taken out of service, checked, repaired or adjusted, and proved again. Contracts may set a tighter figure."
-    },
-    {
-      "q": "Does recoating a prover require recalibration?",
-      "a": "Yes, if the work is between the detector switches. The coating is part of the measured bore, so its removal or renewal changes the volume. The same goes for moving or replacing a detector switch."
-    },
-    {
-      "q": "Why do the proving runs not repeat?",
-      "a": "Common causes are gas in the oil, a leaking block or four-way valve, a worn or badly inflated sphere, a sticky detector switch, or a flow rate that is still changing. Settle the rate and test the valves before touching the meter."
-    },
-    {
-      "q": "Which thickness points matter most on a LACT skid?",
-      "a": "Places where water sits: the bottom of bypasses, closed divert piping, drains and the strainer sump. Add the first elbow after the pump, pipe beside the back pressure valve and threaded branches."
-    }
-  ],
-  "related": [
-    "/sectors/lease-tank-battery-inspection-program",
-    "/upstream",
-    "/guides/contractor-evidence-handover-turnaround-closeout"
-  ],
-  "references": [
-    {
-      "label": "43 CFR 3174.8, LACT systems on federal and Indian leases",
-      "url": "https://www.law.cornell.edu/cfr/text/43/3174.8"
-    },
-    {
-      "label": "43 CFR 3174.11, meter-proving requirements",
-      "url": "https://www.law.cornell.edu/cfr/text/43/3174.11"
-    },
-    {
-      "label": "NIST Handbook 105-7, small volume provers",
-      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/hb/nisthandbook105-7.pdf"
-    },
-    {
-      "label": "API measurement standards, water-draw calibration of provers",
-      "url": "https://knowledge.bsigroup.com/products/methods-of-calibration-for-displacement-and-volumetric-tank-provers-part-2-determination-of-the-volume-of-displacement-and-tank-provers-by-the-waterdraw-method-of-calibration"
-    }
-  ],
-  "queries": [
-    "lact unit inspection",
-    "meter prover inspection",
-    "lact skid maintenance checklist",
-    "lact meter proving frequency"
-  ]
+ "site": "oil-gas-inspection-guide",
+ "path": "/sectors/lact-skid-and-meter-prover-inspection",
+ "title": "LACT Skid and Meter Prover Inspection Checklist",
+ "description": "Inspect a LACT skid and meter prover for leaks, wall loss and measurement faults: component checks, a worked meter factor, proving limits and record contents.",
+ "h1": "LACT skid and meter prover inspection for measurement teams",
+ "summary": "A LACT skid has to pass two inspections at once: it must hold pressure, and it must measure fairly. Check piping, pump and valves for leaks and wall loss, then check the parts that bias the ticket, such as air removal, back pressure, sampling and valve seating. The proving record ties both together, so read it first.",
+ "offer": "erp",
+ "handoff": "Outside help is needed for wall thickness surveys, water-draw calibration of a displacement prover and repair of a prover barrel or lining. Records are easier to defend when meter, prover and instrument certificates sit in one register with due dates and job history.",
+ "sections": [
+  {
+   "heading": "Read the proving history before walking the skid",
+   "html": "<p>LACT stands for lease automatic custody transfer. The skid pumps crude from lease tanks into a pipeline, measures it, samples it and refuses it when it is too wet. The measurement supervisor who inspects one has an advantage over other inspectors: the equipment has been grading itself every month.</p><p>Put the last twelve meter factors on a line chart. The meter factor is the number that corrects what the meter indicated to what really passed.</p><ul><li>A slow drift in one direction points to wear in the meter.</li><li>A jump after a filter change or pump repair points to that job.</li><li>Scatter from one proving to the next, with no trend, suggests gas in the oil, a leaking valve or an unsteady rate.</li><li>A factor that never moves at all deserves a question too. Ask to see the raw run data.</li></ul><p>Take that chart to the skid. It tells you which of the checks below comes first.</p>"
+  },
+  {
+   "heading": "Component by component: leak check and ticket check",
+   "html": "<table><caption>One walk, two questions</caption><thead><tr><th>Part</th><th>Pressure and leak check</th><th>Effect on measured volume</th></tr></thead><tbody><tr><td>Charge pump</td><td>Seal leak, base bolts, vibration, casing wear</td><td>Air drawn through a worn seal is metered as oil</td></tr><tr><td>Strainer</td><td>Cover gasket, drain, body pitting</td><td>A blocked basket drops pressure and lets gas break out</td></tr><tr><td>Air eliminator</td><td>Vent leak, float housing corrosion</td><td>Stuck closed, it passes gas to the meter</td></tr><tr><td>Water-cut probe and divert valve</td><td>Stem leak, actuator</td><td>A leaking divert valve sends good or bad oil the wrong way</td></tr><tr><td>Sampler and probe</td><td>Fittings, container seal</td><td>A probe at the wrong depth gives a wrong water figure</td></tr><tr><td>Meter</td><td>Flange and case leaks</td><td>Wear or coating changes the factor</td></tr><tr><td>Prover connections and block valve</td><td>Double block and bleed holds</td><td>Any leak past the valve during a run spoils the proving</td></tr><tr><td>Back pressure valve</td><td>Diaphragm, spring, body</td><td>Too little pressure lets light ends flash in the meter</td></tr></tbody></table><p>Do the leak column with the skid running, then stopped and still pressurised. A pump seal can weep only when idle. A block valve can be proved only by opening its body bleed.</p>"
+  },
+  {
+   "heading": "US federal lease rules worth copying onto the form",
+   "html": "<p>Oil from federal and Indian leases is measured under 43 CFR part 3174. Private leases follow the sales contract, which often points to the same API measurement chapters. The LACT section asks for equipment that can be verified by eye:</p><ul><li>A custody meter of the positive displacement or Coriolis type.</li><li>A back pressure valve, or another way to keep the oil in a single phase through the meter.</li><li>A sample probe in the centre half of the stream, set horizontally, with flow direction marked on its body.</li><li>A temperature averaging device reading by volume, good to within half a degree Fahrenheit.</li><li>A pressure indicator after the meter and before the prover connections.</li><li>A totaliser that cannot be reset, and a meter output of 8,400 pulses or more per barrel.</li><li>A sample container emptied and cleaned each time the sample is taken out.</li></ul><p>Check the wording that applies on the date of your visit, because the rule has been revised before. Copy the paragraph number beside each line on the form. An auditor asks for that, and it stops arguments about whether an item is a rule or a habit.</p>"
+  },
+  {
+   "heading": "Where the piping on a small skid thins",
+   "html": "<p>LACT piping is short, with many tees, bypasses and branches that rarely flow. That makes it a dead-leg problem. Water drops out in lines such as the prover bypass, the closed divert run, sample loop drains and the strainer sump. Salt water then sits on the bottom.</p><p>Choose thickness points by asking where water would lie if the skid stopped tonight. Give each of those places a full ring of readings, with extra ones at the bottom. Then add:</p><ul><li>the elbow after the pump discharge, where turbulence is greatest;</li><li>reducers beside the back pressure valve and downstream of it;</li><li>threaded nipples, where the thread root is already thinner than the pipe;</li><li>pipe touching a support, where paint wears through and moisture stays.</li></ul><p>Vibration deserves its own look. Gauge branches and drain valves hanging on a pump discharge crack at the first thread or at the weld toe. A brace that ties the branch to its own parent pipe helps. A brace from the branch to the skid frame can make it worse, because the two move apart.</p>"
+  },
+  {
+   "heading": "Pump, compressor and yard piping beyond the skid edge",
+   "html": "<p>A pipeline station yard is the same task on a larger scale: suction and discharge headers, launcher and receiver traps, relief lines, buried crossings and long idle legs. The person inspecting the skid is often asked to \"look at the yard as well\". Set the boundary before agreeing.</p><p>Pipe that belongs to a regulated pipeline comes under pipeline safety rules, with the pipeline operator’s own procedures and qualified people. Lease piping does not automatically follow them. Find the ownership flange on the drawing and tag it. In the yard, the air-to-soil transition is the point most worth digging out by hand, since coating cracks there and moisture collects. Trap doors need their locking parts, seal and pressure warning device checked before each use rather than once a year.</p>"
+  },
+  {
+   "heading": "Displacement prover: what to look at and why",
+   "html": "<p>A pipe prover is a length of accurately known bore. A sphere or piston travels between two detector switches, and the pulses from the meter are counted while it does. Anything that changes the volume between the switches, or lets oil slip past, moves the factor for every meter that prover touches.</p><table><caption>Prover inspection points</caption><thead><tr><th>Item</th><th>What goes wrong</th><th>How it is found</th></tr></thead><tbody><tr><td>Barrel lining</td><td>Blisters, bare patches, loose edges</td><td>Visual through the end closure or by camera</td></tr><tr><td>Sphere</td><td>Wear, wrong inflation, cuts</td><td>Measured size against the maker’s figure; surface check</td></tr><tr><td>Four-way or interchange valve</td><td>Seal leak during the run</td><td>Bleed or differential pressure between the seals</td></tr><tr><td>Detector switches</td><td>Bent plunger, moved seat, worn tip</td><td>Insertion depth and repeat trips; seals intact</td></tr><tr><td>Barrel wall</td><td>Corrosion where lining has failed</td><td>Ultrasonics outside at low points and flanges</td></tr><tr><td>Trailer frame and pipe supports</td><td>Cracks from road travel</td><td>Visual, then magnetic particle testing on welds</td></tr></tbody></table><p>Replacing a detector switch, coating the barrel or cutting any pipe between the switches changes the certified volume. The old certificate no longer describes the prover, so plan recalibration before the work, not after. A sphere can be changed without that, provided it is the right size and seals.</p><p>Compact provers use a piston in a honed cylinder. There the seals and the optical switches take the place of the sphere and plungers. A static leak test of the piston seal, done to the maker’s procedure, comes before any argument about the meter.</p>"
+  },
+  {
+   "heading": "Worked example: one proving, read line by line",
+   "html": "<p>The figures are invented. The calculation leaves out the temperature and pressure corrections that a real report must contain.</p><ol><li>Five runs gave 84,012, 84,028, 84,019, 84,035 and 84,022 pulses.</li><li>Spread: 84,035 − 84,012 = 23 pulses. 23 ÷ 84,012 = 0.027 percent. The federal limit for five runs in a row is 0.05 percent, so the runs repeat well enough.</li><li>Average: 84,023.2 pulses. At 8,400 pulses per barrel, the meter indicated 10.0028 bbl.</li><li>The certified prover volume is taken as 10.0000 bbl. Meter factor = 10.0000 ÷ 10.0028 = 0.9997.</li><li>The last factor was 1.0026. The change is 0.0029.</li></ol><p>The factor itself is inside the permitted band of 0.9900 to 1.0100. The change is not: 43 CFR 3174.11 allows 0.0025 between two provings in a row. The meter comes out of service, is checked and repaired or adjusted, then proved again. The first factor of a repaired meter must fall between 0.9950 and 1.0050. The rule applies the average of the two factors, here 1.00115, to the oil measured between those provings.</p><p>On 30,000 bbl, the full change of 0.0029 equals 87 bbl. Using the average moves the ticket by about 43.5 bbl. That is the size of a fault nobody saw leaking.</p>"
+  },
+  {
+   "heading": "When proving falls due",
+   "html": "<p>On federal leases a meter is proved after installation, then every three months or each 75,000 bbl, whichever comes first, though not more often than monthly. It is also proved after repair and after certain changes. A little arithmetic shows which limit governs.</p><table><caption>Example: which trigger comes first</caption><thead><tr><th>Average rate</th><th>Days to reach 75,000 bbl</th><th>Governing trigger</th></tr></thead><tbody><tr><td>900 bbl/day</td><td>83</td><td>Volume, just ahead of three months</td></tr><tr><td>600 bbl/day</td><td>125</td><td>Three months</td></tr><tr><td>3,000 bbl/day</td><td>25</td><td>Monthly, because of the once-a-month ceiling</td></tr></tbody></table><p>Prove at the normal flow rate, pressure and temperature. A flattering result taken at half rate on a cool morning tells you little about the afternoon. Check that instruments are current as well: test thermometers and pressure transducers carry errors straight into the corrections. A master meter used as a prover must itself be calibrated at least every twelve months under the federal rule.</p><p>Displacement provers are recalibrated by the water-draw method at intervals set in the API measurement standards. The exact period was not confirmed for this page, so read it from the current chapter or the certificate.</p>"
+  },
+  {
+   "heading": "A safe order for the inspection day",
+   "html": "<ol><li>Tell the pipeline control room and the lease operator. A stopped LACT can fill the lease tanks overnight.</li><li>Close and sign the running ticket if the meter will be opened.</li><li>Do the running checks: vibration, seal leaks, back pressure, divert test with the agreed method.</li><li>Watch one proving from start to finish without helping.</li><li>Stop, isolate electrically and from both process ends, drain and prove zero pressure.</li><li>Take thickness readings, open the strainer, inspect the meter if the trend called for it.</li><li>Restore, purge air slowly, leak check, then prove again if the meter was disturbed.</li></ol><p>Prover doors have injured people when opened under pressure. Use two separate signs of zero pressure, such as an open vent and a gauge known to work. Stand to the side of the closure.</p>"
+  },
+  {
+   "heading": "Faults that look like something else",
+   "html": "<p><strong>\"The meter is worn.\"</strong> Check the block valve bleed first. A small leak around the meter during proving gives the same shift.</p><p><strong>\"The prover is wrong.\"</strong> Try the same prover on a second meter. If that factor repeats its history, the prover is probably fine.</p><p><strong>\"The oil is wetter.\"</strong> Look at the sample probe and the mixer before blaming the wells. Samplers set to grab by time instead of volume will favour slow periods.</p><p><strong>\"The tanks do not agree with the ticket.\"</strong> Compare temperatures and tank strapping before opening the meter. Tank bottoms and wall build-up change the table. The <a href=\"/sectors/lease-tank-battery-inspection-program\">tank battery page</a> covers those checks.</p><p>Change one thing at a time and prove after each. Three repairs in a single visit leave nobody knowing which one worked.</p>"
+  },
+  {
+   "heading": "Records that survive an audit",
+   "html": "<p>Keep two linked files. The measurement file holds tickets, proving reports with every run, factor charts, sampler tests, and certificates for meter, prover, thermometers and pressure devices. The integrity file holds the piping sketch, thickness history, relief valve tests, repairs and photos. Both use the same skid number and meter serial number.</p><p>A register should show the next due date for each certificate and warn before it passes. It should also stop an old prover certificate being attached after the barrel was recoated. No software can judge whether a proving was fair; it stores the readings that people entered. For contractor jobs, the <a href=\"/guides/contractor-evidence-handover-turnaround-closeout\">evidence handover guide</a> lists what to collect before the crew leaves.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does a LACT unit inspection include?",
+   "a": "It covers leaks, wall loss, pump and valve condition, relief protection and supports, plus the parts that affect volume: air eliminator, sampler, water-cut probe, divert valve, meter, back pressure valve and proving connections. The proving history should be reviewed at the same visit."
+  },
+  {
+   "q": "How often must a LACT meter be proved?",
+   "a": "On US federal and Indian leases, after installation and then every three months or 75,000 barrels, whichever comes first, but no more often than monthly. Repairs also trigger proving. Private sales follow the contract."
+  },
+  {
+   "q": "What meter factor change is too much?",
+   "a": "Under 43 CFR 3174.11 a difference of more than 0.0025 between two provings in a row means the meter is taken out of service, checked, repaired or adjusted, and proved again. Contracts may set a tighter figure."
+  },
+  {
+   "q": "Does recoating a prover require recalibration?",
+   "a": "Yes, if the work is between the detector switches. The coating is part of the measured bore, so its removal or renewal changes the volume. The same goes for moving or replacing a detector switch."
+  },
+  {
+   "q": "Why do the proving runs not repeat?",
+   "a": "Common causes are gas in the oil, a leaking block or four-way valve, a worn or badly inflated sphere, a sticky detector switch, or a flow rate that is still changing. Settle the rate and test the valves before touching the meter."
+  },
+  {
+   "q": "Which thickness points matter most on a LACT skid?",
+   "a": "Places where water sits: the bottom of bypasses, closed divert piping, drains and the strainer sump. Add the first elbow after the pump, pipe beside the back pressure valve and threaded branches."
+  }
+ ],
+ "related": [
+  "/sectors/lease-tank-battery-inspection-program",
+  "/upstream",
+  "/guides/contractor-evidence-handover-turnaround-closeout"
+ ],
+ "references": [
+  {
+   "label": "43 CFR 3174.8, LACT systems on federal and Indian leases",
+   "url": "https://www.law.cornell.edu/cfr/text/43/3174.8"
+  },
+  {
+   "label": "43 CFR 3174.11, meter-proving requirements",
+   "url": "https://www.law.cornell.edu/cfr/text/43/3174.11"
+  },
+  {
+   "label": "NIST Handbook 105-7, small volume provers",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/hb/nisthandbook105-7.pdf"
+  },
+  {
+   "label": "API measurement standards, water-draw calibration of provers",
+   "url": "https://knowledge.bsigroup.com/products/methods-of-calibration-for-displacement-and-volumetric-tank-provers-part-2-determination-of-the-volume-of-displacement-and-tank-provers-by-the-waterdraw-method-of-calibration"
+  }
+ ],
+ "queries": [
+  "lact unit inspection",
+  "meter prover inspection",
+  "lact skid maintenance checklist",
+  "lact meter proving frequency"
+ ],
+ "reviewed": "2026-12-31"
 }
