@@ -2578,6 +2578,190 @@
    ],
    "nas410": false,
    "state": "new"
+  },
+  {
+   "slug": "bridge-steel-weld-ndt-training",
+   "cluster": "methods",
+   "working_title": "Bridge steel weld inspection: what UT and MT trainees must know about AWS D1.5 work",
+   "queries": [
+    "bridge weld inspection training",
+    "aws d1.5 ut",
+    "bridge ndt technician"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry topics: oil and gas, petrochemical, refineries, energy and utilities, civil infrastructure, Navy and defense) + check-topic 2027-01-01; no newer reports/training-queries file than 2026-12-15. Search competitor pages before writing. Angle: the technician's view of bridge fabrication and in-service weld examination: D1.5 vs D1.1 personnel and acceptance basis, fracture-critical members, what a trainee records; no hour or acceptance numbers unless read in a named edition; the owner's engineer and inspector decide acceptance.",
+   "owners": [
+    "/structural-steel-ndt-training",
+    "/standards/aws-d1-5",
+    "/training-guides/ndt-personnel-requirements-by-code",
+    "/training-guides/ut-weld-scanning-patterns-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "refinery-turnaround-ndt-technician-readiness",
+   "cluster": "programs",
+   "working_title": "Getting NDT technicians ready for a refinery turnaround",
+   "queries": [
+    "refinery turnaround ndt technician",
+    "turnaround inspection training",
+    "ndt technician refinery shutdown"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry topics: oil and gas, petrochemical, refineries, energy and utilities, civil infrastructure, Navy and defense) + check-topic 2027-01-01; no newer reports/training-queries file than 2026-12-15. Search competitor pages before writing. Angle: training and readiness before a turnaround: method certification current under the written practice, site safety cards, data recording, API 510/570 inspector handoffs; no pay or hiring claims.",
+   "owners": [
+    "/inspection/turnarounds-shutdowns",
+    "/oil-gas-ndt-training",
+    "/training-guides/ndt-competency-beyond-certification",
+    "/api-570-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "boiler-tube-ut-inspection-training",
+   "cluster": "methods",
+   "working_title": "Boiler tube inspection training for power plant NDT technicians",
+   "queries": [
+    "boiler tube inspection training",
+    "boiler tube ut",
+    "power plant ndt technician"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry topics: oil and gas, petrochemical, refineries, energy and utilities, civil infrastructure, Navy and defense) + check-topic 2027-01-01; no newer reports/training-queries file than 2026-12-15. Search competitor pages before writing. Angle: UT thickness on boiler tubes and waterwalls: access, surface prep, readings, damage mechanisms named generally, what a trainee reports; jurisdiction and ASME rules decide inspection, not the technician.",
+   "owners": [
+    "/power-generation-ndt-training",
+    "/training-guides/ut-thickness-gauging-training",
+    "/training-guides/ut-thickness-on-corroded-surfaces",
+    "/blog/heat-exchanger-tube-inspection-methods-procedures"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "storage-tank-ndt-technician-training",
+   "cluster": "programs",
+   "working_title": "Storage tank NDT: the training path from UT thickness to MFL and vacuum box",
+   "queries": [
+    "storage tank inspection technician training",
+    "tank ndt technician",
+    "tank floor inspection training"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry topics: oil and gas, petrochemical, refineries, energy and utilities, civil infrastructure, Navy and defense) + check-topic 2027-01-01; no newer reports/training-queries file than 2026-12-15. Search competitor pages before writing. Angle: the technician's methods on an API 653 tank job (UT, VT, MT/PT, MFL, vacuum box), who the API 653 inspector is, what the technician records; MFL and vacuum box training scope stated generally.",
+   "owners": [
+    "/api-653-training",
+    "/tank-floor-inspection-services",
+    "/training-guides/mfl-tank-floor-training-path",
+    "/training-guides/leak-testing-training-path"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "navy-defense-ndt-qualification-explained",
+   "cluster": "certification",
+   "working_title": "NDT for Navy and defense work: how military and shipbuilding qualification differs from SNT-TC-1A",
+   "queries": [
+    "navy ndt qualification",
+    "navsea ndt certification",
+    "defense ndt technician"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry topics: oil and gas, petrochemical, refineries, energy and utilities, civil infrastructure, Navy and defense) + check-topic 2027-01-01; no newer reports/training-queries file than 2026-12-15. Search competitor pages before writing. Angle: explanation only, from public sources: NAVSEA technical publications set their own personnel rules; Atlantis does no Navy or military work and offers no NAVSEA qualification; how SNT-TC-1A certification relates and what a candidate should ask an employer.",
+   "owners": [
+    "/maritime-ndt-training",
+    "/training-guides/ndt-personnel-requirements-by-code",
+    "/training-guides/transferring-ndt-certification-to-new-employer"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "pressure-vessel-fabrication-ndt-training",
+   "cluster": "programs",
+   "working_title": "NDT in a pressure vessel fabrication shop: what Level I and II trainees learn under ASME",
+   "queries": [
+    "pressure vessel fabrication ndt",
+    "asme shop ndt training",
+    "fabrication shop ndt technician"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry topics: oil and gas, petrochemical, refineries, energy and utilities, civil infrastructure, Navy and defense) + check-topic 2027-01-01; no newer reports/training-queries file than 2026-12-15. Search competitor pages before writing. Angle: the shop technician's view: examinations before, during and after welding and after heat treatment, the Authorized Inspector's role, personnel certified to the written practice as the construction code requires; no numbers unless read.",
+   "owners": [
+    "/manufacturing-ndt-training",
+    "/blog/asme-section-viii-division-1-pressure-vessel-ndt",
+    "/training-guides/ndt-level-ii-duties-and-signoff"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "pipeline-girth-weld-inspection-training",
+   "cluster": "methods",
+   "working_title": "Pipeline girth weld inspection training for NDT technicians",
+   "queries": [
+    "pipeline girth weld inspection training",
+    "api 1104 ndt technician",
+    "pipeline weld inspection training"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry topics: oil and gas, petrochemical, refineries, energy and utilities, civil infrastructure, Navy and defense) + check-topic 2027-01-01; no newer reports/training-queries file than 2026-12-15. Search competitor pages before writing. Angle: field UT/MT/PT/VT on girth welds under API 1104, operator qualification vs NDT certification, records; radiography named only as something Atlantis does not perform; no clause numbers unless read.",
+   "owners": [
+    "/pipeline-ndt-training",
+    "/standards/api-1104",
+    "/training-guides/pipeline-operator-qualification-vs-ndt-certification"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "cui-inspection-training",
+   "cluster": "methods",
+   "working_title": "Corrosion under insulation: inspection training for petrochemical NDT technicians",
+   "queries": [
+    "corrosion under insulation inspection training",
+    "cui inspection training",
+    "cui ndt technician"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry topics: oil and gas, petrochemical, refineries, energy and utilities, civil infrastructure, Navy and defense) + check-topic 2027-01-01; no newer reports/training-queries file than 2026-12-15. Search competitor pages before writing. Angle: how a technician surveys CUI: VT of jacketing, stripping points, UT thickness and pit depth, screening methods named generally (outside the founder's methods where applicable), records for the owner's inspector.",
+   "owners": [
+    "/blog/corrosion-under-insulation-cui-detection-guide",
+    "/training-guides/vt-piping-external-visual-inspection-training",
+    "/api-570-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "water-utility-ndt-technician-training",
+   "cluster": "programs",
+   "working_title": "NDT training for water and wastewater utility crews",
+   "queries": [
+    "water utility ndt",
+    "water tank inspection training",
+    "ndt for water utilities"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry topics: oil and gas, petrochemical, refineries, energy and utilities, civil infrastructure, Navy and defense) + check-topic 2027-01-01; no newer reports/training-queries file than 2026-12-15. Search competitor pages before writing. Angle: UT thickness, VT, MT on utility tanks and pipe; which standards owners cite (named only if read); employer certification under SNT-TC-1A for an in-house crew.",
+   "owners": [
+    "/inspection-guides/water-utility-pipe-and-tank-thickness-testing",
+    "/training-guides/starting-an-ndt-department",
+    "/corporate-ndt-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "lng-cryogenic-ndt-technician-training",
+   "cluster": "methods",
+   "working_title": "NDT on LNG and cryogenic equipment: what technician trainees need to know",
+   "queries": [
+    "lng ndt technician",
+    "cryogenic weld inspection",
+    "lng inspection training"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry topics: oil and gas, petrochemical, refineries, energy and utilities, civil infrastructure, Navy and defense) + check-topic 2027-01-01; no newer reports/training-queries file than 2026-12-15. Search competitor pages before writing. Angle: austenitic stainless and 9% nickel welds affect method choice (MT limits, PT, UT difficulty), cleanliness and low-halogen consumables, records; no values unless read.",
+   "owners": [
+    "/training-guides/ut-austenitic-and-dissimilar-weld-training",
+    "/training-guides/pt-penetrant-and-developer-selection-training",
+    "/oil-gas-ndt-training"
+   ],
+   "nas410": false,
+   "state": "new"
   }
  ]
 }
