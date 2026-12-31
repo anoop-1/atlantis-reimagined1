@@ -1,0 +1,104 @@
+{
+ "site": "ndt-knowledge-hub",
+ "path": "/guides/practical-vt-checklist-for-new-level-i-inspectors",
+ "title": "VT Checklist for New Level I Inspectors: Weld Walkdown",
+ "description": "A visual testing checklist for a new Level I: what to confirm before the weld, how to set light and viewing angle, how to use gauges and what to record.",
+ "h1": "Practical VT Checklist for New Level I Inspectors",
+ "summary": "Check five things before you look at a weld: the written instruction, the item, the surface, the light and your own near vision. Then look in a fixed order, measure what you see and write it down on the spot. Under ASME Section V direct viewing means the eye within 24 in. and at 30 degrees or more, with at least 100 footcandles on the surface.",
+ "offer": "training",
+ "handoff": "A new Level I needs a qualified person to watch the first examinations and compare results on the same welds. Outside help fits when no such person is on site or the practical examination has yet to be set up.",
+ "related": [
+  "/methods/visual-testing",
+  "/guides/ndt-career-path",
+  "/guides/reading-ndt-procedures-asme-section-v-walkthrough"
+ ],
+ "queries": [
+  "visual testing checklist",
+  "vt level 1 checklist",
+  "weld visual inspection checklist",
+  "asme section v article 9 light requirements"
+ ],
+ "sections": [
+  {
+   "heading": "The short version to carry in your pocket",
+   "html": "<p>This checklist is for somebody in the first weeks of visual testing (VT) on welds, working to a written instruction and reporting to a Level II or Level III. It covers finished welds in steel. Other items, such as castings or coatings, need their own instruction.</p><ol><li>Read the instruction. Is it the right revision, for this weld type?</li><li>Find the weld. Does its mark match the drawing or weld map?</li><li>Is it cool, clean and dry enough to see?</li><li>Is the light bright enough where the weld is?</li><li>Can your eye get close, at a fair angle?</li><li>Walk the full length once without measuring.</li><li>Go back and measure what you marked.</li><li>Record as you go, at the weld.</li><li>Hand over anything you were not told how to judge.</li></ol><p>Everything after this explains those nine lines. The last one protects you. A Level I normally makes the checks and the accept or reject calls that the written instruction spells out. Judgements outside it belong to the Level II or Level III. Your employer's written practice sets the exact limits, so ask to read that part.</p>"
+  },
+  {
+   "heading": "Before you leave the office: instruction, gauges, eyes",
+   "html": "<p>Half of a poor examination is decided before anyone reaches the weld. Ten minutes here saves a second climb up the scaffold.</p><table><caption>Kit and paper check</caption><thead><tr><th>Item</th><th>Ask yourself</th><th>If the answer is no</th></tr></thead><tbody><tr><td>Written instruction or procedure</td><td>Is it signed, current and written for this joint?</td><td>Stop and ask. Do not borrow one from another job</td></tr><tr><td>Acceptance criteria</td><td>Do I have the table or drawing note that applies, with units?</td><td>You can record sizes but cannot accept or reject</td></tr><tr><td>Drawing or weld map</td><td>Does it give weld size, type and number?</td><td>Ask for it. A gauge is useless without the required size</td></tr><tr><td>Near vision record</td><td>Is my test in date for this employer?</td><td>You should not be examining</td></tr><tr><td>Fillet gauge, bridge cam gauge, rule</td><td>Are the edges sharp, the marks readable, the identity recorded?</td><td>Swap the gauge. Tag the worn one</td></tr><tr><td>Light meter</td><td>Does it switch on and is its calibration in date?</td><td>Find another way your procedure allows to verify light</td></tr><tr><td>Torch, mirror, magnifier, cleaning rag, marker</td><td>Is the marker allowed on this material?</td><td>Ask first on stainless steel and nickel alloys</td></tr></tbody></table><p>Near vision is tested on a chart at reading distance. The US Nuclear Regulatory Commission's training manual describes the Section V rule as a yearly check with standard J-1 letters. Other programmes use different letters and intervals. Follow the one named in your procedure. If you need glasses to pass, you need them at the weld as well.</p>"
+  },
+  {
+   "heading": "Setting the light and the angle",
+   "html": "<p>ASME Section V, Article 9 describes direct visual examination in three figures, and all three appear in public training material. The eye is within 24 in. of the surface. The line of sight makes an angle of at least 30 degrees with it. The light at the surface is at least 100 footcandles.</p><p>Measure the light at the weld, not at the lamp. Lay the sensor on the plate, facing the way the weld faces. Do it at the worst spot: under the flange, behind the stiffener, at the bottom of the pipe.</p><p>Distance matters more than people expect. For a small torch the brightness falls roughly with the square of the distance. As an illustration, a torch that gives 100 footcandles at 12 in. gives about 25 at 24 in. Moving the torch closer often does more than buying a stronger one.</p><h3>Raking light</h3><p>Light held low across the surface throws shadows. Undercut, overlap and shallow pits stand out. Light held square to the surface flattens them. Use both: square for colour and arc strikes, low for shape. The torch may be low while your eye stays above 30 degrees.</p><h3>Mirrors and cameras</h3><p>A mirror can improve the angle where your head will not fit. If a borescope or camera takes over from the eye, it becomes remote visual examination. Your procedure must allow it and must say how the system was shown to be good enough. Do not slide from one to the other without telling anyone.</p>"
+  },
+  {
+   "heading": "Surface condition: what counts as ready",
+   "html": "<p>You are looking for features a few hundredths of an inch across. Slag, spatter, primer and wet rust all hide them.</p><ul><li><strong>Slag still on:</strong> not ready. The toes are covered, and that is where undercut lives.</li><li><strong>Light spatter:</strong> check the instruction. If it covers a toe or stops the gauge sitting flat, have it removed.</li><li><strong>Paint or primer:</strong> visual examination of the weld metal cannot be claimed through a coating unless the procedure says so.</li><li><strong>Ground smooth:</strong> look for grinding marks, thinning beside the weld and smeared metal. Ask why it was ground.</li><li><strong>Still warm:</strong> check whether a waiting time applies. Some steels can crack hours after welding, and the specification may set a hold.</li></ul><p>Write down the condition you found, even when it was good. \"As welded, wire brushed, dry\" takes four seconds and answers a question that may be asked years later.</p>"
+  },
+  {
+   "heading": "The walk: one direction, one order",
+   "html": "<p>New examiners hop between interesting spots. Things get missed in the gaps. Choose a start point, mark it, and travel one way. On pipe, mark zero and the direction of travel. On long fillets, chalk every 12 in.</p><p>Make the first pass with your hands empty except for the torch. Look at one line at a time: first toe, face, second toe, then the metal on each side. Mark what catches your eye and keep moving.</p><table><caption>What to look for, line by line</caption><thead><tr><th>Line</th><th>Feature</th><th>What it looks like</th><th>Easy to confuse with</th></tr></thead><tbody><tr><td>Toes</td><td>Undercut</td><td>A groove melted into the plate beside the weld</td><td>A shadow from the cap edge, or a grinding scar</td></tr><tr><td>Toes</td><td>Overlap</td><td>Weld metal lying on the plate without fusing</td><td>A steep but fused toe</td></tr><tr><td>Toes and ends</td><td>Crack</td><td>A fine, often jagged line that light does not brighten</td><td>A scratch, a mill mark or a slag line</td></tr><tr><td>Face</td><td>Porosity</td><td>Round holes, single, grouped or in a row</td><td>Spatter that has popped off and left a dimple</td></tr><tr><td>Face</td><td>Underfill or low cap</td><td>Weld surface below the plate</td><td>A cap ground flush on purpose</td></tr><tr><td>Face</td><td>Craters</td><td>A dish where the arc stopped, sometimes with a star crack</td><td>A normal stop that was filled</td></tr><tr><td>Plate beside the weld</td><td>Arc strike</td><td>A small melted spot away from the joint</td><td>A paint burn or rust stain</td></tr><tr><td>Whole joint</td><td>Size, length and location</td><td>Missing returns, short welds, weld on the wrong side</td><td>A weld the drawing left out</td></tr></tbody></table><p>The last row is the one people skip. A beautiful weld on the wrong side of the plate is still wrong. Count the welds before you admire any of them.</p>"
+  },
+  {
+   "heading": "Second pass: measuring with the gauge the right way up",
+   "html": "<p>Return to each mark and put a number on it. Three measurements cause most of the trouble.</p><h3>Fillet size</h3><p>A fillet has two legs and a throat. The leg runs along each plate. The throat runs from the root to the face at 45 degrees. For a flat fillet with equal legs, the theoretical throat is 0.707 times the leg.</p><table><caption>Worked example: drawing calls for a 5/16 in. (0.313 in.) fillet</caption><thead><tr><th>Weld (invented)</th><th>Leg on plate A</th><th>Leg on plate B</th><th>Throat found</th><th>What it means</th></tr></thead><tbody><tr><td>W1, flat face</td><td>0.33 in.</td><td>0.32 in.</td><td>0.23 in.</td><td>Both legs above 0.313; throat above 0.707 x 0.313 = 0.221</td></tr><tr><td>W2, hollow face</td><td>0.34 in.</td><td>0.34 in.</td><td>0.20 in.</td><td>Legs pass, throat short by 0.021. A leg gauge alone would miss it</td></tr><tr><td>W3, uneven</td><td>0.40 in.</td><td>0.27 in.</td><td>0.22 in.</td><td>One leg short by 0.043. The large leg does not make up for it</td></tr></tbody></table><p>So look at the face before choosing a gauge. For a hollow face, measure the throat. For a rounded face, measure the legs. The code table then says whether a small shortfall over a short length is allowed. Do not supply that allowance from memory.</p><h3>Undercut depth</h3><p>Rest the bridge cam gauge flat on sound plate, not on spatter or weld metal. Lower the pointer to the bottom of the groove. Read it three times along the length and record the deepest value and the total length.</p><h3>Cap height on butt welds</h3><p>Measure from the higher plate and then from the lower one. If the plates are out of line, record the mismatch as its own number. Otherwise the offset gets reported as weld height.</p>"
+  },
+  {
+   "heading": "Three habits that produce wrong calls",
+   "html": "<p><strong>Accepting a crack as a scratch.</strong> Clean the line, change the light direction and use a magnifier. A scratch keeps its bright bottom and usually crosses the toe without caring. A crack tends to follow the toe or the weld. If doubt is left, stop and hand it over. A <a href=\"/methods/liquid-penetrant-testing\">penetrant</a> or <a href=\"/methods/magnetic-particle-testing\">magnetic particle</a> check can settle it, if the job allows.</p><p><strong>Rounding toward the answer you want.</strong> If undercut reads between two marks, write what the gauge shows and the gauge's smallest division. Let the person who judges it see the doubt.</p><p><strong>Looking for longer than your eyes last.</strong> Attention drops on repetitive welds. Take a short break at a natural stop, and re-look at the last few welds when you return. A weld you cannot remember is a weld you did not examine.</p>"
+  },
+  {
+   "heading": "What goes in the notebook, at the weld",
+   "html": "<p>Memory is good for about three welds. Record each before moving to the next. Your company form decides the layout. The content below is what a reader will need.</p><ul><li>Item and weld number, drawing and revision</li><li>Instruction number and revision, and the acceptance document</li><li>Direct or remote viewing, light level and how it was checked</li><li>Surface condition and stage: before, during or after welding, before or after heat treatment</li><li>Gauge and light meter identities</li><li>Extent looked at, and any part you could not reach</li><li>Every finding with type, position from the datum, length and depth</li><li>Result, your name, level, date and signature</li></ul><p>Example entry, invented: \"FW-07, side A, 12 in. fillet. Undercut at lower toe, 4.5 to 6.0 in. from left end, deepest 0.02 in. by bridge cam gauge. Last 1 in. behind gusset not visible.\" It gives a place, a size, a tool and a limit. \"Minor undercut, OK\" gives none of these.</p><p>Areas you could not see belong in the result. A report that claims the full length when the back of the gusset was hidden is wrong, however good the rest is.</p>"
+  },
+  {
+   "heading": "Handing a finding over, and what you do not decide",
+   "html": "<p>Mark the spot in a way that will survive until somebody returns. Photograph it with a scale and the weld number in the frame. Tell the Level II the facts first and your opinion second.</p><p>Then leave the weld alone. Do not grind \"just to see\". Grinding changes the evidence and may need a repair instruction. After a repair, the weld gets examined again from the first step, including the areas on each side of the repair.</p><p>Also remember what VT cannot answer. It sees surfaces. It says nothing about lack of fusion inside the joint. If someone asks whether the weld is \"good\", the honest reply is that the visible surface met the stated criteria. The <a href=\"/methods/visual-testing\">visual testing overview</a> and the <a href=\"/guides/ndt-method-selection-decision-framework-2026\">method selection framework</a> explain what else would be needed.</p>"
+  },
+  {
+   "heading": "Your first month: a way to improve quickly",
+   "html": "<p>Skill in VT comes from comparison. Ask to examine ten welds that a Level II has already done, without seeing the results. Compare the two sheets line by line.</p><ol><li>Count what you missed, and note which line of the walk it was on.</li><li>Count what you called that was not there.</li><li>Compare sizes. If yours are always larger, look at how the gauge sits.</li><li>Repeat with ten more after a week.</li></ol><p>Training and experience hours count toward certification only as the employer's written practice says. ASNT's published VT article lists the SNT-TC-1A figures for visual testing as 8 training hours and 70 method hours for Level I. Treat those as a recommendation your employer adopts or changes. The path beyond Level I is described in the <a href=\"/guides/ndt-career-path\">career path guide</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How close must I be for direct visual testing?",
+   "a": "ASME Section V, Article 9 is commonly summarised as an eye position within 24 in. of the surface and at an angle of at least 30 degrees to it. Your own procedure may ask for something tighter."
+  },
+  {
+   "q": "How bright should the light be?",
+   "a": "At least 100 footcandles at the surface under Section V, Article 9. Other codes and procedures differ, so take the figure from the document named on your job and measure it at the weld."
+  },
+  {
+   "q": "Can a Level I accept a weld?",
+   "a": "Often yes, where the written instruction gives specific criteria and the employer's written practice allows it. Anything the instruction does not cover goes to a Level II or Level III."
+  },
+  {
+   "q": "Should I measure the leg or the throat of a fillet?",
+   "a": "Look at the face first. On a hollow fillet the throat is the short dimension. On a rounded fillet the legs are. If the face is close to flat, check both."
+  },
+  {
+   "q": "What if part of the weld is hidden?",
+   "a": "Try a mirror if the procedure allows. If it is still hidden, record the length and place you could not see. Do not include it in the accepted length."
+  },
+  {
+   "q": "Is a phone photograph enough as a record?",
+   "a": "A photograph supports the record but does not replace it. It has no reliable scale unless you put one in the frame, and it cannot show light level, gauge identity or extent."
+  }
+ ],
+ "references": [
+  {
+   "label": "US NRC: NDE Technology and Codes Student Manual, visual examination chapter",
+   "url": "https://www.nrc.gov/docs/ML1214/ML12146A175.pdf"
+  },
+  {
+   "label": "ASNT Materials Evaluation: visual testing personnel and direct viewing requirements",
+   "url": "https://source.asnt.org/22d6m27/58"
+  },
+  {
+   "label": "ASME: BPVC Section V, Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-section-v-nondestructive-examination"
+  }
+ ],
+ "reviewed": "2026-12-31"
+}

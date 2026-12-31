@@ -17,7 +17,7 @@ export const resources = [
   },
   {
     "href": "/compliance/confined-space-entry-for-ndt-permits-and-rescue",
-    "title": "Confined Space Entry for NDT: Permits, Rescue, and Reality",
+    "title": "Confined space entry for NDT: what to settle before the first technician goes in",
     "group": "Subject resources"
   },
   {
@@ -27,12 +27,12 @@ export const resources = [
   },
   {
     "href": "/compliance/fume-control-during-magnetic-particle-and-penetrant",
-    "title": "Fume Control During Magnetic Particle and Penetrant Operations",
+    "title": "Controlling vapour and mist during penetrant and magnetic particle testing",
     "group": "Subject resources"
   },
   {
     "href": "/compliance/incident-investigation-after-ndt-source-loss",
-    "title": "Incident Investigation After an NDT Source Loss: A Field Manager Guide",
+    "title": "After a lost or uncontrolled NDT source: secure, report, then investigate",
     "group": "Subject resources"
   },
   {
@@ -42,7 +42,7 @@ export const resources = [
   },
   {
     "href": "/compliance/lockout-tagout-for-ut-and-mt-on-rotating-equipment",
-    "title": "Lockout-Tagout for UT and MT on Rotating Equipment",
+    "title": "Lockout and tagout before UT or MT on a shaft, rotor or fan",
     "group": "Subject resources"
   },
   {
@@ -62,7 +62,7 @@ export const resources = [
   },
   {
     "href": "/compliance/transport-of-ndt-sources-iata-imdg",
-    "title": "Transport of NDT Radioactive Sources: IATA and IMDG Practical Notes",
+    "title": "Shipping an NDT source: which rulebook, what label, which papers",
     "group": "Subject resources"
   },
   {

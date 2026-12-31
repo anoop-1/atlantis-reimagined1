@@ -1,0 +1,108 @@
+{
+ "site": "ndt-careers-portal",
+ "path": "/paths/visa-and-relocation-for-international-ndt-work",
+ "title": "NDT Work Abroad: Visas, Recognition and Relocation",
+ "description": "How NDT technicians check work visas and certification acceptance for the UK, Canada, the US, UAE and Australia, plus document preparation and scam warnings.",
+ "h1": "Visas and relocation for NDT work in another country",
+ "summary": "Working abroad needs two separate permissions: the legal right to work, which a government grants, and acceptance of your NDT certification, which an employer, client or regulator decides. Check both from official sources before spending money. Most work routes start with a specific employer, so secure a written offer and verify who is making it.",
+ "offer": "training",
+ "handoff": "For a visa decision on your own facts, use a government-authorised immigration adviser or lawyer. For certification gaps, ask the hiring employer exactly which scheme and level it accepts.",
+ "sections": [
+  {
+   "heading": "Two gates, checked in this order",
+   "html": "<p>Gate one is immigration: may you work in that country at all? Gate two is technical: will your certificates be accepted for the job? Passing one says nothing about the other. A respected certificate gives no right to work, and a work visa does not make your certification valid for a client.</p><table><caption>Two gates compared</caption><thead><tr><th>Question</th><th>Immigration</th><th>Certification acceptance</th></tr></thead><tbody><tr><td>Who decides</td><td>Government</td><td>Employer, client, and sometimes a regulator</td></tr><tr><td>Where to check</td><td>Official immigration website</td><td>Job advert, contract specification, employer's written practice</td></tr><tr><td>Evidence</td><td>Passport, offer, qualifications, police or medical checks as required</td><td>Certificates, training records, signed hours, vision test</td></tr><tr><td>Common surprise</td><td>The job title is not on an eligible list</td><td>The previous employer's certification does not transfer</td></tr></tbody></table><p>Visa rules change often. The notes below were written to show where to look, not to replace the current page. Read the official source on the day you apply.</p><p>Do the two checks before resigning, selling a car or giving notice on a home. A written offer with conditions still attached, such as visa approval or a practical test, is not yet a job you can plan a move around.</p><p>Order matters because the costs differ. Checking both gates costs a few evenings of reading and two emails. Translations, medicals, courses and flights cost real money and may expire. Spend in that order.</p>"
+  },
+  {
+   "heading": "Destination notes from official pages",
+   "html": "<h3>United Kingdom</h3><p>The GOV.UK Skilled Worker guidance says the job must be in an eligible occupation, identified by a four-digit occupation code, and the employer must be an approved sponsor that gives you a certificate of sponsorship. Salary rules apply, and medium-skilled jobs generally qualify only if they are also on a further list, such as the temporary shortage list. Which code an NDT role falls under is the sponsor's assessment, so ask which code it intends to use and check it yourself.</p><h3>United Arab Emirates</h3><p>The official u.ae portal describes a process led by the employer: it applies to the Ministry of Human Resources and Emiratisation for initial work permit approval, attaching a job offer signed by the worker. Read the offer before signing, because it is part of the application.</p><h3>Canada</h3><p>Job Bank lists the occupation as non-destructive testers and inspectors, NOC 22230. It states that employers usually require NDT certification from Natural Resources Canada, and lists regulated entries for some provinces, including Manitoba, Québec and Saskatchewan, under differing job titles. Work permission is a separate immigration matter; check the federal immigration department's pages for the route that fits you.</p><h3>United States</h3><p>For Canadian and Mexican citizens, the TN category under the USMCA covers listed professions only. The State Department's Foreign Affairs Manual says applicants are assessed on the actual duties, not the job title, against that list and its education or experience requirements. One listed entry, Scientific Technician or Technologist, has its own conditions, so do not assume an NDT technician fits. Nationals of other countries should check current employment visa categories with official sources.</p><h3>Australia</h3><p>Non-destructive testing technician appears as an occupation in Australia's national occupation classification, as published by Jobs and Skills Australia. Whether it is on the current list for a particular employer-sponsored or skilled visa must be checked on the Department of Home Affairs skilled occupation list, along with any skills assessment it requires.</p>"
+  },
+  {
+   "heading": "Making your certification travel",
+   "html": "<p>An SNT-TC-1A based certification is issued by your employer under its written practice. ASNT explains that the employer is the certifying party. A foreign employer running the same system will usually review your records and examine you under its own written practice. An employer or client that requires ISO 9712, a national scheme or an aerospace standard such as NAS 410 will want that specific route, and prior hours may or may not count toward it.</p><table><caption>What to ask the hiring employer</caption><thead><tr><th>Ask</th><th>Why</th></tr></thead><tbody><tr><td>Which scheme and level must I hold on day one?</td><td>Decides whether you can be hired at your current level</td></tr><tr><td>Will you certify me under your written practice, and which records do you need?</td><td>Sets what to collect before leaving</td></tr><tr><td>Does the client require a named certification or an approval test?</td><td>Some sites add their own qualification test</td></tr><tr><td>Who pays for extra training or examinations?</td><td>Avoids deductions you did not expect</td></tr><tr><td>What happens if I fail an entry test?</td><td>Your visa may depend on the job continuing</td></tr></tbody></table><p>The last question is the one people skip. Get the answer in writing before travelling.</p><h3>After the offer: reading the contract</h3><p>Check that the job title and duties in the contract match what the visa application states, because a mismatch can cause trouble at the border or at renewal. Look for the probation period, working hours, overtime, leave, notice from both sides and who holds responsibility for repatriation. If the contract is in two languages, find out which one prevails and have it translated independently.</p>"
+  },
+  {
+   "heading": "Reading a job advert for hidden conditions",
+   "html": "<p>Many applications fail on a line the candidate skimmed. Before spending on documents, sort each condition in the advert into one of three groups: you meet it, you can meet it before the start date, or you cannot.</p><table><caption>Advert phrases and what to clarify</caption><thead><tr><th>Phrase</th><th>What it may mean</th><th>Ask</th></tr></thead><tbody><tr><td>\"Own right to work required\"</td><td>No sponsorship offered</td><td>Is sponsorship possible for any candidate?</td></tr><tr><td>\"Certification to ISO 9712\"</td><td>Employer certificates alone will not do</td><td>Is a transition period allowed?</td></tr><tr><td>\"Client approval required\"</td><td>A practical test on site before you may inspect</td><td>Who pays travel if the test is failed?</td></tr><tr><td>\"GCC or local experience preferred\"</td><td>May be a preference or a client rule</td><td>Is it mandatory for this contract?</td></tr><tr><td>\"Residence visa provided\"</td><td>Tied to the employer</td><td>What happens to it if employment ends?</td></tr><tr><td>\"Single status\"</td><td>No support for dependants</td><td>Can family visit or join later?</td></tr></tbody></table><h3>An example of sorting</h3><p>A technician holding employer-issued Level II in UT and MT sees an advert asking for ISO 9712 Level 2 in UT, a current medical and two years on tank work. Tank experience is met. The medical can be obtained. The scheme is the problem: it needs an examination by a certification body, with its own training and experience evidence. The honest move is to ask whether the employer accepts a dated plan, and if not, to sit the examination first and apply to the next round.</p>"
+  },
+  {
+   "heading": "Documents to assemble before you apply",
+   "html": "<ul><li>Passport with enough validity for the permit period.</li><li>All NDT certificates, with the certifying employer or body identified.</li><li>Training records showing provider, hours, dates and method.</li><li>Signed experience logs and employer reference letters stating dates and duties.</li><li>Recent vision examination record.</li><li>Education certificates, with certified translations or legalisation where the destination asks.</li><li>Police clearance and medical results, but only when the process calls for them, since many expire.</li></ul><p>Ask former employers for reference letters now. A letter that lists duties in concrete terms is useful to an immigration officer who judges by duties and to a Level III who judges by method experience. Keep originals with you, not in checked luggage, and keep scanned copies somewhere you can reach from abroad.</p><h3>A sample timeline</h3><p>The durations below are a planning illustration, not official processing times. Replace each with the figure published for your destination.</p><table><caption>Planning a move backwards from a start date</caption><thead><tr><th>Weeks before start</th><th>Task</th></tr></thead><tbody><tr><td>20</td><td>Confirm visa route and certification requirement</td></tr><tr><td>16</td><td>Request reference letters, training records and translations</td></tr><tr><td>12</td><td>Written offer checked; sponsorship or permit application begins</td></tr><tr><td>8</td><td>Medical and police checks as required</td></tr><tr><td>4</td><td>Travel, temporary housing and bank arrangements</td></tr><tr><td>1</td><td>Copies of contract and permit approval packed with certificates</td></tr></tbody></table><p>Technique and language also travel unevenly. Procedures, codes and report formats differ between clients, and reports may have to be written in English or in the local language. Ask for the report language and the main codes, then spend a few weeks on them before arrival. Carry a list of your methods with approximate hours and the asset types behind them; it helps a new Level III plan your examinations.</p>"
+  },
+  {
+   "heading": "Recognising job and visa scams",
+   "html": "<p>Inspection jobs abroad attract fake offers because applicants expect paperwork and fees. A British Embassy notice on GOV.UK warns that genuine UK companies would not usually offer a job by email and ask for money, and names requests to deposit money into a third party's account for a UK visa as a likely scam.</p><table><caption>Warning signs and a check for each</caption><thead><tr><th>Sign</th><th>Check</th></tr></thead><tbody><tr><td>Offer without any interview or technical questions</td><td>Call the company on a number from its own website</td></tr><tr><td>Free email address or a lookalike domain</td><td>Compare with the official domain character by character</td></tr><tr><td>Payment requested for a visa, slot or release</td><td>Do not pay; read the official fee and who is allowed to charge it</td></tr><tr><td>Pressure to reply within hours</td><td>Slow down and verify</td></tr><tr><td>Contract differs after arrival</td><td>Keep your signed copy and know the labour authority to contact</td></tr></tbody></table><p>Never hand your passport to an agent without knowing why it is needed and when it returns. For a UK sponsor, you can look the company up on the government's register of licensed sponsors.</p>"
+  },
+  {
+   "heading": "The money and life side of relocating",
+   "html": "<p>Compare the package, not the headline pay. Note currency, pay date, housing, transport, medical cover, flights home, leave, notice, end-of-service terms and any clause making you repay recruitment or training costs. Ask how tax residency will work in both countries, and get advice where the amounts matter.</p><p>Family members are a separate question. Whether they may join, work or study depends on the visa category and sometimes on income. Check before promising anything at home. Budget for a deposit on housing, a delay before the first pay and a flight home at short notice.</p><p>Regional notes are collected under the <a href=\"/job-markets/middle-east\">Middle East</a> and <a href=\"/job-markets/asia-pacific\">Asia-Pacific</a> job market pages. Before applying, shape your documents using the <a href=\"/paths/ndt-resume-templates-that-actually-pass-screening\">resume layout</a>, which puts work authorisation where a recruiter will see it.</p>"
+  },
+  {
+   "heading": "Deciding whether to go",
+   "html": "<p>Write down what the move is for: a method you cannot get at home, savings, a permanent settlement route or experience on a particular asset. Then test the offer against that aim. A temporary permit tied to one employer may serve savings well and settlement poorly. An honest answer may be to stay another year, finish Level II with signed records, and apply with a stronger file.</p><table><caption>Aim against what to verify</caption><thead><tr><th>Your aim</th><th>Verify first</th></tr></thead><tbody><tr><td>Savings</td><td>Deductions, housing cost and pay continuity</td></tr><tr><td>Long-term residence</td><td>Whether the visa category leads anywhere and on what conditions</td></tr><tr><td>New method experience</td><td>Who supervises and signs your hours</td></tr><tr><td>Family moving together</td><td>Dependant rules and schooling</td></tr></tbody></table><p>Plan the first month in practical terms: where you sleep on arrival, how you travel to site before any local licence is issued, which documents the bank and landlord want, and how you reach emergency medical care. Keep enough money to get home without the employer's help. That reserve lets you refuse unsafe or dishonest work, including any request to sign for an inspection you did not perform.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is there one NDT certificate accepted everywhere?",
+   "a": "No. ISO 9712 and ASNT programmes are widely recognised, but employers, clients and national rules still decide what they accept for a given job."
+  },
+  {
+   "q": "Can I travel on a visit visa and look for work?",
+   "a": "Visit permission generally does not allow work. Check the destination's official rules before doing any paid or unpaid inspection task."
+  },
+  {
+   "q": "Who should pay recruitment and visa fees?",
+   "a": "It varies by country and route, and some charges to workers are restricted. Look up the official rule and treat unexplained payment requests as a warning."
+  },
+  {
+   "q": "Will my experience hours count abroad?",
+   "a": "Often as supporting evidence, if they are signed, dated and broken down by method. The new certifying employer or body decides how much it accepts."
+  },
+  {
+   "q": "How early should I start?",
+   "a": "Start the certification and document checks several months before you want to travel, then use official processing times for the visa itself."
+  }
+ ],
+ "related": [
+  "/paths/offshore-vs-onshore-ndt-careers-financial-and-lifestyle",
+  "/paths/ndt-resume-templates-that-actually-pass-screening",
+  "/job-markets/middle-east",
+  "/job-markets/asia-pacific"
+ ],
+ "references": [
+  {
+   "label": "GOV.UK: Skilled Worker visa, your job",
+   "url": "https://www.gov.uk/skilled-worker-visa/your-job"
+  },
+  {
+   "label": "u.ae: employment of expatriates in the private sector",
+   "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/expatriates-employment-in-private-sector"
+  },
+  {
+   "label": "Job Bank Canada: non-destructive testers and inspectors requirements",
+   "url": "https://pe.jobbank.gc.ca/marketreport/requirements/3538/ca"
+  },
+  {
+   "label": "US Foreign Affairs Manual: TN professionals",
+   "url": "https://fam.state.gov/fam/09FAM/09FAM040217.html"
+  },
+  {
+   "label": "Australian Department of Home Affairs: skilled occupation list",
+   "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+  },
+  {
+   "label": "Jobs and Skills Australia: non-destructive testing technician profile",
+   "url": "https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-osca/313936-non-destructive-testing-technician"
+  },
+  {
+   "label": "GOV.UK: British Embassy warning on job scams",
+   "url": "https://www.gov.uk/government/news/job-scams"
+  }
+ ],
+ "queries": [
+  "ndt jobs abroad visa",
+  "ndt technician work visa",
+  "relocating as an ndt inspector"
+ ],
+ "reviewed": "2026-12-31"
+}

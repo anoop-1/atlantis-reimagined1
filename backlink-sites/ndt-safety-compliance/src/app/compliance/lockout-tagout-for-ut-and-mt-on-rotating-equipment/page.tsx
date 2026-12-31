@@ -1,124 +1,111 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-safety-compliance",
+  "path": "/compliance/lockout-tagout-for-ut-and-mt-on-rotating-equipment",
+  "title": "Lockout Tagout for UT and MT on Rotating Machinery",
+  "description": "Isolation steps a technician confirms before ultrasonic or magnetic particle testing on shafts, rotors, fans and pumps, with test-and-position control.",
+  "h1": "Lockout and tagout before UT or MT on a shaft, rotor or fan",
+  "summary": "Before touching rotating equipment, the inspecting technician should see every energy source isolated, apply a personal lock, and watch the zero energy state being proved. Turning the part to reach the next test area is a planned release of control, with its own steps, not a casual nudge.",
+  "offer": "training",
+  "handoff": "Ask the plant's authorised isolation person or an engineer to review the plan when the machine has process fluid, gravity or spring energy, more than one feed, or a drive that can restart from a remote control system.",
+  "sections": [
+    {
+      "heading": "What the technician must be able to say yes to",
+      "html": "\u003cp>Lockout means a lock physically holds an isolating device so the machine cannot be energised; tagout means a warning tag records that it must not be operated. For US general industry the governing standard is OSHA 1910.147, control of hazardous energy. In Great Britain HSE publishes HSG253 on safe isolation of plant and equipment. Before the probe or yoke goes on, the technician should be able to answer yes to all of these.\u003c/p>\u003cul>\u003cli>I know which machine this is, by tag number, at the machine and at the isolation point.\u003c/li>\u003cli>I have seen the list of energy sources, not only the motor breaker.\u003c/li>\u003cli>My own lock is on the isolation point or on the group lockbox.\u003c/li>\u003cli>Someone has tried to start or move it, and it did not.\u003c/li>\u003cli>I know who may remove locks and what happens if the shift ends.\u003c/li>\u003c/ul>\u003cp>If any answer is no, the technician does not start. Say so to the person issuing the work, name the missing item and ask for it. This is an ordinary part of inspection work and costs far less than an injury or a survey that has to be repeated.\u003c/p>\u003cp>The client's procedure normally governs on the client's site, and the inspection company's own rules add to it rather than replace it. Send the technician's training record and ask for the machine's isolation procedure before travel, so that any induction or lock issue is solved before the shutdown window opens.\u003c/p>"
+    },
+    {
+      "heading": "Find every source of energy",
+      "html": "\u003cp>A rotating machine can move with its motor dead. A fan windmills in a draught, a pump spins backwards from a standing column of liquid, a coupled conveyor runs back under load, and a flywheel coasts.\u003c/p>\u003ctable>\u003ccaption>Energy sources around rotating equipment\u003c/caption>\u003cthead>\u003ctr>\u003cth>Source\u003c/th>\u003cth>Example\u003c/th>\u003cth>Control to expect\u003c/th>\u003cth>How to prove it\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Electrical\u003c/td>\u003ctd>Motor, heater, control supply\u003c/td>\u003ctd>Isolator locked off\u003c/td>\u003ctd>Try start locally and remotely; qualified person checks absence of voltage\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Fluid pressure\u003c/td>\u003ctd>Pump casing, turbine inlet\u003c/td>\u003ctd>Valves locked, lines drained or blanked\u003c/td>\u003ctd>Open drain or gauge shows zero\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Gravity\u003c/td>\u003ctd>Raised counterweight, incline\u003c/td>\u003ctd>Block, pin or lower\u003c/td>\u003ctd>Visual check of the support\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Stored mechanical\u003c/td>\u003ctd>Tensioned belt, spring, flywheel\u003c/td>\u003ctd>Release or restrain\u003c/td>\u003ctd>Part stays still when released by the planned method\u003c/td>\u003c/tr>\u003ctr>\u003ctd>External flow\u003c/td>\u003ctd>Draught through a fan\u003c/td>\u003ctd>Dampers closed, rotor restrained\u003c/td>\u003ctd>No movement over a watch period\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The scope section of 1910.147 sends some electrical exposures to the electrical rules in Subpart S, so do not assume one lockout procedure covers work near exposed conductors.\u003c/p>"
+    },
+    {
+      "heading": "The order of steps",
+      "html": "\u003cp>The OSHA sequence is: prepare for shutdown, shut down, isolate, apply lockout or tagout devices, relieve or restrain stored energy, then verify isolation. Release runs the other way with its own checks: inspect the work area, confirm people are clear, have each device removed by the person who applied it in the normal case, and notify those affected.\u003c/p>\u003cp>Some servicing done during normal production is outside the standard, including a narrow minor servicing case where the task is routine, repetitive, integral to production and protected by effective alternative measures. An inspection shutdown to crack test a shaft is unlikely to meet that description; decide it with the site's safety lead, not at the machine.\u003c/p>"
+    },
+    {
+      "heading": "Magnetic particle testing on an isolated machine",
+      "html": "\u003cp>Isolating the machine does not remove the hazards the test brings. A yoke or prod unit is itself energised equipment. Check its cable, use the electrical protection the site requires for portable equipment, and keep wet bath away from connections. Prods carry current through the part, so poor contact arcs; ask the owner whether arc marks are acceptable on a journal, seal face or bearing seat before choosing them. Current passed through an assembled rotor can also seek a path through bearings, so the technique sheet should say where the current flows.\u003c/p>\u003cp>Magnetic particle testing can leave residual magnetism that attracts swarf in service. Record the demagnetisation step and the residual field reading against the limit the owner or procedure gives. The \u003ca href=\"/compliance/fume-control-during-magnetic-particle-and-penetrant\">consumables vapour guide\u003c/a> covers bath and aerosol exposure inside guards and housings.\u003c/p>"
+    },
+    {
+      "heading": "Ultrasonic testing and the turning problem",
+      "html": "\u003cp>Shaft, fillet and keyway examinations often need the part rotated so the probe can stay in a comfortable position. That means the machine will move while someone is around it. Under 1910.147, temporary removal of locks for testing or positioning follows a set order: clear tools and materials, move employees away, remove the devices, energise and do the positioning or test, then de-energise and reapply the isolation.\u003c/p>\u003ctable>\u003ccaption>Example rotation log for a pump shaft (positions are illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Step\u003c/th>\u003cth>Action\u003c/th>\u003cth>Checked by\u003c/th>\u003cth>Note\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>1\u003c/td>\u003ctd>Probe and tools removed, hands clear\u003c/td>\u003ctd>Technician\u003c/td>\u003ctd>Couplant wiped from walkway\u003c/td>\u003c/tr>\u003ctr>\u003ctd>2\u003c/td>\u003ctd>Locks removed or barring device engaged per procedure\u003c/td>\u003ctd>Authorised person\u003c/td>\u003ctd>Method named on permit\u003c/td>\u003c/tr>\u003ctr>\u003ctd>3\u003c/td>\u003ctd>Shaft turned from 0 to 90 degrees\u003c/td>\u003ctd>Operator\u003c/td>\u003ctd>Reference punch mark used\u003c/td>\u003c/tr>\u003ctr>\u003ctd>4\u003c/td>\u003ctd>Isolation reapplied and reverified\u003c/td>\u003ctd>All lock holders\u003c/td>\u003ctd>Try-start repeated\u003c/td>\u003c/tr>\u003ctr>\u003ctd>5\u003c/td>\u003ctd>Scan resumed at sector 90 to 180\u003c/td>\u003ctd>Technician\u003c/td>\u003ctd>Sector recorded on data sheet\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Barring by hand or with a turning gear still releases restraint. Write down which method is allowed. A sketch with numbered sectors stops the other half of the job being lost: a missed sector on a shaft looks exactly like a clean one in a report.\u003c/p>"
+    },
+    {
+      "heading": "Contractors, groups and shift change",
+      "html": "\u003cp>When an outside contractor works on plant, 1910.147 has the employer and contractor exchange their lockout procedures. In group lockout, one authorised employee holds primary responsibility and each person attaches a personal lock or tag; signing a sheet is not the same as holding a lock. Shift change needs an orderly transfer so the machine is never unprotected between one person's lock coming off and the next going on.\u003c/p>\u003cp>Training matters too. Affected people need to understand what the locks mean, authorised people need the method, and retraining follows changes to machines or procedures. The procedure itself is inspected at least annually by an authorised employee who does not use it, with a record of machine, date, employees and inspector.\u003c/p>"
+    },
+    {
+      "heading": "Matching the plan to the machine",
+      "html": "\u003cp>A generic lockout form hides the differences between machines. Walk the drive train with the operator and draw it: driver, coupling, gearbox, driven item, and anything connected by belt, chain or process fluid. Ask what can push the shaft from each end.\u003c/p>\u003ctable>\u003ccaption>What to check by machine type\u003c/caption>\u003cthead>\u003ctr>\u003cth>Machine\u003c/th>\u003cth>Easy to miss\u003c/th>\u003cth>Before the probe goes on\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Centrifugal pump\u003c/td>\u003ctd>Back flow spinning the impeller, hot casing\u003c/td>\u003ctd>Suction and discharge isolated, temperature checked\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Induced draught fan\u003c/td>\u003ctd>Windmilling from stack draught\u003c/td>\u003ctd>Dampers secured and rotor restrained\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Belt conveyor pulley\u003c/td>\u003ctd>Belt tension and load on an incline\u003c/td>\u003ctd>Load run off or belt clamped by the site method\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Gearbox output shaft\u003c/td>\u003ctd>Backlash and a second driver\u003c/td>\u003ctd>All drivers isolated, coupling state recorded\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Turbine rotor on a turning gear\u003c/td>\u003ctd>Automatic start of the gear\u003c/td>\u003ctd>Turning gear control isolated or placed under the test order\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Standby unit\u003c/td>\u003ctd>Auto changeover logic\u003c/td>\u003ctd>Remote and automatic start defeated at the isolator\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Standby equipment is the one that surprises people, because it looks idle and the control system is waiting for a reason to start it. Ask for the isolation to be at the energy isolating device itself, never at a selector switch or a screen.\u003c/p>"
+    },
+    {
+      "heading": "Surface access and what it does to the examination",
+      "html": "\u003cp>Guards removed for access expose nip points and sharp keys. Ask who removes them, where they are stored and who confirms refitting. Paint, grease and corrosion on a shaft affect both couplant contact and particle mobility; cleaning them off is a task with its own solvent and hand hazards, done inside the isolation, not before it.\u003c/p>\u003cp>For UT, note which surfaces were reachable, the probe angles used and any sector masked by a coupling hub, key or bearing. For MT, note the field direction for each magnetisation, because a crack lying along the field may not show, and fillet radii often need a second direction. These limits belong in the report whether or not anything was found.\u003c/p>\u003ctable>\u003ccaption>Record entries that let a reviewer trust the survey\u003c/caption>\u003cthead>\u003ctr>\u003cth>Entry\u003c/th>\u003cth>Example wording (illustrative)\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Isolation reference\u003c/td>\u003ctd>Certificate number and lock box identity\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Position datum\u003c/td>\u003ctd>Zero at drive end keyway, angles clockwise viewed from drive end\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Coverage\u003c/td>\u003ctd>Fillet fully examined except the arc hidden by the coupling\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Test energy\u003c/td>\u003ctd>Equipment identity, calibration or lifting check reference\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Disposition\u003c/td>\u003ctd>Indication reported to owner; machine left isolated\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "When something does not feel right",
+      "html": "\u003cp>Stop work if the shaft moves unexpectedly, a lock is missing, an unfamiliar tag appears, the permit has expired or someone asks for a quick restart to check alignment. Step clear, tell the authorised person, and do not resume until isolation has been verified again from the start. Nobody should feel they need to argue for that; the crew lead should say so at the briefing. A lunch break is also a reason to look again: confirm your lock is still where you left it and that no new work has been added to the same isolation.\u003c/p>"
+    },
+    {
+      "heading": "A worked case: the fan that moves with its breaker locked",
+      "html": "\u003cp>Example, invented for teaching. A technician is asked to crack test blade root welds on an induced draught fan. The motor breaker is locked and a try-start proves the motor dead. While preparing the surface the technician sees the wheel creep a few degrees.\u003c/p>\u003cp>The electrical isolation worked and the job is still unsafe, because the stack is drawing air through the casing. The right move is to step out, report it, and have the plan revised: inlet and outlet dampers closed and secured, and the wheel physically restrained by the method the site engineer approves. Then everyone verifies again, and only after that does the technician reach in.\u003c/p>\u003ctable>\u003ccaption>Before and after the revision\u003c/caption>\u003cthead>\u003ctr>\u003cth>Item\u003c/th>\u003cth>First plan\u003c/th>\u003cth>Revised plan\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Energy sources listed\u003c/td>\u003ctd>Motor supply\u003c/td>\u003ctd>Motor supply and stack draught\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Controls\u003c/td>\u003ctd>Breaker lock\u003c/td>\u003ctd>Breaker lock, damper locks, rotor restraint\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Verification\u003c/td>\u003ctd>Try-start\u003c/td>\u003ctd>Try-start plus watch for movement\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Repositioning the wheel\u003c/td>\u003ctd>Pushed by hand\u003c/td>\u003ctd>Restraint removed under a written step, moved, restrained and checked again\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Time lost here is usually under a shift. Ask about draught, back flow and counterweights when the job is quoted, so the dampers and restraint are on the work order before the crew arrives. Write the near miss down, because the next fan on the same duct has the same behaviour.\u003c/p>"
+    },
+    {
+      "heading": "Findings, records and handback",
+      "html": "\u003cp>Put the isolation certificate number on the inspection report beside the component identification. If a crack-like indication is found, keep the isolation in place while the owner decides; do not let a restart happen on a verbal message. Report location, length, orientation and method, and leave fitness for service to the owner's engineer.\u003c/p>\u003cp>At handback, remove the yoke, probes, wedges, rags and marking tools, count them, and state whether guards were removed and refitted by the site. The \u003ca href=\"/tools/inspection-mobilization-record-review\">mobilisation record review tool\u003c/a> can help check the job paperwork before arrival.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a tag alone enough?",
+      "a": "OSHA permits tagout in limited circumstances with added measures, but a lock is the stronger control. Follow the site's energy control procedure and the standard, and do not choose tagout because a lock is inconvenient."
+    },
+    {
+      "q": "Can the technician rely on the operator's lock?",
+      "a": "Under group lockout each authorised person attaches a personal device. Relying on another person's lock leaves you unprotected if that person removes it and goes home."
+    },
+    {
+      "q": "Does pressing stop count as isolation?",
+      "a": "No. A stop button or control system command does not isolate energy. An energy isolating device such as a breaker or valve has to be operated and secured, then verified."
+    },
+    {
+      "q": "Who removes a lock left by someone who has gone off site?",
+      "a": "Only the employer under its documented procedure, after confirming the person is away and making sure they are told before returning to work. A technician should never cut a lock."
+    },
+    {
+      "q": "Is battery powered UT equipment part of the lockout?",
+      "a": "It is not a machine energy source, but it still belongs on the tool count and needs care around wet surfaces and tight guards."
+    }
+  ],
+  "related": [
+    "/compliance/fume-control-during-magnetic-particle-and-penetrant",
+    "/tools/inspection-mobilization-record-review",
+    "/compliance/confined-space-entry-for-ndt-permits-and-rescue",
+    "/compliance"
+  ],
+  "references": [
+    {
+      "label": "OSHA 29 CFR 1910.147 Control of hazardous energy",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+    },
+    {
+      "label": "HSE HSG253: The safe isolation of plant and equipment",
+      "url": "https://www.hse.gov.uk/pubns/books/hsg253.htm"
+    }
+  ],
+  "modified": "2026-12-31"
+};
 
 export const metadata: Metadata = {
-  title: "Lockout-Tagout for UT and MT on Rotating Equipment",
-  description: "Lockout-Tagout for UT and MT on Rotating Equipment explained for NDT safety officers — covering lockout tagout, common pitfalls, and the data your audit pa...",
-  keywords: ["lockout tagout","LOTO NDT","NDT safety rotating","EHS NDT"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-safety-compliance.vercel.app/compliance/lockout-tagout-for-ut-and-mt-on-rotating-equipment" },
-  openGraph: {
-    title: "Lockout-Tagout for UT and MT on Rotating Equipment",
-    description: "Lockout-Tagout for UT and MT on Rotating Equipment explained for NDT safety officers — covering lockout tagout, common pitfalls, and the data your audit pa...",
-    type: 'article',
-    url: "https://ndt-safety-compliance.vercel.app/compliance/lockout-tagout-for-ut-and-mt-on-rotating-equipment",
-    siteName: "NDT Safety & Compliance",
-    locale: 'en_US',
-    publishedTime: "2025-12-01T00:00:00.000Z",
-    modifiedTime: "2025-12-01T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-safety-compliance.vercel.app/compliance/lockout-tagout-for-ut-and-mt-on-rotating-equipment", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Lockout-Tagout for UT and MT on Rotating Equipment",
-  "description": "Lockout-Tagout for UT and MT on Rotating Equipment explained for NDT safety officers — covering lockout tagout, common pitfalls, and the data your audit pa...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-safety-compliance.vercel.app"
-  },
-  "datePublished": "2025-12-01T00:00:00.000Z",
-  "dateModified": "2025-12-01T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-safety-compliance.vercel.app/compliance/lockout-tagout-for-ut-and-mt-on-rotating-equipment"
-  },
-  "keywords": "lockout tagout, LOTO NDT, NDT safety rotating, EHS NDT"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/compliance" className="hover:underline">compliance</a>
-        <span> / </span>
-        <span>Lockout-Tagout for UT and MT on Rotating Equipment</span>
-      </nav>
-      <h1>Lockout-Tagout for UT and MT on Rotating Equipment</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT safety officers, RSOs, EHS managers, regulatory leads need to make when working on NDT safety and regulatory compliance. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of lockout tagout that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT safety officers how often lockout tagout drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most lockout tagout programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Personnel and scope</th><td>Does the evidence cover this task and employer, rather than merely a similar method name?</td></tr><tr><th>Equipment and procedure</th><td>Which changes require another technical check before the examination can proceed?</td></tr><tr><th>Site prerequisites</th><td>Who confirms that the work location is released under the site’s own process?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to lockout tagout usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible lockout tagout report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of lockout tagout should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize lockout tagout in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How lockout tagout fits into the bigger picture</h3>
-<p>It is easy to study lockout tagout as an isolated subject — most courses do exactly that — but the engineering value only appears when you place lockout tagout alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.dnv.com/services/structural-and-asset-integrity-services-2293" rel="noopener nofollow">DNV asset integrity services portfolio</a> to align their practice with what is already published in the wider community. For most NDT safety officers the question is not "what is lockout tagout?" but "where does lockout tagout sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in lockout tagout, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on LOTO NDT</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>EHS NDT engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in lockout tagout usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How LOTO NDT fits into the bigger picture</h3>
-<p>It is easy to study LOTO NDT as an isolated subject — most courses do exactly that — but the engineering value only appears when you place LOTO NDT alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.dnv.com/services/structural-and-asset-integrity-services-2293" rel="noopener nofollow">DNV asset integrity services portfolio</a> to align their practice with what is already published in the wider community. For most NDT safety officers the question is not "what is LOTO NDT?" but "where does LOTO NDT sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in LOTO NDT, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on NDT Safety & Compliance</h2>
-<ul>
-<li><a href="/compliance/incident-investigation-after-ndt-source-loss">Industrial Radiography Safety Program Essentials</a></li>
-<li><a href="/compliance/transport-of-ndt-sources-iata-imdg">Transport of NDT Radioactive Sources: IATA and IMDG Practical Notes</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

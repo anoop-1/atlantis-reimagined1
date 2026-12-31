@@ -8,6 +8,31 @@ const hub = {
   "intro": "Learn to read a procedure, an A-scan or a radiograph, choose a method and carry out a sound visual inspection. The guides suit trainees and engineers who work beside NDT teams.",
   "items": [
     {
+      "href": "/guides/ndt-method-selection-decision-framework-2026",
+      "title": "NDT Method Selection Decision Framework for Inspection Engineers",
+      "description": "Choose an NDT method from the damage, not the brochure. Five gates, a method comparison table, three worked choices and a record of your decision."
+    },
+    {
+      "href": "/guides/practical-rt-film-interpretation-from-density-to-defect",
+      "title": "Practical RT Film Interpretation: From Density to Defect",
+      "description": "Interpret weld radiographs in order: prove the film first, check density and the IQI, separate artifacts from images, then name, measure and record each flaw."
+    },
+    {
+      "href": "/guides/practical-vt-checklist-for-new-level-i-inspectors",
+      "title": "Practical VT Checklist for New Level I Inspectors",
+      "description": "A visual testing checklist for a new Level I: what to confirm before the weld, how to set light and viewing angle, how to use gauges and what to record."
+    },
+    {
+      "href": "/guides/reading-ndt-procedures-asme-section-v-walkthrough",
+      "title": "Reading an NDT Procedure: An ASME Section V Walkthrough",
+      "description": "Read an ASME Section V procedure in the right order, sort essential from nonessential variables, then draft, prove and approve your own from a blank page."
+    },
+    {
+      "href": "/guides/reading-ut-a-scans-without-getting-fooled",
+      "title": "Reading UT A-Scans Without Getting Fooled by Geometry",
+      "description": "Work through a weld A-scan step by step: plot the echo, test it against root, cap and mode-converted signals, and record why you called it geometry or a flaw."
+    },
+    {
       "href": "/guides/ndt-career-path",
       "title": "Complete NDT Career Path: Entry Level to Level III",
       "description": "Comprehensive NDT career roadmap from entry-level technician to Level III certification. Learn certification requirements, skill development, salary progression, and advancement strategies."
@@ -18,34 +43,9 @@ const hub = {
       "description": "Turn inspection limitations into clear, traceable questions for non-specialist stakeholders without overstating coverage or making acceptance decisions."
     },
     {
-      "href": "/guides/ndt-method-selection-decision-framework-2026",
-      "title": "NDT Method Selection: A Decision Framework for Inspection Engineers (2026)",
-      "description": "A field-oriented walkthrough of NDT method selection for NDT technicians, with decision matrices, code references, and the documentation auditors actually ..."
-    },
-    {
       "href": "/guides/ndt-salary-guide",
       "title": "NDT Technician Salary Guide by Level, Method & Region",
       "description": "Comprehensive salary data for NDT technicians by certification level, inspection method, geographic region, and industry. Understand earning potential and compensation trends."
-    },
-    {
-      "href": "/guides/practical-rt-film-interpretation-from-density-to-defect",
-      "title": "Practical RT Film Interpretation: From Density to Defect",
-      "description": "Working notes for NDT technicians on RT film: how to choose the technique, document the decision, and survive the next audit."
-    },
-    {
-      "href": "/guides/practical-vt-checklist-for-new-level-i-inspectors",
-      "title": "Practical VT Checklist for New Level I Inspectors",
-      "description": "Practical VT Checklist for New Level I Inspectors explained for NDT technicians — covering VT checklist, common pitfalls, and the data your audit packet ne..."
-    },
-    {
-      "href": "/guides/reading-ndt-procedures-asme-section-v-walkthrough",
-      "title": "Reading NDT Procedures: A Practical Walkthrough of ASME Section V",
-      "description": "Working notes for NDT technicians on ASME Section V: how to choose the technique, document the decision, and survive the next audit."
-    },
-    {
-      "href": "/guides/reading-ut-a-scans-without-getting-fooled",
-      "title": "Reading UT A-Scans Without Getting Fooled by Geometry",
-      "description": "Working notes for NDT technicians on UT A-scan: how to choose the technique, document the decision, and survive the next audit."
     },
     {
       "href": "/guides/surface-or-volumetric-ndt-question-map",

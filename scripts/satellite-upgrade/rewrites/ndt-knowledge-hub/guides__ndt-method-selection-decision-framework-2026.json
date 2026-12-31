@@ -1,0 +1,108 @@
+{
+ "site": "ndt-knowledge-hub",
+ "path": "/guides/ndt-method-selection-decision-framework-2026",
+ "title": "NDT Method Selection: A Decision Framework for Engineers",
+ "description": "Choose an NDT method from the damage, not the brochure. Five gates, a method comparison table, three worked choices and a record of your decision.",
+ "h1": "NDT Method Selection Decision Framework for Inspection Engineers",
+ "summary": "Start with the flaw that would matter, not with a method. State its type, depth, direction and smallest size of concern. Then pass each candidate method through five gates: physics, material and geometry, access and condition, proof of performance, and the use of the result. Methods that fail a gate drop out. Choose among the survivors, and write down what the chosen one will miss.",
+ "offer": "consulting",
+ "handoff": "Ask for independent Level III input when the damage mechanism is uncertain, when two methods must be compared on a mock-up, or when a contractor proposes to replace the method the code or the owner's plan names.",
+ "related": [
+  "/guides/surface-or-volumetric-ndt-question-map",
+  "/guides/method-limitations-stakeholder-question-record",
+  "/guides/reading-ut-a-scans-without-getting-fooled"
+ ],
+ "queries": [
+  "ndt method selection",
+  "how to choose an ndt method",
+  "ndt method comparison table",
+  "ut vs rt weld selection"
+ ],
+ "sections": [
+  {
+   "heading": "The question to settle before any method is named",
+   "html": "<p>This framework is written for an inspection engineer who must put a method on a work scope and defend it later. The usual starting point, \"should this be UT or RT?\", is the second question. The first one is about the flaw.</p><p>Write one sentence with five blanks: <em>The examination needs to find</em> [type of flaw], <em>starting at</em> [surface or depth], <em>lying</em> [direction], <em>in</em> [material and thickness], <em>of at least</em> [size].</p><p>Here is a filled-in example: \"The examination needs to find cracks starting at the inside weld toe, running along the weld, in 0.75 in. carbon steel, of at least 0.08 in. depth.\" That sentence has already ruled out half the methods. It also tells a contractor what to demonstrate.</p><p>If the size blank cannot be filled, stop there. The size that matters comes from the acceptance standard, or from the owner's engineer working on the strength of the part. An examiner cannot supply it. With no size, every method looks good enough.</p>"
+  },
+  {
+   "heading": "Five gates, in order",
+   "html": "<p>Take every candidate through the gates one at a time. The order saves work, because the cheap questions come first.</p><ol><li><strong>Physics.</strong> Does this flaw disturb the thing the method measures? A tight crack hardly changes the thickness of metal an X-ray crosses. It changes a sound path a great deal.</li><li><strong>Material and geometry.</strong> Is the metal magnetic, conductive, coarse-grained? Is there room for the beam to reach the flaw at a useful angle?</li><li><strong>Access and condition.</strong> One side or both? Coated, hot, insulated, wet? Can people be cleared away?</li><li><strong>Proof.</strong> Has this technique, with this kind of equipment and people, found this kind of flaw on a realistic sample?</li><li><strong>Use of the result.</strong> Will the output answer the decision? A yes or no, a length, a depth and a trend are four different products.</li></ol><p>A method that fails a gate is out, however familiar it is. If all of them fail, the scope is wrong, not the methods. Change the access, the timing or the size asked for, and start again.</p>"
+  },
+  {
+   "heading": "What each common method senses, and what defeats it",
+   "html": "<p>The table is a first filter for gates one and two. It draws on a comparison in a US Air Force funded damage tolerance handbook and on common practice. It deliberately leaves out detection sizes. That handbook warns that the crack sizes in its own comparison hold only for well-trained inspectors in good production settings.</p><table><caption>Method filter for metals</caption><thead><tr><th>Method</th><th>What it senses</th><th>Good match</th><th>Poor match</th></tr></thead><tbody><tr><td>Visual (VT)</td><td>Light from the surface</td><td>Shape, size, corrosion, open flaws</td><td>Anything below the surface or hidden by a coating</td></tr><tr><td>Penetrant (PT)</td><td>Liquid held in an open flaw</td><td>Surface cracks in non-porous metal of any type</td><td>Filled, smeared or painted-over cracks; porous surfaces</td></tr><tr><td>Magnetic particle (MT)</td><td>Leakage of magnetic field</td><td>Fine surface cracks in ferritic steel, some just below</td><td>Austenitic stainless, aluminium; cracks along the field</td></tr><tr><td>Eddy current (ET)</td><td>Change in induced current</td><td>Tubing, surface cracks through thin coatings</td><td>Deep flaws; parts where geometry and lift-off swamp the signal</td></tr><tr><td>Ultrasonic (UT)</td><td>Reflected or diffracted sound</td><td>Planar flaws, thickness, depth</td><td>Coarse grain, rough or tiny parts, flaws edge-on to the beam</td></tr><tr><td>Radiographic (RT)</td><td>Difference in material crossed</td><td>Porosity, slag, missing metal, castings</td><td>Tight cracks not lined up with the beam; depth is not given</td></tr></tbody></table><p>Notice the \"poor match\" column for each volumetric method. UT and RT fail for different reasons. RT needs the flaw in line with the beam. UT needs it more or less square to the beam. That is why the two are often described as complementary, and why swapping one for the other is a change of question.</p>"
+  },
+  {
+   "heading": "Asking for proof without being fooled by a number",
+   "html": "<p>Sales literature likes a single probability of detection. The number means little without its conditions. Guidance prepared by Pacific Northwest National Laboratory for the US nuclear regulator explains that detection curves depend on the flaws in the sample set and on how false calls are treated. Data sets built in different ways can disagree.</p><p>So ask for the conditions, not the headline.</p><ul><li>What flaws were in the samples: real cracks, implanted ones, or machined notches? A notch is wider and easier.</li><li>Did the samples match the job in thickness, material, weld shape and surface?</li><li>Were the examiners told that flaws were present?</li><li>How many calls were made on clean metal?</li><li>Was it the same procedure, probe and software that will come to site?</li></ul><p>Comparisons between methods need the same care. A study for the US regulator, NUREG/CR-7204, reviewed replacing radiography with ultrasonics on carbon steel piping welds. Phased array UT found all but very small volumetric flaws, and did much better than standard radiography on planar flaws. The report also says that telling one flaw type from another leaned on the operator's experience, and that radiography may have an edge there. It names the lack of performance demonstration standards as a gap. A fair summary is \"better for planar flaws, under these conditions, with qualified people\". It is not \"UT beats RT\".</p>"
+  },
+  {
+   "heading": "Worked choice 1: toe cracks under paint",
+   "html": "<p>These three cases are invented to show the reasoning. They are not recommendations for a particular asset.</p><p><strong>The need.</strong> A ferritic steel bracket carries a cyclic load. Fatigue cracks are expected at the outside weld toe, running along it. The toe is painted. The smallest length of concern set by the engineer is 0.25 in.</p><table><caption>Case 1 through the gates</caption><thead><tr><th>Candidate</th><th>Physics</th><th>Material and shape</th><th>Access and condition</th><th>Outcome</th></tr></thead><tbody><tr><td>VT</td><td>Weak on tight cracks</td><td>Fine</td><td>Paint hides them</td><td>First look only</td></tr><tr><td>PT</td><td>Good if open</td><td>Fine</td><td>Needs bare metal</td><td>Possible after stripping</td></tr><tr><td>MT</td><td>Good</td><td>Magnetic steel suits it</td><td>Thick paint reduces sensitivity</td><td>Preferred on bare or thinly coated toe, as the procedure allows</td></tr><tr><td>ET</td><td>Good</td><td>Weld toe shape adds noise</td><td>Can work through thin paint</td><td>Worth a trial if stripping is a problem</td></tr><tr><td>RT</td><td>Poor, the crack may not line up</td><td>Fine</td><td>Two-sided access and clearance</td><td>Rejected at gate one</td></tr></tbody></table><p>The decision turns on paint. If the coating can come off, MT is the simple answer, with the field applied across the toe and then in a second direction. If it cannot, a weld ET technique proved on a painted sample of the same shape earns its place. RT is not a \"stronger\" choice here. It asks about missing metal, and there is hardly any missing.</p>"
+  },
+  {
+   "heading": "Worked choice 2: wall loss inside an elbow",
+   "html": "<p><strong>The need.</strong> A 6 in. carbon steel elbow may be thinning by erosion. The damage is local, on the inside of the outer bend. The minimum thickness and the smallest pit of concern are set by the owner.</p><p>All the crack methods drop out at gate one. PT and MT look at the outside surface. The candidates are spot thickness readings, a scanned thickness map, and profile or density radiography.</p><p>The real choice is about coverage. Suppose the area at risk is 8 in. by 6 in. and readings are taken on a 2 in. grid, counting both edges. That is 5 by 4, or 20 points. A pit 0.5 in. across can sit between points and never be touched. Tightening the grid to 0.5 in. gives 17 by 13, or 221 points. At that density a scanned map is usually the more sensible tool, because it also shows the shape of the loss.</p><table><caption>Case 2: what each output lets the engineer do</caption><thead><tr><th>Output</th><th>Supports</th><th>Does not support</th></tr></thead><tbody><tr><td>20 spot readings</td><td>A general thinning trend, if the points are repeated</td><td>A claim that no local pit is present</td></tr><tr><td>221 hand readings</td><td>A coarse picture of local loss</td><td>Exact repeat positions, unless the grid is marked well</td></tr><tr><td>Scanned map with position data</td><td>Minimum value, location and shape of the thin area</td><td>A rate, until a second map exists</td></tr><tr><td>Profile radiograph</td><td>Wall at the edge of the pipe image</td><td>The wall at every angle around the pipe</td></tr></tbody></table><p>The outcome depends on the question in gate five. A trend needs repeatable points. A search needs coverage. A plan that asks for \"UT\" without saying which will get whichever is quicker.</p>"
+  },
+  {
+   "heading": "Worked choice 3: a repair weld with one free side",
+   "html": "<p><strong>The need.</strong> A 1.5 in. thick ferritic butt weld has been repaired. The concern is lack of side-wall fusion, which is planar and lies along the bevel. Only one plate is free. A nozzle blocks the other side. The construction code names the examination method for the original weld.</p><p>Gate zero applies here: is there a choice at all? If the code or contract names RT, moving to UT needs the route that document provides, and the owner's agreement. Settle that in writing before arguing about physics.</p><p>Assume a substitution is allowed. UT suits a planar flaw on the bevel, if the beam can strike it nearly square. For a 30 degree bevel, a 60 degree beam on the first or second leg meets one fusion face well. From one side only, the far face and the near face are reached on different legs, and the nozzle may cut the travel short. Draw the beam on the real cross-section before promising coverage.</p><ul><li>If the sketch shows full coverage of both faces, UT with a demonstrated procedure is the lead choice.</li><li>If part of one face cannot be reached, say so, and look at grinding the cap flush so the probe can cross it.</li><li>Add MT on the surface in either case. UT is not at its strongest right at the scanning surface.</li><li>If RT is retained, record that a side-wall flaw off the beam direction may leave no clear image.</li></ul><p>The sketch decides this one. No table can.</p>"
+  },
+  {
+   "heading": "Combining methods without paying twice for one answer",
+   "html": "<p>Two methods are worth having when their blind spots differ. Two methods with the same blind spot give comfort and little else.</p><table><caption>Pairings and what the second method adds</caption><thead><tr><th>Pair</th><th>What the second adds</th><th>Weak reason to pair</th></tr></thead><tbody><tr><td>VT then MT</td><td>Tight cracks the eye cannot see</td><td>\"The form has two boxes\"</td></tr><tr><td>MT then UT</td><td>Flaws below the surface</td><td>Using UT to confirm the length of a surface crack already seen</td></tr><tr><td>RT and UT on the same weld</td><td>Planar flaws beside volumetric ones</td><td>Averaging two results that disagree</td></tr><tr><td>Screening then detailed UT</td><td>Speed over long lengths, then measurement</td><td>Treating the screening result as a thickness</td></tr></tbody></table><p>Set the rule for disagreement before the work begins. If one method reports a flaw and the other does not, the finding stands until somebody explains it. \"Two out of three\" is not an engineering argument, because the methods are not voting on the same question.</p>"
+  },
+  {
+   "heading": "The one-page decision record",
+   "html": "<p>Someone will ask in five years why PT was used and not ET. Give them one page. These entries are enough.</p><ol><li>The flaw sentence with its five blanks filled, and who supplied the size.</li><li>Codes, contracts or plans that fix or limit the method.</li><li>Candidates considered, and the gate at which each one fell.</li><li>The chosen technique, with procedure number and revision.</li><li>Evidence that it works: sample description, date, result, and who witnessed it.</li><li>What it will not find, in plain words.</li><li>Areas that cannot be reached, and what is being done about them.</li><li>What triggers a review: new damage, a change of process conditions, or a missed flaw.</li></ol><p>Entry six is the one that gets left out. A statement such as \"will not detect cracks across the weld\" is uncomfortable to sign. It is also what stops the next person from reading a clean report as proof of a sound part. Record it even if a second method covers the gap.</p><p>A finding needs a path as well. Name who receives it, how quickly, and who may rule on it. The examiner describes the flaw. Whether equipment stays in service is for the owner's authorized inspector or engineer.</p>"
+  },
+  {
+   "heading": "Mistakes that this framework is meant to stop",
+   "html": "<ul><li><strong>Choosing by habit.</strong> The site has always used PT, so a magnetic steel weld gets PT. MT may be faster and can show flaws just below the surface.</li><li><strong>Choosing by equipment.</strong> A new phased array set exists, so it must be used. Gate four asks what it has been shown to find.</li><li><strong>Confusing record with result.</strong> A stored image is useful. It does not make the method sensitive to the flaw you care about.</li><li><strong>Forgetting timing.</strong> Examining a crack-prone steel before any hold period ends can give a clean result on a weld that cracks the next day.</li><li><strong>Leaving out people.</strong> Certification must match the method and technique. A thickness qualification does not cover weld scanning unless the employer's written practice says so.</li></ul><p>For a quicker first sort between surface and through-wall questions, use the <a href=\"/guides/surface-or-volumetric-ndt-question-map\">question map</a>. To explain a method's limits to a manager, use the <a href=\"/guides/method-limitations-stakeholder-question-record\">stakeholder question record</a>. Descriptions of each technique are under <a href=\"/methods\">methods</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the first step in choosing an NDT method?",
+   "a": "Describe the flaw: its type, where it starts, which way it lies, the material and the smallest size that matters. A method can only be judged against that description."
+  },
+  {
+   "q": "Which method is better for welds, UT or RT?",
+   "a": "Neither in general. UT suits planar flaws such as cracks and lack of fusion. RT shows volumetric flaws such as porosity and slag well. The code, access and flaw of concern decide."
+  },
+  {
+   "q": "Can I replace radiography with ultrasonics to avoid clearing the area?",
+   "a": "Only if the governing code and the owner allow it, and usually with conditions on procedure, equipment, people and recorded data. Convenience alone is not a basis."
+  },
+  {
+   "q": "Who decides the smallest flaw size to look for?",
+   "a": "The acceptance standard or the owner's engineer. The Level III then says whether a technique can find that size and what demonstration would show it."
+  },
+  {
+   "q": "Is one probability of detection figure enough to pick a method?",
+   "a": "No. The figure depends on the samples, the flaw types, the examiners and the way false calls were counted. Ask for those conditions and compare them with your job."
+  },
+  {
+   "q": "How often should a method choice be reviewed?",
+   "a": "Review it when something changes: a new damage mechanism, a different material, a changed procedure, or a flaw found later that the examination should have seen."
+  }
+ ],
+ "references": [
+  {
+   "label": "US NRC: NUREG/CR-7204, applying ultrasonic testing in lieu of radiography",
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/nuregs/contract/cr7204/index.html"
+  },
+  {
+   "label": "Pacific Northwest National Laboratory for US NRC: guidance on probability of detection",
+   "url": "https://www.nrc.gov/docs/ML2216/ML22166A038.pdf"
+  },
+  {
+   "label": "Damage Tolerance Design Handbook: comparison of NDI methods",
+   "url": "https://afgrow.net/applications/DTDHandbook/Sections/page3_1_1_9.aspx"
+  },
+  {
+   "label": "US NRC: NDE Technology and Codes Student Manual, classification and interpretation of indications",
+   "url": "https://www.nrc.gov/docs/ML1214/ML12146A174.pdf"
+  }
+ ],
+ "reviewed": "2026-12-31"
+}

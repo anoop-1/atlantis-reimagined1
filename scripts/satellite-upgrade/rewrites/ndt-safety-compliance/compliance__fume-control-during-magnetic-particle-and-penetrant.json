@@ -1,0 +1,116 @@
+{
+ "site": "ndt-safety-compliance",
+ "path": "/compliance/fume-control-during-magnetic-particle-and-penetrant",
+ "title": "Fume Control for Penetrant and Magnetic Particle Work",
+ "description": "How a shop supervisor or field lead controls solvent vapour, aerosol mist and oil carrier exposure during penetrant and magnetic particle testing.",
+ "h1": "Controlling vapour and mist during penetrant and magnetic particle testing",
+ "summary": "Start with the safety data sheet, then reduce the quantity released, then move air so vapour goes away from the technician's face and any ignition source. Masks come after those steps, and only inside a respiratory programme. Measure exposure where judgement cannot show it is acceptably low.",
+ "offer": "consulting",
+ "handoff": "Call an industrial hygienist when spraying happens in enclosed areas, when people report headache or dizziness, or when nobody can show by measurement or sound reasoning that exposure stays within the limits.",
+ "sections": [
+  {
+   "heading": "The answer in one order of steps",
+   "html": "<p>Penetrant testing (PT) and magnetic particle testing (MT) release small amounts of chemicals many times a day. The control order for a supervisor is the same on a bench or in a pipe rack.</p><ol><li>Read section 2, 3, 8 and 9 of each SDS: hazards, ingredients, exposure controls and physical properties.</li><li>Choose the less hazardous product the code and procedure allow.</li><li>Apply less: brush or dip instead of spraying where the procedure permits, and wipe with a dampened cloth, not a flood.</li><li>Capture or dilute the vapour with ventilation placed correctly.</li><li>Add gloves, eye protection and, where the assessment says so, respiratory protection.</li><li>Check that it worked, by monitoring and by asking the people doing it.</li></ol><p>Write the chosen controls on the technique sheet or job card where the technician will see them. A control that lives only in the assessment file is rarely applied at seven in the morning on a cold platform. Name the person who checks that the fan, gloves and lidded waste bin are on the job before the first can is opened.</p><p>Health surveillance may also apply where skin or respiratory effects are a recognised risk; an occupational health provider advises on that. Encourage early reporting of dry or cracked skin, irritated eyes and headaches, since these often appear before anything is measured, and record what was changed in response.</p>"
+  },
+  {
+   "heading": "Where the exposure comes from",
+   "html": "<p>In PT the technician meets vapour during precleaning, removal of excess penetrant and developer spraying, and mist from aerosol cans. In MT the bath or aerosol carrier, the white contrast paint and the cleaner afterwards are the sources. Removing the developer and residues at the end is often the forgotten stage.</p><table><caption>Stage by stage exposure map</caption><thead><tr><th>Stage</th><th>Release</th><th>Typical control</th></tr></thead><tbody><tr><td>Precleaning</td><td>Solvent vapour from wiped or sprayed surfaces</td><td>Smallest quantity, lidded containers, airflow away from face</td></tr><tr><td>Penetrant application</td><td>Mist when sprayed</td><td>Brush where allowed, avoid spraying overhead</td></tr><tr><td>Excess removal</td><td>Vapour from cloths</td><td>Lidded waste bin, remove it from the space</td></tr><tr><td>Developer</td><td>Fine powder and carrier solvent</td><td>Light single pass, local extraction on a bench</td></tr><tr><td>MT bath</td><td>Mist and skin contact, oil or water carrier</td><td>Splash control, gloves, drip tray</td></tr><tr><td>Contrast paint</td><td>Aerosol solvent</td><td>Spray downwind, allow to dry before magnetising</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Exposure limits and what they mean",
+   "html": "<p>In the United States, OSHA permissible exposure limits (PELs) for air contaminants are in 29 CFR 1910.1000 and its Table Z-1, with separate entries for construction (1926.55) and maritime work (1915.1000). Hazard communication duties are in 1910.1200. Ventilation rules appear in 1910.94 and 1926.57. Check which ingredients your SDS actually lists; the rows below are examples of solvents that have Table Z-1 entries, not a claim about any product.</p><table><caption>Selected OSHA Table Z-1 limits, eight hour time weighted average</caption><thead><tr><th>Substance</th><th>ppm</th><th>mg/m3</th><th>Note</th></tr></thead><tbody><tr><td>Acetone</td><td>1000</td><td>2400</td><td></td></tr><tr><td>Isopropyl alcohol</td><td>400</td><td>980</td><td></td></tr><tr><td>n-Heptane</td><td>500</td><td>2000</td><td></td></tr><tr><td>2-Butoxyethanol</td><td>50</td><td>240</td><td>Skin notation</td></tr><tr><td>Oil mist, mineral</td><td>not listed</td><td>5</td><td>Relevant to oil carriers</td></tr></tbody></table><p>Other bodies publish lower guideline values, and the employer may adopt them. A limit is a ceiling for compliance, not a comfort target.</p><p>A mixture needs more than reading each line separately. Example, invented figures: if an assessment measured isopropyl alcohol at 100 ppm (limit 400) and acetone at 250 ppm (limit 1000), the fractions are 0.25 and 0.25, giving 0.50 for solvents with additive effects. A result approaching 1 would call for action; the hygienist decides whether addition applies.</p>"
+  },
+  {
+   "heading": "Making ventilation work",
+   "html": "<p>A fan blowing at the technician's back pushes vapour into the breathing zone in front. Local exhaust, placed close to the source and drawing away from the face, works better than general air movement. HSE guidance HSG258 explains how to design, check and maintain local exhaust ventilation (LEV). Portable units need a place for their exhaust that does not feed another worker or an air intake.</p><ul><li>Check airflow before the first spray, with a smoke tube or the indicator fitted to the hood.</li><li>Keep the hood near the part; performance falls quickly with distance.</li><li>Inside a vessel, supply fresh air to where people are and confirm with a meter. See <a href=\"/compliance/confined-space-entry-for-ndt-permits-and-rescue\">entry permits and rescue</a>.</li><li>Outdoors, stand so the breeze carries mist away, and remember that pits and bunds hold vapour.</li></ul>"
+  },
+  {
+   "heading": "Fire, electricity and ultraviolet lamps",
+   "html": "<p>Many cleaners and aerosols are flammable; the SDS flash point and aerosol warnings say which. MT equipment can spark at contacts, grinding throws sparks, and a hot surface can ignite a spray. Let solvent clear before magnetising, keep aerosols away from heat, and account for hot work permits. Fluorescent techniques add a UV-A lamp: use one with the correct filter, cover exposed skin, follow the lamp maker's and procedure's eye protection advice, and do not point it at faces.</p>"
+  },
+  {
+   "heading": "Skin and eyes",
+   "html": "<p>Solvents strip natural oil from skin and some pass through it, which is why 2-butoxyethanol carries a skin notation. Choose glove material from the SDS and the glove maker's chemical data, not by colour or habit, and change gloves once soaked. Wear splash goggles for overhead work. Know where the eyewash is before opening a container; a site eyewash assessment under 1910.151(c) applies where corrosive materials are present.</p>"
+  },
+  {
+   "heading": "Writing the task assessment",
+   "html": "<p>An assessment only helps if it describes the work as done. Watch one test from start to finish before writing, count the sprays, note where the technician's head is, and ask what changes on a busy day. A single page per recurring task is enough when it names products, quantities and controls.</p><table><caption>Example assessment lines for two jobs (illustrative)</caption><thead><tr><th>Item</th><th>Bench PT of small fittings</th><th>MT on a weld inside a skirt</th></tr></thead><tbody><tr><td>Products</td><td>Cleaner, visible penetrant, non aqueous developer</td><td>Aerosol ink, white contrast paint, cleaner</td></tr><tr><td>Pattern</td><td>Many short sprays all morning</td><td>A few sprays in a restricted space</td></tr><tr><td>Main concern</td><td>Cumulative vapour and skin contact</td><td>Peak concentration and ignition</td></tr><tr><td>Control</td><td>Extraction at bench, brush application, lidded waste</td><td>Forced air, gas monitoring, permit, magnetise after solvent clears</td></tr><tr><td>Check</td><td>Personal sampling if odour or symptoms persist</td><td>Meter at head height before and during</td></tr></tbody></table><p>The two columns look alike on a product list and behave differently. Peak exposure in a small volume can matter even when the eight hour average is low, and some solvents have short term limits published by other bodies, so read the whole of section 8.</p>"
+  },
+  {
+   "heading": "Field work away from extraction",
+   "html": "<p>On a pipe rack or in a plant room there is rarely a hood. Position does most of the work: put the air movement across the job so that it carries spray away from the face, keep other trades out of the downwind side, and do not spray above your own head when the weld can be reached from the side or from a platform.</p><ul><li>Carry only the cans needed for the shift, in a ventilated box, out of direct sun.</li><li>Keep used wipes in a closed metal or rated container and follow the site's waste route.</li><li>Label decanted bottles with product name and hazard information; unlabelled squeeze bottles cause mistakes.</li><li>Check that nearby air intakes, control rooms and break areas will not receive the vapour.</li><li>Agree with the area owner whether gas detectors may react to solvent, so an alarm is not a surprise.</li></ul><p>Weather changes the answer during a single shift. A breeze that cleared a platform at eight o'clock may have dropped by noon, and a tarpaulin rigged against rain turns an open weld into an enclosure. Reassess when either happens.</p>"
+  },
+  {
+   "heading": "Monitoring without fooling yourself",
+   "html": "<p>A photoionisation detector responds to many vapours together and does not identify which one is present, so it shows changes and hot spots rather than compliance with a particular limit. Personal sampling analysed by a laboratory answers the limit question. Choose the sampling day to represent real production, including the awkward jobs, and record ventilation and quantities used so the result can be applied later.</p><table><caption>Which measurement answers which question</caption><thead><tr><th>Question</th><th>Tool</th><th>Caution</th></tr></thead><tbody><tr><td>Where does vapour collect?</td><td>Direct reading instrument</td><td>Response factor differs between solvents</td></tr><tr><td>Is the daily average within limits?</td><td>Personal sampling with lab analysis</td><td>One day may not represent the week</td></tr><tr><td>Is the space flammable?</td><td>Combustible gas monitor</td><td>Says nothing about toxic limits</td></tr><tr><td>Is extraction still working?</td><td>Airflow indicator or smoke test</td><td>A running fan can have a blocked duct</td></tr></tbody></table><p>A combustible gas reading of zero percent LFL does not mean the air is acceptable to breathe for a shift. Exposure limits in parts per million sit far below flammable concentrations.</p>"
+  },
+  {
+   "heading": "Choosing and changing products safely",
+   "html": "<p>Substitution has to stay inside the inspection procedure. Penetrant families, developers and particle carriers are qualified together under the governing code or customer specification, so a lower hazard product needs the Level III or procedure owner to approve it and, where required, a comparison on a known specimen. Record why the change was made and reissue the SDS set to every kit. Remove old cans from the store so the previous product does not return by habit.</p>"
+  },
+  {
+   "heading": "Training and the supervisor's walk round",
+   "html": "<p>Hazard communication training should cover the actual bottles in the kit: what the label pictograms mean, where the sheets are kept, what to do after a splash or a spill and whom to tell about symptoms. New starters learn habits from the person beside them, so correct over-spraying at the bench on the first day.</p><p>A short walk round finds most failures faster than paperwork. Look for these, and fix them on the spot where possible.</p><table><caption>Supervisor walk round</caption><thead><tr><th>What is seen</th><th>Likely meaning</th><th>Fix</th></tr></thead><tbody><tr><td>Strong odour at the doorway</td><td>Extraction weak, off or badly placed</td><td>Check airflow and hood position</td></tr><tr><td>Open solvent pot and loose rags</td><td>Continuous low level release</td><td>Lidded containers, emptied bin</td></tr><tr><td>Fan aimed at the technician</td><td>Vapour recirculated to the face</td><td>Turn the flow so it removes rather than pushes</td></tr><tr><td>Cracked or swollen gloves</td><td>Wrong material or worn past use</td><td>Select from SDS data and replace</td></tr><tr><td>Aerosol cans beside a heater</td><td>Ignition and bursting risk</td><td>Move to a cool ventilated store</td></tr><tr><td>Ventilation switched off for noise</td><td>Control defeated for comfort</td><td>Find a quieter unit or relocate the fan</td></tr></tbody></table><p>Spills need their own plan: enough absorbent for the largest container, ignition sources isolated, the area ventilated and waste bagged under the site rule. Do not send one person alone into a pit or bund to clean up.</p>"
+  },
+  {
+   "heading": "Respirators, records and review",
+   "html": "<p>A disposable dust mask does not stop solvent vapour. If controls cannot keep exposure down, respiratory protection is selected under a written programme; in the US that is 29 CFR 1910.134, which covers selection, medical evaluation and fit testing among other things. Cartridge choice and change schedules come from the assessment.</p><p>Keep a short record for each recurring job: products, location, ventilation used, any readings, and symptoms reported. Review it when a product changes, when work moves indoors, or when someone complains. A procedure sheet that says simply use in a well ventilated area gives the technician nothing to check.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are water washable or water based systems free of fume risk?",
+   "a": "Lower solvent content usually helps, but developers, cleaners and contrast paint may still contain solvents. Read each SDS and check that the procedure and code permit the substitute."
+  },
+  {
+   "q": "Can I smell my way to safety?",
+   "a": "No. Odour thresholds do not line up reliably with exposure limits, and the nose tires. Use the SDS, the assessment and measurement where needed."
+  },
+  {
+   "q": "Is a half mask enough inside a tank?",
+   "a": "Not if oxygen may be deficient, because an air purifying respirator adds no oxygen. Atmosphere testing and the entry permit come first."
+  },
+  {
+   "q": "Does the SDS list exposure limits for the mixture?",
+   "a": "It usually lists limits for hazardous ingredients in section 8, not a single value for the product. Compare the ingredients with the limits that apply where you work."
+  },
+  {
+   "q": "Who can decide monitoring is unnecessary?",
+   "a": "A competent person, such as an industrial hygienist, recording why: the quantity, ventilation, duration and any comparable measurements."
+  },
+  {
+   "q": "What should a technician do on feeling dizzy?",
+   "a": "Stop, move to fresh air, tell the supervisor and seek first aid. The job restarts only after the cause has been found and the control changed."
+  }
+ ],
+ "related": [
+  "/compliance/confined-space-entry-for-ndt-permits-and-rescue",
+  "/compliance/lockout-tagout-for-ut-and-mt-on-rotating-equipment",
+  "/resource-library",
+  "/compliance"
+ ],
+ "references": [
+  {
+   "label": "OSHA: Solvents, applicable standards",
+   "url": "https://osha.gov/solvents/standards"
+  },
+  {
+   "label": "OSHA 1910.1000 Table Z-1",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1000TableZ1"
+  },
+  {
+   "label": "HSE HSG258: Controlling airborne contaminants at work (LEV)",
+   "url": "https://www.hse.gov.uk/PUBNS/books/hsg258.htm"
+  },
+  {
+   "label": "OSHA interpretation: quick drenching and flushing facilities",
+   "url": "https://www.osha.gov/laws-regs/standardinterpretations/2007-02-27"
+  }
+ ],
+ "queries": [
+  "penetrant testing fume control",
+  "magnetic particle spray ventilation",
+  "NDT solvent exposure limits"
+ ],
+ "reviewed": "2026-12-31"
+}
