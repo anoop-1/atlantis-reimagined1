@@ -1,7 +1,6 @@
 {
  "path": "/blog/magnetic-particle-report-what-auditors-check",
  "kind": "guide",
- "newBlog": true,
  "title": "Magnetic Particle Report Audit: What Gets Checked",
  "description": "How auditors sample and trace MT reports: yoke checks, lighting, bath logs, certification, dispositions and repairs, plus a self-audit you can run.",
  "h1": "Magnetic Particle Report: What Auditors Actually Check and Trace",
@@ -48,5 +47,12 @@
   "yoke check record",
   "magnetic particle records"
  ],
- "reviewed": "2026-12-31"
+ "reviewed": "2026-12-31",
+ "create": true,
+ "breadcrumb": [
+  [
+   "Blog",
+   "/blog"
+  ]
+ ]
 }

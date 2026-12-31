@@ -1,7 +1,6 @@
 {
  "path": "/blog/penetrant-test-report-required-fields",
  "kind": "guide",
- "newBlog": true,
  "title": "Penetrant Test Report: Required Fields Checklist",
  "description": "Every field a penetrant test report needs, with reasons: materials and batches, temperature, dwell, lighting, indication data, sign-off and a worked line.",
  "h1": "Penetrant Test Report Required Fields, Line by Line",
@@ -47,5 +46,12 @@
   "dye penetrant report",
   "penetrant testing documentation"
  ],
- "reviewed": "2026-12-31"
+ "reviewed": "2026-12-31",
+ "create": true,
+ "breadcrumb": [
+  [
+   "Blog",
+   "/blog"
+  ]
+ ]
 }

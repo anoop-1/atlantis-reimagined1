@@ -1,7 +1,6 @@
 {
  "path": "/blog/ut-thickness-gauging-practice-on-a-simulator",
  "kind": "guide",
- "newBlog": true,
  "title": "UT Thickness Gauging Practice: Drills Before the Shop",
  "description": "A drill plan for ultrasonic thickness gauging practice: two-point calibration, couplant faults, doubled readings, records and what only real parts teach.",
  "h1": "Ultrasonic Thickness Gauging Practice on a Simulator: A Drill Plan",
@@ -43,5 +42,12 @@
   "ut thickness simulator practice",
   "why thickness gauge reads double"
  ],
- "reviewed": "2026-12-31"
+ "reviewed": "2026-12-31",
+ "create": true,
+ "breadcrumb": [
+  [
+   "Blog",
+   "/blog"
+  ]
+ ]
 }

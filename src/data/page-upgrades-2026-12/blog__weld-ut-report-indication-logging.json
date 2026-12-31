@@ -1,7 +1,6 @@
 {
  "path": "/blog/weld-ut-report-indication-logging",
  "kind": "guide",
- "newBlog": true,
  "title": "Weld UT Report: How to Log Indications",
  "description": "Log weld UT indications a second examiner can find: datum, scan face, sound path, depth geometry, amplitude, length and disposition, with worked numbers.",
  "h1": "Weld UT Indication Logging: Position, Depth, Amplitude and Length",
@@ -48,5 +47,12 @@
   "ut indication depth calculation",
   "aws d1.1 ut report form"
  ],
- "reviewed": "2026-12-31"
+ "reviewed": "2026-12-31",
+ "create": true,
+ "breadcrumb": [
+  [
+   "Blog",
+   "/blog"
+  ]
+ ]
 }

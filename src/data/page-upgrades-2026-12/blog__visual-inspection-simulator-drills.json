@@ -1,7 +1,6 @@
 {
  "path": "/blog/visual-inspection-simulator-drills",
  "kind": "guide",
- "newBlog": true,
  "title": "Visual Inspection Practice Drills for VT Trainees",
  "description": "Visual inspection drills for VT trainees: viewing setup, scanning patterns, gauge repeatability, borescope habits, reporting and what a simulator lacks.",
  "h1": "Visual Inspection Practice Drills, on Screen and on Parts",
@@ -44,5 +43,12 @@
   "visual weld inspection practice",
   "vt scanning pattern practice"
  ],
- "reviewed": "2026-12-31"
+ "reviewed": "2026-12-31",
+ "create": true,
+ "breadcrumb": [
+  [
+   "Blog",
+   "/blog"
+  ]
+ ]
 }

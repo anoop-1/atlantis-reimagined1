@@ -1,7 +1,6 @@
 {
  "path": "/blog/magnetic-particle-yoke-practice-before-the-practical",
  "kind": "guide",
- "newBlog": true,
  "title": "MT Yoke Practice Before the Practical Exam: Drills",
  "description": "Rehearse the yoke sequence before your magnetic particle practical: lift check, two field directions, timing, coverage plans, reporting and checklist.",
  "h1": "Magnetic Particle Yoke Practice Before the Practical Exam",
@@ -42,5 +41,12 @@
   "yoke lift test weight",
   "mt yoke field direction drill"
  ],
- "reviewed": "2026-12-31"
+ "reviewed": "2026-12-31",
+ "create": true,
+ "breadcrumb": [
+  [
+   "Blog",
+   "/blog"
+  ]
+ ]
 }

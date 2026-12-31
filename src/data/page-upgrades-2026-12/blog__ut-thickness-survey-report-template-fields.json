@@ -1,7 +1,6 @@
 {
  "path": "/blog/ut-thickness-survey-report-template-fields",
  "kind": "guide",
- "newBlog": true,
  "title": "UT Thickness Report Template: Fields and Rules",
  "description": "Field-by-field design for a UT thickness survey report template: header, calibration and reading columns, validation rules, CSV layout and a worked row.",
  "h1": "UT Thickness Survey Report Template Fields: What to Capture and How",
@@ -47,5 +46,12 @@
   "ut thickness data sheet",
   "cml reading template"
  ],
- "reviewed": "2026-12-31"
+ "reviewed": "2026-12-31",
+ "create": true,
+ "breadcrumb": [
+  [
+   "Blog",
+   "/blog"
+  ]
+ ]
 }

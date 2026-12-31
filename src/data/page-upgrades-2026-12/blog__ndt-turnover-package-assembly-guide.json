@@ -1,7 +1,6 @@
 {
  "path": "/blog/ndt-turnover-package-assembly-guide",
  "kind": "guide",
- "newBlog": true,
  "title": "Assemble an NDT Turnover Package: Step Guide",
  "description": "Build an NDT turnover package: obligation register, file naming, report matching, repair chains, appendices, index order, transmittal and revisions.",
  "h1": "How to Assemble an NDT Turnover Package, Step by Step",
@@ -47,5 +46,12 @@
   "ndt data book",
   "turnover package checklist"
  ],
- "reviewed": "2026-12-31"
+ "reviewed": "2026-12-31",
+ "create": true,
+ "breadcrumb": [
+  [
+   "Blog",
+   "/blog"
+  ]
+ ]
 }

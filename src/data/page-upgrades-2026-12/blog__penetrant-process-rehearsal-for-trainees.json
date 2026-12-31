@@ -1,7 +1,6 @@
 {
  "path": "/blog/penetrant-process-rehearsal-for-trainees",
  "kind": "guide",
- "newBlog": true,
  "title": "Penetrant Testing Process Rehearsal for Trainees",
  "description": "Rehearse penetrant testing before your practical: stage timing, temperature traps, excess removal, developer reading windows and a self-check list.",
  "h1": "Penetrant Testing Process Rehearsal for Trainees",
@@ -43,5 +42,12 @@
   "penetrant dwell time practice",
   "pt excess removal drill"
  ],
- "reviewed": "2026-12-31"
+ "reviewed": "2026-12-31",
+ "create": true,
+ "breadcrumb": [
+  [
+   "Blog",
+   "/blog"
+  ]
+ ]
 }
