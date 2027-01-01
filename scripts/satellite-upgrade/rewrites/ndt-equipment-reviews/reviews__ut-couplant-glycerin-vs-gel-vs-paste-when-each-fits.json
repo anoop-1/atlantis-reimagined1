@@ -18,7 +18,7 @@
   },
   {
    "heading": "Glycerin, gel, paste and water compared",
-   "html": "<p>Glycerin is viscous, has comparatively high impedance and is Evident's general pick for rough surfaces and highly attenuating material, rated to about 90 °C. Evident notes that glycerin left on some metals can cause rust or corrosion and can support mould, so wash it off.</p><p>Gels are water based or glycol based thickened fluids. They cling to vertical faces and are the usual choice for weld scanning. Evident lists its D12 gel for rough surfaces, weld scanning and overhead work, also to about 90 °C.</p><p>Paste covers two things in shop talk: a very thick ready-made compound, and a cellulose powder mixed with water to the thickness wanted. Both hold well on rough or inclined steel. Paste can trap air if slapped on, and it dries into a crust that must be scraped off before painting.</p><p>Water is cheap to supply and easy to remove. It runs, evaporates and corrodes bare steel, so scanners often need an inhibitor that the asset owner has accepted.</p><table><caption>Handling differences</caption><thead><tr><th>Property</th><th>Glycerin</th><th>Gel</th><th>Paste</th></tr></thead><tbody><tr><td>Stays on overhead work</td><td>Poorly</td><td>Well</td><td>Very well</td></tr><tr><td>Fills rough texture</td><td>Well</td><td>Well</td><td>Well if worked in</td></tr><tr><td>Clean-up</td><td>Water rinse needed</td><td>Wipe, then rinse</td><td>Scrape and rinse</td></tr><tr><td>Risk to watch</td><td>Corrosion and mould if left</td><td>Drying under the probe</td><td>Trapped air, crust</td></tr></tbody></table>"
+   "html": "<p>Glycerin is viscous, has comparatively high impedance and is Evident's general pick for rough surfaces and highly attenuating material, rated to about 90 °C. Evident notes that glycerin left on some metals can cause rust or corrosion and can support mould, so wash it off.</p><p>Gels are water based or glycol based thickened fluids. They cling to vertical faces and are the usual choice for weld scanning. Evident lists its D12 gel for rough surfaces, weld scanning and overhead work, also to about 90 °C.</p><p>Paste covers two things in shop talk: a very thick ready-made compound, and a couplant powder mixed with water, which sets to a gel or a paste depending on how much water is used. Both hold well on rough or inclined steel. Paste can trap air if slapped on, and it dries into a crust that must be scraped off before painting.</p><p>Water is cheap to supply and easy to remove. It runs, evaporates and corrodes bare steel, so scanners often need an inhibitor that the asset owner has accepted.</p><table><caption>Handling differences</caption><thead><tr><th>Property</th><th>Glycerin</th><th>Gel</th><th>Paste</th></tr></thead><tbody><tr><td>Stays on overhead work</td><td>Poorly</td><td>Well</td><td>Very well</td></tr><tr><td>Fills rough texture</td><td>Well</td><td>Well</td><td>Well if worked in</td></tr><tr><td>Clean-up</td><td>Water rinse needed</td><td>Wipe, then rinse</td><td>Scrape and rinse</td></tr><tr><td>Risk to watch</td><td>Corrosion and mould if left</td><td>Drying under the probe</td><td>Trapped air, crust</td></tr></tbody></table>"
   },
   {
    "heading": "Temperature sets a hard limit",
@@ -26,7 +26,7 @@
   },
   {
    "heading": "Chemistry on stainless, nickel and titanium",
-   "html": "<p>Sulfur, chlorine and fluorine compounds left on some alloys can contribute to cracking or embrittlement, especially if the part is later heated. Codes and customers therefore cap sulfur and halogen content for certain materials. Magnaflux lists sulfur and halogen limits among the specification points to check, and refers to batch certificates.</p><p>Do three things before opening a drum on sensitive alloys.</p><ol><li>Find the limit in the contract, code or site specification, including how it is measured.</li><li>Get a certificate for the batch actually delivered, not a general brochure.</li><li>Record the batch number on the report and remove residue after testing.</li></ol><p>Home-mixed paste and site water rarely come with any certificate. On restricted materials that alone rules them out unless they are analysed.</p>"
+   "html": "<p>Sulfur, chlorine and fluorine compounds left on some alloys can contribute to cracking or embrittlement, especially if the part is later heated. Codes and customers therefore cap sulfur and halogen content for certain materials. Magnaflux lists sulfur and halogen limits among the specification points to check, and refers to batch certificates.</p><p>Do three things before opening a drum on sensitive alloys.</p><ol><li>Find the limit in the contract, code or site specification, including how it is measured.</li><li>Get a certificate for the batch actually delivered, not a general brochure.</li><li>Record the batch number on the report and remove residue after testing.</li></ol><p>A certificate for a dry powder does not cover the water added on site. On restricted materials, do not use a site mix unless the finished product meets the limit and you can show it.</p>"
   },
   {
    "heading": "Keep the couplant the same from block to part",
@@ -42,7 +42,7 @@
   },
   {
    "heading": "Diagnosing coupling faults on the screen",
-   "html": "<p>Screens tell you when the film is failing. Learn the patterns and rescan early.</p><table><caption>Fault patterns</caption><thead><tr><th>What the screen shows</th><th>Likely cause</th><th>Check</th></tr></thead><tbody><tr><td>Entry signal grows wide and stays put with probe lifted</td><td>Normal probe noise, no coupling</td><td>Apply couplant and reseat</td></tr><tr><td>Back wall fades and returns in a regular pattern</td><td>Film drying between strokes or wheel slip</td><td>Add couplant, slow down</td></tr><tr><td>Thickness reading drifts upward on hot metal</td><td>Delay line heating</td><td>Cool, re-zero, shorten contact</td></tr><tr><td>Back wall lost over one patch only</td><td>Poor surface, lamination or inclination</td><td>Prepare surface, then investigate before blaming couplant</td></tr><tr><td>Sticky probe that skips</td><td>Couplant too viscous or dried residue</td><td>Clean face, choose thinner grade</td></tr></tbody></table><p>Do not report a loss of back wall as a defect, or as clear, until coupling has been ruled out.</p>"
+   "html": "<p>Screens tell you when the film is failing. Learn the patterns and rescan early.</p><table><caption>Fault patterns</caption><thead><tr><th>What the screen shows</th><th>Likely cause</th><th>Check</th></tr></thead><tbody><tr><td>Screen looks the same with the probe on or off the part</td><td>No sound is entering; only the probe's own initial pulse shows</td><td>Apply couplant and reseat</td></tr><tr><td>Back wall fades and returns in a regular pattern</td><td>Film drying between strokes or wheel slip</td><td>Add couplant, slow down</td></tr><tr><td>Thickness reading drifts upward on hot metal</td><td>Delay line heating</td><td>Cool, re-zero, shorten contact</td></tr><tr><td>Back wall lost over one patch only</td><td>Poor surface, lamination or inclination</td><td>Prepare surface, then investigate before blaming couplant</td></tr><tr><td>Sticky probe that skips</td><td>Couplant too viscous or dried residue</td><td>Clean face, choose thinner grade</td></tr></tbody></table><p>Do not report a loss of back wall as a defect, or as clear, until coupling has been ruled out.</p>"
   },
   {
    "heading": "A short trial that settles arguments",
@@ -93,11 +93,16 @@
   {
    "label": "Magnaflux: choosing an ultrasonic couplant",
    "url": "https://magnaflux.com/Magnaflux/Resources/Blogs/Factors-to-Consider-When-Choosing-an-Ultrasonic-Couplant"
+  },
+  {
+   "label": "Magnaflux: UT-X couplant powder product data sheet",
+   "url": "https://www.magnaflux.com/Files/Product-Data-Sheets/English-Product-Data-Sheets/UT-X-Powder_Product-Data-Sheet_English.pdf"
   }
  ],
  "queries": [
   "ultrasonic couplant types",
   "glycerin vs gel couplant",
   "high temperature UT couplant"
- ]
+ ],
+ "reviewed": "2027-01-01"
 }

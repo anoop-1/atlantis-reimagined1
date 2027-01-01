@@ -26,7 +26,7 @@
   },
   {
    "heading": "Standards to name in the enquiry",
-   "html": "<table><caption>Documents commonly cited</caption><thead><tr><th>Document</th><th>What it covers</th></tr></thead><tbody><tr><td>ASTM E2698</td><td>Practice for radiographic examination using digital detector arrays; assumes an X-ray source, and some requirements may not apply above 450 kV</td></tr><tr><td>ASTM E2736</td><td>Guide for digital detector array radiography</td></tr><tr><td>ASTM E2737</td><td>Performance evaluation and long-term stability of the system, used together with E2698</td></tr><tr><td>ASTM E2597</td><td>Manufacturing characterisation of detector arrays</td></tr><tr><td>ISO 17636-2</td><td>Radiographic testing of welds with digital detectors</td></tr></tbody></table><p>The construction code decides which of these applies and whether digital radiography is permitted for the joint at all. Check the current edition and any customer addendum. Do not assume a line scan system qualifies under a document written for area arrays; ask the supplier to state the basis and have your Level III confirm it.</p>"
+   "html": "<table><caption>Documents commonly cited</caption><thead><tr><th>Document</th><th>What it covers</th></tr></thead><tbody><tr><td>ASTM E2698</td><td>Practice for radiographic examination using digital detector arrays; assumes an X-ray source, and some requirements may not apply above 450 kV</td></tr><tr><td>ASTM E2736</td><td>Guide for digital detector array radiography</td></tr><tr><td>ASTM E2737</td><td>Performance evaluation and long-term stability of detector array systems</td></tr><tr><td>ASTM E2597</td><td>Manufacturing characterisation of detector arrays</td></tr><tr><td>ISO 17636-2</td><td>Radiographic testing of welds with digital detectors</td></tr></tbody></table><p>The construction code decides which of these applies and whether digital radiography is permitted for the joint at all. Check the current edition and any customer addendum. Do not assume a line scan system qualifies under a document written for area arrays; ask the supplier to state the basis and have your Level III confirm it.</p>"
   },
   {
    "heading": "Site conditions and handling",
@@ -38,7 +38,7 @@
   },
   {
    "heading": "Bit depth, grey levels and what the screen hides",
-   "html": "<p>Detectors commonly deliver 14 or 16 bits of grey level, far more than a monitor or an eye can show at once. A 14 bit image holds 16,384 levels and a 16 bit image 65,536. The interpreter uses window and level controls to look through that range a slice at a time. Two things follow.</p><p>First, a thickness step in the part can be examined without a second exposure, provided neither the thin nor the thick region is saturated or starved. Second, a flaw can sit unseen simply because nobody adjusted the window over that region. Write the viewing steps into the procedure, including the monitor requirements the code sets and the ambient light in the reading room.</p><ul><li>Keep the unprocessed original with every report image.</li><li>Record filters applied, and view the raw data before accepting a filtered appearance.</li><li>Agree the file format for handover; DICONDE is the format family widely used for industrial image exchange, and the buyer should confirm support.</li></ul>"
+   "html": "<p>Detectors commonly deliver 14 or 16 bits of grey level, far more than a monitor or an eye can show at once. A 14 bit image holds 16,384 levels and a 16 bit image 65,536. The interpreter uses window and level controls to look through that range a slice at a time. Two things follow.</p><p>First, a thickness step in the part can be examined without a second exposure, provided neither the thin nor the thick region is saturated or starved. Second, a flaw can sit unseen simply because nobody adjusted the window over that region. Write the viewing steps into the procedure, including the monitor requirements the code sets and the ambient light in the reading room.</p><ul><li>Keep the unprocessed original with every report image.</li><li>Record filters applied, and view the raw data before accepting a filtered appearance.</li><li>Agree the file format for handover; ASTM E2339 defines DICONDE, a standard for industrial inspection images and data based on the medical DICOM format, so ask suppliers to confirm support.</li></ul>"
   },
   {
    "heading": "Calibration routine and drift",
@@ -103,5 +103,6 @@
   "flat panel vs line scan X-ray detector",
   "digital detector array selection",
   "linear diode array inspection"
- ]
+ ],
+ "reviewed": "2027-01-01"
 }

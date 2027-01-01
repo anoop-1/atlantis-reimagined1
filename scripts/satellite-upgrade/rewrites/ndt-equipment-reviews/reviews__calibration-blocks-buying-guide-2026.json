@@ -26,7 +26,7 @@
   },
   {
    "heading": "Phased array needs a little more",
-   "html": "<p>A phased array (PAUT) unit fires many elements with timed delays. A block for it has to confirm things a single crystal never raises: that each element responds, that sensitivity is even across the sector, and that the wedge delay is right at every angle. ISO 19675 specifies the dimensions, material and manufacture of a steel calibration block for this technique. BSI lists BS EN ISO 19675:2024 as current, replacing the 2017 text.</p><p>A standard block does not replace the procedure block. Keep both on the order. If the work is on a thick weld, check that the block offers holes deep enough to cover the whole search depth. For probe choices that drive block thickness, see <a href=\"/reviews/phased-array-probe-buying-guide-frequency-and-aperture\">the phased array probe guide</a>.</p>"
+   "html": "<p>A phased array (PAUT) unit fires many elements with timed delays. A block for it has to confirm things a single crystal never raises: that each element responds, that sensitivity is even across the sector, and that the wedge delay is right at every angle. ISO 19675 specifies the dimensions, material and manufacture of a steel calibration block for this technique. BSI lists BS EN ISO 19675:2024 as the current edition.</p><p>A standard block does not replace the procedure block. Keep both on the order. If the work is on a thick weld, check that the block offers holes deep enough to cover the whole search depth. For probe choices that drive block thickness, see <a href=\"/reviews/phased-array-probe-buying-guide-frequency-and-aperture\">the phased array probe guide</a>.</p>"
   },
   {
    "heading": "Wording for the purchase order",
@@ -99,5 +99,6 @@
   "ultrasonic calibration block selection",
   "which UT reference block do I need",
   "how to order a UT calibration block"
- ]
+ ],
+ "reviewed": "2027-01-01"
 }

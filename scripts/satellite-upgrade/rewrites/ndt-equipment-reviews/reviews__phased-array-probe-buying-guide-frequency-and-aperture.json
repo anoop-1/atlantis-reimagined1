@@ -14,7 +14,7 @@
   },
   {
    "heading": "Wavelength comes first",
-   "html": "<p>Wavelength equals sound velocity divided by frequency. In steel, take about 5920 m/s for longitudinal (compression) waves and about 3230 m/s for shear waves.</p><table><caption>Wavelength in steel, calculated from those velocities</caption><thead><tr><th>Frequency</th><th>Longitudinal</th><th>Shear</th></tr></thead><tbody><tr><td>2.25 MHz</td><td>2.63 mm</td><td>1.44 mm</td></tr><tr><td>5 MHz</td><td>1.18 mm</td><td>0.65 mm</td></tr><tr><td>10 MHz</td><td>0.59 mm</td><td>0.32 mm</td></tr></tbody></table><p>A reflector much smaller than the wavelength gives a weak, poorly defined echo, so thin walls and fine cracking push toward higher frequency. Cast material, austenitic weld metal and thick sections scatter short wavelengths and push the other way. A common starting band for ferritic butt welds is 4 to 7.5 MHz, but the scan plan and the demonstration on a reference block have the final word.</p>"
+   "html": "<p>Wavelength equals sound velocity divided by frequency. In steel, take about 5920 m/s for longitudinal (compression) waves and about 3230 m/s for shear waves.</p><table><caption>Wavelength in steel, calculated from those velocities</caption><thead><tr><th>Frequency</th><th>Longitudinal</th><th>Shear</th></tr></thead><tbody><tr><td>2.25 MHz</td><td>2.63 mm</td><td>1.44 mm</td></tr><tr><td>5 MHz</td><td>1.18 mm</td><td>0.65 mm</td></tr><tr><td>10 MHz</td><td>0.59 mm</td><td>0.32 mm</td></tr></tbody></table><p>A reflector much smaller than the wavelength gives a weak, poorly defined echo, so thin walls and fine cracking push toward higher frequency. Cast material, austenitic weld metal and thick sections scatter short wavelengths and push the other way. An ASNT article on phased array weld inspection notes that 5 MHz works well for most carbon steel components, but the scan plan and the demonstration on a reference block have the final word.</p>"
   },
   {
    "heading": "Aperture and the near field, worked out",
@@ -97,11 +97,16 @@
   {
    "label": "Evident: focusing with phased array probes",
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/focusing"
+  },
+  {
+   "label": "ASNT: phased array UT weld inspection, from scan plan to evaluation",
+   "url": "https://www.asnt.org/me/26/6/phased-array-ut-weld-inspection-from-scan-plan-to-reliable-evaluation"
   }
  ],
  "queries": [
   "phased array probe selection",
   "PAUT frequency and aperture",
   "element pitch grating lobes"
- ]
+ ],
+ "reviewed": "2027-01-01"
 }
