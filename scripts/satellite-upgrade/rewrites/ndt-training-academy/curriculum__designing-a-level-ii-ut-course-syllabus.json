@@ -1,0 +1,95 @@
+{
+ "title": "Level II UT Course Syllabus: A 40-Hour Design",
+ "description": "Build a Level II ultrasonic course from exit actions: a 40-hour block plan, plotting arithmetic, report requirements and a practical score sheet.",
+ "h1": "Designing a Level II UT course syllabus",
+ "summary": "Design backwards from the actions a Level II ultrasonic technician performs alone: calibrate, scan, locate, size, judge and report. A common recommended figure is 40 classroom hours after Level I, but the employer's written practice governs. Spend more than half of it at the bench, on specimens with known reflectors.",
+ "handoff": "Outside help is worth seeking when no one on staff can approve the syllabus as a Level III in UT, or when students need specimens and supervised practical time that the employer cannot provide.",
+ "sections": [
+  {
+   "heading": "The short answer",
+   "html": "<p>Build the course backwards from what a Level II ultrasonic testing (UT) technician has to do alone: set up an instrument, prove the calibration, scan to a written instruction, locate and size a reflector, compare it with acceptance criteria and write a report another person can repeat. Every teaching block should end in one of those actions. Lectures that end in none of them are the first candidates to cut or move to pre-reading.</p><p>Under SNT-TC-1A, the recommended practice published by the American Society for Nondestructive Testing (ASNT), the employer certifies its own personnel under a written practice. A course provides training hours and evidence of learning. It does not certify anyone. The usual recommended figure for a UT Level II course is 40 classroom hours, on top of 40 hours at Level I. Read the table in the edition your written practice names before you print that number on a certificate.</p><p>This page is for instructors and training coordinators who already have a Level I group, or technicians with Level I certificates, and need a Level II week that will survive an audit of its records.</p>"
+  },
+  {
+   "heading": "Write the entry conditions and exit actions first",
+   "html": "<p>A syllabus fails most often at the door. One student cannot find the index point of an angle beam probe, and the whole second day slows to match. State what a student must bring, test it before day one, and give a short refresher to anyone who misses.</p><p>Then write exit actions as things an instructor can watch. Words such as understand or appreciate cannot be marked. Calibrate, plot, size and report can.</p><table><caption>Entry check and matching exit action</caption><thead><tr><th>Topic</th><th>Student can do on arrival</th><th>Student can do at the end</th></tr></thead><tbody><tr><td>Wave physics</td><td>State which wave mode a straight probe sends into steel</td><td>Choose angle and frequency for a given joint and justify it</td></tr><tr><td>Calibration</td><td>Set range on a two-step block</td><td>Build a distance-amplitude curve and check it before and after scanning</td></tr><tr><td>Scanning</td><td>Keep coupling and a steady raster on plate</td><td>Cover a weld volume from both sides with planned overlap</td></tr><tr><td>Location</td><td>Read sound path from the screen</td><td>Convert sound path into depth and distance from the weld centreline</td></tr><tr><td>Judgement</td><td>Record what was seen</td><td>Accept or reject against a named criterion and say which clause was used</td></tr></tbody></table>"
+  },
+  {
+   "heading": "A 40-hour plan with hours that add up",
+   "html": "<p>The plan below is one way to spend five eight-hour days. It is an example, not a code requirement. The figures are illustrative, and your Level III should approve whatever split you adopt. Notice that more than half of the time has a probe in a student's hand.</p><table><caption>Example 40-hour Level II UT plan</caption><thead><tr><th>Block</th><th>Theory hours</th><th>Bench hours</th><th>Evidence kept</th></tr></thead><tbody><tr><td>Entry test and physics refresh: impedance, reflection, mode conversion, near field</td><td>3</td><td>1</td><td>Marked entry test</td></tr><tr><td>Instrument and probe checks: linearity, beam index, actual angle</td><td>2</td><td>3</td><td>Check sheet per student</td></tr><tr><td>Straight beam: thickness, lamination scanning, flat-bottom hole curves</td><td>2</td><td>4</td><td>Curve plot and scan map</td></tr><tr><td>Angle beam set-up: range, sensitivity, transfer correction</td><td>3</td><td>4</td><td>Calibration record</td></tr><tr><td>Weld scanning, indication location and sizing</td><td>3</td><td>7</td><td>Plot sheets for two joints</td></tr><tr><td>Codes, written instructions and reporting</td><td>3</td><td>2</td><td>One complete report</td></tr><tr><td>Final theory and practical assessment</td><td>1</td><td>2</td><td>Scored papers and score sheet</td></tr><tr><td>Total</td><td>17</td><td>23</td><td>40 hours</td></tr></tbody></table><p>The columns sum to 17 and 23, which gives 40. Keep a daily sign-in sheet that shows the blocks actually delivered. If weather or a broken instrument moves a block, write the change on the sheet so the record matches the week that happened.</p>"
+  },
+  {
+   "heading": "Teach plotting with numbers the students work themselves",
+   "html": "<p>Skip distance is where Level II students either become reliable or stay guessers. Give them the geometry on day three and make them repeat it at the bench until it is automatic. For a flat plate of thickness T and refracted angle A, the surface distance to the first back wall bounce is T multiplied by the tangent of A. The sound path to that point is T divided by the cosine of A.</p><table><caption>Example plate geometry for class exercises (first leg only)</caption><thead><tr><th>Plate thickness</th><th>Probe angle</th><th>Half skip on surface</th><th>Sound path to back wall</th></tr></thead><tbody><tr><td>25 mm</td><td>45 degrees</td><td>25.0 mm</td><td>35.4 mm</td></tr><tr><td>25 mm</td><td>60 degrees</td><td>43.3 mm</td><td>50.0 mm</td></tr><tr><td>12 mm</td><td>70 degrees</td><td>33.0 mm</td><td>35.1 mm</td></tr></tbody></table><h3>Worked location problem</h3><p>Example: a 60 degree probe on 20 mm plate shows an echo at a sound path of 30 mm. The depth is 30 times cos 60, or 15 mm. The distance ahead of the index point is 30 times sin 60, or 26 mm.</p><p>Now the echo sits at 55 mm. The vertical travel is 27.5 mm, which is deeper than the plate, so the beam has bounced once. Depth is twice 20 minus 27.5, giving 12.5 mm. Surface distance is 55 times 0.866, or about 47.6 mm. Students who skip the leg check will report a reflector below the part.</p>"
+  },
+  {
+   "heading": "Sizing, sensitivity and the decibel arithmetic",
+   "html": "<p>Students should know that a change of 6 dB halves or doubles signal height, and that 14 dB is very close to a factor of five. Set a drill: bring an echo to 80 percent screen height, add 6 dB and predict that it would reach 160 percent if the screen allowed, then remove 12 dB and predict 40 percent. Then let them try it and record the difference. The same drill exposes a poorly coupled probe, because the numbers stop behaving.</p><p>Teach at least two length and height techniques, such as the 6 dB drop and maximum-amplitude or tip-signal methods, and make the limits explicit. The drop method assumes the reflector is larger than the beam. It overstates a small pore, and it says little about the height of a tight crack that reflects poorly. The written instruction, not the student's preference, decides which technique applies to a job.</p><p>Use specimens with known reflectors and a sealed answer drawing. Include at least one joint with a geometric echo, for example from a root bead or counterbore, so students have to prove a signal is not a flaw before they dismiss it.</p>"
+  },
+  {
+   "heading": "Codes, instructions and the report",
+   "html": "<p>Do not try to teach every construction code. Choose one acceptance standard that matches your students' work and use it all week, then show a second for one hour so students see that limits differ. Give each student a one-page written instruction in the same form they will receive at work: scope, equipment, calibration block, scan pattern, recording level, acceptance criteria and reporting fields.</p><p>A report exercise should fail if a second technician could not repeat the scan from it. Require instrument and probe serial numbers, measured beam angle, reference block, reference gain, transfer correction, surface condition, couplant, datum, coverage achieved and any area not scanned, with the reason. The last item matters most. A blank space can be read as clean metal when the probe could not reach it.</p><ul><li>One report with no indications, so students practise stating coverage.</li><li>One with an acceptable indication that still has to be recorded.</li><li>One with a rejectable indication, including length, depth and position from datum.</li></ul>"
+  },
+  {
+   "heading": "Assessment that predicts work performance",
+   "html": "<p>Use a short quiz each morning to catch gaps early, a closed-book theory paper at the end and a timed practical on a specimen the student has not scanned. Score the practical against a fixed list so two instructors would reach the same result. A course grade is separate from the certification examinations that the employer sets under its written practice. Say so on the certificate of completion.</p><p>ASNT's summary of SNT-TC-1A notes that a certification examination is never administered by the candidate or by the candidate's subordinate. The same summary states that the employer is responsible for seeing that outside training meets its written practice. Give the employer the syllabus, hour record, specimen list and scores so that check is possible.</p><table><caption>Example practical score sheet</caption><thead><tr><th>Item</th><th>Weight</th><th>Fails outright if</th></tr></thead><tbody><tr><td>Calibration and post-scan check</td><td>25</td><td>Post-scan check is omitted</td></tr><tr><td>Coverage of required volume</td><td>20</td><td>One side of the weld is not scanned without a stated reason</td></tr><tr><td>Detection</td><td>30</td><td>A rejectable reflector is missed</td></tr><tr><td>Location and sizing</td><td>15</td><td>Reflector is placed on the wrong side of the centreline</td></tr><tr><td>Report</td><td>10</td><td>Acceptance decision is absent</td></tr></tbody></table><p>The weights total 100. Set the passing score in your own documents and keep it unchanged between groups.</p>"
+  },
+  {
+   "heading": "Specimens and a blind practical set",
+   "html": "<p>The syllabus is only as good as the metal behind it. List the specimens against the exit actions before the first group arrives, then check which action has nothing to practise on. A common hole is lamination scanning: students hear about it on day two and never find one.</p><p>Each specimen needs an identity number, a material and thickness record, a sketch of the weld preparation and a sealed answer drawing. The person who prepared the drawing should scan the piece to confirm the reflectors respond as expected, from which surfaces and with which angles. A slag inclusion that only shows from one side is a fine teaching piece, provided the answer sheet says so.</p><table><caption>Specimen list mapped to exit actions (example)</caption><thead><tr><th>Specimen</th><th>Use</th><th>What the answer drawing must show</th></tr></thead><tbody><tr><td>Step wedge</td><td>Range setting and thickness</td><td>Each step thickness as measured</td></tr><tr><td>Plate with side-drilled holes</td><td>Distance-amplitude curve</td><td>Hole diameter and depth</td></tr><tr><td>Plate with a lamination</td><td>Straight-beam mapping</td><td>Outline and depth of the area</td></tr><tr><td>Single-V butt weld, two flaws</td><td>Practice plotting</td><td>Position from datum, depth, length, side</td></tr><tr><td>Butt weld with root geometry echo</td><td>Telling geometry from flaw</td><td>Root profile and where the echo arises</td></tr><tr><td>Sealed butt weld</td><td>Final practical only</td><td>All reflectors and the required decision</td></tr></tbody></table><p>Rotate the sealed pieces between groups. Students talk, and a specimen that has been used five times is no longer blind.</p>"
+  },
+  {
+   "heading": "Homework, pre-reading and remediation",
+   "html": "<p>Five long days overload most adults. Send the physics refresh two weeks ahead with twenty questions, and collect the answers before day one. Use evenings for short tasks: plot three indications from given sound paths, or mark up a written instruction to show which surfaces are scanned.</p><p>Plan what happens to the student who is behind on day three. One workable rule is a thirty-minute bench session with an instructor before the day starts, aimed at a single named gap such as index point or range setting. Write it on the hour record as extra time. Do not absorb it silently into the block plan, and do not let the rest of the group wait.</p><p>Decide in advance what a student who fails the final practical receives. An honest course report says which items were missed and what practice is needed. A certificate of attendance can still record the hours attended, worded so that nobody reads it as a pass.</p>"
+  },
+  {
+   "heading": "What the course cannot deliver",
+   "html": "<p>Forty hours does not produce field experience. Experience hours in the method are logged separately and under supervision, as described in our page on <a href=\"/curriculum/scheduling-and-tracking-on-the-job-training-hours\">tracking on-the-job training</a>. A Level II course on manual UT also does not qualify anyone in phased array or time-of-flight diffraction work, which need their own training and specimens.</p><p>Flat plate practice will not prepare a student for small-bore pipe, coarse-grained stainless welds or complex nozzle geometry. Name these exclusions in the course description. Employers can then plan extra specimen time instead of assuming it happened.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does finishing a 40-hour course make someone a UT Level II?",
+   "a": "No. The course supplies training hours. The employer still has to confirm experience, vision and examination results under its written practice before it certifies the person."
+  },
+  {
+   "q": "Can Level I and Level II be taught as one 80-hour block?",
+   "a": "It can be scheduled that way only if the written practice permits it. Students usually retain Level II judgement better after some supervised field time between the two."
+  },
+  {
+   "q": "How many specimens does a class need?",
+   "a": "Enough that no student is assessed on a piece already practised on. A small group can share practice welds, but keep at least one sealed assessment specimen per sitting."
+  },
+  {
+   "q": "Should students learn one instrument or several?",
+   "a": "Teach on one type so the week is spent on inspection rather than menus. Finish with a short session on a second instrument to show that the checks carry across."
+  },
+  {
+   "q": "Who should write the acceptance exercises?",
+   "a": "Someone who holds Level III in ultrasonic testing or is named by the written practice to approve examination material, working from the edition of the code your students use."
+  }
+ ],
+ "related": [
+  "/training/ut-training",
+  "/curriculum/scheduling-and-tracking-on-the-job-training-hours",
+  "/curriculum/online-vs-in-person-ndt-courses-where-each-wins",
+  "/curriculum"
+ ],
+ "references": [
+  {
+   "label": "ASNT: 10 key \"shalls\" of SNT-TC-1A",
+   "url": "https://www.asnt.org/standards-publications/blog/10-key-shalls-of-snt-tc-1a"
+  },
+  {
+   "label": "Quality Magazine: NDT training programs, components and considerations",
+   "url": "https://www.qualitymag.com/articles/97194-ndt-training-programs-components-and-considerations"
+  }
+ ],
+ "queries": [
+  "level 2 ut course syllabus",
+  "40 hour ultrasonic testing level ii training outline",
+  "ut level 2 practical assessment"
+ ],
+ "site": "ndt-training-academy",
+ "path": "/curriculum/designing-a-level-ii-ut-course-syllabus",
+ "offer": "training"
+}

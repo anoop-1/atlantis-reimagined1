@@ -1,0 +1,107 @@
+{
+ "site": "ndt-equipment-reviews",
+ "path": "/reviews/digital-rt-detectors-flat-panel-vs-line-scan",
+ "title": "Flat Panel vs Line Scan Digital X-ray Detectors",
+ "description": "Compare flat panel and line scan X-ray detectors for industrial inspection: geometry, scatter, speed, image quality, standards and buying checks.",
+ "h1": "Digital radiography detectors: flat panel or line scan",
+ "summary": "A flat panel records an area in one exposure and suits varied or static parts. A line scanner builds an image as the part or detector moves, which suits long, uniform or conveyed work and limits scatter. Decide from part geometry, throughput and required image quality, then prove it on your own samples.",
+ "offer": "training",
+ "handoff": "Radiography must be planned and carried out by a properly licensed radiography provider, and a radiography Level III should approve the technique and image quality requirements.",
+ "sections": [
+  {
+   "heading": "Two ways to build an image",
+   "html": "<p>This guide explains the technology to a quality engineer or inspection manager comparing detectors. It is not an offer of radiography work. Radiation sources and X-ray machines are regulated, and only authorised organisations with trained people may use them.</p><p>A flat panel detector, called a digital detector array (DDA) in standards, is a two dimensional matrix of pixels. Many use a scintillator that turns X-rays into light above an array of photodiodes and thin-film transistors; others use CMOS sensors or direct conversion layers. A line scan detector, or linear diode array (LDA), is one narrow row or a few rows. Motion supplies the second dimension.</p><table><caption>Core differences</caption><thead><tr><th>Point</th><th>Flat panel</th><th>Line scan</th></tr></thead><tbody><tr><td>Image formed by</td><td>One or several averaged exposures of an area</td><td>Successive lines during movement</td></tr><tr><td>Beam shape</td><td>Cone covering the panel</td><td>Thin fan through a slit</td></tr><tr><td>Needs motion control</td><td>No</td><td>Yes, steady and synchronised</td></tr><tr><td>Scatter reaching sensor</td><td>Higher, managed by shielding and filters</td><td>Lower because the fan is tightly collimated</td></tr><tr><td>Natural fit</td><td>Castings, assemblies, varied shots</td><td>Pipe, plate, long welds, conveyed parts</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Geometry and sharpness, with numbers",
+   "html": "<p>Any radiographic image blurs according to the source spot size and the distances. Geometric unsharpness equals focal spot size multiplied by object-to-detector distance, divided by source-to-object distance.</p><p>Example, illustrative: a 3 mm focal spot, 600 mm from source to the flaw plane and 10 mm from there to the sensor, gives 3 times 10 divided by 600, or 0.05 mm. Move the part 100 mm off the detector and it rises to 0.5 mm. Panels with protective covers or a standoff on curved pipe add distance, so include it.</p><p>Magnification is source-to-detector distance over source-to-object distance. In the first case it is about 1.02, so a 200 micrometre pixel represents about 196 micrometres at the part. Raising magnification shrinks the effective pixel but grows the blur, and a small focal spot is what makes it worthwhile. In a line scanner the geometry is magnified only across the fan; along the travel direction, line timing and speed set the scale.</p><p>Write the three distances on the technique sheet together with the focal spot from the tube certificate. A reviewer can then recompute the blur without visiting the room, and a changed fixture shows up as a changed number instead of an unexplained soft image.</p>"
+  },
+  {
+   "heading": "Speed, noise and data",
+   "html": "<p>A panel gains signal-to-noise ratio (SNR) by longer exposure or frame averaging. With random noise, SNR rises with the square root of the number of frames, so four frames roughly double it and sixteen quadruple it. A line scanner has one pass per line, so SNR depends on beam output, dwell time per line and any time delay integration built into the sensor.</p><p>Line scan speed follows from pixel size and line rate. Example: 0.4 mm lines read 250 times each second allow 0.4 times 250, or 100 mm per second. Running faster than that without changing the line rate stretches or skips the image. Halving the pixel pitch to 0.2 mm at the same rate halves the speed to 50 mm per second.</p><table><caption>Example file sizes at 16 bits per pixel (illustrative)</caption><thead><tr><th>Image</th><th>Pixels</th><th>Raw size</th></tr></thead><tbody><tr><td>Panel frame</td><td>2048 by 2048</td><td>about 8.4 MB</td></tr><tr><td>One metre line scan, 0.2 mm lines, 1536 pixel row</td><td>1536 by 5000</td><td>about 15.4 MB</td></tr></tbody></table><p>Plan storage and retention before purchase. A busy station can create many gigabytes a week, and contract records may have to be kept for years in a readable format.</p>"
+  },
+  {
+   "heading": "Image quality terms the specification will use",
+   "html": "<p>Three measurements carry most of the argument between buyer and supplier. Basic spatial resolution describes the smallest detail the system separates, usually checked with a duplex wire gauge. Normalised SNR scales the measured noise figure so that systems with different resolutions can be compared. Contrast sensitivity is shown with image quality indicators placed on the part.</p><p>Bad pixels are a normal feature of panels. ASTM E2597 covers manufacturing characterisation of digital detector arrays, and the user needs a bad pixel map, a correction method and a limit on clusters near areas of interest. Line arrays show a failed element as a streak along the whole image, which is easy to see and hard to ignore.</p>"
+  },
+  {
+   "heading": "Standards to name in the enquiry",
+   "html": "<table><caption>Documents commonly cited</caption><thead><tr><th>Document</th><th>What it covers</th></tr></thead><tbody><tr><td>ASTM E2698</td><td>Practice for radiographic examination using digital detector arrays; assumes an X-ray source, and some requirements may not apply above 450 kV</td></tr><tr><td>ASTM E2736</td><td>Guide for digital detector array radiography</td></tr><tr><td>ASTM E2737</td><td>Performance evaluation and long-term stability of the system, used together with E2698</td></tr><tr><td>ASTM E2597</td><td>Manufacturing characterisation of detector arrays</td></tr><tr><td>ISO 17636-2</td><td>Radiographic testing of welds with digital detectors</td></tr></tbody></table><p>The construction code decides which of these applies and whether digital radiography is permitted for the joint at all. Check the current edition and any customer addendum. Do not assume a line scan system qualifies under a document written for area arrays; ask the supplier to state the basis and have your Level III confirm it.</p>"
+  },
+  {
+   "heading": "Site conditions and handling",
+   "html": "<p>Panels are solid but not indestructible. Drops, water, temperature swings and prolonged high energy exposure shorten their life. Calibration images (offset and gain) must be taken under conditions like those in use, and repeated when temperature or energy changes noticeably. Some detectors show a faint ghost of the previous image after a heavy exposure.</p><p>Line scanners bring mechanical issues instead: encoder accuracy, vibration, backlash and alignment of the fan with the sensor row. A slightly twisted slit shades one end of every image. On pipe, the track or roller bed becomes part of the inspection system and needs its own checks.</p>"
+  },
+  {
+   "heading": "Worked selection and trial plan",
+   "html": "<p>Example A, illustrative: a foundry shoots many different valve bodies in a shielded room. Shapes change every few minutes and several angles are needed. A panel with a manipulator fits.</p><p>Example B: a mill checks long seam welds that travel past a fixed tube. Each part is the same and the length far exceeds any panel. A line scanner synchronised to the conveyor avoids stitching many static images.</p><p>Run a trial before choosing. Send the same sample set with known flaws to each supplier.</p><ol><li>Fix tube voltage, current, distances and time per part, and record them.</li><li>Place the image quality indicators required by the code.</li><li>Measure resolution and normalised SNR from unprocessed data.</li><li>Have an interpreter review images without knowing the flaw locations.</li><li>Time the whole cycle, including handling and review.</li><li>Confirm the file can be opened without the vendor's workstation.</li></ol><p>The <a href=\"/guides/ndt-equipment-demo-checklist\">demonstration checklist</a> helps record the results, and surface cracks that radiography misses may be better found with <a href=\"/reviews/magnetic-particle-yoke-vs-prod-vs-coil-real-world\">magnetic particle methods</a>.</p>"
+  },
+  {
+   "heading": "Bit depth, grey levels and what the screen hides",
+   "html": "<p>Detectors commonly deliver 14 or 16 bits of grey level, far more than a monitor or an eye can show at once. A 14 bit image holds 16,384 levels and a 16 bit image 65,536. The interpreter uses window and level controls to look through that range a slice at a time. Two things follow.</p><p>First, a thickness step in the part can be examined without a second exposure, provided neither the thin nor the thick region is saturated or starved. Second, a flaw can sit unseen simply because nobody adjusted the window over that region. Write the viewing steps into the procedure, including the monitor requirements the code sets and the ambient light in the reading room.</p><ul><li>Keep the unprocessed original with every report image.</li><li>Record filters applied, and view the raw data before accepting a filtered appearance.</li><li>Agree the file format for handover; DICONDE is the format family widely used for industrial image exchange, and the buyer should confirm support.</li></ul>"
+  },
+  {
+   "heading": "Calibration routine and drift",
+   "html": "<p>A digital detector is corrected before it produces a usable picture. An offset (dark) image removes the signal present with no radiation. A gain image, taken with even exposure and no part, evens out pixel to pixel response. The bad pixel map then replaces failed elements from neighbours.</p><table><caption>When to repeat corrections (planning guide, confirm with procedure and maker)</caption><thead><tr><th>Trigger</th><th>Why it matters</th><th>Record</th></tr></thead><tbody><tr><td>Start of shift</td><td>Dark signal shifts with temperature</td><td>Time and ambient temperature</td></tr><tr><td>Change of tube voltage or filter</td><td>Gain response depends on beam quality</td><td>New technique identifier</td></tr><tr><td>Detector moved or knocked</td><td>Connections and alignment may change</td><td>Repeat baseline check</td></tr><tr><td>New shading or ghosting seen</td><td>Gain map no longer matches</td><td>Images before and after</td></tr></tbody></table><p>A common mistake is a gain image taken with a holder or part left in the beam. That pattern is then subtracted from every later shot and can create or erase features. Look at the corrected blank image before starting work.</p>"
+  },
+  {
+   "heading": "Total cost of use, without price lists",
+   "html": "<p>Detector choice drives more than the sensor itself, and the items below are easy to leave out of a comparison.</p><table><caption>Items to compare across suppliers</caption><thead><tr><th>Item</th><th>Flat panel question</th><th>Line scan question</th></tr></thead><tbody><tr><td>Handling</td><td>What is the drop rating and repair route?</td><td>What alignment is needed after transport?</td></tr><tr><td>Mechanics</td><td>Is a manipulator needed?</td><td>Who supplies the conveyor or crawler and encoder?</td></tr><tr><td>Software</td><td>Is measurement and SNR tooling included?</td><td>How are line timing and speed linked?</td></tr><tr><td>Spares</td><td>Lead time for a loaner panel</td><td>Can sensor modules be swapped singly?</td></tr><tr><td>Training</td><td>Hours for operators and interpreters</td><td>Extra set-up skill for motion control</td></tr></tbody></table><p>Ask each supplier which code-required measurements the software performs and which the user must do by hand. Then ask how a future software update is validated, because a changed filter can alter how an image reads.</p>"
+  },
+  {
+   "heading": "Writing the requirement so suppliers can answer it",
+   "html": "<p>A vague request for a digital system brings back brochures. A requirement with numbers and samples brings back evidence. State the work, then the performance, then the conditions.</p><table><caption>Example requirement lines (illustrative)</caption><thead><tr><th>Topic</th><th>Wording</th></tr></thead><tbody><tr><td>Parts</td><td>Carbon steel pipe butt welds, 100 to 300 mm diameter, walls up to 15 mm</td></tr><tr><td>Code</td><td>Name the construction code, testing standard and editions</td></tr><tr><td>Quality</td><td>Indicator and resolution values the code requires at each thickness, shown on our samples</td></tr><tr><td>Throughput</td><td>Thirty joints a shift including set-up and review</td></tr><tr><td>Environment</td><td>Workshop floor, stated temperature range, dust and vibration</td></tr><tr><td>Records</td><td>Unprocessed files exportable without licence dongle</td></tr></tbody></table><p>Ask each bidder to mark every line met, not met or met with conditions, and to attach the images that support it. Score the answers with the interpreter who will live with the system. Keep the rejected trial images too, since they explain the decision a year later.</p>"
+  },
+  {
+   "heading": "Limits that no detector removes",
+   "html": "<p>Radiography shows differences in absorbed radiation along the beam. A tight crack or lack of fusion lying at an angle to the beam can be invisible on the finest sensor. Depth is not given by a single view. Software may filter, measure and flag features, yet acceptance remains the decision of a qualified interpreter working to the stated criteria. Record any processing applied so a reviewer can repeat it.</p><p>None of this means one technique replaces another. For planar flaws in thick butt welds, the inspection plan may call for ultrasonic examination alongside or instead of radiography, where the construction code and the owner permit it. Decide that from the expected damage or fabrication flaw and its likely orientation, then choose equipment. Buying the detector first and asking what it can find afterwards gets the order backwards.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is a flat panel always sharper than a line scanner?",
+   "a": "No. Sharpness depends on pixel pitch, scintillator, geometry and motion accuracy. Compare measured basic spatial resolution under your own set-up."
+  },
+  {
+   "q": "Why does a line scanner handle thick or scattering parts well?",
+   "a": "Its thin fan beam irradiates little material at once, so less scattered radiation reaches the sensor and lowers contrast."
+  },
+  {
+   "q": "Can panels be used with isotope sources?",
+   "a": "That depends on the detector, and ASTM E2698 assumes an X-ray source. Check the governing document and the detector maker's limits."
+  },
+  {
+   "q": "Does digital detection remove radiation licensing duties?",
+   "a": "No. The source is what is regulated, so the same licensing, training and controlled area requirements apply."
+  },
+  {
+   "q": "How is a detector verified over time?",
+   "a": "By repeating a defined set of measurements against the baseline, as described in performance and long-term stability practices such as ASTM E2737."
+  }
+ ],
+ "related": [
+  "/reviews/magnetic-particle-yoke-vs-prod-vs-coil-real-world",
+  "/reviews/calibration-blocks-buying-guide-2026",
+  "/guides/ndt-equipment-demo-checklist",
+  "/reviews"
+ ],
+ "references": [
+  {
+   "label": "ASTM E2698-26: radiographic examination using digital detector arrays",
+   "url": "https://store.astm.org/e2698-26.html"
+  },
+  {
+   "label": "ASTM E2736: guide for digital detector array radiography",
+   "url": "https://store.astm.org/e2736-17r22.html"
+  },
+  {
+   "label": "ASTM E2597: manufacturing characterisation of digital detector arrays",
+   "url": "https://store.astm.org/e2597_e2597m-22.html"
+  }
+ ],
+ "queries": [
+  "flat panel vs line scan X-ray detector",
+  "digital detector array selection",
+  "linear diode array inspection"
+ ]
+}

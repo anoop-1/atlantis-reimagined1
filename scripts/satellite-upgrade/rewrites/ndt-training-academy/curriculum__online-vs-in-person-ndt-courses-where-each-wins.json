@@ -1,0 +1,107 @@
+{
+ "title": "Online vs In-Person NDT Courses Compared",
+ "description": "Which NDT topics suit online study, which need a bench, what SNT-TC-1A allows, a worked blended hour record and questions for any provider.",
+ "h1": "Online vs in-person NDT courses: where each format works",
+ "summary": "Study theory, codes and calculations online, and do probe handling, magnetising, penetrant removal and specimen evaluation in person. SNT-TC-1A permits web-based training within organized training, but the employer decides whether a course meets its written practice. Neither format supplies the experience or certification.",
+ "handoff": "Employers may want outside support to decide how many online hours their written practice should accept, or to deliver the supervised practical block that completes a theory course.",
+ "sections": [
+  {
+   "heading": "Which format for which learning",
+   "html": "<p>Use online study for knowledge that can be checked on a screen: physics, terminology, code reading and calculation. Use in-person time for anything where an instructor must watch hands, feel-dependent technique or equipment handling: coupling an ultrasonic probe, applying particles during magnetisation, removing penetrant. Most working technicians are best served by a blend, with theory first and a concentrated practical block afterwards.</p><p>This page is for a learner or an employer choosing nondestructive testing (NDT) training. It compares formats on what each can teach and prove, and on what to ask a provider. It does not compare fees.</p>"
+  },
+  {
+   "heading": "What the recommended practice says about delivery",
+   "html": "<p>Online learning is not ruled out by the common US documents. A Quality Magazine article reports that SNT-TC-1A allows organized training to include virtual instructor-led, computer-based or web-based training, and that CP-189, an ASNT standard, allows hybrid online competency-based delivery. The same article notes CP-189 permits a mix of classroom, practical and programmed self-instruction approved by a Level III.</p><p>Acceptance still rests with the employer. ASNT's summary of SNT-TC-1A states that the employer is responsible for seeing that outside training meets its written practice. Before enrolling, ask whoever will certify you whether they accept the format, the provider's records and the hour count. A course that an employer rejects costs you the time even if the content was good.</p><p>Other certification schemes and some customers have their own rules about approved training centres and delivery. Read those rules rather than assume that a US-style record transfers.</p>"
+  },
+  {
+   "heading": "Strengths and weaknesses side by side",
+   "html": "<p></p><table><caption>Format comparison by learning task</caption><thead><tr><th>Task</th><th>Online</th><th>In person</th></tr></thead><tbody><tr><td>Wave, field and exposure theory</td><td>Strong; replayable and paced by the learner</td><td>Good, limited by class pace</td></tr><tr><td>Calculations such as skip distance</td><td>Strong with worked problems and instant checks</td><td>Good with an instructor nearby</td></tr><tr><td>Code and procedure reading</td><td>Strong for guided reading</td><td>Good for group argument over clauses</td></tr><tr><td>Probe handling and coupling</td><td>Weak</td><td>Strong</td></tr><tr><td>Finding indications on real parts</td><td>Simulators help; real surfaces differ</td><td>Strong</td></tr><tr><td>Equipment checks and calibration</td><td>Can show sequence</td><td>Student performs and is observed</td></tr><tr><td>Attendance and identity evidence</td><td>Depends on platform controls</td><td>Sign-in sheet and instructor observation</td></tr></tbody></table><p>The weak cells are not a reason to reject online study. They tell you which hours must be moved to a bench.</p>"
+  },
+  {
+   "heading": "Building a blend that adds up",
+   "html": "<p>Example for a magnetic particle or penetrant pathway, with illustrative figures. Suppose the written practice asks for 12 formal hours for a Level I magnetic particle course. An employer might accept 7 hours of online theory with quizzes and 5 hours of supervised bench work. The split must be stated in the certificate or hour record, because an auditor cannot reconstruct it later.</p><table><caption>Example blended record (illustrative)</caption><thead><tr><th>Part</th><th>Hours</th><th>Proof</th></tr></thead><tbody><tr><td>Online modules on principles and equipment</td><td>4</td><td>Module log with time and quiz scores</td></tr><tr><td>Online acceptance criteria and reporting</td><td>3</td><td>Scored report exercise</td></tr><tr><td>Bench: yoke checks and weld inspection</td><td>3</td><td>Instructor-signed station sheet</td></tr><tr><td>Bench: indication evaluation</td><td>2</td><td>Marked specimen results</td></tr><tr><td>Total</td><td>12</td><td>One certificate listing all four parts</td></tr></tbody></table><p>The four rows add to 12. If the employer's rule allows fewer online hours, move hours from the top rows to the bench rather than adding unrecorded extra time.</p>"
+  },
+  {
+   "heading": "Self-paced study needs a plan",
+   "html": "<p>Self-paced learners often stall in the second week. Fix a pace before starting. For a 40-hour theory course studied 5 hours a week, completion takes 8 weeks; at 8 hours a week it takes 5 weeks. Book the practical block when you start, so there is a date to work toward.</p><ul><li>Study in sessions short enough to finish one topic and its questions.</li><li>Redraw diagrams by hand; copying a sound path or flux line shows gaps that watching hides.</li><li>Collect questions and send them to the instructor in batches with the module name.</li><li>After each module, write the procedure step it supports. If you cannot, revisit it.</li></ul><p>Shift workers should check whether progress is saved between devices and how long access lasts. Also confirm that the platform shows time spent and scores, since those become your evidence.</p>"
+  },
+  {
+   "heading": "Where simulators fit",
+   "html": "<p>A browser or virtual reality simulator lets a learner repeat sequences, choose settings and see the effect of mistakes without occupying a bench. It is useful before the practical block, when students otherwise spend their first hour learning which control does what. It does not reproduce couplant drag, a rough surface or the smell and timing of a penetrant job, and it cannot show how someone handles a real part.</p><p>Count simulator time as training only if the written practice says so, and never as on-the-job experience. Ask a vendor what the software records, whether a person reviews the student's decisions, and which methods and specimen types it covers. Software can check that a step was done or a value entered. Judging readiness remains with the instructor and the employer.</p><p>A good test of any simulator is to ask what a student can get wrong in it. If every path ends in success, it teaches menu navigation and little else.</p>"
+  },
+  {
+   "heading": "Questions to put to any provider",
+   "html": "<p>Ask for answers in writing, then compare providers on those answers.</p><table><caption>Provider checklist</caption><thead><tr><th>Question</th><th>Good sign</th><th>Warning sign</th></tr></thead><tbody><tr><td>Which written practice or outline is the course built on?</td><td>Named document and edition</td><td>Only a claim of being certified</td></tr><tr><td>Who teaches and what is their level in this method?</td><td>Name and certification available</td><td>No instructor identified</td></tr><tr><td>How are online hours recorded?</td><td>Per-module time and assessment</td><td>A single completion tick</td></tr><tr><td>How is the practical delivered?</td><td>Specimens, place and supervisor described</td><td>Video only for a hands-on skill</td></tr><tr><td>What does the certificate state?</td><td>Method, level, hours by part, dates</td><td>Says the holder is a certified Level II</td></tr><tr><td>What happens if the employer rejects the hours?</td><td>Clear written terms</td><td>No answer</td></tr></tbody></table><p>A training certificate that announces certification under SNT-TC-1A is wrong in principle: certification comes from the employer.</p>"
+  },
+  {
+   "heading": "Choosing by your situation",
+   "html": "<p>A new entrant with no sponsor should favour a program with substantial bench time, because they have nowhere else to get it. A working Level I with daily access to equipment can take theory online and practise under the company's Level II. An employer with a crew on rotation may prefer self-paced theory followed by one on-site practical block, which also keeps people near their own procedures. A Level III candidate preparing for examinations is mostly studying documents, so online work usually suits.</p><p>Remote sites add one practical check: bandwidth. Ask whether lessons can be downloaded, and whether quiz results still record when the connection returns.</p><p>Think about language and reading speed too. Recorded lessons can be paused and replayed, which helps a learner working in a second language. A live classroom lets the instructor notice confusion on a face, which a recording cannot. Neither advantage shows up in a brochure, so ask for a sample lesson before committing a group.</p>"
+  },
+  {
+   "heading": "Checking that online learning actually happened",
+   "html": "<p>A completion tick shows that pages were opened. Better courses make the learner produce something: a calculation, a marked-up sketch, a decision on a described indication with the clause that supports it. Ask how questions are drawn, whether the same set repeats on every attempt and what score or review is required before the next module opens.</p><p>Identity matters too when hours are going into a certification file. Find out whether the platform ties each login to one person and records time per module. An employer can add a simple check of its own: a short oral review by a Level II or III after the theory block, asking the learner to explain two or three items in their own words. Twenty minutes is often enough to show whether the hours were studied.</p>"
+  },
+  {
+   "heading": "A sample decision for a three-person group",
+   "html": "<p>Example: an employer has three trainees for a penetrant course, and the written practice accepts online theory. The figures are illustrative. Option one sends all three to a classroom for two days. Option two gives 8 hours of online study and one supervised bench day on site.</p><table><caption>Comparing two plans on non-money factors</caption><thead><tr><th>Factor</th><th>Classroom, two days</th><th>Online plus bench day</th></tr></thead><tbody><tr><td>Working days lost per person</td><td>2</td><td>1, plus study time agreed with the supervisor</td></tr><tr><td>Specimens</td><td>Provider's set</td><td>Employer's parts plus any supplied</td></tr><tr><td>Procedure practised</td><td>General</td><td>The employer's own, if the instructor uses it</td></tr><tr><td>Records to assemble</td><td>One certificate</td><td>Module log and bench sheet</td></tr><tr><td>Main risk</td><td>Content not tied to company work</td><td>Study time squeezed out by production</td></tr></tbody></table><p>Option two suits the group only if someone protects the study hours and a qualified person can run the bench day. Without those, the classroom course is the safer plan. Write the reason for the choice in the training file, so the next review can judge whether it worked.</p><p>Review the outcome after the practical block. If trainees could recite theory but struggled to remove penetrant or record a finding, move more time to the bench next time. If they reached the bench unsure why dwell matters, strengthen the online questions. Treat the first group as a trial and change the plan in writing.</p>"
+  },
+  {
+   "heading": "Method by method, where the bench time matters",
+   "html": "<p>The split between screen and bench differs by method, so a single percentage for all courses makes little sense. Use the table as a starting point and let your Level III adjust it.</p><table><caption>What to learn where, by method</caption><thead><tr><th>Method</th><th>Suits online study</th><th>Needs equipment and an observer</th></tr></thead><tbody><tr><td>Visual testing</td><td>Acceptance criteria, gauge theory, report wording</td><td>Gauge use, lighting set-up, reading real welds</td></tr><tr><td>Penetrant testing</td><td>Process sequence, penetrant types, safety data</td><td>Removal technique, dwell control, reading bleed-out</td></tr><tr><td>Magnetic particle testing</td><td>Field direction, current types</td><td>Yoke placement, particle application, demagnetising</td></tr><tr><td>Ultrasonic testing</td><td>Wave physics, plotting arithmetic</td><td>Coupling, calibration, scanning and sizing</td></tr><tr><td>Radiographic testing</td><td>Physics, radiation protection theory, exposure calculations</td><td>Work with sources only under a licensed organisation's control</td></tr></tbody></table><p>Visual and penetrant courses can look easy to move online because the theory is short. Their difficulty lies in judgement made with the part in front of you, so the bench share should not be cut simply because the equipment is cheap and simple. Ultrasonic testing has far more theory to study alone, yet also the largest gap between knowing and doing.</p>"
+  },
+  {
+   "heading": "Before you pay or enrol",
+   "html": "<p>Ask to see one lesson, one quiz and one blank certificate. The three together show more than a brochure does. Check the access period against your real shift pattern, and ask how an instructor question is answered and in what form. Then send the outline and the certificate sample to whoever will certify you, and keep their reply with your own records.</p>"
+  },
+  {
+   "heading": "Limits of both formats",
+   "html": "<p>Neither a classroom nor a screen supplies field experience. Both end with training hours that still need supervised work, vision checks and examinations before certification. A short course in either format will not teach judgement on unusual geometry or difficult materials.</p><p>Continue with the <a href=\"/curriculum/designing-a-level-ii-ut-course-syllabus\">ultrasonic syllabus example</a>, the <a href=\"/curriculum/scheduling-and-tracking-on-the-job-training-hours\">experience hour log design</a> or the <a href=\"/guides/online-blended-ndt-training-comparison\">blended training comparison guide</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is an online NDT course accepted by employers?",
+   "a": "Many can accept it for theory hours, but each employer applies its own written practice. Confirm before you enrol and keep the confirmation."
+  },
+  {
+   "q": "Can the practical examination be taken online?",
+   "a": "A practical that requires handling equipment and inspecting specimens needs the candidate at the equipment with an authorised examiner. Check what your written practice allows."
+  },
+  {
+   "q": "Is classroom training always better?",
+   "a": "Not for every topic. Replayable theory and frequent quizzes can work well online. Classroom time earns its place when someone must observe and correct technique."
+  },
+  {
+   "q": "How long does a self-paced course take?",
+   "a": "Divide the course hours by the hours you can study each week. Then add time for review and for booking the practical block."
+  },
+  {
+   "q": "What should the certificate show for a blended course?",
+   "a": "The method, level, dates and the hours delivered by each format, plus the instructor or provider details, so the certifying employer can judge it."
+  }
+ ],
+ "related": [
+  "/guides/online-blended-ndt-training-comparison",
+  "/curriculum/designing-a-level-ii-ut-course-syllabus",
+  "/curriculum/scheduling-and-tracking-on-the-job-training-hours",
+  "/curriculum"
+ ],
+ "references": [
+  {
+   "label": "Quality Magazine: NDT training programs, components and considerations",
+   "url": "https://www.qualitymag.com/articles/97194-ndt-training-programs-components-and-considerations"
+  },
+  {
+   "label": "ASNT: 10 key \"shalls\" of SNT-TC-1A",
+   "url": "https://www.asnt.org/standards-publications/blog/10-key-shalls-of-snt-tc-1a"
+  }
+ ],
+ "queries": [
+  "online vs classroom ndt training",
+  "is online ndt training accepted snt-tc-1a",
+  "blended ndt course hours"
+ ],
+ "site": "ndt-training-academy",
+ "path": "/curriculum/online-vs-in-person-ndt-courses-where-each-wins",
+ "offer": "training"
+}

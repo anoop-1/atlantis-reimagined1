@@ -1,0 +1,103 @@
+{
+ "site": "ndt-equipment-reviews",
+ "path": "/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits",
+ "title": "UT Couplant: Glycerin, Gel or Paste and When to Use",
+ "description": "Pick ultrasonic couplant by surface, position, temperature and alloy chemistry. Compare glycerin, gel, paste and water with worked transmission figures.",
+ "h1": "Ultrasonic couplant: glycerin, gel, paste or water",
+ "summary": "Use the thinnest couplant that stays where the probe is. Gel suits vertical and overhead scanning, glycerin helps on rough or absorbing surfaces, paste holds in awkward places, and water feeds many automated scanners. Temperature rating and chemical limits override convenience, and calibration should use the same couplant as the job.",
+ "offer": "inspection",
+ "handoff": "Bring in a materials or corrosion engineer when residue could attack the alloy or coating, and a Level III when a procedure must be changed to allow a different couplant.",
+ "sections": [
+  {
+   "heading": "Pick by the job in front of you",
+   "html": "<table><caption>Starting choice by situation</caption><thead><tr><th>Situation</th><th>Start with</th><th>Reason</th></tr></thead><tbody><tr><td>Flat plate, horizontal</td><td>Thin gel or water</td><td>Little runs off and clean-up is light</td></tr><tr><td>Rough casting or weld surface</td><td>Glycerin or thicker gel</td><td>Fills the valleys</td></tr><tr><td>Vertical shell or overhead</td><td>Gel or paste</td><td>Resists sag and drip</td></tr><tr><td>Hot surface</td><td>A couplant rated above the measured temperature</td><td>Ordinary fluids boil or burn</td></tr><tr><td>Normal-incidence shear wave</td><td>Very viscous shear couplant</td><td>Thin fluids will not carry shear motion</td></tr><tr><td>Nickel alloy or austenitic stainless</td><td>Certified low sulfur, low halogen grade</td><td>Residue chemistry can matter</td></tr><tr><td>Crawler or immersion system</td><td>Water, with additives the owner allows</td><td>Flows continuously</td></tr></tbody></table><p>The aim of this table is a first pick for a technician loading a kit. The written procedure may name a couplant, and then that is the answer.</p><p>Carry two products where a job mixes positions, such as a thin gel for the floor and a thicker one for the shell. Calibrate for each if the procedure treats them as different, and make sure the report says which areas used which.</p>"
+  },
+  {
+   "heading": "Why anything is needed at all",
+   "html": "<p>Ultrasound at testing frequencies barely crosses an air gap. The fraction of intensity crossing a single boundary between two materials is four times Z1 times Z2, divided by the square of their sum, where Z is acoustic impedance. Take steel at about 46 million kg per square metre per second and air near 0.0004. The result is roughly 0.0035 percent, which is why a dry probe reads almost nothing.</p><table><caption>Single boundary into steel, calculated (illustrative)</caption><thead><tr><th>Medium</th><th>Impedance, millions</th><th>Fraction crossing</th></tr></thead><tbody><tr><td>Air</td><td>0.0004</td><td>about 0.004 percent</td></tr><tr><td>Water</td><td>1.48</td><td>about 12 percent</td></tr><tr><td>Glycerin</td><td>2.42</td><td>about 19 percent</td></tr></tbody></table><p>The water and glycerin impedance values come from Evident's couplant page. A real couplant film has two boundaries and a thickness that interacts with the wavelength, so these numbers show ranking, not screen height. The practical lesson stands: exclude air, and keep the film thin and even.</p>"
+  },
+  {
+   "heading": "Glycerin, gel, paste and water compared",
+   "html": "<p>Glycerin is viscous, has comparatively high impedance and is Evident's general pick for rough surfaces and highly attenuating material, rated to about 90 °C. Evident notes that glycerin left on some metals can cause rust or corrosion and can support mould, so wash it off.</p><p>Gels are water based or glycol based thickened fluids. They cling to vertical faces and are the usual choice for weld scanning. Evident lists its D12 gel for rough surfaces, weld scanning and overhead work, also to about 90 °C.</p><p>Paste covers two things in shop talk: a very thick ready-made compound, and a cellulose powder mixed with water to the thickness wanted. Both hold well on rough or inclined steel. Paste can trap air if slapped on, and it dries into a crust that must be scraped off before painting.</p><p>Water is cheap to supply and easy to remove. It runs, evaporates and corrodes bare steel, so scanners often need an inhibitor that the asset owner has accepted.</p><table><caption>Handling differences</caption><thead><tr><th>Property</th><th>Glycerin</th><th>Gel</th><th>Paste</th></tr></thead><tbody><tr><td>Stays on overhead work</td><td>Poorly</td><td>Well</td><td>Very well</td></tr><tr><td>Fills rough texture</td><td>Well</td><td>Well</td><td>Well if worked in</td></tr><tr><td>Clean-up</td><td>Water rinse needed</td><td>Wipe, then rinse</td><td>Scrape and rinse</td></tr><tr><td>Risk to watch</td><td>Corrosion and mould if left</td><td>Drying under the probe</td><td>Trapped air, crust</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Temperature sets a hard limit",
+   "html": "<p>Measure the surface before choosing. Evident warns that common glycerin, glycol and gel couplants vaporise above about 100 °C. Its high temperature gels are rated far higher, for example the I-2 grade to 675 °C, while the H-2 grade is quoted in the high three hundreds. Read the current data sheet because the published ceiling for a grade is the only one that counts.</p><p>Magnaflux advises never using a couplant above its auto-ignition temperature, and notes that viscosity falls as temperature rises. Evident also cautions against medium and high temperature grades in unventilated spaces.</p><p>Hot gauging needs more than the fluid. Evident gives a guideline for surfaces between about 90 and 425 °C of five seconds of probe contact, ten at most, then at least a minute of air cooling. Use probes and delay lines rated for the heat, and clean baked residue off both faces between readings.</p><p>Also think about what happens next to the metal. A weld awaiting repair, a surface about to be coated and an insulated line being closed up each tolerate residue differently. Rinsing water trapped under insulation is itself a corrosion concern, so dry the area before the jacket goes back.</p>"
+  },
+  {
+   "heading": "Chemistry on stainless, nickel and titanium",
+   "html": "<p>Sulfur, chlorine and fluorine compounds left on some alloys can contribute to cracking or embrittlement, especially if the part is later heated. Codes and customers therefore cap sulfur and halogen content for certain materials. Magnaflux lists sulfur and halogen limits among the specification points to check, and refers to batch certificates.</p><p>Do three things before opening a drum on sensitive alloys.</p><ol><li>Find the limit in the contract, code or site specification, including how it is measured.</li><li>Get a certificate for the batch actually delivered, not a general brochure.</li><li>Record the batch number on the report and remove residue after testing.</li></ol><p>Home-mixed paste and site water rarely come with any certificate. On restricted materials that alone rules them out unless they are analysed.</p>"
+  },
+  {
+   "heading": "Keep the couplant the same from block to part",
+   "html": "<p>Sensitivity is set on a reference block through a film. Change the fluid, and echo height can change. Use the same couplant for calibration and examination, on surfaces of similar finish, and note it on the sheet. Where the part is rougher than the block, the procedure should give a transfer correction measured by comparing back wall or through-transmission echoes.</p><p>Example, illustrative: a back wall echo on the smooth block needs 30 dB to reach the reference height, and the same thickness on the part needs 36 dB. The 6 dB difference means the part echo is about half the amplitude at equal gain, and the transfer correction adds 6 dB. Repeat it after a change of couplant. Block selection is covered in <a href=\"/reviews/calibration-blocks-buying-guide-2026\">the calibration block guide</a>.</p><p>Photograph the screen at calibration and again at the end of the shift on the same block. A matching echo shows that probe, cable and coupling behaviour have held up.</p>"
+  },
+  {
+   "heading": "Surface preparation decides more than the brand",
+   "html": "<p>A technician who changes couplant three times on a bad surface usually needs a scraper, not a fourth bottle. Couplant fills small texture. It does not bridge loose scale, blistered paint, weld spatter or deep pitting under the probe.</p><table><caption>Surface condition and what to do</caption><thead><tr><th>Condition seen</th><th>Effect on the signal</th><th>Action before scanning</th></tr></thead><tbody><tr><td>Loose mill scale</td><td>Entry echo breaks up, readings jump</td><td>Remove scale down to sound material</td></tr><tr><td>Weld spatter</td><td>Probe rocks and loses contact</td><td>Chip and dress the scan zone</td></tr><tr><td>Sound, bonded paint</td><td>Usually transmits, with some loss</td><td>Follow the procedure; allow for coating in thickness mode</td></tr><tr><td>Flaking paint</td><td>Air trapped under the film</td><td>Strip locally, with owner consent</td></tr><tr><td>Pitted surface</td><td>Scatter and uneven film</td><td>Use a thicker couplant or a smaller probe face</td></tr></tbody></table><p>Agree who prepares surfaces before the visit. If the crew must grind, someone has to check that wall thickness is not reduced and that hot work rules permit it.</p>"
+  },
+  {
+   "heading": "Consumption, containers and contamination",
+   "html": "<p>Estimate quantity so the crew does not run dry and improvise with whatever is in the truck.</p><p>Example, illustrative: a scan track 60 mm wide and 20 m long is 1.2 square metres. A film averaging 0.5 mm thick needs 0.6 litre. Waste from drips, rough surfaces and rescans can easily double that, so load about 1.5 litres for the day. At 0.2 mm on a smooth face the same track would need only 0.24 litre before waste.</p><ul><li>Keep the product in its labelled container so grade and batch stay traceable.</li><li>Do not pour leftover gel back after it has touched a steel surface; it carries grit and rust.</li><li>Never thin a certified grade with site water if the certificate matters.</li><li>Check storage temperature limits on the data sheet; thickened fluids can separate or freeze.</li><li>Bring the safety data sheet, and follow it for skin contact and disposal.</li></ul><p>For phased array encoder scans, a pump or spray bottle ahead of the wedge keeps the film continuous. Watch that runoff does not reach electrical fittings or make a walkway slippery.</p>"
+  },
+  {
+   "heading": "Diagnosing coupling faults on the screen",
+   "html": "<p>Screens tell you when the film is failing. Learn the patterns and rescan early.</p><table><caption>Fault patterns</caption><thead><tr><th>What the screen shows</th><th>Likely cause</th><th>Check</th></tr></thead><tbody><tr><td>Entry signal grows wide and stays put with probe lifted</td><td>Normal probe noise, no coupling</td><td>Apply couplant and reseat</td></tr><tr><td>Back wall fades and returns in a regular pattern</td><td>Film drying between strokes or wheel slip</td><td>Add couplant, slow down</td></tr><tr><td>Thickness reading drifts upward on hot metal</td><td>Delay line heating</td><td>Cool, re-zero, shorten contact</td></tr><tr><td>Back wall lost over one patch only</td><td>Poor surface, lamination or inclination</td><td>Prepare surface, then investigate before blaming couplant</td></tr><tr><td>Sticky probe that skips</td><td>Couplant too viscous or dried residue</td><td>Clean face, choose thinner grade</td></tr></tbody></table><p>Do not report a loss of back wall as a defect, or as clear, until coupling has been ruled out.</p>"
+  },
+  {
+   "heading": "A short trial that settles arguments",
+   "html": "<p>When two people disagree about which product to stock, run a timed comparison on the real surface. It costs an afternoon.</p><ol><li>Pick three places: smooth, typical and worst.</li><li>Fix probe, settings and operator.</li><li>Apply each product and record gain needed to bring the back wall to 80 percent screen height.</li><li>Repeat each placement five times and note the spread.</li><li>Hold the probe on a vertical face and time how long the film lasts.</li><li>Clean up and note the time and water needed.</li></ol><table><caption>Example results sheet (figures invented to show the layout)</caption><thead><tr><th>Product</th><th>Gain on typical surface</th><th>Spread of five</th><th>Vertical film life</th></tr></thead><tbody><tr><td>Gel A</td><td>34 dB</td><td>1.5 dB</td><td>4 minutes</td></tr><tr><td>Glycerin B</td><td>33 dB</td><td>2.0 dB</td><td>under 1 minute</td></tr><tr><td>Paste C</td><td>35 dB</td><td>3.0 dB</td><td>over 10 minutes</td></tr></tbody></table><p>In that invented case, glycerin needs the least gain but will not stay on the wall, the gel is the steadiest, and the paste lasts longest at the cost of repeatability. Small gain differences matter less than a steady signal. Keep the sheet with the procedure file so the next buyer does not repeat the debate from memory.</p>"
+  },
+  {
+   "heading": "Application, removal and records",
+   "html": "<ul><li>Remove loose scale, spatter and flaking paint first; couplant cannot bridge them.</li><li>Apply to a strip slightly wider than the probe path so the film does not break mid-scan.</li><li>For phased array encoders, check that wheels do not skid on the wet track.</li><li>Rinse and dry before coating, and follow the coating supplier's cleanliness requirement.</li><li>Write product name, grade and batch on the report.</li></ul><p>Loss of coupling is the commonest silent fault in manual UT. Watch the entry signal or a back wall monitor gate, and rescan any length where it faded. Where a supplier offers a trial, compare two products on your own surface using <a href=\"/guides/ndt-equipment-demo-checklist\">the equipment demonstration checklist</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can engine oil or grease be used as couplant?",
+   "a": "It transmits sound, but it complicates coating and may contain sulfur or other contaminants. Use it only if the procedure and owner allow it."
+  },
+  {
+   "q": "Is gel weaker than glycerin acoustically?",
+   "a": "It depends on the formulation. Manufacturers do not always publish gel impedance, so compare echo height on your block under identical settings."
+  },
+  {
+   "q": "Why does the signal fade on a warm pipe?",
+   "a": "The film is drying or boiling, or the probe is heating. Check surface temperature, change to a rated grade and shorten contact time."
+  },
+  {
+   "q": "Does couplant affect thickness readings?",
+   "a": "A thick film can add a small offset, particularly with single echo methods on rough steel. Echo-to-echo modes reduce that sensitivity."
+  },
+  {
+   "q": "What should be recorded about couplant?",
+   "a": "Trade name, grade, batch, any certificate required for the material, and whether a transfer correction was applied."
+  }
+ ],
+ "related": [
+  "/reviews/calibration-blocks-buying-guide-2026",
+  "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
+  "/ultrasonic",
+  "/guides/rented-ndt-kit-handover-record-reconciliation"
+ ],
+ "references": [
+  {
+   "label": "Evident: ultrasonic couplant application note",
+   "url": "https://ims.evidentscientific.com/en/applications/ultrasonic-couplant"
+  },
+  {
+   "label": "Evident: high temperature ultrasonic testing",
+   "url": "https://ims.evidentscientific.com/en/applications/high-temperature-ultrasonic-testing"
+  },
+  {
+   "label": "Magnaflux: choosing an ultrasonic couplant",
+   "url": "https://magnaflux.com/Magnaflux/Resources/Blogs/Factors-to-Consider-When-Choosing-an-Ultrasonic-Couplant"
+  }
+ ],
+ "queries": [
+  "ultrasonic couplant types",
+  "glycerin vs gel couplant",
+  "high temperature UT couplant"
+ ]
+}

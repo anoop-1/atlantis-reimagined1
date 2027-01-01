@@ -1,0 +1,103 @@
+{
+ "title": "MT and PT Practical Stations for the Classroom",
+ "description": "Set up magnetic particle and penetrant benches: specimen choice, yoke lift check, E165 dwell values, an 80-minute rotation, safety and records.",
+ "h1": "MT and PT practical stations for classroom courses",
+ "summary": "Give each bench a mapped specimen, a written instruction, an equipment check and a score sheet, and keep the two methods apart so residue does not spoil parts. Verify the yoke with a test weight, measure penetrant temperature and dwell, and rotate pairs so penetrant waiting time is used.",
+ "handoff": "A school or employer may need help when no one can characterise its practice specimens or approve the bench procedures, or when students need supervised practical time on real weld geometry.",
+ "sections": [
+  {
+   "heading": "What the stations must let a student prove",
+   "html": "<p>A magnetic particle testing (MT) or liquid penetrant testing (PT) station is useful when a student can run the whole process on a part with a known answer, and an instructor can check both the steps and the result. That needs four things at each bench: a specimen with documented discontinuities, a written instruction, a way to verify the equipment and consumables, and a score sheet.</p><p>This page is for instructors setting up a classroom bay for a group of about eight. It covers layout, checks, timing, cleaning and records. It does not replace the procedure your Level III approves.</p><p>Keep the two methods apart physically. Penetrant residue contaminates magnetic bath and hides indications, and iron particles stain penetrant parts. A shared table is the quickest way to lose a good specimen.</p>"
+  },
+  {
+   "heading": "Choose specimens for the lesson, not for appearance",
+   "html": "<p>Each specimen should teach one point. Record where every discontinuity lies on a drawing that students do not see, with a photograph taken under the correct light after verification.</p><table><caption>Specimen set for a two-method bay</caption><thead><tr><th>Specimen</th><th>Method</th><th>Teaching point</th><th>Common student error</th></tr></thead><tbody><tr><td>Fillet weld with a toe crack</td><td>MT</td><td>Field must cross the crack</td><td>Magnetising in one direction only</td></tr><tr><td>Plate weld with a crack running across the bead</td><td>MT</td><td>Second yoke position at 90 degrees</td><td>Legs placed too far apart</td></tr><tr><td>Machined shaft section with a fine lap</td><td>MT</td><td>Non-relevant indications at section changes</td><td>Calling a keyway a crack</td></tr><tr><td>Austenitic stainless weld</td><td>PT</td><td>Why MT is the wrong method here</td><td>Short dwell on tight cracks</td></tr><tr><td>Aluminium casting with porosity</td><td>PT</td><td>Bleed-out grows with time</td><td>Wiping solvent straight onto the surface</td></tr><tr><td>Non-cracked blank</td><td>Both</td><td>Reporting a clean result with confidence</td><td>Inventing an indication</td></tr></tbody></table><p>Buy or commission cracked specimens with a certificate or map where possible. Home-made cracks from quenching can work for practice but are poor assessment pieces unless a Level III has characterised them. Clean each part the same day it is used, because dried penetrant in a crack can stop the next student seeing anything.</p>"
+  },
+  {
+   "heading": "The magnetic particle bench",
+   "html": "<p>A hand yoke, visible particles in suspension, white contrast paint, a field indicator such as a pie gauge or shim, and a certified test weight cover most classroom work. A fluorescent set-up adds a darkened booth, an ultraviolet lamp and a light meter.</p><p>Start every session with the yoke lift check. A yoke maker's data sheet shows a certified weight of 10 lb (4.5 kg) for alternating current yokes and cites the ASME Boiler and Pressure Vessel Code and ASTM standards E709, E1444 and E3024. Have students lift at the leg spacing they intend to use and write the result in the station log. Direct current yokes use a different weight, so read the requirement in your procedure.</p><ol><li>Check the lift and record it.</li><li>Clean the test area and apply contrast paint thinly if the instruction calls for it.</li><li>Place the legs, check field direction with the indicator, then apply particles while the field is on.</li><li>Stop the particle flow before releasing the current so the indications are not washed away.</li><li>Turn the yoke about 90 degrees and repeat over the same area.</li><li>Record, then clean and demagnetise if the part or instruction requires it.</li></ol><p>Have each student say aloud which discontinuity direction the present yoke position can find. Flux running from leg to leg shows cracks lying roughly across that line and can miss those running along it.</p>"
+  },
+  {
+   "heading": "The penetrant bench and its clocks",
+   "html": "<p>The visible, solvent-removable system in cans is the simplest for classrooms. Add a water-washable fluorescent line only if you have a wash station, drainage arrangements and a proper viewing booth.</p><p>ASTM E165/E165M-23 gives a temperature range for penetrant materials and parts of 40 to 125 degrees Fahrenheit (4 to 52 degrees Celsius) unless the procedure is qualified at the temperature used. Dwell time follows the manufacturer, and its Table 2 gives guide values. Put a surface thermometer and a timer on the bench so these are measured, not assumed.</p><table><caption>Values read in the ASTM E165/E165M-23 preview</caption><thead><tr><th>Step</th><th>Value stated</th><th>How to teach it</th></tr></thead><tbody><tr><td>Part and material temperature</td><td>40 to 125 degrees F</td><td>Record before applying penetrant</td></tr><tr><td>Guide dwell, welds and castings</td><td>5 minutes</td><td>Compare with the can's data sheet and the procedure</td></tr><tr><td>Guide dwell, wrought material laps and cracks</td><td>10 minutes</td><td>Use on forged specimens</td></tr><tr><td>Dwell at 40 to 50 degrees F</td><td>At least 20 minutes</td><td>Discuss cold-shop work</td></tr><tr><td>Developing time</td><td>At least 10 minutes</td><td>Start the clock when developer is dry</td></tr></tbody></table><p>A procedure may demand longer than a guide value. The stricter written instruction wins. Teach removal as a separate skill: wipe with a dry lint-free cloth, then a cloth lightly dampened with remover, and never flood the surface.</p>"
+  },
+  {
+   "heading": "Rotating eight students without idle time",
+   "html": "<p>Penetrant is slow and magnetic particle work is fast, so pair them. The example below uses four pairs and the figures are illustrative. One penetrant run takes 5 minutes precleaning and drying, 10 minutes dwell, 5 minutes removal, 10 minutes developing and 10 minutes interpretation and notes, for 40 minutes. A magnetic particle run on one weld takes about 20 minutes including the lift check.</p><table><caption>Example 80-minute rotation</caption><thead><tr><th>Minutes</th><th>Pairs A and B</th><th>Pairs C and D</th></tr></thead><tbody><tr><td>0 to 40</td><td>PT station, one full run each part</td><td>MT station, two welds per pair</td></tr><tr><td>40 to 80</td><td>MT station, two welds per pair</td><td>PT station, one full run each part</td></tr></tbody></table><p>In 80 minutes every pair completes one penetrant run and inspects two welds magnetically. Use the penetrant dwell for a short written question at the bench, such as why a crack filled with old oil gives no bleed-out. Four rotations fill most of a day and leave time for cleaning.</p>"
+  },
+  {
+   "heading": "Chemicals, light and current",
+   "html": "<p>Read the safety data sheet for every can before the course and keep copies in the bay. Many removers and developers are flammable and give off vapour, so ventilate, keep ignition sources away and remember that an energised yoke is electrical equipment near wet or flammable material. Do not apply flammable sprays while current is flowing near the spot.</p><ul><li>Nitrile gloves and eye protection at both benches.</li><li>Ultraviolet lamps with intact filters; no looking into the beam, and no photochromic lenses during fluorescent viewing.</li><li>Yoke cables inspected for damage, used with protected supply.</li><li>A labelled waste container for solvent cloths and spent cans, emptied under your site's rules.</li></ul><p>Light levels for visible and fluorescent viewing belong in the procedure. Measure them with a calibrated meter at the part, and let students take the reading themselves so the value is more than a line in a manual.</p>"
+  },
+  {
+   "heading": "Scoring the practical and keeping records",
+   "html": "<p>Score process and result separately. A student who finds every flaw while skipping precleaning has not passed the station, because the same habit on a dirty part will hide a crack.</p><table><caption>Example station record fields</caption><thead><tr><th>Field</th><th>MT</th><th>PT</th></tr></thead><tbody><tr><td>Equipment check</td><td>Lift result, indicator direction, lamp reading</td><td>Temperature, lamp or white-light reading</td></tr><tr><td>Consumables</td><td>Particle batch, bath check if used</td><td>Penetrant, remover and developer batch</td></tr><tr><td>Process</td><td>Current type, leg spacing, two directions</td><td>Dwell and developing times</td></tr><tr><td>Result</td><td>Location, length, linear or rounded</td><td>Location, size of bleed-out, linear or rounded</td></tr></tbody></table><p>Retain the sheets with the course file. A certification practical under SNT-TC-1A is set by the employer's written practice, so a classroom score is evidence of training and not a certification result. The <a href=\"/training/mt-pt-training\">magnetic and penetrant training page</a> on this site shows how these benches fit a wider course.</p>"
+  },
+  {
+   "heading": "Lay out the bay so the order of work is obvious",
+   "html": "<p>Students copy the room. If the remover sits nearer than the precleaner, someone will spray it first. Set each bench left to right in process order and label the positions. For penetrant: precleaner, thermometer, penetrant, timer, dry wipes, remover, developer, viewing light, record sheet. For magnetic particle work: surface preparation, contrast paint, field indicator, yoke, particles, light, record sheet.</p><p>Give the penetrant line its own drip area so a part under dwell is not knocked or wiped by a passing sleeve. Tag every part under dwell with the pair's name and the start time. A grease pencil card is enough, and it lets the instructor see at a glance who has cut a dwell short.</p><p>Put the sealed assessment parts in a locked box. Keep the answer map with the instructor, away from the benches.</p>"
+  },
+  {
+   "heading": "Faults worth staging on purpose",
+   "html": "<p>A student learns what a good result looks like from a clean run, and learns judgement from a spoiled one. Once the basic sequence is secure, set faults and ask the pair to find and explain them.</p><table><caption>Staged faults for the two benches</caption><thead><tr><th>Staged fault</th><th>Bench</th><th>What the student should notice</th></tr></thead><tbody><tr><td>Part left oily before penetrant</td><td>PT</td><td>Weak or missing bleed-out on a known crack</td></tr><tr><td>Remover sprayed straight on the part</td><td>PT</td><td>Shallow indications fade or vanish</td></tr><tr><td>Developer applied thickly</td><td>PT</td><td>Fine indications are masked</td></tr><tr><td>Yoke legs lifted off a painted ridge</td><td>MT</td><td>Field indicator response drops</td></tr><tr><td>Only one yoke position used</td><td>MT</td><td>The second mapped crack is not found</td></tr><tr><td>Bath not agitated</td><td>MT</td><td>Too few particles reach the part</td></tr></tbody></table><p>Tell students afterwards that the fault was deliberate and repeat the run correctly on the same part, after cleaning it. The comparison stays with people far longer than a warning on a slide. Never stage a safety fault, such as a missing guard or a damaged cable; discuss those from photographs.</p>"
+  },
+  {
+   "heading": "Photographs, drawings and dimensions",
+   "html": "<p>Require each finding to be sketched with two dimensions from a marked datum and a length. A rounded or linear call follows the definition in the acceptance document the class is using, so hand out that page instead of letting students rely on memory. A photograph is a useful addition, with a scale in the frame and the part number visible, but glare often hides what the eye saw. For fluorescent work, record the lamp and the camera settings if pictures are kept.</p><p>Measure an indication's size from the developer bleed-out at the time your procedure states. Bleed-out spreads, so two students measuring ten minutes apart can report different values from one crack.</p>"
+  },
+  {
+   "heading": "Limits of classroom stations",
+   "html": "<p>Bench parts are clean, well lit and at comfortable height. Field welds may be overhead, painted, hot or rough. Neither method sees a discontinuity that is buried well below the surface: penetrant needs an opening at the surface, and a yoke reaches only a shallow depth below it. Tell students this so that they ask for another method when the concern is internal.</p><p>Add at least one exercise on a rough or coated surface and let students state that a valid inspection needs surface preparation first. Saying the area cannot yet be inspected is a correct answer.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can one yoke serve both a demonstration and student practice?",
+   "a": "Yes for a very small class, but the group will queue. One yoke per pair keeps hands busy and lets the instructor compare technique side by side."
+  },
+  {
+   "q": "How should penetrant specimens be cleaned between groups?",
+   "a": "Remove developer and surface penetrant, then soak or ultrasonically clean in a compatible solvent and dry fully. Check the indication again before using the part for assessment."
+  },
+  {
+   "q": "Is aerosol penetrant acceptable for teaching?",
+   "a": "It is common and convenient. Use it with ventilation, read the safety data sheet and keep one family of materials together rather than mixing brands on a part."
+  },
+  {
+   "q": "Do students need to see fluorescent techniques?",
+   "a": "If their employer uses them, yes, with dark adaptation and ultraviolet measurement included. Otherwise a short demonstration explains the difference without building a second bay."
+  },
+  {
+   "q": "What should a student do when the field indicator shows nothing?",
+   "a": "Stop and check contact, leg spacing, current and orientation before inspecting. Particles applied without an adequate field give a clean-looking part that proves nothing."
+  }
+ ],
+ "related": [
+  "/training/mt-pt-training",
+  "/curriculum/eye-exam-jaeger-near-vision-ndt-acceptance",
+  "/curriculum/designing-a-level-ii-ut-course-syllabus",
+  "/curriculum"
+ ],
+ "references": [
+  {
+   "label": "ASTM E165/E165M-23 preview: liquid penetrant testing for general industry",
+   "url": "https://cdn.standards.iteh.ai/samples/115849/632fddac78d1498bbe12483841f3f32b/ASTM-E165-E165M-23.pdf"
+  },
+  {
+   "label": "Magnaflux: yoke test weight product data sheet",
+   "url": "https://www.magnaflux.com/Files/Product-Data-Sheets/Accessories/Yoke-Test-Weight_Product-Data-Sheet_English.pdf"
+  },
+  {
+   "label": "ASNT: 10 key \"shalls\" of SNT-TC-1A",
+   "url": "https://www.asnt.org/standards-publications/blog/10-key-shalls-of-snt-tc-1a"
+  }
+ ],
+ "queries": [
+  "magnetic particle practical training station setup",
+  "penetrant testing classroom practical",
+  "yoke lift test 10 lb training"
+ ],
+ "site": "ndt-training-academy",
+ "path": "/curriculum/mt-and-pt-practical-stations-for-classroom-courses",
+ "offer": "training"
+}
