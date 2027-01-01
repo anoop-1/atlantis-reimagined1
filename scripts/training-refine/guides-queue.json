@@ -2762,6 +2762,194 @@
    ],
    "nas410": false,
    "state": "new"
+  },
+  {
+   "slug": "crane-and-lifting-equipment-ndt-training",
+   "cluster": "programs",
+   "working_title": "NDT training for crane, hook and lifting equipment inspection",
+   "queries": [
+    "crane hook inspection training",
+    "lifting equipment ndt",
+    "crane ndt inspector"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: MT and UT of hooks, sheaves and welds; who the qualified person is under the owner's program vs the NDT technician; standards named only if read.",
+   "owners": [
+    "/magnetic-particle-inspection-lifting-equipment",
+    "/training-guides/mt-yoke-vs-prods-field-technique"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "rail-axle-and-track-ut-training",
+   "cluster": "methods",
+   "working_title": "Rail axle and track ultrasonic testing: what trainees practise",
+   "queries": [
+    "rail axle ultrasonic testing training",
+    "rail flaw detection training",
+    "rail ndt technician"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: angle probes on rail and axles, typical flaw types, probe choice, records; no operator qualification claims unless read.",
+   "owners": [
+    "/rail-ndt-training",
+    "/training-guides/ut-angle-beam-skills-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "mining-equipment-ndt-technician-training",
+   "cluster": "programs",
+   "working_title": "NDT training for mining equipment maintenance crews",
+   "queries": [
+    "mining equipment ndt training",
+    "mine maintenance ndt",
+    "haul truck ndt"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: UT and MT on booms, frames, pins and wheels; MSHA context only where read; employer certification.",
+   "owners": [
+    "/corporate-ndt-training",
+    "/training-guides/starting-an-ndt-department"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "hydrogen-service-equipment-inspection-training",
+   "cluster": "methods",
+   "working_title": "Inspecting equipment in hydrogen service: what NDT trainees need to know",
+   "queries": [
+    "hydrogen service inspection training",
+    "hydrogen damage ut",
+    "htha inspection training"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: damage types (HTHA, cracking) and why detection needs specialist methods; API RP 941 named only if read; no fitness-for-service.",
+   "owners": [
+    "/training-guides/paut-training-path",
+    "/training-guides/tofd-training-path"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "hardness-testing-training-for-ndt-technicians",
+   "cluster": "methods",
+   "working_title": "Field hardness testing for NDT technicians: portable methods and records",
+   "queries": [
+    "hardness testing training",
+    "portable hardness testing",
+    "hardness test weld training"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: rebound, UCI and contact impedance methods, surface prep, verification blocks, conversion limits; values only if read.",
+   "owners": [
+    "/training-guides/pmi-xrf-operator-training",
+    "/training-guides/ut-reference-blocks-for-trainees"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "paut-data-interpretation-training",
+   "cluster": "methods",
+   "working_title": "Reading PAUT data: S-scans, geometry echoes and indication calls",
+   "queries": [
+    "paut data interpretation",
+    "s-scan interpretation training",
+    "paut analysis training"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: reading S, B and C views, root and cap geometry, sizing approaches in general; the practical simulator has no sizing or TCG.",
+   "owners": [
+    "/training-guides/paut-setup-and-calibration-training",
+    "/training-guides/paut-practical-exam-scan-plans",
+    "/training-guides/ut-a-b-c-scan-presentations-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "tofd-data-interpretation-training",
+   "cluster": "methods",
+   "working_title": "Reading TOFD images: lateral wave, back wall and flaw signatures",
+   "queries": [
+    "tofd data interpretation",
+    "tofd image interpretation training",
+    "tofd analysis"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: grey scale B-scan signatures, dead zones, depth calculation from first principles with a worked example.",
+   "owners": [
+    "/training-guides/tofd-training-path",
+    "/tools/tofd-calculator"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "pwht-and-delayed-cracking-inspection-training",
+   "cluster": "methods",
+   "working_title": "Inspection timing around welding and heat treatment: delayed cracking for NDT trainees",
+   "queries": [
+    "pwht inspection timing",
+    "delayed hydrogen cracking inspection",
+    "weld inspection after pwht"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: why codes set when to examine, what a trainee records; hold times only if read for a named edition.",
+   "owners": [
+    "/training-guides/pressure-vessel-fabrication-ndt-training",
+    "/training-guides/weld-discontinuity-recognition-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "stainless-and-hygienic-weld-inspection-training",
+   "cluster": "programs",
+   "working_title": "Visual and penetrant inspection of stainless process welds",
+   "queries": [
+    "sanitary weld inspection training",
+    "stainless weld inspection",
+    "hygienic weld visual inspection"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: VT, borescope and PT on stainless tube welds, low-halogen consumables; ASME BPE named only if read.",
+   "owners": [
+    "/training-guides/remote-visual-inspection-training",
+    "/penetrant-testing-stainless-steel"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "digester-and-pulp-mill-inspection-training",
+   "cluster": "programs",
+   "working_title": "NDT in pulp and paper mills: what technicians learn about digesters and recovery boilers",
+   "queries": [
+    "pulp mill ndt",
+    "digester inspection training",
+    "recovery boiler inspection training"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: UT thickness, WFMT, VT on digesters and boilers; industry guidelines named only if read.",
+   "owners": [
+    "/training-guides/boiler-tube-ut-inspection-training",
+    "/training-guides/fluorescent-mt-pt-uv-a-inspection-training"
+   ],
+   "nas410": false,
+   "state": "new"
+  },
+  {
+   "slug": "bond-testing-training-for-composites",
+   "cluster": "methods",
+   "working_title": "Bond testing and tap testing: training for composite and bonded structure checks",
+   "queries": [
+    "bond testing training",
+    "tap test composite",
+    "bond tester training"
+   ],
+   "angle": "Data: owner direction 2026-12-31 (industry and method technical topics) + check-topic 2027-01-02; newest reports/training-queries file is 2026-12-15. Search competitor pages before writing. Angle: resonance, pitch-catch, MIA in general, reference standards; no airworthiness sign-off.",
+   "owners": [
+    "/training-guides/composite-ndt-training",
+    "/aerospace-ndt-training"
+   ],
+   "nas410": false,
+   "state": "new"
   }
  ]
 }

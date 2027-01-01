@@ -969,5 +969,25 @@
   "https://www.ndt.org/vendor.asp?ObjectID=8302",
   "https://www.ccp.edu/nondestructive-testing",
   "https://www.pct.edu/academics/et/non-destructive-testing"
+ ],
+ "/ndt-training-hawaii": [
+  "https://www.honolulu.hawaii.edu/post/program/weld/",
+  "https://hawaii.hawaii.edu/mwim",
+  "https://www.honolulu.hawaii.edu/apprenticeship",
+  "https://www.cptc.edu/ndt",
+  "https://www.nrc.gov/agreement-states/hawaii"
+ ],
+ "/ndt-training-richmond": [
+  "https://courses.vccs.edu/colleges/brightpoint/courses/WEL-Welding",
+  "https://courses.vccs.edu/colleges/reynolds/courses/WEL-Welding",
+  "https://courses.vccs.edu/colleges/cvcc/courses/IND105-NondestructiveInspectionNDIandTesting",
+  "https://cpcc.edu/programs/nondestructive-examination-technology"
+ ],
+ "/ndt-training-newport-news": [
+  "https://www.as.edu/non-destructive-tester/",
+  "https://as.edu/admissions-requirements",
+  "https://www.vpcc.edu/workforce-development/workforce-programs/american-welding-society-information/",
+  "https://vpcc.edu/Programs/programs-of-study/programs/Welding-Training-Workforce-Credential.html",
+  "https://cpcc.edu/programs/nondestructive-examination-technology"
  ]
 }
