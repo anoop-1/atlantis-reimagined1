@@ -24,3 +24,5 @@ const nextConfig = {
 };
 
 module.exports = nextConfig;
+
+// Redeploy 2027-01-01: the 31 December release did not build (Vercel daily limit).
