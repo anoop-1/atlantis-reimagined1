@@ -1,0 +1,112 @@
+{
+ "site": "ndt-standards-library",
+ "path": "/library/european-pressure-equipment-directive-ped-ndt-rules",
+ "title": "PED NDT Rules: Personnel, Testing Extent and Records",
+ "description": "What the Pressure Equipment Directive 2014/68/EU asks of NDT: categories, third-party approval of testers, joint coefficients, proof test and file records.",
+ "h1": "NDT under the European Pressure Equipment Directive, in plain words",
+ "summary": "The Pressure Equipment Directive requires suitably qualified people to examine permanent joints, and for categories III and IV those people must be approved by a third-party organisation recognised by a Member State. It caps design joint coefficients according to testing done. Methods and acceptance levels come from harmonised standards or the chosen design code.",
+ "offer": "consulting",
+ "handoff": "Manufacturers entering the European market often need help mapping an existing NDT system to the directive. A consultant can check classification inputs, procedures, personnel approvals and the inspection plan before the notified body reviews them.",
+ "sections": [
+  {
+   "heading": "What the directive asks of NDT",
+   "html": "<p>The Pressure Equipment Directive (PED), 2014/68/EU, does not give scan plans or acceptance tables. It sets essential safety requirements in law. For NDT, the key points are that permanent joints are examined by suitably qualified personnel, that for the higher hazard categories those personnel are approved by a recognised third party, and that the joint coefficient used in design cannot exceed limits tied to the amount of testing. The detail of method and acceptance usually comes from a design code or harmonised standard.</p><p>This page is written for a manufacturer's quality or NDT lead preparing to place equipment on the European Union market, and for buyers checking a supplier's file. CE marking is the manufacturer's declaration that the product meets the applicable law.</p>"
+  },
+  {
+   "heading": "Find the category before planning inspection",
+   "html": "<p>The directive classifies equipment into categories I to IV using pressure, volume or nominal size, the state of the contents and whether the fluid is in the more hazardous group. Annex II holds the charts. Low-hazard items below the category thresholds are made to sound engineering practice and are not CE marked under the directive.</p><p>The category selects the conformity assessment modules, which set how far a notified body is involved. Category I allows Module A, the manufacturer's own internal control. Higher categories bring in modules with external assessment. Safety accessories are generally placed in category IV.</p><p>Do the classification first and record the chart used, the design pressure, the volume or size and the fluid group. A wrong category carries through to the personnel approvals, the marking and the declaration.</p><table><caption>How category affects NDT paperwork</caption><thead><tr><th>Category</th><th>Permanent joint procedures and welders</th><th>NDT personnel approval</th></tr></thead><tbody><tr><td>I</td><td>Suitably qualified; follow the design code</td><td>Suitably qualified</td></tr><tr><td>II</td><td>Approved by a competent third party</td><td>Suitably qualified</td></tr><tr><td>III</td><td>Approved by a competent third party</td><td>Approved by a recognised third-party organisation</td></tr><tr><td>IV</td><td>Approved by a competent third party</td><td>Approved by a recognised third-party organisation</td></tr></tbody></table><p>The competent third party for joining may be a notified body or a recognised third-party organisation. For NDT of permanent joints in categories III and IV, Annex I point 3.1.3 names a third-party organisation recognised by a Member State.</p>"
+  },
+  {
+   "heading": "NDT personnel: what approval means in practice",
+   "html": "<p>A certificate to EN ISO 9712 is a common starting point, but a certificate alone does not always satisfy point 3.1.3 for category III and IV work. The technician's approval must come from a recognised third-party organisation for that purpose. Recognised organisations are listed in the European Commission's notified and recognised bodies database.</p><p>Employer-based certification under ASNT SNT-TC-1A is not by itself a third-party approval under the directive. A non-European manufacturer whose technicians hold only employer certificates should arrange approval early, allowing time for examinations or review.</p><ul><li>Method and sector on the certificate match the product form</li><li>Approval issued by a body recognised for the PED, not only for certification in general</li><li>Validity covers every date of examination</li><li>Vision test and continued-activity evidence are on file</li><li>The approval number appears on, or can be traced from, the report</li></ul>"
+  },
+  {
+   "heading": "Joint coefficient and testing extent",
+   "html": "<p>Annex I section 7 gives quantitative requirements that apply as a general rule to certain equipment. Point 7.2 caps the joint coefficient for welded joints: 1 for joints with destructive and non-destructive testing confirming the whole series is free of significant defects, 0.85 for random non-destructive testing, and 0.7 for joints given visual inspection only.</p><p><strong>Example (illustrative).</strong> Suppose a designer's code calculates a minimum shell thickness of 10.0 mm with a coefficient of 1. Treating thickness as inversely proportional to the coefficient, which is a simplification of most shell formulae, 0.85 gives about 10.0 / 0.85 = 11.8 mm and 0.7 gives about 10.0 / 0.7 = 14.3 mm. The real formula in the design code should be used for the design.</p><p>The coefficient therefore fixes a promise about inspection. If the drawing uses 1 and the shop examines only a sample, the calculation is no longer valid. Put the coefficient and the matching testing extent side by side on the inspection plan.</p>"
+  },
+  {
+   "heading": "Where methods and acceptance levels come from",
+   "html": "<p>Harmonised European standards, once their references are published in the Official Journal, give presumption of conformity with the essential requirements they cover, as listed in their Annex ZA. For unfired pressure vessels that is typically the EN 13445 series, with inspection in Part 5, and for metallic industrial piping the EN 13480 series, also with inspection in Part 5.</p><p>A manufacturer may use another code, including ASME, but then has to show how each essential requirement is met. Points such as personnel approval, material traceability and the test pressure need specific attention because the other code was not written around them.</p><p>CEN guidance on welding clauses notes that committees often claim support for point 3.1.3 in product standards, and that a referenced standard must be properly cited before it can be relied on in that way. Check the Annex ZA of the edition in use, not a secondhand summary.</p><table><caption>Typical method standards called up by European product standards</caption><thead><tr><th>Task</th><th>Standard family</th><th>What it settles</th></tr></thead><tbody><tr><td>Ultrasonic weld testing</td><td>EN ISO 17640</td><td>Techniques and testing levels</td></tr><tr><td>Phased array weld testing</td><td>EN ISO 13588 and EN ISO 19285</td><td>Technique, then acceptance</td></tr><tr><td>Radiography of welds</td><td>EN ISO 17636</td><td>Image technique</td></tr><tr><td>Surface examination</td><td>EN ISO 17638 (MT), EN ISO 3452 (PT)</td><td>Method practice</td></tr><tr><td>Imperfection quality levels</td><td>EN ISO 5817</td><td>What the quality level allows</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Final assessment and proof test",
+   "html": "<p>Annex I point 3.2 requires a final inspection, visual and by documents, and point 3.2.2 requires a test of pressure containment, normally hydrostatic. Where section 7.4 applies, the hydrostatic test pressure is at least the greater of the load corresponding to maximum service multiplied by 1.25, or the maximum allowable pressure multiplied by 1.43.</p><p><strong>Example.</strong> For a maximum allowable pressure of 10 bar, 10 x 1.43 = 14.3 bar. If the service loading term came to 13.0 bar equivalent after temperature correction, the 14.3 bar figure would govern. Use the exact wording of the directive for the loading term.</p><p>Agree which examinations happen before the test and whether any surface checks follow it. Keep the NDT reports ready for the final assessment, because a missing report stops the file even when the weld is acceptable.</p>"
+  },
+  {
+   "heading": "The technical file an auditor will open",
+   "html": "<p>A file that answers these questions usually passes review smoothly:</p><ol><li>Classification, with the chart and inputs used.</li><li>Module selected and notified body identity where one is involved.</li><li>Design calculations showing the joint coefficient.</li><li>Inspection plan showing method, extent and acceptance standard per joint.</li><li>Welding procedure and welder approvals.</li><li>NDT personnel certificates and, for categories III and IV, third-party approvals.</li><li>Reports traceable to a weld map, including repairs.</li><li>Proof test record and the declaration of conformity.</li></ol><p>Write reports in a language the notified body accepts and make each one self-explanatory: item, joint, procedure revision, equipment, extent, result, name and approval reference. Keep a note of the standard editions used, since an edition can be replaced between quotation and shipment.</p>"
+  },
+  {
+   "heading": "Checking a supplier's file as a buyer",
+   "html": "<p>A buyer rarely witnesses NDT but can test whether the paperwork holds together. The case below is invented. A European plant orders a category III heat exchanger from a fabricator outside the Union. The shipment arrives with a declaration of conformity, a data book and a stack of ultrasonic reports.</p><p>The buyer picks one longitudinal seam on the weld map and follows it. The report names a technician; the certificate shows ultrasonic level 2; no third-party approval for the directive is in the file. The calculation uses a joint coefficient of 1, yet two nozzle welds show no volumetric record. Both points go back to the manufacturer as questions before installation, not after.</p><table><caption>A one-joint trace test</caption><thead><tr><th>Step</th><th>Evidence expected</th><th>Warning sign</th></tr></thead><tbody><tr><td>Find the joint on the weld map</td><td>Unique number</td><td>Reports use different numbering</td></tr><tr><td>Open the welding record</td><td>Approved procedure and welder</td><td>Approval issued after welding</td></tr><tr><td>Open the NDT report</td><td>Method, extent, acceptance standard</td><td>No standard or level stated</td></tr><tr><td>Check the technician</td><td>Certificate and third-party approval</td><td>Approval missing or expired</td></tr><tr><td>Compare with calculation</td><td>Extent matches joint coefficient</td><td>Sample testing with coefficient 1</td></tr></tbody></table><p>One traced joint takes under an hour and tells more about a supplier's control than reading every certificate. If it fails, trace two more before deciding whether the fault is a single lapse or the way the shop works.</p>"
+  },
+  {
+   "heading": "Planning approvals around the delivery date",
+   "html": "<p>Third-party approval of procedures, welders and NDT personnel takes calendar time. Start it when the order is placed. List each person who will examine permanent joints, the method, the certificate held and the body approached for approval. Include a second person for each method so that illness or leave does not stop the job.</p><p>Subcontracted testing houses need the same check. Ask for their approvals by name before awarding the work, confirm the scope covers the product material and thickness, and require that reports carry the approval reference. The manufacturer stays responsible for the equipment even when another company holds the probe.</p>"
+  },
+  {
+   "heading": "Handling indications and repairs under the directive",
+   "html": "<p>When an indication fails the acceptance standard, record it before anything is ground out: position, size, method and the clause it breaks. The repair is a permanent joining operation, so it needs an approved procedure and an approved welder in the categories where approval applies. Re-examine the repaired length with the same method, extended to cover both ends of the excavation.</p><p>If a random sample finds a rejectable flaw, the design code or standard normally requires further testing of related welds. Apply that rule as written and record which extra joints were chosen and why. A repair that leaves the calculated coefficient unsupported, because the extended sample keeps failing, is a design and quality problem for the manufacturer to resolve with its notified body, not a line to close on a report.</p>"
+  },
+  {
+   "heading": "Common misunderstandings",
+   "html": "<table><caption>Statements worth correcting</caption><thead><tr><th>Statement heard</th><th>What is more accurate</th></tr></thead><tbody><tr><td>PED tells us how much UT to do</td><td>It caps design coefficients and demands adequate testing; the design code sets extents</td></tr><tr><td>Our Level III approval covers it</td><td>Categories III and IV need third-party approval of personnel for NDT of permanent joints</td></tr><tr><td>Every pressure item needs a notified body</td><td>Category I uses internal control and some items sit below CE marking</td></tr><tr><td>ASME stamp means PED compliant</td><td>The ASME work may help, but essential requirements must still be shown</td></tr></tbody></table><p>The United Kingdom runs its own regulations derived from the earlier text, the Pressure Equipment (Safety) Regulations 2016. A product for Great Britain should be checked against current UK guidance rather than assumed to follow the European route in every detail.</p><p>Repairs and modifications of equipment already in service are largely matters for national in-service rules, not for the directive, which concerns placing on the market.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is EN ISO 9712 certification enough for category III and IV vessels?",
+   "a": "Not necessarily. The directive calls for approval by a recognised third-party organisation. Many certification holders obtain that approval in addition to their certificate."
+  },
+  {
+   "q": "Can ASME Section V procedures be used on a PED job?",
+   "a": "They can be part of a route that shows the essential requirements are met, but the manufacturer must justify it and the notified body may ask for evidence. Harmonised standards give a simpler path."
+  },
+  {
+   "q": "Does the directive specify radiography or ultrasonics?",
+   "a": "No method is named in the essential requirements. The design code, harmonised standard and inspection plan select the method suited to the material and joint."
+  },
+  {
+   "q": "What joint coefficient applies with random testing?",
+   "a": "Where point 7.2 applies, the ceiling for joints subject to random non-destructive testing is 0.85. The design code may set further conditions."
+  },
+  {
+   "q": "Who signs the declaration of conformity?",
+   "a": "The manufacturer draws up and signs it and takes responsibility for compliance, including when a notified body has assessed the equipment or the quality system."
+  },
+  {
+   "q": "Does the directive cover equipment already in operation?",
+   "a": "Its focus is design, manufacture and conformity assessment before placing on the market or putting into service. In-service inspection follows national law."
+  }
+ ],
+ "related": [
+  "/library/asme-section-viii-div-2-vs-div-1-ndt-comparison",
+  "/library/iso-17640-vs-en-iso-17640-piping-paut",
+  "/international",
+  "/guides/written-practice-procedure-acceptance"
+ ],
+ "references": [
+  {
+   "label": "Directive 2014/68/EU annexes (legislation.gov.uk copy)",
+   "url": "https://legislation.gov.uk/eudr/2014/68/annexes/data.pdf"
+  },
+  {
+   "label": "Directive 2014/68/EU (EUR-Lex)",
+   "url": "https://eur-lex.europa.eu/eli/dir/2014/68/oj/eng"
+  },
+  {
+   "label": "CEN guidelines on welding clauses and the PED",
+   "url": "https://www.cencenelec.eu/media/CEN-CENELEC/Areas%20of%20Work/CEN%20sectors/Mechanical%20and%20Machines/Intro/cen-pe-an_n338_guidelinesonweldingclauses_ver3.pdf"
+  },
+  {
+   "label": "Pressure Equipment (Safety) Regulations 2016, Schedule 2, paragraph 22",
+   "url": "https://legislation.gov.uk/uksi/2016/1105/schedule/2/paragraph/22/data.pdf"
+  }
+ ],
+ "queries": [
+  "ped ndt requirements",
+  "pressure equipment directive ndt personnel approval",
+  "ped joint coefficient testing"
+ ],
+ "reviewed": "2027-01-02"
+}
