@@ -1,0 +1,104 @@
+{
+ "site": "ndt-equipment-reviews",
+ "path": "/reviews/calibration-blocks-buying-guide-2026",
+ "title": "UT Calibration Blocks: How to Choose and Order",
+ "description": "Choose ultrasonic calibration blocks by job: distance, angle, sensitivity, thickness or phased array. Includes order wording and receipt checks.",
+ "h1": "Choosing ultrasonic calibration and reference blocks",
+ "summary": "Buy blocks from the procedures outward. Most shops need a standard block for distance and beam angle, a sensitivity block that matches the parts inspected, and step blocks for thickness work. Phased array adds its own block. Material, thickness and reflector type matter more than the brand on the case.",
+ "offer": "inspection",
+ "handoff": "Outside help is useful when a procedure calls for a reference block that nobody on site can specify from the governing code, or when a Level III has to approve a substitute block.",
+ "sections": [
+  {
+   "heading": "Start from the procedure, not the catalogue",
+   "html": "<p>This guide is for the person who signs the purchase request for an ultrasonic testing (UT) group. The safe order of work is simple. Read each written procedure, list every block it names, then buy that list. A block that no procedure calls for sits on a shelf. A missing one stops a job.</p><p>Ultrasonic blocks do three different things, and buyers often mix them up. A standardisation block checks the instrument and probe: time base, beam exit point, refracted angle and resolution. A sensitivity block, often called a basic calibration or reference block, sets the gain against a known reflector in material like the part. A step block sets zero and velocity for thickness gauging.</p><table><caption>Which block answers which question</caption><thead><tr><th>Question on the job</th><th>Block family</th><th>What it cannot tell you</th></tr></thead><tbody><tr><td>Is the screen distance right and where does the beam leave the wedge?</td><td>IIW type (ISO 2400 block No. 1 is the common reference)</td><td>Whether your sensitivity suits the part</td></tr><tr><td>Can a small angle probe be set up in the field?</td><td>Small block such as ISO 7963 block No. 2 or a miniature angle beam block</td><td>Fine resolution or linearity</td></tr><tr><td>What echo height should count at this depth?</td><td>Procedure-specific block with drilled holes or notches</td><td>Anything about a different alloy or thickness range</td></tr><tr><td>Is the wall reading true?</td><td>Step block in the same alloy</td><td>Behaviour on a pitted or coated surface</td></tr><tr><td>Are the array elements and delay laws working?</td><td>ISO 19675 type phased array block</td><td>Acceptance of any indication</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Read the reflector before you read the price list",
+   "html": "<p>The reflector machined into a block decides what the echo means. A side-drilled hole (SDH) is a hole running parallel to the scan surface. It reflects the same way from any beam angle, which makes it convenient for building a distance amplitude correction (DAC) curve or time corrected gain (TCG) set-up. A flat-bottom hole (FBH) is a disc facing the beam and is mostly used with straight beams. A notch is a surface slot that imitates a crack open to the inside or outside face, and it is the usual reference for pipe and thin plate.</p><table><caption>Reflector types compared</caption><thead><tr><th>Reflector</th><th>Good for</th><th>Watch for</th></tr></thead><tbody><tr><td>Side-drilled hole</td><td>Angle beam DAC and TCG at several depths</td><td>Hole position must let each leg of the beam reach it cleanly</td></tr><tr><td>Flat-bottom hole</td><td>Straight beam sensitivity on plate, bar and forgings</td><td>A tilted probe or hole bottom changes amplitude sharply</td></tr><tr><td>Surface notch</td><td>Surface-breaking flaws and thin sections</td><td>Depth tolerance and orientation must be certified</td></tr><tr><td>Radius</td><td>Range setting with angle probes</td><td>Not a sensitivity reference by itself</td></tr></tbody></table><p>Hole sizes, notch depths and block thickness ranges come from the governing code or specification, not from habit. ASME Section V Article 4, ASTM E164 and the product standards each set their own rules. Copy the drawing requirement into the order.</p>"
+  },
+  {
+   "heading": "Material match, with the arithmetic",
+   "html": "<p>Sound speed differs between alloys, and a block in the wrong material carries that difference into every reading. Published longitudinal velocities are close to 5920 metres per second for carbon steel and about 5740 for some austenitic stainless grades. Treat these as typical values and verify your own material.</p><p>Example, with illustrative figures. A gauge is set on carbon steel at 5920 m/s and then used on stainless at 5740 m/s without resetting. The true wall is 10.00 mm. The gauge measures time, then multiplies by the speed it was told. The display reads 10.00 multiplied by 5920 divided by 5740, which is 10.31 mm. The error is about three percent and it reads thick, which is the unsafe direction for a corrosion survey.</p><p>Angle beams move too. Take a wedge velocity of 2337 m/s and a wedge cut to give 60 degrees in steel with a shear velocity of 3230 m/s. The incident angle is then about 38.8 degrees. Put the same wedge on a material with a shear velocity of 3120 m/s and Snell's law gives a refracted angle of about 56.8 degrees. A defect plotted at 60 degrees would be placed at the wrong depth and offset.</p><ul><li>Ask for the block in the same material specification or material group as the part, as the procedure defines it.</li><li>State the heat treatment and product form, such as plate, pipe or forging.</li><li>Curved parts usually need a curved block within the range the code allows.</li><li>Surface finish should resemble the scanning surface, or the procedure should include a transfer correction.</li></ul>"
+  },
+  {
+   "heading": "Temperature belongs in the block plan",
+   "html": "<p>Steel slows as it warms. Evident's high temperature guidance gives a rule of thumb of about one percent per 55 °C of rise, with the exact value depending on alloy. Store the step block near the parts it serves, or let both settle to a similar temperature before zeroing. For hot piping, set velocity on a sample of the same material at the working temperature, or apply a documented correction.</p><p>Code procedures also limit how far the block temperature may differ from the part during examination. Look up that limit in the edition you work to and record both temperatures on the sheet.</p>"
+  },
+  {
+   "heading": "Phased array needs a little more",
+   "html": "<p>A phased array (PAUT) unit fires many elements with timed delays. A block for it has to confirm things a single crystal never raises: that each element responds, that sensitivity is even across the sector, and that the wedge delay is right at every angle. ISO 19675 specifies the dimensions, material and manufacture of a steel calibration block for this technique. BSI lists BS EN ISO 19675:2024 as the current edition.</p><p>A standard block does not replace the procedure block. Keep both on the order. If the work is on a thick weld, check that the block offers holes deep enough to cover the whole search depth. For probe choices that drive block thickness, see <a href=\"/reviews/phased-array-probe-buying-guide-frequency-and-aperture\">the phased array probe guide</a>.</p>"
+  },
+  {
+   "heading": "Wording for the purchase order",
+   "html": "<p>Most disputes over a new block start with a vague line such as \"one calibration block, steel\". Put the facts in the order so the supplier can quote the right thing and the inspector can reject the wrong one.</p><table><caption>Fields to state on every block order</caption><thead><tr><th>Field</th><th>Example entry (illustrative)</th></tr></thead><tbody><tr><td>Standard and drawing</td><td>Procedure UT-07 rev 2, block drawing B-3</td></tr><tr><td>Material</td><td>Carbon steel plate, same material group as the vessel shell</td></tr><tr><td>Thickness and curvature</td><td>38 mm flat</td></tr><tr><td>Reflectors</td><td>Side-drilled holes at quarter, half and three-quarter depth, sizes per the drawing</td></tr><tr><td>Documents wanted</td><td>Material certificate and dimensional report with serial number</td></tr><tr><td>Marking</td><td>Permanent serial, material and standard stamped clear of scan surfaces</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Receipt inspection and care",
+   "html": "<p>Check a new block before it enters service. This takes under an hour and protects every reading that follows.</p><ol><li>Match the serial number on the block to both certificates.</li><li>Measure overall thickness and width with a calibrated caliper or micrometer.</li><li>Check hole positions with pins and a height gauge, or send the block to a dimensional laboratory if the drawing tolerance is tight.</li><li>Scan the block and look for unexpected echoes from laminations or inclusions.</li><li>Record a baseline screen capture for each reflector with the probe and settings noted.</li></ol><p>In service, dry steel blocks after use, oil them lightly and plug drilled holes so couplant does not pool inside. Never grind a scratched scanning face without re-certifying the block. A hired kit should arrive with its blocks listed by serial; the <a href=\"/guides/rented-ndt-kit-handover-record-reconciliation\">rental handover reconciliation guide</a> shows how to close that loop.</p>"
+  },
+  {
+   "heading": "Substitutes, transfer corrections and borrowed blocks",
+   "html": "<p>Sooner or later the exact block is not available. A technician is on a platform with a 22 mm reference block and a 25 mm part, or a client hands over a block of unknown origin and asks for it to be used. Treat each case as a written technical question, not a shrug.</p><p>First, ask what the block is being used to establish. A range setting survives a thickness difference far better than a sensitivity setting does. Second, ask what the code says about the permitted difference in thickness, curvature and material. Third, decide whether a transfer correction can close the gap. That correction is a measured comparison of signal between block and part, and it accounts for surface and attenuation, not for a wrong reflector.</p><table><caption>Judging a proposed substitute</caption><thead><tr><th>What differs</th><th>Likely effect</th><th>Reasonable response</th></tr></thead><tbody><tr><td>Surface finish only</td><td>Less energy into the part</td><td>Measure and apply a transfer correction</td></tr><tr><td>Curvature, block flat and part round</td><td>Contact and beam spread change</td><td>Obtain a curved block if outside the code range</td></tr><tr><td>Alloy group</td><td>Velocity and attenuation change</td><td>Do not use for sensitivity; get the right material</td></tr><tr><td>Reflector type, notch for drilled hole</td><td>A different reference level altogether</td><td>Needs procedure change and approval</td></tr><tr><td>No serial or certificate</td><td>Nothing can be traced</td><td>Use for practice only</td></tr></tbody></table><p>Label practice blocks clearly and store them apart. A surprising number of field errors start with an offcut that looked official.</p>"
+  },
+  {
+   "heading": "Keeping the block register",
+   "html": "<p>A register is the cheapest part of the system and the first thing an auditor or client asks to see. One line per block is enough: serial number, material, thickness, reflectors, certificate references, owner, location, last check and condition. Add a photograph of each scanning face so later damage is obvious.</p><table><caption>Example register lines (illustrative)</caption><thead><tr><th>Serial</th><th>Block</th><th>Checked</th><th>Note</th></tr></thead><tbody><tr><td>CB-014</td><td>38 mm plate, three drilled holes</td><td>March</td><td>Light surface rust removed, echoes unchanged</td></tr><tr><td>CB-021</td><td>Five step carbon steel</td><td>March</td><td>Smallest step worn; measured and updated</td></tr><tr><td>CB-030</td><td>Notched pipe segment</td><td>Not yet</td><td>Quarantined: certificate missing</td></tr></tbody></table><p>Tie the register to the calibration sheets by serial number. If a block later proves wrong, that link tells you which reports used it and which parts may need a second look. Decide in advance who reviews that list and how the client is told.</p>"
+  },
+  {
+   "heading": "Curved parts: when a flat block is not enough",
+   "html": "<p>Pipe and vessel work raises a geometry question that plate work never does. A flat wedge on a curved surface touches along a line or at two edges, so the beam leaves at a slightly different place and angle, and some energy never enters. A flat block hides this, because on the block the contact is perfect.</p><p>Decide at the quoting stage which diameters the group will examine. List them, then let the code rule group them into the fewest reference blocks and wedge contours it permits.</p><p>Example, illustrative: a 30 mm wide flat wedge placed across a pipe of 200 mm outside diameter leaves a gap at each edge of about 100 minus the square root of 100 squared less 15 squared, which is 1.1 mm. On a 600 mm diameter the same sum gives about 0.4 mm. The first clearly needs a contoured shoe and probably a curved reference piece; the second may pass, depending on the limit your procedure states.</p><ul><li>Cut curved reference pieces from pipe of known material and heat treatment.</li><li>Put notches or holes both inside and outside where the procedure asks for both.</li><li>Mark which wedge contour belongs to which block.</li></ul>"
+  },
+  {
+   "heading": "A starter set, and when to stop",
+   "html": "<p>Example: a small shop doing carbon steel weld examination and wall thickness surveys might list an IIW type block, a small field block, one procedure reference block for each thickness range it actually examines, and a step block spanning the walls it surveys. Adding stainless work means a second step block and a second reference block, not a correction factor typed from memory.</p><p>Do not buy for work you have not won. Hire or borrow a special block for a one-off job, provided its certificates travel with it. Substituting one block for another is a technical decision for the Level III named in your written practice, and it should be written down.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can one IIW block serve every ultrasonic job?",
+   "a": "No. It checks range, exit point and angle well, but it does not set acceptance sensitivity for your part. The procedure block does that."
+  },
+  {
+   "q": "Does a stainless part need a stainless block?",
+   "a": "Usually the procedure asks for the same material group, because velocity, attenuation and grain structure all differ. Read the clause before ordering."
+  },
+  {
+   "q": "How often should a block be recertified?",
+   "a": "Follow your quality system and any contract clause. Recheck sooner after a drop, corrosion, grinding or an unexplained shift in a reference echo."
+  },
+  {
+   "q": "Is a dimensional report needed as well as a material certificate?",
+   "a": "Yes in practice. The material certificate says what the metal is, while the dimensional report shows the reflectors sit where the drawing puts them."
+  },
+  {
+   "q": "Can a block be made in our own machine shop?",
+   "a": "It can, if the shop can hold the drawing tolerances and prove them. Keep the material traceability and have the measurements recorded by someone other than the machinist."
+  }
+ ],
+ "related": [
+  "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
+  "/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits",
+  "/ultrasonic",
+  "/guides/ndt-equipment-demo-checklist"
+ ],
+ "references": [
+  {
+   "label": "BSI: BS EN ISO 19675:2024, PAUT calibration block",
+   "url": "https://knowledge.bsigroup.com/products/non-destructive-testing-ultrasonic-testing-specification-for-a-calibration-block-for-phased-array-testing-paut-1"
+  },
+  {
+   "label": "Evident: ultrasonic test and reference blocks",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/test-blocks"
+  },
+  {
+   "label": "Evident: high temperature ultrasonic testing",
+   "url": "https://ims.evidentscientific.com/en/applications/high-temperature-ultrasonic-testing"
+  }
+ ],
+ "queries": [
+  "ultrasonic calibration block selection",
+  "which UT reference block do I need",
+  "how to order a UT calibration block"
+ ],
+ "reviewed": "2027-01-01"
+}

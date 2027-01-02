@@ -9,28 +9,28 @@ const hub = {
   "items": [
     {
       "href": "/reviews/calibration-blocks-buying-guide-2026",
-      "title": "Calibration Blocks Buying Guide (2026): Don't Buy the Cheapest",
-      "description": "Practical guide for inspection contractors: how to apply calibration block in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "Choosing ultrasonic calibration and reference blocks",
+      "description": "Choose ultrasonic calibration blocks by job: distance, angle, sensitivity, thickness or phased array. Includes order wording and receipt checks."
     },
     {
       "href": "/reviews/digital-rt-detectors-flat-panel-vs-line-scan",
-      "title": "Digital RT Detectors: Flat Panel vs Line Scan in 2026",
-      "description": "Working notes for inspection contractors on digital RT detector: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Digital radiography detectors: flat panel or line scan",
+      "description": "Compare flat panel and line scan X-ray detectors for industrial inspection: geometry, scatter, speed, image quality, standards and buying checks."
     },
     {
       "href": "/reviews/magnetic-particle-yoke-vs-prod-vs-coil-real-world",
-      "title": "Magnetic Particle Yoke vs Prod vs Coil: Real-World Comparison",
-      "description": "Working notes for inspection contractors on MPI yoke: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Magnetic particle yoke, prods or coil",
+      "description": "Compare magnetic particle yokes, prods and coils by flaw direction, part shape and arc strike risk, with worked amperage and ampere-turn figures."
     },
     {
       "href": "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
-      "title": "Phased Array Probe Buying Guide: Frequency, Aperture, and Elements",
-      "description": "Practical guide for inspection contractors: how to apply PAUT probe in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "Phased array probe selection: frequency, aperture and elements",
+      "description": "How to pick a phased array probe: frequency, element pitch, active aperture, near field and grating lobes, with worked figures and an order sheet."
     },
     {
       "href": "/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits",
-      "title": "UT Couplant: Glycerin vs Gel vs Paste — When Each One Fits",
-      "description": "UT Couplant explained for inspection contractors — covering UT couplant, common pitfalls, and the data your audit packet needs."
+      "title": "Ultrasonic couplant: glycerin, gel, paste or water",
+      "description": "Pick ultrasonic couplant by surface, position, temperature and alloy chemistry. Compare glycerin, gel, paste and water with worked transmission figures."
     }
   ]
 };

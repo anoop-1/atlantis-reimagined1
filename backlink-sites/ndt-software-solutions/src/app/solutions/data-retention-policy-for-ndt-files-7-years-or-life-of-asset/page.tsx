@@ -1,118 +1,118 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-software-solutions",
+  "path": "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
+  "title": "NDT Data Retention: 7 Years or the Life of the Asset?",
+  "description": "Seven years is not a universal NDT rule. See which rules set retention periods, how to build a schedule by record type, and how to keep files readable.",
+  "h1": "How long to keep NDT files: seven years or the life of the asset",
+  "summary": "There is no general seven-year rule for NDT records. Retention depends on the record type, the asset and the rules that apply to it. Condition history for pressure equipment and pipelines is usually kept for the life of the asset, while some daily or routine records have short fixed periods. Write a schedule by record type, then take the longest period that applies.",
+  "offer": "reporting",
+  "handoff": "Outside help is useful when several regulators, client contracts and construction codes overlap on the same asset, or when old data sits in formats nobody can open. Bring the record list, the asset register and the current contracts.",
+  "sections": [
+    {
+      "heading": "The short answer for an integrity or quality manager",
+      "html": "\u003cp>Treat \"seven years\" as a habit borrowed from financial record keeping until someone shows you the clause that says it applies to your inspection files. An inspection record answers a different question from an invoice. The next inspector, the integrity engineer and an incident investigator want to know what the wall measured ten or twenty years ago and who measured it. A purge at seven years can destroy the first points on a thinning trend for a vessel that will run for decades.\u003c/p>\u003cp>A workable default has three tiers. Keep anything that describes the physical condition of an item for as long as the item exists, plus a margin after it is scrapped or sold. Keep proof of competence and equipment status for as long as the inspections they support are relied on. Keep short-lived working material only for the period a rule or contract states. The rest of this article shows where the fixed numbers come from and how to apply them.\u003c/p>"
+    },
+    {
+      "heading": "What published rules actually say",
+      "html": "\u003cp>The periods below come from the rules named. They apply only to the operators and activities those rules cover, mostly in the United States. Read the current text before you adopt any of them.\u003c/p>\u003ctable>\u003ccaption>Retention periods stated in selected United States rules and one inspection code\u003c/caption>\u003cthead>\u003ctr>\u003cth>Source\u003c/th>\u003cth>Record\u003c/th>\u003cth>Stated period\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>29 CFR 1910.119(e)(7), process safety management\u003c/td>\u003ctd>Process hazard analyses, revalidations and documented responses to recommendations\u003c/td>\u003ctd>The life of the process\u003c/td>\u003c/tr>\u003ctr>\u003ctd>29 CFR 1910.119(m)(7)\u003c/td>\u003ctd>Incident investigation reports\u003c/td>\u003ctd>Five years\u003c/td>\u003c/tr>\u003ctr>\u003ctd>29 CFR 1910.119(o)(5)\u003c/td>\u003ctd>Compliance audit reports\u003c/td>\u003ctd>The two most recent\u003c/td>\u003c/tr>\u003ctr>\u003ctd>49 CFR 192.947, gas transmission integrity management\u003c/td>\u003ctd>Records showing compliance with the subpart\u003c/td>\u003ctd>Useful life of the pipeline\u003c/td>\u003c/tr>\u003ctr>\u003ctd>49 CFR 195.404(b), hazardous liquid pipelines\u003c/td>\u003ctd>Pump station discharge pressure and abnormal operation records\u003c/td>\u003ctd>At least 3 years\u003c/td>\u003c/tr>\u003ctr>\u003ctd>49 CFR 195.404(c)\u003c/td>\u003ctd>Pipe repairs; other part repairs; inspections and tests\u003c/td>\u003ctd>Useful life of the pipe; at least 1 year; at least 2 years or until the next inspection or test, whichever is longer\u003c/td>\u003c/tr>\u003ctr>\u003ctd>10 CFR 34.71, 34.75 and 34.85, industrial radiography licensees\u003c/td>\u003ctd>Source utilization logs, alarm and entrance control tests, certain surveys\u003c/td>\u003ctd>3 years\u003c/td>\u003c/tr>\u003ctr>\u003ctd>API 510, 2006 edition, 7.8.1\u003c/td>\u003ctd>Permanent records of each equipment item\u003c/td>\u003ctd>Service life of each item\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Two points stand out. The process safety rule at 1910.119(j) requires each mechanical integrity inspection and test to be documented, but the paragraph does not say how long to keep that documentation. Silence is not permission to delete early. Also, the pipeline rules mix life-long and short periods in the same section, which is why one blanket number fails.\u003c/p>\u003cp>The API 510 line quotes the 2006 edition, which is available in public copy. Check the edition your site has adopted, and read the matching records clause in API 570 for piping and API 653 for tanks. Construction codes, boiler and pressure vessel jurisdictions, and client contracts can add periods of their own for radiographs and data reports.\u003c/p>"
+    },
+    {
+      "heading": "Build the schedule by record type, not by department",
+      "html": "\u003cp>A schedule written around folders or departments leaves gaps, because one inspection produces several kinds of record with different lives. List the record types first. The table is a starting proposal for discussion, not a legal statement.\u003c/p>\u003ctable>\u003ccaption>Example retention proposal for an owner with pressure equipment and piping (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Record type\u003c/th>\u003cth>Why it is needed later\u003c/th>\u003cth>Proposed rule\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Baseline and periodic thickness readings with location identifiers\u003c/td>\u003ctd>Corrosion rate and next inspection date\u003c/td>\u003ctd>Life of item plus a set margin\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Reports with accept or reject decisions and disposition\u003c/td>\u003ctd>Proves the basis for returning to service\u003c/td>\u003ctd>Life of item plus margin\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Raw instrument files such as phased array or time of flight diffraction data\u003c/td>\u003ctd>Re-analysis and growth comparison\u003c/td>\u003ctd>Life of item for monitored flaws; contract period for routine acceptance welds\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Repair and alteration records, weld maps, material certificates\u003c/td>\u003ctd>Design basis for future engineering work\u003c/td>\u003ctd>Life of item\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Technician certifications, vision tests and training records\u003c/td>\u003ctd>Proves the person was qualified on the inspection date\u003c/td>\u003ctd>At least as long as the reports they signed\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Calibration certificates and reference block records\u003c/td>\u003ctd>Shows the measurement could be trusted\u003c/td>\u003ctd>At least as long as the linked reports\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Procedure revisions\u003c/td>\u003ctd>Shows which instructions applied\u003c/td>\u003ctd>Every superseded revision, as long as any report cites it\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Draft notes, duplicate exports, temporary copies\u003c/td>\u003ctd>None once the controlled record exists\u003c/td>\u003ctd>Delete on a short cycle\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The competence and calibration rows are the ones most often missed. A thickness survey from twelve years ago loses much of its value if nobody can show which gauge and transducer took it and whether the operator was certified then.\u003c/p>"
+    },
+    {
+      "heading": "Work the longest period: a worked example",
+      "html": "\u003cp>Example, with invented figures. A site commissions a vessel in 2008. A thickness survey is taken in 2012 and again in 2026. The site policy says \"seven years\", so the 2012 file was eligible for deletion in 2019.\u003c/p>\u003cp>Suppose nominal thickness is 16.0 mm, the 2012 reading at one location was 15.2 mm and the 2026 reading is 13.8 mm. The long-term loss from new is 2.2 mm over 18 years, about 0.12 mm per year. The loss between the surveys is 1.4 mm over 14 years, which is 0.10 mm per year. If the 2012 record had been deleted, and a second survey in 2029 read 13.2 mm, the only recent pair would be 2026 and 2029. That pair gives 0.6 mm over 3 years, or 0.20 mm per year. Which rate governs is an engineering judgement, and gauge repeatability can explain part of a short-interval change. The engineer can only weigh that if all three readings and the original value still exist.\u003c/p>\u003cp>The same logic sets the combined rule: when a regulator, a code, a contract and a litigation hold all touch one record, apply whichever keeps it longest. Record which source won, so that a later reviewer can revisit the choice when a contract ends.\u003c/p>"
+    },
+    {
+      "heading": "Keep files readable, not just stored",
+      "html": "\u003cp>Retention has failed if the file exists and cannot be opened. Native ultrasonic array files often need the maker's viewer, and that viewer may not run on a computer bought fifteen years later. Plan for three layers at the moment of capture:\u003c/p>\u003col>\u003cli>The native file, untouched, so that it can be re-analysed with the original tool.\u003c/li>\u003cli>A readable rendering, such as a PDF report with scan images and the key settings, which survives software change.\u003c/li>\u003cli>A neutral data export where one exists, so values and coordinates can be loaded into another system.\u003c/li>\u003c/ol>\u003cp>For digital imaging methods, ASTM E2339, known as DICONDE (digital imaging and communication in nondestructive evaluation), defines a common file format intended to keep images and technique parameters readable as equipment changes. It works together with method-specific practices and does not cover every instrument, so ask each equipment supplier what it can export.\u003c/p>\u003cp>Add a routine readability test. Once a year, pick a handful of the oldest files from each method, open them on a current computer and compare what you see with the report. Log the result. A failed test found early can still be fixed while an old laptop or licence is available.\u003c/p>"
+    },
+    {
+      "heading": "Holds, transfers, disposal and integrity of the archive",
+      "html": "\u003cp>A legal or investigation hold overrides the schedule. The system needs a way to freeze deletion for a named asset or date range, and to show who applied and lifted the freeze. Automatic purge rules without that switch are a risk.\u003c/p>\u003cp>When an asset changes owner, decide who takes the original records and who keeps a copy. When a contractor holds the data, write the handover format and deadline into the contract before work starts. Ask what happens to the data if the contractor's software subscription ends.\u003c/p>\u003ctable>\u003ccaption>Controls that show an archive can be relied on\u003c/caption>\u003cthead>\u003ctr>\u003cth>Control\u003c/th>\u003cth>What to check\u003c/th>\u003cth>Evidence to keep\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Backup and restore\u003c/td>\u003ctd>A copy exists away from the primary site and can actually be restored\u003c/td>\u003ctd>Dated restore test result\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Change detection\u003c/td>\u003ctd>Files have not altered since filing, for example by comparing stored hash values (digital fingerprints)\u003c/td>\u003ctd>Hash list and comparison log\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Access history\u003c/td>\u003ctd>Deletions and edits are traceable to a person\u003c/td>\u003ctd>Audit log retained as long as the records\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Disposal\u003c/td>\u003ctd>Only records past their date, with no hold, are destroyed\u003c/td>\u003ctd>Signed disposal list with asset and record type\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Ownership\u003c/td>\u003ctd>One role answers for each record type\u003c/td>\u003ctd>Named role in the schedule\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Sites under the United States Food and Drug Administration electronic records rule, 21 CFR Part 11, have a specific version of the access history control: audit trails that record creation, change and deletion, and that are kept as long as the records themselves. Most industrial sites are outside that rule, but the idea transfers well. Access rights are covered further in the guide to \u003ca href=\"/solutions/role-based-access-control-for-inspection-data\">role-based access control\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Moving old records into a new system",
+      "html": "\u003cp>Migration is where history is lost without anyone deciding to delete it. Before moving data, count records by type, asset and year. After moving, count again and reconcile the difference. Sample a set of records by hand and compare the values, units, location identifiers and attachments. Pay attention to units, since a column of readings that silently changes from inches to millimetres, or the reverse, will corrupt trends.\u003c/p>\u003cp>Keep the old database or an export of it until the reconciliation is signed. Photographs need their own check, because links between images and findings often break in transfer; see \u003ca href=\"/solutions/inspection-photo-management-best-practices\">inspection photo management\u003c/a>. If readings also feed a maintenance system, decide which copy is the record of reference, as discussed under \u003ca href=\"/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo\">CMMS integration\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Ultrasonic array files that feed an integrity system",
+      "html": "\u003cp>Phased array and time of flight diffraction results often end up in two places: the native file on a file share and a few summarised values in an integrity platform. The summary is what people search, and the native file is what settles an argument about whether an indication has grown. Keep the link between them explicit, so that neither can be deleted as an apparent duplicate.\u003c/p>\u003cp>For each imported result, store the file name and hash, the instrument and software version, the scan plan revision, the probe and wedge identifiers, the datum used and the person who analysed it. Without the datum and scan direction, a later scan cannot be overlaid with confidence. Ask the platform supplier whether the native file is stored, referenced or discarded after import, and test the answer by exporting one record and opening it in the original viewer.\u003c/p>"
+    },
+    {
+      "heading": "A one-page policy that people will follow",
+      "html": "\u003cp>The policy itself can be short. State the purpose, the record types with their periods and the source of each period, the owner of each type, the hold procedure, the readability test and the disposal approval. Put the detailed table in an annex so that it can be updated when a rule changes. Review it each year and whenever a new regulator, client or asset class arrives.\u003c/p>\u003cp>Ask any software supplier these questions before buying or renewing: can retention be set by record type and asset; can deletion be blocked by a hold; can all data and attachments be exported in bulk without special fees or services; and are audit logs kept as long as the records? Judge the answers in a demonstration using your own sample files.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is seven years ever the right answer for NDT records?",
+      "a": "It can be, where a contract or a specific rule sets it for a particular record. It should not be applied to condition history of equipment still in service without written agreement from the people who use that history."
+    },
+    {
+      "q": "Who owns inspection data produced by a contractor?",
+      "a": "The contract decides. State in it who owns raw files and reports, which formats are handed over, when, and what the contractor may keep or delete afterwards."
+    },
+    {
+      "q": "Do scanned paper reports count as the record?",
+      "a": "That depends on the regulator and the client. Where scans are accepted, check legibility page by page before destroying paper, and keep signatures and stamps visible in the image."
+    },
+    {
+      "q": "What should happen to records when equipment is scrapped?",
+      "a": "Set a margin after retirement that covers open claims, investigations and sale obligations. Legal staff should choose the length. Then dispose of the records with a signed list."
+    },
+    {
+      "q": "Must raw phased array files be kept forever?",
+      "a": "Keep them for the life of the item where a flaw is being monitored, because growth comparison needs the earlier scan. For routine acceptance welds, follow the construction code, client contract and your written schedule."
+    }
+  ],
+  "related": [
+    "/solutions/inspection-photo-management-best-practices",
+    "/solutions/role-based-access-control-for-inspection-data",
+    "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo"
+  ],
+  "references": [
+    {
+      "label": "OSHA 29 CFR 1910.119, process safety management",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+    },
+    {
+      "label": "49 CFR 195.404, maps and records (Cornell LII)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/195.404"
+    },
+    {
+      "label": "49 CFR 192.947, integrity management records (Cornell LII)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.947"
+    },
+    {
+      "label": "10 CFR Part 34 Subpart E, radiography records (eCFR)",
+      "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-E"
+    },
+    {
+      "label": "API 510, 2006 edition, public copy",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+    },
+    {
+      "label": "ASTM E2339, DICONDE",
+      "url": "https://store.astm.org/e2339-21.html"
+    }
+  ],
+  "modified": "2027-01-02"
+};
 
 export const metadata: Metadata = {
-  title: "Data Retention Policy for NDT Files: 7 Years or Life of Asset?",
-  description: "Working notes for NDT software buyers on NDT data retention: how to choose the technique, document the decision, and survive the next audit.",
-  keywords: ["NDT data retention","inspection data archive","integrity data policy","NDT records"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-software-solutions.vercel.app/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset" },
-  openGraph: {
-    title: "Data Retention Policy for NDT Files: 7 Years or Life of Asset?",
-    description: "Working notes for NDT software buyers on NDT data retention: how to choose the technique, document the decision, and survive the next audit.",
-    type: 'article',
-    url: "https://ndt-software-solutions.vercel.app/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
-    siteName: "NDT Software Solutions",
-    locale: 'en_US',
-    publishedTime: "2026-04-27T00:00:00.000Z",
-    modifiedTime: "2026-04-27T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-software-solutions.vercel.app/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Data Retention Policy for NDT Files: 7 Years or Life of Asset?",
-  "description": "Working notes for NDT software buyers on NDT data retention: how to choose the technique, document the decision, and survive the next audit.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-software-solutions.vercel.app"
-  },
-  "datePublished": "2026-04-27T00:00:00.000Z",
-  "dateModified": "2026-04-27T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-software-solutions.vercel.app/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset"
-  },
-  "keywords": "NDT data retention, inspection data archive, integrity data policy, NDT records"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/solutions" className="hover:underline">solutions</a>
-        <span> / </span>
-        <span>Data Retention Policy for NDT Files: 7 Years or Life of Asset?</span>
-      </nav>
-      <h1>Data Retention Policy for NDT Files: 7 Years or Life of Asset?</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT software buyers, integrity IT leads, digital QA managers need to make when working on NDT software and digital inspection platforms. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of ndt data retention that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT software buyers how often ndt data retention drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most ndt data retention programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Shared spreadsheet</th><td>Can a reviewer identify who changed an issued record and recover the previous version?</td></tr><tr><th>Dedicated reporting</th><td>Can the issued report, its evidence and the reason for revision be exported together?</td></tr><tr><th>Integrated NDT ERP</th><td>Who owns each record after migration, and what happens if an integration is unavailable?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to ndt data retention usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible ndt data retention report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of ndt data retention should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize ndt data retention in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How NDT data retention fits into the bigger picture</h3>
-<p>It is easy to study NDT data retention as an isolated subject — most courses do exactly that — but the engineering value only appears when you place NDT data retention alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.imca-int.com/" rel="noopener nofollow">the IMCA technical resources for offshore work</a> to align their practice with what is already published in the wider community. For most NDT software buyers the question is not "what is NDT data retention?" but "where does NDT data retention sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in NDT data retention, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on inspection data archive</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>NDT records engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-
-<h2>Related on NDT Software Solutions</h2>
-<ul>
-<li><a href="/buyer-guide">NDT Reporting Software Buyer Checklist (2026)</a></li>
-<li><a href="/buyer-guide">On-Prem vs SaaS NDT Platforms: Real Trade-Offs</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

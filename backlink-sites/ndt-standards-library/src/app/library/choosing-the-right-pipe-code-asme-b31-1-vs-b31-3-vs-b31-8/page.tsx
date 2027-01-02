@@ -1,124 +1,123 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-standards-library",
+  "path": "/library/choosing-the-right-pipe-code-asme-b31-1-vs-b31-3-vs-b31-8",
+  "title": "ASME B31.1 vs B31.3 vs B31.8: Choosing a Piping Code",
+  "description": "Pick ASME B31.1, B31.3 or B31.8 by service and facility, then see how weld examination extent, sampling and US pipeline rules differ between them.",
+  "h1": "Choosing between ASME B31.1, B31.3 and B31.8",
+  "summary": "B31.1 serves power and boiler external piping, B31.3 serves process plants such as refineries and chemical works, and B31.8 serves gas transmission and distribution. The choice follows service, facility and jurisdiction. It then fixes examination extent and acceptance limits, which differ between the three and should never be mixed on one report.",
+  "offer": "consulting",
+  "handoff": "Help from outside is worth having when a site has several B31 codes side by side, or when procedures and sampling lots are disputed. A piping inspection consultant or NDT Level III can review the line list, examination extent and acceptance references.",
+  "sections": [
+    {
+      "heading": "Start with what the pipe does",
+      "html": "\u003cp>ASME B31.1 is the Power Piping code, B31.3 is the Process Piping code and B31.8 covers gas transmission and distribution piping systems. Choose by the service and the facility: power generating stations and boiler external piping point to B31.1, refineries and chemical or pharmaceutical plants to B31.3, and gas pipelines and distribution to B31.8. The owner, the regulator and the jurisdiction can override a habit, so confirm the choice in writing.\u003c/p>\u003cp>The reader in mind is an engineer or inspection lead who must name the code on a line list and then plan weld examination. ASME is the American Society of Mechanical Engineers. RT is radiographic testing and UT is ultrasonic testing.\u003c/p>"
+    },
+    {
+      "heading": "Scope side by side",
+      "html": "\u003cp>The summaries below paraphrase ASME's own B31 series description. The full scope and exclusions sit at the front of each code.\u003c/p>\u003ctable>\u003ccaption>Which B31 section fits which system\u003c/caption>\u003cthead>\u003ctr>\u003cth>Code\u003c/th>\u003cth>Typical facilities\u003c/th>\u003cth>Points to check at the boundary\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>B31.1\u003c/td>\u003ctd>Electric power generating stations, industrial steam and heating plant, boiler external piping\u003c/td>\u003ctd>Where Section I of the boiler code ends and B31.1 design rules take over\u003c/td>\u003c/tr>\u003ctr>\u003ctd>B31.3\u003c/td>\u003ctd>Petroleum refineries; chemical, pharmaceutical and related plants\u003c/td>\u003ctd>Fluid service category for each line\u003c/td>\u003c/tr>\u003ctr>\u003ctd>B31.8\u003c/td>\u003ctd>Gas transmission, gathering and distribution\u003c/td>\u003ctd>Regulatory jurisdiction, location class and station piping\u003c/td>\u003c/tr>\u003ctr>\u003ctd>B31.4 (for contrast)\u003c/td>\u003ctd>Pipeline transport of liquids and slurries\u003c/td>\u003ctd>Liquid lines leaving a plant fence\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>A liquid line and a gas line crossing the same right of way can fall under different codes. So can two steam lines on one site if one serves a power block and one a process unit. Draw the code break on the piping and instrumentation diagram and on the isometrics, with the flange or weld number where it happens.\u003c/p>"
+    },
+    {
+      "heading": "Examination under B31.3",
+      "html": "\u003cp>B31.3 sorts work by fluid service. Category D is the lower-hazard group, Category M covers highly toxic fluids, and there are further provisions for high pressure and high purity service. Lines not placed elsewhere are Normal Fluid Service.\u003c/p>\u003cp>For Normal Fluid Service, paragraph 341.4.1 calls for random radiography or ultrasonic examination of not less than 5 percent of circumferential butt and miter groove welds, alongside visual examination as the code sets out. Higher-hazard or severe cyclic duties require more. The owner can always specify more than the minimum. Check the paragraph and percentages in the edition on your project.\u003c/p>\u003cp>Sampling carries a consequence that budgets often miss. When a randomly selected weld fails, the code's progressive sampling rules require more welds from the same lot to be examined. Define lots by welder and time period so that a rejection does not open up the whole project.\u003c/p>\u003cp>\u003cstrong>Example (illustrative).\u003c/strong> A lot holds 60 circumferential butt welds by three welders, 20 each. Five percent of 60 is 3 welds, so one from each welder. If one welder's weld is rejected, the extra samples are drawn from that welder's work in the lot as the code's progressive examination rules describe, and the clean results of the others do not clear it.\u003c/p>"
+    },
+    {
+      "heading": "Examination under B31.1",
+      "html": "\u003cp>B31.1 ties the required examination to weld type, pipe size, wall thickness and design temperature and pressure, set out in its examination table (Table 136.4 in recent editions). High-temperature, high-pressure steam lines can require full volumetric examination of butt welds where an otherwise similar low-energy water line needs visual examination only.\u003c/p>\u003cp>This page does not reproduce that table. Enter your line's design temperature, pressure, nominal size and wall into the table in your licensed copy, and record the row used against the line number. A line list that already holds design conditions makes this quick and auditable.\u003c/p>\u003cp>Creep-range power piping also has in-service concerns that construction examination does not address. Girth welds, seam-welded hot reheat pipe and high-chromium steel welds often appear in owner inspection programmes with ultrasonic, replication and hardness checks defined separately from B31.1 construction rules.\u003c/p>"
+    },
+    {
+      "heading": "Examination under B31.8 and federal pipeline rules",
+      "html": "\u003cp>In the United States, gas pipelines are also governed by federal safety regulation in 49 CFR Part 192, which is law whatever the contract says. Section 192.243 sets minimum percentages of each day's field butt welds to be nondestructively tested, where that section applies.\u003c/p>\u003ctable>\u003ccaption>Minimum girth weld testing in 49 CFR 192.243(d)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Location\u003c/th>\u003cth>Minimum share tested\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Class 1, not offshore\u003c/td>\u003ctd>10 percent\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Class 2\u003c/td>\u003ctd>15 percent\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Class 3 and 4, major or navigable river crossings, offshore, rail and public road rights-of-way\u003c/td>\u003ctd>100 percent, or at least 90 percent where 100 percent is impracticable\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Pipeline tie-ins, including replacement sections\u003c/td>\u003ctd>100 percent\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The same section requires written procedures for interpretation and trained, qualified test personnel. Liquid pipelines have a parallel rule in 49 CFR Part 195. Outside the United States, apply the national pipeline law in place of these figures.\u003c/p>\u003cp>\u003cstrong>Example.\u003c/strong> A welder completes 22 girth welds in one day in a Class 2 location. Fifteen percent of 22 is 3.3, so at least 4 welds are tested. If the same crew welded two tie-ins, both of those are tested in full as well.\u003c/p>"
+    },
+    {
+      "heading": "Acceptance criteria do not travel between codes",
+      "html": "\u003cp>B31.1, B31.3 and pipeline work each point to their own acceptance limits. Porosity, slag length and incomplete penetration allowances differ. Pipeline girth welds are commonly accepted to API Standard 1104 where the regulation and company specification invoke it, while plant piping follows the tables and references in its own B31 section.\u003c/p>\u003cp>A technician moving between jobs in one week can easily apply yesterday's limits. Print the code, edition and acceptance reference on the report header and on the technique sheet. Make the procedure number unique to each code so that the wrong one cannot be picked up by accident.\u003c/p>\u003cp>Where UT replaces RT, each code has its own conditions, including acceptance rules that may differ from workmanship radiography. Agree them with the owner before work starts, not after the first rejection.\u003c/p>"
+    },
+    {
+      "heading": "A selection procedure that survives audit",
+      "html": "\u003col>\u003cli>List every line with fluid, design pressure, design temperature and facility.\u003c/li>\u003cli>Identify the jurisdiction and any regulation that names a code.\u003c/li>\u003cli>Assign the B31 section and edition, and the fluid service category where B31.3 applies.\u003c/li>\u003cli>Mark code breaks on drawings.\u003c/li>\u003cli>Derive examination extent and acceptance from that section and the owner specification.\u003c/li>\u003cli>Record who approved the decision and when.\u003c/li>\u003c/ol>\u003cp>Edition matters as much as section. Many jurisdictions adopt a particular edition or state how the contract date fixes it. Write the edition on the line list and revisit it when scope is added years later.\u003c/p>"
+    },
+    {
+      "heading": "Reading the line list: a worked classification",
+      "html": "\u003cp>The plant below is invented to show how one site can need three codes. A gas processing facility receives raw gas from a gathering system, treats it, burns some of it in a steam boiler that drives a turbine, and sends treated gas to a transmission line.\u003c/p>\u003ctable>\u003ccaption>Code assignment for an illustrative gas plant\u003c/caption>\u003cthead>\u003ctr>\u003cth>Line\u003c/th>\u003cth>Duty\u003c/th>\u003cth>Likely code\u003c/th>\u003cth>Open question\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Gathering line to inlet valve\u003c/td>\u003ctd>Gas gathering\u003c/td>\u003ctd>B31.8\u003c/td>\u003ctd>Does federal or state regulation apply?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Inlet separator to amine unit\u003c/td>\u003ctd>Process service in the plant\u003c/td>\u003ctd>B31.3\u003c/td>\u003ctd>Fluid service category with sour gas\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Boiler feedwater and main steam\u003c/td>\u003ctd>Power and steam generation\u003c/td>\u003ctd>B31.1\u003c/td>\u003ctd>Which welds are boiler external piping?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Treated gas meter run to pipeline\u003c/td>\u003ctd>Transmission\u003c/td>\u003ctd>B31.8\u003c/td>\u003ctd>Where exactly is the ownership break?\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Condensate export\u003c/td>\u003ctd>Liquid transport\u003c/td>\u003ctd>B31.4\u003c/td>\u003ctd>Plant fence or custody point?\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The open questions in the last column are the real work. Each belongs to the owner, and each changes the inspection plan. Send them out before isometrics are issued for fabrication, because a change of code after welding can mean retrospective examination of joints that are already insulated.\u003c/p>"
+    },
+    {
+      "heading": "Planning the examination budget without guessing",
+      "html": "\u003cp>Estimate weld examination from a weld count by line and code, not from a single project-wide percentage. For each line record the number of butt, socket, branch and fillet welds, the required method for each and any extra the owner has asked for. Then apply the sampling rule of that code to its own lots.\u003c/p>\u003cp>\u003cstrong>Example (illustrative figures).\u003c/strong> A unit has 400 circumferential butt welds in Normal Fluid Service, 80 in Category M service and 50 in high-energy steam. At the B31.3 minimum of 5 percent, the first group needs 20 volumetric examinations before any progressive sampling. The other two groups follow their own rules, which can be far more demanding, and must not be averaged into the first.\u003c/p>\u003cp>Add allowance for rejects. If a contractor expects one weld in twenty to need follow-up sampling, the schedule should show the technician days for it. Track the rejection rate by welder weekly, since a rising trend is cheaper to correct at week two than at handover.\u003c/p>\u003ctable>\u003ccaption>Records that prove the code was followed\u003c/caption>\u003cthead>\u003ctr>\u003cth>Record\u003c/th>\u003cth>Shows\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Line list with code and edition\u003c/td>\u003ctd>The basis of every later decision\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Weld map with welder identity\u003c/td>\u003ctd>Which welds formed each lot\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Sampling log\u003c/td>\u003ctd>How examined welds were selected\u003c/td>\u003c/tr>\u003ctr>\u003ctd>NDT reports\u003c/td>\u003ctd>Result against the named acceptance clause\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Repair and extra-sample log\u003c/td>\u003ctd>That progressive rules were applied\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "Mistakes that lead to rework",
+      "html": "\u003cp>These errors appear often enough to check for at the start:\u003c/p>\u003cul>\u003cli>Applying one percentage to every line on the project regardless of service\u003c/li>\u003cli>Examining only the easiest welds, so the sample cannot be called random\u003c/li>\u003cli>Welding a code break with no note of which side's rules govern it\u003c/li>\u003cli>Quoting an acceptance value from a different B31 section in the procedure\u003c/li>\u003cli>Leaving pressure testing to stand in for missing examination\u003c/li>\u003c/ul>\u003cp>Random selection should be made by someone other than the welder or the production supervisor, and the method of selection should be written down. An auditor will ask how weld 17 came to be chosen, and 'the technician picked it' is a weak answer.\u003c/p>"
+    },
+    {
+      "heading": "When the code changes after welding has started",
+      "html": "\u003cp>Reclassification does happen. An owner may move a utility line into a higher fluid service after a hazard review, or an authority may point out that steam piping previously built as process pipe belongs with the boiler. Stop and list what is already welded. For each joint, compare the examination performed with what the new code requires, including acceptance limits and the material records behind it.\u003c/p>\u003cp>Where the gap can be closed by further examination, write a retrospective plan with access and insulation removal costed in. Where it cannot, for instance a missing in-process check that can no longer be observed, the owner has to decide the disposition and record it. Do not relabel old reports with the new code number; issue new evaluations that state what was reviewed, against which clause and on what date.\u003c/p>"
+    },
+    {
+      "heading": "In-service work is a different book",
+      "html": "\u003cp>B31 sections are mainly construction codes, with B31.8 also addressing operation. Once a plant line is in service, inspection in refining and chemical sites commonly follows API 570 and the owner's programme, and boiler and power plant piping follow jurisdiction and owner rules. Do not plan a turnaround thickness survey from a construction examination table.\u003c/p>\u003cp>For repairs, the in-service code usually calls back to the construction code for welding and examination details, with some alternatives. Name both on the repair package: the code authorising the repair and the one supplying the acceptance limits.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which code applies to steam piping in a refinery?",
+      "a": "It depends on what the steam system is. Process unit steam distribution is often designed to B31.3, while piping belonging to a power boiler or generating plant follows B31.1. The owner specification and jurisdiction decide."
+    },
+    {
+      "q": "Is 5 percent radiography enough for a toxic line?",
+      "a": "Do not assume so. The 5 percent figure belongs to Normal Fluid Service. Category M and other severe duties carry stricter examination, and the owner may require more still."
+    },
+    {
+      "q": "Does B31.8 replace federal pipeline regulation?",
+      "a": "No. Where 49 CFR Part 192 applies, its requirements are legal obligations and the consensus code is used alongside them to the extent the regulation allows."
+    },
+    {
+      "q": "Can one welder lot cover two B31 codes?",
+      "a": "Keep lots separate by code. Sampling rules, acceptance limits and follow-up actions differ, and mixed lots make progressive sampling impossible to demonstrate."
+    },
+    {
+      "q": "Who chooses the piping code for a new facility?",
+      "a": "The owner normally sets it in the design basis, informed by the law in that location. The designer applies it and should flag any line whose service does not fit."
+    }
+  ],
+  "related": [
+    "/library/aws-d1-1-vs-aws-d1-5-vs-aws-d1-6-pick-the-correct-code",
+    "/library/asme-section-viii-div-2-vs-div-1-ndt-comparison",
+    "/asme",
+    "/api"
+  ],
+  "references": [
+    {
+      "label": "ASME B31 series overview brochure",
+      "url": "https://www.asme.org/getmedia/59f42a55-1d04-498e-babb-94f2a456654b/B31_Brochure_2018-03-30-compressed.pdf"
+    },
+    {
+      "label": "49 CFR 192.243 nondestructive testing (Cornell LII)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/192.243"
+    },
+    {
+      "label": "ASME B31.3-2022 table of contents",
+      "url": "https://www.asme.org/getmedia/2d6bec7b-1177-4ee1-82ea-e5d5a86abab7/B31-3_2022_ToC.pdf"
+    },
+    {
+      "label": "PHMSA interpretation citing ASME B31.3 341.4.1 (5 percent minimum)",
+      "url": "https://www.phmsa.dot.gov/node/72971"
+    }
+  ],
+  "modified": "2027-01-02"
+};
 
 export const metadata: Metadata = {
-  title: "Choosing the Right Pipe Code: ASME B31.1 vs B31.3 vs B31.8",
-  description: "Practical guide for NDT procedure writers: how to apply ASME B31 in real inspection work, what auditors expect, and where most programs fall short.",
-  keywords: ["ASME B31","pipe code selection","B31.1 vs B31.3","ASME piping"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-standards-library.vercel.app/library/choosing-the-right-pipe-code-asme-b31-1-vs-b31-3-vs-b31-8" },
-  openGraph: {
-    title: "Choosing the Right Pipe Code: ASME B31.1 vs B31.3 vs B31.8",
-    description: "Practical guide for NDT procedure writers: how to apply ASME B31 in real inspection work, what auditors expect, and where most programs fall short.",
-    type: 'article',
-    url: "https://ndt-standards-library.vercel.app/library/choosing-the-right-pipe-code-asme-b31-1-vs-b31-3-vs-b31-8",
-    siteName: "NDT Standards Library",
-    locale: 'en_US',
-    publishedTime: "2025-06-12T00:00:00.000Z",
-    modifiedTime: "2025-06-12T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-standards-library.vercel.app/library/choosing-the-right-pipe-code-asme-b31-1-vs-b31-3-vs-b31-8", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Choosing the Right Pipe Code: ASME B31.1 vs B31.3 vs B31.8",
-  "description": "Practical guide for NDT procedure writers: how to apply ASME B31 in real inspection work, what auditors expect, and where most programs fall short.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-standards-library.vercel.app"
-  },
-  "datePublished": "2025-06-12T00:00:00.000Z",
-  "dateModified": "2025-06-12T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-standards-library.vercel.app/library/choosing-the-right-pipe-code-asme-b31-1-vs-b31-3-vs-b31-8"
-  },
-  "keywords": "ASME B31, pipe code selection, B31.1 vs B31.3, ASME piping"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/library" className="hover:underline">library</a>
-        <span> / </span>
-        <span>Choosing the Right Pipe Code: ASME B31.1 vs B31.3 vs B31.8</span>
-      </nav>
-      <h1>Choosing the Right Pipe Code: ASME B31.1 vs B31.3 vs B31.8</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT procedure writers, code/standard specialists, integrity engineers need to make when working on NDT standards and codes reference. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of asme b31 that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT procedure writers how often asme b31 drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most asme b31 programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Personnel programme</th><td>Who certifies and authorizes personnel for the intended work?</td></tr><tr><th>Examination instructions</th><td>Does the instruction cover the actual material, geometry and examination objective?</td></tr><tr><th>Acceptance and disposition</th><td>Who can decide the disposition when two referenced requirements differ?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to asme b31 usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible asme b31 report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of asme b31 should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize asme b31 in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How ASME B31 fits into the bigger picture</h3>
-<p>It is easy to study ASME B31 as an isolated subject — most courses do exactly that — but the engineering value only appears when you place ASME B31 alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.imca-int.com/" rel="noopener nofollow">the IMCA technical resources for offshore work</a> to align their practice with what is already published in the wider community. For most NDT procedure writers the question is not "what is ASME B31?" but "where does ASME B31 sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in ASME B31, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on pipe code selection</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>ASME piping engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in ASME B31 usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How pipe code selection fits into the bigger picture</h3>
-<p>It is easy to study pipe code selection as an isolated subject — most courses do exactly that — but the engineering value only appears when you place pipe code selection alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.imca-int.com/" rel="noopener nofollow">the IMCA technical resources for offshore work</a> to align their practice with what is already published in the wider community. For most NDT procedure writers the question is not "what is pipe code selection?" but "where does pipe code selection sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in pipe code selection, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on NDT Standards Library</h2>
-<ul>
-<li><a href="/asme">ASME Section V 2025 Edition: What Changed and What It Means</a></li>
-<li><a href="/international">ISO 9712 vs EN-ISO vs ASNT: Cross-Recognition Realities</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

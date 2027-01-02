@@ -27,7 +27,7 @@ export const resources = [
   },
   {
     "href": "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
-    "title": "API-First NDT Software: Evaluation Criteria for Future-Proof Choice",
+    "title": "Connecting NDT results to SAP Plant Maintenance or IBM Maximo",
     "group": "Subject resources"
   },
   {
@@ -37,7 +37,7 @@ export const resources = [
   },
   {
     "href": "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
-    "title": "Data Retention Policy for NDT Files: 7 Years or Life of Asset?",
+    "title": "How long to keep NDT files: seven years or the life of the asset",
     "group": "Subject resources"
   },
   {
@@ -52,12 +52,12 @@ export const resources = [
   },
   {
     "href": "/solutions/inspection-photo-management-best-practices",
-    "title": "Inspection Photo Management Best Practices for Large Projects",
+    "title": "Managing inspection photographs on large projects",
     "group": "Subject resources"
   },
   {
     "href": "/solutions/mobile-data-capture-offline-inspection-apps",
-    "title": "Mobile Data Capture: Offline-Capable Inspection Apps in 2026",
+    "title": "Offline mobile data capture for field inspection",
     "group": "Subject resources"
   },
   {
@@ -72,7 +72,7 @@ export const resources = [
   },
   {
     "href": "/solutions/role-based-access-control-for-inspection-data",
-    "title": "Role-Based Access Control for Inspection Data: A Practical Setup",
+    "title": "Setting up role-based access for NDT and inspection data",
     "group": "Subject resources"
   },
   {

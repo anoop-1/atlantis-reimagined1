@@ -1,128 +1,119 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-equipment-reviews",
+  "path": "/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits",
+  "title": "UT Couplant: Glycerin, Gel or Paste and When to Use",
+  "description": "Pick ultrasonic couplant by surface, position, temperature and alloy chemistry. Compare glycerin, gel, paste and water with worked transmission figures.",
+  "h1": "Ultrasonic couplant: glycerin, gel, paste or water",
+  "summary": "Use the thinnest couplant that stays where the probe is. Gel suits vertical and overhead scanning, glycerin helps on rough or absorbing surfaces, paste holds in awkward places, and water feeds many automated scanners. Temperature rating and chemical limits override convenience, and calibration should use the same couplant as the job.",
+  "offer": "inspection",
+  "handoff": "Bring in a materials or corrosion engineer when residue could attack the alloy or coating, and a Level III when a procedure must be changed to allow a different couplant.",
+  "sections": [
+    {
+      "heading": "Pick by the job in front of you",
+      "html": "\u003ctable>\u003ccaption>Starting choice by situation\u003c/caption>\u003cthead>\u003ctr>\u003cth>Situation\u003c/th>\u003cth>Start with\u003c/th>\u003cth>Reason\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Flat plate, horizontal\u003c/td>\u003ctd>Thin gel or water\u003c/td>\u003ctd>Little runs off and clean-up is light\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Rough casting or weld surface\u003c/td>\u003ctd>Glycerin or thicker gel\u003c/td>\u003ctd>Fills the valleys\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Vertical shell or overhead\u003c/td>\u003ctd>Gel or paste\u003c/td>\u003ctd>Resists sag and drip\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Hot surface\u003c/td>\u003ctd>A couplant rated above the measured temperature\u003c/td>\u003ctd>Ordinary fluids boil or burn\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Normal-incidence shear wave\u003c/td>\u003ctd>Very viscous shear couplant\u003c/td>\u003ctd>Thin fluids will not carry shear motion\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Nickel alloy or austenitic stainless\u003c/td>\u003ctd>Certified low sulfur, low halogen grade\u003c/td>\u003ctd>Residue chemistry can matter\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Crawler or immersion system\u003c/td>\u003ctd>Water, with additives the owner allows\u003c/td>\u003ctd>Flows continuously\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The aim of this table is a first pick for a technician loading a kit. The written procedure may name a couplant, and then that is the answer.\u003c/p>\u003cp>Carry two products where a job mixes positions, such as a thin gel for the floor and a thicker one for the shell. Calibrate for each if the procedure treats them as different, and make sure the report says which areas used which.\u003c/p>"
+    },
+    {
+      "heading": "Why anything is needed at all",
+      "html": "\u003cp>Ultrasound at testing frequencies barely crosses an air gap. The fraction of intensity crossing a single boundary between two materials is four times Z1 times Z2, divided by the square of their sum, where Z is acoustic impedance. Take steel at about 46 million kg per square metre per second and air near 0.0004. The result is roughly 0.0035 percent, which is why a dry probe reads almost nothing.\u003c/p>\u003ctable>\u003ccaption>Single boundary into steel, calculated (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Medium\u003c/th>\u003cth>Impedance, millions\u003c/th>\u003cth>Fraction crossing\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Air\u003c/td>\u003ctd>0.0004\u003c/td>\u003ctd>about 0.004 percent\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Water\u003c/td>\u003ctd>1.48\u003c/td>\u003ctd>about 12 percent\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Glycerin\u003c/td>\u003ctd>2.42\u003c/td>\u003ctd>about 19 percent\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The water and glycerin impedance values come from Evident's couplant page. A real couplant film has two boundaries and a thickness that interacts with the wavelength, so these numbers show ranking, not screen height. The practical lesson stands: exclude air, and keep the film thin and even.\u003c/p>"
+    },
+    {
+      "heading": "Glycerin, gel, paste and water compared",
+      "html": "\u003cp>Glycerin is viscous, has comparatively high impedance and is Evident's general pick for rough surfaces and highly attenuating material, rated to about 90 °C. Evident notes that glycerin left on some metals can cause rust or corrosion and can support mould, so wash it off.\u003c/p>\u003cp>Gels are water based or glycol based thickened fluids. They cling to vertical faces and are the usual choice for weld scanning. Evident lists its D12 gel for rough surfaces, weld scanning and overhead work, also to about 90 °C.\u003c/p>\u003cp>Paste covers two things in shop talk: a very thick ready-made compound, and a couplant powder mixed with water, which sets to a gel or a paste depending on how much water is used. Both hold well on rough or inclined steel. Paste can trap air if slapped on, and it dries into a crust that must be scraped off before painting.\u003c/p>\u003cp>Water is cheap to supply and easy to remove. It runs, evaporates and corrodes bare steel, so scanners often need an inhibitor that the asset owner has accepted.\u003c/p>\u003ctable>\u003ccaption>Handling differences\u003c/caption>\u003cthead>\u003ctr>\u003cth>Property\u003c/th>\u003cth>Glycerin\u003c/th>\u003cth>Gel\u003c/th>\u003cth>Paste\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Stays on overhead work\u003c/td>\u003ctd>Poorly\u003c/td>\u003ctd>Well\u003c/td>\u003ctd>Very well\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Fills rough texture\u003c/td>\u003ctd>Well\u003c/td>\u003ctd>Well\u003c/td>\u003ctd>Well if worked in\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Clean-up\u003c/td>\u003ctd>Water rinse needed\u003c/td>\u003ctd>Wipe, then rinse\u003c/td>\u003ctd>Scrape and rinse\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Risk to watch\u003c/td>\u003ctd>Corrosion and mould if left\u003c/td>\u003ctd>Drying under the probe\u003c/td>\u003ctd>Trapped air, crust\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "Temperature sets a hard limit",
+      "html": "\u003cp>Measure the surface before choosing. Evident warns that common glycerin, glycol and gel couplants vaporise above about 100 °C. Its high temperature gels are rated far higher, for example the I-2 grade to 675 °C, while the H-2 grade is quoted in the high three hundreds. Read the current data sheet because the published ceiling for a grade is the only one that counts.\u003c/p>\u003cp>Magnaflux advises never using a couplant above its auto-ignition temperature, and notes that viscosity falls as temperature rises. Evident also cautions against medium and high temperature grades in unventilated spaces.\u003c/p>\u003cp>Hot gauging needs more than the fluid. Evident gives a guideline for surfaces between about 90 and 425 °C of five seconds of probe contact, ten at most, then at least a minute of air cooling. Use probes and delay lines rated for the heat, and clean baked residue off both faces between readings.\u003c/p>\u003cp>Also think about what happens next to the metal. A weld awaiting repair, a surface about to be coated and an insulated line being closed up each tolerate residue differently. Rinsing water trapped under insulation is itself a corrosion concern, so dry the area before the jacket goes back.\u003c/p>"
+    },
+    {
+      "heading": "Chemistry on stainless, nickel and titanium",
+      "html": "\u003cp>Sulfur, chlorine and fluorine compounds left on some alloys can contribute to cracking or embrittlement, especially if the part is later heated. Codes and customers therefore cap sulfur and halogen content for certain materials. Magnaflux lists sulfur and halogen limits among the specification points to check, and refers to batch certificates.\u003c/p>\u003cp>Do three things before opening a drum on sensitive alloys.\u003c/p>\u003col>\u003cli>Find the limit in the contract, code or site specification, including how it is measured.\u003c/li>\u003cli>Get a certificate for the batch actually delivered, not a general brochure.\u003c/li>\u003cli>Record the batch number on the report and remove residue after testing.\u003c/li>\u003c/ol>\u003cp>A certificate for a dry powder does not cover the water added on site. On restricted materials, do not use a site mix unless the finished product meets the limit and you can show it.\u003c/p>"
+    },
+    {
+      "heading": "Keep the couplant the same from block to part",
+      "html": "\u003cp>Sensitivity is set on a reference block through a film. Change the fluid, and echo height can change. Use the same couplant for calibration and examination, on surfaces of similar finish, and note it on the sheet. Where the part is rougher than the block, the procedure should give a transfer correction measured by comparing back wall or through-transmission echoes.\u003c/p>\u003cp>Example, illustrative: a back wall echo on the smooth block needs 30 dB to reach the reference height, and the same thickness on the part needs 36 dB. The 6 dB difference means the part echo is about half the amplitude at equal gain, and the transfer correction adds 6 dB. Repeat it after a change of couplant. Block selection is covered in \u003ca href=\"/reviews/calibration-blocks-buying-guide-2026\">the calibration block guide\u003c/a>.\u003c/p>\u003cp>Photograph the screen at calibration and again at the end of the shift on the same block. A matching echo shows that probe, cable and coupling behaviour have held up.\u003c/p>"
+    },
+    {
+      "heading": "Surface preparation decides more than the brand",
+      "html": "\u003cp>A technician who changes couplant three times on a bad surface usually needs a scraper, not a fourth bottle. Couplant fills small texture. It does not bridge loose scale, blistered paint, weld spatter or deep pitting under the probe.\u003c/p>\u003ctable>\u003ccaption>Surface condition and what to do\u003c/caption>\u003cthead>\u003ctr>\u003cth>Condition seen\u003c/th>\u003cth>Effect on the signal\u003c/th>\u003cth>Action before scanning\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Loose mill scale\u003c/td>\u003ctd>Entry echo breaks up, readings jump\u003c/td>\u003ctd>Remove scale down to sound material\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Weld spatter\u003c/td>\u003ctd>Probe rocks and loses contact\u003c/td>\u003ctd>Chip and dress the scan zone\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Sound, bonded paint\u003c/td>\u003ctd>Usually transmits, with some loss\u003c/td>\u003ctd>Follow the procedure; allow for coating in thickness mode\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Flaking paint\u003c/td>\u003ctd>Air trapped under the film\u003c/td>\u003ctd>Strip locally, with owner consent\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Pitted surface\u003c/td>\u003ctd>Scatter and uneven film\u003c/td>\u003ctd>Use a thicker couplant or a smaller probe face\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Agree who prepares surfaces before the visit. If the crew must grind, someone has to check that wall thickness is not reduced and that hot work rules permit it.\u003c/p>"
+    },
+    {
+      "heading": "Consumption, containers and contamination",
+      "html": "\u003cp>Estimate quantity so the crew does not run dry and improvise with whatever is in the truck.\u003c/p>\u003cp>Example, illustrative: a scan track 60 mm wide and 20 m long is 1.2 square metres. A film averaging 0.5 mm thick needs 0.6 litre. Waste from drips, rough surfaces and rescans can easily double that, so load about 1.5 litres for the day. At 0.2 mm on a smooth face the same track would need only 0.24 litre before waste.\u003c/p>\u003cul>\u003cli>Keep the product in its labelled container so grade and batch stay traceable.\u003c/li>\u003cli>Do not pour leftover gel back after it has touched a steel surface; it carries grit and rust.\u003c/li>\u003cli>Never thin a certified grade with site water if the certificate matters.\u003c/li>\u003cli>Check storage temperature limits on the data sheet; thickened fluids can separate or freeze.\u003c/li>\u003cli>Bring the safety data sheet, and follow it for skin contact and disposal.\u003c/li>\u003c/ul>\u003cp>For phased array encoder scans, a pump or spray bottle ahead of the wedge keeps the film continuous. Watch that runoff does not reach electrical fittings or make a walkway slippery.\u003c/p>"
+    },
+    {
+      "heading": "Diagnosing coupling faults on the screen",
+      "html": "\u003cp>Screens tell you when the film is failing. Learn the patterns and rescan early.\u003c/p>\u003ctable>\u003ccaption>Fault patterns\u003c/caption>\u003cthead>\u003ctr>\u003cth>What the screen shows\u003c/th>\u003cth>Likely cause\u003c/th>\u003cth>Check\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Screen looks the same with the probe on or off the part\u003c/td>\u003ctd>No sound is entering; only the probe's own initial pulse shows\u003c/td>\u003ctd>Apply couplant and reseat\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Back wall fades and returns in a regular pattern\u003c/td>\u003ctd>Film drying between strokes or wheel slip\u003c/td>\u003ctd>Add couplant, slow down\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Thickness reading drifts upward on hot metal\u003c/td>\u003ctd>Delay line heating\u003c/td>\u003ctd>Cool, re-zero, shorten contact\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Back wall lost over one patch only\u003c/td>\u003ctd>Poor surface, lamination or inclination\u003c/td>\u003ctd>Prepare surface, then investigate before blaming couplant\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Sticky probe that skips\u003c/td>\u003ctd>Couplant too viscous or dried residue\u003c/td>\u003ctd>Clean face, choose thinner grade\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Do not report a loss of back wall as a defect, or as clear, until coupling has been ruled out.\u003c/p>"
+    },
+    {
+      "heading": "A short trial that settles arguments",
+      "html": "\u003cp>When two people disagree about which product to stock, run a timed comparison on the real surface. It costs an afternoon.\u003c/p>\u003col>\u003cli>Pick three places: smooth, typical and worst.\u003c/li>\u003cli>Fix probe, settings and operator.\u003c/li>\u003cli>Apply each product and record gain needed to bring the back wall to 80 percent screen height.\u003c/li>\u003cli>Repeat each placement five times and note the spread.\u003c/li>\u003cli>Hold the probe on a vertical face and time how long the film lasts.\u003c/li>\u003cli>Clean up and note the time and water needed.\u003c/li>\u003c/ol>\u003ctable>\u003ccaption>Example results sheet (figures invented to show the layout)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Product\u003c/th>\u003cth>Gain on typical surface\u003c/th>\u003cth>Spread of five\u003c/th>\u003cth>Vertical film life\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Gel A\u003c/td>\u003ctd>34 dB\u003c/td>\u003ctd>1.5 dB\u003c/td>\u003ctd>4 minutes\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Glycerin B\u003c/td>\u003ctd>33 dB\u003c/td>\u003ctd>2.0 dB\u003c/td>\u003ctd>under 1 minute\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Paste C\u003c/td>\u003ctd>35 dB\u003c/td>\u003ctd>3.0 dB\u003c/td>\u003ctd>over 10 minutes\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>In that invented case, glycerin needs the least gain but will not stay on the wall, the gel is the steadiest, and the paste lasts longest at the cost of repeatability. Small gain differences matter less than a steady signal. Keep the sheet with the procedure file so the next buyer does not repeat the debate from memory.\u003c/p>"
+    },
+    {
+      "heading": "Application, removal and records",
+      "html": "\u003cul>\u003cli>Remove loose scale, spatter and flaking paint first; couplant cannot bridge them.\u003c/li>\u003cli>Apply to a strip slightly wider than the probe path so the film does not break mid-scan.\u003c/li>\u003cli>For phased array encoders, check that wheels do not skid on the wet track.\u003c/li>\u003cli>Rinse and dry before coating, and follow the coating supplier's cleanliness requirement.\u003c/li>\u003cli>Write product name, grade and batch on the report.\u003c/li>\u003c/ul>\u003cp>Loss of coupling is the commonest silent fault in manual UT. Watch the entry signal or a back wall monitor gate, and rescan any length where it faded. Where a supplier offers a trial, compare two products on your own surface using \u003ca href=\"/guides/ndt-equipment-demo-checklist\">the equipment demonstration checklist\u003c/a>.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can engine oil or grease be used as couplant?",
+      "a": "It transmits sound, but it complicates coating and may contain sulfur or other contaminants. Use it only if the procedure and owner allow it."
+    },
+    {
+      "q": "Is gel weaker than glycerin acoustically?",
+      "a": "It depends on the formulation. Manufacturers do not always publish gel impedance, so compare echo height on your block under identical settings."
+    },
+    {
+      "q": "Why does the signal fade on a warm pipe?",
+      "a": "The film is drying or boiling, or the probe is heating. Check surface temperature, change to a rated grade and shorten contact time."
+    },
+    {
+      "q": "Does couplant affect thickness readings?",
+      "a": "A thick film can add a small offset, particularly with single echo methods on rough steel. Echo-to-echo modes reduce that sensitivity."
+    },
+    {
+      "q": "What should be recorded about couplant?",
+      "a": "Trade name, grade, batch, any certificate required for the material, and whether a transfer correction was applied."
+    }
+  ],
+  "related": [
+    "/reviews/calibration-blocks-buying-guide-2026",
+    "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
+    "/ultrasonic",
+    "/guides/rented-ndt-kit-handover-record-reconciliation"
+  ],
+  "references": [
+    {
+      "label": "Evident: ultrasonic couplant application note",
+      "url": "https://ims.evidentscientific.com/en/applications/ultrasonic-couplant"
+    },
+    {
+      "label": "Evident: high temperature ultrasonic testing",
+      "url": "https://ims.evidentscientific.com/en/applications/high-temperature-ultrasonic-testing"
+    },
+    {
+      "label": "Magnaflux: choosing an ultrasonic couplant",
+      "url": "https://magnaflux.com/Magnaflux/Resources/Blogs/Factors-to-Consider-When-Choosing-an-Ultrasonic-Couplant"
+    },
+    {
+      "label": "Magnaflux: UT-X couplant powder product data sheet",
+      "url": "https://www.magnaflux.com/Files/Product-Data-Sheets/English-Product-Data-Sheets/UT-X-Powder_Product-Data-Sheet_English.pdf"
+    }
+  ],
+  "modified": "2027-01-01"
+};
 
 export const metadata: Metadata = {
-  title: "UT Couplant: Glycerin vs Gel vs Paste — When Each One Fits",
-  description: "UT Couplant explained for inspection contractors — covering UT couplant, common pitfalls, and the data your audit packet needs.",
-  keywords: ["UT couplant","ultrasonic gel","glycerin couplant","couplant selection"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-equipment-reviews.vercel.app/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits" },
-  openGraph: {
-    title: "UT Couplant: Glycerin vs Gel vs Paste — When Each One Fits",
-    description: "UT Couplant explained for inspection contractors — covering UT couplant, common pitfalls, and the data your audit packet needs.",
-    type: 'article',
-    url: "https://ndt-equipment-reviews.vercel.app/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits",
-    siteName: "NDT Equipment Reviews",
-    locale: 'en_US',
-    publishedTime: "2026-05-04T00:00:00.000Z",
-    modifiedTime: "2026-05-04T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-equipment-reviews.vercel.app/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "UT Couplant: Glycerin vs Gel vs Paste — When Each One Fits",
-  "description": "UT Couplant explained for inspection contractors — covering UT couplant, common pitfalls, and the data your audit packet needs.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-equipment-reviews.vercel.app"
-  },
-  "datePublished": "2026-05-04T00:00:00.000Z",
-  "dateModified": "2026-05-04T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-equipment-reviews.vercel.app/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits"
-  },
-  "keywords": "UT couplant, ultrasonic gel, glycerin couplant, couplant selection"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/reviews" className="hover:underline">reviews</a>
-        <span> / </span>
-        <span>UT Couplant: Glycerin vs Gel vs Paste — When Each One Fits</span>
-      </nav>
-      <h1>UT Couplant: Glycerin vs Gel vs Paste — When Each One Fits</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions inspection contractors, NDT equipment buyers, QA leads need to make when working on NDT equipment selection and reviews. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of ut couplant that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any inspection contractors how often ut couplant drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most ut couplant programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Application fit</th><td>Which parts of the intended examination are represented by the proposed demonstration?</td></tr><tr><th>Reference and settings</th><td>Could another authorized operator understand and reproduce the documented setup?</td></tr><tr><th>Operator and data workflow</th><td>Can your reviewer use the exported evidence without the supplier operating the instrument?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to ut couplant usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible ut couplant report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of ut couplant should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize ut couplant in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/manufacturing-ndt-inspection-companies-abu-dhabi" rel="noopener">the manufacturing ndt inspection companies abu dhabi resource on Atlantis NDT</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-erp-pune" rel="noopener">the affordable NDT ERP option for pune</a> to align their practice with what is already published in the wider community.</p><h3>How UT couplant fits into the bigger picture</h3>
-<p>It is easy to study UT couplant as an isolated subject — most courses do exactly that — but the engineering value only appears when you place UT couplant alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/phased-array-ultrasonic-testing-complete-technical-guide" rel="noopener">the complete PAUT technical guide</a> to align their practice with what is already published in the wider community. For most inspection contractors the question is not "what is UT couplant?" but "where does UT couplant sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in UT couplant, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on ultrasonic gel</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>couplant selection engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in UT couplant usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How ultrasonic gel fits into the bigger picture</h3>
-<p>It is easy to study ultrasonic gel as an isolated subject — most courses do exactly that — but the engineering value only appears when you place ultrasonic gel alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://atlantisndt.com/blog/phased-array-ultrasonic-testing-complete-technical-guide" rel="noopener">the complete PAUT technical guide</a> to align their practice with what is already published in the wider community. For most inspection contractors the question is not "what is ultrasonic gel?" but "where does ultrasonic gel sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in ultrasonic gel, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on glycerin couplant</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-
-<h2>Related on NDT Equipment Reviews</h2>
-<ul>
-<li><a href="/reviews/calibration-blocks-buying-guide-2026">Epoch 6LT vs Epoch 650: A Real-World Comparison for Field UT</a></li>
-<li><a href="/reviews/phased-array-probe-buying-guide-frequency-and-aperture">OmniScan X3 vs X3 64: Which Channel Count Actually Fits Your Work?</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

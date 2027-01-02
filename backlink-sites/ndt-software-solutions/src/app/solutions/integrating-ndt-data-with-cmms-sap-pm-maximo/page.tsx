@@ -1,121 +1,115 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-software-solutions",
+  "path": "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
+  "title": "Integrating NDT Data With SAP PM or IBM Maximo",
+  "description": "What to send from NDT reporting to SAP Plant Maintenance or IBM Maximo, how to map assets and readings, handle failures and test an interface.",
+  "h1": "Connecting NDT results to SAP Plant Maintenance or IBM Maximo",
+  "summary": "Keep detailed inspection data in the system built for it and send the maintenance system only what it needs to act: the asset key, the result, the key values, the due date, any follow-up request and a link back. Agree a single owner for each field, map identifiers first, and design for failed and repeated messages.",
+  "offer": "erp",
+  "handoff": "Seek outside help when asset tags differ between the maintenance system and inspection files, or when no one can say which system owns a due date. Send sample exports from both sides, the tag convention and one worked inspection from request to close.",
+  "sections": [
+    {
+      "heading": "Decide what crosses the interface",
+      "html": "\u003cp>A computerised maintenance management system (CMMS) or enterprise asset system is good at planning work, scheduling people, recording notifications and work orders, and holding the equipment hierarchy. It is usually a poor home for hundreds of thickness readings per circuit, ultrasonic array files or weld maps. Pushing everything across produces a slow interface and a second, partial copy of the inspection record.\u003c/p>\u003cp>Start with the decisions the maintenance planner must make. Is there an inspection coming due? Did the last one find something that needs work? Where is the report? Which items are blocked from service? Send those facts. Leave measurement detail, images and analysis in the inspection system and give the planner a stable link to it.\u003c/p>\u003ctable>\u003ccaption>Suggested ownership of common data items\u003c/caption>\u003cthead>\u003ctr>\u003cth>Data item\u003c/th>\u003cth>System of record\u003c/th>\u003cth>Direction of flow\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Equipment and functional location hierarchy\u003c/td>\u003ctd>Maintenance system\u003c/td>\u003ctd>Maintenance to inspection\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Condition monitoring locations and readings\u003c/td>\u003ctd>Inspection system\u003c/td>\u003ctd>Summary only to maintenance\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Inspection plan and next due date\u003c/td>\u003ctd>One system, chosen in writing\u003c/td>\u003ctd>The other receives a read-only copy\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Defect requiring work\u003c/td>\u003ctd>Created in inspection, then tracked as a maintenance request\u003c/td>\u003ctd>Inspection to maintenance, status returns\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Work order status and completion\u003c/td>\u003ctd>Maintenance system\u003c/td>\u003ctd>Maintenance to inspection\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Signed report and raw data\u003c/td>\u003ctd>Inspection system\u003c/td>\u003ctd>Link or reference only\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "How the two products model the work",
+      "html": "\u003cp>In SAP Plant Maintenance and the asset management functions of S/4HANA, work hangs from technical objects such as equipment and functional locations. SAP training material describes measuring points on those objects, with a separate measurement document for each reading, and shows that a reading or finding can be set up to raise a malfunction notification. Orders then plan and record the work.\u003c/p>\u003cp>IBM Maximo exposes its data through object structures that can be called over a REST interface (a web-based programming interface). IBM support material shows a service request being created through the MXSR object structure and a work order then generated from that request by a web service method. Version, licensing and site configuration change what is available, so confirm the object names and methods on your own instance.\u003c/p>\u003cp>Neither description means your site is set up that way. Custom fields, approval steps and naming rules vary widely. Ask the system administrator to walk through one real notification before anyone writes a specification.\u003c/p>"
+    },
+    {
+      "heading": "Map identifiers before writing any code",
+      "html": "\u003cp>Most integration failures are identity failures. The inspection file says E101A, the maintenance system says 10-E-101-A, the drawing says E-101 A, and the shell and channel side each have their own circuit. Build a cross-reference table that holds every inspection key, the matching maintenance key, who approved the match and when.\u003c/p>\u003ctable>\u003ccaption>Example cross-reference rows (invented tags)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Inspection key\u003c/th>\u003cth>Maintenance object\u003c/th>\u003cth>Status\u003c/th>\u003cth>Note\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>E101A-SHELL\u003c/td>\u003ctd>10-E-101-A equipment\u003c/td>\u003ctd>Matched\u003c/td>\u003ctd>Circuit level held only in inspection\u003c/td>\u003c/tr>\u003ctr>\u003ctd>P-2207-C03\u003c/td>\u003ctd>Functional location 22-LINE-2207\u003c/td>\u003ctd>Matched\u003c/td>\u003ctd>Several circuits share one location\u003c/td>\u003c/tr>\u003ctr>\u003ctd>V330\u003c/td>\u003ctd>Two records: 33-V-330 and 33-V-330-OLD\u003c/td>\u003ctd>Conflict\u003c/td>\u003ctd>Retire the old record first\u003c/td>\u003c/tr>\u003ctr>\u003ctd>HDR-7\u003c/td>\u003ctd>None\u003c/td>\u003ctd>Missing\u003c/td>\u003ctd>Maintenance team to create or confirm not required\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Count the conflicts and missing rows, and clear them for one unit before connecting anything. A match rate is meaningful only when someone has checked a sample by eye.\u003c/p>"
+    },
+    {
+      "heading": "Message design: requests, results and status",
+      "html": "\u003cp>Keep the number of message types small. Each should carry its own unique identifier so that a retry cannot create a second work request.\u003c/p>\u003ctable>\u003ccaption>A small message set\u003c/caption>\u003cthead>\u003ctr>\u003cth>Message\u003c/th>\u003cth>Trigger\u003c/th>\u003cth>Minimum content\u003c/th>\u003cth>Reply expected\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Asset update\u003c/td>\u003ctd>Asset added, renamed or retired\u003c/td>\u003ctd>Maintenance key, description, parent, status\u003c/td>\u003ctd>Accepted or rejected with reason\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Inspection result\u003c/td>\u003ctd>Report approved\u003c/td>\u003ctd>Asset key, method, date, outcome category, next due date, report link, revision\u003c/td>\u003ctd>Acknowledgement with stored reference\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Follow-up request\u003c/td>\u003ctd>Finding needs work\u003c/td>\u003ctd>Finding ID, asset key, priority proposed by the examiner, short description\u003c/td>\u003ctd>Request or notification number\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Work status\u003c/td>\u003ctd>Order released, completed or cancelled\u003c/td>\u003ctd>Request number, status, date\u003c/td>\u003ctd>None\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Correction\u003c/td>\u003ctd>Approved report revised\u003c/td>\u003ctd>Original reference, new revision, changed values\u003c/td>\u003ctd>Acknowledgement\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Send results only after approval. A draft that reaches the planner can trigger work on a reading that is later corrected. The roles that control approval are discussed in \u003ca href=\"/solutions/role-based-access-control-for-inspection-data\">access control for inspection data\u003c/a>.\u003c/p>\u003cp>Units and precision deserve their own rule. State the unit in the field name or a companion field, round once, and never let one side assume millimetres while the other sends inches. Dates need a stated time zone, especially where a site and its head office sit in different countries.\u003c/p>"
+    },
+    {
+      "heading": "Worked example: one failed and repeated message",
+      "html": "\u003cp>Example with invented data. An examiner approves report UT-0912 on 3 May with a pitted area needing a repair decision. The interface sends follow-up request F-0912-1. The maintenance system creates notification 40000871, but the network drops before the reply arrives. The interface waits and sends the same message again.\u003c/p>\u003cp>A naive design now holds two notifications, and two planners may order scaffolding. A safe design has the receiving side store F-0912-1 with the notification number and return the existing number when it sees that identifier again. The sender records the reference, marks the message complete and stops retrying.\u003c/p>\u003cp>Now add a rejection. The second request names an asset key that was retired last week. The reply is a rejection with a reason, and the message goes to a visible exception queue with an owner and a target response time. A queue nobody reads is the same as a lost message. Report the age of the oldest open exception at the weekly planning meeting.\u003c/p>"
+    },
+    {
+      "heading": "Choose an integration method you can maintain",
+      "html": "\u003cp>The common options are a direct call between the two programming interfaces, a middleware layer the organisation already runs, and a scheduled file exchange. None is right by default.\u003c/p>\u003ctable>\u003ccaption>Trade-offs by method\u003c/caption>\u003cthead>\u003ctr>\u003cth>Method\u003c/th>\u003cth>Suits\u003c/th>\u003cth>Weak points\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Direct interface calls\u003c/td>\u003ctd>One inspection system and one maintenance instance, skilled support\u003c/td>\u003ctd>Every upgrade on either side needs retesting\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Middleware or integration platform\u003c/td>\u003ctd>Several sites or applications\u003c/td>\u003ctd>Another component to own and monitor\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Scheduled file transfer\u003c/td>\u003ctd>Low volume, restricted networks, early pilots\u003c/td>\u003ctd>Delay, manual recovery, weak feedback on rejects\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Use a service account with the least access that will do the job, rotate its credentials and log each call. Never connect with a named person's login. Keep inspection attachments out of the payload unless the maintenance system is the agreed archive, and check \u003ca href=\"/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset\">retention duties\u003c/a> before deciding that.\u003c/p>"
+    },
+    {
+      "heading": "Worked mapping of one finding",
+      "html": "\u003cp>A field by field mapping exposes gaps that a diagram hides. The example below uses an invented finding on a vessel nozzle. The target column describes the kind of field, because the technical names depend on your configuration.\u003c/p>\u003ctable>\u003ccaption>Example mapping for finding F02 on nozzle N3 of vessel V-330 (invented)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Inspection field\u003c/th>\u003cth>Example value\u003c/th>\u003cth>Maintenance target\u003c/th>\u003cth>Rule\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Asset key\u003c/td>\u003ctd>V330\u003c/td>\u003ctd>Technical object or asset number\u003c/td>\u003ctd>Looked up in the cross-reference table; reject if missing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Location\u003c/td>\u003ctd>Nozzle N3, neck\u003c/td>\u003ctd>Long text or component field\u003c/td>\u003ctd>Keep the inspection wording\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Finding ID\u003c/td>\u003ctd>F-0912-2\u003c/td>\u003ctd>External reference\u003c/td>\u003ctd>Used to detect repeats\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Measured value\u003c/td>\u003ctd>6.8 mm remaining\u003c/td>\u003ctd>Long text\u003c/td>\u003ctd>Include unit and method; do not use as a calculation input\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Proposed priority\u003c/td>\u003ctd>High\u003c/td>\u003ctd>Priority code\u003c/td>\u003ctd>Translate through an agreed table; planner may change it\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Report link\u003c/td>\u003ctd>Revision B\u003c/td>\u003ctd>Document link\u003c/td>\u003ctd>Must open with the planner's own access rights\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Required-by date\u003c/td>\u003ctd>12 June 2026\u003c/td>\u003ctd>Requested finish date\u003c/td>\u003ctd>Set by the responsible engineer, not generated by the interface\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Two choices in that table cause argument and are worth settling early. The first is priority. Inspection categories rarely match maintenance priority codes one for one, so write the translation down and say who may override it. The second is closure. A completed work order shows that work was done, not that the finding is resolved. Require a re-examination or a recorded engineering acceptance before the finding closes on the inspection side.\u003c/p>"
+    },
+    {
+      "heading": "Running the interface after go-live",
+      "html": "\u003cp>Give the connection an owner on each side: one person who understands the maintenance configuration and one who understands the inspection data. Agree how an upgrade is announced, how long before it the other party is told and who can pause the interface.\u003c/p>\u003ctable>\u003ccaption>Routine checks\u003c/caption>\u003cthead>\u003ctr>\u003cth>Check\u003c/th>\u003cth>Frequency (example)\u003c/th>\u003cth>What it catches\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Exception queue count and age\u003c/td>\u003ctd>Daily\u003c/td>\u003ctd>Rejected or stuck messages\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Count of approved reports against received results\u003c/td>\u003ctd>Weekly\u003c/td>\u003ctd>Silent losses\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Due dates compared for a sample of assets\u003c/td>\u003ctd>Monthly\u003c/td>\u003ctd>Drift between the two copies\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Cross-reference additions and retirements\u003c/td>\u003ctd>Monthly\u003c/td>\u003ctd>New equipment without a match\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Service account permissions and credential age\u003c/td>\u003ctd>Quarterly\u003c/td>\u003ctd>Excess rights and expired secrets\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Log every message with its identifier, time, direction, outcome and error text. Keep the logs long enough to reconstruct how a disputed work order arose. When a correction is needed, send a new revision through the same route. Typing it directly into the other system leaves the two records disagreeing and no trace of why.\u003c/p>\u003cp>Plan for the day the interface is unavailable for longer than an hour. Write a manual procedure for raising an urgent request by hand, including how the finding identifier is entered so that the queued message does not create a duplicate when service returns. Rehearse it once with a planner and an examiner so that both know the steps.\u003c/p>"
+    },
+    {
+      "heading": "Acceptance tests to run before go-live",
+      "html": "\u003col>\u003cli>Create, update and retire an asset, then confirm the inspection side follows.\u003c/li>\u003cli>Approve a clean result and check that the due date lands in the right field with the right format.\u003c/li>\u003cli>Send the same follow-up twice and confirm that one request exists.\u003c/li>\u003cli>Send a request for an unknown asset and watch it reach the exception queue.\u003c/li>\u003cli>Revise an approved report and confirm the maintenance record shows the new revision.\u003c/li>\u003cli>Take the maintenance system offline for an hour and confirm nothing is lost.\u003c/li>\u003cli>Cancel a work order and confirm the finding stays open on the inspection side.\u003c/li>\u003cli>Use accented characters, long descriptions and a backdated inspection.\u003c/li>\u003c/ol>\u003cp>Repeat the set after every upgrade of either system. Keep the test data and expected results so the check takes hours rather than a fresh design exercise. Field crews who capture results away from the network add queueing to this path; see \u003ca href=\"/solutions/mobile-data-capture-offline-inspection-apps\">offline capture\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Start with a small pilot",
+      "html": "\u003cp>Pick one unit with clean tagging and a cooperative planner. Send only approved results and follow-up requests at first, and leave status return for a second stage if it adds complexity. Run the old manual route beside the interface for a few weeks and compare what arrived. Note each case where a person had to correct something, and decide whether the cause was data, mapping, code or working practice before extending to the next unit.\u003c/p>"
+    },
+    {
+      "heading": "What integration will not fix",
+      "html": "\u003cp>An interface moves data and does not improve it. Weak location numbering, unapproved reports and duplicate equipment records cross the connection faster and look more official on the other side. It also does not set inspection intervals. Any corrosion rate or remaining life shown by either system depends on the inputs users entered, and the responsible engineer and authorised inspector still decide what to do with it.\u003c/p>\u003cp>Before choosing tools, write down the three outcomes the planners want, measure how long each takes today, and check after three months whether they improved. Wider selection questions are listed in the \u003ca href=\"/buyer-guide\">software buyer guide\u003c/a>.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should thickness readings be written into maintenance measuring points?",
+      "a": "Only if planners act on them there. Many sites send a minimum reading or a status per circuit and keep the full grid in the inspection system, which avoids two diverging copies."
+    },
+    {
+      "q": "Can SAP or Maximo hold the inspection report itself?",
+      "a": "Both can hold attachments or document links in typical set-ups. Decide which copy is controlled, and make sure revisions replace or supersede earlier ones visibly."
+    },
+    {
+      "q": "Who should own the next inspection date?",
+      "a": "Pick one system in writing. The other displays a copy and must not allow edits, otherwise the two dates drift apart and nobody knows which is correct."
+    },
+    {
+      "q": "How long does an integration project take?",
+      "a": "It depends mainly on the state of asset tagging and the number of message types. Estimate after the cross-reference exercise on one unit, not before."
+    },
+    {
+      "q": "Is a vendor connector enough on its own?",
+      "a": "A ready connector can save build work, but field mapping, exception handling and testing with your configuration are still needed. Ask to see it handle a rejected message."
+    }
+  ],
+  "related": [
+    "/solutions/mobile-data-capture-offline-inspection-apps",
+    "/solutions/role-based-access-control-for-inspection-data",
+    "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
+    "/buyer-guide"
+  ],
+  "references": [
+    {
+      "label": "SAP Learning: measuring points and counters",
+      "url": "https://learning.sap.com/courses/managing-technical-objects-in-sap-s-4hana-asset-management/working-with-measuring-points-and-counters"
+    },
+    {
+      "label": "IBM Support: service requests and work orders by REST API",
+      "url": "https://www.ibm.com/support/pages/how-create-service-request-and-follow-work-order-using-rest-api"
+    },
+    {
+      "label": "IBM Documentation: Maximo REST and JSON API",
+      "url": "https://www.ibm.com/docs/SSZQTT_7.6.1/com.ibm.mif.doc/gp_intfrmwk/rest_api/c_new_rest_api.html"
+    }
+  ],
+  "modified": "2027-01-02"
+};
 
 export const metadata: Metadata = {
-  title: "Integrating NDT Data With CMMS: SAP PM and Maximo Side-by-Side",
-  description: "Integrating NDT Data With CMMS explained for NDT software buyers — covering NDT CMMS integration, common pitfalls, and the data your audit packet needs.",
-  keywords: ["NDT CMMS integration","SAP PM NDT","Maximo NDT","inspection CMMS"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-software-solutions.vercel.app/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo" },
-  openGraph: {
-    title: "Integrating NDT Data With CMMS: SAP PM and Maximo Side-by-Side",
-    description: "Integrating NDT Data With CMMS explained for NDT software buyers — covering NDT CMMS integration, common pitfalls, and the data your audit packet needs.",
-    type: 'article',
-    url: "https://ndt-software-solutions.vercel.app/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
-    siteName: "NDT Software Solutions",
-    locale: 'en_US',
-    publishedTime: "2025-08-29T00:00:00.000Z",
-    modifiedTime: "2025-08-29T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-software-solutions.vercel.app/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Integrating NDT Data With CMMS: SAP PM and Maximo Side-by-Side",
-  "description": "Integrating NDT Data With CMMS explained for NDT software buyers — covering NDT CMMS integration, common pitfalls, and the data your audit packet needs.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-software-solutions.vercel.app"
-  },
-  "datePublished": "2025-08-29T00:00:00.000Z",
-  "dateModified": "2025-08-29T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-software-solutions.vercel.app/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo"
-  },
-  "keywords": "NDT CMMS integration, SAP PM NDT, Maximo NDT, inspection CMMS"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/solutions" className="hover:underline">solutions</a>
-        <span> / </span>
-        <span>Integrating NDT Data With CMMS: SAP PM and Maximo Side-by-Side</span>
-      </nav>
-      <h1>Integrating NDT Data With CMMS: SAP PM and Maximo Side-by-Side</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT software buyers, integrity IT leads, digital QA managers need to make when working on NDT software and digital inspection platforms. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of ndt cmms integration that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT software buyers how often ndt cmms integration drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most ndt cmms integration programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Shared spreadsheet</th><td>Can a reviewer identify who changed an issued record and recover the previous version?</td></tr><tr><th>Dedicated reporting</th><td>Can the issued report, its evidence and the reason for revision be exported together?</td></tr><tr><th>Integrated NDT ERP</th><td>Who owns each record after migration, and what happens if an integration is unavailable?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to ndt cmms integration usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible ndt cmms integration report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of ndt cmms integration should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize ndt cmms integration in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How NDT CMMS integration fits into the bigger picture</h3>
-<p>It is easy to study NDT CMMS integration as an isolated subject — most courses do exactly that — but the engineering value only appears when you place NDT CMMS integration alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.ampp.org/" rel="noopener nofollow">the AMPP standards portal</a> to align their practice with what is already published in the wider community. For most NDT software buyers the question is not "what is NDT CMMS integration?" but "where does NDT CMMS integration sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in NDT CMMS integration, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on SAP PM NDT</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>inspection CMMS engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in NDT CMMS integration usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-
-<h2>Related on NDT Software Solutions</h2>
-<ul>
-<li><a href="/buyer-guide">NDT Reporting Software Buyer Checklist (2026)</a></li>
-<li><a href="/buyer-guide">On-Prem vs SaaS NDT Platforms: Real Trade-Offs</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

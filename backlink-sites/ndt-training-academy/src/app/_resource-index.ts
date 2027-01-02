@@ -37,12 +37,12 @@ export const resources = [
   },
   {
     "href": "/curriculum/designing-a-level-ii-ut-course-syllabus",
-    "title": "Designing a Level II UT Course Syllabus That Actually Prepares Students",
+    "title": "Designing a Level II UT course syllabus",
     "group": "Subject resources"
   },
   {
     "href": "/curriculum/eye-exam-jaeger-near-vision-ndt-acceptance",
-    "title": "Eye Exam and Jaeger Near Vision: What the NDT Standards Require",
+    "title": "NDT eye exam: Jaeger near vision and colour acceptance",
     "group": "Subject resources"
   },
   {
@@ -57,7 +57,7 @@ export const resources = [
   },
   {
     "href": "/curriculum/mt-and-pt-practical-stations-for-classroom-courses",
-    "title": "MT and PT Practical Stations for Classroom Courses",
+    "title": "MT and PT practical stations for classroom courses",
     "group": "Subject resources"
   },
   {
@@ -92,12 +92,12 @@ export const resources = [
   },
   {
     "href": "/curriculum/online-vs-in-person-ndt-courses-where-each-wins",
-    "title": "Online vs In-Person NDT Courses: Where Each Format Wins",
+    "title": "Online vs in-person NDT courses: where each format works",
     "group": "Subject resources"
   },
   {
     "href": "/curriculum/scheduling-and-tracking-on-the-job-training-hours",
-    "title": "Practical vs Theory Hours: SNT-TC-1A vs CP-189",
+    "title": "Scheduling and tracking on-the-job training hours",
     "group": "Subject resources"
   },
   {

@@ -1,138 +1,111 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-standards-library",
+  "path": "/library/asme-section-viii-div-2-vs-div-1-ndt-comparison",
+  "title": "ASME VIII Division 1 vs Division 2: NDT Differences",
+  "description": "How ASME Section VIII Divisions 1 and 2 set examination extent, joint efficiency, ultrasonic options and records, with a worked shell thickness example.",
+  "h1": "ASME Section VIII Division 2 versus Division 1 for NDT planning",
+  "summary": "Division 1 links radiography extent to a design joint efficiency, with mandatory cases for certain services and materials. Division 2 assigns examination through groups defined in Part 7 and relies on fuller design analysis. Both use ASME Section V for methods. Read the edition on the order, then map each joint to its rule before fabrication.",
+  "offer": "consulting",
+  "handoff": "Outside help is useful when a shop moves from Division 1 to Division 2 work or proposes ultrasonics instead of radiography. An NDT Level III can write and demonstrate the procedures and check the examination plan against the design documents.",
+  "sections": [
+    {
+      "heading": "What actually differs",
+      "html": "\u003cp>Division 1 of ASME Section VIII ties the amount of volumetric examination to a joint efficiency that the designer chooses, subject to mandatory cases. Division 2 ties examination to the material, weld type and service through a classification of examination groups, and expects more detailed design analysis in return for its design rules. For the NDT planner the practical result is that Division 1 jobs are read from the drawing's radiography extent, while Division 2 jobs are read from the examination requirements in Part 7.\u003c/p>\u003cp>This comparison is for the inspection coordinator or Level III who receives a vessel order and has to turn it into a test plan. ASME is the American Society of Mechanical Engineers. RT means radiographic testing, UT ultrasonic testing, MT magnetic particle testing and PT penetrant testing.\u003c/p>"
+    },
+    {
+      "heading": "The Division 1 logic: efficiency buys thickness",
+      "html": "\u003cp>In Division 1, paragraph UW-12 and its table give a joint efficiency, E, that depends on the joint type and the degree of radiographic examination. For a Type 1 butt joint the familiar values are 1.00 with full radiography, 0.85 with spot radiography and 0.70 with none. A lower E makes the required wall thicker.\u003c/p>\u003cp>UW-11 lists where full radiography is not optional. Butt welds in vessels for lethal service are the best known case; the user or designated agent decides whether contents are lethal. Other triggers depend on material and thickness, so read UW-11 and the material part (such as UCS for carbon and low-alloy steel) for the job. Spot examination rules sit in UW-52.\u003c/p>\u003cp>\u003cstrong>Example (illustrative figures).\u003c/strong> A cylindrical shell has a design pressure P of 2.0 MPa, inside radius R of 750 mm and an assumed allowable stress S of 138 MPa. The thin-wall circumferential stress formula in UG-27 is t = PR / (SE - 0.6P), before corrosion allowance.\u003c/p>\u003ctable>\u003ccaption>Effect of joint efficiency on required shell thickness (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Radiography\u003c/th>\u003cth>E\u003c/th>\u003cth>SE - 0.6P (MPa)\u003c/th>\u003cth>Required t (mm)\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Full\u003c/td>\u003ctd>1.00\u003c/td>\u003ctd>136.8\u003c/td>\u003ctd>10.96\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Spot\u003c/td>\u003ctd>0.85\u003c/td>\u003ctd>116.1\u003c/td>\u003ctd>12.92\u003c/td>\u003c/tr>\u003ctr>\u003ctd>None\u003c/td>\u003ctd>0.70\u003c/td>\u003ctd>95.4\u003c/td>\u003ctd>15.72\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>The numerator is 2.0 x 750 = 1500 in every row. Dropping from full to spot radiography adds about 2 mm of wall before corrosion allowance and plate rounding. That trade is why the radiography extent is a design input and cannot be changed on the shop floor without redoing the calculation.\u003c/p>"
+    },
+    {
+      "heading": "The Division 2 logic: classes of vessel and examination groups",
+      "html": "\u003cp>Division 2 was completely rewritten for its 2007 edition. It carries explicit analysis rules in Part 5, including protection against plastic collapse and fatigue assessment, which Division 1 does not set out in the same way. Part 7 holds the inspection and examination requirements.\u003c/p>\u003cp>Part 7 groups welded joints by factors such as material group, thickness and weld category, and assigns each group an extent of volumetric and surface examination linked to the weld joint efficiency used in design. This page does not reproduce the tables or their percentages. Open Part 7 of the edition on the order and record the examination group for every seam before writing the plan.\u003c/p>\u003cp>The Manufacturer's Design Report and the User's Design Specification are central documents in Division 2. The user states service conditions, including cyclic and lethal service, and those statements can change what examination is required. If the specification is silent on something that affects NDT, raise it before fabrication starts.\u003c/p>"
+    },
+    {
+      "heading": "Method selection on the two routes",
+      "html": "\u003cp>Both divisions call up ASME Section V for examination methods and the division's own rules for acceptance. Section V tells the technician how to examine; Section VIII says where, how much and what passes.\u003c/p>\u003cp>UT can replace RT in defined circumstances in both divisions, with conditions on equipment, data recording and personnel. Computer-based phased array or time-of-flight diffraction set-ups with stored raw data are commonly what those conditions point toward. Confirm the paragraph and conditions in the edition on the order, and get the Authorized Inspector's agreement to the procedure before welding is complete.\u003c/p>\u003ctable>\u003ccaption>Questions to settle before quoting or planning\u003c/caption>\u003cthead>\u003ctr>\u003cth>Topic\u003c/th>\u003cth>Division 1\u003c/th>\u003cth>Division 2\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>What drives volumetric extent\u003c/td>\u003ctd>Joint efficiency chosen in design, plus mandatory cases\u003c/td>\u003ctd>Examination group and joint efficiency under Part 7\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Where acceptance criteria live\u003c/td>\u003ctd>Mandatory appendices and UW rules\u003c/td>\u003ctd>Part 7 and related rules\u003c/td>\u003c/tr>\u003ctr>\u003ctd>User input\u003c/td>\u003ctd>Service declarations such as lethal service\u003c/td>\u003ctd>User's Design Specification\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Fatigue screening\u003c/td>\u003ctd>Not set out as in Division 2\u003c/td>\u003ctd>Part 5 rules may flag fatigue-sensitive details\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Ultrasonics in lieu of radiography\u003c/td>\u003ctd>Permitted with stated conditions\u003c/td>\u003ctd>Permitted with stated conditions\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "Hydrostatic test and the design margin",
+      "html": "\u003cp>A public Oak Ridge National Laboratory comparison of the 2021 edition reports that the Division 2 minimum hydrostatic test is 1.25 times the maximum allowable working pressure multiplied by a stress ratio, against 1.3 times the maximum allowable working pressure for Division 1, which the code also adjusts by a stress ratio. Earlier editions used different factors. The same report notes that both divisions limit allowable stress to no more than two thirds of yield.\u003c/p>\u003cp>\u003cstrong>Example.\u003c/strong> For a vessel with a maximum allowable working pressure of 2.0 MPa and a stress ratio of 1.00 at test temperature, the Division 2 figure is 1.25 x 2.0 = 2.50 MPa and the Division 1 figure is 1.3 x 2.0 = 2.60 MPa. Real ratios depend on materials and temperature, so use the code formula.\u003c/p>\u003cp>A pressure test is not a substitute for weld examination. A planar flaw can survive a single test and grow in service, which is why the NDT extent and the test are separate requirements. Plan surface examinations that the code places after the test, if any, as separate steps on the traveller.\u003c/p>"
+    },
+    {
+      "heading": "Planning the NDT for each route",
+      "html": "\u003cp>A workable sequence for either division:\u003c/p>\u003col>\u003cli>Confirm division, edition and any user specification in writing.\u003c/li>\u003cli>Mark every welded joint with its category (A, B, C, D) on a weld map.\u003c/li>\u003cli>For Division 1, write the UW-11 and UW-12 radiography extent against each seam; for Division 2, write the examination group.\u003c/li>\u003cli>Add surface examination requirements for nozzles, attachments, overlay and repairs.\u003c/li>\u003cli>Fix the timing relative to post-weld heat treatment, since some materials require examination after it.\u003c/li>\u003cli>Agree procedures and personnel qualification with the Authorized Inspector.\u003c/li>\u003c/ol>\u003cp>Nozzle and attachment welds deserve their own lines. Their geometry often limits RT, and UT coverage depends on access from the shell or nozzle bore. A scan plan that shows beam coverage of the weld and heat-affected zone, drawn before fabrication, exposes dead zones while the design can still change.\u003c/p>"
+    },
+    {
+      "heading": "Records the data report depends on",
+      "html": "\u003cp>The vessel's data report and the manufacturer's quality control system rely on NDT records that trace each result to a joint. Radiographs or digital images, UT raw data where required, technique sheets, calibration checks and repair history should all carry the same joint numbers as the weld map.\u003c/p>\u003cp>Personnel qualification follows the division's rules, which refer to employer written practices or central certification schemes. Read the applicable paragraph, because accepted standards and editions are named there. Keep certificates and vision test records current for the dates of examination.\u003c/p>\u003cp>Partial records cause more delay at the end of a job than bad welds. Check the file against the weld map weekly so that a missing shot or an unsigned sheet is found while the joint is still accessible.\u003c/p>\u003ctable>\u003ccaption>Minimum content of a joint record\u003c/caption>\u003cthead>\u003ctr>\u003cth>Field\u003c/th>\u003cth>Why the reviewer needs it\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Joint number and category\u003c/td>\u003ctd>Links the result to the design rule\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Welder or operator identity\u003c/td>\u003ctd>Supports tracing of repeat defects\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Procedure and revision\u003c/td>\u003ctd>Shows the technique was approved\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Extent examined, with start and end points\u003c/td>\u003ctd>Proves spot or partial coverage\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Indications, disposition and repair number\u003c/td>\u003ctd>Shows closure\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "A worked planning walk-through",
+      "html": "\u003cp>The following job is invented. A shop receives an order for a horizontal carbon steel separator, 1,500 mm inside diameter, with two elliptical heads, three nozzles above 100 mm size and a saddle support. The purchase order names Division 1 and says 'spot radiography'.\u003c/p>\u003cp>The planner first asks the user to confirm whether the service is lethal. It is not, but it contains sour water, so the specification adds hardness limits and surface examination after heat treatment. Next the planner checks the drawing: the longitudinal seam was calculated with the spot efficiency, and the head-to-shell seams with the same. Each seam therefore needs its spot increments, placed where the Inspector directs, including welder coverage.\u003c/p>\u003cp>The nozzle welds are outside spot radiography altogether. Their examination comes from the drawing and the user specification, here MT of the completed attachment welds. The saddle-to-shell welds receive visual examination and MT on the termination points, because the owner asked for it.\u003c/p>\u003ctable>\u003ccaption>Draft test plan for the example separator (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Weld\u003c/th>\u003cth>Category\u003c/th>\u003cth>Method\u003c/th>\u003cth>Basis\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Shell long seam\u003c/td>\u003ctd>A\u003c/td>\u003ctd>Spot RT\u003c/td>\u003ctd>Design efficiency\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Head-to-shell seams\u003c/td>\u003ctd>B\u003c/td>\u003ctd>Spot RT\u003c/td>\u003ctd>Design efficiency\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Nozzle to shell\u003c/td>\u003ctd>D\u003c/td>\u003ctd>MT after welding\u003c/td>\u003ctd>User specification\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Saddle wear plate fillets\u003c/td>\u003ctd>Attachment\u003c/td>\u003ctd>Visual and MT at ends\u003c/td>\u003ctd>Owner request\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Repair areas\u003c/td>\u003ctd>As found\u003c/td>\u003ctd>Original method plus surface check\u003c/td>\u003ctd>Procedure\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Had the same order cited Division 2, the planner would begin with the User's Design Specification and assign examination groups before preparing any such table.\u003c/p>"
+    },
+    {
+      "heading": "Where plans go wrong at the change from one division to the other",
+      "html": "\u003cp>A shop experienced in Division 1 tends to carry over habits. It books radiography by seam length, treats nozzle welds as visual items and leaves ultrasonic examination to a late decision. On a Division 2 order each of those can be wrong, because the examination group may call for volumetric and surface checks on joints the shop never shot before, and access for a probe has to be designed in.\u003c/p>\u003cp>Review three things at contract review: whether thickness allows a sensible ultrasonic scan from the available surfaces, whether the surface finish and weld caps permit coupling, and whether calibration blocks of the right material and curvature exist. Ordering a block late can hold a vessel for weeks, long after the welding is finished.\u003c/p>\u003cp>Also agree how indications will be recorded. Stored scan data is only useful if the file names, joint numbers and encoder zero positions let another person reopen the scan and find the same spot on the vessel.\u003c/p>"
+    },
+    {
+      "heading": "Choosing between the divisions is a design decision",
+      "html": "\u003cp>Division 2 tends to pay off where wall thickness, high pressure, expensive alloy or cyclic service make the analysis worthwhile. Division 1 is often simpler for moderate duty. The NDT planner does not choose the division, but should tell the designer early when a joint cannot be examined to the extent the chosen efficiency or examination group assumes.\u003c/p>\u003cp>Never transfer an acceptance value or an extent from one division to the other because the shop is used to it. Quote the paragraph number from the licensed copy in the procedure, and re-check it when the edition on the purchase order changes.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does Division 2 require more radiography than Division 1?",
+      "a": "Not as a blanket rule. The extent follows the examination group and joint efficiency, and ultrasonic examination may be permitted with conditions. Compare the two for the actual material, thickness and service."
+    },
+    {
+      "q": "Can a Division 1 vessel skip radiography completely?",
+      "a": "Some designs may use the no-radiography joint efficiency and accept a thicker wall, but UW-11 and the material rules make examination mandatory in many cases. Check those before assuming it is allowed."
+    },
+    {
+      "q": "Who decides whether service is lethal?",
+      "a": "The user or the designated agent makes that determination and states it. The manufacturer then applies the code requirements that follow from it."
+    },
+    {
+      "q": "Which document describes how to do the UT or RT?",
+      "a": "ASME Section V gives the methods, as invoked by Section VIII. Acceptance standards and extent come from the division being built to."
+    },
+    {
+      "q": "Can spot radiography results be used to accept a whole seam?",
+      "a": "Spot rules accept or reject increments of weld through defined sampling and follow-up shots. Apply the UW-52 process rather than treating one good film as proof of the whole seam."
+    }
+  ],
+  "related": [
+    "/library/european-pressure-equipment-directive-ped-ndt-rules",
+    "/library/choosing-the-right-pipe-code-asme-b31-1-vs-b31-3-vs-b31-8",
+    "/asme",
+    "/guides/written-practice-procedure-acceptance"
+  ],
+  "references": [
+    {
+      "label": "ORNL report comparing 2007 and 2021 Section V and Section VIII",
+      "url": "https://info.ornl.gov/sites/publications/Files/Pub175791.pdf"
+    },
+    {
+      "label": "National Board: worked example of Table UW-12 efficiencies and lethal service radiography",
+      "url": "https://www.nationalboard.org/PrintPage.aspx?NewsPageID=144"
+    },
+    {
+      "label": "US Department of Energy report comparing EN 13445 and ASME VIII Division 1",
+      "url": "https://www.energy.gov/sites/default/files/2024-08/Report%20-%20EN%2013445,%20ASME%20VIII%20Div.1%20Comparison.pdf"
+    }
+  ],
+  "modified": "2027-01-02"
+};
 
 export const metadata: Metadata = {
-  title: "ASME Section VIII Div 2 vs Div 1: NDT Comparison",
-  description: "A field-oriented walkthrough of ASME VIII Div 2 for NDT procedure writers, with decision matrices, code references, and the documentation auditors actually...",
-  keywords: ["ASME VIII Div 2","Section VIII Div 1","vessel design code","vessel NDT requirements"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-standards-library.vercel.app/library/asme-section-viii-div-2-vs-div-1-ndt-comparison" },
-  openGraph: {
-    title: "ASME Section VIII Div 2 vs Div 1: NDT Comparison",
-    description: "A field-oriented walkthrough of ASME VIII Div 2 for NDT procedure writers, with decision matrices, code references, and the documentation auditors actually...",
-    type: 'article',
-    url: "https://ndt-standards-library.vercel.app/library/asme-section-viii-div-2-vs-div-1-ndt-comparison",
-    siteName: "NDT Standards Library",
-    locale: 'en_US',
-    publishedTime: "2025-12-23T00:00:00.000Z",
-    modifiedTime: "2025-12-23T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-standards-library.vercel.app/library/asme-section-viii-div-2-vs-div-1-ndt-comparison", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "ASME Section VIII Div 2 vs Div 1: NDT Comparison",
-  "description": "A field-oriented walkthrough of ASME VIII Div 2 for NDT procedure writers, with decision matrices, code references, and the documentation auditors actually...",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-standards-library.vercel.app"
-  },
-  "datePublished": "2025-12-23T00:00:00.000Z",
-  "dateModified": "2025-12-23T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-standards-library.vercel.app/library/asme-section-viii-div-2-vs-div-1-ndt-comparison"
-  },
-  "keywords": "ASME VIII Div 2, Section VIII Div 1, vessel design code, vessel NDT requirements"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/library" className="hover:underline">library</a>
-        <span> / </span>
-        <span>ASME Section VIII Div 2 vs Div 1: NDT Comparison</span>
-      </nav>
-      <h1>ASME Section VIII Div 2 vs Div 1: NDT Comparison</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT procedure writers, code/standard specialists, integrity engineers need to make when working on NDT standards and codes reference. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of asme viii div 2 that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT procedure writers how often asme viii div 2 drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most asme viii div 2 programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Personnel programme</th><td>Who certifies and authorizes personnel for the intended work?</td></tr><tr><th>Examination instructions</th><td>Does the instruction cover the actual material, geometry and examination objective?</td></tr><tr><th>Acceptance and disposition</th><td>Who can decide the disposition when two referenced requirements differ?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to asme viii div 2 usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible asme viii div 2 report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of asme viii div 2 should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize asme viii div 2 in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-training-ruwais" rel="noopener">the ndt training ruwais training programme</a> to align their practice with what is already published in the wider community.</p><h3>How ASME VIII Div 2 fits into the bigger picture</h3>
-<p>It is easy to study ASME VIII Div 2 as an isolated subject — most courses do exactly that — but the engineering value only appears when you place ASME VIII Div 2 alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nadcap.com/" rel="noopener nofollow">the NADCAP audit programme overview</a> to align their practice with what is already published in the wider community. For most NDT procedure writers the question is not "what is ASME VIII Div 2?" but "where does ASME VIII Div 2 sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in ASME VIII Div 2, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on Section VIII Div 1</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>vessel NDT requirements engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in ASME VIII Div 2 usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How Section VIII Div 1 fits into the bigger picture</h3>
-<p>It is easy to study Section VIII Div 1 as an isolated subject — most courses do exactly that — but the engineering value only appears when you place Section VIII Div 1 alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.nadcap.com/" rel="noopener nofollow">the NADCAP audit programme overview</a> to align their practice with what is already published in the wider community. For most NDT procedure writers the question is not "what is Section VIII Div 1?" but "where does Section VIII Div 1 sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in Section VIII Div 1, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on vessel design code</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>ASME VIII Div 2 engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-
-<h2>Related on NDT Standards Library</h2>
-<ul>
-<li><a href="/asme">ASME Section V 2025 Edition: What Changed and What It Means</a></li>
-<li><a href="/international">ISO 9712 vs EN-ISO vs ASNT: Cross-Recognition Realities</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

@@ -1,0 +1,108 @@
+{
+ "site": "ndt-software-solutions",
+ "path": "/solutions/role-based-access-control-for-inspection-data",
+ "title": "Role-Based Access Control for Inspection Data",
+ "description": "Set up roles for inspection data: who may capture, review, approve, edit and delete, how to separate duties, handle client access and audit it.",
+ "h1": "Setting up role-based access for NDT and inspection data",
+ "summary": "Give each person the smallest set of actions their job needs, on only the assets and clients they work for. Separate capture from approval, lock signed reports so that changes create revisions, tie signing rights to current certification, remove access the day a person leaves, and review the whole list on a fixed cycle.",
+ "offer": "reporting",
+ "handoff": "Outside help is useful when client separation, certification-based signing and an existing company sign-on have to work together, or after an audit finding on shared accounts. Provide the user list, role definitions and an export of recent permission changes.",
+ "sections": [
+  {
+   "heading": "What goes wrong without roles",
+   "html": "<p>Inspection systems often start with everyone able to do everything, because the first users are a small trusted team. Then a second client arrives, a subcontractor needs to upload results and a temporary reviewer is added for a shutdown. Months later nobody can say who could have changed a reading, which is the question an auditor or an investigator asks first.</p><p>Role-based access control means permissions are attached to roles, and people are given roles, rather than being granted rights one at a time. NIST describes the related attribute-based approach in SP 800-162, where decisions also use facts about the user, the object and the conditions, such as the site or client a record belongs to. Inspection work usually needs both: a role says what a person may do, and attributes say on which records.</p>"
+  },
+  {
+   "heading": "Define roles from actions, not job titles",
+   "html": "<p>List the actions first: create a job, capture data, edit own draft, submit, review, approve, revise after issue, delete, export in bulk, manage users and change templates or limits. Then group them.</p><table><caption>Example role and action matrix (adapt to your own process)</caption><thead><tr><th>Action</th><th>Technician</th><th>Reviewer</th><th>Approver</th><th>Planner</th><th>Client viewer</th><th>Administrator</th></tr></thead><tbody><tr><td>Capture and edit own draft</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr><tr><td>Return a report with comments</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr><tr><td>Approve and issue</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr><tr><td>Create and assign jobs</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td></tr><tr><td>View issued reports</td><td>Own jobs</td><td>Assigned area</td><td>Assigned area</td><td>Status only</td><td>Own assets</td><td>No content by default</td></tr><tr><td>Change acceptance limits or templates</td><td>No</td><td>No</td><td>Propose</td><td>No</td><td>No</td><td>Apply approved change</td></tr><tr><td>Manage accounts and roles</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td></tr></tbody></table><p>Note the last column. The person who manages accounts does not need to read or approve reports. Keeping administration apart from technical authority limits what one compromised account can do.</p>"
+  },
+  {
+   "heading": "Separate duties where the record depends on it",
+   "html": "<p>The core separation is that the person who captured a result does not approve it. Whether a second person is required for a given method is set by your written practice, procedure and contract, so configure the system to enforce whatever they say.</p><p>Small crews make this awkward. If one qualified person is alone on a remote job, write the exception rule in advance: who may approve remotely, within what time, and what the report shows until then. An exception used through a shared password is not an exception rule.</p><p>Also separate changes to limits from use of limits. A technician who can edit the minimum thickness stored against a location can turn a reject into an accept without touching a reading. Limit changes should need a named proposer, a named approver, a reason and a dated history.</p>"
+  },
+  {
+   "heading": "Scope by client, site and asset",
+   "html": "<p>A role without a boundary lets a reviewer for one client open another client's reports. Attach a scope to every assignment, for example client, site, unit or project, with a start and end date.</p><table><caption>Example assignments with invented names</caption><thead><tr><th>User</th><th>Role</th><th>Scope</th><th>Ends</th></tr></thead><tbody><tr><td>T. Adeyemi</td><td>Technician</td><td>Client A, crude unit shutdown</td><td>30 June</td></tr><tr><td>M. Larsen</td><td>Reviewer and approver</td><td>Client A, all sites</td><td>Annual review</td></tr><tr><td>R. Gupta</td><td>Technician</td><td>Client B, tank farm</td><td>Contract end</td></tr><tr><td>Client A engineer</td><td>Client viewer</td><td>Client A issued reports only</td><td>Contract end</td></tr><tr><td>Integration account</td><td>Service: send results, read asset list</td><td>Client A sites</td><td>Annual credential rotation</td></tr></tbody></table><p>Worked check: could T. Adeyemi see Client B tank results? The assignment names Client A only, so the answer must be no, including through search, reports, exports, notification emails and attached photographs. Test those side routes, because screens are often restricted while exports are not.</p>"
+  },
+  {
+   "heading": "Link signing rights to certification",
+   "html": "<p>Approval rights should depend on more than a role name. Under employer-based schemes such as ASNT SNT-TC-1A, the employer certifies personnel under its written practice, with certification specific to method and level. Store method, level, expiry date and vision test date with the user record, and stop a person signing a method for which the record is not current.</p><p>Decide whether an expired certificate blocks or only warns. A block is safer for signatures. A warning may be right for capture by a trainee under supervision, provided the supervising certified person is named on the record. Check how the system behaves on the expiry day and for reports drafted before it.</p><p>Electronic signatures should belong to one person, require fresh authentication and freeze the content signed. Sites regulated under 21 CFR Part 11 have formal duties here, including access limited to authorised individuals, authority checks and time-stamped audit trails that do not hide earlier values. Other sites can borrow the same three ideas.</p>"
+  },
+  {
+   "heading": "Accounts through their whole life",
+   "html": "<ol><li>Request: a manager states the role, scope and end date in writing.</li><li>Grant: an administrator applies it and records who asked.</li><li>Change: a move between projects removes old scope before adding new.</li><li>Leave: access is disabled the same day, but the name stays on past records.</li><li>Review: each scope owner confirms the list of users on a fixed cycle, for example quarterly.</li></ol><p>Use single sign-on with multi-factor authentication where the organisation has it, so that leaving the company also closes the inspection account. Subcontractors and client users often sit outside that directory. Give them individual accounts with an expiry date, and make renewal a deliberate act. No generic logins such as \"inspector1\" shared by a crew, including on <a href=\"/solutions/mobile-data-capture-offline-inspection-apps\">offline field devices</a>.</p>"
+  },
+  {
+   "heading": "Worked example: a finding disputed three months later",
+   "html": "<p>Example with invented people and values. A report issued in March shows a minimum thickness of 8.4 mm on a piping elbow. In June a client engineer says the site remembers a figure below 7 mm being mentioned during the job. With good access control the question can be answered in minutes.</p><p>The history shows that a technician entered 6.8 mm at 10:12, changed it to 8.4 mm at 10:15 with the reason \"re-measured after removing scale\", and submitted at 14:40. The reviewer queried the change, asked for a photograph of the cleaned spot and then approved. No one else edited the record, and no change was made to the limit stored for the location.</p><p>Now replay it with a shared crew login and editable issued reports. The same two numbers may exist, but nobody can say who made the change, when, or whether it happened before or after approval. The technician may well have done everything properly and still be unable to show it. Individual accounts protect honest people as much as they deter careless ones.</p>"
+  },
+  {
+   "heading": "Subcontractors and temporary staff",
+   "html": "<p>Shutdowns bring people who need access for a few weeks. Prepare for them before the first day, because a rushed account request usually ends with someone borrowing a colleague's password.</p><table><caption>Temporary access checklist</caption><thead><tr><th>Before arrival</th><th>During the job</th><th>At demobilisation</th></tr></thead><tbody><tr><td>Individual account with an end date</td><td>Scope limited to assigned units</td><td>Disable on the last shift</td></tr><tr><td>Certificates and vision test uploaded and checked</td><td>Expiry warnings visible to the coordinator</td><td>Confirm no unsubmitted records remain</td></tr><tr><td>Data handling terms signed</td><td>Exports restricted</td><td>Collect or wipe issued devices</td></tr><tr><td>Approver named for their reports</td><td>Sample of audit events reviewed</td><td>Keep name and certification on past records</td></tr></tbody></table><p>Decide whether a subcontracting firm may administer its own users. If it may, limit that right to creating accounts inside its own scope, never to assigning approval authority or widening the scope itself. Your quality function should still see the list and approve signing rights.</p>"
+  },
+  {
+   "heading": "Emergency access and system administrators",
+   "html": "<p>Sooner or later an approver is ill on the day a report is needed, or a client record is locked in the wrong state. Plan a controlled way through instead of leaving a master password in a drawer. A break-glass account is a rarely used account with wide rights, whose credentials are stored securely and whose every use raises a notice to a second person. After use, change the credentials and write down what was done and why.</p><p>Remember the people behind the screens. Database administrators and hosting staff may be able to alter data without passing through application roles. Ask the supplier, or your own IT team, how such access is requested, logged and reviewed, and whether a change made underneath the application would be detected. Hash values stored separately for issued reports give one independent check. Backups need the same protection, since a copy of the database contains everything the roles were meant to separate.</p>"
+  },
+  {
+   "heading": "Deletion, revision and the audit trail",
+   "html": "<p>Issued reports should not be editable. A correction creates a new revision that states what changed and why, with the earlier one still readable and clearly marked as superseded. Deletion of issued records should be unavailable to ordinary roles, and disposal at the end of the retention period should follow the <a href=\"/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset\">retention schedule</a> with its own approval.</p><table><caption>Events worth logging and who reads them</caption><thead><tr><th>Event</th><th>Reviewed by</th><th>Warning sign</th></tr></thead><tbody><tr><td>Value changed after submission</td><td>Approver</td><td>Readings moving toward the acceptable side</td></tr><tr><td>Acceptance limit or template changed</td><td>Technical authority</td><td>Change during a live job without a request</td></tr><tr><td>Role or scope granted</td><td>Quality manager</td><td>Self-granted rights</td></tr><tr><td>Bulk export or download</td><td>Data owner</td><td>Large export near a person leaving</td></tr><tr><td>Failed sign-ins</td><td>Security team</td><td>Repeated attempts on one account</td></tr></tbody></table><p>A log nobody reads proves little until after the damage. Pick the few events above, assign a reader and a frequency, and record that the check happened.</p>"
+  },
+  {
+   "heading": "Introducing roles into a system already in use",
+   "html": "<p>Tightening access on a live system can stop work if it is done in one step. Export the current users and their rights first. Mark accounts that are shared, unused or belong to people who have left, and disable those before designing anything else.</p><p>Then assign each remaining person a proposed role and scope, and ask their manager to confirm it. Switch one project or client to the new set-up, keep a named person available to fix missing rights quickly, and record each exception with an end date. If many exceptions appear for the same action, the role definition is wrong and should be changed instead of patched person by person.</p>"
+  },
+  {
+   "heading": "Test the set-up before trusting it",
+   "html": "<p>Create one test user for each role and try the forbidden actions: approve your own report, open another client's record by pasting its link, export everything, edit an issued report, sign with an expired certificate and sign in after the account is disabled. Record each result and repeat after upgrades and new integrations. A <a href=\"/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo\">maintenance system connection</a> uses a service account that needs the same scrutiny as a person.</p><p>When comparing products, ask for this test to be run in front of you. Confirm whether scope applies to attachments and interfaces, whether permission changes are themselves logged, and whether a full user and role list can be exported for an audit. The <a href=\"/buyer-guide\">buyer guide</a> lists other points to raise.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many roles should a small inspection company have?",
+   "a": "Usually a handful: technician, reviewer and approver, planner, client viewer and administrator. Add a role only when a real difference in allowed actions cannot be handled by scope."
+  },
+  {
+   "q": "Can the administrator also be an approver?",
+   "a": "In a very small firm one person may hold both. Use two separate accounts where the product allows it, and have someone else review that person's permission changes."
+  },
+  {
+   "q": "What access should a client have?",
+   "a": "Typically read access to issued reports and agreed status views for their own assets, with no drafts, internal comments, other clients or personnel records unless the contract says so."
+  },
+  {
+   "q": "Should technicians see previous readings?",
+   "a": "There are arguments both ways. History helps spot errors and plan coverage, but can bias a reading. Decide in the procedure, and apply it consistently in the system."
+  },
+  {
+   "q": "What proves access control to an auditor?",
+   "a": "A written role definition, the current user and scope list, records of periodic review, leaver removals with dates and the audit log for sampled reports."
+  }
+ ],
+ "related": [
+  "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
+  "/solutions/mobile-data-capture-offline-inspection-apps",
+  "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
+  "/buyer-guide"
+ ],
+ "references": [
+  {
+   "label": "NIST SP 800-162, attribute based access control",
+   "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final"
+  },
+  {
+   "label": "21 CFR 11.10, controls for closed systems (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/21/11.10"
+  },
+  {
+   "label": "OWASP Mobile Application Security Cheat Sheet",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Mobile_Application_Security_Cheat_Sheet.html"
+  }
+ ],
+ "queries": [
+  "role based access control inspection data",
+  "inspection software user permissions",
+  "who can approve ndt reports"
+ ],
+ "reviewed": "2027-01-02"
+}

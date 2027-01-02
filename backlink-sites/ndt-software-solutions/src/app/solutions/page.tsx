@@ -8,29 +8,29 @@ const hub = {
   "intro": "Decide how long to keep files, who may change them, how photographs stay linked to findings and how results reach the maintenance system. The guides help buyers ask precise questions of any vendor.",
   "items": [
     {
+      "href": "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
+      "title": "Connecting NDT results to SAP Plant Maintenance or IBM Maximo",
+      "description": "What to send from NDT reporting to SAP Plant Maintenance or IBM Maximo, how to map assets and readings, handle failures and test an interface."
+    },
+    {
       "href": "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
-      "title": "Data Retention Policy for NDT Files: 7 Years or Life of Asset?",
-      "description": "Working notes for NDT software buyers on NDT data retention: how to choose the technique, document the decision, and survive the next audit."
+      "title": "How long to keep NDT files: seven years or the life of the asset",
+      "description": "Seven years is not a universal NDT rule. See which rules set retention periods, how to build a schedule by record type, and how to keep files readable."
     },
     {
       "href": "/solutions/inspection-photo-management-best-practices",
-      "title": "Inspection Photo Management Best Practices for Large Projects",
-      "description": "Working notes for NDT software buyers on inspection photo: how to choose the technique, document the decision, and survive the next audit."
-    },
-    {
-      "href": "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
-      "title": "Integrating NDT Data With CMMS: SAP PM and Maximo Side-by-Side",
-      "description": "Integrating NDT Data With CMMS explained for NDT software buyers — covering NDT CMMS integration, common pitfalls, and the data your audit packet needs."
+      "title": "Managing inspection photographs on large projects",
+      "description": "How to capture, name, link and protect inspection photographs on large projects, with a shot list, a file naming pattern, checks and hash-based proof."
     },
     {
       "href": "/solutions/mobile-data-capture-offline-inspection-apps",
-      "title": "Mobile Data Capture: Offline-Capable Inspection Apps in 2026",
-      "description": "Working notes for NDT software buyers on mobile NDT app: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Offline mobile data capture for field inspection",
+      "description": "How to judge offline mobile inspection apps: what must work without signal, sync conflicts, device security, hazardous areas and a field test plan."
     },
     {
       "href": "/solutions/role-based-access-control-for-inspection-data",
-      "title": "Role-Based Access Control for Inspection Data: A Practical Setup",
-      "description": "Practical guide for NDT software buyers: how to apply NDT RBAC in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "Setting up role-based access for NDT and inspection data",
+      "description": "Set up roles for inspection data: who may capture, review, approve, edit and delete, how to separate duties, handle client access and audit it."
     }
   ]
 };

@@ -1,0 +1,103 @@
+{
+ "site": "ndt-software-solutions",
+ "path": "/solutions/inspection-photo-management-best-practices",
+ "title": "Inspection Photo Management: Naming, Linking and Proof",
+ "description": "How to capture, name, link and protect inspection photographs on large projects, with a shot list, a file naming pattern, checks and hash-based proof.",
+ "h1": "Managing inspection photographs on large projects",
+ "summary": "Every inspection photograph should answer three questions without its author: where it was taken, what it shows and which record it belongs to. Bind each image to an asset and location identifier at the moment of capture, keep the original untouched, mark up only copies, and check completeness before the crew leaves the area.",
+ "offer": "reporting",
+ "handoff": "Help from outside is worth asking for when thousands of unlabelled images have to be matched to weld or location numbers, or when photographs may be needed as evidence in a dispute. Provide the location register, a sample folder and the report format.",
+ "sections": [
+  {
+   "heading": "What a good photograph record does",
+   "html": "<p>On a turnaround or a construction project, one crew can produce hundreds of images in a shift. The failure is rarely a lack of pictures. It is that weeks later nobody can say which flange a close-up shows, whether it was taken before or after grinding, or whether the version in the report is the one from the camera.</p><p>Work backwards from the reader. A quality engineer closing a non-conformance needs the location, the defect, a scale and the date. A client reviewing the final dossier needs to find every image for one line or drawing. A later inspector wants to stand in the same spot and compare. Design the capture rules for those three people and most of the filing problem disappears.</p>"
+  },
+  {
+   "heading": "A shot list that fits the finding",
+   "html": "<p>Ask for a fixed set of views for each reportable condition. Fewer, planned images beat a burst of near duplicates.</p><table><caption>Example shot set for a reportable surface indication (illustrative)</caption><thead><tr><th>Shot</th><th>What must be visible</th><th>Common mistake</th></tr></thead><tbody><tr><td>Context</td><td>The component, a tag or stencilled number and an obvious landmark</td><td>Starting at close range, so the location cannot be proved</td></tr><tr><td>Location</td><td>The datum (agreed zero point), flow or north arrow and distance marks</td><td>No datum, so clock position means nothing</td></tr><tr><td>Close-up with scale</td><td>A ruler in the same plane as the surface, camera square to it</td><td>Angled view that distorts length</td></tr><tr><td>Lighting detail</td><td>Raking light from one side to show pitting or profile</td><td>Flash straight on, which flattens depth</td></tr><tr><td>After action</td><td>Same viewpoint after repair or blend, with the same scale</td><td>Different angle, so no comparison is possible</td></tr></tbody></table><p>For penetrant and magnetic particle indications, photograph within the viewing time the procedure allows, because penetrant bleed-out spreads and particles can be disturbed. Fluorescent methods need an ultraviolet-capable set-up and a note that the picture is a record aid, not the examination itself. The accept or reject decision is made by the certified examiner looking at the part, not at a screen.</p>"
+  },
+  {
+   "heading": "Identify the image at capture, not at the desk",
+   "html": "<p>Sorting at the end of the shift depends on memory. Better options, in rough order of reliability, are these: pick the work item in the capture app and take the photo from inside it; scan a printed code fixed near the item before shooting; or photograph a marker board showing the identifiers as the first frame of each set.</p><p>Where cameras are separate from the reporting tool, agree a file name pattern. A workable one reads project, unit, asset, location, finding number, sequence and date in year-month-day order, for example P214_CDU_E-101_N3-0430_F02_03_20260314. The example is invented. Keep the names short enough for the systems that will receive them, and never rely on the name alone: the same values should also be stored as data fields that can be searched.</p><table><caption>Fields to store with every image</caption><thead><tr><th>Field</th><th>Source</th><th>Why it matters</th></tr></thead><tbody><tr><td>Asset and location identifier</td><td>Picked from the asset register</td><td>Connects the picture to history</td></tr><tr><td>Record or finding number</td><td>Reporting tool</td><td>Keeps pictures with their decision</td></tr><tr><td>Date, time and time zone</td><td>Device clock, checked daily</td><td>Orders before and after views</td></tr><tr><td>Person</td><td>Signed-in user</td><td>Lets questions be asked</td></tr><tr><td>Stage</td><td>Chosen from a short list: as found, prepared, repaired, final</td><td>Prevents an as-found view being read as the final state</td></tr><tr><td>Caption</td><td>One sentence typed or dictated on site</td><td>Says what the reader should look at</td></tr></tbody></table>"
+  },
+  {
+   "heading": "Metadata: useful, fragile and sometimes sensitive",
+   "html": "<p>Cameras write metadata into image files, including time, device model, exposure settings and sometimes location. Treat it as supporting information. A wrong device clock produces a wrong timestamp with full confidence, and many transfer routes, such as messaging applications, strip or rewrite the fields. Satellite positioning is weak indoors and inside pipe racks, so it will not tell two adjacent nozzles apart.</p><p>Location data can also expose details a client does not want outside the fence. Decide whether devices record it, and remove it from copies sent to third parties if needed. Check the site photography permit rules too: many process plants require hot-work style permits for non-certified electronic devices in classified areas, and phones or cameras may need to carry the proper hazardous area rating.</p>"
+  },
+  {
+   "heading": "Originals, working copies and proof of no change",
+   "html": "<p>Keep the first file exactly as it left the camera. Arrows, circles, cropping and brightness changes go on a copy, and the report should say which images were annotated. The Scientific Working Group on Digital Evidence advises the same separation for forensic imagery, and describes calculating a hash value, a short digital fingerprint of the file, before and after copying. Its 2024 revision was published as a draft for comment, so treat it as guidance and not as a standard that binds inspection work.</p><p>In practice, let the system calculate the hash when the original is uploaded and store it in a log. If a dispute arises, recalculating and comparing shows whether the stored file has altered. It does not show that the scene was what the caption says, which is why the context shot and the signed report still matter.</p><ul><li>Never overwrite an original with an edited version.</li><li>Do not move images through chat applications that compress them.</li><li>Clear a memory card only after the upload count matches the camera count.</li><li>Record the reason if an image is withdrawn from a report, and keep the file.</li></ul>"
+  },
+  {
+   "heading": "Volume arithmetic before the project starts",
+   "html": "<p>Storage and upload time should be estimated early. Example with invented figures: six crews take 150 images each per day at an average of 4 MB per image. That is 6 × 150 × 4 = 3,600 MB, or about 3.6 GB a day. Over a 45-day shutdown it reaches about 162 GB of originals, before annotated copies and backups. With one backup copy the total passes 324 GB.</p><p>Upload time matters as much as space. A connection sustaining 10 megabits per second moves about 1.25 MB per second, so 3,600 MB takes 2,880 seconds, or 48 minutes, if nothing else uses the link. Site networks often deliver less, so schedule transfers, show the crew what is still waiting, and do not let devices leave site with unsent evidence. Devices working without signal need the controls described in <a href=\"/solutions/mobile-data-capture-offline-inspection-apps\">offline mobile capture</a>.</p>"
+  },
+  {
+   "heading": "Photograph sets for different jobs",
+   "html": "<p>A single shot list does not suit every activity. A corrosion survey, a weld repair and an equipment receipt check ask different questions of the same camera, so keep a short list for each and show it inside the capture form.</p><table><caption>What changes by activity</caption><thead><tr><th>Activity</th><th>Extra views to ask for</th><th>Identifier that must appear</th></tr></thead><tbody><tr><td>External corrosion under removed insulation</td><td>The clad condition before stripping, the exposed area, cleaned surface and pit depth gauge in place</td><td>Line number and distance from a fixed support</td></tr><tr><td>Weld examination</td><td>Weld stencil, welder mark if required, both ends of the indication against a tape</td><td>Weld number and drawing revision</td></tr><tr><td>Tank floor findings</td><td>Wide view with plate layout reference, patch or pit with grid marks</td><td>Plate number and distance from two references</td></tr><tr><td>Instrument and calibration evidence</td><td>Serial number plate and the reference block in use</td><td>Instrument serial number</td></tr></tbody></table><p>Video has a place for remote visual inspection, where a borescope or camera passes through a tube or vessel. Treat the recording as an original in its own right. Extract still frames as copies, and note the timestamp in the video from which each frame came, together with the distance counter if the equipment has one.</p>"
+  },
+  {
+   "heading": "Writing captions that survive without the author",
+   "html": "<p>A caption such as \"corrosion\" adds nothing that the picture does not show. Write the location, the condition, the size and the state of the surface. Compare two invented captions for the same image. The weak one reads \"pipe damage near valve\". The useful one reads \"Line 6-P-1042, 300 mm downstream of valve V-17, 6 o'clock, cluster of pits after wire brushing, deepest 2.4 mm by pit gauge\".</p><p>Use a fixed order so that a crew can dictate captions quickly: identifier, position, condition, measurement and surface state. Keep opinions about acceptability out of the caption. The disposition belongs in the report, signed by the person entitled to make it, and a caption that says \"acceptable\" can contradict a later decision. Where a measurement is quoted, it should match the value in the report exactly, including the unit.</p><p>Set a rule for who may edit captions after submission. Spelling corrections are harmless, but a changed location is a change to the record, so it should leave a history with the old text, the new text, the person and the date.</p>"
+  },
+  {
+   "heading": "Daily completeness check and handover",
+   "html": "<p>Assign one person to close each day. The check is short and should run from the work list, not from the photo folder, because a folder cannot show what is missing.</p><table><caption>End of shift photo reconciliation</caption><thead><tr><th>Check</th><th>Pass condition</th><th>If it fails</th></tr></thead><tbody><tr><td>Every reportable finding has context and scaled views</td><td>Both present and legible</td><td>Return to the location while access remains</td></tr><tr><td>No unassigned images</td><td>Queue is empty</td><td>Assign with the photographer present</td></tr><tr><td>Focus and exposure</td><td>Caption subject can be read at full size</td><td>Retake</td></tr><tr><td>Device and server counts agree</td><td>Same number on both</td><td>Hold the card and investigate</td></tr><tr><td>Restricted content</td><td>Faces, badges, screens or third-party marks handled by site rules</td><td>Redact a copy only</td></tr></tbody></table><p>At handover, deliver images grouped by asset and finding, with an index listing file name, caption, stage and hash. State which format the client will load, and test one drawing or line early in the project instead of at the end. The retention period for originals belongs in the same agreement; the <a href=\"/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset\">record retention guide</a> explains how to set it.</p>"
+  },
+  {
+   "heading": "Training the people who hold the camera",
+   "html": "<p>Rules written for the office rarely reach the person on the scaffold unless they are shown with examples. Spend a short session with each crew looking at real images from earlier jobs, with names removed. Put a usable picture beside an unusable one of the same kind of feature and ask what the second one fails to show.</p><p>Four habits are worth drilling: wipe the lens, take the wide view first, place the scale in the same plane as the surface, and read the identifier back before closing the item. Review a sample of each person's images during the first week and give the feedback that day, while access to the item still exists and the habit has not yet formed.</p>"
+  },
+  {
+   "heading": "Questions to put to a software supplier",
+   "html": "<p>Bring your own sample: twenty images, two of them blurred, one without an identifier and one duplicate. Ask the supplier to show, live, how the system handles each. Check that originals stay unaltered, that annotations are separate, that captions and location identifiers export with the files, that uploads resume after a dropped connection, and that a whole project can be extracted in bulk. Confirm who can delete an image and whether the deletion leaves a trace. Access design is covered under <a href=\"/solutions/role-based-access-control-for-inspection-data\">inspection data roles</a>.</p><p>Automated tagging or defect suggestion, where offered, needs the same scrutiny. Software does not decide acceptance. Ask how suggestions are labelled, and make a named, qualified person confirm each one.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many photographs should each finding have?",
+   "a": "Enough to prove location, condition and size, usually a context view, a datum view and a scaled close-up, plus a matching view after any repair."
+  },
+  {
+   "q": "Can phone cameras be used for inspection records?",
+   "a": "Often yes, if the site permits the device in that area, the image quality shows what the caption claims and the files reach the controlled system without compression or loss."
+  },
+  {
+   "q": "Is it acceptable to enhance a dark image?",
+   "a": "Adjust a copy, state that it was adjusted and keep the untouched original beside it. Never add or remove features."
+  },
+  {
+   "q": "Should images be embedded in the report or stored separately?",
+   "a": "Both. Embed resized copies for reading and keep the full-resolution originals linked to the finding in the system of record."
+  },
+  {
+   "q": "What if a photograph was filed against the wrong asset?",
+   "a": "Reassign it with a recorded reason and user name, and check any report already issued that included it. Reissue the report under revision control if needed."
+  }
+ ],
+ "related": [
+  "/solutions/mobile-data-capture-offline-inspection-apps",
+  "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
+  "/solutions/role-based-access-control-for-inspection-data"
+ ],
+ "references": [
+  {
+   "label": "SWGDE 17-I-001 on maintaining the integrity of imagery, 2024 draft",
+   "url": "https://www.swgde.org/wp-content/uploads/2024/11/2024-11-20-Best-Practices-for-Maintaining-the-Integrity-of-Imagery-17-I-001-1.1.pdf"
+  },
+  {
+   "label": "NIST guide for forensic digital image management (OSAC proposed)",
+   "url": "https://www.nist.gov/document/osac-2024-n-0011-standard-guide-forensic-digital-image-management-version-10"
+  },
+  {
+   "label": "ASTM E2339, DICONDE",
+   "url": "https://store.astm.org/e2339-21.html"
+  }
+ ],
+ "queries": [
+  "inspection photo management",
+  "naming inspection photographs",
+  "linking photos to inspection reports"
+ ],
+ "reviewed": "2027-01-02"
+}

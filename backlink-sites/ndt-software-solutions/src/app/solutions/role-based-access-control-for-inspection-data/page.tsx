@@ -1,117 +1,119 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-software-solutions",
+  "path": "/solutions/role-based-access-control-for-inspection-data",
+  "title": "Role-Based Access Control for Inspection Data",
+  "description": "Set up roles for inspection data: who may capture, review, approve, edit and delete, how to separate duties, handle client access and audit it.",
+  "h1": "Setting up role-based access for NDT and inspection data",
+  "summary": "Give each person the smallest set of actions their job needs, on only the assets and clients they work for. Separate capture from approval, lock signed reports so that changes create revisions, tie signing rights to current certification, remove access the day a person leaves, and review the whole list on a fixed cycle.",
+  "offer": "reporting",
+  "handoff": "Outside help is useful when client separation, certification-based signing and an existing company sign-on have to work together, or after an audit finding on shared accounts. Provide the user list, role definitions and an export of recent permission changes.",
+  "sections": [
+    {
+      "heading": "What goes wrong without roles",
+      "html": "\u003cp>Inspection systems often start with everyone able to do everything, because the first users are a small trusted team. Then a second client arrives, a subcontractor needs to upload results and a temporary reviewer is added for a shutdown. Months later nobody can say who could have changed a reading, which is the question an auditor or an investigator asks first.\u003c/p>\u003cp>Role-based access control means permissions are attached to roles, and people are given roles, rather than being granted rights one at a time. NIST describes the related attribute-based approach in SP 800-162, where decisions also use facts about the user, the object and the conditions, such as the site or client a record belongs to. Inspection work usually needs both: a role says what a person may do, and attributes say on which records.\u003c/p>"
+    },
+    {
+      "heading": "Define roles from actions, not job titles",
+      "html": "\u003cp>List the actions first: create a job, capture data, edit own draft, submit, review, approve, revise after issue, delete, export in bulk, manage users and change templates or limits. Then group them.\u003c/p>\u003ctable>\u003ccaption>Example role and action matrix (adapt to your own process)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Action\u003c/th>\u003cth>Technician\u003c/th>\u003cth>Reviewer\u003c/th>\u003cth>Approver\u003c/th>\u003cth>Planner\u003c/th>\u003cth>Client viewer\u003c/th>\u003cth>Administrator\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Capture and edit own draft\u003c/td>\u003ctd>Yes\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Return a report with comments\u003c/td>\u003ctd>No\u003c/td>\u003ctd>Yes\u003c/td>\u003ctd>Yes\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Approve and issue\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>Yes\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Create and assign jobs\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>Yes\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003c/tr>\u003ctr>\u003ctd>View issued reports\u003c/td>\u003ctd>Own jobs\u003c/td>\u003ctd>Assigned area\u003c/td>\u003ctd>Assigned area\u003c/td>\u003ctd>Status only\u003c/td>\u003ctd>Own assets\u003c/td>\u003ctd>No content by default\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Change acceptance limits or templates\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>Propose\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>Apply approved change\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Manage accounts and roles\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>No\u003c/td>\u003ctd>Yes\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Note the last column. The person who manages accounts does not need to read or approve reports. Keeping administration apart from technical authority limits what one compromised account can do.\u003c/p>"
+    },
+    {
+      "heading": "Separate duties where the record depends on it",
+      "html": "\u003cp>The core separation is that the person who captured a result does not approve it. Whether a second person is required for a given method is set by your written practice, procedure and contract, so configure the system to enforce whatever they say.\u003c/p>\u003cp>Small crews make this awkward. If one qualified person is alone on a remote job, write the exception rule in advance: who may approve remotely, within what time, and what the report shows until then. An exception used through a shared password is not an exception rule.\u003c/p>\u003cp>Also separate changes to limits from use of limits. A technician who can edit the minimum thickness stored against a location can turn a reject into an accept without touching a reading. Limit changes should need a named proposer, a named approver, a reason and a dated history.\u003c/p>"
+    },
+    {
+      "heading": "Scope by client, site and asset",
+      "html": "\u003cp>A role without a boundary lets a reviewer for one client open another client's reports. Attach a scope to every assignment, for example client, site, unit or project, with a start and end date.\u003c/p>\u003ctable>\u003ccaption>Example assignments with invented names\u003c/caption>\u003cthead>\u003ctr>\u003cth>User\u003c/th>\u003cth>Role\u003c/th>\u003cth>Scope\u003c/th>\u003cth>Ends\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>T. Adeyemi\u003c/td>\u003ctd>Technician\u003c/td>\u003ctd>Client A, crude unit shutdown\u003c/td>\u003ctd>30 June\u003c/td>\u003c/tr>\u003ctr>\u003ctd>M. Larsen\u003c/td>\u003ctd>Reviewer and approver\u003c/td>\u003ctd>Client A, all sites\u003c/td>\u003ctd>Annual review\u003c/td>\u003c/tr>\u003ctr>\u003ctd>R. Gupta\u003c/td>\u003ctd>Technician\u003c/td>\u003ctd>Client B, tank farm\u003c/td>\u003ctd>Contract end\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Client A engineer\u003c/td>\u003ctd>Client viewer\u003c/td>\u003ctd>Client A issued reports only\u003c/td>\u003ctd>Contract end\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Integration account\u003c/td>\u003ctd>Service: send results, read asset list\u003c/td>\u003ctd>Client A sites\u003c/td>\u003ctd>Annual credential rotation\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Worked check: could T. Adeyemi see Client B tank results? The assignment names Client A only, so the answer must be no, including through search, reports, exports, notification emails and attached photographs. Test those side routes, because screens are often restricted while exports are not.\u003c/p>"
+    },
+    {
+      "heading": "Link signing rights to certification",
+      "html": "\u003cp>Approval rights should depend on more than a role name. Under employer-based schemes such as ASNT SNT-TC-1A, the employer certifies personnel under its written practice, with certification specific to method and level. Store method, level, expiry date and vision test date with the user record, and stop a person signing a method for which the record is not current.\u003c/p>\u003cp>Decide whether an expired certificate blocks or only warns. A block is safer for signatures. A warning may be right for capture by a trainee under supervision, provided the supervising certified person is named on the record. Check how the system behaves on the expiry day and for reports drafted before it.\u003c/p>\u003cp>Electronic signatures should belong to one person, require fresh authentication and freeze the content signed. Sites regulated under 21 CFR Part 11 have formal duties here, including access limited to authorised individuals, authority checks and time-stamped audit trails that do not hide earlier values. Other sites can borrow the same three ideas.\u003c/p>"
+    },
+    {
+      "heading": "Accounts through their whole life",
+      "html": "\u003col>\u003cli>Request: a manager states the role, scope and end date in writing.\u003c/li>\u003cli>Grant: an administrator applies it and records who asked.\u003c/li>\u003cli>Change: a move between projects removes old scope before adding new.\u003c/li>\u003cli>Leave: access is disabled the same day, but the name stays on past records.\u003c/li>\u003cli>Review: each scope owner confirms the list of users on a fixed cycle, for example quarterly.\u003c/li>\u003c/ol>\u003cp>Use single sign-on with multi-factor authentication where the organisation has it, so that leaving the company also closes the inspection account. Subcontractors and client users often sit outside that directory. Give them individual accounts with an expiry date, and make renewal a deliberate act. No generic logins such as \"inspector1\" shared by a crew, including on \u003ca href=\"/solutions/mobile-data-capture-offline-inspection-apps\">offline field devices\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Worked example: a finding disputed three months later",
+      "html": "\u003cp>Example with invented people and values. A report issued in March shows a minimum thickness of 8.4 mm on a piping elbow. In June a client engineer says the site remembers a figure below 7 mm being mentioned during the job. With good access control the question can be answered in minutes.\u003c/p>\u003cp>The history shows that a technician entered 6.8 mm at 10:12, changed it to 8.4 mm at 10:15 with the reason \"re-measured after removing scale\", and submitted at 14:40. The reviewer queried the change, asked for a photograph of the cleaned spot and then approved. No one else edited the record, and no change was made to the limit stored for the location.\u003c/p>\u003cp>Now replay it with a shared crew login and editable issued reports. The same two numbers may exist, but nobody can say who made the change, when, or whether it happened before or after approval. The technician may well have done everything properly and still be unable to show it. Individual accounts protect honest people as much as they deter careless ones.\u003c/p>"
+    },
+    {
+      "heading": "Subcontractors and temporary staff",
+      "html": "\u003cp>Shutdowns bring people who need access for a few weeks. Prepare for them before the first day, because a rushed account request usually ends with someone borrowing a colleague's password.\u003c/p>\u003ctable>\u003ccaption>Temporary access checklist\u003c/caption>\u003cthead>\u003ctr>\u003cth>Before arrival\u003c/th>\u003cth>During the job\u003c/th>\u003cth>At demobilisation\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Individual account with an end date\u003c/td>\u003ctd>Scope limited to assigned units\u003c/td>\u003ctd>Disable on the last shift\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Certificates and vision test uploaded and checked\u003c/td>\u003ctd>Expiry warnings visible to the coordinator\u003c/td>\u003ctd>Confirm no unsubmitted records remain\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Data handling terms signed\u003c/td>\u003ctd>Exports restricted\u003c/td>\u003ctd>Collect or wipe issued devices\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Approver named for their reports\u003c/td>\u003ctd>Sample of audit events reviewed\u003c/td>\u003ctd>Keep name and certification on past records\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Decide whether a subcontracting firm may administer its own users. If it may, limit that right to creating accounts inside its own scope, never to assigning approval authority or widening the scope itself. Your quality function should still see the list and approve signing rights.\u003c/p>"
+    },
+    {
+      "heading": "Emergency access and system administrators",
+      "html": "\u003cp>Sooner or later an approver is ill on the day a report is needed, or a client record is locked in the wrong state. Plan a controlled way through instead of leaving a master password in a drawer. A break-glass account is a rarely used account with wide rights, whose credentials are stored securely and whose every use raises a notice to a second person. After use, change the credentials and write down what was done and why.\u003c/p>\u003cp>Remember the people behind the screens. Database administrators and hosting staff may be able to alter data without passing through application roles. Ask the supplier, or your own IT team, how such access is requested, logged and reviewed, and whether a change made underneath the application would be detected. Hash values stored separately for issued reports give one independent check. Backups need the same protection, since a copy of the database contains everything the roles were meant to separate.\u003c/p>"
+    },
+    {
+      "heading": "Deletion, revision and the audit trail",
+      "html": "\u003cp>Issued reports should not be editable. A correction creates a new revision that states what changed and why, with the earlier one still readable and clearly marked as superseded. Deletion of issued records should be unavailable to ordinary roles, and disposal at the end of the retention period should follow the \u003ca href=\"/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset\">retention schedule\u003c/a> with its own approval.\u003c/p>\u003ctable>\u003ccaption>Events worth logging and who reads them\u003c/caption>\u003cthead>\u003ctr>\u003cth>Event\u003c/th>\u003cth>Reviewed by\u003c/th>\u003cth>Warning sign\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Value changed after submission\u003c/td>\u003ctd>Approver\u003c/td>\u003ctd>Readings moving toward the acceptable side\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Acceptance limit or template changed\u003c/td>\u003ctd>Technical authority\u003c/td>\u003ctd>Change during a live job without a request\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Role or scope granted\u003c/td>\u003ctd>Quality manager\u003c/td>\u003ctd>Self-granted rights\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Bulk export or download\u003c/td>\u003ctd>Data owner\u003c/td>\u003ctd>Large export near a person leaving\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Failed sign-ins\u003c/td>\u003ctd>Security team\u003c/td>\u003ctd>Repeated attempts on one account\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>A log nobody reads proves little until after the damage. Pick the few events above, assign a reader and a frequency, and record that the check happened.\u003c/p>"
+    },
+    {
+      "heading": "Introducing roles into a system already in use",
+      "html": "\u003cp>Tightening access on a live system can stop work if it is done in one step. Export the current users and their rights first. Mark accounts that are shared, unused or belong to people who have left, and disable those before designing anything else.\u003c/p>\u003cp>Then assign each remaining person a proposed role and scope, and ask their manager to confirm it. Switch one project or client to the new set-up, keep a named person available to fix missing rights quickly, and record each exception with an end date. If many exceptions appear for the same action, the role definition is wrong and should be changed instead of patched person by person.\u003c/p>"
+    },
+    {
+      "heading": "Test the set-up before trusting it",
+      "html": "\u003cp>Create one test user for each role and try the forbidden actions: approve your own report, open another client's record by pasting its link, export everything, edit an issued report, sign with an expired certificate and sign in after the account is disabled. Record each result and repeat after upgrades and new integrations. A \u003ca href=\"/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo\">maintenance system connection\u003c/a> uses a service account that needs the same scrutiny as a person.\u003c/p>\u003cp>When comparing products, ask for this test to be run in front of you. Confirm whether scope applies to attachments and interfaces, whether permission changes are themselves logged, and whether a full user and role list can be exported for an audit. The \u003ca href=\"/buyer-guide\">buyer guide\u003c/a> lists other points to raise.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many roles should a small inspection company have?",
+      "a": "Usually a handful: technician, reviewer and approver, planner, client viewer and administrator. Add a role only when a real difference in allowed actions cannot be handled by scope."
+    },
+    {
+      "q": "Can the administrator also be an approver?",
+      "a": "In a very small firm one person may hold both. Use two separate accounts where the product allows it, and have someone else review that person's permission changes."
+    },
+    {
+      "q": "What access should a client have?",
+      "a": "Typically read access to issued reports and agreed status views for their own assets, with no drafts, internal comments, other clients or personnel records unless the contract says so."
+    },
+    {
+      "q": "Should technicians see previous readings?",
+      "a": "There are arguments both ways. History helps spot errors and plan coverage, but can bias a reading. Decide in the procedure, and apply it consistently in the system."
+    },
+    {
+      "q": "What proves access control to an auditor?",
+      "a": "A written role definition, the current user and scope list, records of periodic review, leaver removals with dates and the audit log for sampled reports."
+    }
+  ],
+  "related": [
+    "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
+    "/solutions/mobile-data-capture-offline-inspection-apps",
+    "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
+    "/buyer-guide"
+  ],
+  "references": [
+    {
+      "label": "NIST SP 800-162, attribute based access control",
+      "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final"
+    },
+    {
+      "label": "21 CFR 11.10, controls for closed systems (Cornell LII)",
+      "url": "https://www.law.cornell.edu/cfr/text/21/11.10"
+    },
+    {
+      "label": "OWASP Mobile Application Security Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Mobile_Application_Security_Cheat_Sheet.html"
+    }
+  ],
+  "modified": "2027-01-02"
+};
 
 export const metadata: Metadata = {
-  title: "Role-Based Access Control for Inspection Data: A Practical Setup",
-  description: "Practical guide for NDT software buyers: how to apply NDT RBAC in real inspection work, what auditors expect, and where most programs fall short.",
-  keywords: ["NDT RBAC","inspection access control","inspection data security","IDMS permissions"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-software-solutions.vercel.app/solutions/role-based-access-control-for-inspection-data" },
-  openGraph: {
-    title: "Role-Based Access Control for Inspection Data: A Practical Setup",
-    description: "Practical guide for NDT software buyers: how to apply NDT RBAC in real inspection work, what auditors expect, and where most programs fall short.",
-    type: 'article',
-    url: "https://ndt-software-solutions.vercel.app/solutions/role-based-access-control-for-inspection-data",
-    siteName: "NDT Software Solutions",
-    locale: 'en_US',
-    publishedTime: "2025-09-12T00:00:00.000Z",
-    modifiedTime: "2025-09-12T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-software-solutions.vercel.app/solutions/role-based-access-control-for-inspection-data", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Role-Based Access Control for Inspection Data: A Practical Setup",
-  "description": "Practical guide for NDT software buyers: how to apply NDT RBAC in real inspection work, what auditors expect, and where most programs fall short.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-software-solutions.vercel.app"
-  },
-  "datePublished": "2025-09-12T00:00:00.000Z",
-  "dateModified": "2025-09-12T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-software-solutions.vercel.app/solutions/role-based-access-control-for-inspection-data"
-  },
-  "keywords": "NDT RBAC, inspection access control, inspection data security, IDMS permissions"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/solutions" className="hover:underline">solutions</a>
-        <span> / </span>
-        <span>Role-Based Access Control for Inspection Data: A Practical Setup</span>
-      </nav>
-      <h1>Role-Based Access Control for Inspection Data: A Practical Setup</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT software buyers, integrity IT leads, digital QA managers need to make when working on NDT software and digital inspection platforms. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of ndt rbac that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT software buyers how often ndt rbac drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most ndt rbac programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Shared spreadsheet</th><td>Can a reviewer identify who changed an issued record and recover the previous version?</td></tr><tr><th>Dedicated reporting</th><td>Can the issued report, its evidence and the reason for revision be exported together?</td></tr><tr><th>Integrated NDT ERP</th><td>Who owns each record after migration, and what happens if an integration is unavailable?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to ndt rbac usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible ndt rbac report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of ndt rbac should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize ndt rbac in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/erp/cmms-for-india" rel="noopener">Atlantis NDT's cmms for india ERP write-up</a> to align their practice with what is already published in the wider community.</p><h3>How NDT RBAC fits into the bigger picture</h3>
-<p>It is easy to study NDT RBAC as an isolated subject — most courses do exactly that — but the engineering value only appears when you place NDT RBAC alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.ampp.org/" rel="noopener nofollow">the AMPP standards portal</a> to align their practice with what is already published in the wider community. For most NDT software buyers the question is not "what is NDT RBAC?" but "where does NDT RBAC sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in NDT RBAC, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on inspection access control</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-
-<h2>Related on NDT Software Solutions</h2>
-<ul>
-<li><a href="/buyer-guide">NDT Reporting Software Buyer Checklist (2026)</a></li>
-<li><a href="/buyer-guide">On-Prem vs SaaS NDT Platforms: Real Trade-Offs</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

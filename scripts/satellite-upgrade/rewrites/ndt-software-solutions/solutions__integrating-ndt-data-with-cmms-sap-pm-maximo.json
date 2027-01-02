@@ -1,0 +1,104 @@
+{
+ "site": "ndt-software-solutions",
+ "path": "/solutions/integrating-ndt-data-with-cmms-sap-pm-maximo",
+ "title": "Integrating NDT Data With SAP PM or IBM Maximo",
+ "description": "What to send from NDT reporting to SAP Plant Maintenance or IBM Maximo, how to map assets and readings, handle failures and test an interface.",
+ "h1": "Connecting NDT results to SAP Plant Maintenance or IBM Maximo",
+ "summary": "Keep detailed inspection data in the system built for it and send the maintenance system only what it needs to act: the asset key, the result, the key values, the due date, any follow-up request and a link back. Agree a single owner for each field, map identifiers first, and design for failed and repeated messages.",
+ "offer": "erp",
+ "handoff": "Seek outside help when asset tags differ between the maintenance system and inspection files, or when no one can say which system owns a due date. Send sample exports from both sides, the tag convention and one worked inspection from request to close.",
+ "sections": [
+  {
+   "heading": "Decide what crosses the interface",
+   "html": "<p>A computerised maintenance management system (CMMS) or enterprise asset system is good at planning work, scheduling people, recording notifications and work orders, and holding the equipment hierarchy. It is usually a poor home for hundreds of thickness readings per circuit, ultrasonic array files or weld maps. Pushing everything across produces a slow interface and a second, partial copy of the inspection record.</p><p>Start with the decisions the maintenance planner must make. Is there an inspection coming due? Did the last one find something that needs work? Where is the report? Which items are blocked from service? Send those facts. Leave measurement detail, images and analysis in the inspection system and give the planner a stable link to it.</p><table><caption>Suggested ownership of common data items</caption><thead><tr><th>Data item</th><th>System of record</th><th>Direction of flow</th></tr></thead><tbody><tr><td>Equipment and functional location hierarchy</td><td>Maintenance system</td><td>Maintenance to inspection</td></tr><tr><td>Condition monitoring locations and readings</td><td>Inspection system</td><td>Summary only to maintenance</td></tr><tr><td>Inspection plan and next due date</td><td>One system, chosen in writing</td><td>The other receives a read-only copy</td></tr><tr><td>Defect requiring work</td><td>Created in inspection, then tracked as a maintenance request</td><td>Inspection to maintenance, status returns</td></tr><tr><td>Work order status and completion</td><td>Maintenance system</td><td>Maintenance to inspection</td></tr><tr><td>Signed report and raw data</td><td>Inspection system</td><td>Link or reference only</td></tr></tbody></table>"
+  },
+  {
+   "heading": "How the two products model the work",
+   "html": "<p>In SAP Plant Maintenance and the asset management functions of S/4HANA, work hangs from technical objects such as equipment and functional locations. SAP training material describes measuring points on those objects, with a separate measurement document for each reading, and shows that a reading or finding can be set up to raise a malfunction notification. Orders then plan and record the work.</p><p>IBM Maximo exposes its data through object structures that can be called over a REST interface (a web-based programming interface). IBM support material shows a service request being created through the MXSR object structure and a work order then generated from that request by a web service method. Version, licensing and site configuration change what is available, so confirm the object names and methods on your own instance.</p><p>Neither description means your site is set up that way. Custom fields, approval steps and naming rules vary widely. Ask the system administrator to walk through one real notification before anyone writes a specification.</p>"
+  },
+  {
+   "heading": "Map identifiers before writing any code",
+   "html": "<p>Most integration failures are identity failures. The inspection file says E101A, the maintenance system says 10-E-101-A, the drawing says E-101 A, and the shell and channel side each have their own circuit. Build a cross-reference table that holds every inspection key, the matching maintenance key, who approved the match and when.</p><table><caption>Example cross-reference rows (invented tags)</caption><thead><tr><th>Inspection key</th><th>Maintenance object</th><th>Status</th><th>Note</th></tr></thead><tbody><tr><td>E101A-SHELL</td><td>10-E-101-A equipment</td><td>Matched</td><td>Circuit level held only in inspection</td></tr><tr><td>P-2207-C03</td><td>Functional location 22-LINE-2207</td><td>Matched</td><td>Several circuits share one location</td></tr><tr><td>V330</td><td>Two records: 33-V-330 and 33-V-330-OLD</td><td>Conflict</td><td>Retire the old record first</td></tr><tr><td>HDR-7</td><td>None</td><td>Missing</td><td>Maintenance team to create or confirm not required</td></tr></tbody></table><p>Count the conflicts and missing rows, and clear them for one unit before connecting anything. A match rate is meaningful only when someone has checked a sample by eye.</p>"
+  },
+  {
+   "heading": "Message design: requests, results and status",
+   "html": "<p>Keep the number of message types small. Each should carry its own unique identifier so that a retry cannot create a second work request.</p><table><caption>A small message set</caption><thead><tr><th>Message</th><th>Trigger</th><th>Minimum content</th><th>Reply expected</th></tr></thead><tbody><tr><td>Asset update</td><td>Asset added, renamed or retired</td><td>Maintenance key, description, parent, status</td><td>Accepted or rejected with reason</td></tr><tr><td>Inspection result</td><td>Report approved</td><td>Asset key, method, date, outcome category, next due date, report link, revision</td><td>Acknowledgement with stored reference</td></tr><tr><td>Follow-up request</td><td>Finding needs work</td><td>Finding ID, asset key, priority proposed by the examiner, short description</td><td>Request or notification number</td></tr><tr><td>Work status</td><td>Order released, completed or cancelled</td><td>Request number, status, date</td><td>None</td></tr><tr><td>Correction</td><td>Approved report revised</td><td>Original reference, new revision, changed values</td><td>Acknowledgement</td></tr></tbody></table><p>Send results only after approval. A draft that reaches the planner can trigger work on a reading that is later corrected. The roles that control approval are discussed in <a href=\"/solutions/role-based-access-control-for-inspection-data\">access control for inspection data</a>.</p><p>Units and precision deserve their own rule. State the unit in the field name or a companion field, round once, and never let one side assume millimetres while the other sends inches. Dates need a stated time zone, especially where a site and its head office sit in different countries.</p>"
+  },
+  {
+   "heading": "Worked example: one failed and repeated message",
+   "html": "<p>Example with invented data. An examiner approves report UT-0912 on 3 May with a pitted area needing a repair decision. The interface sends follow-up request F-0912-1. The maintenance system creates notification 40000871, but the network drops before the reply arrives. The interface waits and sends the same message again.</p><p>A naive design now holds two notifications, and two planners may order scaffolding. A safe design has the receiving side store F-0912-1 with the notification number and return the existing number when it sees that identifier again. The sender records the reference, marks the message complete and stops retrying.</p><p>Now add a rejection. The second request names an asset key that was retired last week. The reply is a rejection with a reason, and the message goes to a visible exception queue with an owner and a target response time. A queue nobody reads is the same as a lost message. Report the age of the oldest open exception at the weekly planning meeting.</p>"
+  },
+  {
+   "heading": "Choose an integration method you can maintain",
+   "html": "<p>The common options are a direct call between the two programming interfaces, a middleware layer the organisation already runs, and a scheduled file exchange. None is right by default.</p><table><caption>Trade-offs by method</caption><thead><tr><th>Method</th><th>Suits</th><th>Weak points</th></tr></thead><tbody><tr><td>Direct interface calls</td><td>One inspection system and one maintenance instance, skilled support</td><td>Every upgrade on either side needs retesting</td></tr><tr><td>Middleware or integration platform</td><td>Several sites or applications</td><td>Another component to own and monitor</td></tr><tr><td>Scheduled file transfer</td><td>Low volume, restricted networks, early pilots</td><td>Delay, manual recovery, weak feedback on rejects</td></tr></tbody></table><p>Use a service account with the least access that will do the job, rotate its credentials and log each call. Never connect with a named person's login. Keep inspection attachments out of the payload unless the maintenance system is the agreed archive, and check <a href=\"/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset\">retention duties</a> before deciding that.</p>"
+  },
+  {
+   "heading": "Worked mapping of one finding",
+   "html": "<p>A field by field mapping exposes gaps that a diagram hides. The example below uses an invented finding on a vessel nozzle. The target column describes the kind of field, because the technical names depend on your configuration.</p><table><caption>Example mapping for finding F02 on nozzle N3 of vessel V-330 (invented)</caption><thead><tr><th>Inspection field</th><th>Example value</th><th>Maintenance target</th><th>Rule</th></tr></thead><tbody><tr><td>Asset key</td><td>V330</td><td>Technical object or asset number</td><td>Looked up in the cross-reference table; reject if missing</td></tr><tr><td>Location</td><td>Nozzle N3, neck</td><td>Long text or component field</td><td>Keep the inspection wording</td></tr><tr><td>Finding ID</td><td>F-0912-2</td><td>External reference</td><td>Used to detect repeats</td></tr><tr><td>Measured value</td><td>6.8 mm remaining</td><td>Long text</td><td>Include unit and method; do not use as a calculation input</td></tr><tr><td>Proposed priority</td><td>High</td><td>Priority code</td><td>Translate through an agreed table; planner may change it</td></tr><tr><td>Report link</td><td>Revision B</td><td>Document link</td><td>Must open with the planner's own access rights</td></tr><tr><td>Required-by date</td><td>12 June 2026</td><td>Requested finish date</td><td>Set by the responsible engineer, not generated by the interface</td></tr></tbody></table><p>Two choices in that table cause argument and are worth settling early. The first is priority. Inspection categories rarely match maintenance priority codes one for one, so write the translation down and say who may override it. The second is closure. A completed work order shows that work was done, not that the finding is resolved. Require a re-examination or a recorded engineering acceptance before the finding closes on the inspection side.</p>"
+  },
+  {
+   "heading": "Running the interface after go-live",
+   "html": "<p>Give the connection an owner on each side: one person who understands the maintenance configuration and one who understands the inspection data. Agree how an upgrade is announced, how long before it the other party is told and who can pause the interface.</p><table><caption>Routine checks</caption><thead><tr><th>Check</th><th>Frequency (example)</th><th>What it catches</th></tr></thead><tbody><tr><td>Exception queue count and age</td><td>Daily</td><td>Rejected or stuck messages</td></tr><tr><td>Count of approved reports against received results</td><td>Weekly</td><td>Silent losses</td></tr><tr><td>Due dates compared for a sample of assets</td><td>Monthly</td><td>Drift between the two copies</td></tr><tr><td>Cross-reference additions and retirements</td><td>Monthly</td><td>New equipment without a match</td></tr><tr><td>Service account permissions and credential age</td><td>Quarterly</td><td>Excess rights and expired secrets</td></tr></tbody></table><p>Log every message with its identifier, time, direction, outcome and error text. Keep the logs long enough to reconstruct how a disputed work order arose. When a correction is needed, send a new revision through the same route. Typing it directly into the other system leaves the two records disagreeing and no trace of why.</p><p>Plan for the day the interface is unavailable for longer than an hour. Write a manual procedure for raising an urgent request by hand, including how the finding identifier is entered so that the queued message does not create a duplicate when service returns. Rehearse it once with a planner and an examiner so that both know the steps.</p>"
+  },
+  {
+   "heading": "Acceptance tests to run before go-live",
+   "html": "<ol><li>Create, update and retire an asset, then confirm the inspection side follows.</li><li>Approve a clean result and check that the due date lands in the right field with the right format.</li><li>Send the same follow-up twice and confirm that one request exists.</li><li>Send a request for an unknown asset and watch it reach the exception queue.</li><li>Revise an approved report and confirm the maintenance record shows the new revision.</li><li>Take the maintenance system offline for an hour and confirm nothing is lost.</li><li>Cancel a work order and confirm the finding stays open on the inspection side.</li><li>Use accented characters, long descriptions and a backdated inspection.</li></ol><p>Repeat the set after every upgrade of either system. Keep the test data and expected results so the check takes hours rather than a fresh design exercise. Field crews who capture results away from the network add queueing to this path; see <a href=\"/solutions/mobile-data-capture-offline-inspection-apps\">offline capture</a>.</p>"
+  },
+  {
+   "heading": "Start with a small pilot",
+   "html": "<p>Pick one unit with clean tagging and a cooperative planner. Send only approved results and follow-up requests at first, and leave status return for a second stage if it adds complexity. Run the old manual route beside the interface for a few weeks and compare what arrived. Note each case where a person had to correct something, and decide whether the cause was data, mapping, code or working practice before extending to the next unit.</p>"
+  },
+  {
+   "heading": "What integration will not fix",
+   "html": "<p>An interface moves data and does not improve it. Weak location numbering, unapproved reports and duplicate equipment records cross the connection faster and look more official on the other side. It also does not set inspection intervals. Any corrosion rate or remaining life shown by either system depends on the inputs users entered, and the responsible engineer and authorised inspector still decide what to do with it.</p><p>Before choosing tools, write down the three outcomes the planners want, measure how long each takes today, and check after three months whether they improved. Wider selection questions are listed in the <a href=\"/buyer-guide\">software buyer guide</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Should thickness readings be written into maintenance measuring points?",
+   "a": "Only if planners act on them there. Many sites send a minimum reading or a status per circuit and keep the full grid in the inspection system, which avoids two diverging copies."
+  },
+  {
+   "q": "Can SAP or Maximo hold the inspection report itself?",
+   "a": "Both can hold attachments or document links in typical set-ups. Decide which copy is controlled, and make sure revisions replace or supersede earlier ones visibly."
+  },
+  {
+   "q": "Who should own the next inspection date?",
+   "a": "Pick one system in writing. The other displays a copy and must not allow edits, otherwise the two dates drift apart and nobody knows which is correct."
+  },
+  {
+   "q": "How long does an integration project take?",
+   "a": "It depends mainly on the state of asset tagging and the number of message types. Estimate after the cross-reference exercise on one unit, not before."
+  },
+  {
+   "q": "Is a vendor connector enough on its own?",
+   "a": "A ready connector can save build work, but field mapping, exception handling and testing with your configuration are still needed. Ask to see it handle a rejected message."
+  }
+ ],
+ "related": [
+  "/solutions/mobile-data-capture-offline-inspection-apps",
+  "/solutions/role-based-access-control-for-inspection-data",
+  "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
+  "/buyer-guide"
+ ],
+ "references": [
+  {
+   "label": "SAP Learning: measuring points and counters",
+   "url": "https://learning.sap.com/courses/managing-technical-objects-in-sap-s-4hana-asset-management/working-with-measuring-points-and-counters"
+  },
+  {
+   "label": "IBM Support: service requests and work orders by REST API",
+   "url": "https://www.ibm.com/support/pages/how-create-service-request-and-follow-work-order-using-rest-api"
+  },
+  {
+   "label": "IBM Documentation: Maximo REST and JSON API",
+   "url": "https://www.ibm.com/docs/SSZQTT_7.6.1/com.ibm.mif.doc/gp_intfrmwk/rest_api/c_new_rest_api.html"
+  }
+ ],
+ "queries": [
+  "integrate ndt data with sap pm",
+  "maximo inspection results integration",
+  "cmms ndt integration"
+ ],
+ "reviewed": "2027-01-02"
+}
