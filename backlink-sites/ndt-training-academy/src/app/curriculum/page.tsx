@@ -9,28 +9,28 @@ const hub = {
   "items": [
     {
       "href": "/curriculum/designing-a-level-ii-ut-course-syllabus",
-      "title": "Designing a Level II UT Course Syllabus That Actually Prepares Students",
-      "description": "Designing a Level II UT Course Syllabus That Actually Prepares Students explained for NDT students — covering Level II UT course, common pitfalls, and the ..."
-    },
-    {
-      "href": "/curriculum/eye-exam-jaeger-near-vision-ndt-acceptance",
-      "title": "Eye Exam and Jaeger Near Vision: What the NDT Standards Require",
-      "description": "Working notes for NDT students on NDT eye exam: how to choose the technique, document the decision, and survive the next audit."
+      "title": "Designing a Level II UT course syllabus",
+      "description": "Build a Level II ultrasonic course from exit actions: a 40-hour block plan, plotting arithmetic, report requirements and a practical score sheet."
     },
     {
       "href": "/curriculum/mt-and-pt-practical-stations-for-classroom-courses",
-      "title": "MT and PT Practical Stations for Classroom Courses",
-      "description": "Practical guide for NDT students: how to apply MT practical in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "MT and PT practical stations for classroom courses",
+      "description": "Set up magnetic particle and penetrant benches: specimen choice, yoke lift check, E165 dwell values, an 80-minute rotation, safety and records."
+    },
+    {
+      "href": "/curriculum/eye-exam-jaeger-near-vision-ndt-acceptance",
+      "title": "NDT eye exam: Jaeger near vision and colour acceptance",
+      "description": "What an NDT vision test checks, the Jaeger No. 2 near-vision line described by ASNT, colour testing, record fields and how to avoid lapsed dates."
     },
     {
       "href": "/curriculum/online-vs-in-person-ndt-courses-where-each-wins",
-      "title": "Online vs In-Person NDT Courses: Where Each Format Wins",
-      "description": "Practical guide for NDT students: how to apply online NDT course in real inspection work, what auditors expect, and where most programs fall short."
+      "title": "Online vs in-person NDT courses: where each format works",
+      "description": "Which NDT topics suit online study, which need a bench, what SNT-TC-1A allows, a worked blended hour record and questions for any provider."
     },
     {
       "href": "/curriculum/scheduling-and-tracking-on-the-job-training-hours",
-      "title": "Scheduling and Tracking On-the-Job Training Hours for NDT Candidates",
-      "description": "A field-oriented walkthrough of OJT NDT for NDT students, with decision matrices, code references, and the documentation auditors actually want."
+      "title": "Scheduling and tracking on-the-job training hours",
+      "description": "How to log, confirm and forecast NDT experience hours: method and total-hour columns, a worked VT forecast, planning matrix and audit fixes."
     }
   ]
 };

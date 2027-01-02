@@ -17,17 +17,17 @@ export const resources = [
   },
   {
     "href": "/reviews/calibration-blocks-buying-guide-2026",
-    "title": "Calibration Blocks Buying Guide (2026): Don't Buy the Cheapest",
+    "title": "Choosing ultrasonic calibration and reference blocks",
     "group": "Subject resources"
   },
   {
     "href": "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
-    "title": "Crawler vs Handheld AUT for Pipeline Girth Welds",
+    "title": "Phased array probe selection: frequency, aperture and elements",
     "group": "Subject resources"
   },
   {
     "href": "/reviews/digital-rt-detectors-flat-panel-vs-line-scan",
-    "title": "Digital RT Detectors: Flat Panel vs Line Scan in 2026",
+    "title": "Digital radiography detectors: flat panel or line scan",
     "group": "Subject resources"
   },
   {
@@ -37,7 +37,7 @@ export const resources = [
   },
   {
     "href": "/reviews/magnetic-particle-yoke-vs-prod-vs-coil-real-world",
-    "title": "Magnetic Particle Yoke vs Prod vs Coil: Real-World Comparison",
+    "title": "Magnetic particle yoke, prods or coil",
     "group": "Subject resources"
   },
   {
@@ -57,7 +57,7 @@ export const resources = [
   },
   {
     "href": "/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits",
-    "title": "UT Couplant: Glycerin vs Gel vs Paste — When Each One Fits",
+    "title": "Ultrasonic couplant: glycerin, gel, paste or water",
     "group": "Subject resources"
   },
   {

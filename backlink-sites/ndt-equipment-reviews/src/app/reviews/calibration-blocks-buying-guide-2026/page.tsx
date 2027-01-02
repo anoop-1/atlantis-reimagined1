@@ -1,124 +1,115 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-equipment-reviews",
+  "path": "/reviews/calibration-blocks-buying-guide-2026",
+  "title": "UT Calibration Blocks: How to Choose and Order",
+  "description": "Choose ultrasonic calibration blocks by job: distance, angle, sensitivity, thickness or phased array. Includes order wording and receipt checks.",
+  "h1": "Choosing ultrasonic calibration and reference blocks",
+  "summary": "Buy blocks from the procedures outward. Most shops need a standard block for distance and beam angle, a sensitivity block that matches the parts inspected, and step blocks for thickness work. Phased array adds its own block. Material, thickness and reflector type matter more than the brand on the case.",
+  "offer": "inspection",
+  "handoff": "Outside help is useful when a procedure calls for a reference block that nobody on site can specify from the governing code, or when a Level III has to approve a substitute block.",
+  "sections": [
+    {
+      "heading": "Start from the procedure, not the catalogue",
+      "html": "\u003cp>This guide is for the person who signs the purchase request for an ultrasonic testing (UT) group. The safe order of work is simple. Read each written procedure, list every block it names, then buy that list. A block that no procedure calls for sits on a shelf. A missing one stops a job.\u003c/p>\u003cp>Ultrasonic blocks do three different things, and buyers often mix them up. A standardisation block checks the instrument and probe: time base, beam exit point, refracted angle and resolution. A sensitivity block, often called a basic calibration or reference block, sets the gain against a known reflector in material like the part. A step block sets zero and velocity for thickness gauging.\u003c/p>\u003ctable>\u003ccaption>Which block answers which question\u003c/caption>\u003cthead>\u003ctr>\u003cth>Question on the job\u003c/th>\u003cth>Block family\u003c/th>\u003cth>What it cannot tell you\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Is the screen distance right and where does the beam leave the wedge?\u003c/td>\u003ctd>IIW type (ISO 2400 block No. 1 is the common reference)\u003c/td>\u003ctd>Whether your sensitivity suits the part\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Can a small angle probe be set up in the field?\u003c/td>\u003ctd>Small block such as ISO 7963 block No. 2 or a miniature angle beam block\u003c/td>\u003ctd>Fine resolution or linearity\u003c/td>\u003c/tr>\u003ctr>\u003ctd>What echo height should count at this depth?\u003c/td>\u003ctd>Procedure-specific block with drilled holes or notches\u003c/td>\u003ctd>Anything about a different alloy or thickness range\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Is the wall reading true?\u003c/td>\u003ctd>Step block in the same alloy\u003c/td>\u003ctd>Behaviour on a pitted or coated surface\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Are the array elements and delay laws working?\u003c/td>\u003ctd>ISO 19675 type phased array block\u003c/td>\u003ctd>Acceptance of any indication\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "Read the reflector before you read the price list",
+      "html": "\u003cp>The reflector machined into a block decides what the echo means. A side-drilled hole (SDH) is a hole running parallel to the scan surface. It reflects the same way from any beam angle, which makes it convenient for building a distance amplitude correction (DAC) curve or time corrected gain (TCG) set-up. A flat-bottom hole (FBH) is a disc facing the beam and is mostly used with straight beams. A notch is a surface slot that imitates a crack open to the inside or outside face, and it is the usual reference for pipe and thin plate.\u003c/p>\u003ctable>\u003ccaption>Reflector types compared\u003c/caption>\u003cthead>\u003ctr>\u003cth>Reflector\u003c/th>\u003cth>Good for\u003c/th>\u003cth>Watch for\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Side-drilled hole\u003c/td>\u003ctd>Angle beam DAC and TCG at several depths\u003c/td>\u003ctd>Hole position must let each leg of the beam reach it cleanly\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Flat-bottom hole\u003c/td>\u003ctd>Straight beam sensitivity on plate, bar and forgings\u003c/td>\u003ctd>A tilted probe or hole bottom changes amplitude sharply\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Surface notch\u003c/td>\u003ctd>Surface-breaking flaws and thin sections\u003c/td>\u003ctd>Depth tolerance and orientation must be certified\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Radius\u003c/td>\u003ctd>Range setting with angle probes\u003c/td>\u003ctd>Not a sensitivity reference by itself\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Hole sizes, notch depths and block thickness ranges come from the governing code or specification, not from habit. ASME Section V Article 4, ASTM E164 and the product standards each set their own rules. Copy the drawing requirement into the order.\u003c/p>"
+    },
+    {
+      "heading": "Material match, with the arithmetic",
+      "html": "\u003cp>Sound speed differs between alloys, and a block in the wrong material carries that difference into every reading. Published longitudinal velocities are close to 5920 metres per second for carbon steel and about 5740 for some austenitic stainless grades. Treat these as typical values and verify your own material.\u003c/p>\u003cp>Example, with illustrative figures. A gauge is set on carbon steel at 5920 m/s and then used on stainless at 5740 m/s without resetting. The true wall is 10.00 mm. The gauge measures time, then multiplies by the speed it was told. The display reads 10.00 multiplied by 5920 divided by 5740, which is 10.31 mm. The error is about three percent and it reads thick, which is the unsafe direction for a corrosion survey.\u003c/p>\u003cp>Angle beams move too. Take a wedge velocity of 2337 m/s and a wedge cut to give 60 degrees in steel with a shear velocity of 3230 m/s. The incident angle is then about 38.8 degrees. Put the same wedge on a material with a shear velocity of 3120 m/s and Snell's law gives a refracted angle of about 56.8 degrees. A defect plotted at 60 degrees would be placed at the wrong depth and offset.\u003c/p>\u003cul>\u003cli>Ask for the block in the same material specification or material group as the part, as the procedure defines it.\u003c/li>\u003cli>State the heat treatment and product form, such as plate, pipe or forging.\u003c/li>\u003cli>Curved parts usually need a curved block within the range the code allows.\u003c/li>\u003cli>Surface finish should resemble the scanning surface, or the procedure should include a transfer correction.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "Temperature belongs in the block plan",
+      "html": "\u003cp>Steel slows as it warms. Evident's high temperature guidance gives a rule of thumb of about one percent per 55 °C of rise, with the exact value depending on alloy. Store the step block near the parts it serves, or let both settle to a similar temperature before zeroing. For hot piping, set velocity on a sample of the same material at the working temperature, or apply a documented correction.\u003c/p>\u003cp>Code procedures also limit how far the block temperature may differ from the part during examination. Look up that limit in the edition you work to and record both temperatures on the sheet.\u003c/p>"
+    },
+    {
+      "heading": "Phased array needs a little more",
+      "html": "\u003cp>A phased array (PAUT) unit fires many elements with timed delays. A block for it has to confirm things a single crystal never raises: that each element responds, that sensitivity is even across the sector, and that the wedge delay is right at every angle. ISO 19675 specifies the dimensions, material and manufacture of a steel calibration block for this technique. BSI lists BS EN ISO 19675:2024 as the current edition.\u003c/p>\u003cp>A standard block does not replace the procedure block. Keep both on the order. If the work is on a thick weld, check that the block offers holes deep enough to cover the whole search depth. For probe choices that drive block thickness, see \u003ca href=\"/reviews/phased-array-probe-buying-guide-frequency-and-aperture\">the phased array probe guide\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Wording for the purchase order",
+      "html": "\u003cp>Most disputes over a new block start with a vague line such as \"one calibration block, steel\". Put the facts in the order so the supplier can quote the right thing and the inspector can reject the wrong one.\u003c/p>\u003ctable>\u003ccaption>Fields to state on every block order\u003c/caption>\u003cthead>\u003ctr>\u003cth>Field\u003c/th>\u003cth>Example entry (illustrative)\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Standard and drawing\u003c/td>\u003ctd>Procedure UT-07 rev 2, block drawing B-3\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Material\u003c/td>\u003ctd>Carbon steel plate, same material group as the vessel shell\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Thickness and curvature\u003c/td>\u003ctd>38 mm flat\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Reflectors\u003c/td>\u003ctd>Side-drilled holes at quarter, half and three-quarter depth, sizes per the drawing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Documents wanted\u003c/td>\u003ctd>Material certificate and dimensional report with serial number\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Marking\u003c/td>\u003ctd>Permanent serial, material and standard stamped clear of scan surfaces\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "Receipt inspection and care",
+      "html": "\u003cp>Check a new block before it enters service. This takes under an hour and protects every reading that follows.\u003c/p>\u003col>\u003cli>Match the serial number on the block to both certificates.\u003c/li>\u003cli>Measure overall thickness and width with a calibrated caliper or micrometer.\u003c/li>\u003cli>Check hole positions with pins and a height gauge, or send the block to a dimensional laboratory if the drawing tolerance is tight.\u003c/li>\u003cli>Scan the block and look for unexpected echoes from laminations or inclusions.\u003c/li>\u003cli>Record a baseline screen capture for each reflector with the probe and settings noted.\u003c/li>\u003c/ol>\u003cp>In service, dry steel blocks after use, oil them lightly and plug drilled holes so couplant does not pool inside. Never grind a scratched scanning face without re-certifying the block. A hired kit should arrive with its blocks listed by serial; the \u003ca href=\"/guides/rented-ndt-kit-handover-record-reconciliation\">rental handover reconciliation guide\u003c/a> shows how to close that loop.\u003c/p>"
+    },
+    {
+      "heading": "Substitutes, transfer corrections and borrowed blocks",
+      "html": "\u003cp>Sooner or later the exact block is not available. A technician is on a platform with a 22 mm reference block and a 25 mm part, or a client hands over a block of unknown origin and asks for it to be used. Treat each case as a written technical question, not a shrug.\u003c/p>\u003cp>First, ask what the block is being used to establish. A range setting survives a thickness difference far better than a sensitivity setting does. Second, ask what the code says about the permitted difference in thickness, curvature and material. Third, decide whether a transfer correction can close the gap. That correction is a measured comparison of signal between block and part, and it accounts for surface and attenuation, not for a wrong reflector.\u003c/p>\u003ctable>\u003ccaption>Judging a proposed substitute\u003c/caption>\u003cthead>\u003ctr>\u003cth>What differs\u003c/th>\u003cth>Likely effect\u003c/th>\u003cth>Reasonable response\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Surface finish only\u003c/td>\u003ctd>Less energy into the part\u003c/td>\u003ctd>Measure and apply a transfer correction\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Curvature, block flat and part round\u003c/td>\u003ctd>Contact and beam spread change\u003c/td>\u003ctd>Obtain a curved block if outside the code range\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Alloy group\u003c/td>\u003ctd>Velocity and attenuation change\u003c/td>\u003ctd>Do not use for sensitivity; get the right material\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Reflector type, notch for drilled hole\u003c/td>\u003ctd>A different reference level altogether\u003c/td>\u003ctd>Needs procedure change and approval\u003c/td>\u003c/tr>\u003ctr>\u003ctd>No serial or certificate\u003c/td>\u003ctd>Nothing can be traced\u003c/td>\u003ctd>Use for practice only\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Label practice blocks clearly and store them apart. A surprising number of field errors start with an offcut that looked official.\u003c/p>"
+    },
+    {
+      "heading": "Keeping the block register",
+      "html": "\u003cp>A register is the cheapest part of the system and the first thing an auditor or client asks to see. One line per block is enough: serial number, material, thickness, reflectors, certificate references, owner, location, last check and condition. Add a photograph of each scanning face so later damage is obvious.\u003c/p>\u003ctable>\u003ccaption>Example register lines (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Serial\u003c/th>\u003cth>Block\u003c/th>\u003cth>Checked\u003c/th>\u003cth>Note\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>CB-014\u003c/td>\u003ctd>38 mm plate, three drilled holes\u003c/td>\u003ctd>March\u003c/td>\u003ctd>Light surface rust removed, echoes unchanged\u003c/td>\u003c/tr>\u003ctr>\u003ctd>CB-021\u003c/td>\u003ctd>Five step carbon steel\u003c/td>\u003ctd>March\u003c/td>\u003ctd>Smallest step worn; measured and updated\u003c/td>\u003c/tr>\u003ctr>\u003ctd>CB-030\u003c/td>\u003ctd>Notched pipe segment\u003c/td>\u003ctd>Not yet\u003c/td>\u003ctd>Quarantined: certificate missing\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Tie the register to the calibration sheets by serial number. If a block later proves wrong, that link tells you which reports used it and which parts may need a second look. Decide in advance who reviews that list and how the client is told.\u003c/p>"
+    },
+    {
+      "heading": "Curved parts: when a flat block is not enough",
+      "html": "\u003cp>Pipe and vessel work raises a geometry question that plate work never does. A flat wedge on a curved surface touches along a line or at two edges, so the beam leaves at a slightly different place and angle, and some energy never enters. A flat block hides this, because on the block the contact is perfect.\u003c/p>\u003cp>Decide at the quoting stage which diameters the group will examine. List them, then let the code rule group them into the fewest reference blocks and wedge contours it permits.\u003c/p>\u003cp>Example, illustrative: a 30 mm wide flat wedge placed across a pipe of 200 mm outside diameter leaves a gap at each edge of about 100 minus the square root of 100 squared less 15 squared, which is 1.1 mm. On a 600 mm diameter the same sum gives about 0.4 mm. The first clearly needs a contoured shoe and probably a curved reference piece; the second may pass, depending on the limit your procedure states.\u003c/p>\u003cul>\u003cli>Cut curved reference pieces from pipe of known material and heat treatment.\u003c/li>\u003cli>Put notches or holes both inside and outside where the procedure asks for both.\u003c/li>\u003cli>Mark which wedge contour belongs to which block.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "A starter set, and when to stop",
+      "html": "\u003cp>Example: a small shop doing carbon steel weld examination and wall thickness surveys might list an IIW type block, a small field block, one procedure reference block for each thickness range it actually examines, and a step block spanning the walls it surveys. Adding stainless work means a second step block and a second reference block, not a correction factor typed from memory.\u003c/p>\u003cp>Do not buy for work you have not won. Hire or borrow a special block for a one-off job, provided its certificates travel with it. Substituting one block for another is a technical decision for the Level III named in your written practice, and it should be written down.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can one IIW block serve every ultrasonic job?",
+      "a": "No. It checks range, exit point and angle well, but it does not set acceptance sensitivity for your part. The procedure block does that."
+    },
+    {
+      "q": "Does a stainless part need a stainless block?",
+      "a": "Usually the procedure asks for the same material group, because velocity, attenuation and grain structure all differ. Read the clause before ordering."
+    },
+    {
+      "q": "How often should a block be recertified?",
+      "a": "Follow your quality system and any contract clause. Recheck sooner after a drop, corrosion, grinding or an unexplained shift in a reference echo."
+    },
+    {
+      "q": "Is a dimensional report needed as well as a material certificate?",
+      "a": "Yes in practice. The material certificate says what the metal is, while the dimensional report shows the reflectors sit where the drawing puts them."
+    },
+    {
+      "q": "Can a block be made in our own machine shop?",
+      "a": "It can, if the shop can hold the drawing tolerances and prove them. Keep the material traceability and have the measurements recorded by someone other than the machinist."
+    }
+  ],
+  "related": [
+    "/reviews/phased-array-probe-buying-guide-frequency-and-aperture",
+    "/reviews/ut-couplant-glycerin-vs-gel-vs-paste-when-each-fits",
+    "/ultrasonic",
+    "/guides/ndt-equipment-demo-checklist"
+  ],
+  "references": [
+    {
+      "label": "BSI: BS EN ISO 19675:2024, PAUT calibration block",
+      "url": "https://knowledge.bsigroup.com/products/non-destructive-testing-ultrasonic-testing-specification-for-a-calibration-block-for-phased-array-testing-paut-1"
+    },
+    {
+      "label": "Evident: ultrasonic test and reference blocks",
+      "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/test-blocks"
+    },
+    {
+      "label": "Evident: high temperature ultrasonic testing",
+      "url": "https://ims.evidentscientific.com/en/applications/high-temperature-ultrasonic-testing"
+    }
+  ],
+  "modified": "2027-01-01"
+};
 
 export const metadata: Metadata = {
-  title: "Calibration Blocks Buying Guide (2026): Don't Buy the Cheapest",
-  description: "Practical guide for inspection contractors: how to apply calibration block in real inspection work, what auditors expect, and where most programs fall short.",
-  keywords: ["calibration block","NDT calibration","IIW block","PAUT calibration block"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-equipment-reviews.vercel.app/reviews/calibration-blocks-buying-guide-2026" },
-  openGraph: {
-    title: "Calibration Blocks Buying Guide (2026): Don't Buy the Cheapest",
-    description: "Practical guide for inspection contractors: how to apply calibration block in real inspection work, what auditors expect, and where most programs fall short.",
-    type: 'article',
-    url: "https://ndt-equipment-reviews.vercel.app/reviews/calibration-blocks-buying-guide-2026",
-    siteName: "NDT Equipment Reviews",
-    locale: 'en_US',
-    publishedTime: "2025-11-29T00:00:00.000Z",
-    modifiedTime: "2025-11-29T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-equipment-reviews.vercel.app/reviews/calibration-blocks-buying-guide-2026", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Calibration Blocks Buying Guide (2026)",
-  "description": "Practical guide for inspection contractors: how to apply calibration block in real inspection work, what auditors expect, and where most programs fall short.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-equipment-reviews.vercel.app"
-  },
-  "datePublished": "2025-11-29T00:00:00.000Z",
-  "dateModified": "2025-11-29T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-equipment-reviews.vercel.app/reviews/calibration-blocks-buying-guide-2026"
-  },
-  "keywords": "calibration block, NDT calibration, IIW block, PAUT calibration block"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/reviews" className="hover:underline">reviews</a>
-        <span> / </span>
-        <span>Calibration Blocks Buying Guide (2026)</span>
-      </nav>
-      <h1>Calibration Blocks Buying Guide (2026)</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions inspection contractors, NDT equipment buyers, QA leads need to make when working on NDT equipment selection and reviews. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of calibration block that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any inspection contractors how often calibration block drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most calibration block programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Application fit</th><td>Which parts of the intended examination are represented by the proposed demonstration?</td></tr><tr><th>Reference and settings</th><td>Could another authorized operator understand and reproduce the documented setup?</td></tr><tr><th>Operator and data workflow</th><td>Can your reviewer use the exported evidence without the supplier operating the instrument?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to calibration block usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible calibration block report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of calibration block should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize calibration block in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p><h3>How calibration block fits into the bigger picture</h3>
-<p>It is easy to study calibration block as an isolated subject — most courses do exactly that — but the engineering value only appears when you place calibration block alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.ampp.org/" rel="noopener nofollow">the AMPP standards portal</a> to align their practice with what is already published in the wider community. For most inspection contractors the question is not "what is calibration block?" but "where does calibration block sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in calibration block, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on NDT calibration</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>PAUT calibration block engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in calibration block usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How NDT calibration fits into the bigger picture</h3>
-<p>It is easy to study NDT calibration as an isolated subject — most courses do exactly that — but the engineering value only appears when you place NDT calibration alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.ampp.org/" rel="noopener nofollow">the AMPP standards portal</a> to align their practice with what is already published in the wider community. For most inspection contractors the question is not "what is NDT calibration?" but "where does NDT calibration sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in NDT calibration, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on NDT Equipment Reviews</h2>
-<ul>
-<li><a href="/reviews/calibration-blocks-buying-guide-2026">Epoch 6LT vs Epoch 650: A Real-World Comparison for Field UT</a></li>
-<li><a href="/reviews/phased-array-probe-buying-guide-frequency-and-aperture">OmniScan X3 vs X3 64: Which Channel Count Actually Fits Your Work?</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }

@@ -17,7 +17,7 @@ export const resources = [
   },
   {
     "href": "/library/choosing-the-right-pipe-code-asme-b31-1-vs-b31-3-vs-b31-8",
-    "title": "API vs ASME vs ISO Pressure-Equipment Rules: A Quick Map",
+    "title": "Choosing between ASME B31.1, B31.3 and B31.8",
     "group": "Subject resources"
   },
   {
@@ -27,12 +27,12 @@ export const resources = [
   },
   {
     "href": "/library/asme-section-viii-div-2-vs-div-1-ndt-comparison",
-    "title": "ASME Section VIII Div 2 vs Div 1: NDT Comparison",
+    "title": "ASME Section VIII Division 2 versus Division 1 for NDT planning",
     "group": "Subject resources"
   },
   {
     "href": "/library/iso-17640-vs-en-iso-17640-piping-paut",
-    "title": "ASTM E2375: Bulk Ultrasonic Examination of Pipe — How to Use It",
+    "title": "ISO 17640, EN ISO 17640 and phased array testing of pipe welds",
     "group": "Subject resources"
   },
   {
@@ -42,12 +42,12 @@ export const resources = [
   },
   {
     "href": "/library/aws-d1-1-vs-aws-d1-5-vs-aws-d1-6-pick-the-correct-code",
-    "title": "AWS D1.1 vs D1.5 vs D1.6: Pick the Correct Welding Code",
+    "title": "AWS D1.1, D1.5 or D1.6: choosing the structural welding code",
     "group": "Subject resources"
   },
   {
     "href": "/library/european-pressure-equipment-directive-ped-ndt-rules",
-    "title": "European Pressure Equipment Directive (PED) NDT Rules in Plain Words",
+    "title": "NDT under the European Pressure Equipment Directive, in plain words",
     "group": "Subject resources"
   },
   {

@@ -1,144 +1,114 @@
-import { Metadata } from 'next';
+// Generated from scripts/satellite-upgrade/rewrites. Edit the JSON record and run rewrites.mjs.
+import type { Metadata } from 'next';
+import DeepArticle from '../../_deep-article';
+
+const article = {
+  "site": "ndt-software-solutions",
+  "path": "/solutions/inspection-photo-management-best-practices",
+  "title": "Inspection Photo Management: Naming, Linking and Proof",
+  "description": "How to capture, name, link and protect inspection photographs on large projects, with a shot list, a file naming pattern, checks and hash-based proof.",
+  "h1": "Managing inspection photographs on large projects",
+  "summary": "Every inspection photograph should answer three questions without its author: where it was taken, what it shows and which record it belongs to. Bind each image to an asset and location identifier at the moment of capture, keep the original untouched, mark up only copies, and check completeness before the crew leaves the area.",
+  "offer": "reporting",
+  "handoff": "Help from outside is worth asking for when thousands of unlabelled images have to be matched to weld or location numbers, or when photographs may be needed as evidence in a dispute. Provide the location register, a sample folder and the report format.",
+  "sections": [
+    {
+      "heading": "What a good photograph record does",
+      "html": "\u003cp>On a turnaround or a construction project, one crew can produce hundreds of images in a shift. The failure is rarely a lack of pictures. It is that weeks later nobody can say which flange a close-up shows, whether it was taken before or after grinding, or whether the version in the report is the one from the camera.\u003c/p>\u003cp>Work backwards from the reader. A quality engineer closing a non-conformance needs the location, the defect, a scale and the date. A client reviewing the final dossier needs to find every image for one line or drawing. A later inspector wants to stand in the same spot and compare. Design the capture rules for those three people and most of the filing problem disappears.\u003c/p>"
+    },
+    {
+      "heading": "A shot list that fits the finding",
+      "html": "\u003cp>Ask for a fixed set of views for each reportable condition. Fewer, planned images beat a burst of near duplicates.\u003c/p>\u003ctable>\u003ccaption>Example shot set for a reportable surface indication (illustrative)\u003c/caption>\u003cthead>\u003ctr>\u003cth>Shot\u003c/th>\u003cth>What must be visible\u003c/th>\u003cth>Common mistake\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Context\u003c/td>\u003ctd>The component, a tag or stencilled number and an obvious landmark\u003c/td>\u003ctd>Starting at close range, so the location cannot be proved\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Location\u003c/td>\u003ctd>The datum (agreed zero point), flow or north arrow and distance marks\u003c/td>\u003ctd>No datum, so clock position means nothing\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Close-up with scale\u003c/td>\u003ctd>A ruler in the same plane as the surface, camera square to it\u003c/td>\u003ctd>Angled view that distorts length\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Lighting detail\u003c/td>\u003ctd>Raking light from one side to show pitting or profile\u003c/td>\u003ctd>Flash straight on, which flattens depth\u003c/td>\u003c/tr>\u003ctr>\u003ctd>After action\u003c/td>\u003ctd>Same viewpoint after repair or blend, with the same scale\u003c/td>\u003ctd>Different angle, so no comparison is possible\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>For penetrant and magnetic particle indications, photograph within the viewing time the procedure allows, because penetrant bleed-out spreads and particles can be disturbed. Fluorescent methods need an ultraviolet-capable set-up and a note that the picture is a record aid, not the examination itself. The accept or reject decision is made by the certified examiner looking at the part, not at a screen.\u003c/p>"
+    },
+    {
+      "heading": "Identify the image at capture, not at the desk",
+      "html": "\u003cp>Sorting at the end of the shift depends on memory. Better options, in rough order of reliability, are these: pick the work item in the capture app and take the photo from inside it; scan a printed code fixed near the item before shooting; or photograph a marker board showing the identifiers as the first frame of each set.\u003c/p>\u003cp>Where cameras are separate from the reporting tool, agree a file name pattern. A workable one reads project, unit, asset, location, finding number, sequence and date in year-month-day order, for example P214_CDU_E-101_N3-0430_F02_03_20260314. The example is invented. Keep the names short enough for the systems that will receive them, and never rely on the name alone: the same values should also be stored as data fields that can be searched.\u003c/p>\u003ctable>\u003ccaption>Fields to store with every image\u003c/caption>\u003cthead>\u003ctr>\u003cth>Field\u003c/th>\u003cth>Source\u003c/th>\u003cth>Why it matters\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Asset and location identifier\u003c/td>\u003ctd>Picked from the asset register\u003c/td>\u003ctd>Connects the picture to history\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Record or finding number\u003c/td>\u003ctd>Reporting tool\u003c/td>\u003ctd>Keeps pictures with their decision\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Date, time and time zone\u003c/td>\u003ctd>Device clock, checked daily\u003c/td>\u003ctd>Orders before and after views\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Person\u003c/td>\u003ctd>Signed-in user\u003c/td>\u003ctd>Lets questions be asked\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Stage\u003c/td>\u003ctd>Chosen from a short list: as found, prepared, repaired, final\u003c/td>\u003ctd>Prevents an as-found view being read as the final state\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Caption\u003c/td>\u003ctd>One sentence typed or dictated on site\u003c/td>\u003ctd>Says what the reader should look at\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"
+    },
+    {
+      "heading": "Metadata: useful, fragile and sometimes sensitive",
+      "html": "\u003cp>Cameras write metadata into image files, including time, device model, exposure settings and sometimes location. Treat it as supporting information. A wrong device clock produces a wrong timestamp with full confidence, and many transfer routes, such as messaging applications, strip or rewrite the fields. Satellite positioning is weak indoors and inside pipe racks, so it will not tell two adjacent nozzles apart.\u003c/p>\u003cp>Location data can also expose details a client does not want outside the fence. Decide whether devices record it, and remove it from copies sent to third parties if needed. Check the site photography permit rules too: many process plants require hot-work style permits for non-certified electronic devices in classified areas, and phones or cameras may need to carry the proper hazardous area rating.\u003c/p>"
+    },
+    {
+      "heading": "Originals, working copies and proof of no change",
+      "html": "\u003cp>Keep the first file exactly as it left the camera. Arrows, circles, cropping and brightness changes go on a copy, and the report should say which images were annotated. The Scientific Working Group on Digital Evidence advises the same separation for forensic imagery, and describes calculating a hash value, a short digital fingerprint of the file, before and after copying. Its 2024 revision was published as a draft for comment, so treat it as guidance and not as a standard that binds inspection work.\u003c/p>\u003cp>In practice, let the system calculate the hash when the original is uploaded and store it in a log. If a dispute arises, recalculating and comparing shows whether the stored file has altered. It does not show that the scene was what the caption says, which is why the context shot and the signed report still matter.\u003c/p>\u003cul>\u003cli>Never overwrite an original with an edited version.\u003c/li>\u003cli>Do not move images through chat applications that compress them.\u003c/li>\u003cli>Clear a memory card only after the upload count matches the camera count.\u003c/li>\u003cli>Record the reason if an image is withdrawn from a report, and keep the file.\u003c/li>\u003c/ul>"
+    },
+    {
+      "heading": "Volume arithmetic before the project starts",
+      "html": "\u003cp>Storage and upload time should be estimated early. Example with invented figures: six crews take 150 images each per day at an average of 4 MB per image. That is 6 × 150 × 4 = 3,600 MB, or about 3.6 GB a day. Over a 45-day shutdown it reaches about 162 GB of originals, before annotated copies and backups. With one backup copy the total passes 324 GB.\u003c/p>\u003cp>Upload time matters as much as space. A connection sustaining 10 megabits per second moves about 1.25 MB per second, so 3,600 MB takes 2,880 seconds, or 48 minutes, if nothing else uses the link. Site networks often deliver less, so schedule transfers, show the crew what is still waiting, and do not let devices leave site with unsent evidence. Devices working without signal need the controls described in \u003ca href=\"/solutions/mobile-data-capture-offline-inspection-apps\">offline mobile capture\u003c/a>.\u003c/p>"
+    },
+    {
+      "heading": "Photograph sets for different jobs",
+      "html": "\u003cp>A single shot list does not suit every activity. A corrosion survey, a weld repair and an equipment receipt check ask different questions of the same camera, so keep a short list for each and show it inside the capture form.\u003c/p>\u003ctable>\u003ccaption>What changes by activity\u003c/caption>\u003cthead>\u003ctr>\u003cth>Activity\u003c/th>\u003cth>Extra views to ask for\u003c/th>\u003cth>Identifier that must appear\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>External corrosion under removed insulation\u003c/td>\u003ctd>The clad condition before stripping, the exposed area, cleaned surface and pit depth gauge in place\u003c/td>\u003ctd>Line number and distance from a fixed support\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Weld examination\u003c/td>\u003ctd>Weld stencil, welder mark if required, both ends of the indication against a tape\u003c/td>\u003ctd>Weld number and drawing revision\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Tank floor findings\u003c/td>\u003ctd>Wide view with plate layout reference, patch or pit with grid marks\u003c/td>\u003ctd>Plate number and distance from two references\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Instrument and calibration evidence\u003c/td>\u003ctd>Serial number plate and the reference block in use\u003c/td>\u003ctd>Instrument serial number\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>Video has a place for remote visual inspection, where a borescope or camera passes through a tube or vessel. Treat the recording as an original in its own right. Extract still frames as copies, and note the timestamp in the video from which each frame came, together with the distance counter if the equipment has one.\u003c/p>"
+    },
+    {
+      "heading": "Writing captions that survive without the author",
+      "html": "\u003cp>A caption such as \"corrosion\" adds nothing that the picture does not show. Write the location, the condition, the size and the state of the surface. Compare two invented captions for the same image. The weak one reads \"pipe damage near valve\". The useful one reads \"Line 6-P-1042, 300 mm downstream of valve V-17, 6 o'clock, cluster of pits after wire brushing, deepest 2.4 mm by pit gauge\".\u003c/p>\u003cp>Use a fixed order so that a crew can dictate captions quickly: identifier, position, condition, measurement and surface state. Keep opinions about acceptability out of the caption. The disposition belongs in the report, signed by the person entitled to make it, and a caption that says \"acceptable\" can contradict a later decision. Where a measurement is quoted, it should match the value in the report exactly, including the unit.\u003c/p>\u003cp>Set a rule for who may edit captions after submission. Spelling corrections are harmless, but a changed location is a change to the record, so it should leave a history with the old text, the new text, the person and the date.\u003c/p>"
+    },
+    {
+      "heading": "Daily completeness check and handover",
+      "html": "\u003cp>Assign one person to close each day. The check is short and should run from the work list, not from the photo folder, because a folder cannot show what is missing.\u003c/p>\u003ctable>\u003ccaption>End of shift photo reconciliation\u003c/caption>\u003cthead>\u003ctr>\u003cth>Check\u003c/th>\u003cth>Pass condition\u003c/th>\u003cth>If it fails\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd>Every reportable finding has context and scaled views\u003c/td>\u003ctd>Both present and legible\u003c/td>\u003ctd>Return to the location while access remains\u003c/td>\u003c/tr>\u003ctr>\u003ctd>No unassigned images\u003c/td>\u003ctd>Queue is empty\u003c/td>\u003ctd>Assign with the photographer present\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Focus and exposure\u003c/td>\u003ctd>Caption subject can be read at full size\u003c/td>\u003ctd>Retake\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Device and server counts agree\u003c/td>\u003ctd>Same number on both\u003c/td>\u003ctd>Hold the card and investigate\u003c/td>\u003c/tr>\u003ctr>\u003ctd>Restricted content\u003c/td>\u003ctd>Faces, badges, screens or third-party marks handled by site rules\u003c/td>\u003ctd>Redact a copy only\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003cp>At handover, deliver images grouped by asset and finding, with an index listing file name, caption, stage and hash. State which format the client will load, and test one drawing or line early in the project instead of at the end. The retention period for originals belongs in the same agreement; the \u003ca href=\"/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset\">record retention guide\u003c/a> explains how to set it.\u003c/p>"
+    },
+    {
+      "heading": "Training the people who hold the camera",
+      "html": "\u003cp>Rules written for the office rarely reach the person on the scaffold unless they are shown with examples. Spend a short session with each crew looking at real images from earlier jobs, with names removed. Put a usable picture beside an unusable one of the same kind of feature and ask what the second one fails to show.\u003c/p>\u003cp>Four habits are worth drilling: wipe the lens, take the wide view first, place the scale in the same plane as the surface, and read the identifier back before closing the item. Review a sample of each person's images during the first week and give the feedback that day, while access to the item still exists and the habit has not yet formed.\u003c/p>"
+    },
+    {
+      "heading": "Questions to put to a software supplier",
+      "html": "\u003cp>Bring your own sample: twenty images, two of them blurred, one without an identifier and one duplicate. Ask the supplier to show, live, how the system handles each. Check that originals stay unaltered, that annotations are separate, that captions and location identifiers export with the files, that uploads resume after a dropped connection, and that a whole project can be extracted in bulk. Confirm who can delete an image and whether the deletion leaves a trace. Access design is covered under \u003ca href=\"/solutions/role-based-access-control-for-inspection-data\">inspection data roles\u003c/a>.\u003c/p>\u003cp>Automated tagging or defect suggestion, where offered, needs the same scrutiny. Software does not decide acceptance. Ask how suggestions are labelled, and make a named, qualified person confirm each one.\u003c/p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many photographs should each finding have?",
+      "a": "Enough to prove location, condition and size, usually a context view, a datum view and a scaled close-up, plus a matching view after any repair."
+    },
+    {
+      "q": "Can phone cameras be used for inspection records?",
+      "a": "Often yes, if the site permits the device in that area, the image quality shows what the caption claims and the files reach the controlled system without compression or loss."
+    },
+    {
+      "q": "Is it acceptable to enhance a dark image?",
+      "a": "Adjust a copy, state that it was adjusted and keep the untouched original beside it. Never add or remove features."
+    },
+    {
+      "q": "Should images be embedded in the report or stored separately?",
+      "a": "Both. Embed resized copies for reading and keep the full-resolution originals linked to the finding in the system of record."
+    },
+    {
+      "q": "What if a photograph was filed against the wrong asset?",
+      "a": "Reassign it with a recorded reason and user name, and check any report already issued that included it. Reissue the report under revision control if needed."
+    }
+  ],
+  "related": [
+    "/solutions/mobile-data-capture-offline-inspection-apps",
+    "/solutions/data-retention-policy-for-ndt-files-7-years-or-life-of-asset",
+    "/solutions/role-based-access-control-for-inspection-data"
+  ],
+  "references": [
+    {
+      "label": "SWGDE 17-I-001 on maintaining the integrity of imagery, 2024 draft",
+      "url": "https://www.swgde.org/wp-content/uploads/2024/11/2024-11-20-Best-Practices-for-Maintaining-the-Integrity-of-Imagery-17-I-001-1.1.pdf"
+    },
+    {
+      "label": "NIST guide for forensic digital image management (OSAC proposed)",
+      "url": "https://www.nist.gov/document/osac-2024-n-0011-standard-guide-forensic-digital-image-management-version-10"
+    },
+    {
+      "label": "ASTM E2339, DICONDE",
+      "url": "https://store.astm.org/e2339-21.html"
+    }
+  ],
+  "modified": "2027-01-02"
+};
 
 export const metadata: Metadata = {
-  title: "Inspection Photo Management Best Practices for Large Projects",
-  description: "Working notes for NDT software buyers on inspection photo: how to choose the technique, document the decision, and survive the next audit.",
-  keywords: ["inspection photo","NDT photo management","inspection imagery","visual record NDT"],
+  title: { absolute: article.title },
+  description: article.description,
   alternates: { canonical: "https://ndt-software-solutions.vercel.app/solutions/inspection-photo-management-best-practices" },
-  openGraph: {
-    title: "Inspection Photo Management Best Practices for Large Projects",
-    description: "Working notes for NDT software buyers on inspection photo: how to choose the technique, document the decision, and survive the next audit.",
-    type: 'article',
-    url: "https://ndt-software-solutions.vercel.app/solutions/inspection-photo-management-best-practices",
-    siteName: "NDT Software Solutions",
-    locale: 'en_US',
-    publishedTime: "2026-03-10T00:00:00.000Z",
-    modifiedTime: "2026-03-10T00:00:00.000Z",
-  },
+  robots: { index: true, follow: true },
+  openGraph: { title: article.title, description: article.description, url: "https://ndt-software-solutions.vercel.app/solutions/inspection-photo-management-best-practices", type: 'article' },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Inspection Photo Management Best Practices for Large Projects",
-  "description": "Working notes for NDT software buyers on inspection photo: how to choose the technique, document the decision, and survive the next audit.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Atlantis NDT",
-    "url": "https://ndt-software-solutions.vercel.app"
-  },
-  "datePublished": "2026-03-10T00:00:00.000Z",
-  "dateModified": "2026-03-10T00:00:00.000Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ndt-software-solutions.vercel.app/solutions/inspection-photo-management-best-practices"
-  },
-  "keywords": "inspection photo, NDT photo management, inspection imagery, visual record NDT"
-};
-
-export default function ArticlePage() {
-  return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-slate prose-lg">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <nav className="breadcrumb text-sm text-gray-500 mb-6">
-        <a href="/" className="hover:underline">Home</a>
-        <span> / </span>
-        <a href="/solutions" className="hover:underline">solutions</a>
-        <span> / </span>
-        <span>Inspection Photo Management Best Practices for Large Projects</span>
-      </nav>
-      <h1>Inspection Photo Management Best Practices for Large Projects</h1>
-      <p className="text-sm text-gray-500 mb-8" data-legacy-reviewed="growth-v1">Published by Atlantis NDT. Educational planning guidance; confirm technical requirements with the responsible authority.</p>
-      <div dangerouslySetInnerHTML={{ __html: `<p>This article walks through the practical decisions NDT software buyers, integrity IT leads, digital QA managers need to make when working on NDT software and digital inspection platforms. The goal is not theory — it is the kind of working knowledge an experienced inspector or engineer would share over a coffee on a job site, with enough rigor to point back to code and standard references when those decisions get challenged in audit. Throughout the piece we focus on the parts of inspection photo that turn into real schedule or budget pain when they go wrong.</p><h2>Why this comes up so often in the field</h2>
-<p>Ask any NDT software buyers how often inspection photo drives schedule pain and you will hear the same answer: more often than the project plan ever assumes. Part of the reason is that this kind of inspection sits at the intersection of multiple owners — operations, integrity, fabrication, and QA — and the ownership boundaries are rarely clean. When a problem surfaces, it is usually too late to plan; the team is already in execution mode and looking for guidance.</p>
-<p>Use the current governing documents, customer requirements and approved procedures. The suggestions in this article are discussion prompts, not clause interpretations or a record of field validation.</p><h2>Scope of this guide</h2>
-<p>We cover four things explicitly:</p>
-<ul>
-<li><strong>The decision points</strong> that drive most inspection photo programs disputes between QA, integrity, and operations.</li>
-<li><strong>The minimum data</strong> a defensible decision needs — what to record, in what format, and where it lives in the long term.</li>
-<li><strong>Common planning gaps</strong> to consider when teams skip steps under schedule pressure.</li>
-<li><strong>Reference standards</strong> that translate between geographies (US, EU, Middle East, Asia-Pacific).</li>
-</ul><h2>The core decision matrix</h2>
-<p>Use the following questions to prepare a technical review. They do not select a method, authorize work or establish acceptance.</p>
-<table className="prose-table"><thead><tr><th>Decision area</th><th>Question for the responsible reviewer</th></tr></thead><tbody><tr><th>Shared spreadsheet</th><td>Can a reviewer identify who changed an issued record and recover the previous version?</td></tr><tr><th>Dedicated reporting</th><td>Can the issued report, its evidence and the reason for revision be exported together?</td></tr><tr><th>Integrated NDT ERP</th><td>Who owns each record after migration, and what happens if an integration is unavailable?</td></tr></tbody></table>
-<p>The discipline that makes this matrix actually work is forcing each row to be answered in writing — not in a verbal handoff at the morning meeting.</p><h2>Technique selection in practice</h2>
-<p>The textbook approach to inspection photo usually points engineers at one or two techniques. The field reality is messier; the technique that ranks best on a comparison chart is often not the one that fits the access, the schedule, or the inspector skill mix actually available on the day. The following prompts distinguish different review questions.</p>
-<h3>Define the examination question</h3><p>State the condition of interest and the evidence required by the technical reviewer. An examination with no reported indication does not prove the absence of every possible condition. Record coverage and limitations alongside the result.</p>
-<h3>Define follow-up for uncertain findings</h3><p>Agree how uncertain observations and coverage limitations will be reviewed. Screening results may require further examination or assessment; the appropriate response depends on the application and governing programme.</p>
-<h3>Connect repair and examination requirements</h3><p>Identify the approved repair documents, required examinations and acceptance responsibilities. The applicable programme and authorized reviewer determine what evidence is needed before the next decision.</p><h2>The data the audit will ask for</h2>
-<p>Auditors do not argue with conclusions; they argue with the evidence behind them. For any defensible inspection photo report, the evidence packet needs to include at minimum:</p>
-<ul>
-<li>The qualified procedure (revision, approval signatures, applicable code edition).</li>
-<li>The personnel certification records (level, method, and currency).</li>
-<li>The calibration records for the day of inspection (block IDs, calibration block traceability).</li>
-<li>The raw data set, archived in a format that can be re-evaluated by an independent reviewer years later.</li>
-<li>The decision rationale — written, dated, and signed by the responsible Level III or PE.</li>
-</ul>
-<p>Ask the quality owner which records and approvals the applicable programme requires. A short rationale can help explain a decision, but it is not a substitute for required evidence or review.</p><h2>Common pitfalls (and how to avoid them)</h2>
-<ul>
-<li><strong>Reusing a procedure without a delta-review.</strong> The procedure was written for an original scope; the new scope has different geometry, different access, or different acceptance criteria. Even one of those differences can invalidate the procedure for the new application.</li>
-<li><strong>Skipping the calibration block check.</strong> Reference standards and equipment checks must satisfy the applicable procedure; their status should be documented rather than assumed.</li>
-<li><strong>Letting one inspector own the data interpretation alone.</strong> Interpretation of inspection photo should always have a second reviewer for any indication that drives a fitness or repair decision.</li>
-<li><strong>Treating the report as the deliverable.</strong> The deliverable is the decision the report enables. A well-formatted report that does not let the asset owner act is a failure.</li>
-</ul><h2>Frequently asked questions</h2>
-<h3>How long does this work typically add to a turnaround schedule?</h3>
-<p>Schedule impact depends on preparation, access, examination scope, findings and review availability. Request a project-specific estimate and make the unresolved dependencies visible; this guide provides no universal duration.</p>
-<h3>Who signs the decision?</h3>
-<p>The governing programme assigns technical review, acceptance and operating decisions. Record those roles explicitly; NDT interpretation and engineering assessment can require different authorities.</p>
-<h3>What changes when the asset is in a regulated environment?</h3>
-<p>Regulatory and customer requirements can affect technical scope, qualifications, approvals and records. Confirm the actual requirements with the responsible programme owner before work begins.</p><h2>Closing thoughts</h2>
-<p>If we had to summarize inspection photo in one line it would be this: <strong>the technique matters less than the decision discipline around it.</strong> Teams that consistently choose the right technique are usually teams that have invested in writing down their decision rationale, qualifying their procedures with care, and keeping their inspectors current. Equipment and software change every few years; that discipline does not.</p>
-<p>Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-erp-solution" rel="noopener">the Odoo-for-NDT solution page</a> to align their practice with what is already published in the wider community. Practical teams often cross-reference <a href="https://atlantisndt.com/ndt-training-pengerang" rel="noopener">the ndt training pengerang training programme</a> to align their practice with what is already published in the wider community.</p><h3>How inspection photo fits into the bigger picture</h3>
-<p>It is easy to study inspection photo as an isolated subject — most courses do exactly that — but the engineering value only appears when you place inspection photo alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iaea.org/topics/non-destructive-testing" rel="noopener nofollow">the IAEA non-destructive testing programme</a> to align their practice with what is already published in the wider community. For most NDT software buyers the question is not "what is inspection photo?" but "where does inspection photo sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in inspection photo, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on NDT photo management</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>visual record NDT engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in inspection photo usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How NDT photo management fits into the bigger picture</h3>
-<p>It is easy to study NDT photo management as an isolated subject — most courses do exactly that — but the engineering value only appears when you place NDT photo management alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iaea.org/topics/non-destructive-testing" rel="noopener nofollow">the IAEA non-destructive testing programme</a> to align their practice with what is already published in the wider community. For most NDT software buyers the question is not "what is NDT photo management?" but "where does NDT photo management sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in NDT photo management, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-<h3>Operator behaviours that actually move the needle on inspection imagery</h3>
-<p>Consider a documented decision rationale, appropriate technical review and an open-item register. The programme owner should define when these controls apply and how their effectiveness will be checked. No comparative performance result is claimed here.</p>
-<p>Define the required review and escalation arrangements in the approved process. Informal cross-checking does not replace assigned technical authority.</p>
-<h3>Documentation patterns worth borrowing</h3>
-<p>Useful documentation questions to discuss with the receiving reviewer include:</p>
-<ul>
-<li>A short narrative section at the front of every report explaining the inspection objective in plain English. The narrative helps a receiving reviewer understand the purpose of the examination.</li>
-<li>A consistent indication-numbering scheme that survives across multiple inspection campaigns, so an indication found in 2024 can be tracked through 2026 and 2028 without renaming.</li>
-<li>An attached "open items" list with target dates, ownership, and the trigger that closes each item. The register should make unresolved questions and their owners visible.</li>
-</ul>
-<p>If your current report template is missing one of those, that is the easiest documentation improvement you can make this quarter, and it costs nothing beyond a template update.</p>
-<h3>Procurement and contract considerations</h3>
-<p>inspection photo engagements have a recurring procurement pitfall: the scope of work is written in inspection-deliverable language ("ten welds inspected by PAUT"), and the contract success criteria are written in commercial language ("on time, on budget, no NCRs"). Neither captures the engineering outcome the asset owner actually needs, which is a defensible decision about fitness for service. Contracts that explicitly include a deliverable like "decision-grade report with Level III rationale signed and dated" align all three parties — owner, integrity engineer, and contractor — around the same outcome.</p>
-<h3>Training and competency considerations</h3>
-<p>Tooling improvements in NDT photo management usually outpace inspector training by 18–24 months. Phased array systems, advanced eddy current arrays, and automated scanners are now common; structured training pathways for those tools are less common. The implication for hiring managers is straightforward: budget for technique-specific training as part of the equipment purchase, not as a separate line item to be defended later.</p>
-<p>Competency on a written exam does not equal competency on a job site. The most reliable way to check applied competency is a witnessed scan of a known-flaw block, evaluated independently by a Level III who did not run the scan.</p>
-<h3>How inspection imagery fits into the bigger picture</h3>
-<p>It is easy to study inspection imagery as an isolated subject — most courses do exactly that — but the engineering value only appears when you place inspection imagery alongside the other levers your program already uses. Practical teams often cross-reference <a href="https://www.iaea.org/topics/non-destructive-testing" rel="noopener nofollow">the IAEA non-destructive testing programme</a> to align their practice with what is already published in the wider community. For most NDT software buyers the question is not "what is inspection imagery?" but "where does inspection imagery sit in our existing program, and what does it replace or complement?". That framing usually changes the procurement conversation, the training conversation, and the audit conversation in the same direction.</p>
-<p>If your team is being asked to justify investment in inspection imagery, the easiest place to start is a one-page side-by-side: current state, gap, expected uplift, and the specific risk ranking that improves. The numbers do not have to be precise; they have to be defensible.</p>
-
-<h2>Related on NDT Software Solutions</h2>
-<ul>
-<li><a href="/buyer-guide">NDT Reporting Software Buyer Checklist (2026)</a></li>
-<li><a href="/buyer-guide">On-Prem vs SaaS NDT Platforms: Real Trade-Offs</a></li>
-</ul>
-` }} />
-    </article>
-  );
+export default function Page() {
+  return <DeepArticle article={article} />;
 }
